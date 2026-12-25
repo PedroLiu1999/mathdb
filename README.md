@@ -1,3 +1,11 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/masters/mathdb-horizontal-on-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo/masters/mathdb-horizontal-color.svg" />
+    <img alt="MathDB" src="assets/logo/masters/mathdb-horizontal-color.svg" width="320" />
+  </picture>
+</p>
+
 # MathDB — Literature-Grounded Mathematics Knowledge Base & Cross-Field Bridge Graph
 
 A structured, queryable database of **1,852 deduplicated mathematical theories, theorems, conjectures, hypotheses, open problems, programs, principles, and axiom systems** (**1,876 raw records**, **3,054 primary references**) compiled from **90 open-access papers** across **12 MSC2020-aligned domains**, spanning **primary school → secondary → undergraduate → graduate → research frontier**, and linked by **327 cross-field and vertical ladder bridges**.
@@ -28,6 +36,7 @@ Every entry and curated bridge is grounded in downloaded open-access full-text p
 - `scripts/build_db.py` — Deterministic validator, deduplicator, 4-stage relation resolver, bridge materializer, SQLite builder, and exporter.
 - `scripts/query_db.py` — CLI for search, filtering, `--level`, bridge browsing, matrix view, neighbor inspection, and BFS shortest-path queries.
 - `scripts/run_verification.py` — Parallel runner for `verify_provenance.py`.
+- `assets/logo/` — Brand identity (**Bridge M**): vector masters (`masters/`), light/dark/monochrome & web-icon exports (`dist/`), presentation deck (`presentation/`), and [`BRAND-GUIDELINES.md`](assets/logo/BRAND-GUIDELINES.md).
 - `paper_ids.txt` & `data/search/paper_registry.json` — Full 90-paper manifest (downloaded PDFs under `data/downloads/` are git-ignored for copyright/size hygiene and can be re-fetched via these IDs).
 
 ## Usage

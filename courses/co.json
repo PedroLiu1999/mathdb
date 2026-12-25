@@ -1,0 +1,706 @@
+[
+  {
+    "course_id": "crs-co-counting-matchings-games",
+    "title": "Counting, Matchings, and Combinatorial Games",
+    "subtitle": "From the Binomial Theorem and prime congruences to Hall's Marriage Theorem, flows, and HEX",
+    "description": "A visual foundations course tracing how simple counting identities blossom into deep structural theorems: modular supercongruences, perfect matchings in bipartite graphs, network flow duality, and parity-based winning strategies in board games.",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "course_level": "foundations",
+    "track": "Combinatorics & Graphs",
+    "estimated_hours": 2.5,
+    "prerequisites_summary": "High school algebra, modular arithmetic basics, and comfort with simple graph terminology (vertices, edges, paths).",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Expand powers with the Binomial Theorem and derive classic modular congruences including Fermat's Little Theorem, Wilson's Theorem, and Euler's Theorem.",
+      "Apply Hall's Marriage Theorem and König's Theorem to test for perfect matchings, extend Latin rectangles, and compute minimum vertex covers.",
+      "Relate connectivity and optimization via Menger's Theorem, Max-Flow Min-Cut, and Dilworth's Theorem on partially ordered sets.",
+      "Use Sperner's Lemma and parity counting to prove that the game of HEX can never end in a draw and that Player 1 wins on an n × n board."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-co-binomial-modular-ladder",
+        "order_index": 1,
+        "title": "The Binomial Theorem and the Prime Congruence Ladder",
+        "summary": "See how counting subsets gives the Binomial Theorem, and how dividing binomial coefficients by primes builds a ladder from Fermat to Wolstenholme.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Prove Fermat's Little Theorem directly from the Binomial Theorem and prime divisibility of C(p, k).",
+          "State Euler's Theorem and Wilson's Theorem and apply them to modular computations.",
+          "Trace the progression from Babbage's congruence (mod p²) to Wolstenholme's theorem (mod p³)."
+        ],
+        "motivation": "Counting how many ways to choose $k$ objects from $n$ looks like a pure combinatorics exercise. Yet when $n = p$ is prime, every interior binomial coefficient $\\binom{p}{k}$ is divisible by $p$! That single divisibility miracle powers Fermat's Little Theorem, primality testing for massive numbers, and modulo-$p^3$ supercongruences studied today.",
+        "common_example": {
+          "title": "Freshman's Dream and Fermat's Little Theorem for p = 5",
+          "setup": "Expand $(a + 1)^5$ using the Binomial Theorem and reduce every coefficient modulo $5$.",
+          "steps": [
+            "Write $(a + 1)^5 = a^5 + 5a^4 + 10a^3 + 10a^2 + 5a + 1$.",
+            "Observe that the interior coefficients $5, 10, 10, 5$ are all multiples of $5$.",
+            "Reduce modulo $5$: $(a + 1)^5 \\equiv a^5 + 1 \\pmod{5}$.",
+            "By induction starting from $a = 0$ ($0^5 \\equiv 0$), we get $a^5 \\equiv a \\pmod{5}$ for all integers $a$. When $5 \\nmid a$, cancel $a$ to obtain $a^4 \\equiv 1 \\pmod{5}$."
+          ],
+          "takeaway": "A single binomial divisibility fact, $p \\mid \\binom{p}{k}$ for $0 < k < p$, immediately unlocks modular exponentiation."
+        },
+        "illustration": {
+          "title": "The Binomial Congruence Ladder",
+          "caption": "Ascending divisibility strength modulo higher powers of a prime p, from elementary binomial expansions to modern supercongruences.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            { "id": "b1", "label": "Binomial & Fermat", "sublabel": "a^p ≡ a (mod p)", "tier": 1, "x": 0.15, "y": 0.8, "highlight": false },
+            { "id": "b2", "label": "Euler & Wilson", "sublabel": "(p−1)! ≡ −1 (mod p)", "tier": 2, "x": 0.38, "y": 0.62, "highlight": false },
+            { "id": "b3", "label": "Babbage (1819)", "sublabel": "C(2p−1, p−1) ≡ 1 (mod p²)", "tier": 3, "x": 0.62, "y": 0.42, "highlight": true },
+            { "id": "b4", "label": "Wolstenholme (1852)", "sublabel": "C(2p−1, p−1) ≡ 1 (mod p³)", "tier": 4, "x": 0.85, "y": 0.22, "highlight": true }
+          ],
+          "edges": [
+            { "from": "b1", "to": "b2", "label": "generalizes", "style": "solid" },
+            { "from": "b2", "to": "b3", "label": "Vandermonde + mod p²", "style": "solid" },
+            { "from": "b3", "to": "b4", "label": "p ≥ 5", "style": "solid" }
+          ]
+        },
+        "body_markdown": "The **Binomial Theorem** (`co-binomial-theorem`) states that $(z + w)^n = \\sum_{j=0}^n \\binom{n}{j} z^j w^{n-j}$ for all complex $z, w$ and natural numbers $n$. When $n = p$ is prime, the identity yields **Fermat's Little Theorem** (`co-fermats-little-theorem`): $a^p \\equiv a \\pmod{p}$. Replacing the prime $p$ by an arbitrary positive integer $n$ gives **Euler's Theorem** (`co-eulers-theorem`): $a^{\\varphi(n)} \\equiv 1 \\pmod{n}$ whenever $\\gcd(a, n) = 1$ (`br-lf-009`).\n\nPaired with **Wilson's Theorem** (`co-wilsons-theorem`), which states $(p-1)! \\equiv -1 \\pmod{p}$, binomial identities climb surprisingly high in powers of $p$. **Babbage's Congruence** (`co-babbages-congruence`) proves that $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^2}$ for all primes $p \\ge 3$ (`br-lf-012`), and **Wolstenholme's Theorem** (`co-wolstenholmes-theorem`) strengthens this to $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^3}$ for all primes $p \\ge 5$ (`br-lf-013`). This classical ladder connects directly to modern supercongruences and primality tests such as Proth's theorem (`br-lf-010`).",
+        "entry_ids": [
+          "co-binomial-theorem",
+          "co-fermats-little-theorem",
+          "co-eulers-theorem",
+          "co-wolstenholmes-theorem"
+        ],
+        "bridge_ids": [
+          "br-lf-009",
+          "br-lf-013"
+        ],
+        "paper_ids": [
+          "2611.38054"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Binomial Coefficients Modulo Primes",
+          "instructions": "Practice proving divisibility facts and checking Babbage's and Wolstenholme's congruences by hand.",
+          "problems": [
+            {
+              "problem_id": "prb-co-bin-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute $7^{100} \\pmod{11}$ using Fermat's Little Theorem.",
+              "hint": "Since $11$ is prime and $11 \\nmid 7$, $7^{10} \\equiv 1 \\pmod{11}$.",
+              "answer": "$1$",
+              "worked_solution": "By Fermat's Little Theorem, $7^{10} \\equiv 1 \\pmod{11}$. Therefore $7^{100} = (7^{10})^{10} \\equiv 1^{10} = 1 \\pmod{11}$."
+            },
+            {
+              "problem_id": "prb-co-bin-core",
+              "difficulty": "core",
+              "prompt": "Verify Wolstenholme's congruence $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^3}$ directly for the smallest admissible prime $p = 5$, and check whether it holds for $p = 3$.",
+              "hint": "Compute $\\binom{9}{4} = 126$ modulo $5^3 = 125$, and $\\binom{5}{2} = 10$ modulo $3^3 = 27$.",
+              "answer": "For $p=5$: $\\binom{9}{4} = 126 \\equiv 1 \\pmod{125}$ (holds). For $p=3$: $\\binom{5}{2} = 10 \\equiv 10 \\not\\equiv 1 \\pmod{27}$ (fails, though it is $\\equiv 1 \\pmod{9}$).",
+              "worked_solution": "For $p = 5$: $\\binom{9}{4} = \\frac{9\\cdot 8\\cdot 7\\cdot 6}{4\\cdot 3\\cdot 2\\cdot 1} = 126$. Since $5^3 = 125$, $126 - 1 = 125 \\equiv 0 \\pmod{125}$. For $p = 3$: $\\binom{5}{2} = 10$. Modulo $3^2 = 9$ (Babbage), $10 \\equiv 1 \\pmod{9}$ holds; modulo $3^3 = 27$ (Wolstenholme), $10 \\not\\equiv 1 \\pmod{27}$, illustrating why $p \\ge 5$ is required."
+            },
+            {
+              "problem_id": "prb-co-bin-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove Babbage's Congruence for $p \\ge 3$ using Vandermonde's identity $\\binom{2p}{p} = \\sum_{k=0}^p \\binom{p}{k}^2$ and the fact that $\\binom{2p}{p} = 2\\binom{2p-1}{p-1}$.",
+              "hint": "Separate the $k = 0$ and $k = p$ terms from the interior terms $1 \\le k \\le p - 1$.",
+              "answer": "$\\binom{2p}{p} \\equiv 2 \\pmod{p^2}$, and dividing by $2$ (coprime to $p$) gives $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^2}$.",
+              "worked_solution": "By Vandermonde's identity, $\\binom{2p}{p} = \\binom{p}{0}^2 + \\binom{p}{p}^2 + \\sum_{k=1}^{p-1} \\binom{p}{k}^2 = 2 + \\sum_{k=1}^{p-1} \\binom{p}{k}^2$. Since $p$ is prime, $p \\mid \\binom{p}{k}$ for every $1 \\le k \\le p-1$, so $p^2 \\mid \\binom{p}{k}^2$. Thus $\\binom{2p}{p} \\equiv 2 \\pmod{p^2}$. Because $\\binom{2p}{p} = \\frac{2p}{p}\\binom{2p-1}{p-1} = 2\\binom{2p-1}{p-1}$ and $\\gcd(2, p) = 1$ for odd primes $p \\ge 3$, we cancel $2$ modulo $p^2$ to obtain $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^2}$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-hall-konig-birkhoff",
+        "order_index": 2,
+        "title": "Hall's Marriage Theorem and Doubly Stochastic Matrices",
+        "summary": "Solve assignment problems with Hall's condition, connect matchings to vertex covers via König, and decompose fair matrices into permutations.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Check Hall's condition to prove or refute the existence of a system of distinct representatives (SDR).",
+          "Use Hall's theorem to prove that every m × n Latin rectangle extends to an n × n Latin square.",
+          "Explain how Birkhoff's Theorem decomposes doubly stochastic matrices into convex combinations of permutations."
+        ],
+        "motivation": "Suppose you need to assign 50 applicants to 50 jobs so every applicant gets a role they are qualified for. Clearly any group of $k$ applicants must collectively qualify for at least $k$ distinct jobs. Hall's Marriage Theorem (1935) asserts the miracle that this obvious necessary condition is always *sufficient*!",
+        "common_example": {
+          "title": "Extending a 2 × 4 Latin rectangle by one row",
+          "setup": "Given the $2 \\times 4$ Latin rectangle with rows $[1, 2, 3, 4]$ and $[2, 1, 4, 3]$, we want a third row containing each of $\\{1, 2, 3, 4\\}$ without repeating any column value.",
+          "steps": [
+            "For each column $j$, let $T_j$ be the set of missing symbols: $T_1 = \\{3,4\\}$, $T_2 = \\{3,4\\}$, $T_3 = \\{1,2\\}$, $T_4 = \\{1,2\\}$.",
+            "Every set $T_j$ has size $n - m = 2$, and each symbol appears in exactly $n - m = 2$ sets.",
+            "Double-count incidences for any $k$ columns: their sets contain $2k$ total symbol-appearances, with each symbol counted at most $2$ times, so $|\\bigcup_{j\\in I} T_j| \\ge 2k/2 = k$.",
+            "By Hall's Marriage Theorem, an SDR exists, such as $(3, 4, 1, 2)$, which gives a valid third row (and leaving $(4, 3, 2, 1)$ for the fourth row)."
+          ],
+          "takeaway": "A simple double-counting proof turns Hall's condition into an existence guarantee for Latin squares of every size."
+        },
+        "illustration": {
+          "title": "Hall's Theorem Family of Equivalence Results",
+          "caption": "Hall's Marriage Theorem sits at the center of a web linking bipartite matchings, Latin rectangles, vertex covers, and doubly stochastic polytopes.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            { "id": "hall", "label": "Hall's Marriage Thm", "sublabel": "|N(A)| ≥ |A|", "tier": 1, "x": 0.5, "y": 0.25, "highlight": true },
+            { "id": "def", "label": "Defect Form", "sublabel": "|N(A)| ≥ |A| − d", "tier": 2, "x": 0.15, "y": 0.72, "highlight": false },
+            { "id": "lat", "label": "Latin Rectangles", "sublabel": "extend to n × n", "tier": 2, "x": 0.38, "y": 0.72, "highlight": false },
+            { "id": "kon", "label": "König's Theorem", "sublabel": "matching = cover", "tier": 2, "x": 0.62, "y": 0.72, "highlight": false },
+            { "id": "bir", "label": "Birkhoff's Theorem", "sublabel": "doubly stochastic", "tier": 2, "x": 0.85, "y": 0.72, "highlight": true }
+          ],
+          "edges": [
+            { "from": "hall", "to": "def", "label": "add d dummies", "style": "dashed" },
+            { "from": "hall", "to": "lat", "label": "double count", "style": "solid" },
+            { "from": "hall", "to": "kon", "label": "equivalent", "style": "solid" },
+            { "from": "hall", "to": "bir", "label": "peel permutations", "style": "solid" }
+          ]
+        },
+        "body_markdown": "**Hall's Marriage Theorem** (`co-halls-marriage-theorem`) says a finite tuple $(T_1, \\dots, T_n)$ of subsets of $S$ has a system of distinct representatives if and only if $|\\bigcup_{i\\in I} T_i| \\ge |I|$ for every subset $I \\subseteq \\{1,\\dots,n\\}$. Adding $d$ dummy elements immediately produces the **Defect Form of Hall's Marriage Theorem** (`co-halls-theorem-defect-form`), guaranteeing a partial matching of size at least $n - d$ when $|\\bigcup_{i\\in I} T_i| \\ge |I| - d$.\n\nTwo geometric and algebraic crowns follow almost immediately. First, **Extension of Latin Rectangles to Latin Squares** (`co-latin-rectangle-extension`) proves every $m \\times n$ Latin rectangle extends row by row to an $n \\times n$ Latin square. Second, **Birkhoff's Theorem** (`co-birkhoff-theorem-doubly-stochastic`) proves that every $n \\times n$ doubly stochastic matrix (nonnegative entries, every row and column sums to $1$) is a convex combination of permutation matrices. You find it by peeling off one Hall matching at a time from the matrix's nonzero support!\n\nIn graph theory language, **König's Theorem** (`co-konig-egervary-theorem`) captures the dual side: in any finite bipartite graph, the maximum size of a matching equals the minimum size of a vertex cover.",
+        "entry_ids": [
+          "co-halls-marriage-theorem",
+          "co-konig-egervary-theorem",
+          "co-birkhoff-theorem-doubly-stochastic",
+          "co-latin-rectangle-extension"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2503.23159"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Hall's Condition and Birkhoff Decomposition",
+          "instructions": "Test set families for SDRs and decompose a concrete doubly stochastic matrix into permutation matrices.",
+          "problems": [
+            {
+              "problem_id": "prb-co-hall-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Determine whether the family $T_1 = \\{1, 2\\}$, $T_2 = \\{2, 3\\}$, $T_3 = \\{1, 3\\}$, $T_4 = \\{1, 2, 3\\}$ admits a system of distinct representatives. If not, find a violating subset $I$.",
+              "hint": "Look at the size of the union of all four sets.",
+              "answer": "No; $I = \\{1, 2, 3, 4\\}$ has $|\\bigcup T_i| = 3 < 4$.",
+              "worked_solution": "There are $4$ sets, yet all elements come from $\\{1, 2, 3\\}$. For $I = \\{1,2,3,4\\}$, $|\\bigcup_{i\\in I} T_i| = 3 < 4 = |I|$, violating Hall's condition. Thus no SDR exists (though any $3$ sets do have an SDR, matching the defect form with $d = 1$)."
+            },
+            {
+              "problem_id": "prb-co-hall-core",
+              "difficulty": "core",
+              "prompt": "Decompose the $3 \\times 3$ doubly stochastic matrix $M = \\begin{pmatrix} 1/2 & 1/2 & 0 \\\\ 0 & 1/2 & 1/2 \\\\ 1/2 & 0 & 1/2 \\end{pmatrix}$ as a convex combination of permutation matrices.",
+              "hint": "Find a permutation matching inside the positive entries of $M$ and subtract the smallest entry $\\alpha$ along it.",
+              "answer": "$M = \\frac{1}{2}\\begin{pmatrix} 1&0&0\\\\0&1&0\\\\0&0&1\\end{pmatrix} + \\frac{1}{2}\\begin{pmatrix} 0&1&0\\\\0&0&1\\\\1&0&0\\end{pmatrix}$.",
+              "worked_solution": "The diagonal $(1,1), (2,2), (3,3)$ consists of positive entries each equal to $1/2$. Subtracting $\\frac{1}{2} I_3$ leaves $M - \\frac{1}{2}I_3 = \\begin{pmatrix} 0&1/2&0\\\\0&0&1/2\\\\1/2&0&0\\end{pmatrix} = \\frac{1}{2} P_{(123)}$, where $P_{(123)}$ is a cyclic permutation matrix. Since $1/2 + 1/2 = 1$, this is a valid convex combination."
+            },
+            {
+              "problem_id": "prb-co-hall-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove that in any $k$-regular bipartite graph ($k \\ge 1$) with bipartition $(A, B)$, we have $|A| = |B|$ and the graph admits a perfect matching.",
+              "hint": "Count edges to get $|A| = |B|$, then double-count edges leaving any subset $S \\subseteq A$ to verify Hall's condition.",
+              "answer": "Double-counting gives $k|A| = |E| = k|B| \\implies |A| = |B|$, and $k|S| \\le k|N(S)| \\implies |N(S)| \\ge |S|$.",
+              "worked_solution": "Every edge has one endpoint in $A$ and one in $B$, so summing degrees yields $k|A| = |E| = k|B|$; since $k \\ge 1$, $|A| = |B|$. For any subset $S \\subseteq A$, the number of edges incident to $S$ is exactly $k|S|$. Every such edge ends in $N(S)$, and each vertex in $N(S)$ has degree $k$, so at most $k|N(S)|$ edges can enter $N(S)$. Hence $k|S| \\le k|N(S)|$, giving $|N(S)| \\ge |S|$. By Hall's Marriage Theorem, there is a matching saturating $A$, which is a perfect matching since $|A| = |B|$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-menger-maxflow-dilworth",
+        "order_index": 3,
+        "title": "Flows, Cuts, and Chains in Posets",
+        "summary": "Unify network connectivity and partial-order decompositions through the shared min-max duality of Menger, Ford–Fulkerson, and Dilworth.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State Menger's Theorem and Max-Flow Min-Cut and identify their common duality structure.",
+          "Apply Dilworth's Theorem to decompose a finite poset into the minimum number of chains.",
+          "Recognize how max-flow reduces to bipartite matching to deduce Hall and König."
+        ],
+        "motivation": "Min-max theorems are the crown jewels of discrete optimization: whenever you want to maximize something (disjoint paths, network throughput, chain length) and hit a wall, a dual certificate (an edge cut, a bottleneck, an antichain) proves you cannot possibly do better!",
+        "common_example": {
+          "title": "Chains and antichains in the divisibility poset",
+          "setup": "Consider the poset $P = \\{1, 2, 3, 4, 5, 6\\}$ ordered by divisibility ($a \\le b$ iff $a \\mid b$).",
+          "steps": [
+            "Check that $\\{4, 5, 6\\}$ is an antichain of size $3$: none of $4, 5, 6$ divides another.",
+            "Try to partition $P$ into $3$ chains: $C_1 = \\{1, 2, 4\\}$, $C_2 = \\{3, 6\\}$, and $C_3 = \\{5\\}$.",
+            "No partition into $2$ chains can exist because by the pigeonhole principle two elements of $\\{4, 5, 6\\}$ would share a chain and be comparable.",
+            "Thus max antichain size $=$ min chain cover size $= 3$, exemplifying Dilworth's Theorem."
+          ],
+          "takeaway": "Finding a matching antichain of size $m$ and a chain cover of size $m$ simultaneously certifies optimality of both."
+        },
+        "illustration": {
+          "title": "Min-Max Duality Chain",
+          "caption": "How capacity-weighted network flow generalizes Menger's disjoint paths theorem and implies Hall, König, and Dilworth.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            { "id": "mf", "label": "Max-Flow Min-Cut", "sublabel": "weighted networks", "tier": 1, "x": 0.5, "y": 0.2, "highlight": true },
+            { "id": "men", "label": "Menger's Theorem", "sublabel": "unit capacities", "tier": 2, "x": 0.2, "y": 0.65, "highlight": false },
+            { "id": "kon2", "label": "König / Hall", "sublabel": "bipartite matching", "tier": 2, "x": 0.5, "y": 0.65, "highlight": false },
+            { "id": "dil", "label": "Dilworth's Theorem", "sublabel": "antichain = chains", "tier": 2, "x": 0.8, "y": 0.65, "highlight": true }
+          ],
+          "edges": [
+            { "from": "mf", "to": "men", "label": "cap = 1", "style": "solid" },
+            { "from": "mf", "to": "kon2", "label": "source→L→R→sink", "style": "solid" },
+            { "from": "kon2", "to": "dil", "label": "split poset", "style": "solid" }
+          ]
+        },
+        "body_markdown": "**Menger's Theorem** (`co-mengers-theorem`) states that in any finite graph, the maximum number of edge-disjoint paths between two vertices $s$ and $t$ equals the minimum size of an edge cut separating $s$ from $t$. Allowing arbitrary positive edge capacities yields the **Max-Flow Min-Cut Theorem** (`co-max-flow-min-cut-theorem`), an integer-valued manifestation of linear programming duality.\n\nA completely different-looking structure, a finite partially ordered set (poset) $P$, obeys the exact same min-max law. **Dilworth's Theorem** (`co-dilworths-theorem`) proves that if the largest *antichain* (pairwise incomparable subset) in $P$ has size $m$, then $P$ can be partitioned into $m$ *chains* (totally ordered subsets). In fact, constructing the split bipartite graph of $P$ turns Dilworth's theorem into a direct corollary of **König's Theorem** (`co-konig-egervary-theorem`)!",
+        "entry_ids": [
+          "co-mengers-theorem",
+          "co-max-flow-min-cut-theorem",
+          "co-dilworths-theorem",
+          "co-konig-egervary-theorem"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2503.23159"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Cuts, Flows, and Poset Width",
+          "instructions": "Compute max flows, min cuts, and Dilworth chain decompositions on concrete examples.",
+          "problems": [
+            {
+              "problem_id": "prb-co-flow-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the minimum number of chains needed to partition the subset-inclusion poset of all nonempty proper subsets of $\\{1, 2, 3\\}$.",
+              "hint": "Look at the middle layer of size-2 subsets or size-1 subsets.",
+              "answer": "$3$ chains.",
+              "worked_solution": "The subsets of size $1$ form an antichain $\\{\\{1\\}, \\{2\\}, \\{3\\}\\}$ of size $3$, so at least $3$ chains are needed. We can partition all $6$ subsets into $3$ chains of size $2$: $\\{1\\} \\subset \\{1,2\\}$, $\\{2\\} \\subset \\{2,3\\}$, and $\\{3\\} \\subset \\{1,3\\}$. Hence the minimum number of chains is $3$."
+            },
+            {
+              "problem_id": "prb-co-flow-core",
+              "difficulty": "core",
+              "prompt": "Deduce the Erdős–Szekeres Theorem from Dilworth's Theorem: prove that any sequence of $rs + 1$ distinct real numbers contains either a strictly increasing subsequence of length $r + 1$ or a strictly decreasing subsequence of length $s + 1$.",
+              "hint": "Define a poset on indices $i, j$ by $i \\preceq j$ iff $i \\le j$ and $a_i \\le a_j$.",
+              "answer": "Chains are increasing subsequences and antichains are decreasing subsequences; if max antichain $\\le s$, then $rs+1$ elements cover into $\\le s$ chains, so one has size $\\ge r+1$.",
+              "worked_solution": "Order the sequence indices by $i \\preceq j \\iff (i \\le j \\text{ and } a_i \\le a_j)$. This is a partial order. A chain $i_1 \\prec \\dots \\prec i_k$ corresponds to a strictly increasing subsequence $a_{i_1} < \\dots < a_{i_k}$. An antichain $i_1 < i_2 < \\dots < i_m$ cannot satisfy $a_{i_a} < a_{i_b}$ for $a < b$, so it corresponds to a strictly decreasing subsequence. If there is no decreasing subsequence of length $s + 1$, the maximum antichain has size $m \\le s$. By Dilworth's Theorem, the $rs + 1$ elements can be covered by $m \\le s$ chains. By the pigeonhole principle, at least one chain has size $\\ge \\lceil (rs+1)/s \\rceil = r + 1$, giving an increasing subsequence of length $r + 1$."
+            },
+            {
+              "problem_id": "prb-co-flow-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain how to encode a bipartite graph $G = (L \\cup R, E)$ as a directed flow network so that Max-Flow Min-Cut implies König's Theorem.",
+              "hint": "Add a source $s$ connected to $L$ (cap $1$), orient $E$ from $L$ to $R$ (cap $\\infty$ or $1$), and connect $R$ to a sink $t$ (cap $1$).",
+              "answer": "Integral max flow equals max matching size; any finite min $s$-$t$ cut uses only edges incident to $s$ or $t$, defining a vertex cover of the same size.",
+              "worked_solution": "Construct $N$ with source $s$, sink $t$, directed edges $s \\to u$ ($u \\in L$) of capacity $1$, edges $v \\to t$ ($v \\in R$) of capacity $1$, and edges $u \\to v$ for $(u,v) \\in E$ of capacity $\\infty$. By integrality of max flow, a maximum flow sends $0$ or $1$ unit through each $L$-$R$ edge, corresponding bijectively to a matching of the same size. A minimum $s$-$t$ cut $(S, T)$ has finite capacity, so it contains NO $L$-$R$ edges! Its cut edges are $s \\to u$ for $u \\in L \\cap T$ and $v \\to t$ for $v \\in R \\cap S$. Thus $C = (L \\cap T) \\cup (R \\cap S)$ hits every edge of $G$ (a vertex cover) and has size equal to the cut capacity."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-sperner-hex-games",
+        "order_index": 4,
+        "title": "Sperner's Lemma, HEX, and Winning Strategies",
+        "summary": "Discover how a simple parity counting argument on colored triangles proves the HEX no-draw theorem and guarantees a first-player win.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State Sperner's Lemma and prove it in 1D and 2D by counting boundary doors.",
+          "Explain how Zermelo's Theorem + the no-draw HEX Theorem + strategy stealing give White a winning strategy on an n × n HEX board.",
+          "Distinguish an existential strategy proof from an explicit winning algorithm."
+        ],
+        "motivation": "Board games look like pure recreation until a mathematician asks: can a game of HEX ever end in a draw? The answer connects directly to Brouwer's Fixed-Point Theorem in topology via Sperner's Lemma, and John Nash famously used strategy stealing to prove Player 1 always has a winning strategy without finding it!",
+        "common_example": {
+          "title": "1D Sperner's Lemma by counting color changes",
+          "setup": "Subdivide an interval $[0, 1]$ into $m$ segments $0 = x_0 < x_1 < \\dots < x_m = 1$. Color $x_0$ red ($0$), $x_m$ blue ($1$), and each interior point either red or blue arbitrarily.",
+          "steps": [
+            "Walk from $x_0$ (red) to $x_m$ (blue), counting how many segments $[x_i, x_{i+1}]$ have one red and one blue endpoint.",
+            "Every time we cross a red–blue segment, our current color flips (red $\\leftrightarrow$ blue).",
+            "Since we start at red and end at blue, the total number of color flips MUST be odd.",
+            "Therefore there is an odd number (in particular, at least one!) of completely labeled (red–blue) segments."
+          ],
+          "takeaway": "Parity arguments turn messy arbitrary colorings into guaranteed existence theorems."
+        },
+        "illustration": {
+          "title": "From Sperner's Lemma to Winning Square HEX",
+          "caption": "The logical chain combining parity counting (Sperner), board topology (HEX no-draw), finite game theory (Zermelo), and strategy stealing.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            { "id": "sp", "label": "Sperner's Lemma", "sublabel": "odd # rainbow simplices", "tier": 1, "x": 0.2, "y": 0.28, "highlight": true },
+            { "id": "hex", "label": "HEX Theorem", "sublabel": "no draw possible", "tier": 1, "x": 0.55, "y": 0.28, "highlight": true },
+            { "id": "zer", "label": "Zermelo's Theorem", "sublabel": "someone has win", "tier": 2, "x": 0.38, "y": 0.72, "highlight": false },
+            { "id": "p1", "label": "1st-Player Win", "sublabel": "strategy stealing", "tier": 2, "x": 0.78, "y": 0.72, "highlight": true }
+          ],
+          "edges": [
+            { "from": "sp", "to": "hex", "label": "implies", "style": "solid" },
+            { "from": "hex", "to": "zer", "label": "no draws", "style": "solid" },
+            { "from": "zer", "to": "p1", "label": "contradiction", "style": "solid" }
+          ]
+        },
+        "body_markdown": "**Sperner's Lemma** (`co-sperners-lemma`) generalizes our 1D color-flip argument to any dimension $d$: if a subdivided $d$-simplex is colored with $\\{0,\\dots,d\\}$ so each vertex on a face uses only the colors of that face's corners, then the number of fully colored (*rainbow*) small simplices is **odd**, and therefore at least $1$.\n\nIn planar combinatorics, the **HEX Theorem** (`co-hex-theorem`) proves that whenever every hexagonal tile of an $n \\times m$ HEX board is colored white or black, *either* a white chain connects the opposite white borders *or* a black chain connects the opposite black borders, never both and never neither (no draws!).\n\nCombining this no-draw property with **Zermelo's Theorem for Finite Two-Person Games** (`co-zermelo-theorem-finite-games`) shows that one player must have a winning strategy. Finally, **First-Player Winning Strategy for Square HEX** (`co-hex-first-player-win`) applies *strategy stealing*: because the $n \\times n$ board is symmetric and having an extra stone of your own color can never hurt you in HEX, if Player 2 had a winning strategy, Player 1 could place a dummy stone and steal it, a contradiction! So Player 1 always wins on every square HEX board.",
+        "entry_ids": [
+          "co-sperners-lemma",
+          "co-hex-theorem",
+          "co-zermelo-theorem-finite-games",
+          "co-hex-first-player-win"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "1409.7890"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Parity, Sperner, and Strategy Stealing",
+          "instructions": "Practice the double-counting proof of Sperner's Lemma and analyze game-theoretic strategy stealing.",
+          "problems": [
+            {
+              "problem_id": "prb-co-hex-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the explicit winning first move for White (connecting left to right) on a $2 \\times 2$ HEX board (two rows of two hexes, slanted so the top-right and bottom-left hexes are adjacent).",
+              "hint": "Play on one of the two cells that forms a virtual bridge across the diagonal.",
+              "answer": "Play the obtuse-corner cell adjacent to both opposite edges; it forces a connection regardless of Black's reply.",
+              "worked_solution": "Label the $2 \\times 2$ HEX rhombus with row 1 cells $(1,1), (1,2)$ and row 2 cells $(2,1), (2,2)$, where the short-diagonal cells $(1,2)$ and $(2,1)$ are adjacent to each other. White needs to connect the left border (touching $(1,1)$ and $(2,1)$) to the right border (touching $(1,2)$ and $(2,2)$). If White plays $(1,2)$ on turn 1, White touches the right border and is simultaneously adjacent to both $(1,1)$ and $(2,1)$ on the left border. Regardless of which single cell Black occupies next, at least one of $(1,1)$ or $(2,1)$ remains empty, so White claims it on turn 2 and completes a winning left-to-right bridge."
+            },
+            {
+              "problem_id": "prb-co-hex-core",
+              "difficulty": "core",
+              "prompt": "Prove the 2D Sperner's Lemma by defining a 'door' to be an edge colored $(0, 1)$ and double-counting door-triangle incidences.",
+              "hint": "Count how many $(0, 1)$ doors each small triangle can have: $0$, $1$ (if rainbow $(0,1,2)$), or $2$ (if colored $(0,0,1)$ or $(0,1,1)$).",
+              "answer": "The sum of doors over all triangles is odd because boundary doors appear once (odd count by 1D Sperner) while interior doors appear twice.",
+              "worked_solution": "Let $R$ be the number of rainbow $(0,1,2)$ triangles and $D$ the number of non-rainbow triangles with a $(0,1)$ edge (their vertex colors are either $(0,0,1)$ or $(0,1,1)$, so they have exactly $2$ doors). Summing doors over all small triangles gives $R + 2D$. On the other hand, each interior $(0,1)$ edge is shared by $2$ triangles, while each boundary $(0,1)$ edge lies in $1$ triangle. Boundary $(0,1)$ edges can only lie on the $(0,1)$ side of the big triangle, where by 1D Sperner's Lemma their count $B$ is odd. Thus $R + 2D = 2I + B \\implies R \\equiv B \\equiv 1 \\pmod{2}$, so $R$ is odd."
+            },
+            {
+              "problem_id": "prb-co-hex-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the strategy-stealing argument fail if you try to apply it to a game where having an extra piece on the board can be a *disadvantage* (a 'zugzwang' game)?",
+              "hint": "In HEX, White makes a random first move and then ignores it unless the stolen strategy tells White to play there.",
+              "answer": "Strategy stealing assumes monotonicity: replacing a blank square with your own piece never turns a winning position into a losing one.",
+              "worked_solution": "When White steals Black's hypothetical winning strategy $S$, White places an extra arbitrary white stone $x_0$ on move 1. Whenever $S$ instructs White to play on $x_0$, White simply plays elsewhere arbitrarily and leaves $x_0$ as the extra stone. At the end of the game, White has achieved Black's winning configuration *plus* one extra white stone. In HEX, adding an extra white stone can only create more white paths and never break one (monotonicity). In a zugzwang game like Nim or certain chess positions, being forced to have an extra piece or lose a tempo can ruin the winning position, breaking the contradiction."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-co-additive-ramsey-graph-limits",
+    "title": "Additive Combinatorics, Ramsey Theory & Graph Limits",
+    "subtitle": "Arithmetic progressions in dense sets, higher-order Fourier analysis, big Ramsey degrees, and sparse graph testing",
+    "description": "A graduate journey through three pillars of modern combinatorics: density theorems for arithmetic progressions (Roth, Szemerédi, Gowers, Kelley–Meka), infinite and structural Ramsey theory (KPT correspondence and big Ramsey degrees), and sublinear property testing for minor-closed graphs.",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "course_level": "graduate",
+    "track": "Combinatorics & Graphs",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Undergraduate combinatorics, linear algebra, discrete Fourier transform on Z/NZ, and basic probability.",
+    "prerequisite_course_ids": [
+      "crs-co-counting-matchings-games"
+    ],
+    "learning_outcomes": [
+      "Execute the Fourier-analytic density increment underlying Roth's theorem for 3-term arithmetic progressions.",
+      "Explain the hierarchy from classical Fourier analysis to Gowers U^s uniformity norms, nilsequences, and Szemerédi's theorem.",
+      "State the Kechris–Pestov–Todorcevic correspondence and compute simple examples of big Ramsey degrees.",
+      "Connect the Robertson–Seymour Graph-Minor Theorem to constant-query property testing in bounded-degree graphs."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-co-roth-kelley-meka",
+        "order_index": 1,
+        "title": "Roth's Theorem and Density Increment",
+        "summary": "Learn how discrete Fourier analysis detects 3-term arithmetic progressions in dense subsets of {1, …, N} and how modern bounds reached Behrend's shape.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Express the count of 3-term arithmetic progressions as a cubic Fourier sum over Z/NZ.",
+          "Explain the dichotomy between Fourier uniformity and a density increment on a sub-progression.",
+          "Compare Roth's 1953 bound O(1/log log N) with the 2023 Kelley–Meka bound O(exp(−c (log N)^{1/12}))."
+        ],
+        "motivation": "If you color or pick $1\\%$ of the integers from $1$ to $N$, no matter how cunningly you avoid patterns, for large enough $N$ you are *forced* to capture three numbers $x, x+d, x+2d$ in arithmetic progression. Roth proved this in 1953 using Fourier analysis, and in 2023 Kelley and Meka made a sensational leap matching the qualitative shape of Behrend's lower bound!",
+        "common_example": {
+          "title": "Counting 3-term APs via Fourier coefficients on Z/NZ",
+          "setup": "Let $A \\subseteq \\mathbb{Z}/N\\mathbb{Z}$ have indicator function $1_A$, density $\\alpha = |A|/N$, and Fourier transform $\\widehat{1_A}(r) = \\frac{1}{N} \\sum_{x} 1_A(x) e^{-2\\pi i r x / N}$.",
+          "steps": [
+            "Write the normalized 3-AP count as $\\Lambda_3(1_A) = \\mathbb{E}_{x,d} 1_A(x) 1_A(x+d) 1_A(x+2d)$.",
+            "Expand using Fourier inversion (valid for odd $N$): $\\Lambda_3(1_A) = \\sum_{r \\in \\mathbb{Z}/N\\mathbb{Z}} \\widehat{1_A}(r)^2 \\widehat{1_A}(-2r)$.",
+            "Isolate the zero mode $r = 0$, which equals $\\alpha^3$ (the random expectation!).",
+            "Bound the nonzero modes by $\\max_{r\\ne 0}|\\widehat{1_A}(r)| \\cdot \\sum_r |\\widehat{1_A}(r)||\\widehat{1_A}(-2r)| \\le \\max_{r\\ne 0}|\\widehat{1_A}(r)| \\cdot \\alpha$ via Cauchy–Schwarz and Parseval. If $A$ has no nontrivial 3-APs, some nonzero mode must be $\\ge \\alpha^2/2$!"
+          ],
+          "takeaway": "Either a set matches the random 3-AP count $\\alpha^3$, or it has a large Fourier coefficient that biases it onto a denser arithmetic progression."
+        },
+        "illustration": {
+          "title": "Progress of Bounds on 3-AP-Free Sets r_3(N)/N",
+          "caption": "Comparing the logarithmic decay rate exponent from Roth (1953) to the breakthrough Kelley–Meka (2023) bound matching Behrend's exp(−c√log N) shape.",
+          "diagram_type": "number_line",
+          "points": [
+            { "x": 1.0, "label": "Roth (1953): 1/log log N", "highlight": false },
+            { "x": 2.5, "label": "Bourgain (1999): (log N)^{-1/2}", "highlight": false },
+            { "x": 4.0, "label": "Bloom–Sisask (2020): (log N)^{-1-c}", "highlight": false },
+            { "x": 6.0, "label": "Kelley–Meka (2023): exp(−C(log N)^{1/12})", "highlight": true }
+          ],
+          "annotations": [
+            "Every bound above sits below Behrend's (1946) lower bound exp(−c(log N)^{1/2}).",
+            "Kelley–Meka crossed the logarithmic barrier into quasipolynomial savings."
+          ]
+        },
+        "body_markdown": "**Roth's Theorem** (`co-roths-theorem`) resolved the $k = 3$ case of the Erdős–Turán conjecture by proving that any 3-AP-free subset $A \\subseteq \\{1,\\dots,N\\}$ satisfies $|A|/N = O(1/\\log\\log N)$. Roth's density-increment method forged a lasting link between additive combinatorics and harmonic analysis (`br-fa-025`).\n\nFor seventy years, improvements crept along the logarithmic scale until the **Kelley–Meka Theorem** (`co-kelley-meka-theorem`) achieved the breathtaking bound $|A|/N = O(\\exp(-C(\\log N)^{1/12}))$ using physical-space spectral positivity and almost-periodicity instead of pure $L^\\infty$ Fourier coefficients.\n\nIn the finite-field model $\\mathbb{F}_3^n$, the analogous problem asks for the largest *cap set* (3-AP-free subset), and the **Exponential Saving Conjecture for Caps in $\\mathbb{F}_3^n$** (`co-cap-set-exponential-saving-conjecture`) asks whether $\\mu(3) = \\limsup_{n\\to\\infty} \\log_3(r_3(\\mathbb{F}_3^n))/n < 1$ (since famously resolved by Croot–Lev–Pach and Ellenberg–Gijswijt using the polynomial method!).",
+        "entry_ids": [
+          "co-roths-theorem",
+          "co-kelley-meka-theorem",
+          "co-cap-set-exponential-saving-conjecture"
+        ],
+        "bridge_ids": [
+          "br-fa-025"
+        ],
+        "paper_ids": [
+          "2509.22962",
+          "math/0409420"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Fourier Counts and 3-AP-Free Sets",
+          "instructions": "Verify the Fourier identity for 3-term APs and analyze trivial vs. nontrivial progressions.",
+          "problems": [
+            {
+              "problem_id": "prb-co-roth-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the maximum size of a 3-AP-free subset of $\\{1, 2, 3, 4, 5, 6\\}$ and exhibit an explicit example achieving it.",
+              "hint": "Try taking two elements from the first half and two from the second half, skipping the middle.",
+              "answer": "$4$, e.g. $\\{1, 2, 4, 5\\}$ or $\\{1, 2, 5, 6\\}$.",
+              "worked_solution": "In $\\{1,2,4,5\\}$, the pairwise differences are $1, 2, 3, 4$; checking sums $a+c=2b$ gives $1+4=5$ (odd), $1+5=6\\ne 4$, $2+4=6\\ne 4$, $2+5=7$ (odd), so it has no 3-AP! Any subset of size $5$ misses only one element $m$: if $m \\in \\{1,2\\}$ it contains $(3,4,5)$; if $m=3$ it contains $(2,4,6)$; if $m=4$ it contains $(1,3,5)$; if $m\\in\\{5,6\\}$ it contains $(1,2,3)$. Hence $r_3(6) = 4$."
+            },
+            {
+              "problem_id": "prb-co-roth-core",
+              "difficulty": "core",
+              "prompt": "Verify the Fourier identity $\\mathbb{E}_{x,d\\in \\mathbb{Z}/N\\mathbb{Z}} 1_A(x)1_A(x+d)1_A(x+2d) = \\sum_{r\\in \\mathbb{Z}/N\\mathbb{Z}} \\widehat{1_A}(r)^2 \\widehat{1_A}(-2r)$.",
+              "hint": "Substitute $1_A(y) = \\sum_r \\widehat{1_A}(r) e(ry/N)$ into each factor and use orthogonality of characters.",
+              "answer": "Orthogonality forces $r_1 + r_2 + r_3 = 0$ and $r_2 + 2r_3 = 0$, giving $r_1 = r_2 = -r_3$ or $r_1 = r_2 = r$ and $r_3 = -2r$.",
+              "worked_solution": "Write $e_N(t) = e^{2\\pi i t/N}$. Expanding all three factors gives $\\sum_{r_1,r_2,r_3} \\widehat{1_A}(r_1)\\widehat{1_A}(r_2)\\widehat{1_A}(r_3) \\mathbb{E}_{x,d} e_N((r_1+r_2+r_3)x + (r_2+2r_3)d)$. By orthogonality, the expectation is $1$ iff $r_1 + r_2 + r_3 \\equiv 0$ and $r_2 + 2r_3 \\equiv 0 \\pmod{N}$, and $0$ otherwise. Notice the first minus the second gives $r_1 - r_3 \\equiv 0 \\implies r_1 = r_3$. Letting $r = r_1 = r_3$, the first gives $r_2 = -2r$. Hence the sum collapses to $\\sum_r \\widehat{1_A}(r)^2 \\widehat{1_A}(-2r)$."
+            },
+            {
+              "problem_id": "prb-co-roth-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the Fourier identity break down for *4-term* arithmetic progressions $x, x+d, x+2d, x+3d$?",
+              "hint": "Count the number of variables ($x, d$, i.e., $2$ equations) vs. the number of frequencies ($r_1, r_2, r_3, r_4$, i.e., $4$ variables), and test $f(x) = e_N(x^2)$.",
+              "answer": "Quadratic phases $e^{2\\pi i x^2/N}$ have tiny ordinary Fourier coefficients ($O(N^{-1/2})$) yet correlate strongly with 4-APs because the second finite difference of $x^2$ is constant!",
+              "worked_solution": "For 4-APs, the linear relation on frequencies leaves $2$ free parameters, so you can no longer bound the sum by $\\max_{r\\ne 0}|\\widehat{1_A}(r)|$. Concretely, the quadratic phase $f(x) = e_N(x^2)$ satisfies $|\\widehat{f}(r)| = N^{-1/2}$ for all $r$ (uniform in ordinary Fourier analysis), yet along any 4-AP $(x, x+d, x+2d, x+3d)$ the identity $x^2 - 3(x+d)^2 + 3(x+2d)^2 - (x+3d)^2 = 0$ makes $f(x) \\overline{f(x+d)}^3 f(x+2d)^3 \\overline{f(x+3d)} = 1$ identically!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-szemeredi-gowers-nilsequences",
+        "order_index": 2,
+        "title": "Szemerédi's Theorem and Higher-Order Fourier Analysis",
+        "summary": "Move from ordinary linear phases to Gowers uniformity norms and nilsequences to control arithmetic progressions of arbitrary length k.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Define the Gowers U^2 and U^3 uniformity norms using discrete multiplicative derivatives.",
+          "Explain why the Green–Tao–Ziegler inverse theorem replaces linear characters with (s−1)-step nilsequences.",
+          "Compare Gowers's bounds with the 2024 Leng–Sah–Sawhney quasipolynomial bounds for Szemerédi's theorem."
+        ],
+        "motivation": "Linear Fourier analysis detects 3-term progressions, but quadratic phases $e^{2\\pi i \\alpha x^2}$ slip completely under its radar while conspiring to affect 4-term progressions! Gowers invented higher-order Fourier analysis to catch these polynomial and nilmanifold obstructions. That work earned the Fields Medal and unlocked quantitative bounds for **Szemerédi's Theorem** at every length $k$.",
+        "common_example": {
+          "title": "Computing the Gowers U^2 norm in terms of Fourier coefficients",
+          "setup": "For $f: \\mathbb{Z}/N\\mathbb{Z} \\to \\mathbb{C}$, define $\\|f\\|_{U^2}^4 = \\mathbb{E}_{x,h_1,h_2} f(x)\\overline{f(x+h_1)}\\,\\overline{f(x+h_2)}f(x+h_1+h_2)$.",
+          "steps": [
+            "Expand each of the four factors in the discrete Fourier basis $\\sum_r \\widehat{f}(r) e_N(rx)$.",
+            "The expectation over $x, h_1, h_2$ vanishes unless $r_1 - r_2 - r_3 + r_4 = 0$, $-r_2 + r_4 = 0$, and $-r_3 + r_4 = 0$.",
+            "This forces $r_1 = r_2 = r_3 = r_4 = r$, collapsing the sum to $\\sum_{r} |\\widehat{f}(r)|^4$.",
+            "Therefore $\\|f\\|_{U^2} = \\|\\widehat{f}\\|_{\\ell^4}$, proving directly that large $U^2$ norm implies a large linear Fourier coefficient $\\|\\widehat{f}\\|_{\\ell^\\infty} \\ge \\|f\\|_{U^2}^2 / \\|f\\|_{L^2}$!"
+          ],
+          "takeaway": "The $U^2$ norm is literally the $\\ell^4$ norm of the Fourier transform; higher $U^s$ norms generalize this to detect degree-$(s-1)$ polynomial and nilsequence structure."
+        },
+        "illustration": {
+          "title": "Hierarchy of Gowers Inverse Theorems",
+          "caption": "Increasing progression length k forces higher uniformity norms U^{k-1} and richer algebraic obstructions from linear characters to nilsequences.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            { "id": "u2", "label": "U^2 Norm (3-APs)", "sublabel": "linear characters", "tier": 1, "x": 0.15, "y": 0.8, "highlight": false },
+            { "id": "u3", "label": "U^3 Norm (4-APs)", "sublabel": "quadratics & 2-step nil", "tier": 2, "x": 0.38, "y": 0.62, "highlight": false },
+            { "id": "gtz", "label": "Green–Tao–Ziegler", "sublabel": "all U^s via nilsequences", "tier": 3, "x": 0.62, "y": 0.42, "highlight": true },
+            { "id": "lss", "label": "Leng–Sah–Sawhney (2024)", "sublabel": "quasipolynomial inverse", "tier": 4, "x": 0.85, "y": 0.22, "highlight": true }
+          ],
+          "edges": [
+            { "from": "u2", "to": "u3", "label": "Cauchy–Schwarz", "style": "solid" },
+            { "from": "u3", "to": "gtz", "label": "s ≥ 4", "style": "solid" },
+            { "from": "gtz", "to": "lss", "label": "exp(−(log log N)^{c_k})", "style": "solid" }
+          ]
+        },
+        "body_markdown": "**Szemerédi's Theorem** (`co-szemeredis-theorem`) asserts that for every $k \\ge 3$, any subset $A \\subseteq \\{1,\\dots,N\\}$ free of nontrivial $k$-term arithmetic progressions has density $o(1)$. **Higher-Order Fourier Analysis** (`co-higher-order-fourier-analysis`) generalizes Roth's proof via the Gowers uniformity norms $U^s$.\n\nIn 1998, **Gowers's Bounds in Szemerédi's Theorem** (`co-gowers-bounds-szemeredi-theorem`) established $|A|/N = O(1/(\\log\\log N)^{c_k})$ with $c_k = 2^{-2^{k+9}}$. A decade later, the **Green–Tao–Ziegler Inverse Theorem for the Gowers $U^s[N]$-Norm** (`co-green-tao-ziegler-inverse-theorem`) identified the exact global obstructions: boundedness below of $\\|f\\|_{U^s[N]} \\ge \\delta$ forces correlation with a bounded-complexity $(s-1)$-step nilsequence.\n\nIn 2024, the **Leng–Sah–Sawhney Quasipolynomial Inverse Theorem** (`co-leng-sah-sawhney-inverse-theorem`) sharpened the complexity dependence to quasipolynomial in $\\delta^{-1}$, immediately delivering **Leng–Sah–Sawhney Bounds in Szemerédi's Theorem** (`co-leng-sah-sawhney-szemeredi-bound`): $|A|/N = O(\\exp(-(\\log\\log N)^{c_k}))$.",
+        "entry_ids": [
+          "co-szemeredis-theorem",
+          "co-higher-order-fourier-analysis",
+          "co-green-tao-ziegler-inverse-theorem",
+          "co-leng-sah-sawhney-szemeredi-bound"
+        ],
+        "bridge_ids": [
+          "br-fa-021",
+          "br-fa-023"
+        ],
+        "paper_ids": [
+          "2509.22962"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Uniformity Norms and Quadratic Obstructions",
+          "instructions": "Compute finite differences of polynomials and evaluate $U^2$ and $U^3$ norms on simple functions.",
+          "problems": [
+            {
+              "problem_id": "prb-co-gow-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the second additive difference $\\Delta_{h_1}\\Delta_{h_2} P(x)$ for the quadratic polynomial $P(x) = a x^2 + b x + c$.",
+              "hint": "Recall $\\Delta_h P(x) = P(x + h) - P(x)$.",
+              "answer": "$2 a h_1 h_2$ (independent of $x$!).",
+              "worked_solution": "First difference: $\\Delta_{h_2} P(x) = a(x+h_2)^2 + b(x+h_2) - (ax^2 + bx) = 2axh_2 + ah_2^2 + bh_2$. Second difference: $\\Delta_{h_1}(\\Delta_{h_2} P)(x) = 2a(x+h_1)h_2 - 2axh_2 = 2ah_1 h_2$, which is completely independent of $x$."
+            },
+            {
+              "problem_id": "prb-co-gow-core",
+              "difficulty": "core",
+              "prompt": "Using the result above, show that for $f(x) = e^{2\\pi i a x^2 / N}$ on $\\mathbb{Z}/N\\mathbb{Z}$, the third Gowers norm satisfies $\\|f\\|_{U^3} = 1$.",
+              "hint": "The $U^3$ norm averages $e^{2\\pi i \\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} P(x) / N}$ over $x, h_1, h_2, h_3$.",
+              "answer": "$\\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} P(x) = 0$ identically, so $\\|f\\|_{U^3}^8 = \\mathbb{E}[1] = 1$.",
+              "worked_solution": "By definition, $\\|f\\|_{U^3}^8 = \\mathbb{E}_{x,h_1,h_2,h_3} \\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} f(x)$, where the multiplicative difference is $\\Delta_h f(x) = f(x+h)\\overline{f(x)}$. For $f(x) = e_N(P(x))$, $\\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} f(x) = e_N(\\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} P(x))$. Since $\\Delta_{h_1}\\Delta_{h_2} P(x) = 2ah_1h_2$ is constant in $x$, taking $\\Delta_{h_3}$ gives $0$. Thus every summand is $e_N(0) = 1$, and $\\|f\\|_{U^3} = 1$."
+            },
+            {
+              "problem_id": "prb-co-gow-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove the monotonicity inequality $\\|f\\|_{U^2} \\le \\|f\\|_{U^3}$ for any function $f: \\mathbb{Z}/N\\mathbb{Z} \\to \\mathbb{C}$ using Cauchy–Schwarz.",
+              "hint": "Write $\\|f\\|_{U^3}^8 = \\mathbb{E}_{h_3} \\|\\Delta_{h_3} f\\|_{U^2}^4$ or notice that $\\|f\\|_{U^2}^4 = \\mathbb{E}_{h_1,h_2} |\\mathbb{E}_x \\Delta_{h_1}\\Delta_{h_2} f(x)|$ and apply Cauchy–Schwarz to average over $x$ and $x'$ with $h_3 = x' - x$.",
+              "answer": "Apply Cauchy–Schwarz in $(h_1, h_2)$: $\\|f\\|_{U^2}^8 \\le \\mathbb{E}_{h_1,h_2} |\\mathbb{E}_x \\Delta_{h_1}\\Delta_{h_2} f(x)|^2 = \\mathbb{E}_{x,h_1,h_2,h_3} \\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} f(x) = \\|f\\|_{U^3}^8$.",
+              "worked_solution": "By definition, $\\|f\\|_{U^2}^4 = \\mathbb{E}_{h_1,h_2} (\\mathbb{E}_x \\Delta_{h_1}\\Delta_{h_2} f(x))$. Squaring and applying Cauchy–Schwarz over $(h_1, h_2)$ gives $\\|f\\|_{U^2}^8 \\le \\mathbb{E}_{h_1,h_2} |\\mathbb{E}_x \\Delta_{h_1}\\Delta_{h_2} f(x)|^2 = \\mathbb{E}_{h_1,h_2} \\mathbb{E}_{x,x'} \\Delta_{h_1}\\Delta_{h_2} f(x') \\overline{\\Delta_{h_1}\\Delta_{h_2} f(x)}$. Setting $h_3 = x' - x$ turns the integrand into $\\Delta_{h_1}\\Delta_{h_2}\\Delta_{h_3} f(x)$, whose expectation is exactly $\\|f\\|_{U^3}^8$. Taking 8th roots yields $\\|f\\|_{U^2} \\le \\|f\\|_{U^3}$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-ramsey-big-degrees-kpt",
+        "order_index": 3,
+        "title": "Ramsey Theory, KPT, and Big Ramsey Degrees",
+        "summary": "Explore why finite colorings of infinite structures cannot always avoid multiple colors, and how Devlin and Milliken count the exact unavoidable minimum.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the infinite Ramsey Theorem and contrast it with finite big Ramsey degrees on (Q, <).",
+          "Compute small values of Devlin's tangent numbers T(n) = (2n−1)! c_{2n-1}.",
+          "State the Kechris–Pestov–Todorcevic (KPT) correspondence linking Ramsey theory to topological dynamics."
+        ],
+        "motivation": "Ramsey's motto is that complete disorder is impossible: color the pairs of natural numbers with finitely many colors and you always find an infinite monochromatic clique. Surprisingly, if you color the *rationals* $(\\mathbb{Q}, <)$ and demand an order-isomorphic copy of $(\\mathbb{Q}, <)$ itself, you can't always get 1 color, but you *can* always get at most $2$ colors for pairs, and $16$ colors for triples!",
+        "common_example": {
+          "title": "Big Ramsey degree of pairs in (Q, <) is 2",
+          "setup": "Enumerate $\\mathbb{Q} = \\{q_0, q_1, q_2, \\dots\\}$ and color a pair $\\{q_i, q_j\\}$ (with $q_i < q_j$) **Red** if $i < j$ and **Blue** if $i > j$.",
+          "steps": [
+            "Pick any subset $Q' \\subseteq \\mathbb{Q}$ order-isomorphic to $(\\mathbb{Q}, <)$.",
+            "Let $q_m$ be the element of $Q'$ with the *smallest* index $m$ in the enumeration.",
+            "Because $Q'$ is dense and has no endpoints, it contains elements both strictly less than $q_m$ (say $q_a < q_m$) and strictly greater than $q_m$ (say $q_b > q_m$).",
+            "Since $m < a$, the pair $\\{q_a, q_m\\}$ is colored **Blue**; since $m < b$, the pair $\\{q_m, q_b\\}$ is colored **Red**. Thus NO copy of $\\mathbb{Q}$ is monochromatic, which proves $T(2) \\ge 2$! (Devlin proved $T(2) = 2$.)"
+          ],
+          "takeaway": "On an infinite ordered structure, the *big Ramsey degree* measures the unavoidable number of colors that persist on every copy of the whole structure."
+        },
+        "illustration": {
+          "title": "Modern Structural Ramsey Theory",
+          "caption": "How classical Ramsey theory splits into small Ramsey / KPT dynamics and big Ramsey degrees via Milliken's tree theorem.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            { "id": "ram", "label": "Ramsey's Theorem", "sublabel": "infinite [N]^k → r", "tier": 1, "x": 0.5, "y": 0.2, "highlight": true },
+            { "id": "mil", "label": "Milliken Tree Thm", "sublabel": "strong subtrees", "tier": 2, "x": 0.2, "y": 0.55, "highlight": false },
+            { "id": "dev", "label": "Devlin's Theorem", "sublabel": "T(n) = tangent #s", "tier": 3, "x": 0.2, "y": 0.85, "highlight": true },
+            { "id": "kpt", "label": "KPT Correspondence", "sublabel": "extreme amenability", "tier": 2, "x": 0.8, "y": 0.55, "highlight": true },
+            { "id": "sdap", "label": "SDAP+ Structures", "sublabel": "big Ramsey structs", "tier": 3, "x": 0.65, "y": 0.85, "highlight": false }
+          ],
+          "edges": [
+            { "from": "ram", "to": "mil", "label": "tree lift", "style": "solid" },
+            { "from": "mil", "to": "dev", "label": "coding nodes", "style": "solid" },
+            { "from": "ram", "to": "kpt", "label": "Fraïssé limits", "style": "solid" },
+            { "from": "mil", "to": "sdap", "label": "generalizes", "style": "dashed" }
+          ]
+        },
+        "body_markdown": "**Ramsey's Theorem** (`co-ramsey-theorem`) guarantees that any finite coloring of $k$-element subsets of $\\mathbb{N}$ yields an infinite monochromatic subset. Lifting this coloring theorem to trees gives **Milliken's Tree Theorem** (`co-milliken-tree-theorem`), which colors $k$-strong subtrees of a finitely branching tree.\n\nMilliken's theorem unlocked **Devlin's Theorem on Big Ramsey Degrees of the Rationals** (`co-devlin-big-ramsey-degrees-rationals`): the exact unavoidable number of colors for $n$-element subsets of $(\\mathbb{Q}, <)$ is $T(n) = (2n-1)! c_{2n-1}$, where $\\tan(x) = \\sum c_k x^k$. That produces the sequence $1, 2, 16, 272, \\dots$! Recent breakthroughs generalized this to **Big Ramsey Structures for Binary SDAP+ Homogeneous Structures** (`co-sdap-plus-big-ramsey-structures-theorem`).\n\nOn the dynamical side, the **Kechris–Pestov–Todorcevic Correspondence** (`co-kpt-correspondence`) revealed an astonishing equivalence: a Fraïssé class has the (small) Ramsey property if and only if the automorphism group of its Fraïssé limit is *extremely amenable* (every continuous action on a compact Hausdorff space has a fixed point).",
+        "entry_ids": [
+          "co-ramsey-theorem",
+          "co-milliken-tree-theorem",
+          "co-devlin-big-ramsey-degrees-rationals",
+          "co-kpt-correspondence"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2110.00655"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Tangent Numbers and Big Ramsey Degrees",
+          "instructions": "Compute Devlin's exact big Ramsey degrees for small $n$ and apply the pigeonhole/Ramsey principles.",
+          "problems": [
+            {
+              "problem_id": "prb-co-ram-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using $\\tan(x) = x + \\frac{1}{3}x^3 + \\frac{2}{15}x^5 + \\cdots$, compute Devlin's big Ramsey degrees $T(1), T(2), T(3)$ for $1$-, $2$-, and $3$-element subsets of $(\\mathbb{Q}, <)$.",
+              "hint": "Substitute $c_1 = 1$, $c_3 = 1/3$, $c_5 = 2/15$ into $T(n) = (2n-1)! c_{2n-1}$.",
+              "answer": "$T(1) = 1$, $T(2) = 2$, $T(3) = 16$.",
+              "worked_solution": "For $n=1$: $T(1) = 1! \\cdot 1 = 1$. For $n=2$: $T(2) = 3! \\cdot \\frac{1}{3} = 6/3 = 2$. For $n=3$: $T(3) = 5! \\cdot \\frac{2}{15} = 120 \\cdot \\frac{2}{15} = 16$."
+            },
+            {
+              "problem_id": "prb-co-ram-core",
+              "difficulty": "core",
+              "prompt": "Explain why $T(1) = 1$ for $(\\mathbb{Q}, <)$ using the pigeonhole principle on an enumeration of $\\mathbb{Q}$ (or the density of $\\mathbb{Q}$).",
+              "hint": "Take any finite coloring $c: \\mathbb{Q} \\to \\{1,\\dots,r\\}$. Must some color be dense in some open interval $(a, b)$?",
+              "answer": "If no color is dense in any open interval, we can construct a nested sequence of $r$ shrinking open intervals each avoiding one more color. That leaves the last interval empty, a contradiction!",
+              "worked_solution": "We prove by induction on $r$ that whenever $\\mathbb{Q} = A_1 \\cup \\dots \\cup A_r$, some color class $A_i$ is dense in a nonempty open interval $(a, b)$. For $r = 1$, $A_1 = \\mathbb{Q}$ is dense everywhere. For the inductive step, if $A_1$ is dense in some nonempty open interval $(a, b)$, we are done. Otherwise $A_1$ is nowhere dense, so there exists a nonempty open interval $(a_1, b_1)$ containing no element of $A_1$. Then $(a_1, b_1) \\cap \\mathbb{Q}$ is partitioned into $r - 1$ colors $A_2, \\dots, A_r$, and by the inductive hypothesis some $A_i$ ($i \\ge 2$) is dense in a nonempty subinterval $(a_2, b_2) \\subset (a_1, b_1)$. Any subset dense in $(a_2, b_2)$ is a countable dense linear order without endpoints, hence order-isomorphic to $(\\mathbb{Q}, <)$ by Cantor's theorem."
+            },
+            {
+              "problem_id": "prb-co-ram-stretch",
+              "difficulty": "stretch",
+              "prompt": "Using the KPT correspondence, explain why $\\operatorname{Aut}(\\mathbb{Q}, <)$ is extremely amenable, whereas the symmetric group $\\operatorname{Sym}(\\mathbb{N})$ is NOT.",
+              "hint": "Check whether finite linear orders vs. finite *unordered* sets have the Ramsey property.",
+              "answer": "Finite linear orders have the Ramsey property (by Ramsey's Theorem), so $\\operatorname{Aut}(\\mathbb{Q}, <)$ is extremely amenable; $\\operatorname{Sym}(\\mathbb{N})$ acts continuously without a fixed point on the compact space of all linear orders on $\\mathbb{N}$.",
+              "worked_solution": "The Fraïssé limit of finite linear orders is $(\\mathbb{Q}, <)$. Finite linear orders have the Ramsey property by the finite Ramsey theorem (every coloring of $k$-element chains in a sufficiently long chain contains a monochromatic $m$-element chain). By KPT, $\\operatorname{Aut}(\\mathbb{Q}, <)$ is extremely amenable. By contrast, $\\operatorname{Sym}(\\mathbb{N})$ acts continuously on the compact space $\\operatorname{LO}(\\mathbb{N}) \\subseteq \\{0,1\\}^{\\mathbb{N}\\times\\mathbb{N}}$ of all linear orders on $\\mathbb{N}$ by permuting coordinates. No linear order is invariant under all permutations of $\\mathbb{N}$, so this action has no fixed point. That proves $\\operatorname{Sym}(\\mathbb{N})$ is NOT extremely amenable."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-co-minors-property-testing",
+        "order_index": 4,
+        "title": "Graph Minors and Constant-Time Property Testing",
+        "summary": "See how the Robertson–Seymour Graph-Minor Theorem guarantees that planarity and every minor-closed property can be tested in constant time on sparse graphs.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Robertson–Seymour Graph-Minor Theorem and give forbidden minors for forests and planar graphs.",
+          "Define ε-farness and one- vs. two-sided error property testing in the bounded-degree graph model.",
+          "Explain why hyperfiniteness makes every minor-closed property testable with query complexity independent of n."
+        ],
+        "motivation": "Suppose you are handed a giant bounded-degree network with a billion vertices and asked: is it planar, or would you have to delete at least $1\\%$ of its edges to make it planar? Astonishingly, you do NOT need to inspect the whole graph! Just sampling a *constant* number of random neighborhoods suffices to decide with high probability.",
+        "common_example": {
+          "title": "Hyperfinite partition of a bounded-degree planar grid",
+          "setup": "Take an $L \\times L$ square grid graph $G$ with $n = L^2$ vertices (degree $\\le 4$) and fix an error parameter $\\delta > 0$.",
+          "steps": [
+            "Choose a block side length $m = \\lceil 2/\\delta \\rceil$ independent of $n$.",
+            "Slice the grid horizontally and vertically every $m$ steps into $m \\times m$ subgrids.",
+            "Each deleted edge crosses a grid boundary; there are at most $2n/m \\le \\delta n$ deleted edges total.",
+            "Every remaining connected component has size at most $m^2 = k(\\delta)$, completely independent of the graph size $n$!"
+          ],
+          "takeaway": "Hyperfiniteness means you can shatter an arbitrarily huge graph into tiny bounded-size islands by cutting only a tiny fraction $\\delta n$ of its vertices or edges."
+        },
+        "illustration": {
+          "title": "From Graph Minors to Sublinear Testing",
+          "caption": "How structural graph theory (Robertson–Seymour) combines with hyperfiniteness to enable O(1)-query randomized testing.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            { "id": "rs", "label": "Robertson–Seymour", "sublabel": "finite forbidden minors", "tier": 1, "x": 0.25, "y": 0.25, "highlight": true },
+            { "id": "hf", "label": "Monotone Hyper-Finite", "sublabel": "δn cuts → size ≤ k(δ)", "tier": 1, "x": 0.75, "y": 0.25, "highlight": false },
+            { "id": "test", "label": "Constant-Time Testing", "sublabel": "O_{d,ε,H}(1) queries", "tier": 2, "x": 0.5, "y": 0.65, "highlight": true },
+            { "id": "one", "label": "One-Sided Õ(√n) Conj.", "sublabel": "H-minor free", "tier": 3, "x": 0.5, "y": 0.9, "highlight": false }
+          ],
+          "edges": [
+            { "from": "rs", "to": "test", "label": "local sampling", "style": "solid" },
+            { "from": "hf", "to": "test", "label": "Benjamini–Schramm", "style": "solid" },
+            { "from": "test", "to": "one", "label": "open frontier", "style": "dashed" }
+          ]
+        },
+        "body_markdown": "The monumental **Robertson–Seymour Graph-Minor Theorem** (`co-robertson-seymour-graph-minor-theorem`) states that every minor-closed family of graphs $\\mathcal{P}$ (closed under edge deletion, vertex deletion, and edge contraction) is characterized by a *finite* set of forbidden minors $\\mathcal{H}_\\mathcal{P}$. For example, forests exclude $K_3$, and planar graphs exclude $\\{K_5, K_{3,3}\\}$.\n\nIn sublinear algorithms, **Property Testing of Graphs (Bounded-Degree and Dense Models)** (`co-property-testing-dense-graphs-theory`) asks for a randomized algorithm that queries a tiny fraction of the graph and distinguishes $G \\in \\mathcal{P}$ from $G$ being $\\varepsilon$-far from $\\mathcal{P}$ (requiring $\\ge \\varepsilon dn$ edge edits). **Testability of Monotone Hyper-Finite Graph Properties** (`co-testability-monotone-hyper-finite-properties`) proves that because hyper-finite graphs are determined up to $\\delta$-edits by their local neighborhood frequency vector, they are testable in *constant* query complexity!\n\nSince every $H$-minor-free bounded-degree graph is hyper-finite (by the Lipton–Tarjan-type planar/minor-free separator theorem), **Testability of Minor-Closed Properties of Bounded-Degree Graphs** (`co-testability-minor-closed-properties`) concludes that *every* minor-closed property is testable with $O_{d,\\varepsilon,\\mathcal{P}}(1)$ queries (`br-fa-027`). Meanwhile, achieving *one-sided error* in $\\widetilde{O}(\\sqrt{n})$ queries remains an open conjecture (`co-one-sided-testing-h-minor-free-conjecture`).",
+        "entry_ids": [
+          "co-robertson-seymour-graph-minor-theorem",
+          "co-testability-minor-closed-properties",
+          "co-testability-monotone-hyper-finite-properties",
+          "co-property-testing-dense-graphs-theory"
+        ],
+        "bridge_ids": [
+          "br-fa-027",
+          "br-fa-029"
+        ],
+        "paper_ids": [
+          "W1549028910"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Graph Minors and Hyperfinite Cuts",
+          "instructions": "Identify forbidden minors and analyze edge deletions in bounded-degree property testing.",
+          "problems": [
+            {
+              "problem_id": "prb-co-min-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Show that the family of outerplanar graphs (graphs that can be drawn in the plane with all vertices on the outer face) is minor-closed, and recall its two forbidden minors.",
+              "hint": "Does deleting or contracting an edge preserve having all vertices on the outer face? Consider $K_4$ and $K_{2,3}$.",
+              "answer": "Deleting/contracting edges keeps vertices on the outer face; its forbidden minors are $K_4$ and $K_{2,3}$.",
+              "worked_solution": "Given an outerplanar embedding, deleting an edge or vertex leaves every remaining vertex touching the outer face. Contracting an edge merges two adjacent vertices on the outer face into a single vertex still on the outer face. Thus outerplanarity is minor-closed. By the Robertson–Seymour theorem it has finitely many forbidden minors; specifically, Chartrand and Harary proved they are $K_4$ and $K_{2,3}$."
+            },
+            {
+              "problem_id": "prb-co-min-core",
+              "difficulty": "core",
+              "prompt": "In a $d$-bounded-degree graph $G$ on $n$ vertices, prove that a graph is $\\varepsilon$-far from being a forest (acyclic) only if it has at least $\\varepsilon d n$ edges outside any spanning forest.",
+              "hint": "Deleting an edge removes cycles; a spanning forest of $G$ has the maximum possible number of edges in an acyclic subgraph.",
+              "answer": "To make $G$ acyclic using the fewest edge deletions, keep a spanning forest $F$ and delete all $|E(G)| - |E(F)|$ remaining edges.",
+              "worked_solution": "A spanning forest $F$ of $G$ has $n - c(G)$ edges (where $c(G)$ is the number of connected components). Any acyclic subgraph $F' \\subseteq G$ has at most $n - c(G)$ edges, because deleting edges cannot decrease the number of components below $c(G)$. Therefore the minimum number of edge deletions to destroy all cycles is exactly $|E(G)| - (n - c(G))$. Being $\\varepsilon$-far from forest-ness (under the $dn$ normalization) means $|E(G)| - (n - c(G)) \\ge \\varepsilon d n$."
+            },
+            {
+              "problem_id": "prb-co-min-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why expander graphs are *not* hyper-finite, and why this prevents the minor-free local-sampling proof from working for arbitrary graph properties.",
+              "hint": "In an expander, every subset $S$ with $|S| \\le n/2$ has at least $\\alpha |S|$ edges leaving it.",
+              "answer": "To break an expander into components of size $\\le k$ requires cutting $\\Omega(\\alpha n)$ edges regardless of $k$, violating hyperfiniteness.",
+              "worked_solution": "Suppose an $\\alpha$-expander on $n$ vertices (with $n \\ge 2k$) is broken into connected components $C_1, \\dots, C_m$ each of size $|C_i| \\le k \\le n/2$ by removing a set $F$ of edges. Every edge leaving $C_i$ must lie in $F$, and each edge in $F$ leaves at most $2$ components. By the expansion property, $2|F| \\ge \\sum_{i=1}^m |\\partial C_i| \\ge \\sum_{i=1}^m \\alpha |C_i| = \\alpha n$, so $|F| \\ge (\\alpha/2) n$. Choosing $\\delta < \\alpha/2$ makes it impossible to shatter the expander into bounded-size pieces, so the global structure cannot be reconstructed from local neighborhood frequencies."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

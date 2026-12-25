@@ -16,6 +16,8 @@ from collections import Counter, defaultdict
 
 WORKSPACE = pathlib.Path("/home/peter/mathdb")
 CURATION_DIR = WORKSPACE / "curation_outputs"
+COURSES_DIR = WORKSPACE / "courses"
+COURSES_OUT = WORKSPACE / "courses.json"
 REGISTRY_PATH = WORKSPACE / "data" / "search" / "paper_registry.json"
 CATALOG_TSV = WORKSPACE / "data" / "search" / "entries_catalog.tsv"
 MERGED_OUT = WORKSPACE / "curation_outputs_merged.json"
@@ -50,6 +52,14 @@ VALID_ERAS = {
 VALID_LEVELS = {
     "primary", "secondary", "undergraduate", "graduate", "research_frontier",
 }
+VALID_COURSE_LEVELS = {
+    "foundations", "undergraduate", "graduate", "research_frontier",
+}
+VALID_DIAGRAM_TYPES = {
+    "concept_graph", "number_line", "function_plot",
+    "commutative_flow", "step_ladder", "geometric_sketch",
+}
+VALID_DIFFICULTIES = {"warm_up", "core", "stretch"}
 
 
 def infer_education_level(rec: dict) -> str:
@@ -610,6 +620,7 @@ def build_sqlite(
     bridges: list[dict],
     registry: list[dict],
     paper_entry_counts: dict[str, int],
+    courses: list[dict],
 ) -> None:
     EXPORTS_DIR.mkdir(parents=True, exist_ok=True)
     fd, tmp_path = tempfile.mkstemp(prefix="mathdb_", suffix=".sqlite", dir=str(WORKSPACE))
@@ -749,6 +760,69 @@ def build_sqlite(
         CREATE INDEX idx_bridges_tgt ON bridges(target_entry_id);
         CREATE INDEX idx_bridges_fields ON bridges(source_field, target_field);
         CREATE INDEX idx_bridges_rel ON bridges(relation_type);
+
+        CREATE TABLE courses (
+            course_id TEXT PRIMARY KEY,
+            title TEXT NOT NULL,
+            subtitle TEXT NOT NULL,
+            description TEXT NOT NULL,
+            primary_field TEXT NOT NULL,
+            course_level TEXT NOT NULL,
+            track TEXT NOT NULL,
+            estimated_hours REAL NOT NULL,
+            prerequisites_summary TEXT NOT NULL,
+            prerequisite_course_ids_json TEXT NOT NULL,
+            learning_outcomes_json TEXT NOT NULL,
+            lesson_count INTEGER NOT NULL DEFAULT 0,
+            problem_count INTEGER NOT NULL DEFAULT 0
+        );
+
+        CREATE TABLE lessons (
+            lesson_id TEXT PRIMARY KEY,
+            course_id TEXT NOT NULL REFERENCES courses(course_id) ON DELETE CASCADE,
+            order_index INTEGER NOT NULL,
+            title TEXT NOT NULL,
+            summary TEXT NOT NULL,
+            estimated_minutes INTEGER NOT NULL,
+            learning_objectives_json TEXT NOT NULL,
+            motivation TEXT NOT NULL,
+            common_example_json TEXT NOT NULL,
+            illustration_json TEXT NOT NULL,
+            body_markdown TEXT NOT NULL,
+            worksheet_json TEXT NOT NULL,
+            entry_ids_json TEXT NOT NULL,
+            bridge_ids_json TEXT NOT NULL,
+            paper_ids_json TEXT NOT NULL
+        );
+
+        CREATE TABLE lesson_entries (
+            lesson_id TEXT NOT NULL REFERENCES lessons(lesson_id) ON DELETE CASCADE,
+            entry_id TEXT NOT NULL REFERENCES entries(entry_id) ON DELETE CASCADE,
+            PRIMARY KEY (lesson_id, entry_id)
+        );
+
+        CREATE TABLE lesson_bridges (
+            lesson_id TEXT NOT NULL REFERENCES lessons(lesson_id) ON DELETE CASCADE,
+            bridge_id TEXT NOT NULL REFERENCES bridges(bridge_id) ON DELETE CASCADE,
+            PRIMARY KEY (lesson_id, bridge_id)
+        );
+
+        CREATE VIRTUAL TABLE courses_fts USING fts5(
+            course_id UNINDEXED,
+            lesson_id UNINDEXED,
+            title,
+            primary_field,
+            course_level,
+            track,
+            summary,
+            motivation
+        );
+
+        CREATE INDEX idx_courses_field ON courses(primary_field);
+        CREATE INDEX idx_courses_level ON courses(course_level);
+        CREATE INDEX idx_lessons_course ON lessons(course_id, order_index);
+        CREATE INDEX idx_lesson_entries_entry ON lesson_entries(entry_id);
+        CREATE INDEX idx_lesson_bridges_bridge ON lesson_bridges(bridge_id);
         """)
 
         for r in registry:
@@ -846,6 +920,67 @@ def build_sqlite(
                 b["bridge_id"], b["source_name"], b["target_name"],
                 b["source_field"], b["target_field"], b["relation_type"], b["mechanism"],
             ))
+
+        for c in courses:
+            lessons = c["lessons"]
+            prob_count = sum(len(lsn["worksheet"]["problems"]) for lsn in lessons)
+            cur.execute("""
+                INSERT INTO courses
+                (course_id, title, subtitle, description, primary_field, course_level, track,
+                 estimated_hours, prerequisites_summary, prerequisite_course_ids_json,
+                 learning_outcomes_json, lesson_count, problem_count)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """, (
+                c["course_id"], c["title"], c["subtitle"], c["description"],
+                c["primary_field"], c["course_level"], c["track"],
+                float(c["estimated_hours"]), c["prerequisites_summary"],
+                json.dumps(c["prerequisite_course_ids"]), json.dumps(c["learning_outcomes"]),
+                len(lessons), prob_count,
+            ))
+            cur.execute("""
+                INSERT INTO courses_fts
+                (course_id, lesson_id, title, primary_field, course_level, track, summary, motivation)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            """, (
+                c["course_id"], "", c["title"] + ": " + c["subtitle"],
+                c["primary_field"], c["course_level"], c["track"],
+                c["description"], c["prerequisites_summary"],
+            ))
+            for lsn in lessons:
+                cur.execute("""
+                    INSERT INTO lessons
+                    (lesson_id, course_id, order_index, title, summary, estimated_minutes,
+                     learning_objectives_json, motivation, common_example_json, illustration_json,
+                     body_markdown, worksheet_json, entry_ids_json, bridge_ids_json, paper_ids_json)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """, (
+                    lsn["lesson_id"], c["course_id"], int(lsn["order_index"]),
+                    lsn["title"], lsn["summary"], int(lsn["estimated_minutes"]),
+                    json.dumps(lsn["learning_objectives"]), lsn["motivation"],
+                    json.dumps(lsn["common_example"]), json.dumps(lsn["illustration"]),
+                    lsn["body_markdown"], json.dumps(lsn["worksheet"]),
+                    json.dumps(lsn["entry_ids"]), json.dumps(lsn["bridge_ids"]),
+                    json.dumps(lsn["paper_ids"]),
+                ))
+                for eid in lsn["entry_ids"]:
+                    cur.execute(
+                        "INSERT OR IGNORE INTO lesson_entries (lesson_id, entry_id) VALUES (?, ?)",
+                        (lsn["lesson_id"], eid),
+                    )
+                for bid in lsn["bridge_ids"]:
+                    cur.execute(
+                        "INSERT OR IGNORE INTO lesson_bridges (lesson_id, bridge_id) VALUES (?, ?)",
+                        (lsn["lesson_id"], bid),
+                    )
+                cur.execute("""
+                    INSERT INTO courses_fts
+                    (course_id, lesson_id, title, primary_field, course_level, track, summary, motivation)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """, (
+                    c["course_id"], lsn["lesson_id"], lsn["title"],
+                    c["primary_field"], c["course_level"], c["track"],
+                    lsn["summary"], lsn["motivation"],
+                ))
 
         conn.commit()
         conn.close()
@@ -1020,6 +1155,218 @@ def write_exports(
         lines.append(f"| `{r['domain_code']}` | `{pid}` | {r.get('year') or ''} | {r['title']} | {r['url']} | {paper_entry_counts.get(pid, 0)} |")
 
     (EXPORTS_DIR / "SUMMARY.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def load_and_validate_courses(
+    entries_by_id: dict[str, dict],
+    bridges_by_id: dict[str, dict],
+    paper_ids: set[str],
+) -> list[dict]:
+    if not COURSES_DIR.is_dir():
+        return []
+    course_files = sorted(COURSES_DIR.glob("*.json"))
+    if not course_files:
+        return []
+
+    courses: list[dict] = []
+    seen_course_ids: set[str] = set()
+    seen_lesson_ids: set[str] = set()
+    seen_problem_ids: set[str] = set()
+    errors: list[str] = []
+    valid_course_fields = VALID_FIELDS | {"Cross-Field"}
+
+    for cf in course_files:
+        try:
+            data = json.loads(cf.read_text(encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"{cf.name}: JSON parse error: {exc}")
+            continue
+        if not isinstance(data, list):
+            errors.append(f"{cf.name}: top-level JSON must be a list of courses")
+            continue
+        for c in data:
+            if not isinstance(c, dict):
+                errors.append(f"{cf.name}: course item must be an object")
+                continue
+            cid = c.get("course_id", "<missing>")
+            if not isinstance(cid, str) or not re.fullmatch(r"crs-[a-z0-9-]+", cid):
+                errors.append(f"{cf.name}: invalid course_id '{cid}'")
+                continue
+            if cid in seen_course_ids:
+                errors.append(f"{cf.name}: duplicate course_id '{cid}'")
+                continue
+            seen_course_ids.add(cid)
+
+            for req in (
+                "title", "subtitle", "description", "primary_field", "course_level",
+                "track", "estimated_hours", "prerequisites_summary",
+                "prerequisite_course_ids", "learning_outcomes", "lessons",
+            ):
+                if req not in c:
+                    errors.append(f"{cid}: missing required field '{req}'")
+
+            if c.get("primary_field") not in valid_course_fields:
+                errors.append(f"{cid}: invalid primary_field '{c.get('primary_field')}'")
+            if c.get("course_level") not in VALID_COURSE_LEVELS:
+                errors.append(f"{cid}: invalid course_level '{c.get('course_level')}'")
+            if not isinstance(c.get("lessons"), list) or len(c["lessons"]) < 4:
+                errors.append(f"{cid}: must contain at least 4 lessons")
+                continue
+
+            for lsn in c["lessons"]:
+                lid = lsn.get("lesson_id", "<missing>")
+                if not isinstance(lid, str) or not re.fullmatch(r"lsn-[a-z0-9-]+", lid):
+                    errors.append(f"{cid}: invalid lesson_id '{lid}'")
+                    continue
+                if lid in seen_lesson_ids:
+                    errors.append(f"{cid}: duplicate lesson_id '{lid}'")
+                    continue
+                seen_lesson_ids.add(lid)
+
+                for req in (
+                    "order_index", "title", "summary", "estimated_minutes",
+                    "learning_objectives", "motivation", "common_example",
+                    "illustration", "body_markdown", "entry_ids", "bridge_ids",
+                    "paper_ids", "worksheet",
+                ):
+                    if req not in lsn:
+                        errors.append(f"{lid}: missing required field '{req}'")
+
+                if not isinstance(lsn.get("motivation"), str) or len(lsn["motivation"].strip()) < 60:
+                    errors.append(f"{lid}: motivation must be at least 60 characters")
+                if not isinstance(lsn.get("body_markdown"), str) or len(lsn["body_markdown"].strip()) < 150:
+                    errors.append(f"{lid}: body_markdown must be at least 150 characters")
+
+                ex = lsn.get("common_example") or {}
+                if not (isinstance(ex, dict) and ex.get("title") and ex.get("setup") and isinstance(ex.get("steps"), list) and len(ex["steps"]) >= 2 and ex.get("takeaway")):
+                    errors.append(f"{lid}: common_example incomplete")
+
+                ill = lsn.get("illustration") or {}
+                if not (isinstance(ill, dict) and ill.get("title") and ill.get("caption") and ill.get("diagram_type") in VALID_DIAGRAM_TYPES):
+                    errors.append(f"{lid}: illustration invalid or missing required keys")
+
+                eids = lsn.get("entry_ids") or []
+                if not eids:
+                    errors.append(f"{lid}: must anchor at least 1 entry_id")
+                for eid in eids:
+                    if eid not in entries_by_id:
+                        errors.append(f"{lid}: unknown entry_id '{eid}'")
+                for bid in (lsn.get("bridge_ids") or []):
+                    if bid not in bridges_by_id:
+                        errors.append(f"{lid}: unknown bridge_id '{bid}'")
+                pids = lsn.get("paper_ids") or []
+                if not pids:
+                    errors.append(f"{lid}: must anchor at least 1 paper_id")
+                for pid in pids:
+                    if pid not in paper_ids:
+                        errors.append(f"{lid}: unknown paper_id '{pid}'")
+
+                ws = lsn.get("worksheet") or {}
+                probs = ws.get("problems") if isinstance(ws, dict) else None
+                if not isinstance(probs, list) or len(probs) < 3:
+                    errors.append(f"{lid}: worksheet must contain at least 3 problems")
+                else:
+                    diffs = set()
+                    for p in probs:
+                        pid_str = p.get("problem_id", "<missing>")
+                        if not isinstance(pid_str, str) or not re.fullmatch(r"prb-[a-z0-9-]+", pid_str):
+                            errors.append(f"{lid}: invalid problem_id '{pid_str}'")
+                            continue
+                        if pid_str in seen_problem_ids:
+                            errors.append(f"{lid}: duplicate problem_id '{pid_str}'")
+                            continue
+                        seen_problem_ids.add(pid_str)
+                        diff = p.get("difficulty")
+                        if diff not in VALID_DIFFICULTIES:
+                            errors.append(f"{pid_str}: invalid difficulty '{diff}'")
+                        else:
+                            diffs.add(diff)
+                        for preq in ("prompt", "hint", "answer", "worked_solution"):
+                            if not isinstance(p.get(preq), str) or not p[preq].strip():
+                                errors.append(f"{pid_str}: missing '{preq}'")
+                    missing_diffs = VALID_DIFFICULTIES - diffs
+                    if missing_diffs:
+                        errors.append(f"{lid}: worksheet missing difficulty tier(s): {sorted(missing_diffs)}")
+
+            courses.append(c)
+
+    # Validate prerequisite_course_ids
+    for c in courses:
+        for pcid in c.get("prerequisite_course_ids") or []:
+            if pcid not in seen_course_ids:
+                errors.append(f"{c['course_id']}: unknown prerequisite_course_id '{pcid}'")
+
+    if errors:
+        msg = "Course validation failed:\n" + "\n".join(f"  - {e}" for e in errors[:50])
+        if len(errors) > 50:
+            msg += f"\n  ... and {len(errors) - 50} more error(s)"
+        raise ValueError(msg)
+
+    return courses
+
+
+def write_courses_export(courses: list[dict]) -> None:
+    if not courses:
+        return
+    EXPORTS_DIR.mkdir(parents=True, exist_ok=True)
+    total_lessons = sum(len(c["lessons"]) for c in courses)
+    total_problems = sum(len(lsn["worksheet"]["problems"]) for c in courses for lsn in c["lessons"])
+    by_level = Counter(c["course_level"] for c in courses)
+
+    lines = [
+        "# MathDB Guided Courses & Worksheets",
+        "",
+        f"- **Curated Courses:** {len(courses)}",
+        f"- **Total Lessons:** {total_lessons}",
+        f"- **Total Worksheet Problems (with hints & worked solutions):** {total_problems}",
+        f"- **Levels:** " + ", ".join(f"`{lv}` ({by_level.get(lv, 0)})" for lv in ("foundations", "undergraduate", "graduate", "research_frontier")),
+        "",
+        "## Prerequisite Progression Graph (Mermaid)",
+        "",
+        "```mermaid",
+        "graph LR",
+    ]
+    for c in courses:
+        label = c["title"].replace('"', "'")
+        lines.append(f'    {c["course_id"].replace("-", "_")}["{label}"]')
+    for c in courses:
+        for p in c.get("prerequisite_course_ids") or []:
+            lines.append(f'    {p.replace("-", "_")} --> {c["course_id"].replace("-", "_")}')
+    lines += [
+        "```",
+        "",
+        "## Course Catalog",
+        "",
+        "| Course ID | Title | Field | Level | Hours | Lessons | Problems |",
+        "|---|---|---|---|---:|---:|---:|",
+    ]
+    for c in courses:
+        pc = sum(len(lsn["worksheet"]["problems"]) for lsn in c["lessons"])
+        fld = "Cross-Field" if c["primary_field"] == "Cross-Field" else FIELD_SHORT.get(c["primary_field"], c["primary_field"])
+        lines.append(
+            f"| `{c['course_id']}` | **{c['title']}** | {fld} | `{c['course_level']}` | "
+            f"{c['estimated_hours']} | {len(c['lessons'])} | {pc} |"
+        )
+    lines += [
+        "",
+        "## Lesson Illustration Types",
+        "",
+        "Each lesson ships with a declarative `illustration` spec rendered natively in the Flutter app via themed `CustomPaint` canvases (`concept_graph`, `number_line`, `function_plot`, `commutative_flow`, `step_ladder`, `geometric_sketch`).",
+        "",
+    ]
+    for c in courses:
+        lines += [f"### {c['title']} (`{c['course_id']}`)", ""]
+        for lsn in c["lessons"]:
+            ill = lsn["illustration"]
+            ws = lsn["worksheet"]
+            lines.append(
+                f"{lsn['order_index']}. **{lsn['title']}** (`{lsn['lesson_id']}`, {lsn['estimated_minutes']} min). "
+                f"Illustration: *{ill['title']}* (`{ill['diagram_type']}`) · "
+                f"Worksheet: {len(ws['problems'])} problems"
+            )
+        lines.append("")
+
+    (EXPORTS_DIR / "COURSES.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def write_verification_report() -> None:
@@ -1213,17 +1560,31 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    build_sqlite(dedup_entries, resolved_relations, all_bridges, registry, dict(paper_entry_counts))
+    # Load and strictly validate curated courses (if present)
+    paper_ids_set = {r["paper_id"] for r in registry}
+    bridges_by_id = {b["bridge_id"]: b for b in all_bridges}
+    courses = load_and_validate_courses(entries_by_id, bridges_by_id, paper_ids_set)
+    if courses:
+        COURSES_OUT.write_text(
+            json.dumps({"status": "completed", "answer": courses}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+    build_sqlite(dedup_entries, resolved_relations, all_bridges, registry, dict(paper_entry_counts), courses)
     write_exports(dedup_entries, all_bridges, registry, dict(paper_entry_counts), dropped, rel_methods)
+    write_courses_export(courses)
     write_verification_report()
 
     total_rel = sum(rel_methods.values())
     res_rel = total_rel - rel_methods.get("unresolved", 0)
+    total_lessons = sum(len(c["lessons"]) for c in courses)
+    total_problems = sum(len(lsn["worksheet"]["problems"]) for c in courses for lsn in c["lessons"])
     print(f"Entity files scanned: {entity_files}")
     print(f"Valid raw records: {len(raw_records)}")
     print(f"Deduplicated entries: {len(dedup_entries)}")
     print(f"Relations resolved: {res_rel}/{total_rel} ({res_rel/max(total_rel,1)*100:.1f}%) -> {dict(rel_methods)}")
     print(f"Bridges: total={len(all_bridges)} (curated={len(curated_bridges)}, auto={len(auto_bridges)})")
+    print(f"Courses: {len(courses)} courses, {total_lessons} lessons, {total_problems} worksheet problems")
     print(f"Dropped records: {len(dropped)}")
     if dropped:
         for who, why in dropped[:15]:

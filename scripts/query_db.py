@@ -329,9 +329,263 @@ def render_markdown(items: list[dict]) -> None:
         print()
 
 
+def cmd_courses(conn: sqlite3.Connection, args: argparse.Namespace) -> None:
+    where = []
+    params: list = []
+    if args.field:
+        where.append("primary_field LIKE ?")
+        params.append(f"%{args.field}%")
+    if args.level:
+        where.append("course_level = ?")
+        params.append(args.level)
+    clause = (" WHERE " + " AND ".join(where)) if where else ""
+    params.append(args.limit)
+    rows = conn.execute(
+        f"""
+        SELECT course_id, title, subtitle, primary_field, course_level, track,
+               estimated_hours, lesson_count, problem_count, prerequisite_course_ids_json
+        FROM courses
+        {clause}
+        ORDER BY CASE primary_field WHEN 'Cross-Field' THEN 0 ELSE 1 END,
+                 primary_field,
+                 CASE course_level
+                   WHEN 'foundations' THEN 0
+                   WHEN 'undergraduate' THEN 1
+                   WHEN 'graduate' THEN 2
+                   ELSE 3
+                 END,
+                 course_id
+        LIMIT ?
+        """,
+        params,
+    ).fetchall()
+    items = [dict(r) for r in rows]
+    if args.format == "json":
+        print(json.dumps(items, indent=2, ensure_ascii=False))
+        return
+    if not items:
+        print("No matching courses.")
+        return
+    for c in items:
+        print(
+            f"[{c['course_id']}] ({c['course_level']} | {c['estimated_hours']}h | "
+            f"{c['lesson_count']} lessons, {c['problem_count']} problems) {c['title']}"
+        )
+        print(f"    {c['primary_field']}: {c['subtitle']}")
+
+
+def cmd_course(conn: sqlite3.Connection, course_id: str, fmt: str) -> None:
+    row = conn.execute("SELECT * FROM courses WHERE course_id = ?", (course_id,)).fetchone()
+    if not row:
+        print(f"Course not found: {course_id}")
+        return
+    lessons = conn.execute(
+        "SELECT lesson_id, order_index, title, summary, estimated_minutes, worksheet_json, entry_ids_json "
+        "FROM lessons WHERE course_id = ? ORDER BY order_index",
+        (course_id,),
+    ).fetchall()
+    if fmt == "json":
+        d = dict(row)
+        d["prerequisite_course_ids"] = json.loads(d.pop("prerequisite_course_ids_json"))
+        d["learning_outcomes"] = json.loads(d.pop("learning_outcomes_json"))
+        d["lessons"] = [
+            {
+                "lesson_id": l["lesson_id"],
+                "order_index": l["order_index"],
+                "title": l["title"],
+                "summary": l["summary"],
+                "estimated_minutes": l["estimated_minutes"],
+                "problem_count": len(json.loads(l["worksheet_json"]).get("problems") or []),
+                "entry_ids": json.loads(l["entry_ids_json"]),
+            }
+            for l in lessons
+        ]
+        print(json.dumps(d, indent=2, ensure_ascii=False))
+        return
+    print(f"# {row['title']} (`{row['course_id']}`)")
+    print(f"{row['subtitle']}\n")
+    print(f"- **Field:** {row['primary_field']}  |  **Level:** `{row['course_level']}`  |  **Track:** {row['track']}")
+    print(f"- **Estimated time:** {row['estimated_hours']} h  |  **Lessons:** {row['lesson_count']}  |  **Problems:** {row['problem_count']}")
+    prereqs = json.loads(row["prerequisite_course_ids_json"])
+    if prereqs:
+        print(f"- **Prerequisite courses:** {', '.join(prereqs)}")
+    print(f"- **Background:** {row['prerequisites_summary']}\n")
+    print(row["description"] + "\n")
+    print("## Learning Outcomes")
+    for out in json.loads(row["learning_outcomes_json"]):
+        print(f"- {out}")
+    print("\n## Lessons")
+    for l in lessons:
+        pc = len(json.loads(l["worksheet_json"]).get("problems") or [])
+        print(f"{l['order_index']}. **{l['title']}** (`{l['lesson_id']}`, {l['estimated_minutes']} min, {pc} worksheet problems)")
+        print(f"   {l['summary']}")
+
+
+def cmd_worksheet(conn: sqlite3.Connection, lesson_id: str, with_answers: bool, fmt: str) -> None:
+    row = conn.execute(
+        "SELECT l.lesson_id, l.title AS lesson_title, c.title AS course_title, l.worksheet_json "
+        "FROM lessons l JOIN courses c ON c.course_id = l.course_id WHERE l.lesson_id = ?",
+        (lesson_id,),
+    ).fetchone()
+    if not row:
+        print(f"Lesson not found: {lesson_id}")
+        return
+    ws = json.loads(row["worksheet_json"])
+    if fmt == "json":
+        print(json.dumps(ws, indent=2, ensure_ascii=False))
+        return
+    print(f"# {ws['title']}")
+    print(f"*{row['course_title']}: {row['lesson_title']} (`{lesson_id}`)*\n")
+    print(f"{ws['instructions']}\n")
+    for idx, p in enumerate(ws.get("problems") or [], start=1):
+        print(f"## Problem {idx} [{p['difficulty']}] (`{p['problem_id']}`)")
+        print(p["prompt"] + "\n")
+        print(f"> **Hint:** {p['hint']}\n")
+        if with_answers:
+            print(f"**Answer:** {p['answer']}\n")
+            print(f"**Worked Solution:**\n{p['worked_solution']}\n")
+
+
+LEVEL_RANK = {
+    "primary": 0,
+    "secondary": 1,
+    "undergraduate": 2,
+    "graduate": 3,
+    "research_frontier": 4,
+}
+ERA_RANK = {
+    "foundations": 0,
+    "classical": 1,
+    "modern_framework": 2,
+    "leading_open_question": 3,
+}
+
+
+def cmd_study_path(
+    conn: sqlite3.Connection,
+    target_query: str,
+    starting_level: str,
+    max_steps: int,
+    fmt: str,
+) -> None:
+    target = conn.execute("SELECT * FROM entries WHERE entry_id = ?", (target_query,)).fetchone()
+    if not target:
+        safe_q = target_query.replace('"', ' ').strip()
+        target = conn.execute(
+            """
+            SELECT e.* FROM entries_fts f
+            JOIN entries e ON e.entry_id = f.entry_id
+            WHERE entries_fts MATCH ?
+            ORDER BY bm25(entries_fts)
+            LIMIT 1
+            """,
+            (safe_q,),
+        ).fetchone()
+    if not target:
+        like_q = f"%{target_query}%"
+        target = conn.execute(
+            "SELECT * FROM entries WHERE name LIKE ? OR subfields_json LIKE ? OR primary_field LIKE ? LIMIT 1",
+            (like_q, like_q, like_q),
+        ).fetchone()
+    if not target:
+        print(f"No entry or topic matched: {target_query}")
+        return
+
+    target_id = target["entry_id"]
+    adj: dict[str, list[tuple[str, str, str | None]]] = collections.defaultdict(list)
+    for r in conn.execute("SELECT source_entry_id, target_entry_id, resolution_method FROM entry_relations WHERE target_entry_id IS NOT NULL"):
+        adj[r["source_entry_id"]].append((r["target_entry_id"], "relation", None))
+        adj[r["target_entry_id"]].append((r["source_entry_id"], "relation", None))
+    for b in conn.execute("SELECT source_entry_id, target_entry_id, origin, relation_type, mechanism FROM bridges"):
+        lbl = f"bridge:{b['origin']}:{b['relation_type']}"
+        adj[b["source_entry_id"]].append((b["target_entry_id"], lbl, b["mechanism"]))
+        adj[b["target_entry_id"]].append((b["source_entry_id"], lbl, b["mechanism"]))
+
+    entries_map = {
+        r["entry_id"]: dict(r)
+        for r in conn.execute(
+            "SELECT entry_id, name, primary_field, education_level, era_tier, year_formulated, statement_summary, source_paper_id, source_paper_url FROM entries"
+        )
+    }
+
+    # Expand up to depth 2 around target
+    dist: dict[str, int] = {target_id: 0}
+    frontier = collections.deque([target_id])
+    via_edge: dict[str, tuple[str, str | None]] = {}
+    while frontier:
+        u = frontier.popleft()
+        if dist[u] >= 2:
+            continue
+        for v, kind, mech in adj.get(u, []):
+            if v not in entries_map or v in dist:
+                continue
+            dist[v] = dist[u] + 1
+            via_edge[v] = (kind, mech)
+            frontier.append(v)
+
+    # Prefer curated bridges, lower level, earlier era
+    start_rank = LEVEL_RANK.get(starting_level, 2)
+    candidates = [eid for eid in dist if eid != target_id]
+    def cand_score(eid: str) -> tuple:
+        e = entries_map[eid]
+        kind, _ = via_edge.get(eid, ("relation", None))
+        curated_bonus = 0 if kind.startswith("bridge:curated") else (1 if kind.startswith("bridge:") else 2)
+        lv_gap = abs(LEVEL_RANK.get(e["education_level"], 3) - min(start_rank, LEVEL_RANK.get(target["education_level"], 3)))
+        return (curated_bonus, dist[eid], LEVEL_RANK.get(e["education_level"], 3), lv_gap, ERA_RANK.get(e["era_tier"], 2), e["year_formulated"] or 9999)
+
+    chosen = [target_id] + sorted(candidates, key=cand_score)[: max(0, max_steps - 1)]
+
+    # Sort from foundational -> target
+    def order_key(eid: str) -> tuple:
+        if eid == target_id:
+            return (1, 99, 99, 9999, eid)
+        e = entries_map[eid]
+        return (0, LEVEL_RANK.get(e["education_level"], 3), ERA_RANK.get(e["era_tier"], 2), e["year_formulated"] or 9999, eid)
+
+    ordered = sorted(chosen, key=order_key)
+    steps = []
+    for idx, eid in enumerate(ordered, start=1):
+        e = entries_map[eid]
+        kind, mech = via_edge.get(eid, ("target", None))
+        steps.append({
+            "step": idx,
+            "entry_id": eid,
+            "name": e["name"],
+            "primary_field": e["primary_field"],
+            "education_level": e["education_level"],
+            "era_tier": e["era_tier"],
+            "year_formulated": e["year_formulated"],
+            "statement_summary": e["statement_summary"],
+            "connection_kind": "target" if eid == target_id else kind,
+            "mechanism": mech,
+            "source_paper_id": e["source_paper_id"],
+            "source_paper_url": e["source_paper_url"],
+        })
+
+    if fmt == "json":
+        print(json.dumps({"target_entry_id": target_id, "starting_level": starting_level, "steps": steps}, indent=2, ensure_ascii=False))
+        return
+
+    print(f"# Study Path → {target['name']} (`{target_id}`)")
+    print(f"*Starting level: `{starting_level}`  |  Steps: {len(steps)}*\n")
+    for s in steps:
+        yr = f", {s['year_formulated']}" if s["year_formulated"] else ""
+        print(f"{s['step']}. **{s['name']}** (`{s['entry_id']}`) [{s['education_level']} · {s['era_tier']}{yr}]")
+        print(f"   {s['statement_summary']}")
+        if s["mechanism"]:
+            print(f"   *Bridge:* {s['mechanism']}")
+        print(f"   *Source:* [{s['source_paper_id']}]({s['source_paper_url']})\n")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Query & traverse MathDB SQLite database.")
     ap.add_argument("--stats", action="store_true", help="Show summary statistics.")
+    ap.add_argument("--courses", action="store_true", help="List curated courses.")
+    ap.add_argument("--course", type=str, metavar="COURSE_ID", help="Show course syllabus and lessons.")
+    ap.add_argument("--worksheet", type=str, metavar="LESSON_ID", help="Print a lesson worksheet.")
+    ap.add_argument("--with-answers", action="store_true", help="Include answers and full worked solutions with --worksheet.")
+    ap.add_argument("--study-path", type=str, metavar="ENTRY_OR_QUERY", help="Generate a prerequisite-ordered study path to any entry or topic.")
+    ap.add_argument("--steps", type=int, default=7, help="Max steps for --study-path (default: 7).")
     ap.add_argument("--bridge-matrix", action="store_true", help="Show 12x12 cross-domain bridge matrix.")
     ap.add_argument("--bridges", action="store_true", help="List/search cross-field bridges.")
     ap.add_argument("--neighbors", type=str, metavar="ENTRY_ID", help="Show relations and bridges for an entry.")
@@ -355,6 +609,18 @@ def main() -> None:
     conn = get_conn()
     if args.stats:
         cmd_stats(conn)
+        return
+    if args.courses:
+        cmd_courses(conn, args)
+        return
+    if args.course:
+        cmd_course(conn, args.course, args.format)
+        return
+    if args.worksheet:
+        cmd_worksheet(conn, args.worksheet, args.with_answers, args.format)
+        return
+    if args.study_path:
+        cmd_study_path(conn, args.study_path, args.level or "undergraduate", args.steps, args.format)
         return
     if args.bridge_matrix:
         cmd_bridge_matrix(conn)

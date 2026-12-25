@@ -1,0 +1,769 @@
+[
+  {
+    "course_id": "crs-ap-optimization-and-equilibria",
+    "title": "Convex Optimization, Equilibria & High-Dimensional Recovery",
+    "subtitle": "From Nash equilibria and SDP duality to sphere packing bounds, quadrature, and compressive sensing",
+    "description": "An accessible undergraduate introduction to modern applied mathematics. Learners explore how fixed-point theorems guarantee equilibria in games and markets, how conic and semidefinite programming duality yield sharp bounds for graphs and sphere packing, and how randomness defeats the curse of dimensionality in numerical integration and sparse signal recovery.",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "course_level": "undergraduate",
+    "track": "Optimization & Applied Math",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Multivariable calculus, linear algebra (eigenvalues, PSD matrices), and introductory probability.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Compute mixed-strategy Nash equilibria in 2-player games and explain the economic role of Arrow-Debreu market clearing.",
+      "Formulate conic and semidefinite programs, construct duals, and evaluate the Lovasz theta number on small graphs.",
+      "Compare linear programming upper bounds for kissing numbers and sphere packing densities.",
+      "Contrast deterministic versus randomized integration error rates in C^k spaces and apply the Restricted Isometry Property (RIP) to sparse recovery."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ap-nash-and-markets",
+        "order_index": 1,
+        "title": "Nash Equilibria & Market Clearing",
+        "summary": "See why every finite game has a mixed-strategy equilibrium and how Arrow-Debreu markets guarantee clearing prices.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State Nash's Theorem and compute mixed-strategy equilibria using the indifference principle.",
+          "Describe the Arrow-Debreu market equilibrium theorem and its concavity/continuity hypotheses.",
+          "Distinguish polynomial-time solvable linear markets from general equilibrium computation."
+        ],
+        "motivation": "Whether two firms compete on price, drivers choose commute routes, or traders swap commodities in an economy, everyone responds strategically to everyone else's choices. In 1951 John Nash proved that *every* finite noncooperative game has at least one mixed-strategy equilibrium where no player can profit by unilaterally deviating. Three years later, Arrow and Debreu used fixed-point methods to prove the existence of clearing prices in an entire competitive economy.",
+        "common_example": {
+          "title": "Mixed-Strategy Nash Equilibrium in Matching Pennies",
+          "setup": "Two players simultaneously choose Heads ($H$) or Tails ($T$). Player 1 wins $+1$ if they match and $-1$ if they differ; Player 2 gets the negative payoff.",
+          "steps": [
+            "Step 1 (No pure equilibrium): If both pick $H$, Player 2 switches to $T$. Every pure profile has a profitable unilateral deviation.",
+            "Step 2 (Mixed strategies): Let Player 1 play $H$ with probability $p$, and Player 2 play $H$ with probability $q$.",
+            "Step 3 (Indifference condition): For Player 1 to randomize, $H$ and $T$ must yield the same expected payoff: $q(+1) + (1-q)(-1) = q(-1) + (1-q)(+1) \\implies 2q - 1 = 1 - 2q \\implies q = 1/2$.",
+            "Step 4 (Symmetry): Similarly, making Player 2 indifferent forces $p = 1/2$. The unique Nash equilibrium is $(p^*, q^*) = (1/2, 1/2)$ with expected payoff $0$."
+          ],
+          "takeaway": "In a mixed Nash equilibrium, each player chooses probabilities not to maximize their own direct payoff, but to keep their *opponent* indifferent between active pure strategies."
+        },
+        "illustration": {
+          "title": "Best-Response Correspondence for Matching Pennies",
+          "caption": "Player 1's best response p*(q) and Player 2's best response q*(p) in the unit square [0,1]^2 intersect uniquely at the mixed Nash equilibrium (1/2, 1/2).",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            { "id": "bl", "label": "(0, 0)", "sublabel": "T, T", "tier": 0, "x": 0.22, "y": 0.80, "highlight": false },
+            { "id": "br", "label": "(1, 0)", "sublabel": "H, T", "tier": 0, "x": 0.78, "y": 0.80, "highlight": false },
+            { "id": "tl", "label": "(0, 1)", "sublabel": "T, H", "tier": 2, "x": 0.22, "y": 0.20, "highlight": false },
+            { "id": "tr", "label": "(1, 1)", "sublabel": "H, H", "tier": 2, "x": 0.78, "y": 0.20, "highlight": false },
+            { "id": "ne", "label": "Nash Eq (1/2, 1/2)", "sublabel": "Unique crossing", "tier": 1, "x": 0.50, "y": 0.50, "highlight": true }
+          ],
+          "edges": [
+            { "from": "bl", "to": "br", "label": "p=0..1", "style": "solid" },
+            { "from": "br", "to": "tr", "label": "q=0..1", "style": "solid" },
+            { "from": "tr", "to": "tl", "label": "p=1..0", "style": "solid" },
+            { "from": "tl", "to": "bl", "label": "q=1..0", "style": "solid" },
+            { "from": "bl", "to": "ne", "label": "BR cycle", "style": "dashed" },
+            { "from": "ne", "to": "tr", "label": "fixed point", "style": "dashed" }
+          ],
+          "annotations": [
+            "Pure best responses cycle endlessly around the square; the fixed point sits in the interior at (1/2, 1/2)."
+          ]
+        },
+        "body_markdown": "**Nash's Theorem** (1951) proves via Brouwer's or Kakutani's fixed-point theorem that every finite noncooperative game with $k \\ge 2$ players possesses at least one mixed-strategy Nash equilibrium: a profile $(x_1^*, \\dots, x_k^*)$ of probability distributions over pure strategies such that no player can strictly increase expected payoff by switching to another distribution while all other players hold fixed.\n\nIn mathematical economics, the **Arrow–Debreu Market Equilibrium Existence Theorem** (1954) generalizes this fixed-point idea to an economy of divisible goods: when traders have initial endowments and continuous, non-decreasing, concave utility functions, there exist non-negative unit prices at which every trader maximizes utility within their budget and total demand does not exceed total supply.\n\nA central algorithmic question emerges immediately: existence does *not* imply fast computation! For **linear Arrow–Debreu markets**, Fisher markets admit exact polynomial-time algorithms (via convex programming / Eisenberg–Gale), while general Nash equilibrium computation turns out to be **PPAD-complete**. That links it directly to **P vs. NP**, which we will explore in Course 2.",
+        "entry_ids": [
+          "ap-nash-existence-theorem",
+          "ap-arrow-debreu-market-equilibrium",
+          "ap-linear-arrow-debreu-exact"
+        ],
+        "bridge_ids": [
+          "br-pc-029"
+        ],
+        "paper_ids": [
+          "1103.2709"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Computing Equilibria",
+          "instructions": "Use the indifference principle to compute mixed-strategy equilibria and verify no profitable deviations exist.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-nash-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the unique symmetric mixed-strategy Nash equilibrium of the Battle of the Sexes game with payoff matrix $(2,1)$ for $(A,A)$, $(1,2)$ for $(B,B)$, and $(0,0)$ otherwise.",
+              "hint": "Let Player 1 play $A$ with probability $p$ and Player 2 play $A$ with probability $q$; make each player indifferent.",
+              "answer": "$(p, q) = (2/3, 1/3)$ (along with the two pure equilibria $(A,A)$ and $(B,B)$).",
+              "worked_solution": "For Player 1 to be indifferent between $A$ and $B$: $2q + 0(1-q) = 0q + 1(1-q) \\implies 3q = 1 \\implies q = 1/3$. For Player 2 to be indifferent between $A$ and $B$: $1p + 0(1-p) = 0p + 2(1-p) \\implies 3p = 2 \\implies p = 2/3$. Thus $(p,q) = (2/3, 1/3)$ is the unique completely mixed Nash equilibrium, yielding expected payoff $2/3$ to each player."
+            },
+            {
+              "problem_id": "prb-ap-nash-core",
+              "difficulty": "core",
+              "prompt": "Verify that in Rock–Paper–Scissors (standard $+1, -1, 0$ payoffs), the uniform strategy $(1/3, 1/3, 1/3)$ is a Nash equilibrium, and check whether any strategy putting probability $0$ on one action can be a Nash equilibrium.",
+              "hint": "If your opponent never plays Scissors, can you exploit them with Paper?",
+              "answer": "$(1/3, 1/3, 1/3)$ gives expected payoff $0$ against every pure strategy. No pure/two-action equilibrium exists.",
+              "worked_solution": "Against $x^* = (1/3, 1/3, 1/3)$, playing Rock yields $\\frac{1}{3}(0) + \\frac{1}{3}(-1) + \\frac{1}{3}(+1) = 0$, and identically for Paper and Scissors. Thus no deviation improves payoff above $0$, proving $(x^*, x^*)$ is a Nash equilibrium. Suppose instead Player 2 puts probability $0$ on Scissors, playing $p_R$ on Rock and $1 - p_R$ on Paper. Then Player 1's expected payoff is: Paper gives $p_R$, Scissors gives $1 - p_R$, Rock gives $-(1 - p_R)$. Since $\\max(p_R, 1 - p_R) \\ge 1/2 > 0$, Player 1 strictly beats $0$, so Player 2 cannot be at equilibrium in this zero-sum game."
+            },
+            {
+              "problem_id": "prb-ap-nash-stretch",
+              "difficulty": "stretch",
+              "prompt": "Consider a two-player game where Player 1 has strictly dominated strategy $s_1$ (there exists $s_1'$ with $u_1(s_1', s_2) > u_1(s_1, s_2)$ for all $s_2$). Prove that $x_1^*(s_1) = 0$ in every Nash equilibrium $(x_1^*, x_2^*)$.",
+              "hint": "If $x_1^*(s_1) > 0$, shift all of that probability mass from $s_1$ to $s_1'$.",
+              "answer": "Shifting weight $\\delta = x_1^*(s_1) > 0$ from $s_1$ to $s_1'$ strictly increases Player 1's expected payoff by $\\delta \\sum_{s_2} x_2^*(s_2)(u_1(s_1', s_2) - u_1(s_1, s_2)) > 0$.",
+              "worked_solution": "Suppose for contradiction that a Nash equilibrium $(x_1^*, x_2^*)$ assigns probability $\\delta = x_1^*(s_1) > 0$ to the strictly dominated strategy $s_1$. Define a new mixed strategy $\\tilde{x}_1$ by setting $\\tilde{x}_1(s_1) = 0$, $\\tilde{x}_1(s_1') = x_1^*(s_1') + \\delta$, and $\\tilde{x}_1(t) = x_1^*(t)$ for all other $t$. Then the change in expected payoff is $u_1(\\tilde{x}_1, x_2^*) - u_1(x_1^*, x_2^*) = \\delta \\mathbb{E}_{s_2 \\sim x_2^*}[u_1(s_1', s_2) - u_1(s_1, s_2)]$. Since every term inside the expectation is strictly positive and $\\delta > 0$, this gain is strictly positive, contradicting the Nash equilibrium condition."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-conic-duality-and-lovasz",
+        "order_index": 2,
+        "title": "Conic Optimization, SDP Duality & the Lovász Theta Number",
+        "summary": "Generalize linear programming to positive semidefinite matrices, derive weak duality, and compute the Lovász theta sandwich bound for graph independence.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Write a conic optimization problem and its dual over a dual cone K*.",
+          "Explain the self-duality of the positive semidefinite cone PSD(V).",
+          "State Lovasz's sandwich theorem alpha(G) <= theta(G) <= chi(G-bar) and evaluate theta(C_5) = sqrt(5)."
+        ],
+        "motivation": "Computing the largest independent set $\\alpha(G)$ of a graph is NP-hard. In fact, as we saw in the CS track, approximating it within $N^\\varepsilon$ is NP-hard! Yet in 1979 László Lovász solved a classic information-theory puzzle (the Shannon capacity of the 5-cycle $C_5$) by lifting the problem into the cone of positive semidefinite (PSD) matrices. The resulting **Lovász theta number** $\\vartheta(G)$ is computable in polynomial time via semidefinite programming (SDP) and sits cleanly between $\\alpha(G)$ and the clique cover number $\\chi(\\overline{G})$.",
+        "common_example": {
+          "title": "Formulating and Bounding the Lovász Theta Number",
+          "setup": "Let $G = (V, E)$ be a finite graph with $|V| = n$. Let $J$ be the $n \\times n$ all-ones matrix.",
+          "steps": [
+            "Step 1 (Feasible lift of an independent set): If $S \\subseteq V$ is an independent set of size $k = |S|$, let $v = \\frac{1}{\\sqrt{k}} \\mathbf{1}_S \\in \\mathbb{R}^n$ and set $A = v v^T$.",
+            "Step 2 (Check SDP constraints): Clearly $A \\succeq 0$ (rank-1 PSD), $\\mathrm{tr}(A) = \\|v\\|_2^2 = 1$, and $A_{xy} = 0$ for every edge $\\{x,y\\} \\in E$ because $S$ contains no edges.",
+            "Step 3 (Evaluate objective): $\\langle J, A \\rangle = (\\mathbf{1}^T v)^2 = (k/\\sqrt{k})^2 = k = |S|$!",
+            "Step 4 (Relaxation): Dropping the rank-1 requirement yields the convex SDP $\\vartheta(G) = \\max\\{\\langle J, A \\rangle : A \\succeq 0,\\, \\mathrm{tr}(A) = 1,\\, A_{xy}=0 \\text{ for } \\{x,y\\}\\in E\\}$, proving $\\alpha(G) \\le \\vartheta(G)$."
+          ],
+          "takeaway": "Relaxing a rank-1 combinatorial matrix $vv^T$ into the convex cone of PSD matrices turns an NP-hard problem into a polynomial-time SDP bound."
+        },
+        "illustration": {
+          "title": "Conic Relaxation Hierarchy for the Independence Number",
+          "caption": "Narrowing the cone from PSD(V) to PSD ∩ NN (doubly nonnegative) to completely positive matrices C(V) converges exactly to alpha(G).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            { "id": "cp", "label": "C(V) Completely Positive", "sublabel": "Exact: theta(G, C) = alpha(G)", "tier": 0, "x": 0.16, "y": 0.50, "highlight": true },
+            { "id": "dnn", "label": "PSD(V) ∩ NN(V)", "sublabel": "Schrijver theta'(G)", "tier": 1, "x": 0.48, "y": 0.28, "highlight": false },
+            { "id": "psd", "label": "PSD(V) Semidefinite", "sublabel": "Lovasz theta(G) [poly-time]", "tier": 2, "x": 0.80, "y": 0.50, "highlight": true },
+            { "id": "dual", "label": "Dual SDP", "sublabel": "Upper bounds & UGC hardness", "tier": 1, "x": 0.48, "y": 0.78, "highlight": false }
+          ],
+          "edges": [
+            { "from": "cp", "to": "dnn", "label": "relax cone", "style": "solid" },
+            { "from": "dnn", "to": "psd", "label": "drop A >= 0", "style": "solid" },
+            { "from": "psd", "to": "dual", "label": "K* = K (self-dual)", "style": "dashed" },
+            { "from": "dual", "to": "cp", "label": "copositive dual", "style": "dashed" }
+          ],
+          "annotations": [
+            "alpha(G) = theta(G, C) <= theta'(G) <= theta(G) <= chi(G-bar)."
+          ]
+        },
+        "body_markdown": "**Conic Optimization and Semidefinite Programming Duality** maximizes a linear functional $\\langle C, X \\rangle$ over the intersection of a closed convex cone $K$ of symmetric matrices and an affine subspace $\\langle A_j, X \\rangle = b_j$. Its Lagrangian dual minimizes $\\langle b, y \\rangle$ subject to $\\sum_j y_j A_j - C \\in K^*$, where $K^* = \\{Y : \\langle X, Y \\rangle \\ge 0 \\text{ for all } X \\in K\\}$ is the dual cone. For the positive semidefinite cone $\\mathrm{PSD}(V)$, a fundamental theorem says it is *self-dual*: $\\mathrm{PSD}(V)^* = \\mathrm{PSD}(V)$.\n\nThe **Lovász Theta Number** $\\vartheta(G) = \\vartheta(G, \\mathrm{PSD}(V))$ relaxes $\\alpha(G)$ over $\\mathrm{PSD}(V)$, giving the celebrated polynomial-time sandwich $\\alpha(G) \\le \\vartheta(G) \\le \\chi(\\overline{G})$. By the **Completely Positive Formulation of the Independence Number**, replacing $\\mathrm{PSD}(V)$ with the cone $C(V) = \\mathrm{cone}\\{f \\otimes f : f \\ge 0\\}$ of completely positive matrices makes the bound *exact*: $\\vartheta(G, C(V)) = \\alpha(G)$, though optimizing over $C(V)$ is NP-hard.\n\nIn theoretical computer science, SDP duality is the engine behind **Raghavendra's dichotomy** for Max-CSPs under the Unique Games Conjecture, while $\\vartheta(G)$ sits directly dual to the PCP-based $N^\\varepsilon$ inapproximability of Maximum Clique.",
+        "entry_ids": [
+          "ap-conic-optimization-duality",
+          "ap-lovasz-theta-number",
+          "ap-completely-positive-independence-number"
+        ],
+        "bridge_ids": [
+          "br-fa-033",
+          "br-pc-034"
+        ],
+        "paper_ids": [
+          "2510.06960"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Conic Duality & Lovász Theta",
+          "instructions": "Verify weak conic duality and evaluate the Lovász theta SDP on basic graphs.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-sdp-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Prove **weak conic duality**: if $X \\in K$ satisfies $\\langle A_j, X \\rangle = b_j$ and $Y = \\sum_j y_j A_j - C \\in K^*$, show that $\\langle C, X \\rangle \\le \\langle b, y \\rangle$.",
+              "hint": "Expand $\\langle X, Y \\rangle \\ge 0$.",
+              "answer": "$\\langle b, y \\rangle - \\langle C, X \\rangle = \\langle X, Y \\rangle \\ge 0$, so $\\langle C, X \\rangle \\le \\langle b, y \\rangle$.",
+              "worked_solution": "Since $X \\in K$ and $Y \\in K^*$, by definition of the dual cone we have $0 \\le \\langle X, Y \\rangle = \\langle X, \\sum_j y_j A_j - C \\rangle = \\sum_j y_j \\langle A_j, X \\rangle - \\langle C, X \\rangle = \\sum_j y_j b_j - \\langle C, X \\rangle = \\langle b, y \\rangle - \\langle C, X \\rangle$. Rearranging yields $\\langle C, X \\rangle \\le \\langle b, y \\rangle$."
+            },
+            {
+              "problem_id": "prb-ap-sdp-core",
+              "difficulty": "core",
+              "prompt": "Use the Lovász sandwich theorem $\\alpha(G) \\le \\vartheta(G) \\le \\chi(\\overline{G})$ to determine $\\vartheta(G)$ exactly for any **complete graph** $K_n$ and any **bipartite graph** $G$ with a perfect matching.",
+              "hint": "Compare $\\alpha(K_n)$ with $\\chi(\\overline{K_n}) = \\chi(\\text{empty graph})$.",
+              "answer": "$\\vartheta(K_n) = 1$, and for any bipartite graph with a perfect matching on $2m$ vertices, $\\vartheta(G) = m$.",
+              "worked_solution": "For $K_n$, every pair of vertices is adjacent, so $\\alpha(K_n) = 1$. Its complement $\\overline{K_n}$ has no edges, so it is $1$-colorable: $\\chi(\\overline{K_n}) = 1$. By the sandwich theorem, $1 \\le \\vartheta(K_n) \\le 1 \\implies \\vartheta(K_n) = 1$. For a bipartite graph on $2m$ vertices with a perfect matching, each color class is an independent set of size at most $m$ (it can contain at most one endpoint of each matching edge), so $\\alpha(G) = m$ (one side of the bipartition). Meanwhile, the $m$ edges of the matching are $m$ cliques in $\\overline{G}$ (wait: matching edges are independent sets in $\\overline{G}$, since each matching edge covers 2 vertices in $G$, so $\\overline{G}$ can be colored with $m$ colors by giving each matched pair a distinct color!), giving $\\chi(\\overline{G}) \\le m$. Thus $\\vartheta(G) = m$."
+            },
+            {
+              "problem_id": "prb-ap-sdp-stretch",
+              "difficulty": "stretch",
+              "prompt": "Construct an explicit feasible primal matrix $A$ for the 5-cycle $C_5$ achieving $\\langle J, A \\rangle = \\sqrt{5}$ (Hint: use a circulant matrix with $A_{ii} = 1/5$, $A_{ij} = 0$ on edges, and $A_{ij} = c$ on non-edges, choosing $c$ so the smallest eigenvalue hits $0$).",
+              "hint": "The eigenvalues of the adjacency matrix of $C_5$ are $2\\cos(2\\pi k / 5)$ for $k=0,1,2,3,4$. Use the complementary non-edge matrix $A_{\\overline{C_5}}$.",
+              "answer": "$A = \\frac{1}{5} I + c A_{\\overline{C_5}}$ with $c = \\frac{\\sqrt{5} - 1}{10}$, giving $\\langle J, A \\rangle = 1 + 10c = \\sqrt{5}$.",
+              "worked_solution": "In $C_5$, the complement $\\overline{C_5}$ is also a 5-cycle, whose adjacency matrix $M$ has eigenvalues $2\\cos(2\\pi k/5)$: namely $2$ (multiplicity 1), $\\frac{\\sqrt{5}-1}{2}$ (multiplicity 2), and $-\\frac{\\sqrt{5}+1}{2}$ (multiplicity 2). Consider $A = \\frac{1}{5} I + c M$. Clearly $\\mathrm{tr}(A) = 1$ and $A_{xy} = 0$ for all edges $\\{x,y\\} \\in E(C_5)$. For $A \\succeq 0$ we need the minimum eigenvalue $\\frac{1}{5} - c \\frac{\\sqrt{5}+1}{2} \\ge 0$, which holds with equality at $c = \\frac{2}{5(\\sqrt{5}+1)} = \\frac{\\sqrt{5}-1}{10}$ (since $(\\sqrt{5}-1)(\\sqrt{5}+1) = 4$). The objective is $\\langle J, A \\rangle = \\mathrm{tr}(A) + 10c = 1 + (\\sqrt{5} - 1) = \\sqrt{5}$. Thus $\\vartheta(C_5) \\ge \\sqrt{5}$ (and by duality, $\\vartheta(C_5) = \\sqrt{5}$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-sphere-packing-intro",
+        "order_index": 3,
+        "title": "Kissing Numbers, Sphere Packing & Linear Programming Bounds",
+        "summary": "Translate classic geometry puzzles, such as how many unit spheres touch one and how tightly spheres fill space, into infinite-dimensional linear programs.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Formulate the kissing number as the independence number of the spherical graph G(S^{n-1}, (0, pi/3)).",
+          "State the Delsarte-Goethals-Seidel linear programming bound using Gegenbauer polynomials.",
+          "Explain the Cohn-Elkies LP bound for Euclidean sphere packing and its tightness in dimensions 1, 8, and 24."
+        ],
+        "motivation": "In 1694 Isaac Newton and David Gregory famously argued over the **kissing number** in $\\mathbb{R}^3$: can 13 unit spheres simultaneously touch a central unit sphere, or only 12? (Newton was right: 12!) Three centuries later, these geometric packing puzzles remain very hard in general dimension, yet they surrender remarkably sharp upper bounds to **linear programming** using harmonic analysis on spheres and Euclidean space.",
+        "common_example": {
+          "title": "The Cohn–Elkies Linear Programming Certificate",
+          "setup": "Let $\\Lambda \\subset \\mathbb{R}^n$ be a sphere packing of spheres of radius $1/2$ (so distinct centers satisfy $\\|x - y\\| \\ge 1$).",
+          "steps": [
+            "Step 1 (Choose a magic function): Pick a radial Schwartz function $f: \\mathbb{R}^n \\to \\mathbb{R}$ with $f(0) > 0$, $\\widehat{f}(0) > 0$, and $f(x) \\le 0$ for all $\\|x\\| \\ge 1$, plus $\\widehat{f}(\\xi) \\ge 0$ for all $\\xi \\in \\mathbb{R}^n$.",
+            "Step 2 (Poisson summation): For a lattice $\\Lambda$, $\\sum_{x \\in \\Lambda} f(x) = \\frac{1}{\\mathrm{vol}(\\mathbb{R}^n/\\Lambda)} \\sum_{\\xi \\in \\Lambda^*} \\widehat{f}(\\xi)$.",
+            "Step 3 (Drop negative/positive terms): On the left, every $x \\ne 0$ satisfies $\\|x\\| \\ge 1$, so $f(x) \\le 0$, giving LHS $\\le f(0)$. On the right, every $\\widehat{f}(\\xi) \\ge 0$, giving RHS $\\ge \\frac{\\widehat{f}(0)}{\\mathrm{vol}(\\mathbb{R}^n/\\Lambda)}$.",
+            "Step 4 (Density bound): Therefore $\\mathrm{vol}(\\mathbb{R}^n/\\Lambda) \\ge \\frac{\\widehat{f}(0)}{f(0)}$, capping the packing density $\\Delta_n \\le \\mathrm{vol}(B_n(1/2)) \\cdot \\frac{f(0)}{\\widehat{f}(0)}$!"
+          ],
+          "takeaway": "One well-chosen function $f$ with matching sign conditions on $f$ and $\\widehat{f}$ certifies a rigorous upper bound on *every* sphere packing in $\\mathbb{R}^n$."
+        },
+        "illustration": {
+          "title": "Known Exact Kissing Numbers & Tight Packing Dimensions",
+          "caption": "Marking dimensions n where exact optimal sphere packings are proved tight via the Cohn-Elkies LP bound (n = 1, 8, 24) alongside the famous classical cases n = 2, 3.",
+          "diagram_type": "number_line",
+          "points": [
+            { "x": 1, "label": "n=1 (trivial tight)", "highlight": true },
+            { "x": 2, "label": "n=2 (hexagonal, conj. tight)", "highlight": false },
+            { "x": 3, "label": "n=3 (Kepler / Hales)", "highlight": false },
+            { "x": 8, "label": "n=8 (E_8 tight!)", "highlight": true },
+            { "x": 24, "label": "n=24 (Leech tight!)", "highlight": true }
+          ],
+          "annotations": [
+            "Viazovska (n=8) and Cohn-Kumar-Miller-Radchenko-Viazovska (n=24) constructed explicit magic functions proving exact tightness."
+          ]
+        },
+        "body_markdown": "The **Kissing Number Problem** asks for the maximum number of non-overlapping unit spheres in $\\mathbb{R}^n$ tangent to a central unit sphere. Connecting centers of two tangent spheres gives an angle of at least $\\pi/3$ (inner product $\\le 1/2$), so the kissing number equals the independence number $\\alpha(G(S^{n-1}, (0, \\pi/3)))$. The **Delsarte–Goethals–Seidel Linear Programming Bound** minimizes $\\lambda$ over non-negative coefficients $f_0, f_1, \\dots \\ge 0$ with $\\sum_k f_k = \\lambda - 1$ and $\\sum_k f_k P_k^n(t) \\le -1$ for $t \\in [-1, 1/2]$, where $P_k^n$ are normalized Gegenbauer polynomials.\n\nSimilarly, the **Sphere Packing Problem** seeks the highest density of congruent radius-$1/2$ spheres in $\\mathbb{R}^n$. The **Cohn–Elkies Linear Programming Bound** is the Euclidean analogue of DGS, and it coincides with the very first level of the Euclidean limit of the Lasserre hierarchy! In 2016–2017, Maryna Viazovska (using modular forms and **Fourier-analytic magic functions**) constructed an exact Cohn–Elkies certificate for the $E_8$ lattice in $\\mathbb{R}^8$, soon extended with Cohn, Kumar, Miller, and Radchenko to the Leech lattice in $\\mathbb{R}^{24}$.",
+        "entry_ids": [
+          "ap-kissing-number-problem",
+          "ap-sphere-packing-problem",
+          "ap-delsarte-goethals-seidel-bound",
+          "ap-cohn-elkies-lp-bound"
+        ],
+        "bridge_ids": [
+          "br-pc-023"
+        ],
+        "paper_ids": [
+          "2510.06960"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Geometry as Linear Programming",
+          "instructions": "Work through the exact kissing angle condition and simple DGS/Cohn-Elkies certificates.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-pack-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Prove that two unit spheres centered at unit vectors $2u, 2v$ (so tangent to the unit sphere centered at $0$) do not overlap if and only if $\\langle u, v \\rangle \\le 1/2$.",
+              "hint": "Require $\\|2u - 2v\\|_2^2 \\ge 2^2 = 4$ and expand the norm squared.",
+              "answer": "$\\|2u - 2v\\|^2 = 8 - 8\\langle u, v\\rangle \\ge 4 \\iff \\langle u, v\\rangle \\le 1/2$ (angle $\\ge \\pi/3$).",
+              "worked_solution": "Two unit spheres (radius $1$) have centers at $2u$ and $2v$ where $\\|u\\| = \\|v\\| = 1$. They do not overlap iff the distance between their centers is at least $1 + 1 = 2$, i.e., $\\|2u - 2v\\|^2 \\ge 4$. Expanding gives $4(\\|u\\|^2 + \\|v\\|^2 - 2\\langle u, v\\rangle) = 8 - 8\\langle u, v\\rangle \\ge 4$, which simplifies to $\\langle u, v\\rangle \\le 1/2$. Since $\\cos(\\pi/3) = 1/2$, the angle between $u$ and $v$ must be at least $\\pi/3$."
+            },
+            {
+              "problem_id": "prb-ap-pack-core",
+              "difficulty": "core",
+              "prompt": "Verify the **Rankin bound** for $n$-dimensional kissing numbers using the DGS polynomial $P_1^n(t) = t$ alone: choose $f_1 = 2$, $f_0 = 0$, $f_k = 0$ ($k\\ge 2$). What bound does $f_1 t \\le -1$ give? Now test the slightly modified condition on the *minimum* pairwise inner product $\\langle u_i, u_j \\rangle \\le 0$ (orthogonal/obtuse) to bound the number of pairwise obtuse vectors in $\\mathbb{R}^n$.",
+              "hint": "Expand $\\|\\sum_{i=1}^M u_i\\|^2 \\ge 0$ when $\\langle u_i, u_j\\rangle \\le -\\varepsilon < 0$.",
+              "answer": "For $\\langle u_i, u_j\\rangle \\le -\\varepsilon$, $0 \\le M - M(M-1)\\varepsilon \\implies M \\le 1 + 1/\\varepsilon$. For $\\varepsilon = 0$, up to $2n$ vectors (cross-polytope $\\{\\pm e_i\\}$) achieve $\\langle u_i, u_j\\rangle \\le 0$.",
+              "worked_solution": "For the DGS inequality $\\sum_{i \\ne j} P_k^n(\\langle u_i, u_j\\rangle) \\ge 0$ (positive definiteness of $P_k^n$), setting $f(t) = 1 + \\sum_{k\\ge 1} f_k P_k^n(t)$ with $f(t) \\le 0$ on $[-1, t_0]$ gives $M \\le f(1)$ (specifically $1 + \\sum f_k = \\lambda$). For $f_1 = 1/\\varepsilon$ with $t_0 = -\\varepsilon$ ($\\varepsilon > 0$), $f(t) = 1 + t/\\varepsilon$ is $\\le 0$ for all $t \\le -\\varepsilon$, giving $M \\le f(1) = 1 + 1/\\varepsilon$. Directly, $0 \\le \\|\\sum_{i=1}^M u_i\\|^2 = M + \\sum_{i\\ne j}\\langle u_i, u_j\\rangle \\le M - M(M-1)\\varepsilon \\implies M \\le 1 + 1/\\varepsilon$. At $t_0 = 0$ (weakly obtuse), the cross-polytope $\\{\\pm e_1, \\dots, \\pm e_n\\}$ gives $2n$ vectors (tight!)."
+            },
+            {
+              "problem_id": "prb-ap-pack-stretch",
+              "difficulty": "stretch",
+              "prompt": "In the 1-dimensional Cohn–Elkies bound, test the function $f(x) = (1 - x^2) e^{-\\pi x^2}$? Check whether $f(0) = 1$ and $f(x) \\le 0$ for $|x| \\ge 1$. Instead, compute the **optimal** density bound from the simpler exact 1D function $f(x) = (1 - |x|)_+$ (the tent function, whose Fourier transform is $\\mathrm{sinc}^2(\\xi)$).",
+              "hint": "Find $f(0)$ and $\\widehat{f}(0) = \\int_{-1}^1 (1 - |x|)\\,dx$.",
+              "answer": "$f(0) = 1$, $\\widehat{f}(0) = 1$, and $\\Delta_1 \\le 1 \\cdot \\frac{1}{1} = 1$ (tight!).",
+              "worked_solution": "For the tent function $f(x) = \\max(0, 1 - |x|)$ on $\\mathbb{R}$, we have $f(0) = 1$, and for every $|x| \\ge 1$ we have $f(x) = 0 \\le 0$. Its Fourier transform is $\\widehat{f}(\\xi) = \\left(\\frac{\\sin(\\pi\\xi)}{\\pi\\xi}\\right)^2 \\ge 0$ for all $\\xi \\in \\mathbb{R}$, with $\\widehat{f}(0) = \\int_{-1}^1 (1 - |x|)\\,dx = 1$. The volume of a 1D ball of radius $1/2$ is $\\mathrm{vol}([-1/2, 1/2]) = 1$. Thus the Cohn–Elkies bound yields $\\Delta_1 \\le 1 \\cdot \\frac{f(0)}{\\widehat{f}(0)} = 1$, which is achieved with equality by the integer lattice $\\mathbb{Z}$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-integration-and-rip",
+        "order_index": 4,
+        "title": "High-Dimensional Quadrature & Compressive Sensing",
+        "summary": "See why deterministic integration hits the curse of dimensionality, how Monte Carlo adds a universal -1/2 exponent, and how RIP enables exact sparse recovery.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Compare the deterministic error rate n^{-k/d} with Bakhvalov's randomized rate n^{-k/d - 1/2} on C^k([0,1]^d).",
+          "Define the Restricted Isometry Property (RIP) of order s and constant delta_s.",
+          "Explain how Basis Pursuit (L1 minimization) recovers s-sparse vectors from far fewer measurements than dimension n."
+        ],
+        "motivation": "Two classic applied-math nightmares share a single cure: **randomness**. First, integrating a $C^k$ function on the $d$-dimensional cube $[0,1]^d$ using a deterministic grid suffers the brutal *curse of dimensionality* $n^{-k/d}$. When $d = 100$ and $k = 2$, even $10^{10}$ nodes barely move the error! Second, recovering an $s$-sparse signal $x \\in \\mathbb{R}^n$ from $m \\ll n$ linear measurements $y = Ax$ seems hopelessly underdetermined. In both cases, well-structured randomness breaks the deterministic barrier.",
+        "common_example": {
+          "title": "Comparing Deterministic vs. Randomized Quadrature in Dimension d",
+          "setup": "Let $F_d^k = \\{f: [0,1]^d \\to \\mathbb{R} : \\|D^\\alpha f\\|_\\infty \\le 1 \\text{ for } |\\alpha| \\le k\\}$ be the unit ball of $k$-times continuously differentiable functions.",
+          "steps": [
+            "Step 1 (Deterministic grid): Place $n = m^d$ nodes on a regular grid. Spacing is $h = 1/m = n^{-1/d}$. Local Taylor approximation of degree $k-1$ gives error $\\Theta(h^k) = \\Theta(n^{-k/d})$.",
+            "Step 2 (Dimension $d = 10, k = 1$): Deterministic error decays as $n^{-0.1}$. To reduce error by a factor of $10$, you need $n$ to grow by $10^{10}$!",
+            "Step 3 (Randomized / Monte Carlo): Bakhvalov's optimal randomized rate adds an extra $-1/2$ to the exponent: $e^{\\mathrm{ran}}(n, F_d^k) = \\Theta(n^{-k/d - 1/2})$.",
+            "Step 4 (Payoff at $d = 10, k = 1$): Now error decays as $n^{-0.6}$, so reducing error by $10\\times$ requires only $\\approx 46\\times$ more samples instead of $10^{10}$!"
+          ],
+          "takeaway": "Randomization gives a universal $n^{-1/2}$ speedup in numerical integration over deterministic algorithms, independent of dimension $d$."
+        },
+        "illustration": {
+          "title": "Integration Error Exponent vs. Dimension d (for k = 2)",
+          "caption": "Comparing the deterministic error rate n^{-2/d} against Bakhvalov's randomized rate n^{-2/d - 1/2} on F_d^2 as dimension d increases.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Randomized rate (-2/d - 0.5)",
+              "points": [
+                [1, 2.5],
+                [2, 1.5],
+                [4, 1.0],
+                [8, 0.75],
+                [16, 0.625],
+                [32, 0.563]
+              ]
+            },
+            {
+              "label": "Deterministic rate (-2/d)",
+              "points": [
+                [1, 2.0],
+                [2, 1.0],
+                [4, 0.5],
+                [8, 0.25],
+                [16, 0.125],
+                [32, 0.063]
+              ]
+            }
+          ],
+          "annotations": [
+            "Y-axis plots the convergence rate exponent r in error = Theta(n^{-r}). As d -> inf, randomized converges to 0.5 while deterministic collapses to 0."
+          ]
+        },
+        "body_markdown": "For classical smoothness classes $F_d^k$ on the unit cube $[0,1]^d$, **Explicit Dimension-Dependent Bounds** confirm the curse of dimensionality: the optimal deterministic integration error satisfies $c_{k,1} d n^{-k/d} \\le e(n, F_d^k) \\le c_{k,2} d n^{-k/d}$ (capped by constants). In contrast, **Bakhvalov's Optimal Randomized Integration Rate** proves that randomized (Monte Carlo) quadrature achieves $e^{\\mathrm{ran}}(n, F_d^k) = \\Theta(n^{-k/d - 1/2})$, an $n^{-1/2}$ improvement grounded in **Sobolev embeddings and functional analysis**.\n\nA parallel triumph appears in **Compressive Sensing**. A measurement matrix $A \\in \\mathbb{R}^{m \\times n}$ satisfies the **Restricted Isometry Property (RIP)** of order $s$ with constant $\\delta_s \\in (0,1)$ if $(1 - \\delta_s)\\|x\\|_2^2 \\le \\|Ax\\|_2^2 \\le (1 + \\delta_s)\\|x\\|_2^2$ for every $s$-sparse vector $x$. Whenever $A$ satisfies RIP with sufficiently small constant (e.g., $\\delta_{2s} < \\sqrt{2} - 1$), convex **Basis Pursuit** ($\\min \\|z\\|_1$ subject to $Az = Ax$) uniquely recovers every $s$-sparse vector $x$! While deterministic matrices struggle to beat $m = \\Omega(s^2)$, random Gaussian and Bernoulli matrices achieve RIP with optimal scaling $m = O(s \\log(n/s))$ using concentration tools akin to **random matrix theory**.",
+        "entry_ids": [
+          "ap-bakhvalov-randomized-integration-rate",
+          "ap-explicit-curse-of-dimensionality-ck",
+          "ap-restricted-isometry-property-bp"
+        ],
+        "bridge_ids": [
+          "br-pc-027",
+          "br-pc-028"
+        ],
+        "paper_ids": [
+          "2307.06787",
+          "1908.01014"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Quadrature Rates & Sparse Recovery",
+          "instructions": "Evaluate error scaling in high dimensions and prove uniqueness from the Restricted Isometry Property.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-rip-warmup",
+              "difficulty": "warm_up",
+              "prompt": "If a matrix $A$ satisfies RIP of order $2s$ with $\\delta_{2s} < 1$, prove that no two distinct $s$-sparse vectors $x_1 \\ne x_2$ can produce the same measurement $Ax_1 = Ax_2$.",
+              "hint": "Look at the difference vector $h = x_1 - x_2$. What is its sparsity?",
+              "answer": "$h = x_1 - x_2$ is $2s$-sparse, so $0 = \\|Ah\\|_2^2 \\ge (1 - \\delta_{2s})\\|h\\|_2^2 \\implies h = 0$.",
+              "worked_solution": "Since $x_1$ and $x_2$ each have at most $s$ nonzero entries, their difference $h = x_1 - x_2$ has at most $2s$ nonzero entries. Applying the lower RIP inequality of order $2s$ gives $0 = \\|A(x_1 - x_2)\\|_2^2 = \\|Ah\\|_2^2 \\ge (1 - \\delta_{2s})\\|h\\|_2^2$. Since $\\delta_{2s} < 1$, we have $1 - \\delta_{2s} > 0$, forcing $\\|h\\|_2 = 0$ and hence $x_1 = x_2$."
+            },
+            {
+              "problem_id": "prb-ap-rip-core",
+              "difficulty": "core",
+              "prompt": "Compute the number of function evaluations $n$ needed to achieve error $\\le 10^{-2}$ on $F_d^k$ with $d = 20, k = 2$ (ignoring constants) using (a) the deterministic rate $n^{-k/d}$ and (b) Bakhvalov's randomized rate $n^{-k/d - 1/2}$.",
+              "hint": "Solve $n^{-r} = 10^{-2} \\implies n = 10^{2/r}$.",
+              "answer": "(a) $r = 0.1 \\implies n = 10^{20}$; (b) $r = 0.6 \\implies n = 10^{10/3} \\approx 2{,}154$.",
+              "worked_solution": "For $d = 20, k = 2$, we have $k/d = 2/20 = 0.1$. (a) Deterministic rate has exponent $r = 0.1$, so $n^{-0.1} = 10^{-2} \\implies n = 10^{20}$ evaluations (completely infeasible!). (b) Bakhvalov's randomized rate has exponent $r = 0.1 + 0.5 = 0.6$, so $n^{-0.6} = 10^{-2} \\implies n = 10^{2/0.6} = 10^{10/3} \\approx 2{,}154$ evaluations, a speedup of roughly $10^{16}$!"
+            },
+            {
+              "problem_id": "prb-ap-rip-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove that if $A$ has unit-norm columns and **mutual coherence** $\\mu(A) = \\max_{i \\ne j} |\\langle a_i, a_j \\rangle|$, then $A$ satisfies RIP of order $s$ with $\\delta_s \\le (s - 1)\\mu(A)$ (Gershgorin circle theorem).",
+              "hint": "Restrict $A$ to any subset $S$ of $s$ columns and bound the eigenvalues of the Gram matrix $A_S^T A_S$.",
+              "answer": "Diagonal entries of $A_S^T A_S$ equal $1$, and off-diagonal row sums are bounded by $(s-1)\\mu(A)$; Gershgorin gives $|\\lambda - 1| \\le (s-1)\\mu(A)$.",
+              "worked_solution": "Fix any support $S \\subseteq \\{1,\\dots,n\\}$ with $|S| \\le s$, and let $G_S = A_S^T A_S$ be the corresponding Gram matrix. Since columns have unit $\\ell_2$ norm, every diagonal entry $(G_S)_{ii} = \\|a_i\\|_2^2 = 1$. Every off-diagonal entry satisfies $|(G_S)_{ij}| = |\\langle a_i, a_j\\rangle| \\le \\mu(A)$. Thus the sum of absolute values of off-diagonal entries in any row is at most $(s - 1)\\mu(A)$. By the Gershgorin circle theorem, every eigenvalue $\\lambda$ of $G_S$ lies in $[1 - (s-1)\\mu(A),\\, 1 + (s-1)\\mu(A)]$. Hence for all $x$ supported on $S$, $(1 - (s-1)\\mu(A))\\|x\\|_2^2 \\le x^T G_S x = \\|Ax\\|_2^2 \\le (1 + (s-1)\\mu(A))\\|x\\|_2^2$, proving $\\delta_s \\le (s-1)\\mu(A)$."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-ap-modern-optimization-frontiers",
+    "title": "Modern Frontiers: Lasserre Hierarchies, Mean Field Games & Smale's 17th Problem",
+    "subtitle": "PPAD complexity, learning in large-population games, polynomial optimization, and solving random polynomial systems",
+    "description": "A graduate-level tour through four active research frontiers of applied mathematics and optimization: the PPAD and FIXP complexity of computing Nash equilibria; learning algorithms and open challenges in Mean Field Games; the Lasserre SDP hierarchy culminating in optimal sphere packings in dimensions 8 and 24; and recent solutions to Smale's 17th problem over both the complex and real numbers.",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "course_level": "graduate",
+    "track": "Optimization & Applied Math",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Completion of Convex Optimization, Equilibria & High-Dimensional Recovery, plus basic stochastic processes and complexity classes.",
+    "prerequisite_course_ids": [
+      "crs-ap-optimization-and-equilibria"
+    ],
+    "learning_outcomes": [
+      "Explain why computing Nash equilibria belongs to PPAD (rather than NP-completeness) and distinguish PPAD from FIXP.",
+      "Describe the Mean Field Games model and analyze iterative learning via Fictitious Play and Online Mirror Descent.",
+      "Trace the Lasserre SDP hierarchy from the Lovasz theta number to topological packing graphs and the E_8 and Leech lattice theorems.",
+      "Compare Beltrán-Pardo's complex homotopy algorithm with Montanari-Subag's Hessian descent for Smale's 17th problem over the reals."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ap-ppad-and-fixp",
+        "order_index": 1,
+        "title": "Computational Complexity of Equilibria: PPAD, FIXP & Open Thresholds",
+        "summary": "Understand why finding a Nash equilibrium is PPAD-complete, a guaranteed-existence search problem unlikely to be NP-complete yet believed intractable.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Define PPAD via the End of the Line problem and explain why Nash's Theorem places equilibrium computation in TFNP.",
+          "State Megiddo's Theorem and why it rules out NP-completeness of total search problems unless NP = co-NP.",
+          "Distinguish approximate equilibria (PPAD) from exact irrational equilibria of 3-player games (FIXP)."
+        ],
+        "motivation": "Nash's Theorem guarantees that *every* finite game has an equilibrium. There is never a 'NO' instance! That seemingly innocent fact breaks ordinary NP-completeness: by Megiddo's theorem, no total search problem (TFNP) can be NP-complete unless $\\mathrm{NP} = \\mathrm{co\\text{-}NP}$. To pin down the hardness of computing a Nash equilibrium, Christos Papadimitriou created **PPAD**, capturing existence proofs driven by parity arguments on directed paths. In a landmark 2005–2006 breakthrough, Daskalakis, Goldberg, Papadimitriou, and Chen–Deng proved computing even a 2-player Nash equilibrium is **PPAD-complete**.",
+        "common_example": {
+          "title": "The End of the Line Problem Defining PPAD",
+          "setup": "Imagine a directed graph on $2^n$ vertices $\\{0,1\\}^n$, presented implicitly by two polynomial-time Boolean circuits: a successor circuit $S$ and a predecessor circuit $P$. Every vertex has in-degree $\\le 1$ and out-degree $\\le 1$.",
+          "steps": [
+            "Step 1 (Guaranteed source): We are promised that $0^n$ is a strict source: $P(0^n) = 0^n$ and $S(0^n) \\ne 0^n$ (it has in-degree $0$ and out-degree $1$).",
+            "Step 2 (Parity existence proof): The graph is a disjoint union of directed paths and directed cycles. Since $0^n$ starts a path, that path must end somewhere, so there is *always* at least one other vertex $v \\ne 0^n$ with in-degree $1$ and out-degree $0$ (or another unbalanced source)!",
+            "Step 3 (Why finding it is hard): Simply following pointers $0^n \\to S(0^n) \\to \\dots$ may walk along an exponentially long path of length $2^{n-1}$.",
+            "Step 4 (Connection to Nash): Lemke–Howson and Sperner's lemma follow exactly this kind of directed path among approximate fixed points, putting Nash equilibrium computation inside **PPAD**."
+          ],
+          "takeaway": "PPAD captures the exact computational gap between *knowing* a fixed point exists (by a directed-path argument) and *finding* one efficiently."
+        },
+        "illustration": {
+          "title": "Complexity Map of Total Search & Equilibria",
+          "caption": "How FP, PPAD, FIXP, and TFNP sit inside NP, linked to the classical separation NP != co-NP via Megiddo's theorem.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            { "id": "fp", "label": "FP (Poly-time Search)", "sublabel": "e.g. Zero-sum Nash (LP)", "tier": 0, "x": 0.16, "y": 0.50, "highlight": false },
+            { "id": "ppad", "label": "PPAD", "sublabel": "2-player Nash, eps-Nash", "tier": 1, "x": 0.48, "y": 0.30, "highlight": true },
+            { "id": "fixp", "label": "FIXP", "sublabel": "Exact 3+ player Nash", "tier": 1, "x": 0.48, "y": 0.72, "highlight": true },
+            { "id": "tfnp", "label": "TFNP", "sublabel": "Total NP search problems", "tier": 2, "x": 0.80, "y": 0.30, "highlight": false },
+            { "id": "np", "label": "NP != co-NP", "sublabel": "Megiddo's Theorem barrier", "tier": 3, "x": 0.80, "y": 0.72, "highlight": false }
+          ],
+          "edges": [
+            { "from": "fp", "to": "ppad", "label": "subset", "style": "solid" },
+            { "from": "ppad", "to": "tfnp", "label": "subset", "style": "solid" },
+            { "from": "ppad", "to": "fixp", "label": "exact algebraic lift", "style": "dashed" },
+            { "from": "tfnp", "to": "np", "label": "rules out NP-complete", "style": "dashed" }
+          ],
+          "annotations": [
+            "Two-player exact equilibria are rational (LINEAR-FIXP = PPAD); three-player exact equilibria can be irrational (FIXP)."
+          ]
+        },
+        "body_markdown": "The **PPAD Complexity Class** (Polynomial Parity Arguments on Directed graphs) consists of all total NP search problems (TFNP) reducible in polynomial time to **End of the Line**. The landmark **PPAD-Completeness of Computing a Nash Equilibrium** theorem proves that finding a Nash equilibrium, or even an $\\varepsilon$-Nash equilibrium with inverse-polynomial $\\varepsilon$, is PPAD-complete for 2-player, 3-player, and 4-player normal-form games, as well as graphical and polymatrix games. By **Megiddo's Theorem**, no TFNP problem can be NP-complete unless $\\mathrm{NP} = \\mathrm{co\\text{-}NP}$. That links equilibrium complexity directly to **P vs. NP** and the polynomial hierarchy.\n\nFor **exact** equilibria, a subtle algebraic split occurs captured by **FIXP and LINEAR-FIXP**: 2-player games always have rational equilibria (so exact computation reduces to $\\mathrm{LINEAR\\text{-}FIXP} = \\mathrm{PPAD}$), whereas 3-player games can force irrational algebraic equilibria, making exact computation **FIXP-complete** (allowing multiplication gates in fixed-point circuits). A major open question, **Polynomial-Time Approximation of $\\varepsilon$-Nash Equilibria**, asks for the smallest constant $\\varepsilon > 0$ achievable in polynomial time for 2-player games (the current best polynomial-time algorithms sit around $\\varepsilon \\approx 0.3393$).",
+        "entry_ids": [
+          "ap-ppad-complexity-class",
+          "ap-ppad-completeness-nash-equilibrium",
+          "ap-fixp-linear-fixp",
+          "ap-approximate-nash-threshold-problem"
+        ],
+        "bridge_ids": [
+          "br-pc-030"
+        ],
+        "paper_ids": [
+          "1103.2709"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Total Search & Equilibrium Complexity",
+          "instructions": "Analyze directed-path parity arguments and distinguish zero-sum, 2-player, and 3-player games.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-ppad-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In a finite directed graph where every vertex has in-degree $\\le 1$ and out-degree $\\le 1$, suppose vertex $0^n$ has in-degree $0$ and out-degree $1$. Prove there must exist a vertex $v \\ne 0^n$ with $\\mathrm{indeg}(v) \\ne \\mathrm{outdeg}(v)$.",
+              "hint": "Sum $\\mathrm{outdeg}(v) - \\mathrm{indeg}(v)$ over all vertices $v$ in the graph.",
+              "answer": "Every directed edge contributes $+1$ to its tail's out-degree and $+1$ to its head's in-degree, so $\\sum_v (\\mathrm{outdeg}(v) - \\mathrm{indeg}(v)) = 0$. Since $0^n$ contributes $+1$, at least one other vertex must contribute $-1$.",
+              "worked_solution": "By the handshaking lemma for directed graphs, $\\sum_{v \\in V} \\mathrm{outdeg}(v) = |E| = \\sum_{v \\in V} \\mathrm{indeg}(v)$, hence $\\sum_{v \\in V} (\\mathrm{outdeg}(v) - \\mathrm{indeg}(v)) = 0$. For $v = 0^n$, we have $\\mathrm{outdeg}(0^n) - \\mathrm{indeg}(0^n) = 1 - 0 = +1$. Therefore $\\sum_{v \\ne 0^n} (\\mathrm{outdeg}(v) - \\mathrm{indeg}(v)) = -1$, so at least one vertex $v \\ne 0^n$ must satisfy $\\mathrm{outdeg}(v) - \\mathrm{indeg}(v) = -1$ (i.e., in-degree $1$, out-degree $0$)."
+            },
+            {
+              "problem_id": "prb-ap-ppad-core",
+              "difficulty": "core",
+              "prompt": "Why does **2-player zero-sum** Nash equilibrium sit in $\\mathrm{FP}$ (polynomial time) while general **2-player** Nash equilibrium is $\\mathrm{PPAD}$-complete?",
+              "hint": "Compare the minimax theorem (linear programming) with bimatrix games.",
+              "answer": "By von Neumann's minimax theorem, a 2-player zero-sum Nash equilibrium solves a single linear program (polynomial time), whereas general-sum 2-player games lack a convex/minimax objective.",
+              "worked_solution": "In a 2-player zero-sum game with payoff matrix $M$, Player 1 solves $\\max_{x \\in \\Delta} \\min_j (x^T M)_j$, which rewrites as a linear program: maximize $v$ subject to $x^T M \\ge v \\mathbf{1}^T$, $\\sum x_i = 1$, $x \\ge 0$. Linear programs are solvable in polynomial time (ellipsoid / interior-point methods), placing zero-sum equilibria in $\\mathrm{FP}$. In a general-sum bimatrix game $(A, B)$, the players optimize different objectives, so there is no single LP relaxation. Reducing from End of the Line shows finding an equilibrium is $\\mathrm{PPAD}$-complete."
+            },
+            {
+              "problem_id": "prb-ap-ppad-stretch",
+              "difficulty": "stretch",
+              "prompt": "Define what an **$\\varepsilon$-Nash equilibrium** is for a game with payoffs normalized in $[0, 1]$, and explain why the trivial uniform strategy doesn't yield a $0.33$-Nash equilibrium even though you can check a $0.5$-Nash equilibrium quickly using a 2-support strategy.",
+              "hint": "For a 2-player game with payoffs in $[0, 1]$, let Player 1 play a single action $i$, let Player 2 best-respond with $j^*$, and let Player 1 best-respond to $j^*$ with $i^*$. Try mixing $i$ and $i^*$ half-and-half!",
+              "answer": "Mixing $x_1 = \\frac{1}{2}e_i + \\frac{1}{2}e_{i^*}$ and $x_2 = \\frac{1}{2}e_j + \\frac{1}{2}e_{j^*}$ (where $j$ best responds to $i^*$ or symmetrically) limits every unilateral deviation gain to at most $1/2$.",
+              "worked_solution": "A profile $(x_1, x_2)$ is an $\\varepsilon$-Nash equilibrium if for each player $k \\in \\{1,2\\}$ and every pure deviation $s_k$, $u_k(s_k, x_{-k}) \\le u_k(x_k, x_{-k}) + \\varepsilon$. With payoffs in $[0, 1]$, pick any action $i$ for Player 1, let $j^*$ be a best response of Player 2 to $i$, and let $i^*$ be a best response of Player 1 to $j^*$. Set $x_1 = \\frac{1}{2}e_i + \\frac{1}{2}e_{i^*}$ and $x_2 = e_{j^*}$. Player 1 gets at least $\\frac{1}{2}u_1(i^*, j^*)$ while any deviation gets at most $u_1(i^*, j^*) \\le \\text{current} + 1/2$. Player 2 gets at least $\\frac{1}{2}u_2(i, j^*)$ while any deviation gets at most $\\frac{1}{2}u_2(i, j^*) + \\frac{1}{2}(1) = \\text{current} + 1/2$. Hence $(x_1, x_2)$ is a $1/2$-Nash equilibrium computable in linear time! Beating $\\varepsilon = 1/2$ down to $\\approx 0.3393$ requires careful LP/support tricks, and the smallest polynomial-time constant $\\varepsilon$ remains open."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-mean-field-games",
+        "order_index": 2,
+        "title": "Mean Field Games: Theory, Fictitious Play & Online Mirror Descent",
+        "summary": "Scale game theory from two players to millions of anonymous agents by replacing individual opponents with a population distribution called the mean field.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the Mean Field Games (MFG) fixed-point loop between a representative agent's optimal policy and the population distribution mu.",
+          "Contrast Fictitious Play with Online Mirror Descent (OMD) for learning MFG equilibria.",
+          "Identify the open challenge of representing and learning mean field distributions in continuous or high-dimensional state spaces."
+        ],
+        "motivation": "Imagine modeling traffic flow of a million commuters, algorithmic trading in a financial market, or crowd evacuation. Solving a million-player Nash equilibrium directly is utterly impossible because the joint state space grows exponentially in the number of players! In 2006 Lasry–Lions and Huang–Malhamé–Caines independently introduced **Mean Field Games (MFG)**: pass to the infinite-population limit where individual players are anonymous and interact *only* with the macroscopic probability distribution $\\mu$ of all players.",
+        "common_example": {
+          "title": "The MFG Fixed-Point Loop (Representative Agent vs. Population)",
+          "setup": "Consider a symmetric population of $N \\to \\infty$ agents moving on a finite state space $\\mathcal{S}$ with policy $\\pi$ and induced state distribution $\\mu$.",
+          "steps": [
+            "Step 1 (Best response to a mean field): Given a population distribution $\\mu$, a single representative agent ignores their negligible effect on $\\mu$ and solves a standard single-agent optimization / MDP problem to get optimal policy $\\pi^* = \\mathrm{BR}(\\mu)$.",
+            "Step 2 (Population evolution): If everyone adopts policy $\\pi$, the population distribution evolves via the forward Kolmogorov / transition equation to $\\mu' = \\Phi(\\pi)$.",
+            "Step 3 (Mean Field Equilibrium): A pair $(\\pi^*, \\mu^*)$ is a Mean Field Equilibrium (MFE) if $\\pi^* \\in \\mathrm{BR}(\\mu^*)$ and $\\mu^* = \\Phi(\\pi^*)$.",
+            "Step 4 (Iterative learning): **Fictitious Play** averages past distributions $\\tilde{\\mu}^{l+1} = \\frac{l}{l+1}\\tilde{\\mu}^l + \\frac{1}{l+1}\\mu^{l+1}$ and computes $\\pi^{l+1} \\in \\mathrm{BR}(\\tilde{\\mu}^l)$, whereas **Online Mirror Descent** accumulates $Q$-values $\\tilde{Q}^{l+1} = \\tilde{Q}^l + \\alpha Q^{\\pi^l, \\mu^l}$ and updates $\\pi^{l+1}$ via softmax."
+          ],
+          "takeaway": "MFG replaces an intractable $N$-player game with a single coupled fixed-point loop between one agent's control problem and the population's law."
+        },
+        "illustration": {
+          "title": "The Mean Field Game Feedback Loop",
+          "caption": "Coupling between the macroscopic mean field distribution mu (governed by the law of large numbers) and the representative agent's policy pi.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            { "id": "mu", "label": "Mean Field mu^l", "sublabel": "Population distribution", "tier": 0, "x": 0.18, "y": 0.50, "highlight": true },
+            { "id": "br", "label": "Best Response / Q-Eval", "sublabel": "Single-agent MDP step", "tier": 1, "x": 0.50, "y": 0.24, "highlight": false },
+            { "id": "pi", "label": "Policy pi^{l+1}", "sublabel": "FP or OMD softmax", "tier": 2, "x": 0.82, "y": 0.50, "highlight": true },
+            { "id": "upd", "label": "Forward Evolution", "sublabel": "mu^{l+1} = Phi(pi^{l+1})", "tier": 1, "x": 0.50, "y": 0.78, "highlight": false }
+          ],
+          "edges": [
+            { "from": "mu", "to": "br", "label": "freeze mu", "style": "solid" },
+            { "from": "br", "to": "pi", "label": "update policy", "style": "solid" },
+            { "from": "pi", "to": "upd", "label": "law of large numbers", "style": "solid" },
+            { "from": "upd", "to": "mu", "label": "average / step", "style": "dashed" }
+          ],
+          "annotations": [
+            "For heterogeneous networks, Graphon MFGs replace uniform interaction by a graphon limit object (via Szemeredi regularity)."
+          ]
+        },
+        "body_markdown": "**Mean Field Games (MFG) Theory** exploits the **Law of Large Numbers** (and concentration inequalities such as **Chebyshev's inequality**): in a huge symmetric population of anonymous agents, random fluctuations wash out, so each individual player simply optimizes against the deterministic population distribution $\\mu$. For heterogeneous populations connected on a large graph, **graphon mean field games** generalize the interaction kernel using the continuous limit objects of Szemerédi regularity.\n\nTwo foundational learning algorithms compute Mean Field Equilibria iteratively. **Fictitious Play for Mean Field Games** (extending Brown and Robinson, 1951) alternates between computing a best response $\\pi^{l+1}$ against the empirical average $\\tilde{\\mu}^l$ of past mean fields and updating the running average. **Online Mirror Descent (OMD) for Mean Field Games** avoids brittle argmax jumps by accumulating state-action value functions $\\tilde{Q}^{l+1} = \\tilde{Q}^l + \\alpha Q^{\\pi^l, \\mu^l}$ and updating policies smoothly via softmax (or the gradient of a Legendre-type mirror map).\n\nA pressing frontier question, **Efficient Representation and Learning of Mean Field Distributions**, asks how to scale these algorithms beyond tabular finite state spaces to high-dimensional or continuous domains where storing $\\mu$ explicitly is infeasible.",
+        "entry_ids": [
+          "ap-mean-field-games-theory",
+          "ap-fictitious-play-mfg",
+          "ap-online-mirror-descent-mfg",
+          "ap-mfg-distribution-approximation-open"
+        ],
+        "bridge_ids": [
+          "br-la-030",
+          "br-pc-033"
+        ],
+        "paper_ids": [
+          "2205.12944"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Fixed Points & Learning in MFGs",
+          "instructions": "Verify equilibrium conditions and trace Fictitious Play and OMD updates on a 2-state congestion game.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-mfg-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In a 2-route congestion MFG, a fraction $\\mu \\in [0, 1]$ of drivers take Route A (cost $c_A(\\mu) = \\mu$) and fraction $1 - \\mu$ take Route B (cost $c_B(\\mu) = 2(1 - \\mu)$). Find the Mean Field Equilibrium $\\mu^*$.",
+              "hint": "At an interior equilibrium, both routes must have equal cost.",
+              "answer": "$\\mu^* = 2/3$ (both routes have cost $2/3$).",
+              "worked_solution": "Setting $c_A(\\mu^*) = c_B(\\mu^*)$ gives $\\mu^* = 2(1 - \\mu^*) = 2 - 2\\mu^* \\implies 3\\mu^* = 2 \\implies \\mu^* = 2/3$. Check: at $\\mu^* = 2/3$, $c_A = 2/3$ and $c_B = 2(1/3) = 2/3$, so no driver can strictly reduce their cost by switching routes."
+            },
+            {
+              "problem_id": "prb-ap-mfg-core",
+              "difficulty": "core",
+              "prompt": "For the same 2-route congestion game, start Fictitious Play with $\\tilde{\\mu}^0 = 0$ (everyone on Route B). Compute $\\pi^1$, $\\mu^1$, $\\tilde{\\mu}^1$, and $\\pi^2$, $\\tilde{\\mu}^2$ using $\\tilde{\\mu}^{l+1} = \\frac{l}{l+1}\\tilde{\\mu}^l + \\frac{1}{l+1}\\mu^{l+1}$ (with $l=0$ giving $\\tilde{\\mu}^1 = \\mu^1$).",
+              "hint": "A best response picks the route with strictly lower cost (Route A if $\\tilde{\\mu} < 2/3$, Route B if $\\tilde{\\mu} > 2/3$).",
+              "answer": "Round 1: $\\mu^1 = 1$, $\\tilde{\\mu}^1 = 1$. Round 2: $\\mu^2 = 0$, $\\tilde{\\mu}^2 = 1/2$.",
+              "worked_solution": "At $l=0$, $\\tilde{\\mu}^0 = 0$: costs are $c_A = 0 < c_B = 2$, so the best response chooses Route A ($\\pi^1 = A$, $\\mu^1 = 1$). Then $\\tilde{\\mu}^1 = \\frac{0}{1}(0) + \\frac{1}{1}(1) = 1$. At $l=1$, $\\tilde{\\mu}^1 = 1$: costs are $c_A = 1 > c_B = 0$, so the best response chooses Route B ($\\pi^2 = B$, $\\mu^2 = 0$). Updating the running average gives $\\tilde{\\mu}^2 = \\frac{1}{2}(1) + \\frac{1}{2}(0) = 1/2$, already moving closer to $\\mu^* = 2/3$!"
+            },
+            {
+              "problem_id": "prb-ap-mfg-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why **Online Mirror Descent** with softmax policy $\\pi_a \\propto \\exp(\\tilde{Q}_a)$ corresponds to entropy-regularized best response, and why $\\tilde{Q}^{l+1} = \\tilde{Q}^l + \\alpha Q^{\\pi^l, \\mu^l}$ avoids the sharp oscillation seen in pure best response.",
+              "hint": "Recall that $\\arg\\max_{\\pi \\in \\Delta} \\{\\langle \\pi, \\tilde{Q} \\rangle - \\sum_a \\pi_a \\log \\pi_a\\}$ equals the softmax distribution.",
+              "answer": "Softmax solves the Shannon-entropy-regularized optimization problem, keeping policies strictly interior and smoothly changing as $\\tilde{Q}$ accumulates with step size $\\alpha$.",
+              "worked_solution": "By setting the Lagrangian gradient of $\\sum_a \\pi_a \\tilde{Q}_a - \\sum_a \\pi_a \\log \\pi_a - \\lambda(\\sum_a \\pi_a - 1)$ to zero, we get $\\tilde{Q}_a - \\log \\pi_a - 1 - \\lambda = 0$, so $\\pi_a = \\frac{\\exp(\\tilde{Q}_a)}{\\sum_b \\exp(\\tilde{Q}_b)}$ (softmax). Because the update step $\\alpha Q^{\\pi^l, \\mu^l}$ changes $\\tilde{Q}$ continuously, $\\pi^{l+1}$ shifts smoothly rather than jumping discontinuously between extreme vertices $(1,0)$ and $(0,1)$, which stabilizes convergence in potential and monotone MFGs."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-lasserre-and-packing",
+        "order_index": 3,
+        "title": "The Lasserre Hierarchy & Packing in Dimensions 8 and 24",
+        "summary": "Ascend from the Lovász theta number to the full Lasserre SDP hierarchy, three-point kissing bounds, and the tight sphere packings in R^8 and R^24.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Describe the moment-matrix hierarchy las_t(G) starting at las_1(G) = theta'(G) and converging to alpha(G).",
+          "Explain how generalized Lasserre hierarchies replace PSD matrices with continuous positive kernels for compact topological packing graphs.",
+          "Contrast the two-point Cohn-Elkies/DGS bounds with the Bachoc-Vallentin three-point SDP bound and the E_8 / Leech lattice theorems."
+        ],
+        "motivation": "In Course 1 we saw that the Lovász theta number $\\vartheta(G)$ and the Cohn–Elkies LP bound are remarkably effective first-order relaxations. What if a first-level bound isn't tight, as with the kissing number in $\\mathbb{R}^4$ (known to be $24$, where the two-point DGS bound gives $25.55$)? The **Lasserre Hierarchy** systematically strengthens these relaxations into an infinite ladder of tighter and tighter semidefinite programs indexed by degree $t = 1, 2, 3, \\dots$, recovering the exact independence number at $t = \\alpha(G)$ and empowering three-point kissing-number breakthroughs!",
+        "common_example": {
+          "title": "Climbing the Lasserre Ladder on a Finite Graph G",
+          "setup": "Let $\\mathcal{I}_t$ be the collection of all independent sets of $G$ of size at most $t$. We introduce a vector $y = (y_I)_{I \\in \\mathcal{I}_{2t}}$ intending to represent moments $y_I = \\Pr[I \\subseteq S]$ for a random independent set $S$.",
+          "steps": [
+            "Step 1 (Moment matrix): Form the symmetric matrix $M_t(y)$ indexed by $\\mathcal{I}_t$ with entries $M_t(y)_{I,J} = y_{I \\cup J}$ if $I \\cup J \\in \\mathcal{I}_{2t}$, and $0$ otherwise.",
+            "Step 2 (Level $t = 1$): At $t = 1$, $\\mathcal{I}_1$ consists of $\\emptyset$ and singletons $\\{v\\}$. The constraints $y_\\emptyset = 1$, $M_1(y) \\succeq 0$, and $y_{\\{u,v\\}} = 0$ for edges $\\{u,v\\} \\in E$ yield $\\mathrm{las}_1(G) = \\vartheta'(G)$ (Schrijver's theta number!).",
+            "Step 3 (Monotonic sharpening): Higher levels $t = 2, 3, \\dots$ impose positivity on larger moment matrices over $t$-subsets of vertices, ensuring $\\mathrm{las}_1(G) \\ge \\mathrm{las}_2(G) \\ge \\dots \\ge \\alpha(G)$.",
+            "Step 4 (Finite convergence): At level $t = \\alpha(G)$, the hierarchy is *exact*: $\\mathrm{las}_{\\alpha(G)}(G) = \\alpha(G)$, directly echoing Putinar's Positivstellensatz!"
+          ],
+          "takeaway": "The Lasserre hierarchy interpolates smoothly between polynomial-time SDPs ($t=1$) and exact combinatorial optimization ($t=\\alpha(G)$)."
+        },
+        "illustration": {
+          "title": "The Lasserre / Packing Bound Staircase",
+          "caption": "Successive tightening from two-point LP bounds (las_1 / DGS / Cohn-Elkies) through three-point SDP bounds (Bachoc-Vallentin) toward the true optimum alpha(G).",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            { "id": "l1", "label": "las_1 = theta' / DGS / CE", "sublabel": "Two-point LP (tight in d=1,8,24)", "tier": 0, "x": 0.16, "y": 0.78, "highlight": true },
+            { "id": "l2", "label": "las_2 / Bachoc-Vallentin", "sublabel": "Three-point SDP (kissing d=4)", "tier": 1, "x": 0.40, "y": 0.56, "highlight": true },
+            { "id": "lt", "label": "las_t (Topological)", "sublabel": "Continuous positive kernels", "tier": 2, "x": 0.64, "y": 0.36, "highlight": false },
+            { "id": "opt", "label": "Exact alpha(G)", "sublabel": "Achieved at t = alpha(G)", "tier": 3, "x": 0.86, "y": 0.16, "highlight": true }
+          ],
+          "edges": [
+            { "from": "l1", "to": "l2", "label": "add 3-point moments", "style": "solid" },
+            { "from": "l2", "to": "lt", "label": "increase t", "style": "solid" },
+            { "from": "lt", "to": "opt", "label": "limit t -> alpha", "style": "dashed" }
+          ],
+          "annotations": [
+            "Symmetry reduction via Bochner's theorem and Peter-Weyl decomposition makes high-dimensional spherical SDPs tractable."
+          ]
+        },
+        "body_markdown": "The **Lasserre Hierarchy for 0/1 Polynomial Optimization** defines a monotonically nonincreasing sequence of semidefinite programs $\\mathrm{las}_1(G) \\ge \\mathrm{las}_2(G) \\ge \\dots \\ge \\mathrm{las}_{\\alpha(G)}(G) = \\alpha(G)$ using combinatorial moment matrices $M_t(y) \\in \\mathrm{PSD}(\\mathcal{I}_t)$. Its convergence mirrors **Putinar's Positivstellensatz** (and in noncommutative optimization, the **tracial Positivstellensatz**).\n\nRemarkably, the **Lasserre Hierarchy for Topological Packing Graphs** generalizes this entire ladder from finite graphs to compact infinite graphs like the unit sphere $G(S^{n-1}, (0, \\pi/3))$ by replacing finite PSD matrices with continuous positive kernels. By exploiting **Bochner's theorem for invariant positive kernels** and harmonic analysis, the **Bachoc–Vallentin Three-Point Semidefinite Programming Bound** characterizes $O(n-1)$-invariant positive kernels via multivariate orthogonal polynomials $Y_k^n(u, v, t)$. That led to the proof that the kissing number in $\\mathbb{R}^4$ is exactly $24$!\n\nAt level $t = 1$ in Euclidean space, the **Sphere Packing Theorems in Dimensions 8 and 24** show the Cohn–Elkies bound is already razor-sharp for the $E_8$ and Leech lattices, leaving open the exact tightness conjecture in all other dimensions $n \\notin \\{1, 2, 8, 24\\}$.",
+        "entry_ids": [
+          "ap-lasserre-hierarchy",
+          "ap-lasserre-hierarchy-topological-packing",
+          "ap-bachoc-vallentin-three-point-bound",
+          "ap-sphere-packing-dimensions-8-24"
+        ],
+        "bridge_ids": [
+          "br-pc-025",
+          "br-pc-026"
+        ],
+        "paper_ids": [
+          "2510.06960"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Moments & Three-Point Bounds",
+          "instructions": "Verify positivity of combinatorial moment matrices and understand why symmetry reduction is essential.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-las-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Let $S$ be any random independent set of a finite graph $G$, and define $y_I = \\Pr[I \\subseteq S]$ for $I \\in \\mathcal{I}_{2t}$. Prove that the moment matrix $M_t(y)_{I,J} = y_{I \\cup J}$ is positive semidefinite ($M_t(y) \\succeq 0$).",
+              "hint": "Express $M_t(y)$ as the expectation $\\mathbb{E}[v_S v_S^T]$ for an indicator vector $v_S$.",
+              "answer": "$M_t(y) = \\mathbb{E}[v_S v_S^T]$ where $(v_S)_I = \\mathbf{1}_{I \\subseteq S}$, so $c^T M_t(y) c = \\mathbb{E}[(c^T v_S)^2] \\ge 0$.",
+              "worked_solution": "For each realization of the random independent set $S$, define the vector $v_S \\in \\{0,1\\}^{\\mathcal{I}_t}$ by $(v_S)_I = 1$ if $I \\subseteq S$ and $0$ otherwise. Notice that $(v_S)_I (v_S)_J = 1$ iff $I \\subseteq S$ and $J \\subseteq S$, i.e., iff $I \\cup J \\subseteq S$. Taking expectations gives $\\mathbb{E}[(v_S v_S^T)_{I,J}] = \\Pr[I \\cup J \\subseteq S] = y_{I \\cup J} = M_t(y)_{I,J}$. Therefore for every vector $c$, $c^T M_t(y) c = \\mathbb{E}[(c^T v_S)^2] \\ge 0$, proving $M_t(y) \\succeq 0$."
+            },
+            {
+              "problem_id": "prb-ap-las-core",
+              "difficulty": "core",
+              "prompt": "On a triangle $K_3$, explain why $\\mathrm{las}_1(K_3) = 1 = \\alpha(K_3)$ already at level $t = 1$. What about on a 5-cycle $C_5$, where $\\alpha(C_5) = 2$?",
+              "hint": "Check whether the clique inequality $y_{\\{1\\}} + y_{\\{2\\}} + y_{\\{3\\}} \\le 1$ is implied by $M_1(y) \\succeq 0$ for $K_3$.",
+              "answer": "For $K_3$, $\\mathrm{las}_1(K_3) = 1 = \\alpha(K_3)$. For $C_5$, $\\mathrm{las}_1(C_5) = \\vartheta'(C_5) = \\sqrt{5} \\approx 2.236 > 2$, while $\\mathrm{las}_2(C_5) = 2$ exactly!",
+              "worked_solution": "For $K_3$, every pair of vertices is an edge, so $M_1(y)$ is a $4\\times 4$ matrix whose lower-right $3\\times 3$ block is diagonal with entries $y_1, y_2, y_3$ and whose first row/column is $(1, y_1, y_2, y_3)$. By Schur complement, $M_1(y) \\succeq 0$ iff $\\mathrm{diag}(y) - y y^T \\succeq 0$, which for $y \\ge 0$ implies $\\sum y_i \\le 1$ (testing against $c = (1, 1, 1)^T$ gives $\\sum y_i - (\\sum y_i)^2 \\ge 0$). Thus $\\mathrm{las}_1(K_3) = 1$. For $C_5$, the optimal level-1 bound is $\\sqrt{5} > 2$; at level $t = 2$, $M_2(y)$ includes all independent sets of size $\\le 2$, and since $\\alpha(C_5) = 2$, $\\mathrm{las}_2(C_5) = \\alpha(C_5) = 2$."
+            },
+            {
+              "problem_id": "prb-ap-las-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the **Bachoc–Vallentin three-point bound** use a kernel invariant under the stabilizer $O(n-1)$ of a fixed point on $S^{n-1}$ rather than the full orthogonal group $O(n)$?",
+              "hint": "How many real parameters classify a triple of unit vectors $(u, v, w) \\in S^{n-1}$ up to $O(n)$ vs. pairs $(v, w)$ when $u = e_1$ is pinned down?",
+              "answer": "Fixing one sphere center $u = e_1$ reduces the symmetry to $O(n-1)$; pairs $(v, w) \\in S^{n-1} \\times S^{n-1}$ are parametrized up to $O(n-1)$ by three inner products: $u = \\langle e_1, v\\rangle$, $v = \\langle e_1, w\\rangle$, and $t = \\langle v, w\\rangle$.",
+              "worked_solution": "By placing the central unit sphere at the origin and pinning one kissing vector at the north pole $e_1 \\in S^{n-1}$, the remaining kissing vectors must stay in the spherical cap $\\{x \\in S^{n-1} : \\langle e_1, x\\rangle \\le 1/2\\}$. The subgroup of $O(n)$ fixing $e_1$ is $O(n-1)$. A pair of points $(x, y) \\in S^{n-1} \\times S^{n-1}$ is determined up to $O(n-1)$ by the three inner products $\\langle e_1, x\\rangle$, $\\langle e_1, y\\rangle$, and $\\langle x, y\\rangle$. That is why the three-point bound uses trivariate orthogonal polynomials $Y_k^n(u, v, t)$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ap-smale-17th-problem",
+        "order_index": 4,
+        "title": "Smale's 17th Problem: Complex Homotopy & Real Hessian Descent",
+        "summary": "Solve systems of random polynomial equations in average polynomial time, using homotopy continuation over C and spin-glass Hessian descent over R.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "State Smale's 17th problem over both C and R.",
+          "Explain how Beltrán-Pardo's randomized homotopy continuation solves the complex case in average polynomial time.",
+          "Outline Montanari-Subag's Hessian descent algorithm for random real homogeneous polynomial systems and its connection to spherical p-spin models."
+        ],
+        "motivation": "In 1998 Steve Smale listed 18 great mathematical problems for the 21st century. Number 17 asked a deceptively practical question: given $n$ random homogeneous polynomial equations in $n+1$ unknowns, can you find an approximate root in *average polynomial time*? Over the complex numbers $\\mathbb{C}$, **Beltrán and Pardo** solved it using randomized homotopy continuation. Over the real numbers $\\mathbb{R}$, where roots can fail to exist or vanish in bifurcations, it resisted attack for 25 years until **Montanari and Subag** brought a surprising weapon from statistical physics: **Hessian descent**!",
+        "common_example": {
+          "title": "Minimizing the Energy H(x) = (1/2)||F(x)||^2 on the Sphere",
+          "setup": "Let $F(x) = (F_1(x), \\dots, F_n(x))$ be a system of $n$ homogeneous polynomials of degree $p_i$ in $d$ real unknowns, restricted to the unit sphere $S^{d-1}$.",
+          "steps": [
+            "Step 1 (Energy function): Define the nonnegative scalar objective $H(x) = \\frac{1}{2}\\|F(x)\\|_2^2 = \\frac{1}{2}\\sum_{i=1}^n F_i(x)^2$. Exact roots on $S^{d-1}$ are global minima where $H(x) = 0$!",
+            "Step 2 (Failure of naive gradient descent): In high dimensions, ordinary gradient descent can stall at spurious local minima or flat saddles where $\\nabla H(x) = 0$ yet $H(x) > 0$.",
+            "Step 3 (Hessian descent step): At each iterate $x_k \\in S^{d-1}$, compute the Riemannian Hessian $\\nabla^2_{\\mathrm{sph}} H(x_k)$ restricted to the tangent space $T_{x_k} S^{d-1}$. Take a small orthogonal step along a unit eigenvector $v_k$ of the *minimal* eigenvalue (chosen so $\\langle v_k, \\nabla H(x_k) \\rangle \\le 0$).",
+            "Step 4 (Guaranteed descent into a root): By Taylor expansion, $H(x_{k+1}) \\approx H(x_k) + \\eta \\langle \\nabla H, v_k \\rangle + \\frac{\\eta^2}{2} \\lambda_{\\min}(\\nabla^2_{\\mathrm{sph}} H)$. Whenever the minimal eigenvalue is strongly negative, the algorithm plunges monotonically toward an approximate zero!"
+          ],
+          "takeaway": "Tracking the minimal-eigenvalue curvature direction of the Riemannian Hessian turns a treacherous nonconvex polynomial surface into a polynomial-time descent."
+        },
+        "illustration": {
+          "title": "Energy Decay Under Hessian Descent vs. Spurious Minimum",
+          "caption": "Schematic comparison of the residual energy H(x) = (1/2)||F(x)||^2 over iterations: Hessian descent escapes saddles toward 0, whereas naive gradient descent can stall.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Hessian descent H(x_k)",
+              "points": [
+                [0, 1.0],
+                [1, 0.72],
+                [2, 0.45],
+                [3, 0.24],
+                [4, 0.11],
+                [5, 0.04],
+                [6, 0.01],
+                [7, 0.002]
+              ]
+            },
+            {
+              "label": "Gradient descent (stalled)",
+              "points": [
+                [0, 1.0],
+                [1, 0.78],
+                [2, 0.62],
+                [3, 0.55],
+                [4, 0.52],
+                [5, 0.51],
+                [6, 0.505],
+                [7, 0.503]
+              ]
+            }
+          ],
+          "annotations": [
+            "For random homogeneous systems with n = floor(d - A*sqrt(d log d)), Hessian descent finds an approximate real zero in polynomial time."
+          ]
+        },
+        "body_markdown": "**Smale's 17th Problem (Complex Case)** asks for an algorithm finding an approximate zero of $n$ random complex homogeneous polynomial equations in $d = n+1$ unknowns in average polynomial time (in the Blum–Shub–Smale model). The **Beltrán–Pardo Probabilistic Solution** (2008) achieves this by picking a random starting system and known root $(G, \\zeta)$ and tracking a straight-line homotopy $t F + (1 - t) G$ with adaptive Newton steps.\n\nOver the reals, **Smale's 17th Problem over the Reals** is dramatically subtler because real roots are not algebraically guaranteed to persist along a complex homotopy path. Montanari and Subag's **Hessian Descent Algorithm for Random Homogeneous Polynomial Systems** (2024) solves the slightly underdetermined regime $n = \\lfloor d - A\\sqrt{d\\log d}\\rfloor$ with $p_{\\max} \\le d^2$ in polynomial time by minimizing $H(x) = \\frac{1}{2}\\|F(x)\\|^2$ on $S^{d-1}$ along approximate minimal-eigenvalue directions of the spherical Hessian.\n\nRemarkably, this algorithm crosses straight into probability and statistical physics: its analysis adapts Hessian descent from **spherical mixed $p$-spin glass models** and controls the minimal singular value at random real zero sets via the **Kac–Rice formula** and random matrix tools akin to **Dyson Brownian motion**.",
+        "entry_ids": [
+          "ap-smale-17th-problem-complex",
+          "ap-beltran-pardo-probabilistic-solution",
+          "ap-smale-17th-problem-real",
+          "ap-hessian-descent-real-polynomials"
+        ],
+        "bridge_ids": [
+          "br-pc-035",
+          "br-pc-036"
+        ],
+        "paper_ids": [
+          "2405.01735"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Homotopy & Spherical Hessian Descent",
+          "instructions": "Work through the spherical Taylor expansion and analyze straight-line homotopy continuation.",
+          "problems": [
+            {
+              "problem_id": "prb-ap-sm-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In homotopy continuation, we define $H_t(z) = (1 - t)G(z) + t F(z)$ for $t \\in [0, 1]$, where $G(z_0) = 0$ is known. Differentiating $H_t(z(t)) = 0$ with respect to $t$ yields the Davidenko ODE for $z'(t)$. Write down this formula.",
+              "hint": "Use the chain rule: $D_z H_t(z) \\cdot z'(t) + \\frac{\\partial H_t}{\\partial t} = 0$.",
+              "answer": "$z'(t) = -(D_z H_t(z(t)))^{-1} (F(z(t)) - G(z(t)))$.",
+              "worked_solution": "Since $H_t(z(t)) = 0$ identically for $t \\in [0,1]$, differentiating with respect to $t$ gives $D_z H_t(z(t)) z'(t) + (F(z(t)) - G(z(t))) = 0$. Whenever the Jacobian $D_z H_t(z(t))$ is invertible (i.e., the path stays away from the discriminant locus of singular systems), we solve for $z'(t) = -(D_z H_t(z(t)))^{-1}(F(z(t)) - G(z(t)))$."
+            },
+            {
+              "problem_id": "prb-ap-sm-core",
+              "difficulty": "core",
+              "prompt": "For a unit vector $x \\in S^{d-1}$ and tangent vector $v \\perp x$ with $\\|v\\| = 1$, define the geodesic step $x(\\eta) = \\sqrt{1 - \\eta^2}\\, x + \\eta v$ (or $\\cos\\eta\\, x + \\sin\\eta\\, v$). Check that $\\|x(\\eta)\\|_2 = 1$ and write the second-order Taylor expansion of $H(x(\\eta))$ at $\\eta = 0$ showing why picking $v$ as a minimal eigenvector of the spherical Hessian guarantees descent whenever $\\lambda_{\\min} < 0$.",
+              "hint": "Choose the sign of $v$ so that $\\langle \\nabla_{\\mathrm{sph}} H(x), v\\rangle \\le 0$.",
+              "answer": "$H(x(\\eta)) = H(x) + \\eta \\langle \\nabla_{\\mathrm{sph}} H(x), v\\rangle + \\frac{\\eta^2}{2} \\langle v, \\nabla^2_{\\mathrm{sph}} H(x) v\\rangle + O(\\eta^3)$. With $\\langle \\nabla_{\\mathrm{sph}} H, v\\rangle \\le 0$ and $\\lambda_{\\min} < 0$, both first- and second-order terms are $\\le 0$ and the second is strictly negative.",
+              "worked_solution": "First, $\\|x(\\eta)\\|_2^2 = (1 - \\eta^2)\\|x\\|^2 + \\eta^2\\|v\\|^2 + 2\\eta\\sqrt{1-\\eta^2}\\langle x, v\\rangle = (1 - \\eta^2) + \\eta^2 + 0 = 1$, so $x(\\eta)$ stays on the unit sphere $S^{d-1}$. By Taylor's theorem along the geodesic curve $x(\\eta)$ with $x(0) = x$ and $x'(0) = v$, $H(x(\\eta)) = H(x) + \\eta \\langle \\nabla_{\\mathrm{sph}} H(x), v\\rangle + \\frac{\\eta^2}{2} \\langle v, \\nabla^2_{\\mathrm{sph}} H(x) v\\rangle + O(\\eta^3)$. Because both $v$ and $-v$ are eigenvectors of $\\nabla^2_{\\mathrm{sph}} H(x)$ with eigenvalue $\\lambda_{\\min}$, we pick the sign making $\\langle \\nabla_{\\mathrm{sph}} H(x), v\\rangle \\le 0$. Then $H(x(\\eta)) \\le H(x) + \\frac{\\eta^2}{2} \\lambda_{\\min} + O(\\eta^3)$, which strictly decreases $H$ for sufficiently small $\\eta > 0$ even at a saddle point where $\\nabla_{\\mathrm{sph}} H(x) = 0$!"
+            },
+            {
+              "problem_id": "prb-ap-sm-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the **Kac–Rice formula** matter for analyzing the Hessian descent algorithm on random real systems $F(x) = 0$?",
+              "hint": "Think about controlling the average number of zeros and the minimal singular value of the Jacobian $DF(x)$ at a zero.",
+              "answer": "The Kac–Rice formula computes the exact expected number of real zeros (weighted by any local function of $DF(x)$) by integrating $\\mathbb{E}[|\\det DF(x)| \\cdot w(DF(x)) \\mid F(x) = 0] p_{F(x)}(0)$ over $S^{d-1}$, allowing probabilistic bounds on conditioning.",
+              "worked_solution": "To prove that approximate zeros produced by Hessian descent are genuinely close to true zeros (and well-conditioned for Newton refinement), Montanari and Subag need to rule out nearly singular zeros where the smallest singular value $\\sigma_{\\min}(DF(x))$ is tiny. The Kac–Rice formula expresses the expected number of zeros $x \\in S^{d-1}$ with $\\sigma_{\\min}(DF(x)) < \\tau$ as an integral over the sphere of the conditional expectation $\\mathbb{E}[|\\det(DF(x)DF(x)^T)|^{1/2} \\mathbf{1}_{\\sigma_{\\min}(DF(x)) < \\tau} \\mid F(x) = 0] p_{F(x)}(0)$. By rotational invariance of the Gaussian ensemble, the integrand is constant on $S^{d-1}$ and reduces to a random-matrix tail bound."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

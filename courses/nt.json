@@ -1,0 +1,1129 @@
+[
+  {
+    "course_id": "crs-nt-euclid-primes-and-triples",
+    "title": "Euclid, Primes & Pythagorean Triples",
+    "subtitle": "Foundations of divisibility, unique factorization, right-triangle arithmetic, and prime density",
+    "description": "An accessible foundations course built directly from Euclid's Elements Book VII and classical arithmetic. Learners master the Euclidean algorithm via the Principle of the Least, prove the Fundamental Theorem of Arithmetic and the infinitude of primes, parameterize all Pythagorean triples, and meet the first great bridges between arithmetic, geometry, and analysis.",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "course_level": "foundations",
+    "track": "Number Theory",
+    "estimated_hours": 2.5,
+    "prerequisites_summary": "Fluency with integer arithmetic, fractions, and basic algebraic manipulation.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Execute the Euclidean algorithm and prove it terminates at the greatest common divisor using the Principle of the Least.",
+      "State the Fundamental Theorem of Arithmetic and compare Euclid's and Perott's proofs of the infinitude of primes.",
+      "Generate primitive Pythagorean triples using Euclid's formula and the difference parameter $d = c - b$.",
+      "Connect irrationality (incommensurability) with infinite anthyphairesis and relate the Basel problem to prime density."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-nt-anthyphairesis-gcd",
+        "order_index": 1,
+        "title": "The Euclidean Algorithm & the Principle of the Least",
+        "summary": "See why repeatedly subtracting the smaller number from the larger always terminates at the greatest common measure.",
+        "estimated_minutes": 30,
+        "learning_objectives": [
+          "Compute $\\gcd(a, b)$ using both repeated subtraction (anthyphairesis) and division with remainder.",
+          "Explain why the Principle of the Least guarantees finite termination of the algorithm.",
+          "Apply Euclid's Proposition VII.1 to certify when two numbers are relatively prime."
+        ],
+        "motivation": "Imagine you have two wooden rods of lengths $252$ cm and $105$ cm, and you want the longest measuring stick that tiles both with no leftover fraction. You do not need to factor either number. Just lay the shorter rod against the longer one, cut off the remainder, and repeat! Over 2,300 years ago, Euclid formalized this physical process (called *anthyphairesis*) in Book VII of the *Elements*, creating the oldest surviving algorithm in human history and the engine behind modern cryptography.",
+        "common_example": {
+          "title": "Finding $\\gcd(252, 105)$ by Anthyphairesis",
+          "setup": "We apply repeated subtraction with remainder (division algorithm) starting from $a = 252$ and $b = 105$.",
+          "steps": [
+            "Divide $252$ by $105$: $252 = 2 \\cdot 105 + 42$. The remainder $42$ satisfies $0 < 42 < 105$.",
+            "Swap roles and divide $105$ by $42$: $105 = 2 \\cdot 42 + 21$. The remainder $21$ satisfies $0 < 21 < 42$.",
+            "Divide $42$ by $21$: $42 = 2 \\cdot 21 + 0$. The remainder vanishes, so the process terminates.",
+            "Read off the last nonzero remainder: $\\gcd(252, 105) = 21$ (check: $252 = 12 \\cdot 21$ and $105 = 5 \\cdot 21$)."
+          ],
+          "takeaway": "Every step preserves the set of common divisors while strictly shrinking the numbers, guaranteeing a fast stop at the exact GCD."
+        },
+        "illustration": {
+          "title": "Remainder Descent in the Euclidean Algorithm",
+          "caption": "Each division step shrinks the positive remainder strictly downward; by the Principle of the Least, the staircase must end at $0$ after finitely many steps.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "s0",
+              "label": "(252, 105)",
+              "sublabel": "start pair",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.2,
+              "highlight": false
+            },
+            {
+              "id": "s1",
+              "label": "(105, 42)",
+              "sublabel": "252 = 2·105 + 42",
+              "tier": 2,
+              "x": 0.38,
+              "y": 0.4,
+              "highlight": false
+            },
+            {
+              "id": "s2",
+              "label": "(42, 21)",
+              "sublabel": "105 = 2·42 + 21",
+              "tier": 3,
+              "x": 0.62,
+              "y": 0.6,
+              "highlight": true
+            },
+            {
+              "id": "s3",
+              "label": "(21, 0)",
+              "sublabel": "last nonzero = 21",
+              "tier": 4,
+              "x": 0.86,
+              "y": 0.8,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "s0",
+              "to": "s1",
+              "label": "r = 42",
+              "style": "solid"
+            },
+            {
+              "from": "s1",
+              "to": "s2",
+              "label": "r = 21",
+              "style": "solid"
+            },
+            {
+              "from": "s2",
+              "to": "s3",
+              "label": "r = 0",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Strictly decreasing remainders: 105 > 42 > 21 > 0",
+            "gcd(252, 105) = gcd(105, 42) = gcd(42, 21) = 21"
+          ]
+        },
+        "body_markdown": "The **Euclidean algorithm** (`nt-euclidean-algorithm`) rests on a single elementary observation: if $a = qb + r$, then a positive integer $d$ divides both $a$ and $b$ if and only if $d$ divides both $b$ and $r$. Consequently, $\\gcd(a, b) = \\gcd(b, r)$. Repeating the step produces a strictly decreasing sequence of natural numbers $b > r_1 > r_2 > \\cdots \\ge 0$. By the **Principle of the Least** (`nt-principle-of-the-least`), every nonempty subset of $\\mathbb{N}$ has a smallest element, so this descent cannot go on forever; it must eventually hit a remainder of $0$.\n\nEuclid's Book VII records the two outcomes cleanly. **Proposition VII.1** (`nt-euclid-proposition-vii-1`) states that if the last nonzero remainder is $1$, then the original pair $(a, b)$ is *relatively prime* (coprime). **Proposition VII.2** (`nt-euclid-proposition-vii-2`) states that otherwise, the last nonzero remainder is the greatest common measure $\\gcd(a, b)$. Notice that the exact same process works in reverse (the Extended Euclidean Algorithm) to express $\\gcd(a, b) = ax + by$ as an integer combination of $a$ and $b$, the key identity needed for unique factorization and modular inverses.",
+        "entry_ids": [
+          "nt-euclidean-algorithm",
+          "nt-euclid-proposition-vii-2",
+          "nt-principle-of-the-least",
+          "nt-euclid-proposition-vii-1"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2608.22572"
+        ],
+        "worksheet": {
+          "title": "Practicing the Euclidean Algorithm",
+          "instructions": "Show every division step explicitly and verify your final answer.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-gcd-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Use the Euclidean algorithm to compute $\\gcd(198, 126)$.",
+              "hint": "Start with $198 = 1 \\cdot 126 + 72$.",
+              "answer": "$18$",
+              "worked_solution": "Step 1: $198 = 1 \\cdot 126 + 72$. Step 2: $126 = 1 \\cdot 72 + 54$. Step 3: $72 = 1 \\cdot 54 + 18$. Step 4: $54 = 3 \\cdot 18 + 0$. The last nonzero remainder is $18$. Check: $198 = 11 \\cdot 18$ and $126 = 7 \\cdot 18$, and $\\gcd(11, 7) = 1$."
+            },
+            {
+              "problem_id": "prb-nt-gcd-core",
+              "difficulty": "core",
+              "prompt": "Find $\\gcd(89, 55)$ and back-substitute the remainders to find integers $x, y$ such that $89x + 55y = 1$.",
+              "hint": "These are consecutive Fibonacci numbers, so every quotient is $1$.",
+              "answer": "$\\gcd(89, 55) = 1$; $(x, y) = (-21, 34)$.",
+              "worked_solution": "Forward pass: $89 = 55 + 34$, $55 = 34 + 21$, $34 = 21 + 13$, $21 = 13 + 8$, $13 = 8 + 5$, $8 = 5 + 3$, $5 = 3 + 2$, $3 = 2 + 1$, $2 = 2 \\cdot 1 + 0$. So $\\gcd(89, 55) = 1$. Back-substituting: $1 = 3 - 2 = 2 \\cdot 3 - 5 = 2 \\cdot 8 - 3 \\cdot 5 = 5 \\cdot 8 - 3 \\cdot 13 = 5 \\cdot 21 - 8 \\cdot 13 = 13 \\cdot 21 - 8 \\cdot 34 = 13 \\cdot 55 - 21 \\cdot 34 = 34 \\cdot 55 - 21 \\cdot 89$. Check: $34 \\cdot 55 - 21 \\cdot 89 = 1870 - 1869 = 1$, so $(x, y) = (-21, 34)$."
+            },
+            {
+              "problem_id": "prb-nt-gcd-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove carefully that if $d \\mid a$ and $d \\mid b$, and $a = qb + r$, then $d \\mid r$. Explain why the same implication works in reverse ($d \\mid b$ and $d \\mid r \\implies d \\mid a$).",
+              "hint": "Write $a = dm$ and $b = dn$, then isolate $r = a - qb$.",
+              "answer": "$r = d(m - qn)$ shows $d \\mid r$; $a = d(qn + k)$ shows $d \\mid a$.",
+              "worked_solution": "Suppose $d \\mid a$ and $d \\mid b$. Then there exist integers $m, n$ with $a = dm$ and $b = dn$. Substituting into $r = a - qb$ gives $r = dm - q(dn) = d(m - qn)$. Since $m - qn$ is an integer, $d \\mid r$. Conversely, if $d \\mid b$ and $d \\mid r$, write $b = dn$ and $r = dk$. Then $a = qb + r = q(dn) + dk = d(qn + k)$, so $d \\mid a$. Thus $(a, b)$ and $(b, r)$ have identical sets of common divisors, and in particular identical greatest common divisors."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-unique-factorization-and-primes",
+        "order_index": 2,
+        "title": "Unique Factorization & the Infinitude of Primes",
+        "summary": "Meet the atoms of arithmetic and see two strikingly different proofs that the primes never run out.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State the Fundamental Theorem of Arithmetic and identify where Euclid's lemma is used in uniqueness.",
+          "Reconstruct Euclid's classical proof that there are infinitely many primes.",
+          "Follow Perott's counting proof (1881) using the convergence of $\\sum 1/n^m$ for $m \\ge 2$."
+        ],
+        "motivation": "Every whole number greater than $1$ breaks down into a product of prime numbers, just as every molecule breaks down into atoms. But how do we know the breakdown is *unique*, and how do we know we will never run out of new atoms? Euclid settled the infinitude question with a five-line masterpiece, and over two millennia later mathematicians found an astonishingly different proof by counting numbers that are not divisible by squares, cubes, or higher powers of primes.",
+        "common_example": {
+          "title": "Testing Euclid's Construction $N = p_1 p_2 \\cdots p_k + 1$",
+          "setup": "A common misconception is that $p_1 p_2 \\cdots p_k + 1$ must itself be prime. Let's test the first few cases!",
+          "steps": [
+            "$2 + 1 = 3$ (prime), $2 \\cdot 3 + 1 = 7$ (prime), $2 \\cdot 3 \\cdot 5 + 1 = 31$ (prime).",
+            "$2 \\cdot 3 \\cdot 5 \\cdot 7 + 1 = 211$ (prime), $2 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 11 + 1 = 2311$ (prime).",
+            "Now try the first six primes: $2 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 11 \\cdot 13 + 1 = 30031$.",
+            "Factor $30031$: $30031 = 59 \\times 509$! It is composite, yet both prime factors $59$ and $509$ are strictly *outside* the original list $\\{2, 3, 5, 7, 11, 13\\}$."
+          ],
+          "takeaway": "Euclid's proof never claims $N$ is prime; it only guarantees that *some prime factor* of $N$ is missing from the finite list."
+        },
+        "illustration": {
+          "title": "From Divisibility to Infinite Primes",
+          "caption": "The Principle of the Least guarantees existence of prime factorizations, while Euclid's lemma yields uniqueness and supports both Euclid's and Perott's proofs of infinitude.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "pol",
+              "label": "Principle of Least",
+              "sublabel": "existence of min factor",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "fta",
+              "label": "Fundamental Theorem",
+              "sublabel": "unique prime factorization",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "euc",
+              "label": "Euclid's Proof",
+              "sublabel": "p₁…p_k + 1 has new prime",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "per",
+              "label": "Perott's Proof (1881)",
+              "sublabel": "N ≤ m^r + N·Σ(1/p_i^m)",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "pol",
+              "to": "fta",
+              "label": "existence + descent",
+              "style": "solid"
+            },
+            {
+              "from": "fta",
+              "to": "euc",
+              "label": "every N > 1 has prime p",
+              "style": "solid"
+            },
+            {
+              "from": "fta",
+              "to": "per",
+              "label": "unique m-th power-free part",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "For m ≥ 2, Σ_{n=2}^∞ 1/n^m < 1 leaves positive room for m-th power-free integers"
+          ]
+        },
+        "body_markdown": "The **Fundamental Theorem of Arithmetic** (`nt-fundamental-theorem-of-arithmetic`) guarantees that every integer $n \\ge 2$ can be written as a product of prime numbers, uniquely up to reordering. Existence follows immediately from the Principle of the Least (take the least counterexample; it cannot be prime, so it factors into two smaller integers, both of which factor into primes). Uniqueness depends on **Euclid's Lemma**: if a prime $p$ divides $ab$, then $p \\mid a$ or $p \\mid b$, proved effortlessly from the GCD identity $apx + by$ from Lesson 1.\n\nOnce prime factors exist, **Euclid's proof of the infinitude of primes** (`nt-euclids-infinitude-of-primes`) is irresistible: given any finite list $p_1, \\ldots, p_r$, the number $N = p_1 \\cdots p_r + 1$ leaves remainder $1$ upon division by each $p_i$, so its smallest prime divisor cannot be on the list. By contrast, **Perott's proof** (`nt-perotts-proof-infinitude-of-primes`, 1881) uses an analytic counting idea! Fix any integer $m \\ge 2$ (say $m = 2$, square-free numbers). If there were only $r$ primes $p_1 < \\cdots < p_r$, every integer in $\\{1, \\ldots, N\\}$ would either be $m$-th power-free (at most $m^r$ choices for the exponents $0, 1, \\ldots, m-1$) or divisible by some $p_i^m$ (at most $\\lfloor N/p_i^m \\rfloor$ choices). Hence $N \\le m^r + N \\sum_{i=1}^r p_i^{-m}$. Since $\\sum_{n=2}^\\infty n^{-m} < 1$ (for $m = 2$, it is $\\pi^2/6 - 1 \\approx 0.645 < 1$), dividing by $N$ and letting $N \\to \\infty$ gives a contradiction!",
+        "entry_ids": [
+          "nt-fundamental-theorem-of-arithmetic",
+          "nt-euclids-infinitude-of-primes",
+          "nt-perotts-proof-infinitude-of-primes"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "math/0610066",
+          "2608.22572"
+        ],
+        "worksheet": {
+          "title": "Factorization & Infinite Families of Primes",
+          "instructions": "Justify each step cleanly using divisibility and inequalities.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-fta-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the prime factorization of $360$ and use it to count the total number of positive divisors of $360$.",
+              "hint": "If $n = p_1^{e_1} \\cdots p_k^{e_k}$, the number of positive divisors is $(e_1 + 1)\\cdots(e_k + 1)$.",
+              "answer": "$360 = 2^3 \\cdot 3^2 \\cdot 5^1$; $24$ positive divisors.",
+              "worked_solution": "Divide repeatedly by small primes: $360 = 2 \\cdot 180 = 2^2 \\cdot 90 = 2^3 \\cdot 45 = 2^3 \\cdot 3^2 \\cdot 5^1$. By the Fundamental Theorem of Arithmetic, every positive divisor has the form $2^a 3^b 5^c$ with $0 \\le a \\le 3$ (4 choices), $0 \\le b \\le 2$ (3 choices), and $0 \\le c \\le 1$ (2 choices). Thus there are $4 \\times 3 \\times 2 = 24$ positive divisors."
+            },
+            {
+              "problem_id": "prb-nt-fta-core",
+              "difficulty": "core",
+              "prompt": "Adapt Euclid's proof to show that there are infinitely many primes of the form $4k + 3$.",
+              "hint": "Given a finite list $p_1, \\ldots, p_r$ of primes $\\equiv 3 \\pmod 4$, consider $N = 4 p_1 \\cdots p_r - 1$.",
+              "answer": "$N \\equiv 3 \\pmod 4$ cannot be a product solely of primes $\\equiv 1 \\pmod 4$, so it has a prime factor $\\equiv 3 \\pmod 4$ not on the list.",
+              "worked_solution": "Suppose for contradiction there are only finitely many primes congruent to $3 \\pmod 4$: $p_1, \\ldots, p_r$ (the list is nonempty since $3$ is on it). Let $N = 4 p_1 \\cdots p_r - 1$. Then $N > 1$ is odd and $N \\equiv 3 \\pmod 4$. None of $p_1, \\ldots, p_r$ divides $N$ (each leaves remainder $-1$). Moreover, the product of any number of integers congruent to $1 \\pmod 4$ is again congruent to $1 \\pmod 4$. Therefore $N$ must have at least one prime factor $q \\equiv 3 \\pmod 4$, contradicting that the list was complete."
+            },
+            {
+              "problem_id": "prb-nt-fta-stretch",
+              "difficulty": "stretch",
+              "prompt": "In Perott's proof with $m = 2$, prove directly (without citing $\\pi^2/6$) that $\\sum_{n=2}^\\infty \\frac{1}{n^2} < 1$ using a telescoping sum.",
+              "hint": "Bound $\\frac{1}{n^2} < \\frac{1}{n(n-1)} = \\frac{1}{n-1} - \\frac{1}{n}$ for all $n \\ge 2$.",
+              "answer": "$\\sum_{n=2}^K \\frac{1}{n^2} < \\sum_{n=2}^K \\left(\\frac{1}{n-1} - \\frac{1}{n}\\right) = 1 - \\frac{1}{K} < 1$, and even tighter starting at $n=2$ gives $\\le 1 - \\left(\\frac{1}{2} - \\frac{1}{4}\\right) = \\frac{3}{4} < 1$.",
+              "worked_solution": "For every $n \\ge 2$, we have $n^2 > n(n-1)$, so $\\frac{1}{n^2} < \\frac{1}{n(n-1)} = \\frac{1}{n-1} - \\frac{1}{n}$. Keeping the first term $n = 2$ exact ($1/4$) and telescoping from $n = 3$ to $K$ gives $\\sum_{n=2}^K \\frac{1}{n^2} < \\frac{1}{4} + \\sum_{n=3}^K \\left(\\frac{1}{n-1} - \\frac{1}{n}\\right) = \\frac{1}{4} + \\left(\\frac{1}{2} - \\frac{1}{K}\\right) = \\frac{3}{4} - \\frac{1}{K} < \\frac{3}{4}$. Letting $K \\to \\infty$ yields $\\sum_{n=2}^\\infty \\frac{1}{n^2} \\le \\frac{3}{4} < 1$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-pythagorean-triples-geometry",
+        "order_index": 3,
+        "title": "Generating Pythagorean Triples & Sums of Two Squares",
+        "summary": "Classify all integer right triangles algebraically and discover which primes are sums of two squares.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Use Euclid's formula $a = h^2 - k^2,\\, b = 2hk,\\, c = h^2 + k^2$ to produce primitive Pythagorean triples.",
+          "Apply the difference-parameter formula $b = (a^2 - d^2)/(2d)$ for a given leg $a$ and $d = c - b$.",
+          "Connect primitive prime hypotenuses to Fermat's theorem on sums of two squares ($p \\equiv 1 \\pmod 4$)."
+        ],
+        "motivation": "Clay tablet Plimpton 322, baked in Mesopotamia nearly 3,800 years ago, lists fifteen integer right triangles including $(119, 120, 169)$ and $(12709, 13500, 18541)$! How did ancient scribes find them without trial and error? The algebraic structure of $a^2 + b^2 = c^2$ turns out to be one of the cleanest gateways in all of mathematics: it generates rational points on the unit circle, introduces modular arithmetic mod $4$, and foreshadows Fermat's celebrated theorem on which primes split as sums of two squares.",
+        "common_example": {
+          "title": "Constructing Primitive Triples from $h, k$ and from $d = c - b$",
+          "setup": "Recall Euclid's formula produces a primitive Pythagorean triple $(a, b, c)$ whenever $h > k > 0$, $\\gcd(h, k) = 1$, and $h - k$ is odd.",
+          "steps": [
+            "Set $h = 3, k = 2$ (coprime, opposite parity): $a = 3^2 - 2^2 = 5$, $b = 2(3)(2) = 12$, $c = 3^2 + 2^2 = 13$.",
+            "Check: $5^2 + 12^2 = 25 + 144 = 169 = 13^2$, and notice $d = c - b = 13 - 12 = 1$.",
+            "Verify the difference formula for $a = 5, d = 1$: $b = (a^2 - d^2)/(2d) = (25 - 1)/2 = 12$, and $c = b + 1 = 13$.",
+            "Notice the hypotenuse $c = 13$ is prime and satisfies $13 = 4(3) + 1 = 3^2 + 2^2$, exactly matching Fermat's theorem!"
+          ],
+          "takeaway": "Pythagorean triples link three viewpoints at once: right-triangle geometry, difference-of-squares factoring, and primes congruent to $1 \\pmod 4$."
+        },
+        "illustration": {
+          "title": "Right Triangle & Unit-Circle Geometry of (5, 12, 13)",
+          "caption": "Scaling a primitive Pythagorean triple $(a, b, c)$ by $1/c$ yields a rational point $(a/c, b/c)$ on the unit circle $x^2 + y^2 = 1$, parameterized by slope $t = k/h$.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "o",
+              "label": "O (0, 0)",
+              "sublabel": "right angle",
+              "tier": 1,
+              "x": 0.2,
+              "y": 0.78,
+              "highlight": false
+            },
+            {
+              "id": "p",
+              "label": "A (5, 0)",
+              "sublabel": "a = h² − k² = 5",
+              "tier": 1,
+              "x": 0.56,
+              "y": 0.78,
+              "highlight": false
+            },
+            {
+              "id": "q",
+              "label": "B (5, 12)",
+              "sublabel": "b = 2hk = 12",
+              "tier": 2,
+              "x": 0.56,
+              "y": 0.2,
+              "highlight": true
+            },
+            {
+              "id": "m",
+              "label": "c = h² + k² = 13",
+              "sublabel": "prime ≡ 1 (mod 4)",
+              "tier": 2,
+              "x": 0.34,
+              "y": 0.44,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "o",
+              "to": "p",
+              "label": "leg a = 5",
+              "style": "solid"
+            },
+            {
+              "from": "p",
+              "to": "q",
+              "label": "leg b = 12",
+              "style": "solid"
+            },
+            {
+              "from": "o",
+              "to": "q",
+              "label": "c = 13",
+              "style": "solid"
+            },
+            {
+              "from": "m",
+              "to": "q",
+              "label": "d = c − b = 1",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "h = 3, k = 2  ⇒  (5, 12, 13)",
+            "All primitive triples satisfy: 3 | ab, 4 | ab, and 5 | abc"
+          ]
+        },
+        "body_markdown": "Starting from the **Pythagorean Theorem** (`nt-pythagorean-theorem`), $a^2 + b^2 = c^2$, a triple of positive integers $(a, b, c)$ is *primitive* if $\\gcd(a, b, c) = 1$. **Euclid's formula** (`nt-euclids-formula-pythagorean-triples`) states that every primitive triple (up to swapping legs $a, b$) has the form $a = h^2 - k^2$, $b = 2hk$, $c = h^2 + k^2$ with $h > k > 0$, $\\gcd(h, k) = 1$, and $h \\not\\equiv k \\pmod 2$. A complementary parameterization fixes the difference $d = c - b$ (`nt-pythagorean-triples-arbitrary-d`): rewriting $a^2 = c^2 - b^2 = d(2b + d)$ shows that when $a, d$ have the same parity and $d \\mid a^2$, then $b = (a^2 - d^2)/(2d)$ and $c = b + d$ always form a Pythagorean triple.\n\nBecause the hypotenuse of every primitive triple satisfies $c = h^2 + k^2$, prime hypotenuses are odd primes that can be written as a sum of two squares. **Fermat's Theorem on the Sums of Two Squares** (`nt-fermats-theorem-sums-of-two-squares`) identifies them completely: an odd prime $p$ equals $h^2 + k^2$ if and only if $p \\equiv 1 \\pmod 4$. (One direction is immediate: squares mod $4$ are only $0$ and $1$, so the sum of two squares can never be $3 \\pmod 4$!)",
+        "entry_ids": [
+          "nt-pythagorean-theorem",
+          "nt-euclids-formula-pythagorean-triples",
+          "nt-pythagorean-triples-arbitrary-d",
+          "nt-fermats-theorem-sums-of-two-squares"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2107.06891"
+        ],
+        "worksheet": {
+          "title": "Triples, Differences & Two Squares",
+          "instructions": "Show your factoring and modular arithmetic checks clearly.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-pt-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the primitive Pythagorean triple generated by Euclid's formula with $h = 5, k = 2$. Check that it is primitive.",
+              "hint": "Compute $h^2 - k^2$, $2hk$, and $h^2 + k^2$.",
+              "answer": "$(21, 20, 29)$",
+              "worked_solution": "Compute $a = 5^2 - 2^2 = 25 - 4 = 21$, $b = 2 \\cdot 5 \\cdot 2 = 20$, and $c = 5^2 + 2^2 = 25 + 4 = 29$. Check: $21^2 + 20^2 = 441 + 400 = 841 = 29^2$. Since $\\gcd(20, 21) = 1$, the triple is primitive."
+            },
+            {
+              "problem_id": "prb-nt-pt-core",
+              "difficulty": "core",
+              "prompt": "Use the arbitrary-$d$ construction $b = (a^2 - d^2)/(2d)$ to find *all* Pythagorean triples $(a, b, c)$ with $a = 15$ and $b > 0$ (letting $d = c - b$).",
+              "hint": "Find all odd divisors $d$ of $15^2 = 225$ with $d < 15$.",
+              "answer": "$(15, 112, 113)$, $(15, 36, 39)$, and $(15, 20, 25)$.",
+              "worked_solution": "Since $a = 15$ is odd, we need odd positive divisors $d$ of $15^2 = 225$ such that $b = (225 - d^2)/(2d) > 0$, i.e., $d < 15$. The odd divisors of $225$ less than $15$ are $d = 1, 3, 5, 9$. For $d = 1$: $b = (225 - 1)/2 = 112, c = 113$ (primitive). For $d = 3$: $b = (225 - 9)/6 = 36, c = 39$ (scaled $(5,12,13)$). For $d = 5$: $b = (225 - 25)/10 = 20, c = 25$ (scaled $(3,4,5)$). For $d = 9$: $b = (225 - 81)/18 = 8, c = 17$ (same triple as $(8, 15, 17)$ with legs swapped). All three satisfy $15^2 + b^2 = c^2$."
+            },
+            {
+              "problem_id": "prb-nt-pt-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove that in every primitive Pythagorean triple $(a, b, c)$, at least one of the legs $a$ or $b$ is divisible by $3$.",
+              "hint": "Check the possible values of $x^2 \\pmod 3$ for any integer $x$.",
+              "answer": "Squares mod $3$ are only $0, 1$. If $3 \\nmid a$ and $3 \\nmid b$, then $a^2 + b^2 \\equiv 1 + 1 = 2 \\pmod 3$, which cannot be a square $c^2$.",
+              "worked_solution": "Every integer satisfies $x \\equiv 0, 1,$ or $2 \\pmod 3$, so $x^2 \\equiv 0$ or $1 \\pmod 3$. Suppose for contradiction that neither $a$ nor $b$ is divisible by $3$. Then $a^2 \\equiv 1 \\pmod 3$ and $b^2 \\equiv 1 \\pmod 3$, so $c^2 = a^2 + b^2 \\equiv 1 + 1 = 2 \\pmod 3$. This is impossible since no square is congruent to $2 \\pmod 3$. Hence $3 \\mid a$ or $3 \\mid b$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-incommensurability-and-prime-density",
+        "order_index": 4,
+        "title": "Incommensurability, the Basel Problem & Prime Density",
+        "summary": "See what happens when the Euclidean algorithm never stops, and how infinite series measure the thinning of primes.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Recognize why an infinite anthyphairesis proves two magnitudes (or musical ratios) are incommensurable.",
+          "State the Basel problem result $\\sum_{n=1}^\\infty 1/n^2 = \\pi^2/6$ and its consequence for $\\zeta(m)$ with $m \\ge 2$.",
+          "Interpret the Prime Number Theorem $\\pi(N) \\sim N / \\ln N$ qualitatively and numerically."
+        ],
+        "motivation": "In Lesson 1, we saw that the Euclidean algorithm on any two whole numbers *always* terminates. What happens when the Greeks tried the same geometric cut-and-subtract process on the diagonal and side of a square, or on the musical octave ($2/1$) and fifth ($3/2$)? It looped forever! That shock birthed the concept of irrationality, while centuries later Euler's evaluation of $\\sum 1/n^2 = \\pi^2/6$ and the Prime Number Theorem showed how analysis captures the global rhythm of the primes.",
+        "common_example": {
+          "title": "Comparing $\\pi(N)$ Against $N / \\ln N$",
+          "setup": "Let $\\pi(N)$ be the number of primes $\\le N$. The Prime Number Theorem asserts $\\pi(N) \\sim N / \\ln N$, meaning the ratio $\\pi(N) / (N / \\ln N) \\to 1$ as $N \\to \\infty$.",
+          "steps": [
+            "At $N = 100$: $\\pi(100) = 25$, while $100 / \\ln 100 \\approx 21.7$ (ratio $\\approx 1.15$).",
+            "At $N = 1000$: $\\pi(1000) = 168$, while $1000 / \\ln 1000 \\approx 144.8$ (ratio $\\approx 1.16$).",
+            "At $N = 10^6$: $\\pi(10^6) = 78{,}498$, while $10^6 / \\ln(10^6) \\approx 72{,}382$ (ratio $\\approx 1.08$).",
+            "The *density* $\\pi(N)/N \\approx 1/\\ln N$ steadily approaches $0$: primes become rarer as numbers grow, though never running out."
+          ],
+          "takeaway": "Individual primes appear erratically, yet their large-scale count follows the smooth analytic law $N / \\ln N$."
+        },
+        "illustration": {
+          "title": "Prime Density Decay: $1/\\ln(N)$",
+          "caption": "The Prime Number Theorem predicts that the fraction of integers up to $N$ that are prime decays gently like $1/\\ln(N)$, approaching $0$ yet remaining nonzero at every scale.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "1 / ln(N)",
+              "points": [
+                [
+                  10,
+                  0.434
+                ],
+                [
+                  50,
+                  0.256
+                ],
+                [
+                  100,
+                  0.217
+                ],
+                [
+                  250,
+                  0.181
+                ],
+                [
+                  500,
+                  0.161
+                ],
+                [
+                  1000,
+                  0.145
+                ],
+                [
+                  2500,
+                  0.128
+                ],
+                [
+                  5000,
+                  0.117
+                ],
+                [
+                  10000,
+                  0.109
+                ]
+              ]
+            },
+            {
+              "label": "Exact π(N)/N (selected)",
+              "points": [
+                [
+                  10,
+                  0.4
+                ],
+                [
+                  50,
+                  0.3
+                ],
+                [
+                  100,
+                  0.25
+                ],
+                [
+                  1000,
+                  0.168
+                ],
+                [
+                  10000,
+                  0.123
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "π(100)/100 = 0.25 vs 1/ln(100) ≈ 0.217",
+            "π(10000)/10000 = 0.1229 vs 1/ln(10000) ≈ 0.1086"
+          ]
+        },
+        "body_markdown": "When anthyphairesis is transferred from natural numbers to geometric lengths, it tests *commensurability*. For the **diagonal and side of a square** (`nt-incommensurability-square-diagonal`), subtracting the side $s$ from the diagonal $d$ leaves $d - s$, and repeating the process produces a strictly smaller square whose diagonal-to-side ratio is identical! Because the process reproduces itself indefinitely without terminating, there is no common measure: $\\sqrt{2}$ is irrational. Likewise, the multiplicative anthyphairesis of the **octave ($2/1$) and the fifth ($3/2$)** (`nt-incommensurability-octave-fifth`) alternates between powers of $2$ and powers of $3$ forever, proving no stack of perfect fifths ever exactly equals a stack of octaves.\n\nMoving from Greek ratios to infinite series, Leonhard Euler solved the **Basel problem** (`nt-basel-problem`, 1735) by proving $\\sum_{n=1}^\\infty 1/n^2 = \\pi^2/6 < 2$, which implies $\\sum_{n=1}^\\infty 1/n^m \\in (1, 2)$ for every integer $m \\ge 2$, the exact analytic input that makes Perott's proof work! At the global scale of the primes, the **Prime Number Theorem** (`nt-prime-number-theorem`) sharpens Euclid's infinitude of primes into the asymptotic formula $\\pi(N) \\sim N / \\ln N$, showing that primes thin out at a logarithmic pace.",
+        "entry_ids": [
+          "nt-incommensurability-square-diagonal",
+          "nt-incommensurability-octave-fifth",
+          "nt-basel-problem",
+          "nt-prime-number-theorem"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2608.22572",
+          "math/0610066"
+        ],
+        "worksheet": {
+          "title": "Irrationality, Series & Prime Density",
+          "instructions": "Explain both geometric/musical and analytic arguments clearly.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-inc-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using the Prime Number Theorem estimate $\\pi(N) \\approx N / \\ln N$, estimate how many primes lie between $1$ and $e^{10} \\approx 22{,}026$.",
+              "hint": "Substitute $N = e^{10}$ so $\\ln N = 10$.",
+              "answer": "Approximately $2{,}203$ primes.",
+              "worked_solution": "By the Prime Number Theorem, $\\pi(e^{10}) \\approx \\frac{e^{10}}{\\ln(e^{10})} = \\frac{e^{10}}{10} \\approx \\frac{22{,}026}{10} \\approx 2{,}203$ primes."
+            },
+            {
+              "problem_id": "prb-nt-inc-core",
+              "difficulty": "core",
+              "prompt": "Prove that no positive integers $a, b$ satisfy $(3/2)^a = 2^b$ (so no stack of perfect fifths ever matches a stack of octaves).",
+              "hint": "Clear denominators and apply the Fundamental Theorem of Arithmetic.",
+              "answer": "$3^a = 2^{a+b}$ violates unique prime factorization since $a > 0$ makes the left side divisible by $3$ and the right side only by $2$.",
+              "worked_solution": "Rewrite $(3/2)^a = 2^b$ as $3^a = 2^{a+b}$. Since $a, b$ are positive integers, the left-hand side is divisible by the prime $3$, whereas the right-hand side is a power of $2$ whose only prime factor is $2$. By the Fundamental Theorem of Arithmetic, this is impossible."
+            },
+            {
+              "problem_id": "prb-nt-inc-stretch",
+              "difficulty": "stretch",
+              "prompt": "Use the geometric self-similarity of a square with side $s$ and diagonal $d$ (constructing a smaller right triangle with legs $d - s, d - s$ and hypotenuse $2s - d$) to prove that the anthyphairesis of $(d, s)$ never terminates.",
+              "hint": "Compute the first two subtraction steps on $(d, s)$ and show the ratio repeats exactly.",
+              "answer": "After subtracting $s$ once and $d - s$ twice, the ratio $(d - s)/(2s - d)$ equals $\\sqrt{2} + 1 = s/(d - s)$, so the process loops forever.",
+              "worked_solution": "Let $d_0 = d = s\\sqrt{2}$ and $s_0 = s$. Step 1: since $1 < \\sqrt{2} < 2$, we have $s_0 < d_0 < 2s_0$, so subtracting $s_0$ once gives remainder $s_1 = d_0 - s_0 = s(\\sqrt{2} - 1)$. Step 2: compute the ratio $s_0 / s_1 = 1/(\\sqrt{2} - 1) = \\sqrt{2} + 1$. Thus subtracting $s_1$ *twice* from $s_0$ leaves remainder $s_2 = s_0 - 2s_1 = s(3 - 2\\sqrt{2}) = s(\\sqrt{2} - 1)^2$. Notice $s_1 / s_2 = \\frac{\\sqrt{2}-1}{(\\sqrt{2}-1)^2} = \\frac{1}{\\sqrt{2}-1} = \\sqrt{2} + 1$, the exact same ratio! By induction, the quotient $2$ repeats forever (the continued fraction $\\sqrt{2} = [1; 2, 2, 2, \\ldots]$), so the algorithm never terminates and $d, s$ are incommensurable."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-nt-analytic-arithmetic-and-langlands",
+    "title": "Primes, Elliptic Curves & the Langlands Program",
+    "subtitle": "From the Circle Method and Riemann Hypothesis to rational points and Langlands duality",
+    "description": "A research-frontier tour of the grand landmarks of modern number theory. Learners trace how Fourier analysis conquers the ternary Goldbach conjecture, how Robin's inequality translates the Riemann Hypothesis into elementary divisor sums, how quantitative Mordell theorems approach Birch–Swinnerton-Dyer, and how the Langlands program unifies number theory, geometry, and representation theory.",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "course_level": "research_frontier",
+    "track": "Number Theory",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Undergraduate number theory, complex analysis, and exposure to groups/representations or algebraic curves.",
+    "prerequisite_course_ids": [
+      "crs-nt-euclid-primes-and-triples"
+    ],
+    "learning_outcomes": [
+      "Explain the major-arc / minor-arc decomposition in the Hardy–Littlewood circle method for ternary Goldbach.",
+      "State Robin's theorem and Caveney–Nicolas–Sondow's reformulation of the Riemann Hypothesis.",
+      "Connect Mordell's finite generation theorem, quantitative point bounds, and the Birch–Swinnerton-Dyer conjecture.",
+      "Contrast the classical Satake isomorphism with the geometric Satake equivalence inside the Langlands program."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-nt-circle-method-goldbach",
+        "order_index": 1,
+        "title": "The Circle Method & the Ternary Goldbach Theorem",
+        "summary": "Translate prime-sum counting into an integral over the circle $\\mathbb{R}/\\mathbb{Z}$ and separate signal from noise.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Write the number of representations $n = p_1 + p_2 + p_3$ as a Fourier integral on $\\mathbb{R}/\\mathbb{Z}$.",
+          "Distinguish major arcs (close to rationals with small denominator) from minor arcs.",
+          "Summarize how Helfgott turned Vinogradov's asymptotic theorem into the unconditional Ternary Goldbach Theorem."
+        ],
+        "motivation": "In 1742, Christian Goldbach conjectured in a letter to Euler that every odd integer greater than $5$ is the sum of three primes (for instance, $7 = 2 + 2 + 3$ and $21 = 3 + 7 + 11$). Unlike multiplicative questions about primes, *additive* questions resist unique factorization completely. Hardy and Littlewood invented an astonishing workaround: encode the primes as a wave on the unit circle, cube the wave, and integrate! The main contribution comes from tiny arcs near simple fractions, while the rest cancels out like static.",
+        "common_example": {
+          "title": "Encoding $n = p_1 + p_2 + p_3$ via Orthogonality",
+          "setup": "Define the exponential sum over primes up to $N$: $S(\\alpha) = \\sum_{p \\le N} (\\log p)\\, e^{2\\pi i p \\alpha}$, using the orthogonality relation $\\int_0^1 e^{2\\pi i m \\alpha}\\,d\\alpha = \\mathbf{1}_{m=0}$.",
+          "steps": [
+            "Cube $S(\\alpha)$: $S(\\alpha)^3 = \\sum_{p_1, p_2, p_3 \\le N} (\\log p_1)(\\log p_2)(\\log p_3)\\, e^{2\\pi i (p_1 + p_2 + p_3)\\alpha}$.",
+            "Multiply by $e^{-2\\pi i n \\alpha}$ and integrate over $\\alpha \\in [0, 1]$.",
+            "By orthogonality, only triples with $p_1 + p_2 + p_3 = n$ survive, giving the weighted count $R(n) = \\sum_{p_1 + p_2 + p_3 = n} (\\log p_1)(\\log p_2)(\\log p_3)$.",
+            "Split $[0, 1] = \\mathfrak{M} \\sqcup \\mathfrak{m}$ into *major arcs* (near $a/q$ with small $q$) supplying the positive main term, and *minor arcs* bounded by cancellation estimates."
+          ],
+          "takeaway": "The circle method converts an impossible combinatorial counting problem into an analytic estimate of wave interference."
+        },
+        "illustration": {
+          "title": "Major Arcs vs. Minor Arcs on the Circle $\\mathbb{R}/\\mathbb{Z}$",
+          "caption": "Near rational numbers $a/q$ with small denominator $q$ (highlighted), prime residue-class bias produces coherent peaks of $S(\\alpha)$. Away from them lie the minor arcs, where cancellation keeps $|S(\\alpha)|$ small.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 0.0,
+              "label": "0/1 (major)",
+              "highlight": true
+            },
+            {
+              "x": 0.17,
+              "label": "minor arc",
+              "highlight": false
+            },
+            {
+              "x": 0.33,
+              "label": "1/3 (major)",
+              "highlight": true
+            },
+            {
+              "x": 0.5,
+              "label": "1/2 (major)",
+              "highlight": true
+            },
+            {
+              "x": 0.67,
+              "label": "2/3 (major)",
+              "highlight": true
+            },
+            {
+              "x": 0.83,
+              "label": "minor arc",
+              "highlight": false
+            },
+            {
+              "x": 1.0,
+              "label": "1/1 (major)",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "∫_M S(α)³ e(-nα) dα  ≈  main term (positive for odd n)",
+            "|∫_m S(α)³ e(-nα) dα|  ≤  (max_{α∈m} |S(α)|) · ∫_0^1 |S(α)|² dα"
+          ]
+        },
+        "body_markdown": "The **Hardy–Littlewood circle method** (`nt-hardy-littlewood-circle-method`) transforms additive problems on $\\mathbb{Z}$ into integrals over the circle $\\mathbb{R}/\\mathbb{Z}$. For **Vinogradov's three-primes theorem** (`nt-vinogradovs-three-primes-theorem`, 1937), the method proves that every sufficiently large odd integer $n > C$ is a sum of three primes: the major arcs yield a positive main term proportional to $n^2 \\mathfrak{S}(n)$ (where $\\mathfrak{S}(n)$ is the *singular series* encoding congruence conditions mod every prime $p$), while the minor arcs are controlled by bounding $\\max_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|$ together with Parseval's identity and the **large sieve inequality** (`nt-large-sieve-inequality`).\n\nFor 76 years, Vinogradov's constant $C$ remained astronomically large ($C > 10^{1300}$). In 2013, Harald Helfgott proved the full **ternary Goldbach conjecture** (`nt-ternary-goldbach-conjecture`), that every odd $n > 5$ is a sum of three primes, by replacing classical bounds with explicit, log-free minor-arc estimates (`br-ag-032`), carefully chosen smoothing weights, and a numerical check (with David Platt) for all odd $n \\le 8.875 \\times 10^{30}$ (bringing the analytic threshold down to $n \\ge 10^{27}$).",
+        "entry_ids": [
+          "nt-hardy-littlewood-circle-method",
+          "nt-vinogradovs-three-primes-theorem",
+          "nt-ternary-goldbach-conjecture",
+          "nt-large-sieve-inequality"
+        ],
+        "bridge_ids": [
+          "br-ag-032"
+        ],
+        "paper_ids": [
+          "1404.2224"
+        ],
+        "worksheet": {
+          "title": "Circle Method Mechanics",
+          "instructions": "Use orthogonality of $e(m\\alpha) = e^{2\\pi i m \\alpha}$ and elementary parity reasoning.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-cm-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Prove the orthogonality identity $\\int_0^1 e^{2\\pi i m \\alpha}\\,d\\alpha = 1$ if $m = 0$, and $0$ for every nonzero integer $m$.",
+              "hint": "Evaluate the antiderivative $\\frac{e^{2\\pi i m \\alpha}}{2\\pi i m}$ from $0$ to $1$.",
+              "answer": "$1$ for $m = 0$; $\\frac{e^{2\\pi i m} - 1}{2\\pi i m} = 0$ for $m \\neq 0$.",
+              "worked_solution": "If $m = 0$, the integrand is identically $1$, so $\\int_0^1 1\\,d\\alpha = 1$. If $m \\in \\mathbb{Z} \\setminus \\{0\\}$, an antiderivative is $\\frac{e^{2\\pi i m \\alpha}}{2\\pi i m}$. Evaluating at the endpoints gives $\\frac{e^{2\\pi i m} - e^0}{2\\pi i m} = \\frac{1 - 1}{2\\pi i m} = 0$, since $e^{2\\pi i m} = 1$ for every integer $m$."
+            },
+            {
+              "problem_id": "prb-nt-cm-core",
+              "difficulty": "core",
+              "prompt": "Show why the minor-arc contribution obeys $\\left|\\int_{\\mathfrak{m}} S(\\alpha)^3 e(-n\\alpha)\\,d\\alpha\\right| \\le \\left(\\sup_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|\\right) \\cdot \\sum_{p \\le N} (\\log p)^2$.",
+              "hint": "Pull out the supremum of one factor of $|S(\\alpha)|$, extend the remaining integral to $[0, 1]$, and apply Parseval's identity.",
+              "answer": "Bounding $|S(\\alpha)|^3 \\le \\sup_{\\mathfrak{m}}|S| \\cdot |S(\\alpha)|^2$ and using $\\int_0^1 |S(\\alpha)|^2\\,d\\alpha = \\sum_{p \\le N} (\\log p)^2$ completes the proof.",
+              "worked_solution": "By the triangle inequality and $|e(-n\\alpha)| = 1$, $\\left|\\int_{\\mathfrak{m}} S(\\alpha)^3 e(-n\\alpha)\\,d\\alpha\\right| \\le \\int_{\\mathfrak{m}} |S(\\alpha)|^3\\,d\\alpha \\le (\\sup_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|) \\int_{\\mathfrak{m}} |S(\\alpha)|^2\\,d\\alpha \\le (\\sup_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|) \\int_0^1 |S(\\alpha)|^2\\,d\\alpha$. By orthogonality (Parseval), $\\int_0^1 |S(\\alpha)|^2\\,d\\alpha = \\sum_{p \\le N} (\\log p)^2$. Thus any saving over the trivial bound $\\sup |S| \\ll N$ beats the main term of order $N^2$!"
+            },
+            {
+              "problem_id": "prb-nt-cm-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the Binary Goldbach conjecture (every even $n > 2$ is $p_1 + p_2$) implies the Ternary Goldbach conjecture, and briefly explain why the circle method handles 3 primes much more easily than 2.",
+              "hint": "For odd $n > 5$, subtract $3$. For the circle method, compare the exponent in $|S(\\alpha)|^3$ versus $|S(\\alpha)|^2$.",
+              "answer": "Write $n = (n-3) + 3$. In the circle method, $S^3$ leaves a spare factor $\\sup_{\\mathfrak{m}}|S|$ to save over $L^2$, whereas $S^2$ has no spare factor.",
+              "worked_solution": "If every even integer $> 2$ is a sum of two primes, then for any odd $n > 5$, the integer $n - 3$ is even and $> 2$, so $n - 3 = p_1 + p_2$ gives $n = p_1 + p_2 + 3$. Analytically, the circle method succeeds for ternary Goldbach because $S(\\alpha)^3$ splits into an $L^\\infty$ factor (on minor arcs) times an $L^2$ factor (controlled by Parseval). For binary Goldbach, $\\int_{\\mathfrak{m}} S(\\alpha)^2 e(-n\\alpha)\\,d\\alpha$ has only two factors. There is no spare $L^\\infty$ factor to extract smallness on the minor arcs, leaving only an $L^2$ bound of the same size as the main term."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-rh-and-robins-criterion",
+        "order_index": 2,
+        "title": "The Riemann Hypothesis & Robin's Divisor Criterion",
+        "summary": "See how a question about complex zeros of $\\zeta(s)$ transforms into an elementary inequality on $\\sigma(n)$.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Riemann Hypothesis for $\\zeta(s)$ and its qualitative connection to the error term in the Prime Number Theorem.",
+          "Define Robin's function $G(n) = \\sigma(n)/(n \\ln\\ln n)$ and state Gronwall's and Robin's theorems.",
+          "Explain the Caveney–Nicolas–Sondow reformulation via extraordinary numbers."
+        ],
+        "motivation": "The **Riemann Hypothesis**, which states that every non-trivial zero of the Riemann zeta function $\\zeta(s)$ lies on the critical line $\\mathrm{Re}(s) = 1/2$, is widely considered the greatest open problem in mathematics. It sounds hopelessly analytic, yet in 1984 Guy Robin proved an astonishing equivalence using only the *sum-of-divisors* function $\\sigma(n) = \\sum_{d \\mid n} d$! If you could prove the elementary inequality $\\sigma(n) < e^\\gamma n \\ln\\ln n$ for all integers $n > 5040$, you would instantly win a Millennium Prize.",
+        "common_example": {
+          "title": "Testing Robin's Inequality at $n = 5040$",
+          "setup": "Here $\\gamma \\approx 0.57721566$ is the Euler–Mascheroni constant, so $e^\\gamma \\approx 1.7810724$, and $G(n) = \\sigma(n)/(n \\ln\\ln n)$.",
+          "steps": [
+            "Factor $5040 = 2^4 \\cdot 3^2 \\cdot 5 \\cdot 7$ (a classic colossally abundant number).",
+            "Compute $\\sigma(5040)$ multiplicatively: $\\sigma(2^4)\\sigma(3^2)\\sigma(5)\\sigma(7) = 31 \\cdot 13 \\cdot 6 \\cdot 8 = 19{,}344$.",
+            "Evaluate $\\ln 5040 \\approx 8.52516$, so $\\ln\\ln 5040 \\approx 2.14302$.",
+            "Divide: $G(5040) = 19{,}344 / (5040 \\times 2.14302) \\approx 1.79097 > 1.78107 = e^\\gamma$!"
+          ],
+          "takeaway": "$5040$ is the *last known* violation of Robin's inequality. The Riemann Hypothesis asserts there is no violation anywhere beyond it."
+        },
+        "illustration": {
+          "title": "Robin's Function $G(n)$ vs. the Threshold $e^\\gamma$",
+          "caption": "Gronwall's theorem guarantees $\\limsup_{n \\to \\infty} G(n) = e^\\gamma \\approx 1.7811$. Robin's theorem states that RH holds iff $G(n)$ stays strictly below this horizontal asymptote for every $n > 5040$.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "e^γ threshold ≈ 1.7811",
+              "points": [
+                [
+                  10,
+                  1.7811
+                ],
+                [
+                  100,
+                  1.7811
+                ],
+                [
+                  1000,
+                  1.7811
+                ],
+                [
+                  5040,
+                  1.7811
+                ],
+                [
+                  10080,
+                  1.7811
+                ],
+                [
+                  55440,
+                  1.7811
+                ]
+              ]
+            },
+            {
+              "label": "G(n) at selected highly composite n",
+              "points": [
+                [
+                  12,
+                  2.559
+                ],
+                [
+                  60,
+                  1.988
+                ],
+                [
+                  360,
+                  1.832
+                ],
+                [
+                  1260,
+                  1.803
+                ],
+                [
+                  2520,
+                  1.806
+                ],
+                [
+                  5040,
+                  1.791
+                ],
+                [
+                  10080,
+                  1.755
+                ],
+                [
+                  55440,
+                  1.751
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "Last known exception: G(5040) ≈ 1.7910 > e^γ",
+            "G(10080) ≈ 1.755 < e^γ"
+          ]
+        },
+        "body_markdown": "The **Riemann Hypothesis** (`nt-riemann-hypothesis`) asserts that every zero $s$ of the analytic continuation of $\\zeta(s) = \\sum_{n=1}^\\infty n^{-s}$ in the critical strip $0 < \\mathrm{Re}(s) < 1$ satisfies $\\mathrm{Re}(s) = 1/2$. Equivalently, the error in the Prime Number Theorem satisfies $|\\pi(x) - \\mathrm{Li}(x)| = O(\\sqrt{x} \\ln x)$, the smallest possible fluctuation allowed by the explicit formula.\n\nIn 1913, **Gronwall's theorem** (`nt-gronwalls-theorem`) established the sharp asymptotic ceiling for the sum-of-divisors function: $\\limsup_{n \\to \\infty} G(n) = e^\\gamma$, where $G(n) = \\sigma(n)/(n \\ln\\ln n)$. Building on Mertens' third theorem and the explicit formula for $\\psi(x)$, **Robin's theorem** (`nt-robins-theorem`, 1984) proved that RH is equivalent to $G(n) < e^\\gamma$ for all $n > 5040$. In 2011, the **Caveney–Nicolas–Sondow theorem** (`nt-caveney-nicolas-sondow-theorem`) eliminated even the constant $e^\\gamma$ and the bound $5040$: call a composite integer $N$ *extraordinary* if $G(N) \\ge G(N/p)$ for all prime factors $p \\mid N$ and $G(N) \\ge G(aN)$ for all $a \\ge 1$; then RH holds if and only if $4$ is the *only* extraordinary number.",
+        "entry_ids": [
+          "nt-riemann-hypothesis",
+          "nt-gronwalls-theorem",
+          "nt-robins-theorem",
+          "nt-caveney-nicolas-sondow-theorem"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "1110.5078"
+        ],
+        "worksheet": {
+          "title": "Divisor Sums & Robin's Criterion",
+          "instructions": "Recall $\\sigma(n)$ is multiplicative: for coprime $m, n$, $\\sigma(mn) = \\sigma(m)\\sigma(n)$.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-rh-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute $\\sigma(360)$ using the prime factorization $360 = 2^3 \\cdot 3^2 \\cdot 5$.",
+              "hint": "Use $\\sigma(p^k) = 1 + p + \\cdots + p^k = \\frac{p^{k+1} - 1}{p - 1}$.",
+              "answer": "$1170$",
+              "worked_solution": "By multiplicativity, $\\sigma(360) = \\sigma(2^3)\\sigma(3^2)\\sigma(5) = (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5) = 15 \\cdot 13 \\cdot 6 = 1170$."
+            },
+            {
+              "problem_id": "prb-nt-rh-core",
+              "difficulty": "core",
+              "prompt": "Prove that for every prime power $p^k$, the ratio $\\frac{\\sigma(p^k)}{p^k}$ is strictly less than $\\frac{p}{p - 1}$, and explain why large values of $\\sigma(n)/n$ favor products of many *small* distinct primes.",
+              "hint": "Sum the geometric series $1 + p^{-1} + \\cdots + p^{-k}$.",
+              "answer": "$\\frac{\\sigma(p^k)}{p^k} = \\frac{1 - p^{-(k+1)}}{1 - p^{-1}} < \\frac{p}{p-1}$, which is largest when $p$ is small (e.g., $2$ for $p=2$ vs. $1.01$ for $p=101$).",
+              "worked_solution": "Divide $\\sigma(p^k) = \\frac{p^{k+1} - 1}{p - 1}$ by $p^k$ to obtain $\\frac{\\sigma(p^k)}{p^k} = \\frac{p - p^{-k}}{p - 1} = \\frac{p}{p-1}(1 - p^{-(k+1)}) < \\frac{p}{p-1}$. Since $\\frac{p}{p-1} = 1 + \\frac{1}{p-1}$ decreases sharply as $p$ increases, maximizing $\\sigma(n)/n$ relative to $n$ favors including small primes (like $2, 3, 5, 7$) with moderate exponents rather than large primes."
+            },
+            {
+              "problem_id": "prb-nt-rh-stretch",
+              "difficulty": "stretch",
+              "prompt": "Verify that Robin's inequality fails at $n = 4$ ($G(4) > e^\\gamma$), and explain why a hypothetical counterexample $n > 5040$ to Robin's inequality would automatically disprove the Riemann Hypothesis.",
+              "hint": "Compute $\\sigma(4) = 7$, $\\ln\\ln 4 \\approx 0.3266$. For the second part, invoke the direction $\\mathrm{RH} \\implies G(n) < e^\\gamma\\; (\\forall n > 5040)$.",
+              "answer": "$G(4) = 7 / (4 \\cdot 0.3266) \\approx 5.36 > 1.7811$. Any single $n > 5040$ with $G(n) \\ge e^\\gamma$ refutes RH by contraposition of Robin's theorem.",
+              "worked_solution": "For $n = 4$, the divisors are $1, 2, 4$, so $\\sigma(4) = 7$. Since $\\ln 4 \\approx 1.3863$ and $\\ln\\ln 4 \\approx 0.3266$, we get $G(4) = \\frac{7}{4 \\times 0.3266} \\approx 5.358 > e^\\gamma \\approx 1.7811$. For the logical implication, Robin's theorem is an *if and only if*: RH $\\iff (\\forall n > 5040,\\, G(n) < e^\\gamma)$. Thus exhibiting even one integer $n > 5040$ with $G(n) \\ge e^\\gamma$ is a complete disproof of the Riemann Hypothesis."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-rational-points-and-bsd",
+        "order_index": 3,
+        "title": "Rational Points on Curves: Mordell, Uniformity & BSD",
+        "summary": "Explore the dramatic contrast between genus $1$ (elliptic curves) and genus $g \\ge 2$ (finite rational points).",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Describe the chord-and-tangent group law and Mordell's theorem for elliptic curves over $\\mathbb{Q}$.",
+          "Compare Faltings's/Mordell's theorem for genus $g \\ge 2$ with recent quantitative bounds depending only on $g$ and rank $r$.",
+          "State the Birch and Swinnerton-Dyer conjecture equating algebraic rank with the order of vanishing of $L(E, s)$ at $s = 1$."
+        ],
+        "motivation": "How many rational solutions $(x, y) \\in \\mathbb{Q}^2$ lie on a smooth polynomial curve $F(x, y) = 0$? The answer hinges entirely on the curve's *genus* $g$ (the number of holes in its complex surface). For $g = 0$ (lines and circles), there are either none or infinitely many easily parameterized solutions. For $g = 1$ (elliptic curves), the points form a finitely generated abelian group! For $g \\ge 2$, Faltings proved there are always only *finitely* many, and in 2026 explicit bounds depending purely on $g$ and the Jacobian rank became reality.",
+        "common_example": {
+          "title": "Adding Rational Points on $E : y^2 = x^3 - 2$",
+          "setup": "On the elliptic curve $y^2 = x^3 - 2$, the point $P = (3, 5)$ satisfies $5^2 = 25 = 27 - 2 = 3^3 - 2$.",
+          "steps": [
+            "Implicitly differentiate $y^2 = x^3 - 2$: $2y\\,y' = 3x^2$, so the tangent slope at $P = (3, 5)$ is $m = \\frac{3(9)}{2(5)} = \\frac{27}{10}$.",
+            "Write the tangent line $y = \\frac{27}{10}(x - 3) + 5$ and intersect it with $E$.",
+            "By Vieta's formula on the cubic $x^3 - m^2 x^2 + \\cdots = 0$, the third intersection has $x(2P) = m^2 - 2x(P) = \\frac{729}{100} - 6 = \\frac{129}{100}$.",
+            "Reflect across the $x$-axis to get $2P = \\left(\\frac{129}{100}, -\\frac{383}{1000}\\right)$, a brand-new rational point with strictly larger denominator!"
+          ],
+          "takeaway": "One simple rational solution $(3, 5)$ generates infinitely many rational points of rapidly exploding height, showing $E(\\mathbb{Q})$ has rank $r \\ge 1$."
+        },
+        "illustration": {
+          "title": "Chord-and-Tangent Group Law on an Elliptic Curve",
+          "caption": "Drawing the tangent at $P$ meets the cubic at a third rational point $R$; reflecting $R$ across the $x$-axis defines the group sum $2P = P + P$.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "p",
+              "label": "P (3, 5)",
+              "sublabel": "generator",
+              "tier": 1,
+              "x": 0.62,
+              "y": 0.24,
+              "highlight": true
+            },
+            {
+              "id": "r",
+              "label": "R (129/100, 383/1000)",
+              "sublabel": "3rd intersection",
+              "tier": 2,
+              "x": 0.34,
+              "y": 0.44,
+              "highlight": false
+            },
+            {
+              "id": "p2",
+              "label": "2P = −R",
+              "sublabel": "reflected point",
+              "tier": 2,
+              "x": 0.34,
+              "y": 0.78,
+              "highlight": true
+            },
+            {
+              "id": "inf",
+              "label": "𝒪 (at ∞)",
+              "sublabel": "identity element",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.14,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "r",
+              "to": "p",
+              "label": "tangent line",
+              "style": "solid"
+            },
+            {
+              "from": "r",
+              "to": "p2",
+              "label": "reflect y ↦ −y",
+              "style": "dashed"
+            },
+            {
+              "from": "p",
+              "to": "inf",
+              "label": "vertical",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "E(ℚ) ≅ ℤ^r ⊕ Tor(E(ℚ))  (Mordell's Theorem)",
+            "BSD predicts: r = ord_{s=1} L(E, s)"
+          ]
+        },
+        "body_markdown": "**Mordell's theorem** (`nt-mordells-theorem`, 1922) establishes that for any elliptic curve $E$ over $\\mathbb{Q}$, the abelian group of rational points is finitely generated: $E(\\mathbb{Q}) \\cong \\mathbb{Z}^r \\oplus \\mathrm{Tor}(E(\\mathbb{Q}))$. While the torsion subgroup is completely bounded by Mazur's theorem (at most 16 points), the algebraic rank $r$ remains deeply mysterious. The **Birch and Swinnerton-Dyer conjecture** (`nt-birch-and-swinnerton-dyer-conjecture`, `br-ag-031`) predicts that $r$ equals the analytic rank $\\mathrm{ord}_{s=1} L(E, s)$, the order of vanishing of the curve's Hasse–Weil $L$-function at its central point.\n\nFor curves $C$ of genus $g > 1$ over a number field $K$, Faltings proved that $C(K)$ is always finite. The **quantitative Mordell theorem** (`nt-quantitative-mordell-theorem`, 2026) goes dramatically further, bounding the size solely in terms of the genus $g$ and the Jacobian Mordell–Weil rank $r = \\mathrm{rank}\\,J(K)$: $|C(K)| \\le 10^{13} g^8 (1 + 3 \\log g / g)^r$. Its proof weaves together the **Uniform Bogomolov conjecture** (`nt-uniform-bogomolov-conjecture`) on small canonical heights with classical sphere-packing bounds inside the Mordell–Weil lattice (`br-ag-034`).",
+        "entry_ids": [
+          "nt-mordells-theorem",
+          "nt-quantitative-mordell-theorem",
+          "nt-uniform-bogomolov-conjecture",
+          "nt-birch-and-swinnerton-dyer-conjecture"
+        ],
+        "bridge_ids": [
+          "br-ag-031",
+          "br-ag-034"
+        ],
+        "paper_ids": [
+          "2608.25975",
+          "2606.27129"
+        ],
+        "worksheet": {
+          "title": "Elliptic Curves & Quantitative Bounds",
+          "instructions": "Verify every algebraic substitution carefully.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-bsd-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Verify explicitly that $2P = \\left(\\frac{129}{100}, -\\frac{383}{1000}\\right)$ lies on the elliptic curve $y^2 = x^3 - 2$.",
+              "hint": "Compute both sides over the common denominator $10^6$.",
+              "answer": "Both sides equal $\\frac{146{,}689}{1{,}000{,}000}$.",
+              "worked_solution": "Left-hand side: $\\left(-\\frac{383}{1000}\\right)^2 = \\frac{383^2}{10^6} = \\frac{146{,}689}{1{,}000{,}000}$. Right-hand side: $\\left(\\frac{129}{100}\\right)^3 - 2 = \\frac{2{,}146{,}689}{1{,}000{,}000} - \\frac{2{,}000{,}000}{1{,}000{,}000} = \\frac{146{,}689}{1{,}000{,}000}$. The two values match identically."
+            },
+            {
+              "problem_id": "prb-nt-bsd-core",
+              "difficulty": "core",
+              "prompt": "Given an elliptic curve $E/\\mathbb{Q}$ with $L(E, s) = c_0 + c_1(s - 1) + c_2(s - 1)^2 + \\cdots$, what does BSD predict about the size of $E(\\mathbb{Q})$ when (a) $c_0 \\neq 0$, and (b) $c_0 = 0$?",
+              "hint": "Recall that $\\mathrm{ord}_{s=1} L(E, s) = 0 \\iff L(E, 1) \\neq 0$.",
+              "answer": "(a) $E(\\mathbb{Q})$ is finite (rank $0$); (b) $E(\\mathbb{Q})$ is infinite (rank $\\ge 1$).",
+              "worked_solution": "If $c_0 = L(E, 1) \\neq 0$, the order of vanishing at $s = 1$ is $0$, so BSD predicts $\\mathrm{rank}\\,E(\\mathbb{Q}) = 0$, meaning $E(\\mathbb{Q}) = \\mathrm{Tor}(E(\\mathbb{Q}))$ is finite. If $c_0 = L(E, 1) = 0$, the order of vanishing is at least $1$, so BSD predicts $\\mathrm{rank}\\,E(\\mathbb{Q}) \\ge 1$, meaning $E(\\mathbb{Q})$ contains infinitely many rational points."
+            },
+            {
+              "problem_id": "prb-nt-bsd-stretch",
+              "difficulty": "stretch",
+              "prompt": "Inspect the quantitative Mordell bound $|C(K)| \\le 10^{13} g^8 (1 + 3 \\log g / g)^r$. How does the base $(1 + 3 \\log g / g)$ behave as $g \\to \\infty$, and why is that qualitatively surprising compared to a naive exponential bound $c^r$?",
+              "hint": "Compute $\\lim_{g \\to \\infty} \\frac{3 \\log g}{g}$.",
+              "answer": "As $g \\to \\infty$, $(1 + 3 \\log g / g) \\to 1^+$, so the growth rate in the rank $r$ becomes arbitrarily close to $1$ for high-genus curves.",
+              "worked_solution": "Since $\\lim_{g \\to \\infty} \\frac{\\log g}{g} = 0$, the exponential base $c_2(g) = 1 + \\frac{3 \\log g}{g}$ converges down to $1$ as the genus grows. Earlier uniform bounds allowed $c_2(g)$ to grow with $g$; here, higher-genus curves force rational points to spread out more tightly in the Mordell–Weil lattice (controlled by sphere-packing bounds), shrinking the exponential factor in $r$ toward $1$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-nt-classical-to-geometric-langlands",
+        "order_index": 4,
+        "title": "Classical, Local & Geometric Langlands Reciprocity",
+        "summary": "Trace the grand dictionary linking Galois symmetries, automorphic forms, Hecke algebras, and sheaves on moduli stacks.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Describe the two sides of the Classical Langlands Program: Galois representations and automorphic representations.",
+          "Explain the Classical Satake Isomorphism as the local unramified dictionary between Hecke operators and dual-group characters.",
+          "Summarize how the Geometric Satake Equivalence categorifies Hecke algebras into equivariant sheaves on the affine Grassmannian."
+        ],
+        "motivation": "In 1967, Robert Langlands wrote a 17-page handwritten letter to André Weil sketching a sweeping web of conjectures that would become the 'grand unified theory' of mathematics. It predicts that arithmetic objects (Galois representations controlling polynomial equations) match one-to-one with analytic objects (automorphic representations and modular forms) via a mysterious *Langlands dual group* $\\widehat{G}$. Over the next half-century, this dictionary expanded into geometry and quantum field theory, reshaping both number theory and mathematical physics.",
+        "common_example": {
+          "title": "Matching Frobenius and Hecke Eigenvalues (the $GL_1$ Prototype)",
+          "setup": "For $G = GL_1$, the Langlands dual group is $\\widehat{G} = \\mathbb{C}^\\times$, and the Classical Satake Isomorphism identifies the unramified Hecke algebra with functions on $\\widehat{G}$.",
+          "steps": [
+            "For an unramified prime $p$ with residue field $\\mathbb{F}_p$, the spherical Hecke algebra $\\mathcal{H}(F^\\times, \\mathcal{O}_F^\\times) \\cong \\mathbb{Z}[T_p, T_p^{-1}]$ is generated by the uniformizer operator $T_p$.",
+            "On the dual side, the representation ring of $\\widehat{G} = \\mathbb{C}^\\times$ is $\\mathbb{Z}[z, z^{-1}]$, generated by the standard $1$-dimensional character $z$.",
+            "The Satake isomorphism maps $T_p \\mapsto z$, matching a Hecke eigenvalue $\\lambda_p \\in \\mathbb{C}^\\times$ with a single Satake parameter $\\alpha_p \\in \\widehat{G}$.",
+            "Globally, matching every $\\alpha_p$ with $\\chi(\\mathrm{Frob}_p)$ recovers classical class field theory, and generalizing $GL_1$ to reductive groups $G$ yields the Langlands program!"
+          ],
+          "takeaway": "The Langlands program is non-abelian class field theory, mediated locally at every prime by the Satake isomorphism."
+        },
+        "illustration": {
+          "title": "From Classical to Geometric Langlands",
+          "caption": "Every layer of the Langlands program translates arithmetic/Galois data on the left into automorphic/Hecke data on the right, passing from functions (classical) to sheaves and D-modules (geometric).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "gal",
+              "label": "Galois / Weil Reps",
+              "sublabel": "W_F → Ĝ(ℂ)",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "aut",
+              "label": "Automorphic Reps",
+              "sublabel": "π of G(𝔸_F)",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "sat",
+              "label": "Classical Satake",
+              "sublabel": "H(G(F), G(𝒪)) ≅ Rep(Ĝ)",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "gsat",
+              "label": "Geometric Satake",
+              "sublabel": "Perv(Gr_G) ≅ Rep(Ĝ)",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "glang",
+              "label": "Geometric Langlands",
+              "sublabel": "Coh(Loc_{Ĝ}) ≃ D(Bun_G)",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.52,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "gal",
+              "to": "aut",
+              "label": "reciprocity (br-ag-001)",
+              "style": "solid"
+            },
+            {
+              "from": "sat",
+              "to": "gsat",
+              "label": "categorify",
+              "style": "solid"
+            },
+            {
+              "from": "aut",
+              "to": "glang",
+              "label": "function → sheaf",
+              "style": "dashed"
+            },
+            {
+              "from": "gsat",
+              "to": "glang",
+              "label": "Hecke action",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Kapustin–Witten (br-ag-007): S-duality exchanges G and Ĝ in 4d N=4 SYM"
+          ]
+        },
+        "body_markdown": "The **Classical Langlands Program** (`nt-classical-langlands-program`, `br-ag-001`) predicts deep correspondences between $n$-dimensional Galois representations (arithmetic symmetry) and cuspidal automorphic representations of a reductive group $G$ (harmonic analysis). Its local anchor at unramified primes is the **Classical Satake Isomorphism** (`nt-classical-satake-isomorphism`, 1963), identifying the spherical Hecke algebra of compactly supported bi-$G(\\mathcal{O})$-invariant functions on $G(F)$ with the ring of Weyl-invariant Laurent polynomials $\\mathbb{Z}[X_*(T)]^W$, which is the representation ring of the Langlands dual group $\\widehat{G}$.\n\nWhen we replace numbers by curves $X$ over $\\mathbb{C}$ and functions by sheaves (Grothendieck's *faisceaux-fonctions* dictionary), the program blossoms into the **Geometric Langlands Program** (`nt-geometric-langlands-program`). Its centerpiece is the **Geometric Satake Equivalence** (`nt-geometric-satake-equivalence`), which upgrades the classical Satake algebra isomorphism to an equivalence of *tensor categories* between $G[[t]]$-equivariant perverse sheaves (or D-modules) on the affine Grassmannian $\\mathrm{Gr}_G = G((t))/G[[t]]$ and finite-dimensional representations of $\\widehat{G}$. Remarkably, Kapustin and Witten showed that exchanging $G$ and $\\widehat{G}$ in geometric Langlands mirrors S-duality in four-dimensional $\\mathcal{N}=4$ supersymmetric Yang–Mills theory (`br-ag-007`).",
+        "entry_ids": [
+          "nt-classical-langlands-program",
+          "nt-classical-satake-isomorphism",
+          "nt-geometric-satake-equivalence",
+          "nt-geometric-langlands-program"
+        ],
+        "bridge_ids": [
+          "br-ag-001",
+          "br-ag-007"
+        ],
+        "paper_ids": [
+          "2504.07502",
+          "1812.05203"
+        ],
+        "worksheet": {
+          "title": "Dual Groups & the Satake Dictionary",
+          "instructions": "Think about how replacing numbers with representations and functions with sheaves preserves algebraic structure.",
+          "problems": [
+            {
+              "problem_id": "prb-nt-lang-warmup",
+              "difficulty": "warm_up",
+              "prompt": "What is the Langlands dual group $\\widehat{G}$ for (a) $G = GL_n$, (b) $G = SL_n$, and (c) $G = Sp_{2n}$?",
+              "hint": "Langlands duality swaps roots and coroots (and weights and coweights).",
+              "answer": "(a) $GL_n$, (b) $PGL_n$, (c) $SO_{2n+1}$.",
+              "worked_solution": "Langlands duality takes the root datum $(X^*, \\Phi, X_*, \\Phi^\\vee)$ and swaps it to $(X_*, \\Phi^\\vee, X^*, \\Phi)$. For $GL_n$, the root datum is self-dual, so $\\widehat{GL_n} = GL_n$. For $SL_n$ (simply connected type $A_{n-1}$), the dual is the adjoint group $\\widehat{SL_n} = PGL_n$. For $Sp_{2n}$ (type $C_n$), swapping long and short roots produces type $B_n$, so $\\widehat{Sp_{2n}} = SO_{2n+1}$."
+            },
+            {
+              "problem_id": "prb-nt-lang-core",
+              "difficulty": "core",
+              "prompt": "For $G = GL_2$, the Weyl group $W = S_2$ acts on $\\mathbb{Z}[z_1^{\\pm 1}, z_2^{\\pm 1}]$ by swapping $z_1 \\leftrightarrow z_2$. Identify two natural generators of the invariant ring $\\mathbb{Z}[z_1^{\\pm 1}, z_2^{\\pm 1}]^{S_2}$ (plus the inverse of the second) and match them to the Hecke operators $T_p$ and $S_p$ on modular forms.",
+              "hint": "Recall the Euler factor of a modular form $L$-function: $(1 - a_p p^{-s} + \\varepsilon(p) p^{k-1-2s})^{-1}$.",
+              "answer": "$e_1 = z_1 + z_2$ matches $T_p$ (coefficient $a_p$) and $e_2 = z_1 z_2$ matches the central operator $S_p$ (determinant/character).",
+              "worked_solution": "By the fundamental theorem of symmetric polynomials, $\\mathbb{Z}[z_1^{\\pm 1}, z_2^{\\pm 1}]^{S_2} = \\mathbb{Z}[z_1 + z_2,\\, z_1 z_2,\\, (z_1 z_2)^{-1}]$. In terms of a $2$-dimensional representation of $\\widehat{GL_2} = GL_2(\\mathbb{C})$ with eigenvalues $\\alpha_p, \\beta_p$, $e_1 = \\mathrm{tr}(\\mathrm{diag}(\\alpha_p, \\beta_p)) = \\alpha_p + \\beta_p$ corresponds to the Hecke operator $T_p$, while $e_2 = \\det(\\mathrm{diag}(\\alpha_p, \\beta_p)) = \\alpha_p \\beta_p$ corresponds to the central scalar operator $S_p = \\mathrm{diag}(p, p)$."
+            },
+            {
+              "problem_id": "prb-nt-lang-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain conceptually what *categorification* changes when moving from the Classical Satake Isomorphism to the Geometric Satake Equivalence: what replaces (a) the Hecke algebra, (b) multiplication of functions, and (c) the character $\\chi_V$ of a representation $V \\in \\mathrm{Rep}(\\widehat{G})$?",
+              "hint": "Use Grothendieck's functions-sheaves dictionary: objects replace numbers, convolution replaces multiplication.",
+              "answer": "(a) The category $\\mathrm{Perv}_{G[[t]]}(\\mathrm{Gr}_G)$ replaces the Hecke algebra; (b) convolution of sheaves replaces multiplication; (c) the object $V$ itself replaces its trace/character.",
+              "worked_solution": "In the Classical Satake Isomorphism, we have an isomorphism of *rings*: $\\mathcal{H}(G(F), G(\\mathcal{O})) \\cong K_0(\\mathrm{Rep}(\\widehat{G}))$. Passing to the Geometric Satake Equivalence upgrades this to an equivalence of *abelian tensor categories*: $\\mathrm{Perv}_{G[[t]]}(\\mathrm{Gr}_G) \\simeq \\mathrm{Rep}(\\widehat{G})$. Specifically: (a) the category of $G[[t]]$-equivariant perverse sheaves (or D-modules) on the affine Grassmannian replaces the Hecke algebra of functions; (b) exact convolution of sheaves replaces convolution/multiplication of functions; and (c) actual representations $V$ (with their morphisms and tensor products) replace mere numbers/characters in $K_0$."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

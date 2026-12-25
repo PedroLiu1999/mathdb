@@ -1,0 +1,2631 @@
+[
+  {
+    "course_id": "crs-ladder-primes-to-riemann",
+    "title": "From Prime Numbers to the Riemann Hypothesis",
+    "subtitle": "How elementary divisibility climbs through modular arithmetic, Fourier sums, and zeta functions into the Langlands program",
+    "description": "A vertical cross-field ladder starting with Euclid's primes and unique factorization, passing through modular congruences, Euler's Basel problem, and the Prime Number Theorem, and ascending to the Hardy-Littlewood circle method, Deligne's proof of the Weil conjectures, and the classical Langlands program.",
+    "primary_field": "Cross-Field",
+    "course_level": "foundations",
+    "track": "Cross-Field Ladders",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "High-school algebra, basic modular arithmetic, and familiarity with logarithms and infinite series.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Trace how unique factorization and Euclid's proof generate both elementary and analytic arguments for infinitely many primes.",
+      "Apply modular exponentiation and Fermat/Euler congruences to classify primes as sums of two squares and simplify high powers.",
+      "Connect the Euler product of the Riemann zeta function to the density of primes $\\pi(x) \\sim x / \\log x$.",
+      "Explain how exponential sums and the Weil conjectures generalize prime-counting ideas into harmonic analysis and algebraic geometry."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ladder-primes-euclid",
+        "order_index": 1,
+        "title": "Divisibility, Unique Factorization & Infinitely Many Primes",
+        "summary": "We start at the base of arithmetic: why every integer factors uniquely into primes and why no finite list of primes can ever be complete.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State the Fundamental Theorem of Arithmetic and identify where uniqueness is used in divisibility proofs.",
+          "Reproduce Euclid's argument that no finite set contains all primes, distinguishing it from assuming $p_1 \\cdots p_k + 1$ is itself prime.",
+          "Contrast Euclid's multiplicative proof with Perott's counting argument via squarefree parts."
+        ],
+        "motivation": "Around 300 BCE, Euclid asked a deceptively simple question: if primes are the indivisible atoms of multiplication, do we eventually run out of them? The answer sparked a 2,300-year chain of ideas linking ancient Greek geometry to modern analytic number theory.",
+        "common_example": {
+          "title": "Testing Euclid's Construction $N = p_1 \\cdots p_k + 1$",
+          "setup": "Take the first few primes $S = \\{2, 3, 5, 7, 11, 13\\}$ and form $N = \\prod_{p \\in S} p + 1$.",
+          "steps": [
+            "Compute the product: $2 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 11 \\cdot 13 = 30030$, so $N = 30031$.",
+            "Observe that $N \\equiv 1 \\pmod{p}$ for every $p \\in S$, so none of $2, 3, 5, 7, 11, 13$ divides $N$.",
+            "Factor $N$: $30031 = 59 \\times 509$. Neither factor is in $S$, showing $N$ need not be prime itself, only divisible by a new prime.",
+            "Since the Fundamental Theorem of Arithmetic guarantees every integer $N > 1$ has at least one prime factor, at least one new prime outside $S$ must exist."
+          ],
+          "takeaway": "Euclid's proof does not construct the next prime directly; it uses unique existence of a prime divisor to force a new prime outside any finite list."
+        },
+        "illustration": {
+          "title": "First Rung: From Divisibility to Infinite Primes",
+          "caption": "How elementary divisibility ascends through unique factorization and two independent proofs of infinitely many primes.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "div",
+              "label": "Divisibility",
+              "sublabel": "a | b",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "fta",
+              "label": "Unique Factorization",
+              "sublabel": "Fundamental Theorem of Arithmetic",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "euclid",
+              "label": "Euclid's Proof",
+              "sublabel": "N = p1...pk + 1",
+              "tier": 3,
+              "highlight": true
+            },
+            {
+              "id": "perott",
+              "label": "Perott's Proof",
+              "sublabel": "Counting squarefree parts",
+              "tier": 4,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "div",
+              "to": "fta",
+              "label": "implies",
+              "style": "solid"
+            },
+            {
+              "from": "fta",
+              "to": "euclid",
+              "label": "prime factor exists",
+              "style": "solid"
+            },
+            {
+              "from": "euclid",
+              "to": "perott",
+              "label": "br-lf-004",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-lf-002 links unique factorization to Euler's harmonic ratios.",
+            "br-lf-004 pairs Euclid's constructive obstruction with Perott's density bound."
+          ]
+        },
+        "body_markdown": "Every positive integer $n \\ge 2$ admits a factorization $n = p_1^{a_1} \\cdots p_r^{a_r}$ into primes, unique up to reordering. This **Fundamental Theorem of Arithmetic** turns multiplicative questions into additive questions about exponent vectors $(a_1, a_2, \\dots)$.\n\nIn Euclid's *Elements*, we prove there are infinitely many primes by taking any finite set $\\{p_1, \\dots, p_k\\}$ and inspecting $N = p_1 \\cdots p_k + 1$. Because $N$ leaves remainder $1$ upon division by each $p_i$, any prime divisor of $N$ must be new. Even the ancient theory of musical ratios meets this theorem via bridge `br-lf-002`: integer powers of $2$ and $3$ can never coincide, which explains why stacking pure fifths ($3/2$) never closes an octave ($2$).\n\nBridge `br-lf-004` shows a second, more quantitative style of proof: **Perott's proof** uses the convergent series $\\sum_{m=1}^{\\infty} 1/m^2 < 2$ to prove that if only finitely many primes existed, there would be fewer than $x$ integers up to $x$ for large $x$. That counting idea is the direct seed of analytic number theory.",
+        "entry_ids": [
+          "nt-fundamental-theorem-of-arithmetic",
+          "nt-euclids-infinitude-of-primes",
+          "nt-perotts-proof-infinitude-of-primes"
+        ],
+        "bridge_ids": [
+          "br-lf-002",
+          "br-lf-004"
+        ],
+        "paper_ids": [
+          "math/0610066",
+          "2608.22572"
+        ],
+        "worksheet": {
+          "title": "Worksheet 1: Atoms of Arithmetic",
+          "instructions": "Work through all three problems in order. Show divisibility steps explicitly rather than relying on numerical guessing.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-primes-euclid-1",
+              "difficulty": "warm_up",
+              "prompt": "Using unique factorization, compute $\\gcd(180, 168)$ and $\\operatorname{lcm}(180, 168)$.",
+              "hint": "Write both integers as products of powers of $2, 3, 5, 7$, then take $\\min$ and $\\max$ of each exponent.",
+              "answer": "$\\gcd = 12$, $\\operatorname{lcm} = 2520$",
+              "worked_solution": "Step 1: Factor each integer: $180 = 2^2 \\cdot 3^2 \\cdot 5^1 \\cdot 7^0$ and $168 = 2^3 \\cdot 3^1 \\cdot 5^0 \\cdot 7^1$.\nStep 2: Take minimum exponents for the gcd: $\\gcd(180,168) = 2^2 \\cdot 3^1 = 12$.\nStep 3: Take maximum exponents for the lcm: $\\operatorname{lcm}(180,168) = 2^3 \\cdot 3^2 \\cdot 5^1 \\cdot 7^1 = 2520$.\nCheck: $12 \\cdot 2520 = 30240 = 180 \\cdot 168$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-euclid-2",
+              "difficulty": "core",
+              "prompt": "Adapt Euclid's proof to show there are infinitely many primes congruent to $3 \\pmod{4}$.",
+              "hint": "Given finitely many odd primes $p_1, \\dots, p_k \\equiv 3 \\pmod 4$, consider $N = 4p_1\\cdots p_k - 1$.",
+              "answer": "Every $N \\equiv 3 \\pmod 4$ must have at least one prime factor $\\equiv 3 \\pmod 4$, which cannot be any $p_i$.",
+              "worked_solution": "Step 1: Suppose for contradiction that $p_1, \\dots, p_k$ are all the primes $\\equiv 3 \\pmod 4$.\nStep 2: Define $N = 4p_1 \\cdots p_k - 1$. Since $N > 1$ is odd, every prime factor of $N$ is $\\equiv 1$ or $3 \\pmod 4$.\nStep 3: If all prime factors of $N$ were $\\equiv 1 \\pmod 4$, their product $N$ would be $\\equiv 1 \\pmod 4$, contradicting $N \\equiv 3 \\pmod 4$.\nStep 4: Thus $N$ has a prime factor $q \\equiv 3 \\pmod 4$. Since $q \\nmid N$ for every $p_i$ (as $N \\equiv -1 \\pmod{p_i}$), $q$ is a new prime $\\equiv 3 \\pmod 4$, contradiction."
+            },
+            {
+              "problem_id": "prb-ladder-primes-euclid-3",
+              "difficulty": "stretch",
+              "prompt": "Prove using Perott's counting idea that if there were only $k$ primes in total, then the number of positive integers $n \\le x$ would satisfy $x \\le 2^k \\sqrt{x}$ for all $x \\ge 1$, giving a contradiction for $x > 4^k$.",
+              "hint": "Write every positive integer $n \\le x$ uniquely as $n = s \\cdot m^2$ where $s$ is squarefree and $m \\ge 1$.",
+              "answer": "There are at most $2^k$ choices for $s$ and at most $\\sqrt{x}$ choices for $m$, contradicting $x \\le 2^k\\sqrt{x}$ when $x > 4^k$.",
+              "worked_solution": "Step 1: By unique factorization, write each $n \\in \\{1, \\dots, \\lfloor x \\rfloor\\}$ as $n = s m^2$, where each prime exponent in $s$ is $0$ or $1$ (squarefree part) and $m \\ge 1$.\nStep 2: If there are only $k$ primes, each has $2$ possible exponents ($0$ or $1$) in $s$, so there are at most $2^k$ choices for $s$.\nStep 3: Since $m^2 \\le s m^2 = n \\le x$, we have $1 \\le m \\le \\sqrt{x}$, so there are at most $\\lfloor \\sqrt{x} \\rfloor \\le \\sqrt{x}$ choices for $m$.\nStep 4: Therefore $\\lfloor x \\rfloor \\le 2^k \\sqrt{x}$. Choosing $x = 4^k + 1$ yields $4^k + 1 \\le 2^k \\sqrt{4^k + 1}$, which upon squaring gives $(4^k+1)^2 \\le 4^k(4^k+1)$, impossible since $4^k + 1 > 4^k$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-primes-modular",
+        "order_index": 2,
+        "title": "Modular Arithmetic, Fermat & Euler's Totient",
+        "summary": "Wrapping integers around a clock turns divisibility into algebra, leading from Fermat's Little Theorem to Euler's theorem and sums of two squares.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Compute modular powers efficiently using Fermat's Little Theorem and Euler's theorem.",
+          "Interpret $\\varphi(n)$ multiplicatively as the order of the unit group $(\\mathbb{Z}/n\\mathbb{Z})^\\times$.",
+          "Predict which primes can be written as $x^2 + y^2$ using the condition $p \\equiv 1 \\pmod 4$."
+        ],
+        "motivation": "In 1640, Fermat noticed two miraculous patterns without publishing full proofs: $a^{p-1} \\equiv 1 \\pmod p$ for primes $p$, and every odd prime $p \\equiv 1 \\pmod 4$ splits into a sum of two squares $x^2 + y^2$. Both facts turn raw integers into structured finite symmetry groups.",
+        "common_example": {
+          "title": "Evaluating $3^{2026} \\pmod{17}$ and Checking $17 = x^2 + y^2$",
+          "setup": "Let $p = 17$, which is prime and satisfies $17 \\equiv 1 \\pmod 4$.",
+          "steps": [
+            "By Fermat's Little Theorem, $3^{16} \\equiv 1 \\pmod{17}$ since $\\gcd(3, 17) = 1$.",
+            "Reduce the exponent modulo $16$: $2026 = 16 \\cdot 126 + 10$, so $3^{2026} \\equiv 3^{10} \\pmod{17}$.",
+            "Compute by squaring: $3^2 = 9$, $3^4 = 81 \\equiv 13 \\equiv -4$, $3^8 \\equiv 16 \\equiv -1$, so $3^{10} = 3^8 \\cdot 3^2 \\equiv (-1)(9) = -9 \\equiv 8 \\pmod{17}$.",
+            "Notice $17 = 4^2 + 1^2$ illustrates Fermat's two-square theorem because $17 \\equiv 1 \\pmod 4$ (equivalently, $-1$ is a square modulo $17$: $4^2 \\equiv -1$)."
+          ],
+          "takeaway": "Arithmetic modulo $p$ transforms giant exponents into small remainders and links quadratic residues directly to geometry ($x^2 + y^2 = p$)."
+        },
+        "illustration": {
+          "title": "Primes Modulo 4 on the Number Line",
+          "caption": "Odd primes split cleanly into two residue classes modulo 4: those congruent to 1 (sums of two squares) and those congruent to 3 (not sums of two squares).",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 2,
+              "y": 0,
+              "label": "2 = 1²+1²",
+              "highlight": true
+            },
+            {
+              "x": 3,
+              "y": 0,
+              "label": "3 (mod 4)",
+              "highlight": false
+            },
+            {
+              "x": 5,
+              "y": 0,
+              "label": "5 = 2²+1²",
+              "highlight": true
+            },
+            {
+              "x": 7,
+              "y": 0,
+              "label": "7 (mod 4)",
+              "highlight": false
+            },
+            {
+              "x": 11,
+              "y": 0,
+              "label": "11 (mod 4)",
+              "highlight": false
+            },
+            {
+              "x": 13,
+              "y": 0,
+              "label": "13 = 3²+2²",
+              "highlight": true
+            },
+            {
+              "x": 17,
+              "y": 0,
+              "label": "17 = 4²+1²",
+              "highlight": true
+            },
+            {
+              "x": 19,
+              "y": 0,
+              "label": "19 (mod 4)",
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            "Highlighted primes satisfy p = x² + y².",
+            "Non-highlighted primes are all ≡ 3 (mod 4)."
+          ]
+        },
+        "body_markdown": "When we work modulo a positive integer $n$, the elements coprime to $n$ form a finite group $(\\mathbb{Z}/n\\mathbb{Z})^\\times$ of size $\\varphi(n)$. **Euler's theorem** states that for any $a$ with $\\gcd(a, n) = 1$,\n$$a^{\\varphi(n)} \\equiv 1 \\pmod{n}.$$\nWhen $n = p$ is prime, $\\varphi(p) = p - 1$, recovering **Fermat's Little Theorem**. Bridge `br-lf-009` records this exact generalization from combinatorics/number theory to multiplicative group orders.\n\nMeanwhile, bridge `br-lf-006` connects **Euclid's formula for Pythagorean triples** ($a = m^2 - n^2$, $b = 2mn$, $c = m^2 + n^2$) directly to **Fermat's theorem on sums of two squares**: the hypotenuse $c$ of a primitive Pythagorean triple is itself a sum of two squares, and the odd primes that can appear as such hypotenuses are precisely those with $p \\equiv 1 \\pmod 4$. This congruence condition is the simplest example of a **splitting law**, the exact phenomenon that class field theory and the Langlands program generalize.",
+        "entry_ids": [
+          "co-fermats-little-theorem",
+          "co-eulers-theorem",
+          "nt-fermats-theorem-sums-of-two-squares"
+        ],
+        "bridge_ids": [
+          "br-lf-009",
+          "br-lf-006"
+        ],
+        "paper_ids": [
+          "2611.38054",
+          "2107.06891"
+        ],
+        "worksheet": {
+          "title": "Worksheet 2: Clocks, Units & Two Squares",
+          "instructions": "Use Euler's totient and modular reduction rather than expanding large powers.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-primes-modular-1",
+              "difficulty": "warm_up",
+              "prompt": "Find the last digit of $7^{100}$ (i.e., compute $7^{100} \\pmod{10}$).",
+              "hint": "Compute $\\varphi(10)$ and apply Euler's theorem.",
+              "answer": "$1$",
+              "worked_solution": "Step 1: Since $10 = 2 \\cdot 5$, $\\varphi(10) = 10(1 - 1/2)(1 - 1/5) = 4$.\nStep 2: Because $\\gcd(7, 10) = 1$, Euler's theorem gives $7^4 \\equiv 1 \\pmod{10}$.\nStep 3: Therefore $7^{100} = (7^4)^{25} \\equiv 1^{25} = 1 \\pmod{10}$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-modular-2",
+              "difficulty": "core",
+              "prompt": "Show that no integer congruent to $3 \\pmod 4$ can be written as a sum of two integer squares $x^2 + y^2$.",
+              "hint": "Check all possible values of $x^2 \\pmod 4$.",
+              "answer": "Squares modulo 4 are only $0$ or $1$, so sums of two squares are only $0, 1,$ or $2 \\pmod 4$.",
+              "worked_solution": "Step 1: If $x$ is even, $x^2 \\equiv 0 \\pmod 4$. If $x$ is odd, $x = 2k+1$ gives $x^2 = 4k^2 + 4k + 1 \\equiv 1 \\pmod 4$.\nStep 2: Thus the possible values of $x^2 + y^2 \\pmod 4$ are $0+0=0$, $0+1=1$, $1+0=1$, and $1+1=2$.\nStep 3: Since $3$ never appears, no integer $n \\equiv 3 \\pmod 4$ is a sum of two squares."
+            },
+            {
+              "problem_id": "prb-ladder-primes-modular-3",
+              "difficulty": "stretch",
+              "prompt": "Prove that for any odd prime $p$, the congruence $x^2 \\equiv -1 \\pmod p$ has a solution if and only if $p \\equiv 1 \\pmod 4$.",
+              "hint": "For the forward direction, raise both sides of $x^2 \\equiv -1$ to the power $(p-1)/2$ and apply Fermat's Little Theorem.",
+              "answer": "$x^{p-1} \\equiv (-1)^{(p-1)/2} \\equiv 1 \\pmod p$ forces $(p-1)/2$ even; conversely, $x = ((p-1)/2)!$ works by Wilson's theorem.",
+              "worked_solution": "Step 1 ($\\Rightarrow$): Suppose $x^2 \\equiv -1 \\pmod p$. Then $p \\nmid x$, so by Fermat's Little Theorem $1 \\equiv x^{p-1} = (x^2)^{(p-1)/2} \\equiv (-1)^{(p-1)/2} \\pmod p$. Since $p$ is odd, $-1 \\not\\equiv 1 \\pmod p$, so $(p-1)/2$ must be even, i.e., $p \\equiv 1 \\pmod 4$.\nStep 2 ($\\Leftarrow$): If $p = 4k+1$, Wilson's theorem gives $(p-1)! \\equiv -1 \\pmod p$. Pair each factor $j$ ($1 \\le j \\le 2k$) with $p-j \\equiv -j \\pmod p$. Then $(p-1)! \\equiv (-1)^{2k} ((2k)!)^2 = ((2k)!)^2 \\pmod p$. Thus $x = (2k)!$ satisfies $x^2 \\equiv -1 \\pmod p$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-primes-basel-pnt",
+        "order_index": 3,
+        "title": "From the Basel Problem to the Prime Number Theorem",
+        "summary": "Euler connected infinite series to primes via the zeta function, opening the analytic highway to $\\pi(x) \\sim x / \\log x$ and the Riemann Hypothesis.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Derive the Euler product $\\zeta(s) = \\prod_p (1 - p^{-s})^{-1}$ from unique factorization.",
+          "Explain how the divergence of $\\zeta(s)$ at $s = 1$ proves there are infinitely many primes.",
+          "Compare $\\pi(x)$ with $x / \\log x$ and state what the Riemann Hypothesis asserts about the error term."
+        ],
+        "motivation": "In 1735, Euler astonished Europe by showing $\\sum_{n=1}^{\\infty} 1/n^2 = \\pi^2/6$. Just two years later, he linked that sum to all prime numbers simultaneously through the Euler product, a formula that turns discrete primes into a continuous function $\\zeta(s)$.",
+        "common_example": {
+          "title": "Expanding the Euler Product for Small Factors",
+          "setup": "Consider $\\zeta(s) = \\sum_{n=1}^{\\infty} n^{-s}$ for $s > 1$ and truncate the Euler product to the primes $2$ and $3$.",
+          "steps": [
+            "Expand each geometric series: $(1 - 2^{-s})^{-1} = 1 + 2^{-s} + 4^{-s} + 8^{-s} + \\cdots$ and $(1 - 3^{-s})^{-1} = 1 + 3^{-s} + 9^{-s} + \\cdots$.",
+            "Multiply them together: every term has the form $2^{-a s} 3^{-b s} = (2^a 3^b)^{-s}$ for unique $a, b \\ge 0$.",
+            "Include all primes $p$: by the Fundamental Theorem of Arithmetic, every integer $n \\ge 1$ appears exactly once, yielding $\\zeta(s) = \\prod_p (1 - p^{-s})^{-1}$.",
+            "At $s = 2$, the full product equals $\\pi^2 / 6 \\approx 1.6449$, whereas just the first two factors give $(4/3)(9/8) = 1.5$."
+          ],
+          "takeaway": "The Euler product is the Fundamental Theorem of Arithmetic rewritten as an analytic identity."
+        },
+        "illustration": {
+          "title": "Prime Counting Function π(x) vs. x / ln(x)",
+          "caption": "As x grows, the jagged step function π(x) hugs the smooth asymptotic curve x / ln(x) predicted by the Prime Number Theorem.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "π(x) actual",
+              "points": [
+                [
+                  10,
+                  4
+                ],
+                [
+                  25,
+                  9
+                ],
+                [
+                  50,
+                  15
+                ],
+                [
+                  100,
+                  25
+                ],
+                [
+                  200,
+                  46
+                ],
+                [
+                  500,
+                  95
+                ],
+                [
+                  1000,
+                  168
+                ]
+              ]
+            },
+            {
+              "label": "x / ln(x)",
+              "points": [
+                [
+                  10,
+                  4.34
+                ],
+                [
+                  25,
+                  7.77
+                ],
+                [
+                  50,
+                  12.78
+                ],
+                [
+                  100,
+                  21.71
+                ],
+                [
+                  200,
+                  37.75
+                ],
+                [
+                  500,
+                  80.46
+                ],
+                [
+                  1000,
+                  144.76
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "PNT: π(x) / (x / ln x) → 1 as x → ∞.",
+            "Riemann Hypothesis controls |π(x) - li(x)| = O(x^{1/2} ln x)."
+          ]
+        },
+        "body_markdown": "Bridge `br-lf-003` joins **Euclid's infinitude of primes** with Euler's **Basel problem** ($\\zeta(2) = \\pi^2/6$). Once Euler recognized that\n$$\\zeta(s) = \\sum_{n=1}^{\\infty} \\frac{1}{n^s} = \\prod_{p\\text{ prime}} \\frac{1}{1 - p^{-s}} \\qquad (s > 1),$$\nhe noticed that as $s \\to 1^+$, the left-hand side diverges like the harmonic series, forcing the product on the right to have infinitely many factors, and even proving $\\sum_p 1/p = \\infty$.\n\nIn 1859, Riemann extended $\\zeta(s)$ to a meromorphic function on $\\mathbb{C}$ with a single simple pole at $s = 1$. The **Prime Number Theorem**, proved independently by Hadamard and de la Vallée Poussin in 1896 by showing $\\zeta(1 + it) \\ne 0$, states that $\\pi(x) \\sim x / \\log x$ (connected via `br-lf-007` to counting primitive Pythagorean triples). The **Riemann Hypothesis** goes further: every nontrivial zero of $\\zeta(s)$ lies on the critical line $\\operatorname{Re}(s) = 1/2$, which would pin down the error in counting primes to the sharpest possible square-root scale $O(x^{1/2} \\log x)$.",
+        "entry_ids": [
+          "nt-basel-problem",
+          "nt-prime-number-theorem",
+          "nt-euclids-infinitude-of-primes"
+        ],
+        "bridge_ids": [
+          "br-lf-003",
+          "br-lf-007"
+        ],
+        "paper_ids": [
+          "math/0610066",
+          "2107.06891"
+        ],
+        "worksheet": {
+          "title": "Worksheet 3: Zeta, Products & Prime Density",
+          "instructions": "Use the Euler product and PNT asymptotics carefully; justify inequalities.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-primes-basel-1",
+              "difficulty": "warm_up",
+              "prompt": "Using the Prime Number Theorem approximation $\\pi(x) \\approx x / \\ln x$, estimate the number of primes up to $x = 10^6$ (take $\\ln 10 \\approx 2.3026$).",
+              "hint": "Compute $\\ln(10^6) = 6 \\ln 10$.",
+              "answer": "$\\approx 72{,}382$ (actual $\\pi(10^6) = 78{,}498$)",
+              "worked_solution": "Step 1: $\\ln(10^6) = 6 \\ln 10 \\approx 6 \\times 2.3026 = 13.8156$.\nStep 2: $\\frac{10^6}{13.8156} \\approx 72{,}382$.\nStep 3: This slightly underestimates the true count $78{,}498$ by about $7.8\\%$, matching the higher-order correction $x / (\\ln x - 1) \\approx 78{,}030$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-basel-2",
+              "difficulty": "core",
+              "prompt": "Use the Euler product at $s = 2$ and the Basel value $\\zeta(2) = \\pi^2/6$ to show that the probability two random integers are coprime is heuristically $6/\\pi^2$.",
+              "hint": "Two integers are coprime iff no prime $p$ divides both.",
+              "answer": "$\\prod_p (1 - p^{-2}) = 1 / \\zeta(2) = 6 / \\pi^2 \\approx 0.6079$.",
+              "worked_solution": "Step 1: For a fixed prime $p$, the probability that $p$ divides a random integer is $1/p$, so the probability it divides both of two independent integers is $1/p^2$.\nStep 2: Thus $p$ fails to divide both with probability $1 - 1/p^2$.\nStep 3: Treating divisibility by distinct primes as independent (by the Chinese Remainder Theorem on finite moduli), the probability that no prime divides both is $\\prod_p (1 - p^{-2}) = \\left(\\prod_p (1 - p^{-2})^{-1}\\right)^{-1} = \\frac{1}{\\zeta(2)} = \\frac{6}{\\pi^2}$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-basel-3",
+              "difficulty": "stretch",
+              "prompt": "Explain why $\\log \\zeta(s) = \\sum_p \\sum_{k=1}^{\\infty} \\frac{1}{k p^{ks}}$ for $s > 1$, and deduce that $\\sum_p \\frac{1}{p} = \\infty$.",
+              "hint": "Take the natural logarithm of the Euler product and use $-\\log(1 - u) = \\sum_{k=1}^\\infty u^k/k$.",
+              "answer": "The terms with $k \\ge 2$ sum to a bounded constant as $s \\to 1^+$, while $\\log \\zeta(s) \\to \\infty$, forcing $\\sum_p p^{-s} \\to \\infty$.",
+              "worked_solution": "Step 1: Taking logs of $\\zeta(s) = \\prod_p (1 - p^{-s})^{-1}$ yields $\\log \\zeta(s) = \\sum_p -\\log(1 - p^{-s}) = \\sum_p \\sum_{k=1}^{\\infty} \\frac{1}{k p^{ks}}$.\nStep 2: Bound the $k \\ge 2$ tail uniformly for $s \\ge 1$: $\\sum_p \\sum_{k=2}^{\\infty} \\frac{1}{k p^{ks}} \\le \\sum_p \\sum_{k=2}^{\\infty} \\frac{1}{2 p^k} = \\sum_p \\frac{1}{2p(p-1)} \\le \\sum_{n=2}^{\\infty} \\frac{1}{2n(n-1)} = \\frac{1}{2}$.\nStep 3: Therefore $\\sum_p p^{-s} \\ge \\log \\zeta(s) - \\frac{1}{2}$. As $s \\to 1^+$, $\\zeta(s) \\to \\infty$ so $\\log \\zeta(s) \\to \\infty$, hence $\\sum_p 1/p = \\infty$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-primes-analytic-circle",
+        "order_index": 4,
+        "title": "Exponential Sums, the Circle Method & Primes in Progressions",
+        "summary": "To count additive patterns among primes, such as ternary Goldbach or long arithmetic progressions, number theory borrows Fourier analysis from harmonic analysis and combinatorics.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Express the indicator function of $p_1 + p_2 + p_3 = n$ as a Fourier integral on the circle $\\mathbb{R}/\\mathbb{Z}$.",
+          "Distinguish the roles of major arcs (structured rational frequencies) and minor arcs (pseudorandom cancellation).",
+          "Summarize how the Green–Tao theorem transfers dense combinatorial theorems into the sparse primes."
+        ],
+        "motivation": "Primes are defined by multiplication, so asking additive questions about them, like Goldbach's conjecture that every odd $n \\ge 7$ is a sum of three primes, seems hopelessly out of reach. The Hardy–Littlewood circle method solves this by listening to the primes as a wave on a circle.",
+        "common_example": {
+          "title": "Fourier Orthogonality for $a + b + c = n$",
+          "setup": "Define the exponential sum $S(\\alpha) = \\sum_{p \\le N} e^{2\\pi i \\alpha p}$ for $\\alpha \\in [0, 1]$ and an odd target $n \\le N$.",
+          "steps": [
+            "Expand $S(\\alpha)^3 = \\sum_{p_1, p_2, p_3 \\le N} e^{2\\pi i \\alpha (p_1 + p_2 + p_3)}$.",
+            "Multiply by $e^{-2\\pi i \\alpha n}$ and integrate over $\\alpha \\in [0, 1]$.",
+            "Use orthogonality: $\\int_0^1 e^{2\\pi i \\alpha m}\\,d\\alpha = 1$ if $m = 0$ and $0$ if $m \\in \\mathbb{Z} \\setminus \\{0\\}$.",
+            "The integral equals the exact count of prime triples $(p_1, p_2, p_3)$ with $p_1 + p_2 + p_3 = n$."
+          ],
+          "takeaway": "Fourier orthogonality turns an intractable additive counting problem into estimating the peaks (major arcs) and noise floor (minor arcs) of an exponential sum."
+        },
+        "illustration": {
+          "title": "Cross-Field Web Around Additive Prime Problems",
+          "caption": "Both Helfgott's ternary Goldbach theorem and the Green–Tao theorem draw on the Hardy–Littlewood circle method and exponential-sum bounds.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "tg",
+              "label": "Ternary Goldbach",
+              "sublabel": "Helfgott (2013)",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "hl",
+              "label": "Circle Method",
+              "sublabel": "Major / Minor Arcs",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "weyl",
+              "label": "Log-Free Weyl",
+              "sublabel": "Exponential Sums",
+              "tier": 3,
+              "highlight": false
+            },
+            {
+              "id": "gt",
+              "label": "Green–Tao",
+              "sublabel": "Arbitrary APs in primes",
+              "tier": 1,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "tg",
+              "to": "hl",
+              "label": "Fourier integral",
+              "style": "solid"
+            },
+            {
+              "from": "tg",
+              "to": "weyl",
+              "label": "br-ag-032",
+              "style": "dashed"
+            },
+            {
+              "from": "gt",
+              "to": "hl",
+              "label": "br-fa-021",
+              "style": "dashed"
+            },
+            {
+              "from": "weyl",
+              "to": "hl",
+              "label": "minor arc bound",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "br-ag-032 connects ternary Goldbach to exponential-sum estimates.",
+            "br-fa-021 connects Green–Tao to analytic number theory's circle method."
+          ]
+        },
+        "body_markdown": "The **Hardy–Littlewood circle method** splits the unit circle $[0, 1]$ into **major arcs** (tiny intervals around rationals $a/q$ with small denominator $q$, where primes resonate due to modular biases like avoiding multiples of $q$) and **minor arcs** (the remaining frequencies, where phases are expected to cancel pseudorandomly).\n\nBridge `br-ag-032` shows how Helfgott's unconditional proof of the **ternary Goldbach conjecture** combines this Fourier decomposition with sharp **exponential-sum estimates** (related to Weyl inequalities) and the large sieve. Bridge `br-fa-021` shows the parallel triumph in additive combinatorics: the **Green–Tao theorem** proved that the primes contain arbitrarily long arithmetic progressions by building a pseudorandom majorant enveloping the primes and transferring Szemerédi's dense combinatorial theorem into the sparse set of primes.",
+        "entry_ids": [
+          "nt-ternary-goldbach-conjecture",
+          "nt-hardy-littlewood-circle-method",
+          "co-green-tao-theorem"
+        ],
+        "bridge_ids": [
+          "br-ag-032",
+          "br-fa-021"
+        ],
+        "paper_ids": [
+          "1404.2224",
+          "2509.22962"
+        ],
+        "worksheet": {
+          "title": "Worksheet 4: Waves of Primes",
+          "instructions": "Evaluate the orthogonality integrals explicitly and explain the meaning of major vs. minor arcs.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-primes-analytic-1",
+              "difficulty": "warm_up",
+              "prompt": "Verify directly that $\\int_0^1 e^{2\\pi i m \\alpha}\\,d\\alpha = \\delta_{m,0}$ for every integer $m$.",
+              "hint": "Handle $m = 0$ and $m \\ne 0$ separately using the Fundamental Theorem of Calculus.",
+              "answer": "$1$ if $m = 0$; $0$ if $m \\ne 0$.",
+              "worked_solution": "Step 1: If $m = 0$, the integrand is $1$, so $\\int_0^1 1\\,d\\alpha = 1$.\nStep 2: If $m \\ne 0$, an antiderivative is $\\frac{e^{2\\pi i m \\alpha}}{2\\pi i m}$.\nStep 3: Evaluating from $0$ to $1$ gives $\\frac{e^{2\\pi i m} - e^0}{2\\pi i m} = \\frac{1 - 1}{2\\pi i m} = 0$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-analytic-2",
+              "difficulty": "core",
+              "prompt": "For $S(\\alpha) = \\sum_{p \\le N} e^{2\\pi i \\alpha p}$, explain why $|S(1/2)|$ is nearly as large as $|S(0)| = \\pi(N)$, whereas $|S(\\alpha)|$ is typically much smaller for irrational $\\alpha$.",
+              "hint": "Every odd prime $p$ satisfies $p \\equiv 1 \\pmod 2$, so $e^{2\\pi i p/2} = -1$.",
+              "answer": "$S(1/2) = 1 - (\\pi(N) - 1) = 2 - \\pi(N)$, showing coherent resonance at the major-arc center $\\alpha = 1/2$.",
+              "worked_solution": "Step 1: At $\\alpha = 0$, every term is $+1$, so $S(0) = \\pi(N)$.\nStep 2: At $\\alpha = 1/2$, the single even prime $p = 2$ contributes $+1$, while all $\\pi(N) - 1$ odd primes contribute $e^{i\\pi} = -1$, so $S(1/2) = 2 - \\pi(N)$, giving $|S(1/2)| = \\pi(N) - 2$.\nStep 3: For generic irrational $\\alpha$, the fractional parts $\\{\\alpha p\\}$ are equidistributed on $[0,1)$, so the unit vectors point in all directions and largely cancel."
+            },
+            {
+              "problem_id": "prb-ladder-primes-analytic-3",
+              "difficulty": "stretch",
+              "prompt": "Why does the simple circle method solve *ternary* Goldbach ($p_1 + p_2 + p_3 = n$) more easily than *binary* Goldbach ($p_1 + p_2 = n$)?",
+              "hint": "Compare the integral of $|S(\\alpha)|^3$ with $|S(\\alpha)|^2$ on the minor arcs $\\mathfrak{m}$ using Parseval's identity.",
+              "answer": "Three summands allow factoring out $\\sup_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|$ times $\\int_0^1 |S(\\alpha)|^2\\,d\\alpha = \\pi(N)$, which beats the main term; two summands cannot pull out a saving.",
+              "worked_solution": "Step 1: For ternary Goldbach, the minor-arc error is bounded by $\\left|\\int_{\\mathfrak{m}} S(\\alpha)^3 e^{-2\\pi i n \\alpha}\\,d\\alpha\\right| \\le \\left(\\sup_{\\alpha \\in \\mathfrak{m}} |S(\\alpha)|\\right) \\int_0^1 |S(\\alpha)|^2\\,d\\alpha$.\nStep 2: By Parseval's identity, $\\int_0^1 |S(\\alpha)|^2\\,d\\alpha = \\pi(N) \\asymp N/\\log N$. Any minor-arc saving $|S(\\alpha)| = o(N/\\log N)$ yields a total error $o(N^2 / \\log^2 N)$, strictly smaller than the main term $\\asymp N^2 / \\log^3 N$ once the saving beats a logarithmic power.\nStep 3: For binary Goldbach, $\\int_{\\mathfrak{m}} |S(\\alpha)|^2\\,d\\alpha$ is already bounded by $\\pi(N) \\asymp N/\\log N$, which is the exact same order as the expected main term, leaving no room for a $\\sup |S(\\alpha)|$ factor."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-primes-zeta-langlands",
+        "order_index": 5,
+        "title": "Zeta Functions, Weil's Riemann Hypothesis & Langlands",
+        "summary": "At the top of the ladder, the Riemann Hypothesis becomes a theorem over finite fields via algebraic geometry, and primes unify with representations via Langlands.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "State the rationality, functional equation, and Riemann Hypothesis parts of the Weil conjectures.",
+          "Connect Deligne's proof of the Weil conjectures to the Ramanujan–Petersson bound $|\\tau(p)| \\le 2p^{11/2}$.",
+          "Describe the classical Langlands program as a vast reciprocity dictionary between Galois representations and automorphic forms."
+        ],
+        "motivation": "If the classical Riemann Hypothesis remains stubbornly open over $\\mathbb{Q}$, mathematicians discovered a parallel universe, algebraic varieties over finite fields $\\mathbb{F}_q$, where the Riemann Hypothesis is a *theorem* proved by Deligne in 1974. That triumph reshaped both geometry and number theory.",
+        "common_example": {
+          "title": "Local Zeta Function of the Projective Line $\\mathbb{P}^1(\\mathbb{F}_q)$",
+          "setup": "For a smooth variety $X$ over $\\mathbb{F}_q$, define $Z(X, T) = \\exp\\left(\\sum_{m=1}^{\\infty} \\frac{\\#X(\\mathbb{F}_{q^m})}{m} T^m\\right)$.",
+          "steps": [
+            "Count points on $\\mathbb{P}^1$: $\\#\\mathbb{P}^1(\\mathbb{F}_{q^m}) = q^m + 1$.",
+            "Substitute into the exponent: $\\sum_{m=1}^{\\infty} \\frac{q^m + 1}{m} T^m = -\\log(1 - qT) - \\log(1 - T)$.",
+            "Exponentiate to get a rational function: $Z(\\mathbb{P}^1, T) = \\frac{1}{(1 - T)(1 - qT)}$.",
+            "Check the reciprocal roots: $1$ has absolute value $q^0 = q^{0/2}$ and $q$ has absolute value $q^1 = q^{2/2}$, corresponding to Betti numbers $b_0 = 1$ and $b_2 = 1$."
+          ],
+          "takeaway": "Point counts over finite fields encode the topological Betti numbers and cohomology of a variety inside a rational zeta function."
+        },
+        "illustration": {
+          "title": "Summit: Arithmetic Geometry Meets Representation Theory",
+          "caption": "The Weil conjectures proved the Ramanujan–Petersson bound via bridge br-ag-015, while the Langlands program links Galois symmetries to automorphic representations via br-ag-001.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "weil",
+              "label": "Weil Conjectures",
+              "sublabel": "Z(X, T) over F_q",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "ram",
+              "label": "Ramanujan–Petersson",
+              "sublabel": "|τ(p)| ≤ 2p^{11/2}",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "gal",
+              "label": "Galois Side",
+              "sublabel": "Arithmetic symmetries",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "aut",
+              "label": "Automorphic Side",
+              "sublabel": "Langlands classification",
+              "tier": 2,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "weil",
+              "to": "ram",
+              "label": "br-ag-015 (proves)",
+              "style": "solid"
+            },
+            {
+              "from": "gal",
+              "to": "aut",
+              "label": "br-ag-001 (Langlands)",
+              "style": "dashed"
+            },
+            {
+              "from": "ram",
+              "to": "aut",
+              "label": "L-function bounds",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Deligne's Weil II settled the classical weight-12 Ramanujan bound.",
+            "Langlands generalizes quadratic reciprocity and Dirichlet L-functions to GL_n and reductive groups."
+          ]
+        },
+        "body_markdown": "The **Weil conjectures** (proved by Dwork, Grothendieck, and Deligne) attach to any smooth projective variety $X$ over $\\mathbb{F}_q$ a zeta function $Z(X, T)$ that is rational, obeys a functional equation, and satisfies the analogue of the Riemann Hypothesis: the reciprocal roots $\\alpha$ of the factor $P_i(T)$ coming from $i$-th $\\ell$-adic cohomology have absolute value $|\\alpha| = q^{i/2}$. Substituting $T = q^{-s}$ puts every zero on the line $\\operatorname{Re}(s) = i/2$!\n\nBridge `br-ag-015` captures one of the most celebrated payoffs in 20th-century mathematics: Deligne deduced the **Ramanujan–Petersson conjecture**, that Ramanujan's modular discriminant coefficients satisfy $|\\tau(p)| \\le 2p^{11/2}$, as a direct consequence of his proof of the Weil conjectures. Stepping one rung higher, bridge `br-ag-001` links the **classical Langlands program** to the **Langlands classification theorem** in representation theory: every $L$-function arising from arithmetic Galois representations is conjecturally matched with an $L$-function arising from automorphic representations of reductive groups.",
+        "entry_ids": [
+          "ag-weil-conjectures",
+          "nt-ramanujan-petersson-conjecture",
+          "nt-classical-langlands-program"
+        ],
+        "bridge_ids": [
+          "br-ag-015",
+          "br-ag-001"
+        ],
+        "paper_ids": [
+          "1812.05203",
+          "1807.10812"
+        ],
+        "worksheet": {
+          "title": "Worksheet 5: Finite-Field Zeta & Ramanujan Bounds",
+          "instructions": "Connect point counts to polynomial factors and verify how $T = q^{-s}$ translates magnitudes into critical lines.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-primes-zeta-1",
+              "difficulty": "warm_up",
+              "prompt": "Compute $Z(\\mathbb{A}^1, T)$ for the affine line over $\\mathbb{F}_q$, where $\\#\\mathbb{A}^1(\\mathbb{F}_{q^m}) = q^m$.",
+              "hint": "Substitute $q^m$ into $\\exp(\\sum_{m=1}^\\infty \\frac{\\#X(\\mathbb{F}_{q^m})}{m} T^m)$.",
+              "answer": "$\\frac{1}{1 - qT}$",
+              "worked_solution": "Step 1: $\\sum_{m=1}^{\\infty} \\frac{q^m T^m}{m} = -\\log(1 - qT)$ for $|T| < 1/q$.\nStep 2: Exponentiating gives $Z(\\mathbb{A}^1, T) = (1 - qT)^{-1}$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-zeta-2",
+              "difficulty": "core",
+              "prompt": "For an elliptic curve $E / \\mathbb{F}_q$ with $Z(E, T) = \\frac{1 - a_q T + qT^2}{(1-T)(1-qT)}$, show that the Riemann Hypothesis for $E$ (both reciprocal roots have modulus $q^{1/2}$) implies Hasse's bound $|\\#E(\\mathbb{F}_q) - (q + 1)| \\le 2\\sqrt{q}$.",
+              "hint": "Factor $1 - a_q T + qT^2 = (1 - \\alpha T)(1 - \\beta T)$ and use the triangle inequality.",
+              "answer": "$a_q = \\alpha + \\beta$ satisfies $|a_q| \\le |\\alpha| + |\\beta| = 2\\sqrt{q}$.",
+              "worked_solution": "Step 1: Expanding $\\log Z(E, T)$ to first order in $T$ gives $\\#E(\\mathbb{F}_q) = q + 1 - a_q$, so $a_q = (q+1) - \\#E(\\mathbb{F}_q)$.\nStep 2: Factor $1 - a_q T + qT^2 = (1 - \\alpha T)(1 - \\beta T)$, so $a_q = \\alpha + \\beta$.\nStep 3: By the Riemann Hypothesis, $|\\alpha| = |\\beta| = \\sqrt{q}$.\nStep 4: By the triangle inequality, $|a_q| = |\\alpha + \\beta| \\le |\\alpha| + |\\beta| = 2\\sqrt{q}$."
+            },
+            {
+              "problem_id": "prb-ladder-primes-zeta-3",
+              "difficulty": "stretch",
+              "prompt": "Explain why the substitution $T = q^{-s}$ turns the condition $|\\alpha| = q^{i/2}$ on a reciprocal root of $1 - \\alpha T = 0$ into the vertical-line condition $\\operatorname{Re}(s) = i/2$.",
+              "hint": "Solve $1 - \\alpha q^{-s} = 0$ by taking absolute values.",
+              "answer": "$|q^s| = q^{\\operatorname{Re}(s)} = |\\alpha| = q^{i/2} \\implies \\operatorname{Re}(s) = i/2$.",
+              "worked_solution": "Step 1: A zero of $1 - \\alpha T$ with $T = q^{-s}$ satisfies $q^s = \\alpha$.\nStep 2: Take absolute values of both sides. Since $q > 0$, $|q^s| = |e^{s \\ln q}| = e^{\\operatorname{Re}(s) \\ln q} = q^{\\operatorname{Re}(s)}$.\nStep 3: Setting $q^{\\operatorname{Re}(s)} = |\\alpha| = q^{i/2}$ and taking $\\log_q$ gives $\\operatorname{Re}(s) = i/2$.\nStep 4: For curves ($i = 1$), this is literally the critical line $\\operatorname{Re}(s) = 1/2$!"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-ladder-symmetry-to-quantum",
+    "title": "Symmetry, Geometry & Quantum Physics",
+    "subtitle": "From polynomial symmetry and Galois groups through manifolds, curvature, and TQFTs to mirror symmetry and quantum Langlands",
+    "description": "An undergraduate-to-frontier ladder tracing how symmetry evolves across mathematics: starting from finite permutation groups in Galois theory, rising to differential forms and curvature on manifolds, and culminating in topological quantum field theory, homological mirror symmetry, and quantum geometric Langlands.",
+    "primary_field": "Cross-Field",
+    "course_level": "undergraduate",
+    "track": "Cross-Field Ladders",
+    "estimated_hours": 4.0,
+    "prerequisites_summary": "Multivariable calculus, linear algebra, and introductory abstract algebra (groups and rings).",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Connect solvability of polynomial equations to the group-theoretic structure of Galois groups.",
+      "Recognize Stokes–Cartan's theorem and the Cauchy–Riemann equations as unified expressions of geometry and complex analysis.",
+      "Relate curvature invariants, index theorems, and topological field theory functors.",
+      "Explain how homological mirror symmetry and Kapustin–Witten S-duality link algebraic geometry, symplectic topology, and quantum gauge theory."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ladder-sym-galois",
+        "order_index": 1,
+        "title": "Algebraic Symmetry: Polynomials, Roots & Galois Groups",
+        "summary": "Why there is no general quintic formula: Galois revealed that the solvability of an equation is encoded by the symmetries of its roots.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Describe the Galois group $\\operatorname{Gal}(L/K)$ as the group of field automorphisms fixing $K$.",
+          "Explain the link between solvable groups and solving polynomials by radicals.",
+          "Contrast the Fundamental Theorem of Algebra (existence of roots in $\\mathbb{C}$) with Abel–Ruffini (non-existence of a radical formula for degree $\\ge 5$)."
+        ],
+        "motivation": "For centuries, algebraists chased a quintic analogue of the quadratic formula. In 1824–1832, Abel and Galois shattered the quest by discovering something vastly deeper: *groups*, the abstract language of symmetry itself.",
+        "common_example": {
+          "title": "The Galois Group of $x^4 - 2$ vs. $S_5$",
+          "setup": "Compare the splitting field $L = \\mathbb{Q}(\\sqrt[4]{2}, i)$ of $f(x) = x^4 - 2$ with the generic quintic.",
+          "steps": [
+            "The roots of $x^4 - 2$ are $\\alpha, i\\alpha, -\\alpha, -i\\alpha$ where $\\alpha = \\sqrt[4]{2}$, forming a square in $\\mathbb{C}$.",
+            "Any automorphism fixing $\\mathbb{Q}$ preserves the square's symmetries: $\\sigma(\\alpha) = i\\alpha, \\sigma(i) = i$ (rotation) and $\\tau(\\alpha) = \\alpha, \\tau(i) = -i$ (reflection).",
+            "Thus $\\operatorname{Gal}(L/\\mathbb{Q}) \\cong D_4$, the dihedral group of order $8$. Because $D_4$ has a chain of normal subgroups with abelian quotients, $x^4 - 2$ is solvable by radicals.",
+            "By contrast, the alternating group $A_5 \\subset S_5$ is non-abelian and *simple*, blocking any radical formula for a generic degree-$5$ polynomial."
+          ],
+          "takeaway": "Galois theory translates hard algebraic questions about roots into transparent group theory."
+        },
+        "illustration": {
+          "title": "From Roots in ℂ to Symmetry Groups",
+          "caption": "The Fundamental Theorem of Algebra guarantees roots exist; Abel–Ruffini and Galois measure the symmetry obstruction to expressing them by radicals.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "fta",
+              "label": "Fundamental Theorem of Algebra",
+              "sublabel": "Roots exist in ℂ",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "ar",
+              "label": "Abel–Ruffini",
+              "sublabel": "No general quintic formula",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "gal",
+              "label": "Galois Theory",
+              "sublabel": "Subfields ↔ Subgroups",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "top",
+              "label": "Galois Extensions in Topology",
+              "sublabel": "Rognes / Spectra",
+              "tier": 3,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "fta",
+              "to": "ar",
+              "label": "br-la-001",
+              "style": "dashed"
+            },
+            {
+              "from": "ar",
+              "to": "gal",
+              "label": "A_5 is simple",
+              "style": "solid"
+            },
+            {
+              "from": "gal",
+              "to": "top",
+              "label": "br-la-005",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-la-001 links root existence (FTA) with radical obstruction (Abel–Ruffini).",
+            "br-la-005 carries Galois symmetry from fields into algebraic topology."
+          ]
+        },
+        "body_markdown": "The **Fundamental Theorem of Algebra** guarantees that every nonconstant polynomial over $\\mathbb{C}$ splits completely into linear factors, providing the complete set of roots. Yet existence says nothing about *formulas*. Bridge `br-la-001` connects this theorem to the **Abel–Ruffini theorem**, which proves that no algebraic formula using $+, -, \\times, \\div$, and $n$-th roots can solve every polynomial of degree $5$ or higher.\n\n**Galois theory** explains *why*: the symmetries permuting the roots form a finite group $G = \\operatorname{Gal}(L/K)$, and intermediate subfields $K \\subset E \\subset L$ correspond reversely to subgroups $H \\le G$. A polynomial is solvable by radicals if and only if $G$ is a solvable group. For $n \\ge 5$, $S_n$ contains the simple non-abelian group $A_n$ and fails to be solvable. Remarkably, bridge `br-la-005` shows this symmetry dictionary reappearing in modern homotopy theory through Rognes's Galois theory of ring spectra.",
+        "entry_ids": [
+          "al-abel-ruffini-theorem",
+          "al-galois-theory",
+          "al-fundamental-theorem-of-algebra"
+        ],
+        "bridge_ids": [
+          "br-la-001",
+          "br-la-005"
+        ],
+        "paper_ids": [
+          "2011.05162",
+          "1311.0514"
+        ],
+        "worksheet": {
+          "title": "Worksheet 1: Symmetries of Roots",
+          "instructions": "Compute Galois groups explicitly by tracking where generators are sent.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-sym-galois-1",
+              "difficulty": "warm_up",
+              "prompt": "Find the degree $[\\mathbb{Q}(\\sqrt{2}, \\sqrt{3}) : \\mathbb{Q}]$ and identify its Galois group.",
+              "hint": "Every automorphism sends $\\sqrt{2} \\mapsto \\pm\\sqrt{2}$ and $\\sqrt{3} \\mapsto \\pm\\sqrt{3}$ independently.",
+              "answer": "Degree $4$; Galois group is the Klein four-group $V_4 \\cong \\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/2\\mathbb{Z}$.",
+              "worked_solution": "Step 1: $\\sqrt{3} \\notin \\mathbb{Q}(\\sqrt{2})$, so $[\\mathbb{Q}(\\sqrt{2}, \\sqrt{3}):\\mathbb{Q}] = [\\mathbb{Q}(\\sqrt{2},\\sqrt{3}):\\mathbb{Q}(\\sqrt{2})][\\mathbb{Q}(\\sqrt{2}):\\mathbb{Q}] = 2 \\cdot 2 = 4$.\nStep 2: There are $4$ automorphisms determined by the independent sign choices $(\\sqrt{2}, \\sqrt{3}) \\mapsto (\\pm\\sqrt{2}, \\pm\\sqrt{3})$.\nStep 3: Every non-identity element has order $2$, so the group is $V_4 \\cong \\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/2\\mathbb{Z}$."
+            },
+            {
+              "problem_id": "prb-ladder-sym-galois-2",
+              "difficulty": "core",
+              "prompt": "Show that the group $S_4$ is solvable by exhibiting a subnormal series with abelian quotients.",
+              "hint": "Use $A_4$ and the Klein four-group $V_4 = \\{e, (12)(34), (13)(24), (14)(23)\\}$.",
+              "answer": "$\\{e\\} \\triangleleft V_4 \\triangleleft A_4 \\triangleleft S_4$ with quotients $V_4, \\mathbb{Z}/3\\mathbb{Z}, \\mathbb{Z}/2\\mathbb{Z}$.",
+              "worked_solution": "Step 1: $V_4$ is normal in $A_4$ (it contains all products of two disjoint transpositions, a union of conjugacy classes).\nStep 2: The quotients are $V_4 / \\{e\\} \\cong \\mathbb{Z}/2\\mathbb{Z} \\times \\mathbb{Z}/2\\mathbb{Z}$, $A_4 / V_4 \\cong \\mathbb{Z}/3\\mathbb{Z}$, and $S_4 / A_4 \\cong \\mathbb{Z}/2\\mathbb{Z}$.\nStep 3: Every quotient is abelian, so $S_4$ is solvable. That explains why the general quartic formula exists."
+            },
+            {
+              "problem_id": "prb-ladder-sym-galois-3",
+              "difficulty": "stretch",
+              "prompt": "Prove that if $p$ is prime and $f(x) \\in \\mathbb{Q}[x]$ is an irreducible polynomial of degree $p$ with exactly $2$ non-real roots (and $p-2$ real roots), then $\\operatorname{Gal}(f) \\cong S_p$.",
+              "hint": "Complex conjugation gives a transposition, and irreducibility of prime degree gives a $p$-cycle by Cauchy's theorem.",
+              "answer": "A transposition and a $p$-cycle always generate all of $S_p$.",
+              "worked_solution": "Step 1: Since $f$ is irreducible of degree $p$, $p$ divides $|G|$ where $G = \\operatorname{Gal}(f) \\le S_p$. By Cauchy's theorem, $G$ contains an element of order $p$, which in $S_p$ must be a $p$-cycle $\\sigma$.\nStep 2: Complex conjugation restricts to an automorphism of the splitting field that fixes the $p-2$ real roots and swaps the $2$ non-real conjugate roots, giving a transposition $\\tau \\in G$.\nStep 3: Relabel the roots so $\\tau = (1, 2)$ and $\\sigma = (1, 2, \\dots, p)$ (replacing $\\sigma$ by a suitable power so $1$ maps to $2$).\nStep 4: Conjugating $\\tau$ by powers of $\\sigma$ produces all adjacent transpositions $(k, k+1)$, which generate all of $S_p$. Hence $G = S_p$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-sym-stokes-complex",
+        "order_index": 2,
+        "title": "From Calculus on Curves to Manifolds & Complex Structure",
+        "summary": "Differential forms unify all integral theorems of calculus into one equation, $\\int_M d\\omega = \\int_{\\partial M} \\omega$, and complex structure adds rigidity.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Identify the 1D Fundamental Theorem of Calculus, Green's, and Stokes's theorems as special cases of Stokes–Cartan.",
+          "Write down the Cauchy–Riemann equations and verify holomorphicity of a complex function.",
+          "Connect holomorphicity to harmonic functions and Riemann surfaces."
+        ],
+        "motivation": "In multivariable calculus, the Fundamental Theorem of Calculus, Green's theorem, Stokes's theorem, and the Divergence theorem look like four separate formulas. Cartan's differential forms collapse all four into a single jewel: $\\int_M d\\omega = \\int_{\\partial M} \\omega$.",
+        "common_example": {
+          "title": "Stokes–Cartan Meets Cauchy–Riemann on $f(z) = z^2$",
+          "setup": "Let $f(z) = z^2 = (x^2 - y^2) + i(2xy) = u(x,y) + i v(x,y)$ and consider the complex $1$-form $\\omega = f(z)\\,dz$.",
+          "steps": [
+            "Compute partial derivatives: $u_x = 2x$, $v_y = 2x$, $u_y = -2y$, $v_x = 2y$.",
+            "Verify Cauchy–Riemann: $u_x = v_y$ and $u_y = -v_x$, so $f$ is holomorphic.",
+            "Compute the exterior derivative: $d(f\\,dz) = (f_x\\,dx + f_y\\,dy) \\wedge (dx + i\\,dy) = (i f_x - f_y)\\,dx \\wedge dy = 0$ precisely because Cauchy–Riemann holds!",
+            "By Stokes–Cartan, $\\oint_{\\partial D} f(z)\\,dz = \\iint_D d(f\\,dz) = 0$: Cauchy's integral theorem is a direct corollary of Stokes."
+          ],
+          "takeaway": "Holomorphic functions are precisely those for which $f(z)\\,dz$ is a closed $1$-form."
+        },
+        "illustration": {
+          "title": "Boundary Integral Equals Bulk Derivative",
+          "caption": "On an oriented region M, integrating the exterior derivative dω over the interior equals integrating ω along the boundary ∂M.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "p1",
+              "label": "∂M (boundary)",
+              "sublabel": "∮ ω",
+              "x": 100,
+              "y": 100,
+              "highlight": true
+            },
+            {
+              "id": "p2",
+              "label": "M (interior)",
+              "sublabel": "∫ dω",
+              "x": 260,
+              "y": 100,
+              "highlight": false
+            },
+            {
+              "id": "p3",
+              "label": "CR: ∂f/∂z̄ = 0",
+              "sublabel": "d(f dz) = 0",
+              "x": 420,
+              "y": 100,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "p1",
+              "to": "p2",
+              "label": "Stokes–Cartan",
+              "style": "solid"
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "label": "br-la-020",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "1D FTC: ∫_a^b f'(x) dx = f(b) - f(a).",
+            "Cauchy–Riemann turns Stokes into Cauchy's theorem and Riemann–Roch."
+          ]
+        },
+        "body_markdown": "Bridge `br-la-018` unites the **1D Fundamental Theorem of Calculus** with the **Stokes–Cartan theorem** on smooth manifolds: for any compact oriented $k$-manifold $M$ with boundary $\\partial M$ and any smooth $(k-1)$-form $\\omega$,\n$$\\int_M d\\omega = \\int_{\\partial M} \\omega.$$\nThis formula is completely coordinate-free. It relies only on smooth topology, making it the language of gauge theory and general relativity.\n\nWhen a real $2$-manifold carries a complex structure, it becomes a **Riemann surface**, governed locally by the **Cauchy–Riemann equations** $\\partial u/\\partial x = \\partial v/\\partial y$ and $\\partial u/\\partial y = -\\partial v/\\partial x$ (equivalently $\\partial f / \\partial \\bar{z} = 0$). Bridge `br-la-020` shows how these analytic equations lead directly to the **Riemann–Roch theorem**, which computes the dimension of holomorphic sections on a Riemann surface purely from its degree and genus $g$.",
+        "entry_ids": [
+          "an-fundamental-theorem-of-calculus-1d",
+          "an-stokes-cartan-theorem",
+          "an-cauchy-riemann-equations"
+        ],
+        "bridge_ids": [
+          "br-la-018",
+          "br-la-020"
+        ],
+        "paper_ids": [
+          "2402.14564",
+          "2107.03557"
+        ],
+        "worksheet": {
+          "title": "Worksheet 2: Forms & Holomorphicity",
+          "instructions": "Perform exterior differentiation and verify Cauchy–Riemann explicitly.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-sym-stokes-1",
+              "difficulty": "warm_up",
+              "prompt": "Compute the exterior derivative $d\\omega$ of $\\omega = -y\\,dx + x\\,dy$ on $\\mathbb{R}^2$, and use Stokes's theorem to find $\\oint_{S^1} \\omega$ around the unit circle.",
+              "hint": "Remember $dy \\wedge dx = -dx \\wedge dy$.",
+              "answer": "$d\\omega = 2\\,dx \\wedge dy$ and $\\oint_{S^1} \\omega = 2\\pi$.",
+              "worked_solution": "Step 1: $d\\omega = -dy \\wedge dx + dx \\wedge dy = 2\\,dx \\wedge dy$.\nStep 2: By Stokes–Cartan on the unit disk $D$, $\\oint_{S^1} \\omega = \\iint_D 2\\,dx\\,dy = 2 \\cdot \\operatorname{Area}(D) = 2\\pi$."
+            },
+            {
+              "problem_id": "prb-ladder-sym-stokes-2",
+              "difficulty": "core",
+              "prompt": "Show that $f(z) = \\bar{z}$ fails the Cauchy–Riemann equations everywhere on $\\mathbb{C}$, while $g(z) = e^z$ satisfies them everywhere.",
+              "hint": "Write $u$ and $v$ in terms of $x$ and $y$, and compare $u_x, v_y$ and $u_y, -v_x$.",
+              "answer": "For $\\bar{z}$, $u_x = 1 \\ne -1 = v_y$. For $e^z = e^x\\cos y + i e^x\\sin y$, both CR equations hold for all $(x,y)$.",
+              "worked_solution": "Step 1: For $f(z) = x - iy$, $u_x = 1$ and $v_y = -1$. Since $1 \\ne -1$, $f$ is nowhere complex-differentiable.\nStep 2: For $g(z) = e^x \\cos y + i e^x \\sin y$, compute $u_x = e^x\\cos y = v_y$ and $u_y = -e^x\\sin y = -v_x$. Both hold for all $(x,y) \\in \\mathbb{R}^2$."
+            },
+            {
+              "problem_id": "prb-ladder-sym-stokes-3",
+              "difficulty": "stretch",
+              "prompt": "If $f = u + iv$ is twice continuously differentiable and satisfies the Cauchy–Riemann equations, prove that both $u$ and $v$ are harmonic ($\\Delta u = \\Delta v = 0$).",
+              "hint": "Differentiate $u_x = v_y$ with respect to $x$ and $u_y = -v_x$ with respect to $y$, then add.",
+              "answer": "$u_{xx} + u_{yy} = v_{yx} - v_{xy} = 0$ by Clairaut's theorem.",
+              "worked_solution": "Step 1: From $u_x = v_y$, differentiate in $x$: $u_{xx} = v_{yx}$.\nStep 2: From $u_y = -v_x$, differentiate in $y$: $u_{yy} = -v_{xy}$.\nStep 3: Since $v$ is $C^2$, Clairaut's theorem gives $v_{yx} = v_{xy}$, so $\\Delta u = u_{xx} + u_{yy} = 0$.\nStep 4: Analogously, $v_{xx} + v_{yy} = -u_{yx} + u_{xy} = 0$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-sym-curvature-index",
+        "order_index": 3,
+        "title": "Curvature, Topology & Index Theorems",
+        "summary": "Local curvature controls global shape: from entropy convexity and positive scalar curvature obstructions to Grothendieck–Riemann–Roch.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Distinguish intrinsic curvature (Gaussian, scalar, Ricci) from extrinsic bending.",
+          "Interpret curvature lower bounds through entropy convexity along optimal transport geodesics.",
+          "State how Grothendieck–Riemann–Roch compares analytic pushforwards in derived categories with topological characteristic classes."
+        ],
+        "motivation": "How can a local geometric measurement like curvature tell you the global topology of an entire universe? Gauss proved it for 2D surfaces; in the 20th century, Lichnerowicz, Atiyah–Singer, and Grothendieck extended that miracle to arbitrary dimensions.",
+        "common_example": {
+          "title": "Gauss–Bonnet on the 2-Sphere vs. the 2-Torus",
+          "setup": "For a closed oriented surface $\\Sigma$ with Gaussian curvature $K$, the Gauss–Bonnet theorem states $\\int_\\Sigma K\\,dA = 2\\pi \\chi(\\Sigma)$.",
+          "steps": [
+            "On the unit sphere $S^2$, $K = 1$ everywhere and $\\operatorname{Area}(S^2) = 4\\pi$, so $\\int_{S^2} K\\,dA = 4\\pi = 2\\pi(2)$, forcing $\\chi(S^2) = 2$.",
+            "On a flat torus $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$, $K = 0$ everywhere, so $\\int_{T^2} K\\,dA = 0 = 2\\pi(0)$, forcing $\\chi(T^2) = 0$.",
+            "No matter how you dent or stretch $S^2$, the total curvature stays locked at $4\\pi$. Positive curvature is topologically obstructed from living on a surface of genus $g \\ge 1$."
+          ],
+          "takeaway": "Curvature is local and metric-dependent, yet its integral recovers a rigid topological invariant."
+        },
+        "illustration": {
+          "title": "Climbing From Local Curvature to Categorical Index Theorems",
+          "caption": "Local curvature controls global obstructions (br-gp-023) and culminates in Grothendieck–Riemann–Roch inside derived categories (br-gp-007).",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "gb",
+              "label": "Local Curvature",
+              "sublabel": "Ricci / Scalar K",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "ent",
+              "label": "Entropy Convexity",
+              "sublabel": "Optimal Transport",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "psc",
+              "label": "PSC Obstructions",
+              "sublabel": "Topology blocks K > 0",
+              "tier": 3,
+              "highlight": true
+            },
+            {
+              "id": "grr",
+              "label": "Grothendieck–Riemann–Roch",
+              "sublabel": "Derived Categories",
+              "tier": 4,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "gb",
+              "to": "ent",
+              "label": "Ric ≥ 0",
+              "style": "solid"
+            },
+            {
+              "from": "ent",
+              "to": "psc",
+              "label": "br-gp-023",
+              "style": "dashed"
+            },
+            {
+              "from": "psc",
+              "to": "grr",
+              "label": "br-gp-007",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-gp-023 links Ricci curvature entropy convexity to positive scalar curvature obstructions.",
+            "br-gp-007 connects Grothendieck–Riemann–Roch to derived and triangulated categories."
+          ]
+        },
+        "body_markdown": "In higher dimensions, Ricci curvature measures the infinitesimal distortion of volume along geodesics. By the Lott–Sturm–Villani theory, nonnegative Ricci curvature is *equivalent* to the convexity of Boltzmann entropy along Wasserstein optimal-transport geodesics. Bridge `br-gp-023` draws a striking structural analogy between **Ricci curvature entropy convexity** and **positive scalar curvature obstructions** in differential topology: curvature inequalities restrict the global topological invariants a manifold can carry.\n\nOn the algebraic side, bridge `br-gp-007` connects the **Grothendieck–Riemann–Roch theorem** to **derived and triangulated categories**: given a proper morphism $f: X \\to Y$, the Chern character of the derived pushforward $Rf_*(\\mathcal{F})$ differs from $f_*(\\operatorname{ch}(\\mathcal{F}))$ by precisely the Todd class $\\operatorname{td}(T_f)$. Like Gauss–Bonnet, it equates an analytic/homological invariant with a topological integral of characteristic classes.",
+        "entry_ids": [
+          "an-ricci-curvature-entropy-convexity",
+          "tp-positive-scalar-curvature-obstruction",
+          "tp-grothendieck-riemann-roch-theorem"
+        ],
+        "bridge_ids": [
+          "br-gp-023",
+          "br-gp-007"
+        ],
+        "paper_ids": [
+          "1609.03890",
+          "2107.03557"
+        ],
+        "worksheet": {
+          "title": "Worksheet 3: Curvature & Euler Characteristics",
+          "instructions": "Connect Gaussian curvature, Euler characteristics, and index formulas.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-sym-curv-1",
+              "difficulty": "warm_up",
+              "prompt": "A closed oriented surface of genus $g$ has Euler characteristic $\\chi(\\Sigma_g) = 2 - 2g$. By Gauss–Bonnet, what is the sign of the total curvature $\\int_{\\Sigma_g} K\\,dA$ for $g = 0, 1, 2$?",
+              "hint": "Compute $2\\pi(2 - 2g)$ for each genus.",
+              "answer": "$g=0$: $+4\\pi$ (positive); $g=1$: $0$; $g=2$: $-4\\pi$ (negative).",
+              "worked_solution": "Step 1: $g = 0$ ($S^2$): $\\chi = 2 \\implies \\int K\\,dA = +4\\pi > 0$.\nStep 2: $g = 1$ ($T^2$): $\\chi = 0 \\implies \\int K\\,dA = 0$.\nStep 3: $g = 2$: $\\chi = -2 \\implies \\int K\\,dA = -4\\pi < 0$ (hyperbolic geometry)."
+            },
+            {
+              "problem_id": "prb-ladder-sym-curv-2",
+              "difficulty": "core",
+              "prompt": "Can a compact genus-$2$ surface admit a Riemannian metric with everywhere positive Gaussian curvature $K > 0$? Explain why.",
+              "hint": "Integrate $K > 0$ over the surface and compare with Gauss–Bonnet.",
+              "answer": "No; $K > 0$ implies $\\int K\\,dA > 0$, contradicting $\\int_{\\Sigma_2} K\\,dA = -4\\pi$.",
+              "worked_solution": "Step 1: If $K > 0$ everywhere on a compact surface $\\Sigma_2$, then $\\int_{\\Sigma_2} K\\,dA > 0$.\nStep 2: By Gauss–Bonnet, $\\int_{\\Sigma_2} K\\,dA = 2\\pi(2 - 2\\cdot 2) = -4\\pi < 0$.\nStep 3: Contradiction. Thus topology directly obstructs positive curvature."
+            },
+            {
+              "problem_id": "prb-ladder-sym-curv-3",
+              "difficulty": "stretch",
+              "prompt": "For a line bundle $L$ of degree $d$ on a smooth projective curve $C$ of genus $g$, verify how Grothendieck–Riemann–Roch for $f: C \\to \\mathrm{pt}$ recovers the classical Riemann–Roch formula $\\chi(C, L) = d + 1 - g$.",
+              "hint": "Use $\\operatorname{ch}(L) = 1 + c_1(L)$ and $\\operatorname{td}(T_C) = 1 + \\frac{1}{2} c_1(T_C)$ with $\\deg(T_C) = 2 - 2g$.",
+              "answer": "The degree-1 part of $(1 + c_1(L))(1 + \\frac{1}{2}c_1(T_C))$ integrates to $d + \\frac{2-2g}{2} = d + 1 - g$.",
+              "worked_solution": "Step 1: For $f: C \\to \\mathrm{pt}$, $\\operatorname{ch}(Rf_* L) = \\chi(C, L) = h^0(C, L) - h^1(C, L)$.\nStep 2: Multiply $\\operatorname{ch}(L) \\cdot \\operatorname{td}(T_C) = (1 + c_1(L))(1 + \\frac{1}{2} c_1(T_C)) = 1 + c_1(L) + \\frac{1}{2} c_1(T_C) + \\text{(higher)}$.\nStep 3: Integrate (take the top-degree class on the curve $C$): $\\int_C c_1(L) = d$ and $\\int_C c_1(T_C) = \\chi(C) = 2 - 2g$.\nStep 4: Therefore $\\chi(C, L) = d + \\frac{1}{2}(2 - 2g) = d + 1 - g$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-sym-gauge-tqft",
+        "order_index": 4,
+        "title": "Gauge Theory, Cobordisms & Topological Quantum Field Theory",
+        "summary": "Atiyah and Segal formalized quantum field theory as a functor from geometric cobordisms to linear algebra, setting the stage for S-duality and Langlands.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Define an Atiyah–Segal TQFT as a symmetric monoidal functor $Z: \\mathbf{Cob}_n \\to \\mathbf{Vect}_k$.",
+          "Explain how gluing cobordisms corresponds to composing linear maps and taking traces.",
+          "Outline how Kapustin–Witten twist 4d $\\mathcal{N}=4$ Yang–Mills theory to produce geometric Langlands duality."
+        ],
+        "motivation": "Physicists calculate amplitudes by summing over all fields on spacetime; topologists glue manifolds along boundaries. In 1988, Atiyah and Segal realized both are literally the same algebraic structure: a functor turning geometry into linear algebra.",
+        "common_example": {
+          "title": "Partition Function of a Closed Circle via the Trace",
+          "setup": "Let $Z: \\mathbf{Cob}_1 \\to \\mathbf{Vect}_k$ be a 1-dimensional TQFT assigning a finite-dimensional vector space $V = Z(\\mathrm{pt})$ to a point.",
+          "steps": [
+            "The interval $[0, 1]$ from $\\mathrm{pt}$ to $\\mathrm{pt}$ is the identity cobordism, so $Z([0,1]) = \\mathrm{id}_V$.",
+            "The cap and cup cobordisms give a nondegenerate pairing and copairing making $V$ dualizable.",
+            "Glue the two ends of $[0, 1]$ together to form the circle $S^1 = \\mathrm{ev} \\circ \\mathrm{coev}$.",
+            "By functoriality, $Z(S^1) = \\operatorname{tr}(\\mathrm{id}_V) = \\dim V$."
+          ],
+          "takeaway": "A TQFT assigns dimensions and linear maps by pure gluing rules, with no coordinates or metrics required."
+        },
+        "illustration": {
+          "title": "Cobordisms, TQFT & S-Duality",
+          "caption": "Atiyah–Segal axioms generalize to the cobordism hypothesis (br-gp-001), while 4d Yang–Mills S-duality yields geometric Langlands (br-ag-007).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "tqft",
+              "label": "Atiyah–Segal TQFT",
+              "sublabel": "Cob_n → Vect",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "cob",
+              "label": "Cobordism Hypothesis",
+              "sublabel": "Baez–Dolan / Lurie",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "kw",
+              "label": "Kapustin–Witten S-Duality",
+              "sublabel": "4d N=4 SYM (G ↔ ᴸG)",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "glp",
+              "label": "Geometric Langlands",
+              "sublabel": "Hecke eigensheaves",
+              "tier": 2,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "tqft",
+              "to": "cob",
+              "label": "br-gp-001",
+              "style": "dashed"
+            },
+            {
+              "from": "kw",
+              "to": "glp",
+              "label": "br-ag-007 (dual_to)",
+              "style": "solid"
+            },
+            {
+              "from": "tqft",
+              "to": "kw",
+              "label": "topological twist",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "br-gp-001 extends TQFT axioms into fully extended higher categories.",
+            "br-ag-007 identifies S-duality in gauge theory with geometric Langlands."
+          ]
+        },
+        "body_markdown": "In the **Atiyah–Segal axioms**, an $n$-dimensional topological quantum field theory is a symmetric monoidal functor $Z: \\mathbf{Cob}_n \\to \\mathbf{Vect}_k$: it sends closed $(n-1)$-manifolds to vector spaces, disjoint unions to tensor products, and cobordisms $M: \\Sigma_1 \\to \\Sigma_2$ to linear maps $Z(M): Z(\\Sigma_1) \\to Z(\\Sigma_2)$. Bridge `br-gp-001` elevates these axioms to the **cobordism hypothesis** (conjectured by Baez–Dolan and proved by Lurie), which states that a *fully extended* $n$-dimensional TQFT is completely determined by the single object $Z(\\mathrm{pt})$ assigned to a point!\n\nAt the intersection with gauge theory, bridge `br-ag-007` captures **Kapustin and Witten's breakthrough**: taking four-dimensional $\\mathcal{N}=4$ supersymmetric Yang–Mills theory with gauge group $G$ and performing a topological twist yields a TQFT whose **S-duality** (exchanging electric and magnetic charges, replacing $G$ with its Langlands dual $^L G$) *is* the **geometric Langlands correspondence**.",
+        "entry_ids": [
+          "tp-atiyah-segal-tqft-axioms",
+          "mp-cobordism-hypothesis",
+          "mp-kapustin-witten-s-duality-langlands"
+        ],
+        "bridge_ids": [
+          "br-gp-001",
+          "br-ag-007"
+        ],
+        "paper_ids": [
+          "2207.05139",
+          "math/0611294"
+        ],
+        "worksheet": {
+          "title": "Worksheet 4: Gluing & Duality",
+          "instructions": "Use symmetric monoidal functoriality to compute TQFT invariants.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-sym-tqft-1",
+              "difficulty": "warm_up",
+              "prompt": "In a 2d TQFT, what algebraic structure does $Z(S^1) = A$ inherit from the pair-of-pants cobordism $S^1 \\sqcup S^1 \\to S^1$ and the cap $\\emptyset \\to S^1$?",
+              "hint": "Check associativity, commutativity (swapping the two legs), and the unit axiom (capping one leg).",
+              "answer": "A commutative Frobenius algebra.",
+              "worked_solution": "Step 1: The pair of pants defines a multiplication $m: A \\otimes A \\to A$. Swapping the two incoming circles is diffeomorphic to the same surface, so $m$ is commutative.\nStep 2: Gluing two pairs of pants in two ways yields the same four-punctured sphere, so $m$ is associative.\nStep 3: The disk $\\emptyset \\to S^1$ defines a unit $1 \\in A$, and the reverse disk $S^1 \\to \\emptyset$ defines a trace $\\varepsilon: A \\to k$ whose pairing $\\varepsilon(m(a,b))$ is nondegenerate, making $A$ a commutative Frobenius algebra."
+            },
+            {
+              "problem_id": "prb-ladder-sym-tqft-2",
+              "difficulty": "core",
+              "prompt": "For a 1d TQFT with $Z(\\mathrm{pt}) = V$ of dimension $d$, what is $Z(S^1 \\sqcup S^1 \\sqcup S^1)$?",
+              "hint": "Use monoidality: $Z(M \\sqcup N) \\cong Z(M) \\otimes Z(N)$.",
+              "answer": "$d^3$",
+              "worked_solution": "Step 1: Earlier we found $Z(S^1) = \\operatorname{tr}(\\mathrm{id}_V) = d \\in k$.\nStep 2: By symmetric monoidality, $Z(S^1 \\sqcup S^1 \\sqcup S^1) = Z(S^1) \\otimes Z(S^1) \\otimes Z(S^1) = d \\cdot d \\cdot d = d^3$."
+            },
+            {
+              "problem_id": "prb-ladder-sym-tqft-3",
+              "difficulty": "stretch",
+              "prompt": "Explain why in Kapustin–Witten's compactification of 4d $\\mathcal{N}=4$ SYM on a Riemann surface $C$, the Langlands dual group $^L G$ naturally replaces $G$ under S-duality.",
+              "hint": "Think about the root datum of a compact Lie group: roots vs. coroots and electric vs. magnetic lattice.",
+              "answer": "S-duality swaps electric charges (character lattice $X^*(T)$) with magnetic charges (cocharacter lattice $X_*(T)$), which literally defines the Langlands dual root datum of $^L G$.",
+              "worked_solution": "Step 1: A reductive group $G$ with maximal torus $T$ is classified up to isomorphism by its root datum $(X^*(T), \\Phi, X_*(T), \\Phi^\\vee)$.\nStep 2: Under electromagnetic S-duality at weak/strong coupling exchange $\\tau \\mapsto -1/\\tau$, electric weights in $X^*(T)$ and magnetic weights in $X_*(T)$ are exchanged, along with roots $\\Phi$ and coroots $\\Phi^\\vee$.\nStep 3: The dual root datum $(X_*(T), \\Phi^\\vee, X^*(T), \\Phi)$ is by definition the root datum of the Langlands dual group $^L G$ (for example, $SU(2) \\leftrightarrow SO(3)$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-sym-mirror-langlands",
+        "order_index": 5,
+        "title": "Mirror Symmetry & the Quantum Geometric Langlands Program",
+        "summary": "At the summit of our geometry–physics ladder, symplectic topology (A-branes) and complex algebraic geometry (B-branes) become two sides of one mirror equivalence.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Contrast the two sides of Kontsevich's Homological Mirror Symmetry: $\\mathcal{F}(X)$ (Fukaya category) and $D^b\\mathrm{Coh}(X^\\vee)$.",
+          "Explain how Lagrangian intersection Floer homology supplies the morphisms of the Fukaya category.",
+          "Connect quantum geometric Langlands to mirror symmetry on Hitchin moduli spaces."
+        ],
+        "motivation": "In 1994, Kontsevich proposed one of the boldest conjectures in modern mathematics: two utterly different geometries, one built from holomorphic equations and one built from symplectic areas, have equivalent *categories of boundary conditions* (branes).",
+        "common_example": {
+          "title": "Mirror Symmetry on the 2-Torus (Elliptic Curve)",
+          "setup": "Let $E = \\mathbb{C} / (\\mathbb{Z} + \\tau \\mathbb{Z})$ be an elliptic curve and $E^\\vee$ be a symplectic 2-torus of complexified area $\\tau$.",
+          "steps": [
+            "On the **B-side** ($D^b\\mathrm{Coh}(E)$), a basic object is the skyscraper sheaf $\\mathcal{O}_p$ at a point $p$ and the structure sheaf $\\mathcal{O}_E$.",
+            "On the **A-side** ($\\mathcal{F}(E^\\vee)$), basic objects are closed curves (Lagrangian submanifolds): a vertical meridian $L_0$ and a horizontal longitude $L_1$.",
+            "Compute morphisms: $\\dim \\operatorname{Hom}(\\mathcal{O}_E, \\mathcal{O}_p) = 1$, matching the single transverse intersection point $|L_1 \\cap L_0| = 1$ in Floer homology!",
+            "Slope-$n$ curves correspond to degree-$n$ line bundles, giving an exact dictionary between algebraic bundles and wrapped geodesics."
+          ],
+          "takeaway": "Mirror symmetry swaps holomorphic bundle geometry for intersection counting of curves."
+        },
+        "illustration": {
+          "title": "The Mirror–Langlands Synthesis",
+          "caption": "Quantum geometric Langlands relates to homological mirror symmetry on Hitchin fibrations (br-ag-010), built on Lagrangian Floer theory (br-ag-027).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "floer",
+              "label": "Lagrangian Floer Homology",
+              "sublabel": "Counting holomorphic disks",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "hms",
+              "label": "Homological Mirror Symmetry",
+              "sublabel": "Fuk(X) ≃ D^b Coh(X^∨)",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "qgl",
+              "label": "Quantum Geometric Langlands",
+              "sublabel": "D_κ-mod(Bun_G) ≃ D_{-1/κ}(Bun_{ᴸG})",
+              "tier": 2,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "floer",
+              "to": "hms",
+              "label": "br-ag-027 (builds Fuk)",
+              "style": "solid"
+            },
+            {
+              "from": "qgl",
+              "to": "hms",
+              "label": "br-ag-010 (dual_to)",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-ag-027 packages Lagrangian intersections into Fukaya's A_∞-category.",
+            "br-ag-010 reduces geometric Langlands generically to mirror symmetry of Hitchin moduli spaces."
+          ]
+        },
+        "body_markdown": "Kontsevich's **homological mirror symmetry conjecture** predicts an equivalence of triangulated ($A_\\infty$-/dg-) categories between the **Fukaya category** $\\mathcal{F}(X)$ of a symplectic Calabi–Yau manifold $X$ and the bounded derived category of coherent sheaves $D^b\\mathrm{Coh}(X^\\vee)$ on its mirror complex manifold $X^\\vee$. Bridge `br-ag-027` specifies the geometric engine behind $\\mathcal{F}(X)$: **Lagrangian intersection Floer homology**, which defines morphism spaces from intersection points of Lagrangians and differentials by counting pseudo-holomorphic disks.\n\nAt the very top of our ladder, bridge `br-ag-010` ties **quantum geometric Langlands** directly back to homological mirror symmetry: compactifying 4d $\\mathcal{N}=4$ super Yang–Mills theory along a compact Riemann surface $C$ produces 2d A- and B-models targeting the **Hitchin moduli spaces** $\\mathcal{M}_H(G, C)$ and $\\mathcal{M}_H(^L G, C)$, whose mirror duality realizes the Langlands equivalence!",
+        "entry_ids": [
+          "ag-homological-mirror-symmetry-conjecture",
+          "mp-quantum-geometric-langlands-conjecture",
+          "tp-lagrangian-intersection-floer-homology"
+        ],
+        "bridge_ids": [
+          "br-ag-010",
+          "br-ag-027"
+        ],
+        "paper_ids": [
+          "2008.10988",
+          "alg-geom/9411018"
+        ],
+        "worksheet": {
+          "title": "Worksheet 5: Branes & Mirrors",
+          "instructions": "Translate between algebraic invariants on the B-side and intersection invariants on the A-side.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-sym-mirror-1",
+              "difficulty": "warm_up",
+              "prompt": "On a 2-torus $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$, how many transverse intersection points do the straight geodesics of slopes $(1, 0)$ and $(1, 3)$ have?",
+              "hint": "Compute the absolute value of the determinant $|\\det \\begin{pmatrix} 1 & 1 \\\\ 0 & 3 \\end{pmatrix}|$.",
+              "answer": "$3$ intersection points.",
+              "worked_solution": "Step 1: Two primitive closed geodesics representing homology classes $(a,b)$ and $(c,d)$ intersect minimally $|ad - bc|$ times.\nStep 2: Here $|1 \\cdot 3 - 0 \\cdot 1| = 3$, matching $\\dim H^0(E, \\mathcal{O}_E(3)) = 3$ on the mirror elliptic curve!"
+            },
+            {
+              "problem_id": "prb-ladder-sym-mirror-2",
+              "difficulty": "core",
+              "prompt": "Explain why two mirror Calabi–Yau 3-folds $X$ and $X^\\vee$ swap their Hodge numbers $h^{1,1}(X) = h^{2,1}(X^\\vee)$ and $h^{2,1}(X) = h^{1,1}(X^\\vee)$, and what this implies for their Euler characteristics.",
+              "hint": "Recall $\\chi(X) = 2(h^{1,1}(X) - h^{2,1}(X))$ for a Calabi–Yau 3-fold.",
+              "answer": "$\\chi(X^\\vee) = -\\chi(X)$.",
+              "worked_solution": "Step 1: Kähler (symplectic) deformations of $X$ are counted by $h^{1,1}(X)$, while complex-structure deformations of $X^\\vee$ are counted by $h^{2,1}(X^\\vee)$.\nStep 2: Mirror symmetry swaps these moduli spaces, so $h^{1,1}(X) = h^{2,1}(X^\\vee)$ and $h^{2,1}(X) = h^{1,1}(X^\\vee)$.\nStep 3: Therefore $\\chi(X^\\vee) = 2(h^{1,1}(X^\\vee) - h^{2,1}(X^\\vee)) = 2(h^{2,1}(X) - h^{1,1}(X)) = -\\chi(X)$."
+            },
+            {
+              "problem_id": "prb-ladder-sym-mirror-3",
+              "difficulty": "stretch",
+              "prompt": "In Lagrangian Floer homology on $T^2$, why is the composition $m_2: \\operatorname{HF}(L_1, L_2) \\otimes \\operatorname{HF}(L_0, L_1) \\to \\operatorname{HF}(L_0, L_2)$ weighted by $q^{\\operatorname{Area}(\\Delta)}$ where $\\Delta$ runs over holomorphic triangles?",
+              "hint": "Recall that the symplectic area of a triangle scales with the complexified Kähler parameter $\\tau$.",
+              "answer": "Weighting by $q^{\\operatorname{Area}(\\Delta)}$ matches the theta-function series expansions of products of holomorphic sections on the mirror elliptic curve $E_\\tau$.",
+              "worked_solution": "Step 1: On the mirror elliptic curve $E_\\tau$ with $q = e^{2\\pi i \\tau}$, the product of two theta functions $\\theta_1 \\cdot \\theta_2$ expands as an infinite sum weighted by powers of $q^{n^2}$.\nStep 2: On the symplectic torus $T^2$, three straight lines $L_0, L_1, L_2$ bound a sequence of embedded triangles whose areas grow quadratically in the covering index $n$.\nStep 3: Weighting each holomorphic triangle $\\Delta$ by $q^{\\operatorname{Area}(\\Delta)}$ reproduces the exact theta-function multiplication law, making the mirror functor exact!"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-ladder-counting-to-complexity",
+    "title": "From Counting to Complexity & Randomness",
+    "subtitle": "How binomial coefficients and graph matching ascend through probability, regularity, and Fourier analysis to the PCP theorem",
+    "description": "A foundations-to-frontier ladder beginning with binomial identities and arithmetic congruences, advancing through Hall's marriage theorem and Dilworth's theorem, harnessing concentration and the Central Limit Theorem, splitting structure from randomness via Szemerédi regularity and Fourier analysis, and arriving at local testing and the PCP theorem.",
+    "primary_field": "Cross-Field",
+    "course_level": "foundations",
+    "track": "Cross-Field Ladders",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Basic counting (permutations and combinations), high-school algebra, and elementary probability.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Prove binomial identities and arithmetic supercongruences using algebraic and combinatorial methods.",
+      "Apply Hall's marriage theorem and Dilworth's theorem to matching and decomposition problems in graphs and posets.",
+      "Use Markov, Chebyshev, and the Central Limit Theorem to analyze random discrete structures.",
+      "Explain how the structure-vs.-randomness approach links Szemerédi's regularity lemma to property testing and the PCP theorem."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ladder-cnt-binomial-congruences",
+        "order_index": 1,
+        "title": "Binomial Counting & Arithmetic Structure",
+        "summary": "Pascal's triangle is more than a counting table. Modulo primes it reveals deep symmetries culminating in Wolstenholme's theorem.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Expand $(x+y)^n$ with the binomial theorem and derive alternating/odd-index sum identities.",
+          "Apply Lucas/Fermat-style divisibility $p \\mid \\binom{p}{k}$ for $1 \\le k \\le p-1$.",
+          "Verify Wolstenholme's congruence $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^3}$ on small primes."
+        ],
+        "motivation": "Everyone meets $\\binom{n}{k}$ when flipping coins or choosing teams. Yet when you reduce Pascal's triangle modulo a prime $p$, miraculous fractals and ultra-sharp congruences appear, like Wolstenholme's theorem holding modulo $p^3$!",
+        "common_example": {
+          "title": "Checking Odd-Index Binomial Sums and Wolstenholme for $p = 5$",
+          "setup": "Take $n = 5$ in the binomial theorem $(1+x)^5 = \\sum_{k=0}^5 \\binom{5}{k} x^k$.",
+          "steps": [
+            "Evaluate at $x = 1$ and $x = -1$: $\\sum_{k=0}^5 \\binom{5}{k} = 2^5 = 32$ and $\\sum_{k=0}^5 (-1)^k \\binom{5}{k} = 0$.",
+            "Subtract and divide by $2$: $\\binom{5}{1} + \\binom{5}{3} + \\binom{5}{5} = 5 + 10 + 1 = 16 = 2^{5-1}$.",
+            "Notice every interior coefficient ($5, 10, 10, 5$) is divisible by $5$ because $5$ is prime.",
+            "Check Wolstenholme: $\\binom{2\\cdot 5 - 1}{5 - 1} = \\binom{9}{4} = 126 = 1 + 125 = 1 + 5^3 \\equiv 1 \\pmod{5^3}$!"
+          ],
+          "takeaway": "Elementary binomial identities already bridge combinatorics and deep $p$-adic arithmetic."
+        },
+        "illustration": {
+          "title": "Ladder From Binomial Counting to Wolstenholme Congruences",
+          "caption": "The binomial theorem drives both combinatorial sum identities (br-lf-011) and prime-power supercongruences (br-lf-013).",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "bt",
+              "label": "Binomial Theorem",
+              "sublabel": "(1+x)^n = Σ C(n,k) x^k",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "odd",
+              "label": "Odd-Index Identity",
+              "sublabel": "Σ C(n, 2k+1) = 2^{n-1}",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "modp",
+              "label": "Prime Divisibility",
+              "sublabel": "p | C(p, k)",
+              "tier": 3,
+              "highlight": false
+            },
+            {
+              "id": "wol",
+              "label": "Wolstenholme's Theorem",
+              "sublabel": "C(2p-1, p-1) ≡ 1 (mod p³)",
+              "tier": 4,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "bt",
+              "to": "odd",
+              "label": "br-lf-011",
+              "style": "dashed"
+            },
+            {
+              "from": "odd",
+              "to": "modp",
+              "label": "reduce mod p",
+              "style": "solid"
+            },
+            {
+              "from": "bt",
+              "to": "wol",
+              "label": "br-lf-013",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-lf-011 links the binomial theorem to odd-index binomial sums.",
+            "br-lf-013 lifts binomial counting to modulo p³ arithmetic."
+          ]
+        },
+        "body_markdown": "The **binomial theorem** $(x + y)^n = \\sum_{k=0}^n \\binom{n}{k} x^{n-k} y^k$ is the Swiss army knife of discrete mathematics. Plugging in $x = 1, y = \\pm 1$ immediately produces the **odd-index binomial sum identity** $\\sum_{k \\ge 0} \\binom{n}{2k+1} = 2^{n-1}$ (bridge `br-lf-011`), expressing the exact balance between even and odd subsets.\n\nWhen $n = p$ is prime, every term $\\binom{p}{k}$ with $1 \\le k \\le p-1$ is divisible by $p$, which gives the 'freshman's dream' $(x+y)^p \\equiv x^p + y^p \\pmod p$ and even proves Fermat's Little Theorem by induction. Push the modulus higher and you hit bridge `br-lf-013`, **Wolstenholme's theorem**: for every prime $p \\ge 5$,\n$$\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^3}.$$",
+        "entry_ids": [
+          "co-binomial-theorem",
+          "co-wolstenholmes-theorem",
+          "co-odd-index-binomial-sum-identity"
+        ],
+        "bridge_ids": [
+          "br-lf-013",
+          "br-lf-011"
+        ],
+        "paper_ids": [
+          "2611.38054"
+        ],
+        "worksheet": {
+          "title": "Worksheet 1: Counting & Congruences",
+          "instructions": "Prove each identity cleanly; check arithmetic steps carefully.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-cnt-bin-1",
+              "difficulty": "warm_up",
+              "prompt": "Compute $\\binom{7}{1} + \\binom{7}{3} + \\binom{7}{5} + \\binom{7}{7}$ without adding every term individually.",
+              "hint": "Use the odd-index sum identity with $n = 7$.",
+              "answer": "$64$",
+              "worked_solution": "Step 1: $\\sum_{k \\ge 0} \\binom{n}{2k+1} = 2^{n-1}$ for all $n \\ge 1$.\nStep 2: For $n = 7$, this gives $2^6 = 64$.\nCheck: $7 + 35 + 21 + 1 = 64$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-bin-2",
+              "difficulty": "core",
+              "prompt": "Prove that for every prime $p$ and every integer $1 \\le k \\le p - 1$, $p$ divides $\\binom{p}{k}$.",
+              "hint": "Write $k!(p-k)!\\binom{p}{k} = p!$ and use Euclid's lemma.",
+              "answer": "$p$ divides $p!$ but is coprime to $k!(p-k)!$, so $p \\mid \\binom{p}{k}$.",
+              "worked_solution": "Step 1: We have $k!(p-k)! \\binom{p}{k} = p!$.\nStep 2: Since $p$ is prime and $1 \\le k \\le p-1$, every factor in $k!$ and $(p-k)!$ is strictly less than $p$, so $p \\nmid k!(p-k)!$.\nStep 3: Because $p \\mid p!$, Euclid's lemma forces $p \\mid \\binom{p}{k}$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-bin-3",
+              "difficulty": "stretch",
+              "prompt": "Using Vandermonde's identity $\\binom{2p-1}{p-1} = \\sum_{k=0}^{p-1} \\binom{p-1}{k}\\binom{p}{p-1-k}$, show that $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^2}$ for all primes $p \\ge 3$ (the mod $p^2$ step of Wolstenholme's theorem).",
+              "hint": "Separate the $k = p-1$ term and note $\\binom{p-1}{k} \\equiv (-1)^k \\pmod p$ and $p \\mid \\binom{p}{k}$.",
+              "answer": "Every $k \\le p-2$ satisfies $\\binom{p-1}{k}\\binom{p}{k} \\equiv p(-1)^k/k \\pmod{p^2}$, whose sum vanishes mod $p^2$ by pairing $k$ with $p-k$.",
+              "worked_solution": "Step 1: Re-index the Vandermonde sum as $\\binom{2p}{p} = 2\\binom{2p-1}{p-1} = \\sum_{k=0}^p \\binom{p}{k}^2 = 2 + \\sum_{k=1}^{p-1} \\binom{p}{k}^2$.\nStep 2: Wait, even simpler! Since $p \\mid \\binom{p}{k}$ for every $1 \\le k \\le p-1$, we immediately have $p^2 \\mid \\binom{p}{k}^2$!\nStep 3: Therefore $2\\binom{2p-1}{p-1} \\equiv 2 \\pmod{p^2}$. Since $p$ is odd, $\\gcd(2, p^2) = 1$, so dividing by $2$ yields $\\binom{2p-1}{p-1} \\equiv 1 \\pmod{p^2}$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-cnt-graphs-matching",
+        "order_index": 2,
+        "title": "Graphs, Matchings, Posets & Extremal Structure",
+        "summary": "When can a bipartite network be perfectly matched? Hall's marriage theorem and Dilworth's theorem reveal classic min–max dualities.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State Hall's marriage condition $|N(S)| \\ge |S|$ and use it to certify perfect matchings.",
+          "Apply Dilworth's theorem equating the minimum chain cover of a poset to its maximum antichain.",
+          "Explain how min–max theorems connect matchings, posets, and perfect graphs."
+        ],
+        "motivation": "Suppose $n$ applicants apply to $n$ jobs, each qualified for some subset. When can everyone get a job they qualify for? The obvious necessary condition, that every group of $k$ applicants must collectively qualify for at least $k$ jobs, turns out to be *sufficient*!",
+        "common_example": {
+          "title": "Every $k$-Regular Bipartite Graph Has a Perfect Matching",
+          "setup": "Let $G = (A \\cup B, E)$ be a bipartite graph in which every vertex has degree $k \\ge 1$.",
+          "steps": [
+            "Pick any subset $S \\subseteq A$. Exactly $k|S|$ edges leave $S$.",
+            "All $k|S|$ edges land inside the neighborhood $N(S) \\subseteq B$.",
+            "Since each vertex in $N(S)$ has degree $k$, at most $k|N(S)|$ edges enter $N(S)$.",
+            "Hence $k|S| \\le k|N(S)| \\implies |S| \\le |N(S)|$. By Hall's theorem, $G$ has a perfect matching!"
+          ],
+          "takeaway": "Double counting edges immediately verifies Hall's condition without searching exponentially many matchings."
+        },
+        "illustration": {
+          "title": "Network of Combinatorial Min–Max Theorems",
+          "caption": "Hall's marriage theorem generalizes to infinite SDRs (br-lf-017), while Dilworth's theorem implies the strong perfect graph structure (br-lf-021).",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "hall",
+              "label": "Hall's Marriage Theorem",
+              "sublabel": "|N(S)| ≥ |S|",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "mhall",
+              "label": "Marshall Hall Infinite SDR",
+              "sublabel": "Transfinite extension",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "dil",
+              "label": "Dilworth's Theorem",
+              "sublabel": "min chains = max antichain",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "spgt",
+              "label": "Strong Perfect Graph Theorem",
+              "sublabel": "No odd holes / antiholes",
+              "tier": 2,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "hall",
+              "to": "mhall",
+              "label": "br-lf-017",
+              "style": "dashed"
+            },
+            {
+              "from": "dil",
+              "to": "spgt",
+              "label": "br-lf-021",
+              "style": "dashed"
+            },
+            {
+              "from": "hall",
+              "to": "dil",
+              "label": "bipartite equivalence",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Hall, Kőnig, and Dilworth are all equivalent in finite combinatorics.",
+            "br-lf-021 ties poset decomposition directly to perfection of graphs."
+          ]
+        },
+        "body_markdown": "**Hall's marriage theorem** gives a sharp necessary and sufficient condition for a bipartite graph $(A \\cup B, E)$ to contain a matching saturating $A$: for every subset $S \\subseteq A$, we need $|N(S)| \\ge |S|$. Bridge `br-lf-017` extends this finite matching theorem to **Marshall Hall's infinite SDR theorem** when every set is finite.\n\nRemarkably, Hall's theorem is equivalent to **Dilworth's theorem** on partially ordered sets: the minimum number of chains needed to partition a finite poset equals the maximum size of an antichain. Bridge `br-lf-021` connects Dilworth's theorem to the **Strong Perfect Graph Theorem**: a graph is perfect (meaning $\\chi(H) = \\omega(H)$ for every induced subgraph $H$) if and only if it contains no induced odd cycle of length $\\ge 5$ or its complement.",
+        "entry_ids": [
+          "co-halls-marriage-theorem",
+          "co-dilworths-theorem",
+          "co-strong-perfect-graph-theorem"
+        ],
+        "bridge_ids": [
+          "br-lf-017",
+          "br-lf-021"
+        ],
+        "paper_ids": [
+          "2503.23159"
+        ],
+        "worksheet": {
+          "title": "Worksheet 2: Matchings & Chains",
+          "instructions": "Cite Hall's or Dilworth's theorem explicitly whenever applying them.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-cnt-graph-1",
+              "difficulty": "warm_up",
+              "prompt": "A standard $52$-card deck is dealt into $13$ piles of $4$ cards each. Prove you can pick exactly one card from each pile to obtain all $13$ ranks (A, 2, …, K).",
+              "hint": "Build a bipartite graph between piles and ranks, then verify Hall's condition.",
+              "answer": "Every $k$ piles contain $4k$ cards, covering at least $\\lceil 4k/4 \\rceil = k$ distinct ranks, so Hall's theorem applies.",
+              "worked_solution": "Step 1: Let $A$ be the $13$ piles and $B$ be the $13$ ranks, with an edge if pile $a$ contains a card of rank $b$.\nStep 2: Take any $S \\subseteq A$ of size $k$. Those $k$ piles hold $4k$ cards total.\nStep 3: Since each rank appears at most $4$ times in the entire deck, those $4k$ cards must include at least $k$ distinct ranks, so $|N(S)| \\ge k = |S|$.\nStep 4: By Hall's marriage theorem, a matching covering all $13$ piles (and hence all $13$ ranks) exists."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-graph-2",
+              "difficulty": "core",
+              "prompt": "Prove the Erdős–Szekeres theorem using Dilworth's theorem: any sequence of $mn + 1$ distinct real numbers contains either an increasing subsequence of length $m + 1$ or a decreasing subsequence of length $n + 1$.",
+              "hint": "Partially order indices by $i \\prec j$ iff $i < j$ and $a_i < a_j$.",
+              "answer": "Chains are increasing subsequences; antichains are decreasing subsequences. If no chain has size $> m$, Dilworth gives an antichain of size $\\ge \\lceil (mn+1)/m \\rceil = n+1$.",
+              "worked_solution": "Step 1: Define a poset on $\\{1, \\dots, mn+1\\}$ by $i \\prec j \\iff i < j$ and $a_i < a_j$.\nStep 2: A chain in this poset is a strictly increasing subsequence. An antichain is a sequence with $i < j \\implies a_i > a_j$, i.e., a strictly decreasing subsequence.\nStep 3: If there is no increasing subsequence of length $m+1$, then every chain has size at most $m$. So any chain partition uses at least $\\lceil (mn+1)/m \\rceil = n+1$ chains.\nStep 4: By Dilworth's theorem, there exists an antichain (decreasing subsequence) of size at least $n+1$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-graph-3",
+              "difficulty": "stretch",
+              "prompt": "Show why the $5$-cycle $C_5$ is not a perfect graph by comparing its clique number $\\omega(C_5)$ and chromatic number $\\chi(C_5)$.",
+              "hint": "Does $C_5$ contain a triangle? Can it be $2$-colored?",
+              "answer": "$\\omega(C_5) = 2$ while $\\chi(C_5) = 3$.",
+              "worked_solution": "Step 1: $C_5$ contains edges but no triangles, so its largest clique has size $\\omega(C_5) = 2$.\nStep 2: A graph is $2$-colorable iff it is bipartite iff it has no odd cycles. Since $C_5$ is an odd cycle, $\\chi(C_5) \\ge 3$ (and alternating colors plus a third color for the 5th vertex gives $\\chi(C_5) = 3$).\nStep 3: Because $\\chi(C_5) = 3 > 2 = \\omega(C_5)$, $C_5$ is imperfect, the smallest forbidden odd hole of the Strong Perfect Graph Theorem."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-cnt-probabilistic-clt",
+        "order_index": 3,
+        "title": "Probability, Concentration & the Central Limit Theorem",
+        "summary": "Randomness is surprisingly predictable: Chebyshev's inequality pins down the mean, and the Central Limit Theorem shapes independent sums into a bell curve.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Apply Chebyshev's inequality to bound tail deviations $\\Pr(|X - \\mu| \\ge t) \\le \\mathrm{Var}(X)/t^2$.",
+          "Use the Central Limit Theorem to approximate sums of independent discrete random variables.",
+          "Explain how the probabilistic method uses positive probability to prove deterministic existence."
+        ],
+        "motivation": "Erdős revolutionized combinatorics with a single trick: to prove a rare graph exists, don't build it. *Flip a coin* for every edge and show the probability of failing is strictly less than $1$! That probabilistic method rests on concentration and universality.",
+        "common_example": {
+          "title": "Expected Monochromatic Cliques in a Random Coloring of $K_n$",
+          "setup": "Color every edge of the complete graph $K_n$ red or blue independently with probability $1/2$. Let $X$ be the number of monochromatic $K_k$ subgraphs.",
+          "steps": [
+            "There are $\\binom{n}{k}$ subsets of $k$ vertices, each having $\\binom{k}{2}$ edges.",
+            "A fixed $k$-subset is monochromatic (all red or all blue) with probability $2 \\cdot 2^{-\\binom{k}{2}} = 2^{1 - \\binom{k}{2}}$.",
+            "By linearity of expectation, $\\mathbb{E}[X] = \\binom{n}{k} 2^{1 - \\binom{k}{2}}$.",
+            "Whenever $\\binom{n}{k} 2^{1 - \\binom{k}{2}} < 1$, we must have $\\Pr(X = 0) > 0$, proving a coloring with no monochromatic $K_k$ exists! This gives the Ramsey lower bound $R(k, k) > 2^{k/2}$."
+          ],
+          "takeaway": "Linearity of expectation proves existence of graphs so complex no human could ever construct them explicitly."
+        },
+        "illustration": {
+          "title": "Convergence to the Standard Normal Bell Curve",
+          "caption": "Normalized sums of independent random variables collapse onto the universal Gaussian density φ(z) = (1/√(2π)) e^{-z²/2}.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Gaussian φ(z)",
+              "points": [
+                [
+                  -3,
+                  0.004
+                ],
+                [
+                  -2,
+                  0.054
+                ],
+                [
+                  -1,
+                  0.242
+                ],
+                [
+                  0,
+                  0.399
+                ],
+                [
+                  1,
+                  0.242
+                ],
+                [
+                  2,
+                  0.054
+                ],
+                [
+                  3,
+                  0.004
+                ]
+              ]
+            },
+            {
+              "label": "Uniform-sum approx (n=4)",
+              "points": [
+                [
+                  -3,
+                  0.0
+                ],
+                [
+                  -2,
+                  0.04
+                ],
+                [
+                  -1,
+                  0.25
+                ],
+                [
+                  0,
+                  0.38
+                ],
+                [
+                  1,
+                  0.25
+                ],
+                [
+                  2,
+                  0.04
+                ],
+                [
+                  3,
+                  0.0
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "CLT holds regardless of the individual summand distribution (finite variance).",
+            "Chebyshev gives universal tail bound Pr(|Z| ≥ k) ≤ 1/k²."
+          ]
+        },
+        "body_markdown": "When $X_1, \\dots, X_n$ are independent with mean $\\mu$ and finite variance $\\sigma^2$, the sample mean $\\bar{X}_n = \\frac{1}{n}\\sum X_i$ obeys **Chebyshev's inequality**:\n$$\\Pr(|\\bar{X}_n - \\mu| \\ge \\varepsilon) \\le \\frac{\\sigma^2}{n\\varepsilon^2},$$\nimmediately yielding the Weak Law of Large Numbers. Bridge `br-la-033` applies this exact concentration tool to **Ewens–Pitman random partitions** in modern probability.\n\nZooming in by a factor of $\\sqrt{n}$ exposes the **Central Limit Theorem**: the rescaled sum $\\frac{S_n - n\\mu}{\\sigma\\sqrt{n}}$ converges in distribution to the standard normal $\\mathcal{N}(0,1)$. Remarkably, bridge `br-la-027` reveals that this universality is only the commutative tip of an iceberg. In **random matrix theory**, the eigenvalue spacings of large Wigner matrices obey their own universal bulk statistics.",
+        "entry_ids": [
+          "pr-chebyshev-inequality-lln",
+          "pr-central-limit-theorem-iid",
+          "pr-borel-cantelli-strong-lln-method"
+        ],
+        "bridge_ids": [
+          "br-la-033",
+          "br-la-027"
+        ],
+        "paper_ids": [
+          "2412.11493",
+          "1703.04931"
+        ],
+        "worksheet": {
+          "title": "Worksheet 3: Tails & Universality",
+          "instructions": "State mean and variance before applying Chebyshev or CLT bounds.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-cnt-prob-1",
+              "difficulty": "warm_up",
+              "prompt": "A fair coin is tossed $400$ times. Use Chebyshev's inequality to bound the probability that the number of heads $S_{400}$ differs from $200$ by at least $30$.",
+              "hint": "For $\\mathrm{Bin}(400, 1/2)$, $\\mu = 200$ and $\\mathrm{Var}(S_{400}) = 400(1/2)(1/2) = 100$.",
+              "answer": "$\\le 1/9 \\approx 0.111$",
+              "worked_solution": "Step 1: $\\mathbb{E}[S_{400}] = 200$ and $\\mathrm{Var}(S_{400}) = 100$.\nStep 2: By Chebyshev, $\\Pr(|S_{400} - 200| \\ge 30) \\le \\frac{100}{30^2} = \\frac{100}{900} = \\frac{1}{9}$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-prob-2",
+              "difficulty": "core",
+              "prompt": "Show that every graph $G = (V, E)$ contains a bipartite subgraph with at least $|E|/2$ edges.",
+              "hint": "Place each vertex randomly into part $A$ or $B$ independently with probability $1/2$.",
+              "answer": "Expected crossing edges is $|E|/2$, so some bipartition achieves at least $|E|/2$.",
+              "worked_solution": "Step 1: Independently assign each vertex $v \\in V$ to $A$ or $B$ with probability $1/2$.\nStep 2: For any edge $e = \\{u, v\\} \\in E$, the probability that $u$ and $v$ lie in opposite parts is $1/2$.\nStep 3: By linearity of expectation, the expected number of edges crossing between $A$ and $B$ is $\\sum_{e \\in E} \\frac{1}{2} = \\frac{|E|}{2}$.\nStep 4: Since the maximum is at least the average, there exists a bipartition with at least $|E|/2$ crossing edges."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-prob-3",
+              "difficulty": "stretch",
+              "prompt": "Use the bound $\\binom{n}{k} \\le \\frac{n^k}{k!} < \\left(\\frac{en}{k}\\right)^k$ to verify that if $n \\le 2^{k/2}$ (with $k \\ge 3$), then $\\binom{n}{k} 2^{1 - \\binom{k}{2}} < 1$.",
+              "hint": "Combine the powers of $2$ in $n^k \\cdot 2^{1 - k(k-1)/2} \\le 2^{k^2/2 + 1 - k^2/2 + k/2} = 2^{1 + k/2}$ and compare with $k!$.",
+              "answer": "$\\frac{n^k}{k!} 2^{1 - k(k-1)/2} \\le \\frac{2^{1 + k/2}}{k!} < 1$ for all $k \\ge 3$.",
+              "worked_solution": "Step 1: Using $\\binom{n}{k} \\le n^k / k!$ and $n \\le 2^{k/2}$, we get $\\binom{n}{k} 2^{1 - \\binom{k}{2}} \\le \\frac{2^{k^2/2} \\cdot 2^{1 - k(k-1)/2}}{k!} = \\frac{2^{1 + k/2}}{k!}$.\nStep 2: Check $k = 3$: $2^{2.5} / 6 \\approx 5.66 / 6 < 1$.\nStep 3: For each step $k \\to k+1$, the numerator multiplies by $\\sqrt{2} < 2$ while the denominator multiplies by $k+1 \\ge 4$, so the ratio strictly decreases and stays $< 1$ for all $k \\ge 3$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-cnt-regularity-fourier",
+        "order_index": 4,
+        "title": "Regularity, Structure vs. Randomness & Fourier Analysis",
+        "summary": "Every huge discrete object, whether a graph or a set of integers, splits cleanly into a low-complexity structured part and a pseudorandom noise part.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Describe the idea of Szemerédi's regularity lemma: approximating any graph by a bounded number of random-like bipartite blocks.",
+          "Apply the Fourier density-increment strategy behind Roth's theorem for 3-term arithmetic progressions.",
+          "State the qualitative dichotomy between small doubling (additive structure) and uniformity (small Fourier coefficients)."
+        ],
+        "motivation": "How can you prove a pattern *must* exist inside a completely arbitrary subset of $\\{1, \\dots, N\\}$ of density $\\delta$? The answer is the structure-vs.-randomness dichotomy: if the set looks random, it has the expected number of patterns automatically; if not, Fourier analysis finds a structured slice where its density strictly *increases*!",
+        "common_example": {
+          "title": "Counting 3-Term Progressions via Fourier Coefficients",
+          "setup": "For $A \\subseteq \\mathbb{Z}/N\\mathbb{Z}$ with density $\\alpha = |A|/N$ and Fourier transform $\\widehat{1_A}(\\xi) = \\frac{1}{N}\\sum_{x \\in A} e^{-2\\pi i \\xi x / N}$, count solutions to $x + z = 2y$ in $A$.",
+          "steps": [
+            "Express the normalized count using Fourier inversion: $\\frac{1}{N^2}\\sum_{x,y,z \\in A} 1_{x+z=2y} = \\sum_{\\xi \\in \\mathbb{Z}/N\\mathbb{Z}} \\widehat{1_A}(\\xi)^2 \\widehat{1_A}(-2\\xi)$.",
+            "Separate the trivial frequency $\\xi = 0$: it contributes $\\widehat{1_A}(0)^3 = \\alpha^3$, the exact count expected for a random set of density $\\alpha$!",
+            "Bound the remaining sum: $\\left|\\sum_{\\xi \\ne 0} \\widehat{1_A}(\\xi)^2 \\widehat{1_A}(-2\\xi)\\right| \\le \\left(\\max_{\\xi \\ne 0} |\\widehat{1_A}(\\xi)|\\right) \\sum_{\\xi} |\\widehat{1_A}(\\xi)|^2$.",
+            "By Parseval's identity, $\\sum_\\xi |\\widehat{1_A}(\\xi)|^2 = \\alpha$. If every nontrivial Fourier coefficient is $< \\alpha^2 / 2$, the set contains at least $\\frac{1}{2}\\alpha^3 N^2$ three-term progressions!"
+          ],
+          "takeaway": "Either a set is Fourier-uniform (and contains plenty of 3-APs), or it has a large Fourier bias revealing additive structure."
+        },
+        "illustration": {
+          "title": "The Structure–Randomness Dichotomy",
+          "caption": "Every large set or graph decomposes into a structured part (e.g. a progression or coset) and a pseudorandom part (small Fourier coefficients).",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "raw",
+              "label": "Arbitrary Dense Set A",
+              "sublabel": "density α > 0",
+              "x": 80,
+              "y": 100,
+              "highlight": false
+            },
+            {
+              "id": "unif",
+              "label": "Fourier-Uniform",
+              "sublabel": "max |Â(ξ)| small → 3-APs!",
+              "x": 260,
+              "y": 50,
+              "highlight": true
+            },
+            {
+              "id": "bias",
+              "label": "Fourier-Biased",
+              "sublabel": "density ↑ on sub-AP",
+              "x": 260,
+              "y": 150,
+              "highlight": true
+            },
+            {
+              "id": "pfr",
+              "label": "Coset / Subgroup Structure",
+              "sublabel": "PFR & BLR testing",
+              "x": 440,
+              "y": 150,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "raw",
+              "to": "unif",
+              "label": "all ξ small",
+              "style": "solid"
+            },
+            {
+              "from": "raw",
+              "to": "bias",
+              "label": "some ξ large",
+              "style": "solid"
+            },
+            {
+              "from": "bias",
+              "to": "pfr",
+              "label": "br-fa-026",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-fa-025 connects Roth's theorem to harmonic analysis / Fourier restriction.",
+            "br-fa-026 links the Polynomial Freiman–Ruzsa conjecture to BLR linearity testing."
+          ]
+        },
+        "body_markdown": "In **Roth's theorem** (1953), any subset of $\\{1, \\dots, N\\}$ with no nontrivial $3$-term arithmetic progression has density $o(1)$. Bridge `br-fa-025` links Roth's Fourier density-increment method directly to harmonic analysis and Stein's Fourier restriction conjecture: large Fourier coefficients expose local additive bias, allowing you to restrict to a sub-progression where density increases until it either hits $1$ or becomes uniform.\n\nIn combinatorics, **Szemerédi's regularity lemma** performs the same split on *graphs*: the vertex set of any huge graph can be partitioned into a bounded number $M(\\varepsilon)$ of parts so that almost all pairs behave like random bipartite graphs. Bridge `br-fa-026` ties the **Polynomial Freiman–Ruzsa conjecture** over $\\mathbb{F}_2^n$ (recently resolved by Gowers–Green–Manners–Tao!) to **BLR linearity testing** in theoretical computer science. Inverse structure theorems are the exact bridge from additive combinatorics to property testing.",
+        "entry_ids": [
+          "co-roths-theorem",
+          "co-szemeredi-regularity-lemma",
+          "co-polynomial-freiman-ruzsa-conjecture"
+        ],
+        "bridge_ids": [
+          "br-fa-025",
+          "br-fa-026"
+        ],
+        "paper_ids": [
+          "2509.22962",
+          "math/0409420"
+        ],
+        "worksheet": {
+          "title": "Worksheet 4: Fourier Bias & Uniformity",
+          "instructions": "Use Parseval's identity $\\sum_\\xi |\\widehat{f}(\\xi)|^2 = \\mathbb{E}_x |f(x)|^2$ cleanly.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-cnt-reg-1",
+              "difficulty": "warm_up",
+              "prompt": "Compute $\\widehat{1_A}(0)$ and $\\sum_{\\xi \\in \\mathbb{Z}/N\\mathbb{Z}} |\\widehat{1_A}(\\xi)|^2$ for a subset $A \\subseteq \\mathbb{Z}/N\\mathbb{Z}$ of size $|A| = \\alpha N$.",
+              "hint": "Note $1_A(x)^2 = 1_A(x)$.",
+              "answer": "$\\widehat{1_A}(0) = \\alpha$ and $\\sum_\\xi |\\widehat{1_A}(\\xi)|^2 = \\alpha$.",
+              "worked_solution": "Step 1: $\\widehat{1_A}(0) = \\frac{1}{N} \\sum_{x \\in A} 1 = \\frac{|A|}{N} = \\alpha$.\nStep 2: By Parseval's identity, $\\sum_\\xi |\\widehat{1_A}(\\xi)|^2 = \\frac{1}{N} \\sum_{x \\in \\mathbb{Z}/N\\mathbb{Z}} 1_A(x)^2 = \\frac{1}{N} \\sum_{x \\in A} 1 = \\alpha$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-reg-2",
+              "difficulty": "core",
+              "prompt": "In $\\mathbb{Z}/N\\mathbb{Z}$ with $N$ odd, show that if $\\max_{\\xi \\ne 0} |\\widehat{1_A}(\\xi)| < \\alpha^2 / 2$, then $A$ contains at least $\\frac{1}{2}\\alpha^3 N^2$ solutions to $x + z = 2y$.",
+              "hint": "Apply the triangle inequality to the $\\xi \\ne 0$ sum and use Parseval.",
+              "answer": "Error $\\le (\\alpha^2/2) \\cdot \\alpha = \\alpha^3/2$, leaving main term minus error $\\ge \\alpha^3/2$.",
+              "worked_solution": "Step 1: The normalized count is $\\alpha^3 + \\sum_{\\xi \\ne 0} \\widehat{1_A}(\\xi)^2 \\widehat{1_A}(-2\\xi)$.\nStep 2: Since $N$ is odd, $\\xi \\mapsto -2\\xi$ is a bijection on nonzero frequencies, so $\\max_{\\xi \\ne 0} |\\widehat{1_A}(-2\\xi)| < \\alpha^2/2$.\nStep 3: Thus $\\left|\\sum_{\\xi \\ne 0} \\widehat{1_A}(\\xi)^2 \\widehat{1_A}(-2\\xi)\\right| \\le (\\alpha^2/2) \\sum_\\xi |\\widehat{1_A}(\\xi)|^2 = (\\alpha^2/2)\\cdot \\alpha = \\alpha^3/2$.\nStep 4: Multiplying by $N^2$ gives at least $\\frac{1}{2}\\alpha^3 N^2$ three-term progressions (including trivial ones)."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-reg-3",
+              "difficulty": "stretch",
+              "prompt": "In BLR linearity testing on $f: \\mathbb{F}_2^n \\to \\{\\pm 1\\}$, show that the probability $f(x)f(y) = f(x+y)$ equals $\\frac{1}{2} + \\frac{1}{2}\\sum_S \\widehat{f}(S)^3$.",
+              "hint": "Write the indicator of $f(x)f(y)f(x+y) = 1$ as $\\frac{1 + f(x)f(y)f(x+y)}{2}$ and expand in Walsh–Fourier characters $\\chi_S$.",
+              "answer": "$\\Pr_{x,y}[f(x)f(y) = f(x+y)] = \\frac{1}{2} + \\frac{1}{2}\\sum_S \\widehat{f}(S)^3$, so passing with probability $1 - \\varepsilon$ forces $\\max_S |\\widehat{f}(S)| \\ge 1 - 2\\varepsilon$.",
+              "worked_solution": "Step 1: Since $f(x), f(y), f(x+y) \\in \\{\\pm 1\\}$, we have $\\Pr[f(x)f(y) = f(x+y)] = \\frac{1}{2} + \\frac{1}{2}\\mathbb{E}_{x,y}[f(x)f(y)f(x+y)]$.\nStep 2: Expand each $f$ in the orthonormal basis $\\chi_S(x) = (-1)^{S \\cdot x}$: $\\mathbb{E}_{x,y}[f(x)f(y)f(x+y)] = \\sum_{S,T,U} \\widehat{f}(S)\\widehat{f}(T)\\widehat{f}(U) \\mathbb{E}_x[\\chi_{S \\oplus U}(x)] \\mathbb{E}_y[\\chi_{T \\oplus U}(y)]$.\nStep 3: By orthogonality, only $S = T = U$ survives, giving $\\sum_S \\widehat{f}(S)^3$.\nStep 4: If the test passes with probability $1 - \\varepsilon$, then $\\sum_S \\widehat{f}(S)^3 \\ge 1 - 2\\varepsilon$, while $\\sum_S \\widehat{f}(S)^2 = 1$, forcing $\\max_S |\\widehat{f}(S)| \\ge 1 - 2\\varepsilon$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-cnt-pcp-complexity",
+        "order_index": 5,
+        "title": "Hardness, Local Testing & the PCP Theorem",
+        "summary": "At the top of the counting-to-complexity ladder, checking a massive proof by reading just a constant number of bits yields tight hardness of approximation.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "State the PCP theorem: $\\mathbf{NP} = \\mathbf{PCP}(O(\\log n), O(1))$.",
+          "Explain the analogy between local graph property testing and probabilistically checkable proofs.",
+          "Describe how the PCP theorem implies inapproximability for graph coloring and clique."
+        ],
+        "motivation": "Imagine a 10,000-page mathematical proof. Classical verification reads every line. The **PCP theorem** (1992) delivers a jaw-dropping miracle: the proof can be rewritten so that checking just *3 random bits* catches any flawed claim with high probability!",
+        "common_example": {
+          "title": "Local 3-Coloring Check on a Graph",
+          "setup": "A prover gives a claimed $3$-coloring $c: V \\to \\{1, 2, 3\\}$ of an $n$-vertex graph $G = (V, E)$.",
+          "steps": [
+            "Verifier picks a single edge $e = \\{u, v\\} \\in E$ uniformly at random and queries only $c(u)$ and $c(v)$ ($O(1)$ queries!).",
+            "If $G$ is truly $3$-colorable and the prover is honest, the verifier accepts with probability $1$ (perfect completeness).",
+            "If $G$ is $\\varepsilon$-far from $3$-colorable (every coloring violates at least $\\varepsilon |E|$ edges), the verifier rejects with probability at least $\\varepsilon$ (soundness).",
+            "Repeating $O(1/\\varepsilon)$ times drops the false-positive error below $1/e$, the exact flavor of local-to-global verification inside the PCP theorem."
+          ],
+          "takeaway": "Local queries distinguish exact validity from being globally far from valid."
+        },
+        "illustration": {
+          "title": "From Regularity & Local Testing to PCP Inapproximability",
+          "caption": "Property testing parallels PCP verification (br-fa-027), while chromatic-number inapproximability shares structural ties with Szemerédi regularity (br-pc-022).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "prop",
+              "label": "Local Property Testing",
+              "sublabel": "Minor-closed graphs",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "pcp",
+              "label": "PCP Theorem",
+              "sublabel": "NP = PCP(O(log n), O(1))",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "reg",
+              "label": "Szemerédi Regularity",
+              "sublabel": "Global structure from local",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "chrom",
+              "label": "Chromatic Inapproximability",
+              "sublabel": "Hard to approx χ(G)",
+              "tier": 2,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "prop",
+              "to": "pcp",
+              "label": "br-fa-027",
+              "style": "dashed"
+            },
+            {
+              "from": "reg",
+              "to": "chrom",
+              "label": "br-pc-022",
+              "style": "dashed"
+            },
+            {
+              "from": "pcp",
+              "to": "chrom",
+              "label": "gap reductions",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "br-fa-027 links constant-time graph property testing with the PCP method.",
+            "br-pc-022 links chromatic-number inapproximability with Szemerédi's regularity lemma."
+          ]
+        },
+        "body_markdown": "The **PCP theorem** states that every language in $\\mathbf{NP}$ has a probabilistically checkable proof whose verifier uses only $O(\\log n)$ random coins and inspects only $O(1)$ bits of the proof. By making every valid proof always accept ($1$) while every false claim fails with probability at least $1/2$, the PCP theorem automatically creates a *hardness gap*, showing it is $\\mathbf{NP}$-hard even to approximate many optimization problems like MAX-3SAT.\n\nBridge `br-fa-027` highlights the deep analogy between the PCP theorem and **constant-time testability of minor-closed properties of bounded-degree graphs**: both extract global guarantees from a constant number of local samples. Meanwhile, bridge `br-pc-022` ties **chromatic-number inapproximability** to **Szemerédi's regularity lemma**, closing our ladder right where discrete counting meets the hardest frontiers of computational complexity.",
+        "entry_ids": [
+          "cs-pcp-theorem",
+          "co-testability-minor-closed-properties",
+          "cs-chromatic-number-inapproximability"
+        ],
+        "bridge_ids": [
+          "br-fa-027",
+          "br-pc-022"
+        ],
+        "paper_ids": [
+          "W1549028910",
+          "W2148352980"
+        ],
+        "worksheet": {
+          "title": "Worksheet 5: Queries, Soundness & Gaps",
+          "instructions": "Calculate soundness amplification and explain gap-creating reductions.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-cnt-pcp-1",
+              "difficulty": "warm_up",
+              "prompt": "If a single round of a local verifier rejects a false proof with probability $\\varepsilon = 0.05$, how many independent rounds are needed to reduce the probability of accepting a false proof below $0.01$?",
+              "hint": "Use $(1 - \\varepsilon)^t \\le e^{-\\varepsilon t}$.",
+              "answer": "$t = 90$ rounds suffice (exact minimum: $90$, since $0.95^{90} \\approx 0.00989$).",
+              "worked_solution": "Step 1: After $t$ independent rounds, the acceptance probability is $(0.95)^t \\le e^{-0.05 t}$.\nStep 2: Set $e^{-0.05 t} < 0.01 \\implies 0.05 t > \\ln 100 \\approx 4.605 \\implies t > 92.1$ (using the exponential bound).\nStep 3: Checking exactly: $\\ln(0.01) / \\ln(0.95) \\approx -4.6052 / -0.05129 \\approx 89.78$, so $t = 90$ rounds suffice."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-pcp-2",
+              "difficulty": "core",
+              "prompt": "Show how the PCP theorem implies there is a constant $\\delta > 0$ such that no polynomial-time algorithm can approximate MAX-3SAT within factor $(1 - \\delta)$ unless $\\mathbf{P} = \\mathbf{NP}$.",
+              "hint": "Each random coin outcome $r \\in \\{0,1\\}^{O(\\log n)}$ yields a local constraint over $q = O(1)$ proof bits.",
+              "answer": "YES instances satisfy all $100\\%$ of constraints; NO instances satisfy at most $(1 - \\delta)$ fraction, creating a gap.",
+              "worked_solution": "Step 1: Take an $\\mathbf{NP}$-complete language $L$ with a PCP verifier using $c\\log n$ random bits and $q = O(1)$ queries, completeness $1$, and soundness $1/2$.\nStep 2: There are only $2^{c\\log n} = n^c$ (polynomially many!) possible random strings $r$.\nStep 3: For each $r$, express the verifier's acceptance predicate on the $q$ queried proof bits as a constant number $K$ of $3$-CNF clauses (introducing auxiliary variables if $q > 3$).\nStep 4: If $x \\in L$, some proof satisfies $100\\%$ of clauses. If $x \\notin L$, every proof fails at least $\\frac{1}{2} n^c$ verifier checks, hence violates at least a $\\delta = \\frac{1}{2K}$ fraction of all clauses. Distinguishing $1$ from $1 - \\delta$ would decide $L$, forcing $\\mathbf{P} = \\mathbf{NP}$."
+            },
+            {
+              "problem_id": "prb-ladder-cnt-pcp-3",
+              "difficulty": "stretch",
+              "prompt": "Why does using $O(\\log n)$ random coins (rather than $O(n)$) matter crucially for turning a PCP verifier into a polynomial-size MAX-3SAT instance?",
+              "hint": "Count the number of possible random strings $2^r$.",
+              "answer": "$2^{O(\\log n)} = \\mathrm{poly}(n)$ constraints, whereas $2^{O(n)}$ is exponential.",
+              "worked_solution": "Step 1: To build a deterministic MAX-3SAT instance from a PCP verifier, we enumerate every possible random string $r \\in \\{0,1\\}^{R(n)}$ and emit clauses for each.\nStep 2: When $R(n) = c\\log_2 n$, there are $2^{R(n)} = n^c$ random strings, which is polynomial in $n$, so the reduction runs in polynomial time.\nStep 3: If $R(n) = \\Omega(n)$, the reduction would generate exponentially many clauses, useless for $\\mathbf{NP}$-hardness reductions."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-ladder-logic-to-limits",
+    "title": "Logic, Computation & the Limits of Proof",
+    "subtitle": "From Cantor's diagonal argument through Turing machines and Gödel's incompleteness to Chaitin randomness, forcing, and univalent foundations",
+    "description": "An undergraduate-to-frontier ladder tracing the foundations of mathematics: starting with infinity and formal axioms, formalizing computation via the Church–Turing thesis and Curry–Howard, proving Gödel's incompleteness and Chaitin's algorithmic bounds, and ascending to forcing independence of the Continuum Hypothesis and Homotopy Type Theory.",
+    "primary_field": "Cross-Field",
+    "course_level": "undergraduate",
+    "track": "Cross-Field Ladders",
+    "estimated_hours": 4.0,
+    "prerequisites_summary": "Comfort with mathematical proofs, sets, functions, and basic proof by contradiction.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Apply Cantor's diagonal argument to uncountability and recognize its recurrence in Turing's halting problem and Gödel's theorem.",
+      "Connect Turing machines, $\\lambda$-calculus, and intuitionistic logic via the Church–Turing thesis and Curry–Howard correspondence.",
+      "Explain how Gödel's incompleteness, Paris–Harrington, and Chaitin's theorem limit formal axiomatic systems.",
+      "Contrast ZFC set-theoretic forcing (independence of CH) with Voevodsky's univalent foundations in Homotopy Type Theory."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ladder-log-diagonal-axioms",
+        "order_index": 1,
+        "title": "Infinite Sets, Diagonalization & Formal Axioms",
+        "summary": "Cantor proved that not all infinities are equal, using a diagonal trick that echoes across every single lesson on this ladder.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Prove $|\\mathbb{R}| > |\\mathbb{N}|$ using Cantor's diagonal argument.",
+          "Distinguish the Dedekind continuity axiom for $\\mathbb{R}$ from discrete orderings like $\\mathbb{Q}$.",
+          "Contrast membership-based axioms (ZFC) with arrow-based categorical axioms (ETCS)."
+        ],
+        "motivation": "Before 1874, most mathematicians thought infinity was a single monolithic concept. Cantor shocked the world by proving $\\mathbb{R}$ is strictly larger than $\\mathbb{N}$, and his diagonal proof became the master key to undecidability and incompleteness.",
+        "common_example": {
+          "title": "Cantor's Diagonal Escape on Binary Sequences",
+          "setup": "Suppose someone hands you an infinite numbered list $s^{(1)}, s^{(2)}, s^{(3)}, \\dots$ of infinite binary sequences $s^{(n)} = (s^{(n)}_1, s^{(n)}_2, \\dots) \\in \\{0, 1\\}^\\mathbb{N}$.",
+          "steps": [
+            "Define a new sequence $d = (d_1, d_2, d_3, \\dots)$ along the diagonal by flipping every entry: $d_n = 1 - s^{(n)}_n$.",
+            "Could $d$ appear as row $k$ of the list? Compare the $k$-th bit of $d$ with the $k$-th bit of $s^{(k)}$.",
+            "By construction, $d_k = 1 - s^{(k)}_k \\ne s^{(k)}_k$, so $d \\ne s^{(k)}$ for every $k \\in \\mathbb{N}$!",
+            "Hence no list indexed by $\\mathbb{N}$ can capture all binary sequences, so $\\{0, 1\\}^\\mathbb{N}$ is uncountable."
+          ],
+          "takeaway": "Diagonalization systematically defeats any attempt to enumerate a space by self-referentially disagreeing with row $n$ at column $n$."
+        },
+        "illustration": {
+          "title": "Completeness on the Real Line",
+          "caption": "Unlike the rationals ℚ, Dedekind's continuity axiom fills every gap (like √2) to build the complete continuum ℝ.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "label": "0 ∈ ℚ",
+              "highlight": false
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "label": "1 ∈ ℚ",
+              "highlight": false
+            },
+            {
+              "x": 1.414,
+              "y": 0,
+              "label": "√2 (gap in ℚ)",
+              "highlight": true
+            },
+            {
+              "x": 2,
+              "y": 0,
+              "label": "2 ∈ ℚ",
+              "highlight": false
+            },
+            {
+              "x": 2.718,
+              "y": 0,
+              "label": "e ∈ ℝ\\ℚ",
+              "highlight": true
+            },
+            {
+              "x": 3.142,
+              "y": 0,
+              "label": "π ∈ ℝ\\ℚ",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "Dedekind cuts fill every gap on the rational line.",
+            "Cantor proved the gaps (irrationals) are strictly more than ℚ."
+          ]
+        },
+        "body_markdown": "Cantor's **diagonal argument** establishes that no set $X$ can be put in bijection with its power set $\\mathcal{P}(X)$, generating an endless tower of infinities $|\\mathbb{N}| < |\\mathcal{P}(\\mathbb{N})| < \\cdots$. To reason safely about these infinities without paradoxes (like Russell's set $\\{x : x \\notin x\\}$), mathematics adopted formal axioms.\n\nTwo foundational viewpoints sit side by side here. On the analytic side, bridge `br-la-009` connects **Dedekind's continuity axiom** (every nonempty bounded-above subset of $\\mathbb{R}$ has a least upper bound) to **hyperreal real-closed fields** in nonstandard analysis. On the structural side, bridge `br-fa-013` connects Lawvere's **Elementary Theory of the Category of Sets (ETCS)** directly to **category theory**, replacing the membership relation $\\in$ with objects, functions, and composition.",
+        "entry_ids": [
+          "lo-cantor-diagonal-argument",
+          "al-dedekind-continuity-axiom",
+          "lo-etcs"
+        ],
+        "bridge_ids": [
+          "br-la-009",
+          "br-fa-013"
+        ],
+        "paper_ids": [
+          "math/0403288",
+          "1212.6543"
+        ],
+        "worksheet": {
+          "title": "Worksheet 1: Diagonal Tricks & Cuts",
+          "instructions": "Be precise about bijections and surjections in diagonal proofs.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-log-diag-1",
+              "difficulty": "warm_up",
+              "prompt": "Show that the rational numbers $\\mathbb{Q}$ *are* countable (can be listed by $\\mathbb{N}$), unlike $\\mathbb{R}$.",
+              "hint": "List positive fractions $p/q$ by increasing sum $p + q$ and interleave signs and $0$.",
+              "answer": "Every rational has a finite position in the diagonal-sum enumeration.",
+              "worked_solution": "Step 1: List positive rationals in reduced form grouped by $s = p + q = 2, 3, 4, \\dots$: $1/1; 1/2, 2/1; 1/3, 3/1; \\dots$.\nStep 2: Each group is finite (at most $s-1$ fractions), and every positive rational appears in group $p + q$.\nStep 3: Prepend $0$ and alternate $+r_k, -r_k$ to enumerate all of $\\mathbb{Q}$."
+            },
+            {
+              "problem_id": "prb-ladder-log-diag-2",
+              "difficulty": "core",
+              "prompt": "Prove Cantor's theorem: for *any* set $X$, there is no surjection $f: X \\to \\mathcal{P}(X)$.",
+              "hint": "Define the diagonal subset $D = \\{x \\in X : x \\notin f(x)\\}$.",
+              "answer": "If $D = f(a)$ for some $a \\in X$, then $a \\in D \\iff a \\notin D$, a contradiction.",
+              "worked_solution": "Step 1: Suppose for contradiction that $f: X \\to \\mathcal{P}(X)$ is surjective.\nStep 2: Form the subset $D = \\{x \\in X : x \\notin f(x)\\} \\subseteq X$.\nStep 3: By surjectivity, there exists $a \\in X$ with $f(a) = D$.\nStep 4: Ask whether $a \\in D$: by definition of $D$, $a \\in D \\iff a \\notin f(a) \\iff a \\notin D$, contradiction."
+            },
+            {
+              "problem_id": "prb-ladder-log-diag-3",
+              "difficulty": "stretch",
+              "prompt": "Why does the set of all *computable* real numbers form a countable subset of $\\mathbb{R}$, immediately implying almost all real numbers are uncomputable?",
+              "hint": "Every computer program is a finite string over a finite alphabet.",
+              "answer": "There are only countably many finite strings (hence programs), while $\\mathbb{R}$ is uncountable.",
+              "worked_solution": "Step 1: A computable real number is represented by a Turing machine (or finite program) that outputs its $n$-th digit on input $n$.\nStep 2: Each program is a finite string over a finite alphabet $\\Sigma$, and the set $\\Sigma^*$ is a countable union of finite sets $\\bigcup_{k=0}^{\\infty} \\Sigma^k$, hence countable.\nStep 3: Therefore the set of computable reals has cardinality $\\le |\\mathbb{N}|$. Since $|\\mathbb{R}| > |\\mathbb{N}|$ by Cantor, uncountably many real numbers cannot be computed by any algorithm."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-log-computability",
+        "order_index": 2,
+        "title": "Models of Computation & the Church–Turing Thesis",
+        "summary": "Turing machines, $\\lambda$-calculus, and recursive functions all define the exact same class of computable functions, and Curry–Howard identifies programs with proofs.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain the equivalence of Turing machines, $\\lambda$-calculus, and $\\mu$-recursive functions.",
+          "Prove the undecidability of the Halting Problem via diagonalization.",
+          "State the Curry–Howard dictionary: propositions as types, proofs as programs."
+        ],
+        "motivation": "In 1936, Church and Turing independently formalized what it means to 'follow a mechanical rule', one using tiny symbolic rewrites ($\\lambda$-calculus), the other using a tape-reading machine. Miraculously, both definitions agreed completely, and Turing immediately proved some problems have *no* algorithm!",
+        "common_example": {
+          "title": "Diagonal Proof That the Halting Problem Is Undecidable",
+          "setup": "Suppose a program $H(P, x)$ exists that always halts and returns `YES` if program $P$ halts on input $x$, and `NO` otherwise.",
+          "steps": [
+            "Construct a diagonal program $D(P)$ that runs $H(P, P)$: if $H(P, P)$ says `YES`, $D$ enters an infinite loop; if `NO`, $D$ halts immediately.",
+            "Feed $D$ its own source code: ask whether $D(D)$ halts.",
+            "If $D(D)$ halts, then $H(D, D) = \\text{YES}$, so $D(D)$ loops forever. Contradiction!",
+            "If $D(D)$ loops forever, then $H(D, D) = \\text{NO}$, so $D(D)$ halts immediately. Contradiction!"
+          ],
+          "takeaway": "Cantor's diagonal trick reappears verbatim to establish the absolute boundary of algorithmic decidability."
+        },
+        "illustration": {
+          "title": "The Logic–Computation–Category Triangle",
+          "caption": "Computability models converge via the Church–Turing equivalence (br-fa-008), while Curry–Howard bridges logic and cartesian closed categories (br-fa-005).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "ct",
+              "label": "λ-Calculus / Turing / Rec",
+              "sublabel": "Identical computable class",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "s19",
+              "label": "Kleene S1–S9",
+              "sublabel": "Higher-order computability",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "ch",
+              "label": "Curry–Howard",
+              "sublabel": "Props = Types, Proofs = Programs",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "ccc",
+              "label": "Cartesian Closed Categories",
+              "sublabel": "Lambek equivalence",
+              "tier": 2,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "ct",
+              "to": "s19",
+              "label": "br-fa-008",
+              "style": "dashed"
+            },
+            {
+              "from": "ch",
+              "to": "ccc",
+              "label": "br-fa-005",
+              "style": "dashed"
+            },
+            {
+              "from": "ct",
+              "to": "ch",
+              "label": "λ-terms = proofs",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "br-fa-008 extends the classical Church–Turing baseline to higher-order functionals.",
+            "br-fa-005 maps intuitionistic logic and typed λ-calculus into categorical semantics."
+          ]
+        },
+        "body_markdown": "The **equivalence of $\\lambda$-definability, recursive functions, and Turing machines** is one of the strongest empirical-mathematical convergences in science: every reasonable formalization of 'effective procedure' captures the exact same class of functions. Bridge `br-fa-008` connects this classical baseline to **Kleene's S1–S9 higher-order computability**, extending algorithms from natural numbers to higher-type functionals.\n\nAt the same time, bridge `br-fa-005` illuminates the **Curry–Howard correspondence**: in intuitionistic logic, implication $A \\to B$ is literally the function type from $A$ to $B$, conjunction $A \\wedge B$ is the product type $A \\times B$, and a formal proof of a theorem is a well-typed computer program, a duality that Lambek extended directly to **cartesian closed categories**.",
+        "entry_ids": [
+          "mp-church-kleene-turing-equivalence",
+          "lo-kleene-s1-s9-computability",
+          "lo-curry-howard-correspondence"
+        ],
+        "bridge_ids": [
+          "br-fa-008",
+          "br-fa-005"
+        ],
+        "paper_ids": [
+          "W2145852050",
+          "1210.5658"
+        ],
+        "worksheet": {
+          "title": "Worksheet 2: Halting & Proof-Programs",
+          "instructions": "Translate between logical formulas and typed functions explicitly.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-log-comp-1",
+              "difficulty": "warm_up",
+              "prompt": "Under the Curry–Howard correspondence, what $\\lambda$-term (program) corresponds to a proof of the tautology $A \\to (B \\to A)$?",
+              "hint": "It takes an input $x: A$ and returns a function that ignores its input $y: B$ and returns $x$.",
+              "answer": "$\\lambda x: A.\\,\\lambda y: B.\\,x$ (the constant $K$ combinator).",
+              "worked_solution": "Step 1: Assume $x: A$ and $y: B$.\nStep 2: Return $x: A$.\nStep 3: Abstracting $y$ gives $\\lambda y: B.\\,x : B \\to A$, and abstracting $x$ gives $\\lambda x: A.\\,\\lambda y: B.\\,x : A \\to (B \\to A)$."
+            },
+            {
+              "problem_id": "prb-ladder-log-comp-2",
+              "difficulty": "core",
+              "prompt": "Using the undecidability of the Halting Problem, prove that deciding whether a given program $P$ ever halts on the *empty input* $\\varepsilon$ is also undecidable.",
+              "hint": "Given $(P, x)$, build a wrapper program $Q_{P,x}$ that ignores its input and runs $P(x)$.",
+              "answer": "Reducing $H(P, x)$ to empty-input halting of $Q_{P,x}$ yields a contradiction.",
+              "worked_solution": "Step 1: Suppose a decider $E(Q)$ determines whether $Q(\\varepsilon)$ halts.\nStep 2: Given any instance $(P, x)$ of the Halting Problem, construct a program $Q_{P,x}$ that ignores its input, writes $x$ to its tape, and simulates $P(x)$.\nStep 3: Then $Q_{P,x}(\\varepsilon)$ halts if and only if $P(x)$ halts.\nStep 4: Running $E(Q_{P,x})$ would decide the Halting Problem, a contradiction!"
+            },
+            {
+              "problem_id": "prb-ladder-log-comp-3",
+              "difficulty": "stretch",
+              "prompt": "Prove that a set $S \\subseteq \\mathbb{N}$ is decidable (computable) if and only if both $S$ and its complement $\\mathbb{N} \\setminus S$ are recursively enumerable (semi-decidable).",
+              "hint": "For the backward direction, run both enumerators in parallel (dovetailing).",
+              "answer": "Interleaving the enumerators of $S$ and $\\mathbb{N}\\setminus S$ guarantees every $n$ eventually appears in exactly one list.",
+              "worked_solution": "Step 1 ($\\Rightarrow$): If $S$ is decidable, to semi-decide $S$, run the decider and halt iff it returns YES; similarly for $\\mathbb{N}\\setminus S$ (halt iff NO).\nStep 2 ($\\Leftarrow$): Suppose semi-deciders $M_1$ (for $S$) and $M_2$ (for $\\mathbb{N}\\setminus S$) exist.\nStep 3: On input $n$, dovetail $M_1(n)$ and $M_2(n)$ step by step (step 1 of $M_1$, step 1 of $M_2$, step 2 of $M_1$, …).\nStep 4: Since every $n$ belongs to either $S$ or $\\mathbb{N}\\setminus S$, exactly one of $M_1(n)$ or $M_2(n)$ halts in finite time, deciding membership in $S$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-log-incompleteness",
+        "order_index": 3,
+        "title": "Gödel's Incompleteness & Combinatorial Independence",
+        "summary": "Any consistent, computably axiomatized system strong enough for arithmetic contains true statements it can never prove, including concrete Ramsey statements.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain how Gödel numbering and the Diagonalization Lemma produce a self-referential sentence $G \\leftrightarrow \\neg \\mathrm{Prov}_T(\\ulcorner G \\urcorner)$.",
+          "Distinguish consistency (required for unprovability of $G$) from $\\omega$-consistency (for unprovability of $\\neg G$).",
+          "Describe why the Paris–Harrington principle gives a natural *combinatorial* statement independent of Peano Arithmetic."
+        ],
+        "motivation": "In 1930, Hilbert dreamed of a single complete, consistent axiom system proving all mathematical truth. One year later, a 25-year-old Kurt Gödel showed that any such system containing elementary arithmetic is permanently *incomplete*.",
+        "common_example": {
+          "title": "The Gödel Sentence $G$ via the Diagonalization Lemma",
+          "setup": "Let $T$ be a consistent, recursively axiomatized theory extending Peano Arithmetic, with provability predicate $\\mathrm{Prov}_T(x)$.",
+          "steps": [
+            "Apply the Diagonalization Lemma to $\\neg \\mathrm{Prov}_T(x)$ to obtain a sentence $G$ such that $T \\vdash G \\leftrightarrow \\neg \\mathrm{Prov}_T(\\ulcorner G \\urcorner)$.",
+            "Read $G$ in plain English: *'I am not provable in $T$.'*",
+            "Could $T \\vdash G$? Then $T \\vdash \\mathrm{Prov}_T(\\ulcorner G \\urcorner)$ (by representability), yet $T \\vdash G \\to \\neg \\mathrm{Prov}_T(\\ulcorner G \\urcorner)$, making $T$ inconsistent!",
+            "Hence $T \\nvdash G$! Because $G$ truly asserts that $T$ does not prove $G$, $G$ is **true** in $\\mathbb{N}$ yet **unprovable** in $T$."
+          ],
+          "takeaway": "No finite algorithm for generating theorems can ever capture all arithmetical truth."
+        },
+        "illustration": {
+          "title": "From Self-Reference to Combinatorial Independence",
+          "caption": "Gödel's First Incompleteness Theorem inspires concrete independence via Ramsey theory (br-fa-018) and even operator-algebraic refutations (br-pc-002).",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "diag",
+              "label": "Diagonalization Lemma",
+              "sublabel": "T ⊢ G ↔ ¬Prov(⌜G⌝)",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "g1",
+              "label": "Gödel's First Theorem",
+              "sublabel": "True but unprovable",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "ph",
+              "label": "Paris–Harrington",
+              "sublabel": "Ramsey statement ∉ PA",
+              "tier": 3,
+              "highlight": true
+            },
+            {
+              "id": "cep",
+              "label": "MIP* = RE / CEP",
+              "sublabel": "Gödelian refutation",
+              "tier": 4,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "diag",
+              "to": "g1",
+              "label": "apply to ¬Prov",
+              "style": "solid"
+            },
+            {
+              "from": "ph",
+              "to": "g1",
+              "label": "br-fa-018 (concrete)",
+              "style": "dashed"
+            },
+            {
+              "from": "cep",
+              "to": "g1",
+              "label": "br-pc-002",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "br-fa-018 connects Paris–Harrington independence to finite Ramsey theory.",
+            "br-pc-002 applies Gödelian techniques to refute Connes's embedding problem."
+          ]
+        },
+        "body_markdown": "Gödel's **First Incompleteness Theorem** uses arithmetization (coding syntax as numbers) and the **Diagonalization Lemma** to construct a sentence $G$ asserting its own unprovability inside $T$. For decades, critics hoped unprovable sentences were merely weird logical artifacts. In 1977, bridge `br-fa-018` shattered that hope: the **Paris–Harrington principle** is a clean, natural variation of finite Ramsey's theorem, requiring the homogeneous subset $H$ to satisfy $|H| \\ge \\min(H)$, that is *true* in $\\mathbb{N}$ yet provably *unprovable* in Peano Arithmetic!\n\nEven more strikingly, modern complexity theory feeds back into logic via bridge `br-pc-002`: the $\\mathbf{MIP}^* = \\mathbf{RE}$ theorem leads to a **Gödelian refutation of the Connes embedding problem**, showing how computability and incompleteness reach directly into operator algebras.",
+        "entry_ids": [
+          "lo-godel-first-incompleteness-theorem",
+          "lo-paris-harrington-principle",
+          "lo-diagonalization-lemma"
+        ],
+        "bridge_ids": [
+          "br-fa-018",
+          "br-pc-002"
+        ],
+        "paper_ids": [
+          "2009.04887",
+          "2109.12682"
+        ],
+        "worksheet": {
+          "title": "Worksheet 3: Truth vs. Provability",
+          "instructions": "Keep the distinction between truth in $\\mathbb{N}$ and formal derivability $T \\vdash \\varphi$ sharp.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-log-inc-1",
+              "difficulty": "warm_up",
+              "prompt": "Why does the Liar Paradox (*'This sentence is false'*) break down in formal arithmetic, whereas Gödel's sentence (*'This sentence is not provable'*) succeeds?",
+              "hint": "Recall Tarski's undefinability of truth vs. the $\\Sigma_1^0$ definability of provability.",
+              "answer": "Provability is $\\Sigma_1^0$-definable (existence of a finite proof code), whereas truth is not definable inside arithmetic.",
+              "worked_solution": "Step 1: Checking whether a number $p$ codes a valid proof of formula $\\varphi$ is a decidable (primitive recursive) relation.\nStep 2: Therefore $\\mathrm{Prov}_T(x) = \\exists p\\,\\mathrm{Proof}_T(p, x)$ is a valid arithmetic formula, allowing Gödel's sentence to be written down.\nStep 3: If truth were definable by a formula $\\mathrm{True}(x)$, the Diagonalization Lemma would produce a true contradiction (Tarski's undefinability theorem)."
+            },
+            {
+              "problem_id": "prb-ladder-log-inc-2",
+              "difficulty": "core",
+              "prompt": "If $T$ is consistent and $T \\nvdash G$, why can't we simply 'fix' Gödel's theorem by adding $G$ as a new axiom to form $T' = T + G$?",
+              "hint": "Is $T'$ still consistent and recursively axiomatized?",
+              "answer": "Yes, so Gödel's theorem applies again to $T'$, yielding a new true unprovable sentence $G'$.",
+              "worked_solution": "Step 1: Adding one sentence $G$ preserves recursive axiomatizability (we just add $G$ to the list of axioms).\nStep 2: Because $G$ is true in $\\mathbb{N}$ (assuming $T$ is sound), $T' = T + G$ remains consistent.\nStep 3: Therefore $T'$ satisfies every hypothesis of Gödel's First Incompleteness Theorem, so it has its own true unprovable sentence $G'$."
+            },
+            {
+              "problem_id": "prb-ladder-log-inc-3",
+              "difficulty": "stretch",
+              "prompt": "Explain how the unprovability of $\\mathrm{Con}(T)$ inside $T$ (Gödel's Second Incompleteness Theorem) follows once $T$ can formalize the proof that $T \\vdash G \\implies \\bot$.",
+              "hint": "Formalize the implication $\\mathrm{Con}(T) \\to G$ inside $T$.",
+              "answer": "Since $T \\vdash \\mathrm{Con}(T) \\to G$, if $T \\vdash \\mathrm{Con}(T)$ then $T \\vdash G$, contradicting the First Incompleteness Theorem.",
+              "worked_solution": "Step 1: The proof of the First Incompleteness Theorem showed: *if $T$ is consistent, then $T \\nvdash G$*, i.e., $\\mathrm{Con}(T) \\to \\neg \\mathrm{Prov}_T(\\ulcorner G \\urcorner)$.\nStep 2: By the Diagonalization Lemma, $T \\vdash \\neg \\mathrm{Prov}_T(\\ulcorner G \\urcorner) \\leftrightarrow G$.\nStep 3: Formalizing Step 1 inside $T$ yields $T \\vdash \\mathrm{Con}(T) \\to G$.\nStep 4: By modus ponens, if $T \\vdash \\mathrm{Con}(T)$, then $T \\vdash G$, contradicting Gödel's First Theorem for consistent $T$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-log-chaitin-info",
+        "order_index": 4,
+        "title": "Algorithmic Randomness, Chaitin's Bound & Undecidability",
+        "summary": "Incompleteness has an information-theoretic soul: no formal system of size $c$ can ever prove that a string is more complex than $c + O(1)$ bits.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Define Kolmogorov complexity $K(x)$ as the length of the shortest program printing $x$.",
+          "Use the pigeonhole principle to prove incompressible strings exist for every length $n$.",
+          "Derive Chaitin's incompleteness theorem by a Berry-paradox search program."
+        ],
+        "motivation": "How can you prove a sequence of $1000$ coin flips is genuinely random? Gregory Chaitin discovered a stunning twist on Gödel's theorem: even though *almost every* $1000$-bit string is incompressible, a fixed axiom system can only ever certify a finite handful of them!",
+        "common_example": {
+          "title": "Existence of Incompressible Strings by Counting",
+          "setup": "Fix a universal Turing machine $U$ and measure the Kolmogorov complexity $K(x) = \\min \\{|p| : U(p) = x\\}$ of binary strings $x \\in \\{0, 1\\}^n$.",
+          "steps": [
+            "There are $2^n$ distinct binary strings of length $n$.",
+            "How many binary programs have length strictly less than $n$? $\\sum_{k=0}^{n-1} 2^k = 2^n - 1$.",
+            "By the pigeonhole principle, at least one string $x \\in \\{0, 1\\}^n$ cannot be output by any program shorter than $n$, so $K(x) \\ge n$!",
+            "Even stronger: fewer than $2^{n-10}$ programs have length $< n - 10$, so over $99.9\\%$ of $n$-bit strings are incompressible within $10$ bits."
+          ],
+          "takeaway": "Almost every string is algorithmically random, yet we can almost never *prove* a specific string is random."
+        },
+        "illustration": {
+          "title": "Compressibility vs. Chaitin's Provability Ceiling",
+          "caption": "True Kolmogorov complexity K(x) climbs with n for random strings, but any fixed consistent axiom system T hits a constant ceiling c_T on provable statements 'K(x) > c_T'.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Typical K(x) ≈ n",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  50,
+                  50
+                ],
+                [
+                  100,
+                  100
+                ],
+                [
+                  150,
+                  150
+                ],
+                [
+                  200,
+                  200
+                ]
+              ]
+            },
+            {
+              "label": "Provable bound c_T",
+              "points": [
+                [
+                  0,
+                  80
+                ],
+                [
+                  50,
+                  80
+                ],
+                [
+                  100,
+                  80
+                ],
+                [
+                  150,
+                  80
+                ],
+                [
+                  200,
+                  80
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "For all x, T can never prove K(x) > c_T.",
+            "br-fa-019 & br-fa-020 link Chaitin and Kleene directly to Kolmogorov complexity."
+          ]
+        },
+        "body_markdown": "**Chaitin's incompleteness theorem** (bridge `br-fa-019`) recasts Gödel's theorem in terms of **Kolmogorov complexity** $K(x)$: for any consistent, computably axiomatized system $T$, there exists a constant $c_T$ (roughly the bit-length of $T$'s axioms plus an $O(1)$ interpreter) such that $T$ can *never* prove a single statement of the form $K(x) > c_T$, even though infinitely many such statements are true!\n\nThe proof is a brilliant formalization of the Berry paradox (*'the smallest string not provably compressible to fewer than $L$ bits'*): if $T$ could prove $K(x) > L$ for arbitrarily large $L$, a short program enumerating $T$'s theorems would output $x$ in far fewer than $L$ bits! Bridge `br-fa-020` shows that both Kleene's theorem and Kolmogorov complexity lower bounds flow from the same source: the recursive enumerability yet non-decidability of halting computations.",
+        "entry_ids": [
+          "lo-chaitin-incompleteness-theorem",
+          "cs-kolmogorov-complexity",
+          "lo-kleene-incompleteness-theorem"
+        ],
+        "bridge_ids": [
+          "br-fa-019",
+          "br-fa-020"
+        ],
+        "paper_ids": [
+          "2009.04887"
+        ],
+        "worksheet": {
+          "title": "Worksheet 4: Complexity & Compression",
+          "instructions": "Use counting arguments and short enumerating programs.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-log-chaitin-1",
+              "difficulty": "warm_up",
+              "prompt": "Why does the all-zeros string $0^n$ have Kolmogorov complexity $K(0^n) \\le \\log_2 n + O(1)$?",
+              "hint": "A program only needs to store the binary representation of $n$ plus a tiny print loop.",
+              "answer": "Storing $n$ takes $\\lceil \\log_2 n \\rceil$ bits plus a constant-size loop.",
+              "worked_solution": "Step 1: Write a fixed loop that prints `'0'` exactly $n$ times.\nStep 2: Hard-code $n$ in binary using $\\approx \\log_2 n$ bits.\nStep 3: Total program length is $\\log_2 n + O(1)$, tiny compared to $n$."
+            },
+            {
+              "problem_id": "prb-ladder-log-chaitin-2",
+              "difficulty": "core",
+              "prompt": "Prove that for every $n \\ge 20$, at least a $1 - 2^{-10}$ fraction of strings $x \\in \\{0, 1\\}^n$ satisfy $K(x) \\ge n - 10$.",
+              "hint": "Count all binary programs of length $\\le n - 11$.",
+              "answer": "At most $2^{n-10} - 1 < 2^{n-10}$ strings have $K(x) < n - 10$.",
+              "worked_solution": "Step 1: The total number of binary programs of length at most $n - 11$ is $\\sum_{k=0}^{n-11} 2^k = 2^{n-10} - 1$.\nStep 2: Each program outputs at most one string, so at most $2^{n-10} - 1$ strings of length $n$ satisfy $K(x) < n - 10$.\nStep 3: Dividing by $2^n$ shows strictly fewer than $2^{-10}$ of all $n$-bit strings are compressible by $10$ or more bits."
+            },
+            {
+              "problem_id": "prb-ladder-log-chaitin-3",
+              "difficulty": "stretch",
+              "prompt": "Prove that the function $K(x)$ is **uncomputable** by turning a hypothetical algorithm for $K$ into a Berry-paradox contradiction.",
+              "hint": "Write a program that takes $L$ and searches $x = 0, 1, 2, \\dots$ until finding the first string with $K(x) \\ge L$.",
+              "answer": "The search program has length $\\log_2 L + O(1) < L$ for large $L$, yet outputs a string with $K(x) \\ge L$. Contradiction!",
+              "worked_solution": "Step 1: Suppose a Turing machine computes $K(x)$ for every $x$.\nStep 2: Given an integer $L$, define program $P_L$ that enumerates all binary strings $x$ in length-lexicographic order, computes $K(x)$, and outputs the very first $x$ satisfying $K(x) \\ge L$.\nStep 3: Such an $x$ always exists by counting, so $P_L$ always halts and outputs an $x$ with $K(x) \\ge L$.\nStep 4: Yet $|P_L| = \\log_2 L + C$ for a constant $C$ independent of $L$. Choosing $L$ large enough that $\\log_2 L + C < L$ gives $K(x) \\le |P_L| < L \\le K(x)$, contradiction!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ladder-log-forcing-hott",
+        "order_index": 5,
+        "title": "Forcing, Continuum Independence & Univalent Foundations",
+        "summary": "At the frontier of foundations, set theory discovers a multiverse of models via forcing, while Homotopy Type Theory rebuilds equality as paths in space.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Explain what it means for the Continuum Hypothesis (CH) to be independent of ZFC.",
+          "Outline the roles of Gödel's constructible universe $L$ and Cohen's forcing in switching CH on and off.",
+          "State Voevodsky's Univalence Axiom: *isomorphism is equivalent to identity* $(A = B) \\simeq (A \\simeq B)$."
+        ],
+        "motivation": "After Cantor showed $|\\mathbb{N}| < |\\mathbb{R}|$, Hilbert's #1 problem asked: is there any cardinality strictly between them? In 1938 and 1963, Gödel and Cohen proved the answer is a mind-bending *ZFC cannot decide*, leading mathematicians to rethink the very meaning of sets, models, and equality.",
+        "common_example": {
+          "title": "How Univalence Makes Proof Transfer Automatic",
+          "setup": "In ordinary mathematics, $(\\mathbb{Z}/2\\mathbb{Z}, +)$ and $(\\{\\pm 1\\}, \\times)$ are isomorphic groups, yet not literally *equal* sets.",
+          "steps": [
+            "In classical set theory, proving a theorem about one group requires manually transporting it across an isomorphism to the other.",
+            "In **Homotopy Type Theory (HoTT)**, types are viewed as spaces, elements as points, and equalities $a = b$ as *paths* between points.",
+            "Voevodsky's **Univalence Axiom** postulates $(A =_{\\mathcal{U}} B) \\simeq (A \\simeq B)$: every equivalence of types *is* a path in the universe $\\mathcal{U}$!",
+            "Therefore any structural property true of $(\\mathbb{Z}/2\\mathbb{Z}, +)$ transports automatically along the path to $(\\{\\pm 1\\}, \\times)$, which is ideal for computer proof assistants like Lean and Coq."
+          ],
+          "takeaway": "Univalence aligns formal foundations with how mathematicians actually think: isomorphic structures are identical."
+        },
+        "illustration": {
+          "title": "Two Frontiers of Modern Foundations",
+          "caption": "Forcing switches the Continuum Hypothesis across models of ZFC (br-pc-003), while Homotopy Type Theory grounds foundations in Grothendieck's homotopy hypothesis (br-fa-001).",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "ch",
+              "label": "CH Forcing-Switchability",
+              "sublabel": "ZFC + CH and ZFC + ¬CH",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "cstar",
+              "label": "Ultrapowers of C*-Algebras",
+              "sublabel": "CH decides automorphisms",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "hott",
+              "label": "Homotopy Type Theory",
+              "sublabel": "Types = Spaces, = is Path",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "ghh",
+              "label": "Homotopy Hypothesis",
+              "sublabel": "Weak ω-groupoids",
+              "tier": 2,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "cstar",
+              "to": "ch",
+              "label": "br-pc-003",
+              "style": "dashed"
+            },
+            {
+              "from": "hott",
+              "to": "ghh",
+              "label": "br-fa-001",
+              "style": "dashed"
+            },
+            {
+              "from": "ch",
+              "to": "hott",
+              "label": "rethinking foundations",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "br-pc-003 shows CH even controls structural questions in operator algebras.",
+            "br-fa-001 links Voevodsky's Univalence Axiom to Grothendieck's homotopy hypothesis."
+          ]
+        },
+        "body_markdown": "By combining Gödel's constructible universe $L$ (where **CH** holds) with Cohen's **forcing** (which adjoins generic subsets to blow up $2^{\\aleph_0}$, making **¬CH** hold), set theorists established that CH is **forcing-switchable**: it can be flipped back and forth between models of ZFC! Remarkably, independence leaks into analysis: bridge `br-pc-003` shows that CH determines whether certain **ultrapowers of C*-algebras** have outer automorphisms.\n\nMeanwhile, Voevodsky's **Homotopy Type Theory (HoTT)** offers an alternative foundation inspired by topology and computer science. Under the **Univalence Axiom**, equivalent types are identified, and bridge `br-fa-001` directly connects HoTT to **Grothendieck's homotopy hypothesis**: types behave as homotopy types (weak $\\omega$-groupoids), uniting logic, computation, and geometry into a single foundation.",
+        "entry_ids": [
+          "lo-ch-forcing-switchability",
+          "lo-homotopy-type-theory",
+          "lo-univalence-axiom"
+        ],
+        "bridge_ids": [
+          "br-pc-003",
+          "br-fa-001"
+        ],
+        "paper_ids": [
+          "1003.2076",
+          "1210.5658"
+        ],
+        "worksheet": {
+          "title": "Worksheet 5: Independence & Paths",
+          "instructions": "Think carefully about semantic models vs. syntactic provability.",
+          "problems": [
+            {
+              "problem_id": "prb-ladder-log-forc-1",
+              "difficulty": "warm_up",
+              "prompt": "If both $\\mathrm{ZFC} + \\mathrm{CH}$ and $\\mathrm{ZFC} + \\neg\\mathrm{CH}$ are consistent (assuming $\\mathrm{ZFC}$ is consistent), why does it follow immediately that $\\mathrm{ZFC}$ can neither prove nor disprove $\\mathrm{CH}$?",
+              "hint": "Recall the definition of consistency: a theory is consistent iff it does not derive a contradiction.",
+              "answer": "If $\\mathrm{ZFC} \\vdash \\mathrm{CH}$, then $\\mathrm{ZFC} + \\neg\\mathrm{CH}$ would be inconsistent; similarly for $\\mathrm{ZFC} \\vdash \\neg\\mathrm{CH}$.",
+              "worked_solution": "Step 1: If $\\mathrm{ZFC} \\vdash \\mathrm{CH}$, then $\\mathrm{ZFC} + \\neg\\mathrm{CH}$ proves both $\\mathrm{CH}$ and $\\neg\\mathrm{CH}$, contradicting its consistency.\nStep 2: Symmetrically, if $\\mathrm{ZFC} \\vdash \\neg\\mathrm{CH}$, then $\\mathrm{ZFC} + \\mathrm{CH}$ would be inconsistent.\nStep 3: Thus $\\mathrm{CH}$ is independent of $\\mathrm{ZFC}$."
+            },
+            {
+              "problem_id": "prb-ladder-log-forc-2",
+              "difficulty": "core",
+              "prompt": "In Homotopy Type Theory, how many *distinct* paths (equivalences) are there from the $2$-element type $\\mathbf{2} = \\{0, 1\\}$ to itself, and what does the Univalence Axiom say about the loop space $(\\mathbf{2} =_{\\mathcal{U}} \\mathbf{2})$?",
+              "hint": "How many bijections $\\mathbf{2} \\to \\mathbf{2}$ exist?",
+              "answer": "Two: the identity $\\mathrm{id}$ and the swap $\\mathrm{not}$. Thus $(\\mathbf{2} =_{\\mathcal{U}} \\mathbf{2})$ has two distinct elements!",
+              "worked_solution": "Step 1: A self-equivalence of the $2$-element set $\\mathbf{2}$ is a bijection $\\mathbf{2} \\to \\mathbf{2}$.\nStep 2: There are exactly $2! = 2$ bijections: $\\mathrm{id}$ and $\\mathrm{not}$ (swapping $0$ and $1$).\nStep 3: By the Univalence Axiom, $(\\mathbf{2} =_{\\mathcal{U}} \\mathbf{2}) \\simeq (\\mathbf{2} \\simeq \\mathbf{2}) \\simeq \\mathbf{2}$, so equality in the universe is *proof-relevant*: there are two distinct proofs that $\\mathbf{2} = \\mathbf{2}$!"
+            },
+            {
+              "problem_id": "prb-ladder-log-forc-3",
+              "difficulty": "stretch",
+              "prompt": "Contrast why Gödel's incompleteness theorem produces an unprovable sentence $G$ whose truth in $\\mathbb{N}$ is *decided* (it's true!), whereas Cohen's forcing independence of CH leaves CH's truth open across forcing extensions.",
+              "hint": "Compare $\\Pi_1^0$ arithmetic statements (like $\\mathrm{Con}(T)$) with set-theoretic statements about $\\mathcal{P}(\\mathbb{N})$.",
+              "answer": "Arithmetical statements of complexity $\\Pi_1^0$ are absolute across models with standard $\\mathbb{N}$; CH talks about all subsets of $\\mathbb{N}$, which forcing can enlarge or shrink.",
+              "worked_solution": "Step 1: Gödel's sentence $G \\leftrightarrow \\forall p\\,\\neg\\mathrm{Proof}_T(p, \\ulcorner G \\urcorner)$ is a $\\Pi_1^0$ statement about the natural numbers $\\mathbb{N}$. Once $T$ is sound, $G$ is definitely true in the standard model $\\mathbb{N}$.\nStep 2: By contrast, $\\mathrm{CH}$ quantifies over the *entire power set* $\\mathcal{P}(\\mathbb{N})$, an uncountable object that cannot be captured by finite arithmetic verification.\nStep 3: Forcing adds new subsets of $\\mathbb{N}$ without changing $\\mathbb{N}$ itself, so $\\mathrm{CH}$ can be true in $V$ and false in $V[G]$, and then true again in a further extension $V[G][H]$."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

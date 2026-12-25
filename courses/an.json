@@ -1,0 +1,1096 @@
+[
+  {
+    "course_id": "crs-an-calculus-to-complex",
+    "title": "From Fundamental Theorems to Complex Analysis",
+    "subtitle": "Unifying integrals, boundary theorems, completeness, and holomorphic functions in one arc",
+    "description": "This undergraduate core course traces a single unifying thread through real and complex analysis: every boundary theorem from the 1D Fundamental Theorem of Calculus to Green, Stokes, Divergence, and Cauchy's integral formula trades an interior derivative for a boundary integral. You will also master the Cauchy–Riemann equations, conformality, and modern nonstandard perspectives on completeness and Heine–Borel compactness.",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "course_level": "undergraduate",
+    "track": "Analysis",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Single-variable calculus and basic multivariable differentiation and integration.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Apply the 1D Fundamental Theorem of Calculus, Mean Value Theorem, Fubini's theorem, and Schwarz's symmetry of mixed partials.",
+      "Compute interior and boundary integrals using Green's, Stokes', and the Divergence theorems.",
+      "Check holomorphicity via the Cauchy–Riemann equations and evaluate contour integrals with Cauchy's integral formula.",
+      "Relate metric completeness and the Heine–Borel property to approachability and nonstandard hulls."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-an-ftc-and-fubini",
+        "order_index": 1,
+        "title": "Accumulation, Derivatives, and Higher-Dimensional Integration",
+        "summary": "See how the 1D Fundamental Theorem of Calculus, the Mean Value Theorem, and Fubini's theorem work together to prove the symmetry of mixed partial derivatives.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Apply the Fundamental Theorem of Calculus and Mean Value Theorem to bound and evaluate increments.",
+          "Switch integration order using Fubini's theorem on rectangular domains.",
+          "Use Fubini's theorem and 1D FTC together to explain Schwarz's theorem ($f_{xy} = f_{yx}$)."
+        ],
+        "motivation": "Before Stokes or Cauchy can shine, every analytic argument rests on two humble workhorses: measuring how a function accumulates along an interval (FTC and MVT) and slicing a box into iterated strips (Fubini's theorem). Together they turn multivariable calculus into a clean algebraic machine, even proving why the order of differentiation does not matter!",
+        "common_example": {
+          "title": "Proving Schwarz's Theorem ($f_{xy} = f_{yx}$) via Fubini",
+          "setup": "Let $f(x, y)$ be a $C^2$ function on a rectangle $R = [a, b] \\times [c, d]$, so $f_{xy}$ and $f_{yx}$ are both continuous.",
+          "steps": [
+            "Integrate $f_{xy}$ over $R$ using Fubini (first in $x$, then in $y$): $\\int_c^d \\left(\\int_a^b f_{xy}(x, y)\\,dx\\right) dy = \\int_c^d [f_y(b, y) - f_y(a, y)]\\,dy$.",
+            "Apply the 1D Fundamental Theorem of Calculus in $y$ to get the four-corner alternating sum: $f(b, d) - f(b, c) - f(a, d) + f(a, c)$.",
+            "Repeat for $f_{yx}$ integrating first in $y$, then in $x$: you get the *exact same* four-corner alternating sum!",
+            "Thus $\\iint_R (f_{xy} - f_{yx})\\,dx\\,dy = 0$ for every sub-rectangle $R$. By continuity, $f_{xy}(x, y) = f_{yx}(x, y)$ everywhere!"
+          ],
+          "takeaway": "Both mixed partials recover the same rectangular corner difference, so Fubini plus 1D FTC forces $f_{xy} = f_{yx}$ effortlessly."
+        },
+        "illustration": {
+          "title": "FTC Accumulation: Function f(x) vs. Antiderivative F(x)",
+          "caption": "The signed area under f(x) = x on [0, 2] equals the increment F(2) - F(0) = 2 of its antiderivative F(x) = x^2/2, illustrating the 1D base case of all boundary theorems.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "f(x) = x",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.5,
+                  0.5
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1.5,
+                  1.5
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            {
+              "label": "F(x) = x^2 / 2",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.5,
+                  0.125
+                ],
+                [
+                  1,
+                  0.5
+                ],
+                [
+                  1.5,
+                  1.125
+                ],
+                [
+                  2,
+                  2
+                ]
+              ]
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 1,
+              "label": "MVT slope = 1",
+              "highlight": true
+            },
+            {
+              "x": 2,
+              "y": 2,
+              "label": "F(2) - F(0) = 2",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "Area under f on [0, 2] equals 2",
+            "Slope of secant on F from 0 to 2 equals f(1) = 1"
+          ]
+        },
+        "body_markdown": "The **Fundamental Theorem of Calculus** states that for a continuous function $f$ on $[a, b]$ with antiderivative $F' = f$,\n\n$$\\int_a^b f(x)\\,dx = F(b) - F(a).$$\n\nAs our bridges highlight, this humble 1D identity is the $n = 1$ seed of both the Stokes–Cartan theorem on oriented manifolds and the **Fundamental Theorem of Calculus in Higher Dimensions**. Paired with the **Mean Value Theorem**, which expresses an increment as $R(x, y + C) - R(x, y) = C (\\partial_y R)(x, y + \\xi)$, it gives instant control over rates of change and error bounds.\n\nIn multiple variables, **Fubini's Theorem** converts a volume integral over a product box $I = \\prod_{j=1}^n [a_j, b_j]$ into iterated 1D integrals. Combining Fubini with the 1D FTC gives the cleanest proof of the **Theorem of Schwarz** on the equality of mixed partial derivatives $f_{xy} = f_{yx}$, an identity that will immediately become the exactness test for differential forms and the compatibility equation behind Green's theorem.",
+        "entry_ids": [
+          "an-fundamental-theorem-of-calculus-1d",
+          "an-mean-value-theorem",
+          "an-fubinis-theorem",
+          "an-theorem-of-schwarz"
+        ],
+        "bridge_ids": [
+          "br-la-018",
+          "br-la-019"
+        ],
+        "paper_ids": [
+          "2402.14564",
+          "2311.16649"
+        ],
+        "worksheet": {
+          "title": "Iterated Integrals & Mixed Partials",
+          "instructions": "Practice swapping integrals with Fubini and testing when mixed partial derivatives agree.",
+          "problems": [
+            {
+              "problem_id": "prb-an-fubini-swap",
+              "difficulty": "warm_up",
+              "prompt": "Evaluate $\\int_0^1 \\int_y^1 e^{x^2}\\,dx\\,dy$ by reversing the order of integration using Fubini's theorem.",
+              "hint": "The triangle $\\{0 \\le y \\le x \\le 1\\}$ can be rewritten with $x \\in [0, 1]$ and $0 \\le y \\le x$.",
+              "answer": "$\\frac{1}{2}(e - 1)$.",
+              "worked_solution": "Step 1: Reversing the order gives $\\int_0^1 \\left(\\int_0^x e^{x^2}\\,dy\\right) dx$.\nStep 2: The inner integral is simply $x e^{x^2}$.\nStep 3: Using the substitution $u = x^2$ ($du = 2x\\,dx$), $\\int_0^1 x e^{x^2}\\,dx = \\left[\\frac{1}{2} e^{x^2}\\right]_0^1 = \\frac{1}{2}(e - 1)$."
+            },
+            {
+              "problem_id": "prb-an-mvt-lipschitz",
+              "difficulty": "core",
+              "prompt": "Use the Mean Value Theorem to show that $|\\sin(b) - \\sin(a)| \\le |b - a|$ for all real numbers $a, b$.",
+              "hint": "The derivative of $\\sin(x)$ is $\\cos(x)$, which satisfies $|\\cos(c)| \\le 1$.",
+              "answer": "There exists $c$ between $a$ and $b$ with $|\\sin(b) - \\sin(a)| = |\\cos(c)||b - a| \\le |b - a|$.",
+              "worked_solution": "Step 1: If $a = b$, both sides are $0$.\nStep 2: Otherwise, by the MVT applied to $f(x) = \\sin x$ on the interval between $a$ and $b$, there exists $c$ strictly between $a$ and $b$ such that $\\sin(b) - \\sin(a) = \\cos(c)(b - a)$.\nStep 3: Taking absolute values and using $|\\cos(c)| \\le 1$ gives $|\\sin(b) - \\sin(a)| \\le |b - a|$."
+            },
+            {
+              "problem_id": "prb-an-schwarz-counterexample",
+              "difficulty": "stretch",
+              "prompt": "Let $f(x, y) = \\frac{xy(x^2 - y^2)}{x^2 + y^2}$ for $(x, y) \\ne (0, 0)$ and $f(0, 0) = 0$. Compute $f_{xy}(0, 0)$ and $f_{yx}(0, 0)$, and explain why this does not contradict Schwarz's theorem.",
+              "hint": "First compute $f_x(0, y)$ and $f_y(x, 0)$ directly from the difference quotient.",
+              "answer": "$f_{xy}(0, 0) = -1$ and $f_{yx}(0, 0) = +1$; $f_{xy}$ and $f_{yx}$ fail to be continuous at $(0, 0)$.",
+              "worked_solution": "Step 1: Along $x = 0$, $f(x, y) = -y x + O(x^3)$, so $f_x(0, y) = \\lim_{h \\to 0} \\frac{f(h, y) - 0}{h} = -y$. Thus $f_{xy}(0, 0) = \\partial_y(-y)|_0 = -1$.\nStep 2: Along $y = 0$, $f_y(x, 0) = \\lim_{k \\to 0} \\frac{f(x, k) - 0}{k} = +x$. Thus $f_{yx}(0, 0) = \\partial_x(x)|_0 = +1$.\nStep 3: Since $f_{xy}(0, 0) \\ne f_{yx}(0, 0)$, the mixed partials cannot be continuous at $(0, 0)$, so the hypothesis of Schwarz's theorem is not satisfied."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-green-stokes-divergence",
+        "order_index": 2,
+        "title": "Boundary Theorems: Green, Stokes, and Divergence",
+        "summary": "Unify vector calculus in 2D and 3D by trading local circulation and divergence inside a region for flux and line integrals along its boundary.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Compute planar line integrals and areas using Green's formula.",
+          "Apply Stokes' rotational theorem and the Divergence theorem to convert between bulk and boundary integrals.",
+          "Explain Clairaut's exact differential condition and give a non-simply-connected counterexample to its converse."
+        ],
+        "motivation": "How much fluid escapes a tank? You can either measure the local expansion $\\nabla \\cdot f$ at every single interior point and add it up, or simply stand at the wall and measure the flux $f \\cdot \\hat{n}$ crossing the boundary. That trade-off, *total derivative inside equals total value on the boundary*, is the single greatest organizing principle in calculus, physics, and complex analysis.",
+        "common_example": {
+          "title": "The Punctured Plane Vortex: Closed Yet Not Exact",
+          "setup": "Consider the vector field $F(x, y) = (P, Q) = \\left(\\frac{-y}{x^2 + y^2}, \\frac{x}{x^2 + y^2}\\right)$ on the punctured plane $\\mathbb{R}^2 \\setminus \\{(0, 0)\\}$.",
+          "steps": [
+            "Check Clairaut's condition: $\\partial_y P = \\frac{y^2 - x^2}{(x^2 + y^2)^2} = \\partial_x Q$ everywhere away from the origin.",
+            "If $F$ were exact ($F = \\nabla f$), its line integral around the unit circle $C: (\\cos t, \\sin t)$ would be $0$.",
+            "Compute directly: $\\oint_C P\\,dx + Q\\,dy = \\int_0^{2\\pi} (\\sin^2 t + \\cos^2 t)\\,dt = 2\\pi \\ne 0$!",
+            "Green's theorem fails only because the disk enclosed by $C$ contains the hole $(0, 0)$ where $F$ blows up. The nonzero integral $2\\pi$ detects the topological hole!"
+          ],
+          "takeaway": "Clairaut's condition $\\partial_y P = \\partial_x Q$ is necessary for exactness, and on simply connected domains it is sufficient, though holes create nonzero winding integrals."
+        },
+        "illustration": {
+          "title": "The Unified Boundary-Theorem Hierarchy",
+          "caption": "FTC (1D), Green's formula (2D), Stokes' rotational theorem (2D surface in R^3), and the Divergence theorem (3D) are all specializations of integrating a derivative over a region vs. its boundary.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "ftc",
+              "label": "1D FTC",
+              "sublabel": "∫_a^b F' = F(b) - F(a)",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "green",
+              "label": "Green's Formula",
+              "sublabel": "∬_S (∂_x Q - ∂_y P) = ∮ Pdx+Qdy",
+              "tier": 2,
+              "x": 0.42,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "stokes",
+              "label": "Stokes' Theorem",
+              "sublabel": "∬_S (∇×f)·n = ∮ f·dx",
+              "tier": 2,
+              "x": 0.42,
+              "y": 0.75,
+              "highlight": true
+            },
+            {
+              "id": "div",
+              "label": "Divergence Theorem",
+              "sublabel": "∭_V (∇·f) = ∬ f·n",
+              "tier": 3,
+              "x": 0.78,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "ftc",
+              "to": "green",
+              "label": "2D plane",
+              "style": "solid"
+            },
+            {
+              "from": "ftc",
+              "to": "stokes",
+              "label": "2-surface in R^3",
+              "style": "solid"
+            },
+            {
+              "from": "green",
+              "to": "div",
+              "label": "rotate 90° / 3D",
+              "style": "dashed"
+            },
+            {
+              "from": "stokes",
+              "to": "div",
+              "label": "higher dim",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "**Green's Formula** (1846) connects a double integral over a 2D region $S \\subset \\mathbb{R}^2$ to the line integral around its boundary $\\beta(S)$:\n\n$$\\iint_S \\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right) dx\\,dy = \\oint_{\\beta(S)} (P\\,dx + Q\\,dy).$$\n\nIn three dimensions, this splits into two pillars: **Stokes' Rotational Theorem** (1861), which equates the surface flux of the curl $(\\nabla \\times f) \\cdot \\hat{n}$ to the circulation $\\oint f \\cdot dx$ around the boundary loop, and the **Divergence Theorem** (1813, Ostrogradsky–Gauss), which equates the volume integral of $\\nabla \\cdot f$ to the outward flux $\\iint f \\cdot \\hat{n}\\,d\\sigma$. In Clifford geometric calculus (see our bridges), both Green and Stokes emerge as special cases of a single geometric Fundamental Theorem of Calculus. The same idea generalizes Cauchy's integral formula to higher dimensions!\n\nBehind exactness lies **Clairaut's Exact Differential Condition** (1740): if $P\\,dx + Q\\,dy = df$, then $\\partial_y P = \\partial_x Q$, with the converse holding on simply connected domains but failing around punctures, the exact topological phenomenon that powers residue calculus in complex analysis.",
+        "entry_ids": [
+          "an-greens-formula",
+          "an-stokes-rotational-theorem",
+          "an-divergence-theorem-ostrogradsky",
+          "an-clairauts-exact-differential-theorem"
+        ],
+        "bridge_ids": [
+          "br-la-017",
+          "br-la-022"
+        ],
+        "paper_ids": [
+          "2311.16649",
+          "0809.4526"
+        ],
+        "worksheet": {
+          "title": "Circulation, Flux & Exact Forms",
+          "instructions": "Use Green's, Stokes', and the Divergence theorems to replace tricky integrals with easy ones.",
+          "problems": [
+            {
+              "problem_id": "prb-an-green-area",
+              "difficulty": "warm_up",
+              "prompt": "Use Green's formula with $P = -\\frac{1}{2}y$ and $Q = \\frac{1}{2}x$ to derive the area formula $\\operatorname{Area}(S) = \\frac{1}{2} \\oint_{\\beta(S)} (x\\,dy - y\\,dx)$ and evaluate it for the ellipse $x = a\\cos t, y = b\\sin t$.",
+              "hint": "Compute $\\partial_x Q - \\partial_y P$ first.",
+              "answer": "$\\partial_x Q - \\partial_y P = 1$, and $\\operatorname{Area}(\\text{ellipse}) = \\pi a b$.",
+              "worked_solution": "Step 1: $\\partial_x(\\frac{1}{2}x) - \\partial_y(-\\frac{1}{2}y) = \\frac{1}{2} - (-\\frac{1}{2}) = 1$, so Green's formula gives $\\operatorname{Area}(S) = \\frac{1}{2}\\oint (x\\,dy - y\\,dx)$.\nStep 2: On the ellipse, $x\\,dy - y\\,dx = (a\\cos t)(b\\cos t) - (b\\sin t)(-a\\sin t) = ab\\,dt$.\nStep 3: Integrating from $0$ to $2\\pi$ gives $\\frac{1}{2} \\int_0^{2\\pi} ab\\,dt = \\pi ab$."
+            },
+            {
+              "problem_id": "prb-an-divergence-sphere",
+              "difficulty": "core",
+              "prompt": "Use the Divergence theorem to compute the outward flux of $f(x, y, z) = (x^3, y^3, z^3)$ through the unit sphere $S^2$.",
+              "hint": "Compute $\\nabla \\cdot f = 3(x^2 + y^2 + z^2) = 3r^2$ and integrate in spherical coordinates.",
+              "answer": "$\\frac{12\\pi}{5}$.",
+              "worked_solution": "Step 1: By the Divergence theorem, $\\iint_{S^2} f \\cdot \\hat{n}\\,d\\sigma = \\iiint_{B^3} 3(x^2 + y^2 + z^2)\\,dV$.\nStep 2: In spherical coordinates, this is $3 \\int_0^{2\\pi} d\\phi \\int_0^{\\pi} \\sin\\theta\\,d\\theta \\int_0^1 r^2 \\cdot r^2\\,dr = 3 (2\\pi)(2)\\left(\\frac{1}{5}\\right) = \\frac{12\\pi}{5}$."
+            },
+            {
+              "problem_id": "prb-an-stokes-hemisphere",
+              "difficulty": "stretch",
+              "prompt": "Compute $\\iint_S (\\nabla \\times f) \\cdot \\hat{n}\\,d\\sigma$, where $S$ is the upper unit hemisphere $z = \\sqrt{1 - x^2 - y^2}$ (upward normal) and $f(x, y, z) = (-y, x, z^2 e^x)$, by applying Stokes' theorem to the boundary circle in the $xy$-plane.",
+              "hint": "The boundary $\\beta(S)$ is the unit circle $z = 0$ oriented counterclockwise.",
+              "answer": "$2\\pi$.",
+              "worked_solution": "Step 1: By Stokes' theorem, the surface integral equals $\\oint_{C} f \\cdot dx$, where $C = \\{(\\cos t, \\sin t, 0) : 0 \\le t \\le 2\\pi\\}$.\nStep 2: Along $C$, $dz = 0$, so the third component $z^2 e^x$ drops out completely!\nStep 3: Thus $\\oint_C (-y\\,dx + x\\,dy) = \\int_0^{2\\pi} (\\sin^2 t + \\cos^2 t)\\,dt = 2\\pi$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-cauchy-riemann-holomorphic",
+        "order_index": 3,
+        "title": "Holomorphicity: Cauchy–Riemann, Conformality, and Cauchy's Formula",
+        "summary": "See how complex differentiability imposes the Cauchy–Riemann PDEs, preserves angles everywhere its derivative is nonzero, and lets a function be recovered from its boundary values.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Test whether a complex function $f = u + iv$ is holomorphic using the Cauchy–Riemann equations.",
+          "Explain geometrically why holomorphic functions with $f'(z) \\ne 0$ are conformal (angle-preserving).",
+          "Evaluate contour integrals using the Cauchy–Goursat theorem and Cauchy's integral formula."
+        ],
+        "motivation": "Remarkably, the Cauchy–Riemann equations did not begin in complex analysis. They first appeared in d'Alembert's 1752 memoir on incompressible fluid flow! Asking a function $f(x + iy) = u + iv$ to have a single direction-independent derivative $f'(z)$ is astonishingly rigid: it forces $f$ to preserve angles, have vanishing closed-loop integrals, and automatically be infinitely differentiable!",
+        "common_example": {
+          "title": "Checking $f(z) = z^2$ vs. $g(z) = \\bar{z}$",
+          "setup": "Write $z = x + iy$, so $f(z) = (x^2 - y^2) + i(2xy)$ and $g(z) = x - iy$.",
+          "steps": [
+            "For $f(z)$: $u = x^2 - y^2$ and $v = 2xy$. Compute $u_x = 2x$, $v_y = 2x$, $u_y = -2y$, and $v_x = 2y$.",
+            "Check Cauchy–Riemann: $u_x = v_y$ ($2x = 2x$) and $u_y = -v_x$ ($-2y = -2y$) hold everywhere! Thus $f(z) = z^2$ is holomorphic on all of $\\mathbb{C}$ with $f'(z) = u_x + i v_x = 2x + 2iy = 2z$.",
+            "For $g(z)$: $u = x$ and $v = -y$. Compute $u_x = 1$ and $v_y = -1$.",
+            "Since $u_x = 1 \\ne -1 = v_y$, $g(z) = \\bar{z}$ is nowhere complex-differentiable, even though it is real-smooth ($C^\\infty$) and flips orientation!"
+          ],
+          "takeaway": "Being complex-differentiable is vastly stronger than being real-differentiable: the Jacobian matrix must be a scaled rotation (no reflections allowed)."
+        },
+        "illustration": {
+          "title": "The Logical Chain of Complex Analysis",
+          "caption": "From d'Alembert's fluid equations (Cauchy–Riemann) to Goursat's proof of Cauchy's theorem and Cauchy's integral formula, holomorphicity automatically implies angle preservation and infinite differentiability.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "cr",
+              "label": "Cauchy–Riemann PDE",
+              "sublabel": "u_x = v_y, u_y = -v_x",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.45,
+              "highlight": true
+            },
+            {
+              "id": "conf",
+              "label": "Conformality",
+              "sublabel": "Preserves angles (f' ≠ 0)",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.22,
+              "highlight": false
+            },
+            {
+              "id": "cg",
+              "label": "Cauchy–Goursat",
+              "sublabel": "∮_γ f(z) dz = 0",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.68,
+              "highlight": true
+            },
+            {
+              "id": "cif",
+              "label": "Cauchy Formula",
+              "sublabel": "f(z_0) = (1/2πi)∮ f(z)/(z-z_0)",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.68,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "cr",
+              "to": "conf",
+              "label": "Jac = rotation",
+              "style": "solid"
+            },
+            {
+              "from": "cr",
+              "to": "cg",
+              "label": "Goursat",
+              "style": "solid"
+            },
+            {
+              "from": "cg",
+              "to": "cif",
+              "label": "punctured disk",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Cauchy–Riemann Equations** (1752) characterize holomorphic functions $f(x + iy) = u(x, y) + iv(x, y)$ by the linear elliptic system\n\n$$\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y}, \\qquad \\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}.$$\n\nAs our bridges show, this single PDE arose in fluid mechanics (d'Alembert and Euler) and reappears across modern geometry in the Riemann–Roch theorem and Lagrangian Floer homology! Immediately from the direction-independence of $dw/dz$, the **Conformality of Holomorphic Functions** guarantees that whenever $f'(z_0) \\ne 0$, $f$ preserves both the magnitude and orientation of angles between intersecting curves.\n\nThe **Cauchy–Goursat Theorem** (1900) removes the need to assume $f'$ is continuous: any holomorphic function on a simply connected domain satisfies $\\oint_\\gamma f(z)\\,dz = 0$ for every closed loop $\\gamma$. From this springs **Cauchy's Integral Formula**, $f(z_0) = \\frac{1}{2\\pi i} \\oint_\\gamma \\frac{f(z)}{z - z_0}\\,dz$, which miraculously implies that every holomorphic function is automatically $C^\\infty$ and analytic (equal to its local Taylor series).",
+        "entry_ids": [
+          "an-cauchy-riemann-equations",
+          "an-conformality-holomorphic-functions",
+          "an-cauchy-goursat-theorem",
+          "an-cauchy-integral-formula"
+        ],
+        "bridge_ids": [
+          "br-la-020",
+          "br-la-023"
+        ],
+        "paper_ids": [
+          "2311.16649"
+        ],
+        "worksheet": {
+          "title": "Cauchy–Riemann & Cauchy Integrals",
+          "instructions": "Apply the Cauchy–Riemann equations to test holomorphicity and use Cauchy's integral formula to evaluate closed-loop integrals.",
+          "problems": [
+            {
+              "problem_id": "prb-an-cr-exp",
+              "difficulty": "warm_up",
+              "prompt": "Verify the Cauchy–Riemann equations for $f(z) = e^z = e^x \\cos y + i e^x \\sin y$ and compute $f'(z)$.",
+              "hint": "Recall $u = e^x \\cos y$ and $v = e^x \\sin y$.",
+              "answer": "$u_x = v_y = e^x \\cos y$, $u_y = -v_x = -e^x \\sin y$, and $f'(z) = e^z$.",
+              "worked_solution": "Step 1: $u_x = e^x \\cos y$ and $v_y = e^x \\cos y$, so $u_x = v_y$.\nStep 2: $u_y = -e^x \\sin y$ and $v_x = e^x \\sin y$, so $u_y = -v_x$.\nStep 3: Since partials are continuous everywhere, $f$ is entire and $f'(z) = u_x + iv_x = e^x \\cos y + ie^x \\sin y = e^z$."
+            },
+            {
+              "problem_id": "prb-an-cif-eval",
+              "difficulty": "core",
+              "prompt": "Evaluate $\\oint_{|z| = 2} \\frac{e^z}{z - 1}\\,dz$ and $\\oint_{|z| = 2} \\frac{e^z}{z - 3}\\,dz$ (counterclockwise orientation).",
+              "hint": "Check whether the pole lies *inside* or *outside* the disk $|z| < 2$.",
+              "answer": "$2\\pi i e$ for the first integral; $0$ for the second.",
+              "worked_solution": "Step 1: For the first integral, $f(z) = e^z$ is entire and $z_0 = 1$ lies inside $|z| = 2$. By Cauchy's integral formula, $\\oint_{|z|=2} \\frac{e^z}{z-1}\\,dz = 2\\pi i f(1) = 2\\pi i e$.\nStep 2: For the second integral, $z_0 = 3$ lies outside $|z| = 2$, so $\\frac{e^z}{z-3}$ is holomorphic on and inside the circle. By Cauchy–Goursat, the integral is $0$."
+            },
+            {
+              "problem_id": "prb-an-cr-harmonic",
+              "difficulty": "stretch",
+              "prompt": "Assuming $f = u + iv$ is holomorphic (hence $C^2$), use the Cauchy–Riemann equations and Schwarz's theorem to prove that both $u$ and $v$ are harmonic ($\\Delta u = u_{xx} + u_{yy} = 0$ and $\\Delta v = 0$).",
+              "hint": "Differentiate $u_x = v_y$ with respect to $x$, and $u_y = -v_x$ with respect to $y$.",
+              "answer": "$u_{xx} + u_{yy} = v_{yx} - v_{xy} = 0$ and $v_{xx} + v_{yy} = -u_{yx} + u_{xy} = 0$.",
+              "worked_solution": "Step 1: From $u_x = v_y$, differentiate in $x$ to get $u_{xx} = v_{yx}$.\nStep 2: From $u_y = -v_x$, differentiate in $y$ to get $u_{yy} = -v_{xy}$.\nStep 3: Adding gives $u_{xx} + u_{yy} = v_{yx} - v_{xy} = 0$ by Schwarz's theorem. Identically, $v_{xx} + v_{yy} = -u_{yx} + u_{xy} = 0$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-completeness-and-compactness",
+        "order_index": 4,
+        "title": "Completeness, Compactness, and Nonstandard Hulls",
+        "summary": "Explore metric completeness and the Heine–Borel property through the lens of nonstandard analysis, infinitesimals, and hyperrational quotients.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Construct $\\mathbb{R}$ as the quotient $F/I$ of finite hyperrationals modulo infinitesimals.",
+          "State the nonstandard characterization of metric completeness in terms of approachable and nearstandard points.",
+          "Explain the equivalence between approachability of all finite points and the Heine–Borel property of the completion."
+        ],
+        "motivation": "Ever since Cauchy and Weierstrass replaced infinitesimals with $\\varepsilon$-$\\delta$ arguments, students have wondered whether 'infinitely small' numbers can be made completely rigorous. Abraham Robinson proved in 1966 that they can! Even better, nonstandard analysis turns tricky metric-space properties, namely completeness, completions, and Heine–Borel compactness, into crystal-clear geometric pictures of points lying infinitely close to one another.",
+        "common_example": {
+          "title": "Building $\\mathbb{R}$ from Finite Hyperrationals ($F/I$)",
+          "setup": "Let ${}^*\\mathbb{Q}$ be a nonstandard extension of the rationals, $F = \\{x \\in {}^*\\mathbb{Q} : |x| \\le N \\text{ for some } N \\in \\mathbb{N}\\}$ be the ring of finite hyperrationals, and $I = \\{x \\in {}^*\\mathbb{Q} : |x| < 1/n \\text{ for all } n \\in \\mathbb{N}\\}$ be the infinitesimals.",
+          "steps": [
+            "Check that $F$ is a subring of ${}^*\\mathbb{Q}$: the sum or product of two finite hyperrationals is still bounded by a standard integer.",
+            "Check that $I$ is a proper ideal in $F$: multiplying a finite number by an infinitesimal gives an infinitesimal, and $1 \\notin I$.",
+            "Check maximality: if $x \\in F \\setminus I$, then $|x| \\ge 1/n$ for some $n \\in \\mathbb{N}$, so $1/x$ is bounded by $n$ and therefore lies in $F$! Thus every nonzero coset in $F/I$ is invertible, making $F/I$ a field.",
+            "By Dedekind completeness (every nonempty bounded subset of $F/I$ has a least upper bound), $F/I$ is canonically isomorphic to $\\mathbb{R}$ via the halo/standard-part map!"
+          ],
+          "takeaway": "Quotienting finite hyperrationals by infinitesimals erases the infinitesimal 'fuzz' around each number, leaving the exact real line $\\mathbb{R}$."
+        },
+        "illustration": {
+          "title": "Infinite Proximity & The Nonstandard Hull",
+          "caption": "Inside the nonstandard extension *M, every finite point x carries a halo of points infinitely close to x. Collapsing each halo to a single point produces the metric completion F / ≈.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 1.4,
+              "label": "√2 - ε",
+              "highlight": false
+            },
+            {
+              "x": 1.414,
+              "label": "st(x) = √2",
+              "highlight": true
+            },
+            {
+              "x": 1.43,
+              "label": "√2 + ε",
+              "highlight": false
+            },
+            {
+              "x": 2.0,
+              "label": "2 (nearstandard)",
+              "highlight": true
+            },
+            {
+              "x": 2.015,
+              "label": "2 + δ (in halo(2))",
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            "In *Q, points near √2 are approachable but NOT nearstandard in Q",
+            "In F/≈ ≅ R, every halo collapses to a single real point"
+          ]
+        },
+        "body_markdown": "The **Construction of Real Numbers as a Quotient of Finite Hyperrationals** obtains $\\mathbb{R} \\cong F/I$ by modding out the maximal ideal $I$ of infinitesimals inside the finite hyperrationals $F$. This exact same quotient idea works for *any* metric space $(M, d)$: the **Nonstandard Hull (ihull) Construction and Metric Completion** takes the galaxy $F \\subset {}^*M$ of points at finite ${}^*d$-distance from $M$, identifies points with ${}^*d(x, y) \\approx 0$, and equips $F/\\approx$ with $d([x], [y]) = \\operatorname{st}({}^*d(x, y))$. This automatically produces the metric completion of $M$!\n\nA point $x \\in {}^*M$ is *approachable* if for every standard $\\varepsilon > 0$ there is a standard point $m \\in M$ with ${}^*d(x, m) < \\varepsilon$. The **Nonstandard Characterization of Metric Completeness** says that $M$ is complete if and only if every approachable point in ${}^*M$ is *nearstandard* (infinitely close to some $m \\in M$). Going one step further, the **Heine–Borel Property and Approachability Characterization** proves that the completion of $M$ has the Heine–Borel property (every closed and bounded set is compact) if and only if *every* finite point in ${}^*M$ is approachable, which ties directly to reverse-mathematical compactness principles (see our bridge to Heine–Borel for closed sets).",
+        "entry_ids": [
+          "an-heine-borel-approachability-characterization",
+          "an-nonstandard-completeness-criterion",
+          "an-nonstandard-hull-metric-completion",
+          "an-construction-of-reals-from-hyperrationals"
+        ],
+        "bridge_ids": [
+          "br-la-025"
+        ],
+        "paper_ids": [
+          "2002.07536"
+        ],
+        "worksheet": {
+          "title": "Hyperrationals, Halos & Metric Completions",
+          "instructions": "Work through the algebra of infinitesimals and test completeness/Heine–Borel in concrete metric spaces.",
+          "problems": [
+            {
+              "problem_id": "prb-an-hyperrational-not-nearstd",
+              "difficulty": "warm_up",
+              "prompt": "In ${}^*\\mathbb{Q}$, let $q_N$ be the $N$-th decimal truncation of $\\sqrt{2}$ for an infinite hyperinteger $N \\in {}^*\\mathbb{N} \\setminus \\mathbb{N}$. Explain why $q_N$ is *approachable* in $\\mathbb{Q}$ yet NOT *nearstandard* in $\\mathbb{Q}$, proving $\\mathbb{Q}$ is incomplete.",
+              "hint": "Compare $|q_N - q_k| < 10^{-k}$ for every standard $k \\in \\mathbb{N}$, and check whether $\\sqrt{2} \\in \\mathbb{Q}$.",
+              "answer": "For any $\\varepsilon > 0$, choosing $10^{-k} < \\varepsilon$ gives $|q_N - q_k| < \\varepsilon$ (approachable), yet $\\operatorname{st}(q_N) = \\sqrt{2} \\notin \\mathbb{Q}$ (not nearstandard).",
+              "worked_solution": "Step 1: For every standard $\\varepsilon > 0$, pick $k \\in \\mathbb{N}$ with $10^{-k} < \\varepsilon$. Since $N > k$, the standard rational $q_k$ satisfies $|q_N - q_k| \\le 10^{-k} < \\varepsilon$, so $q_N$ is approachable.\nStep 2: If $q_N \\approx r$ for some standard $r \\in \\mathbb{Q}$, then $r = \\operatorname{st}(q_N) = \\sqrt{2}$, contradicting the irrationality of $\\sqrt{2}$.\nStep 3: Thus $q_N$ is approachable but not nearstandard, so $\\mathbb{Q}$ is incomplete."
+            },
+            {
+              "problem_id": "prb-an-l2-not-hb",
+              "difficulty": "core",
+              "prompt": "Consider the infinite-dimensional Hilbert space $\\ell^2(\\mathbb{N})$ with its standard orthonormal basis $\\{e_n\\}_{n=1}^\\infty$. For an infinite hyperinteger $N$, is $e_N \\in {}^*\\ell^2$ finite? Is it approachable? Use this to show $\\ell^2$ fails the Heine–Borel property.",
+              "hint": "Compute $\\|e_N\\| = 1$ and $\\|e_N - m\\|$ for any standard $m \\in \\ell^2$.",
+              "answer": "$e_N$ is finite ($\\|e_N\\| = 1$) but NOT approachable (since $e_n$ has no convergent subsequence), so the closed unit ball is not compact.",
+              "worked_solution": "Step 1: By transfer, $\\|e_N\\| = 1$, so $e_N$ lies in the finite galaxy $F$.\nStep 2: For any standard $m \\in \\ell^2$, the coordinates $m_n \\to 0$ as $n \\to \\infty$, so by transfer $m_N \\approx 0$. Hence $\\|e_N - m\\|^2 \\ge (1 - m_N)^2 + \\sum_{n \\ne N} m_n^2 \\approx 1 + \\|m\\|^2 \\ge 1$.\nStep 3: Thus no standard $m \\in \\ell^2$ lies within $\\varepsilon = 1/2$ of $e_N$, so $e_N$ is finite yet unapproachable, showing $\\ell^2$ fails Heine–Borel."
+            },
+            {
+              "problem_id": "prb-an-hull-metric",
+              "difficulty": "stretch",
+              "prompt": "Verify that the metric $d([x], [y]) = \\operatorname{st}({}^*d(x, y))$ on the nonstandard hull $F/\\approx$ is well-defined (independent of representatives $x \\approx x'$ and $y \\approx y'$) and satisfies the triangle inequality.",
+              "hint": "Use the transferred triangle inequality $|{}^*d(x, y) - {}^*d(x', y')| \\le {}^*d(x, x') + {}^*d(y, y')$.",
+              "answer": "Since ${}^*d(x, x') \\approx 0$ and ${}^*d(y, y') \\approx 0$, ${}^*d(x, y) - {}^*d(x', y')$ is infinitesimal, so both have the same standard part; taking $\\operatorname{st}$ preserves the triangle inequality.",
+              "worked_solution": "Step 1: If $x, y \\in F$, pick a standard $m_0 \\in M$. By transfer, ${}^*d(x, y) \\le {}^*d(x, m_0) + {}^*d(m_0, y)$, which is finite, so $\\operatorname{st}({}^*d(x, y)) \\in [0, \\infty)$ exists.\nStep 2: If $x' \\approx x$ and $y' \\approx y$, the triangle inequality gives $|{}^*d(x, y) - {}^*d(x', y')| \\le {}^*d(x, x') + {}^*d(y, y') \\approx 0$. Hence $\\operatorname{st}({}^*d(x, y)) = \\operatorname{st}({}^*d(x', y'))$.\nStep 3: For any $x, y, z \\in F$, ${}^*d(x, z) \\le {}^*d(x, y) + {}^*d(y, z)$. Applying the order-preserving additive map $\\operatorname{st}$ yields $d([x], [z]) \\le d([x], [y]) + d([y], [z])$."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-an-transport-harmonic-operator",
+    "title": "Optimal Transport, Harmonic Analysis, and Operator Algebras",
+    "subtitle": "Wasserstein gradient flows, synthetic Ricci curvature, decoupling, Kakeya in R^3, and Connes' embedding problem",
+    "description": "This research-frontier course surveys three landmark triumphs of modern analysis: optimal transport and synthetic Ricci curvature on metric-measure spaces (Otto, McCann, Lott–Sturm–Villani), Fourier restriction, decoupling, and the 2025 resolution of the Kakeya set conjecture in $\\mathbb{R}^3$ (Bourgain–Demeter, Wang–Zahl), and the stunning disproof of Connes' embedding problem via quantum complexity theory ($\\mathrm{MIP}^* = \\mathrm{RE}$).",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "course_level": "research_frontier",
+    "track": "Analysis",
+    "estimated_hours": 4.0,
+    "prerequisites_summary": "Familiarity with multivariable calculus, completeness, and basic complex/harmonic analysis (e.g. from crs-an-calculus-to-complex), plus measure theory, functional analysis, and Fourier transforms.",
+    "prerequisite_course_ids": [
+      "crs-an-calculus-to-complex"
+    ],
+    "learning_outcomes": [
+      "Compute 1D Wasserstein distances and formulate evolution PDEs like the heat equation as JKO gradient flows in $W_2$.",
+      "Explain McCann's displacement convexity and how entropy convexity characterizes lower Ricci curvature bounds $CD(K, \\infty)$ and $RCD(K, \\infty)$.",
+      "State Stein's Fourier restriction conjecture, the Bourgain–Demeter $\\ell^2$ decoupling theorem, and the Wang–Zahl Kakeya theorem in $\\mathbb{R}^3$.",
+      "Trace the equivalence chain linking Connes' embedding problem, Kirchberg's QWEP problem, Tsirelson's problem, and $\\mathrm{MIP}^* = \\mathrm{RE}$."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-an-wasserstein-and-jko",
+        "order_index": 1,
+        "title": "Optimal Transport, Brenier Maps, and Wasserstein Gradient Flows",
+        "summary": "Turn probability distributions into a curved Riemannian-like space under the Wasserstein distance, and watch the heat equation emerge as steepest descent of entropy.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Compute the $p$-Wasserstein distance $W_p$ between Dirac masses and 1D distributions.",
+          "State Brenier's theorem identifying the quadratic optimal transport map as the gradient of a convex function.",
+          "Derive the heat equation conceptually as the $\\tau \\to 0$ limit of the JKO minimizing movement scheme."
+        ],
+        "motivation": "How do you move a pile of sand into a target pit with minimal effort? Gaspard Monge asked that in 1781, and Leonid Kantorovich turned it into linear programming in the 1940s. Fifty years later, Felix Otto, Jordan, and Kinderlehrer made a jaw-dropping discovery: when you equip the space of probability densities with the quadratic transport cost $W_2$, the classical heat equation $\\partial_t \\rho = \\Delta \\rho$ is literally *steepest descent* of Boltzmann's entropy!",
+        "common_example": {
+          "title": "The JKO Step for the Heat Equation (Fokker–Planck)",
+          "setup": "Consider the Boltzmann entropy functional $\\mathcal{E}(\\rho) = \\int_\\Omega \\rho(x) \\log \\rho(x)\\,dx$ on the space $\\mathcal{P}_2(\\Omega)$ equipped with the $2$-Wasserstein distance $W_2$.",
+          "steps": [
+            "Fix a small time step $\\tau > 0$. Starting from $\\rho_k^\\tau$, solve the JKO minimization problem: $\\rho_{k+1}^\\tau \\in \\arg\\min_\\rho \\left\\{\\mathcal{E}(\\rho) + \\frac{1}{2\\tau} W_2^2(\\rho, \\rho_k^\\tau)\\right\\}$.",
+            "Compute the first variation (Otto calculus) of $\\mathcal{E}(\\rho)$: $\\frac{\\delta \\mathcal{E}}{\\delta \\rho} = \\log \\rho + 1$, so its spatial gradient is $\\nabla \\left(\\frac{\\delta \\mathcal{E}}{\\delta \\rho}\\right) = \\frac{\\nabla \\rho}{\\rho}$.",
+            "Plug into the Wasserstein gradient flow PDE $\\partial_t \\rho - \\nabla \\cdot \\left(\\rho \\nabla \\frac{\\delta \\mathcal{E}}{\\delta \\rho}\\right) = 0$.",
+            "The $\\rho$ and $1/\\rho$ cancel magically: $\\partial_t \\rho - \\nabla \\cdot (\\nabla \\rho) = 0$, i.e. $\\partial_t \\rho = \\Delta \\rho$, the exact heat equation!"
+          ],
+          "takeaway": "Diffusion is the fastest downhill walk for entropy in the Wasserstein geometry."
+        },
+        "illustration": {
+          "title": "The Wasserstein Gradient Flow Pipeline",
+          "caption": "Brenier's optimal transport map endows probability measures with the W_2 metric; discretizing steepest descent in W_2 via the JKO scheme converges to nonlinear diffusion and Fokker–Planck PDEs.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "wp",
+              "label": "Wasserstein W_p",
+              "sublabel": "min (∫ d(x,y)^p dγ)^(1/p)",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "brenier",
+              "label": "Brenier's Theorem",
+              "sublabel": "Optimal map T = ∇φ (φ convex)",
+              "tier": 2,
+              "x": 0.39,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "jko",
+              "label": "JKO Scheme",
+              "sublabel": "argmin { F(ρ) + W_2^2/2τ }",
+              "tier": 3,
+              "x": 0.64,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "pde",
+              "label": "Gradient Flow PDE",
+              "sublabel": "∂_t ρ = ∇·(ρ ∇[δF/δρ])",
+              "tier": 4,
+              "x": 0.88,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "wp",
+              "to": "brenier",
+              "label": "p = 2, ρ ≪ dx",
+              "style": "solid"
+            },
+            {
+              "from": "brenier",
+              "to": "jko",
+              "label": "time step τ",
+              "style": "solid"
+            },
+            {
+              "from": "jko",
+              "to": "pde",
+              "label": "τ → 0 limit",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Wasserstein Distances** $W_p(\\mu, \\nu) = \\left(\\inf_{\\gamma \\in \\Pi(\\mu, \\nu)} \\int d(x, y)^p\\,d\\gamma(x, y)\\right)^{1/p}$ metrizing $\\mathcal{P}_p(X)$ capture the geometry of the underlying space $X$ far more faithfully than total variation or $L^2$. For quadratic cost $\\frac{1}{2}|x - y|^2$ on $\\Omega \\subset \\mathbb{R}^d$, **Brenier's Theorem** (1987) proves that whenever $\\mu$ is absolutely continuous, the unique optimal transport plan is induced by a map $T = \\nabla \\varphi$ where $\\varphi$ is a convex function, a theorem that also links directly to generalized Euler fluid flows (see our bridge to multiphase fluid Lie groupoids).\n\nThe **Jordan–Kinderlehrer–Otto (JKO) Scheme** discretizes steepest descent of a free-energy functional $\\mathcal{F}(\\rho)$ in $W_2(\\Omega)$ via iterated proximal steps $\\rho_{k+1}^\\tau \\in \\arg\\min_\\rho \\{\\mathcal{F}(\\rho) + W_2^2(\\rho, \\rho_k^\\tau)/(2\\tau)\\}$. As $\\tau \\to 0$, these discrete curves converge to **Wasserstein Gradient Flows**, unifying the heat equation, Fokker–Planck, porous medium equations, and even chemotaxis systems like Keller–Segel (see our bridge to weak solutions of PDEs) under a single variational umbrella.",
+        "entry_ids": [
+          "an-wasserstein-distances",
+          "an-brenier-theorem",
+          "an-jko-scheme",
+          "an-wasserstein-gradient-flows"
+        ],
+        "bridge_ids": [
+          "br-gp-016",
+          "br-gp-024"
+        ],
+        "paper_ids": [
+          "1609.03890"
+        ],
+        "worksheet": {
+          "title": "Wasserstein Distances & Otto Calculus",
+          "instructions": "Compute exact optimal transport costs and identify the PDE generated by different energy functionals $\\mathcal{F}(\\rho)$.",
+          "problems": [
+            {
+              "problem_id": "prb-an-wp-dirac",
+              "difficulty": "warm_up",
+              "prompt": "Compute the $p$-Wasserstein distance $W_p(\\delta_x, \\delta_y)$ between two Dirac delta masses at $x, y \\in \\mathbb{R}^d$, and compare it with the $L^1$ total variation distance $\\|\\delta_x - \\delta_y\\|_{\\mathrm{TV}}$ when $x \\ne y$.",
+              "hint": "There is only one transport plan $\\gamma = \\delta_x \\otimes \\delta_y$ in $\\Pi(\\delta_x, \\delta_y)$.",
+              "answer": "$W_p(\\delta_x, \\delta_y) = |x - y|$ (tracks geometry!), whereas $\\|\\delta_x - \\delta_y\\|_{\\mathrm{TV}} = 2$ (ignores distance).",
+              "worked_solution": "Step 1: The unique coupling with marginals $\\delta_x$ and $\\delta_y$ is $\\gamma = \\delta_{(x, y)}$.\nStep 2: Thus $W_p(\\delta_x, \\delta_y) = \\left(|x - y|^p\\right)^{1/p} = |x - y|$.\nStep 3: Notice that as $y \\to x$, $W_p(\\delta_x, \\delta_y) \\to 0$, whereas total variation stays constantly equal to $2$ for all $y \\ne x$."
+            },
+            {
+              "problem_id": "prb-an-porous-medium",
+              "difficulty": "core",
+              "prompt": "Use the Wasserstein gradient flow PDE $\\partial_t \\rho - \\nabla \\cdot (\\rho \\nabla [\\delta \\mathcal{F}/\\delta \\rho]) = 0$ to identify the PDE generated by the internal energy $\\mathcal{F}(\\rho) = \\frac{1}{m - 1} \\int \\rho^m\\,dx$ for $m > 1$.",
+              "hint": "First compute $\\delta \\mathcal{F}/\\delta \\rho = \\frac{m}{m-1} \\rho^{m-1}$, then take its gradient and multiply by $\\rho$.",
+              "answer": "$\\partial_t \\rho = \\Delta(\\rho^m)$ (the porous medium equation).",
+              "worked_solution": "Step 1: $\\frac{\\delta \\mathcal{F}}{\\delta \\rho} = \\frac{m}{m-1} \\rho^{m-1}$.\nStep 2: Taking the gradient gives $\\nabla\\left(\\frac{\\delta \\mathcal{F}}{\\delta \\rho}\\right) = m \\rho^{m-2} \\nabla \\rho$.\nStep 3: Multiplying by $\\rho$ gives $m \\rho^{m-1} \\nabla \\rho = \\nabla(\\rho^m)$.\nStep 4: Thus $\\partial_t \\rho - \\nabla \\cdot (\\nabla(\\rho^m)) = 0$, i.e., $\\partial_t \\rho = \\Delta(\\rho^m)$."
+            },
+            {
+              "problem_id": "prb-an-brenier-1d-gaussian",
+              "difficulty": "stretch",
+              "prompt": "Find the Brenier optimal transport map $T = \\varphi'$ pushing the standard Gaussian $\\mu = \\mathcal{N}(0, 1)$ to $\\nu = \\mathcal{N}(m, \\sigma^2)$ in $\\mathbb{R}$, verify $\\varphi$ is convex, and compute $W_2^2(\\mu, \\nu)$.",
+              "hint": "Try an affine map $T(x) = \\sigma x + m$ and integrate $\\mathbb{E}[(X - T(X))^2]$.",
+              "answer": "$T(x) = \\sigma x + m$ with convex potential $\\varphi(x) = \\frac{1}{2}\\sigma x^2 + mx$, and $W_2^2(\\mu, \\nu) = m^2 + (\\sigma - 1)^2$.",
+              "worked_solution": "Step 1: If $X \\sim \\mathcal{N}(0, 1)$, then $T(X) = \\sigma X + m \\sim \\mathcal{N}(m, \\sigma^2)$.\nStep 2: $T(x) = \\varphi'(x)$ for $\\varphi(x) = \\frac{1}{2}\\sigma x^2 + mx$, which has $\\varphi''(x) = \\sigma > 0$, so $\\varphi$ is strictly convex. By Brenier's theorem, $T$ is the unique optimal map!\nStep 3: $W_2^2(\\mu, \\nu) = \\mathbb{E}[(X - (\\sigma X + m))^2] = \\mathbb{E}[((1 - \\sigma)X - m)^2] = (1 - \\sigma)^2 \\mathbb{E}[X^2] + m^2 = m^2 + (\\sigma - 1)^2$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-synthetic-ricci-curvature",
+        "order_index": 2,
+        "title": "Displacement Convexity and Synthetic Ricci Curvature Bounds",
+        "summary": "Discover how convexity of entropy along Wasserstein geodesics completely characterizes lower Ricci curvature bounds, even on rough metric-measure spaces without derivatives!",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Verify McCann's displacement convexity criterion $s \\mapsto s^d f(s^{-d})$ for Boltzmann entropy $f(\\rho) = \\rho \\log \\rho$.",
+          "Explain the equivalence between $\\operatorname{Ric}_M \\ge K$ and $K$-geodesic convexity of entropy in $W_2(M)$.",
+          "Distinguish the Lott–Sturm–Villani condition $CD(K, \\infty)$ from its Riemannian refinement $RCD(K, \\infty)$."
+        ],
+        "motivation": "Ricci curvature tells you whether nearby geodesics converge (positive curvature, like a sphere) or spread apart (negative curvature, like a saddle). Traditionally, defining Ricci curvature required taking *two* derivatives of a smooth Riemannian metric. That fails on fractals, graphs, or limits of manifolds. Lott, Sturm, and Villani revolutionized geometry by showing that $\\operatorname{Ric} \\ge K$ is completely equivalent to a derivative-free inequality: convexity of entropy along optimal transport paths!",
+        "common_example": {
+          "title": "Checking McCann's Criterion for Boltzmann Entropy",
+          "setup": "On a convex domain $\\Omega \\subset \\mathbb{R}^d$, consider the internal energy $\\mathcal{F}(\\rho) = \\int_\\Omega f(\\rho(x))\\,dx$ with $f(r) = r \\log r$ (and $f(0) = 0$).",
+          "steps": [
+            "Form McCann's test function $h(s) = s^d f(s^{-d})$ for $s > 0$.",
+            "Substitute $f(r) = r \\log r$: $h(s) = s^d \\cdot s^{-d} \\log(s^{-d}) = -d \\log s$.",
+            "Differentiate twice: $h'(s) = -d/s < 0$ (strictly decreasing!) and $h''(s) = d/s^2 > 0$ (strictly convex!).",
+            "By McCann's theorem, Boltzmann entropy is *displacement convex* along every Wasserstein geodesic in $\\mathbb{R}^d$, which reflects the fact that flat Euclidean space has $\\operatorname{Ric} = 0$!"
+          ],
+          "takeaway": "Boltzmann entropy measures how spread out a cloud of mass is: positive Ricci curvature forces transport paths to bend inward, making entropy even more convex!"
+        },
+        "illustration": {
+          "title": "Entropy Along a Wasserstein Geodesic: Ric ≥ K vs. Flat",
+          "caption": "Along a constant-speed Wasserstein geodesic μ_t (t ∈ [0, 1]), K-geodesic convexity bends the entropy curve downward by -(K/2) t(1-t) W_2^2(μ_0, μ_1) when K > 0.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Linear interpolation (K = 0 bound)",
+              "points": [
+                [
+                  0,
+                  1.0
+                ],
+                [
+                  0.25,
+                  1.0
+                ],
+                [
+                  0.5,
+                  1.0
+                ],
+                [
+                  0.75,
+                  1.0
+                ],
+                [
+                  1,
+                  1.0
+                ]
+              ]
+            },
+            {
+              "label": "Convex entropy (K = 2 > 0)",
+              "points": [
+                [
+                  0,
+                  1.0
+                ],
+                [
+                  0.25,
+                  0.8125
+                ],
+                [
+                  0.5,
+                  0.75
+                ],
+                [
+                  0.75,
+                  0.8125
+                ],
+                [
+                  1,
+                  1.0
+                ]
+              ]
+            }
+          ],
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.75,
+              "label": "Midpoint dip = -K/8 · W_2^2",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "For K > 0, E(μ_t) lies strictly below the chord",
+            "For K = 0 (Euclidean), E(μ_t) ≤ (1-t)E(μ_0) + tE(μ_1)"
+          ]
+        },
+        "body_markdown": "**McCann's Displacement Convexity Criterion** (1997) identifies internal energy functionals $\\mathcal{F}(\\rho) = \\int f(\\rho(x))\\,dx$ that are convex along $W_2$ geodesics in $\\mathbb{R}^d$ via the clean 1D condition that $s \\mapsto s^d f(s^{-d})$ be convex and decreasing. The **Equivalence of Ricci Curvature Lower Bounds and Entropy Convexity** (von Renesse–Sturm 2005) turns this into a synthetic definition of curvature on a smooth Riemannian manifold $M$: Boltzmann entropy $\\mathcal{E}(\\rho) = \\int \\rho \\log \\rho\\,d\\mathrm{Vol}$ is $K$-geodesically convex in $W_2(M)$ if and only if $\\operatorname{Ric}_M \\ge K$ (connecting directly to scalar-curvature topology via our bridge).\n\nThis observation motivates the **Sturm–Lott–Villani Curvature-Dimension Condition $CD(K, \\infty)$** on an arbitrary metric-measure space $(X, d, m)$, which is remarkably stable under measured Gromov–Hausdorff convergence (see our bridge generalizing smooth lower Ricci bounds). Because $CD(K, \\infty)$ includes non-Riemannian Finsler spaces like $(\\mathbb{R}^d, \\|\\cdot\\|_\\infty)$, Ambrosio–Gigli–Savaré introduced the **Riemannian Curvature-Dimension Condition $RCD(K, \\infty)$** by also demanding *infinitesimal Hilbertianity*, or equivalently that the heat flow on $(X, d, m)$ be linear!",
+        "entry_ids": [
+          "an-mccann-displacement-convexity",
+          "an-ricci-curvature-entropy-convexity",
+          "an-cd-k-infinity-condition",
+          "an-rcd-k-infinity-condition"
+        ],
+        "bridge_ids": [
+          "br-gp-023",
+          "br-gp-025"
+        ],
+        "paper_ids": [
+          "1609.03890",
+          "W1968781546"
+        ],
+        "worksheet": {
+          "title": "Displacement Convexity & Curvature Bounds",
+          "instructions": "Test internal energies with McCann's criterion and interpret the $CD(K, \\infty)$ and $RCD(K, \\infty)$ inequalities.",
+          "problems": [
+            {
+              "problem_id": "prb-an-mccann-power",
+              "difficulty": "warm_up",
+              "prompt": "Check McCann's criterion ($s \\mapsto s^d f(s^{-d})$ convex and decreasing) for the porous-medium energy $f(r) = \\frac{1}{m-1} r^m$ with $m > 1$ in dimension $d \\ge 1$.",
+              "hint": "Compute $h(s) = \\frac{1}{m-1} s^{-d(m-1)}$ and check the signs of $h'(s)$ and $h''(s)$.",
+              "answer": "$h'(s) = -d s^{-d(m-1)-1} < 0$ and $h''(s) = d(d(m-1)+1) s^{-d(m-1)-2} > 0$, so it is displacement convex for all $m > 1$!",
+              "worked_solution": "Step 1: $h(s) = s^d \\cdot \\frac{1}{m-1} (s^{-d})^m = \\frac{1}{m-1} s^{-d(m-1)}$.\nStep 2: Since $m > 1$ and $d \\ge 1$, let $\\alpha = d(m-1) > 0$. Then $h(s) = \\frac{1}{m-1} s^{-\\alpha}$.\nStep 3: $h'(s) = -\\frac{\\alpha}{m-1} s^{-\\alpha-1} = -d s^{-\\alpha-1} < 0$ (decreasing) and $h''(s) = d(\\alpha + 1) s^{-\\alpha-2} > 0$ (convex)."
+            },
+            {
+              "problem_id": "prb-an-cd-midpoint-ineq",
+              "difficulty": "core",
+              "prompt": "Write out the $CD(K, \\infty)$ inequality at the midpoint $t = \\frac{1}{2}$ of a Wasserstein geodesic $\\mu_t$ from $\\mu_0$ to $\\mu_1$. Show what it says when $K = 4$ and $\\mu_0, \\mu_1$ have equal entropy $\\mathcal{E}(\\mu_0) = \\mathcal{E}(\\mu_1) = 0$ and distance $W_2(\\mu_0, \\mu_1) = 1$.",
+              "hint": "Recall $\\mathcal{E}(\\mu_t) \\le (1-t)\\mathcal{E}(\\mu_0) + t\\mathcal{E}(\\mu_1) - \\frac{K}{2} t(1-t) W_2^2(\\mu_0, \\mu_1)$.",
+              "answer": "$\\mathcal{E}(\\mu_{1/2}) \\le -\\frac{K}{8} W_2^2(\\mu_0, \\mu_1) = -\\frac{1}{2}$.",
+              "worked_solution": "Step 1: Setting $t = \\frac{1}{2}$ gives $t(1-t) = \\frac{1}{4}$, so $-\\frac{K}{2} t(1-t) = -\\frac{K}{8}$.\nStep 2: With $\\mathcal{E}(\\mu_0) = \\mathcal{E}(\\mu_1) = 0$, $K = 4$, and $W_2 = 1$, we get $\\mathcal{E}(\\mu_{1/2}) \\le 0 - \\frac{4}{8}(1^2) = -\\frac{1}{2}$.\nStep 3: Intuitively, positive curvature forces the midpoint mass to spread out more (lowering entropy $\\int \\rho \\log \\rho$)."
+            },
+            {
+              "problem_id": "prb-an-rcd-vs-cd",
+              "difficulty": "stretch",
+              "prompt": "Why does the Banach space $(\\mathbb{R}^2, \\|\\cdot\\|_\\infty)$ with Lebesgue measure satisfy $CD(0, \\infty)$ yet fail $RCD(0, \\infty)$?",
+              "hint": "Is the unit ball of $\\|\\cdot\\|_\\infty$ an inner-product space (does it satisfy the parallelogram law)?",
+              "answer": "It satisfies $CD(0, \\infty)$ because optimal transport with the norm cost still yields convex entropy, yet fails $RCD(0, \\infty)$ because its norm violates the parallelogram law (not infinitesimally Hilbertian, so its heat flow is nonlinear).",
+              "worked_solution": "Step 1: Any finite-dimensional normed space $(\\mathbb{R}^d, \\|\\cdot\\|)$ with Lebesgue measure satisfies $CD(0, \\infty)$ (Villani/Ohta), because translation-invariant Brunn–Minkowski inequalities still hold.\nStep 2: However, $\\|(1, 0) + (0, 1)\\|_\\infty^2 + \\|(1, 0) - (0, 1)\\|_\\infty^2 = 1 + 1 = 2 \\ne 2(1^2 + 1^2) = 4$, violating the parallelogram law.\nStep 3: Thus the Cheeger energy is not a quadratic form, its heat flow is nonlinear, and $(\\mathbb{R}^2, \\|\\cdot\\|_\\infty)$ fails $RCD(0, \\infty)$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-decoupling-and-kakeya",
+        "order_index": 3,
+        "title": "Fourier Restriction, Decoupling, and the Kakeya Set Conjecture",
+        "summary": "See how curvature of the paraboloid controls wave interference in Fourier restriction and decoupling, culminating in Wang and Zahl's 2025 proof of the 3D Kakeya conjecture.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Explain geometrically why the Fourier restriction conjecture requires a *curved* hypersurface (like a sphere or paraboloid).",
+          "State the Bourgain–Demeter $\\ell^2$ decoupling inequality comparing global $L^p$ norms to $\\ell^2$ sums of cap norms.",
+          "State the Kakeya set conjecture and the landmark 2025 Wang–Zahl theorem in $\\mathbb{R}^3$."
+        ],
+        "motivation": "If you take a wave made of frequencies all sitting on a curved bowl (the paraboloid $P^{n-1}$), can those waves pile up arbitrarily high at a single point? That question, Stein's Fourier restriction conjecture, turns out to be deeply tangled with a century-old geometric puzzle: how small can a set be if it contains a unit needle pointing in *every* direction (a Besicovitch/Kakeya set)? In 2025, Hong Wang and Joshua Zahl stunned the mathematical world by resolving the Kakeya set conjecture in $\\mathbb{R}^3$!",
+        "common_example": {
+          "title": "Why Flat Planes Fail Restriction, While Parabolas Succeed",
+          "setup": "For a hypersurface $S \\subset \\mathbb{R}^n$, the Fourier extension operator is $Ef(x) = \\int_S f(\\omega) e^{2\\pi i x \\cdot \\omega}\\,d\\sigma(\\omega)$.",
+          "steps": [
+            "Suppose $S$ is a flat square piece of a hyperplane $\\omega_n = 0$. Then $Ef(x_1, \\dots, x_{n-1}, x_n) = \\widehat{f}(x_1, \\dots, x_{n-1})$ is *independent* of $x_n$!",
+            "Because it never decays in the $x_n$-direction, $\\|Ef\\|_{L^p(\\mathbb{R}^n)} = \\infty$ for every finite $p < \\infty$ and every nonzero $f$!",
+            "Now curve $S$ into the paraboloid $\\omega_n = |\\omega'|^2$. The phase $e^{2\\pi i (x' \\cdot \\omega' + x_n |\\omega'|^2)}$ represents the free Schrödinger wave equation!",
+            "Curvature forces waves heading in different directions to spread apart (dispersive decay $\\sim |x_n|^{-(n-1)/2}$), allowing $Ef$ to land in $L^p(\\mathbb{R}^n)$ for $p > \\frac{2n}{n-1}$."
+          ],
+          "takeaway": "Curvature creates phase oscillation, turning destructive wave interference into sharp $L^p$ decay estimates."
+        },
+        "illustration": {
+          "title": "Decomposing a Curved Hypersurface into Flat Caps",
+          "caption": "In Bourgain–Demeter l^2 decoupling, a δ-neighborhood of a curved hypersurface S is partitioned into finitely overlapping caps θ of width δ^(1/2). Curvature forces the pieces f_θ to interact almost orthogonally in L^p.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "parab",
+              "label": "Paraboloid P^(n-1)",
+              "sublabel": "Positive definite curvature",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "caps",
+              "label": "Caps θ ∈ P_δ",
+              "sublabel": "Width δ^(1/2), thickness δ",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "dec",
+              "label": "l^2 Decoupling",
+              "sublabel": "||f||_p ≲ (Σ ||f_θ||_p^2)^(1/2)",
+              "tier": 3,
+              "x": 0.8,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "kakeya",
+              "label": "δ-Tubes & Kakeya",
+              "sublabel": "Wang–Zahl (2025) in R^3",
+              "tier": 3,
+              "x": 0.8,
+              "y": 0.72,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "parab",
+              "to": "caps",
+              "label": "cover",
+              "style": "solid"
+            },
+            {
+              "from": "caps",
+              "to": "dec",
+              "label": "almost orthogonal",
+              "style": "solid"
+            },
+            {
+              "from": "caps",
+              "to": "kakeya",
+              "label": "dual tubes",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "**Stein's Fourier Restriction Conjecture** predicts that for the paraboloid extension operator $Ef(x) = \\int_{B(0,1)} f(\\omega) e^{2\\pi i (x' \\cdot \\omega + x_n |\\omega|^2)}\\,d\\omega$, one has $\\|Ef\\|_{L^p(\\mathbb{R}^n)} \\le C_{n,p} \\|f\\|_{L^p(\\mathbb{R}^{n-1})}$ for all $p > \\frac{2n}{n-1}$, a cornerstone of dispersive PDEs (see our bridge to the nonlinear Schrödinger equation).\n\nA sweeping breakthrough toward restriction came with the **Bourgain–Demeter $\\ell^2$ Decoupling Theorem for Positive-Curvature Hypersurfaces** (2015): for any function $f$ whose Fourier transform lives in the $\\delta$-neighborhood of a compact positively curved $C^2$ hypersurface $S \\subset \\mathbb{R}^n$, covered by finitely overlapping caps $\\theta \\in \\mathcal{P}_\\delta$ of width $\\delta^{1/2}$,\n\n$$\\|f\\|_{L^p(\\mathbb{R}^n)} \\le C_\\varepsilon \\delta^{-\\varepsilon} \\left(\\sum_{\\theta \\in \\mathcal{P}_\\delta} \\|f_\\theta\\|_{L^p(\\mathbb{R}^n)}^2\\right)^{1/2} \\qquad \\left(2 \\le p \\le \\frac{2(n+1)}{n-1}\\right).$$\n\nThis theorem immediately implied the full range of Strichartz estimates on tori and sharp exponential-sum bounds in number theory (see our bridge to decoupling). Meanwhile, dualizing each flat cap $\\theta$ in physical space produces a $\\delta$-tube pointing in direction $\\omega$. This connects directly to the **Kakeya Set Conjecture**, which states that every Besicovitch set in $\\mathbb{R}^n$ has Hausdorff and Minkowski dimension $n$. In a historic 2025 triumph, the **Wang–Zahl Kakeya Set Theorem in $\\mathbb{R}^3$** proved that any family $\\mathbb{T}$ of $\\delta$-tubes satisfying the Convex Wolff Axioms obeys $|\\bigcup_{T \\in \\mathbb{T}} T| \\gtrapprox \\sum_{T \\in \\mathbb{T}} |T|$, fully resolving the Kakeya set conjecture in $\\mathbb{R}^3$!",
+        "entry_ids": [
+          "an-steins-fourier-restriction-conjecture",
+          "an-l2-decoupling-theorem-hypersurfaces",
+          "an-kakeya-set-conjecture",
+          "an-wang-zahl-kakeya-set-theorem-r3"
+        ],
+        "bridge_ids": [
+          "br-gp-028",
+          "br-gp-030"
+        ],
+        "paper_ids": [
+          "W2101393066",
+          "2512.09397"
+        ],
+        "worksheet": {
+          "title": "Critical Exponents, Decoupling & Tubes",
+          "instructions": "Compute the critical exponents of Fourier restriction and decoupling, and verify why wave packets are shaped like $\\delta$-tubes.",
+          "problems": [
+            {
+              "problem_id": "prb-an-restriction-exponents",
+              "difficulty": "warm_up",
+              "prompt": "Compute the critical Fourier restriction exponent $p_{\\mathrm{res}}(n) = \\frac{2n}{n-1}$ and the critical $\\ell^2$ decoupling exponent $p_{\\mathrm{dec}}(n) = \\frac{2(n+1)}{n-1}$ for $n = 2$ (parabola) and $n = 3$ (paraboloid).",
+              "hint": "Substitute $n = 2$ and $n = 3$ directly into both formulas.",
+              "answer": "For $n = 2$: $p_{\\mathrm{res}} = 4$, $p_{\\mathrm{dec}} = 6$. For $n = 3$: $p_{\\mathrm{res}} = 3$, $p_{\\mathrm{dec}} = 4$.",
+              "worked_solution": "Step 1: For $n = 2$: $p_{\\mathrm{res}}(2) = \\frac{4}{1} = 4$ and $p_{\\mathrm{dec}}(2) = \\frac{6}{1} = 6$.\nStep 2: For $n = 3$: $p_{\\mathrm{res}}(3) = \\frac{6}{2} = 3$ and $p_{\\mathrm{dec}}(3) = \\frac{8}{2} = 4$. Notice that $p_{\\mathrm{dec}}(n) > p_{\\mathrm{res}}(n)$ for all $n$."
+            },
+            {
+              "problem_id": "prb-an-decoupling-triangle-gain",
+              "difficulty": "core",
+              "prompt": "If there are $N \\sim \\delta^{-(n-1)/2}$ caps $\\theta \\in \\mathcal{P}_\\delta$ on $P^{n-1}$, compare the trivial triangle-inequality + Cauchy–Schwarz bound $\\left\\|\\sum_\\theta f_\\theta\\right\\|_p \\le N^{1/2} \\left(\\sum_\\theta \\|f_\\theta\\|_p^2\\right)^{1/2}$ with the Bourgain–Demeter $\\ell^2$ decoupling bound. What power of $\\delta$ do you save?",
+              "hint": "Compute $N^{1/2}$ in terms of $\\delta$.",
+              "answer": "Decoupling saves an entire factor of $\\delta^{-(n-1)/4 + \\varepsilon}$ over the trivial Cauchy–Schwarz bound!",
+              "worked_solution": "Step 1: By triangle inequality, $\\|\\sum_\\theta f_\\theta\\|_p \\le \\sum_\\theta \\|f_\\theta\\|_p$.\nStep 2: By Cauchy–Schwarz over $N$ caps, $\\sum_\\theta \\|f_\\theta\\|_p \\le N^{1/2} \\left(\\sum_\\theta \\|f_\\theta\\|_p^2\\right)^{1/2}$.\nStep 3: Since $N \\sim \\delta^{-(n-1)/2}$, we have $N^{1/2} \\sim \\delta^{-(n-1)/4}$. Decoupling removes this entire polynomial loss, leaving only $C_\\varepsilon \\delta^{-\\varepsilon}$!"
+            },
+            {
+              "problem_id": "prb-an-tube-uncertainty",
+              "difficulty": "stretch",
+              "prompt": "A cap $\\theta$ on the paraboloid $P^{n-1} \\subset \\mathbb{R}^n$ is approximately a thin slab of tangent width $\\delta^{1/2}$ (in $n - 1$ directions) and normal thickness $\\delta$ (in $1$ direction). By the Heisenberg uncertainty principle, what are the dimensions of the dual tube $T$ in physical space $\\mathbb{R}^n$? Compute $|T|$ and $N \\cdot |T|$.",
+              "hint": "Take the reciprocal of each frequency dimension.",
+              "answer": "$T$ is a tube of radius $\\delta^{-1/2}$ and length $\\delta^{-1}$ (or rescaled by $\\delta$: radius $\\delta$ and length $1$). Before rescaling, $|T| = \\delta^{-(n+1)/2}$; after rescaling by $\\delta$, $|T| = \\delta^{n-1}$ and $N |T| \\sim \\delta^{-(n-1)} \\cdot \\delta^{n-1} = 1$!",
+              "worked_solution": "Step 1: In frequency space, $\\theta$ has dimensions $\\delta^{1/2} \\times \\dots \\times \\delta^{1/2} \\times \\delta$.\nStep 2: By uncertainty, the dual box $T$ has dimensions $\\delta^{-1/2} \\times \\dots \\times \\delta^{-1/2} \\times \\delta^{-1}$, a long tube pointing along the normal vector to $\\theta$.\nStep 3: For a full $\\delta$-separated set of directions on $S^{n-1}$, there are $N \\sim \\delta^{-(n-1)}$ unit-length $\\delta$-tubes, each of volume $|T| \\sim \\delta^{n-1}$, so $\\sum |T| \\sim 1$, matching the Kakeya volume bound $|\\bigcup T| \\gtrapprox \\sum |T|$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-an-connes-embedding-mip-star",
+        "order_index": 4,
+        "title": "Von Neumann Algebras, Connes' Embedding Problem, and MIP* = RE",
+        "summary": "Follow one of the most astonishing cross-field reversals in history: how a question about approximating infinite-dimensional operator algebras was disproved via entangled quantum provers!",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "State the Connes Embedding Problem for separable tracial von Neumann algebras into the ultrapower $R^\\mathcal{U}$.",
+          "Summarize the equivalence triangle linking Connes' embedding problem, Kirchberg's QWEP problem, and Tsirelson's problem.",
+          "Explain why $\\mathrm{MIP}^* = \\mathrm{RE}$ (2020) forces all three conjectures to be false."
+        ],
+        "motivation": "In 1976, Alain Connes dropped a seemingly innocent remark into a famous paper on operator algebras: surely every separable finite von Neumann algebra can be approximated by finite-dimensional matrices (i.e., embeds into the ultrapower $R^\\mathcal{U}$ of the hyperfinite $\\mathrm{II}_1$ factor)? For 44 years, analysts, algebraists, and quantum physicists proved it was equivalent to deep problems in $C^*$-algebras and quantum entanglement. Then in 2020, five theoretical computer scientists proved $\\mathrm{MIP}^* = \\mathrm{RE}$, knocking down the entire domino chain at once!",
+        "common_example": {
+          "title": "The Domino Chain from $\\mathrm{MIP}^* = \\mathrm{RE}$ to CEP = False",
+          "setup": "A nonlocal game $G$ asks questions to two isolated players (Alice and Bob) and checks their answers. Let $\\operatorname{val}^*(G)$ be their optimal winning probability using finite-dimensional entangled states ($C_{qs}$), and $\\operatorname{val}_{\\mathrm{co}}(G)$ using commuting operator measurements ($C_{qc}$).",
+          "steps": [
+            "By **Fritz (2012) & Ozawa (2013)**, a positive answer to **Connes' Embedding Problem** implies **Tsirelson's Problem**: $C_{qa} = C_{qc}$ (so $\\operatorname{val}^*(G) = \\operatorname{val}_{\\mathrm{co}}(G)$ for every game $G$).",
+            "If $\\operatorname{val}^*(G) = \\operatorname{val}_{\\mathrm{co}}(G)$, then we could *decide* whether $\\operatorname{val}^*(G) = 1$ or $\\le 1/2$ by running two simultaneous searches: approximate $\\operatorname{val}^*(G)$ from *below* (finite-dim states) and $\\operatorname{val}_{\\mathrm{co}}(G)$ from *above* (NPA semidefinite-programming hierarchy)!",
+            "That would force every language in $\\mathrm{MIP}^*$ to be *decidable* (recursive).",
+            "Yet **Ji–Natarajan–Vidick–Wright–Yuen (2020)** proved $\\mathrm{MIP}^* = \\mathrm{RE}$, which contains the **undecidable Halting Problem**! Contradiction: Tsirelson, Kirchberg's QWEP, and Connes' Embedding Problem are ALL **FALSE**!"
+          ],
+          "takeaway": "A problem born inside pure infinite-dimensional functional analysis was ultimately killed by the undecidability of the Halting Problem!"
+        },
+        "illustration": {
+          "title": "The Equivalence Web That Disproved Connes' Embedding Problem",
+          "caption": "Kirchberg's QWEP problem and Tsirelson's problem on quantum correlations both turned out to be equivalent to Connes' embedding problem, so MIP* = RE (2020) refuted all three simultaneously.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "cep",
+              "label": "Connes Embedding (1976)",
+              "sublabel": "M ↪ R^U (DISPROVED)",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "qwep",
+              "label": "Kirchberg's QWEP (1993)",
+              "sublabel": "C*(F_∞) ⊗_min = ⊗_max",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "tsir",
+              "label": "Tsirelson's Problem",
+              "sublabel": "C_qa = C_qc (DISPROVED)",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "mip",
+              "label": "MIP* = RE (2020)",
+              "sublabel": "Contains Halting Problem!",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "cep",
+              "to": "qwep",
+              "label": "Kirchberg eq.",
+              "style": "dashed"
+            },
+            {
+              "from": "cep",
+              "to": "tsir",
+              "label": "implies",
+              "style": "solid"
+            },
+            {
+              "from": "qwep",
+              "to": "tsir",
+              "label": "equivalent",
+              "style": "dashed"
+            },
+            {
+              "from": "mip",
+              "to": "tsir",
+              "label": "refutes!",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Connes Embedding Problem** (1976) asked whether, for any nonprincipal ultrafilter $\\mathcal{U}$ on $\\mathbb{N}$, every separable tracial von Neumann algebra $(M, \\tau)$ embeds in a trace-preserving way into the tracial ultrapower $R^\\mathcal{U}$ of the hyperfinite $\\mathrm{II}_1$ factor $R$ (which is generated by an increasing union of matrix algebras $M_{2^n}(\\mathbb{C})$). In 1993, **Kirchberg's QWEP Problem** established a sweeping $C^*$-algebraic equivalence: CEP holds if and only if $C^*(F_\\infty) \\otimes_{\\min} C^*(F_\\infty) = C^*(F_\\infty) \\otimes_{\\max} C^*(F_\\infty)$ (equivalently, $C^*(F_\\infty)$ has the weak expectation property).\n\nSeparately, in quantum information theory, **Tsirelson's Problem** (1993) asked whether the closure $C_{qa}(k, n)$ of finite-dimensional tensor-product quantum correlations $C_{qs}(k, n)$ coincides with the commuting-operator correlation set $C_{qc}(k, n)$. Once it was proved that CEP implies Tsirelson's problem, the stage was set for the shockwave of **$\\mathrm{MIP}^* = \\mathrm{RE}$** (2020): because the class of languages verifiable with entangled provers equals the recursively enumerable sets $\\mathrm{RE}$ (which includes the Halting Problem), there cannot be a two-sided decision algorithm for $\\operatorname{val}^*(G)$. Therefore $C_{qa} \\ne C_{qc}$, and Connes' Embedding Problem, Kirchberg's QWEP Problem, and Tsirelson's Problem are all *false*!",
+        "entry_ids": [
+          "an-connes-embedding-problem",
+          "an-kirchbergs-qwep-problem",
+          "an-tsirelsons-problem",
+          "an-mip-star-equals-re"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2109.12682",
+          "1003.2076"
+        ],
+        "worksheet": {
+          "title": "Ultrapowers, Correlations & Computability",
+          "instructions": "Work through the matrix-norm logic of ultrapowers and the computability argument behind the disproof of CEP.",
+          "problems": [
+            {
+              "problem_id": "prb-an-trace-2norm",
+              "difficulty": "warm_up",
+              "prompt": "On the matrix algebra $M_n(\\mathbb{C})$ with the normalized trace $\\tau(A) = \\frac{1}{n} \\operatorname{Tr}(A)$, compute the Hilbert–Schmidt 2-norm $\\|I_n\\|_2 = \\sqrt{\\tau(I_n^* I_n)}$ and $\\|E_{11}\\|_2$ (where $E_{11}$ has a single $1$ in the top-left corner).",
+              "hint": "Use $\\tau(I_n) = 1$ and $\\tau(E_{11}) = 1/n$.",
+              "answer": "$\\|I_n\\|_2 = 1$ and $\\|E_{11}\\|_2 = 1/\\sqrt{n}$.",
+              "worked_solution": "Step 1: $I_n^* I_n = I_n$, so $\\tau(I_n) = \\frac{1}{n} \\cdot n = 1$, hence $\\|I_n\\|_2 = 1$.\nStep 2: $E_{11}^* E_{11} = E_{11}$, so $\\tau(E_{11}) = \\frac{1}{n}$, hence $\\|E_{11}\\|_2 = 1/\\sqrt{n} \\to 0$ as $n \\to \\infty$."
+            },
+            {
+              "problem_id": "prb-an-tsirelson-decidability",
+              "difficulty": "core",
+              "prompt": "Explain why a two-sided algorithm that can (a) enumerate better and better lower bounds on $\\operatorname{val}^*(G)$ and (b) compute better and better upper bounds on $\\operatorname{val}_{\\mathrm{co}}(G)$ would *halt in finite time* on every promise game with either $\\operatorname{val}^*(G) = 1$ or $\\operatorname{val}^*(G) \\le \\frac{1}{2}$ if Tsirelson's problem were true.",
+              "hint": "Compare the lower-bound sequence $L_m \\uparrow \\operatorname{val}^*(G)$ with the upper-bound sequence $U_m \\downarrow \\operatorname{val}_{\\mathrm{co}}(G)$.",
+              "answer": "If $\\operatorname{val}^*(G) = \\operatorname{val}_{\\mathrm{co}}(G)$, then either $L_m > \\frac{1}{2}$ eventually (proving $\\operatorname{val}^*(G) = 1$) or $U_m < 1$ eventually (proving $\\operatorname{val}^*(G) \\le \\frac{1}{2}$). Either way, the algorithm halts!",
+              "worked_solution": "Step 1: Run both procedures in parallel, generating $L_m \\le \\operatorname{val}^*(G)$ with $L_m \\to \\operatorname{val}^*(G)$ and $U_m \\ge \\operatorname{val}_{\\mathrm{co}}(G)$ with $U_m \\to \\operatorname{val}_{\\mathrm{co}}(G)$.\nStep 2: Under Tsirelson's conjecture, $\\operatorname{val}^*(G) = \\operatorname{val}_{\\mathrm{co}}(G)$.\nStep 3: Case 1: $\\operatorname{val}^*(G) = 1$. Then eventually $L_m > \\frac{1}{2}$, so we accept and halt.\nStep 4: Case 2: $\\operatorname{val}^*(G) \\le \\frac{1}{2}$. Then $\\operatorname{val}_{\\mathrm{co}}(G) \\le \\frac{1}{2}$, so eventually $U_m < 1$, and we reject and halt."
+            },
+            {
+              "problem_id": "prb-an-cep-open-for-groups",
+              "difficulty": "stretch",
+              "prompt": "Although the general Connes Embedding Problem is now *disproved*, the **Connes' Embedding Conjecture for Groups** (whether $VN(G)$ embeds into $R^\\mathcal{U}$ for every countable i.c.c. group $G$) remains **open**! Explain briefly why finding a non-hyperlinear (or non-CEP) countable group is harder than disproving general CEP.",
+              "hint": "A general separable $\\mathrm{II}_1$ factor is presented by arbitrary noncommutative polynomial relations, whereas a group von Neumann algebra $VN(G)$ must come from a *group* (unitaries obeying multiplication).",
+              "answer": "The $\\mathrm{MIP}^* = \\mathrm{RE}$ counterexample produces an abstract $\\mathrm{II}_1$ factor / correlation strategy (finitely presented algebra or synchronous game) that need not arise as the group von Neumann algebra $VN(G)$ of any countable group $G$.",
+              "worked_solution": "Step 1: The disproof of CEP uses nonlocal games whose optimal commuting-operator strategies violate $C_{qa} = C_{qc}$.\nStep 2: This yields a separable tracial von Neumann algebra that does not embed into $R^\\mathcal{U}$ (by negating Fritz/Ozawa's reduction).\nStep 3: However, group von Neumann algebras $VN(G)$ are generated specifically by unitary representations of a group $G$. Translating arbitrary nonlocal-game counterexamples into group presentations (and related questions like whether non-sofic groups exist) remains an active open problem!"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

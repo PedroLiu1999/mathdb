@@ -1,0 +1,1106 @@
+[
+  {
+    "course_id": "crs-pr-limit-theorems-rg",
+    "title": "Laws of Large Numbers, CLT, and Renormalization",
+    "subtitle": "From Chebyshev and Borel–Cantelli to Lévy continuity, Lindeberg–Feller, and the RG contraction proof",
+    "description": "An intuitive undergraduate course on the pillar theorems of probability theory: see how averages stabilize (WLLN and SLLN), why sums converge to the Gaussian bell curve (CLT and Lindeberg–Feller), and how a modern renormalization-group contraction theorem explains universality in a single line.",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "course_level": "undergraduate",
+    "track": "Probability & Randomness",
+    "estimated_hours": 2.5,
+    "prerequisites_summary": "Calculus, basic probability (expectation, variance, independence), and introductory complex exponentials.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Apply Chebyshev's inequality and the Borel–Cantelli lemma with fourth-moment Markov bounds to prove weak and strong laws of large numbers.",
+      "Use characteristic functions and Lévy's Continuity Theorem to prove the classical Central Limit Theorem for i.i.d. variables.",
+      "Evaluate Lindeberg's condition on triangular arrays and interpret quantitative approximate CLTs in Kolmogorov and Wasserstein distances.",
+      "Explain the Gaussian distribution as the unique stable fixed point and attracting contraction of the renormalization group operator T."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-pr-lln-chebyshev-bc",
+        "order_index": 1,
+        "title": "Weak and Strong Laws of Large Numbers",
+        "summary": "Control random fluctuations with Chebyshev's inequality and upgrade convergence in probability to almost-sure convergence via Borel–Cantelli.",
+        "estimated_minutes": 30,
+        "learning_objectives": [
+          "Apply Chebyshev's inequality to deduce the Weak Law of Large Numbers when Var(S_n) = O(n).",
+          "State the first Borel–Cantelli lemma and apply a fourth-moment bound to prove the Strong Law of Large Numbers.",
+          "Contrast convergence in probability with almost-sure convergence."
+        ],
+        "motivation": "If you flip a fair coin a million times, the fraction of heads is almost guaranteed to be close to $0.5$. Making that intuition mathematically precise requires a ladder of concentration inequalities: variance bounds give *weak* convergence, while fourth-moment bounds combined with Borel–Cantelli lock down *almost-sure* convergence along every sample path.",
+        "common_example": {
+          "title": "Weak vs. strong LLN for i.i.d. coin flips",
+          "setup": "Let $X_1, X_2, \\dots$ be i.i.d. Rademacher variables ($\\pm 1$ with probability $1/2$ each), and let $S_n = X_1 + \\dots + X_n$.",
+          "steps": [
+            "Compute $\\mathbb{E}[S_n] = 0$ and $\\operatorname{Var}(S_n) = n$. By Chebyshev: $\\mathbb{P}(|S_n|/n > \\varepsilon) \\le \\frac{n}{n^2 \\varepsilon^2} = \\frac{1}{n\\varepsilon^2} \\to 0$ (Weak LLN).",
+            "Notice $\\sum_{n=1}^\\infty \\frac{1}{n\\varepsilon^2} = \\infty$, so variance alone cannot trigger the Borel–Cantelli lemma!",
+            "Compute the fourth moment: $\\mathbb{E}[S_n^4] = n + 3n(n-1) = 3n^2 - 2n \\le 3n^2$.",
+            "Apply Markov's inequality with $p = 4$: $\\mathbb{P}(|S_n|/n > \\varepsilon) \\le \\frac{3n^2}{n^4\\varepsilon^4} = \\frac{3}{n^2\\varepsilon^4}$. Since $\\sum n^{-2} < \\infty$, Borel–Cantelli implies $S_n/n \\to 0$ almost surely!"
+          ],
+          "takeaway": "Moving from the second moment ($1/n$) to the fourth moment ($1/n^2$) crosses the summability threshold that unlocks almost-sure convergence."
+        },
+        "illustration": {
+          "title": "Tail Bound Decay: Second vs. Fourth Moment",
+          "caption": "Comparing the Chebyshev O(1/n) tail bound (divergent sum) against the fourth-moment Markov O(1/n²) bound (summable, triggering Borel–Cantelli).",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Chebyshev 1/n",
+              "points": [
+                [
+                  1,
+                  1.0
+                ],
+                [
+                  2,
+                  0.5
+                ],
+                [
+                  3,
+                  0.33
+                ],
+                [
+                  4,
+                  0.25
+                ],
+                [
+                  6,
+                  0.167
+                ],
+                [
+                  8,
+                  0.125
+                ],
+                [
+                  10,
+                  0.1
+                ]
+              ]
+            },
+            {
+              "label": "4th Moment 3/n²",
+              "points": [
+                [
+                  1,
+                  3.0
+                ],
+                [
+                  2,
+                  0.75
+                ],
+                [
+                  3,
+                  0.33
+                ],
+                [
+                  4,
+                  0.188
+                ],
+                [
+                  6,
+                  0.083
+                ],
+                [
+                  8,
+                  0.047
+                ],
+                [
+                  10,
+                  0.03
+                ]
+              ]
+            }
+          ],
+          "points": [
+            {
+              "x": 3.0,
+              "y": 0.33,
+              "label": "crossover n = 3",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "∑ 1/n = ∞ (weak LLN only); ∑ 3/n² < ∞ (strong LLN via Borel–Cantelli)."
+          ]
+        },
+        "body_markdown": "To prove that an empirical average $X_n/n$ converges to its expectation $\\mathbb{E}[X_n]/n$ in probability, **Chebyshev's Inequality** (`pr-chebyshev-inequality-lln`) bounds $\\mathbb{P}(|X_n - \\mathbb{E}[X_n]| > n\\varepsilon) \\le \\operatorname{Var}(X_n)/(n^2 \\varepsilon^2)$. Whenever $\\operatorname{Var}(X_n) = o(n^2)$, and in particular whenever $\\operatorname{Var}(X_n) = O(n)$, the weak law holds immediately.\n\nTo upgrade convergence in probability to *almost-sure* convergence, the **Borel–Cantelli Lemma and Markov's Inequality Strong LLN Criterion** (`pr-borel-cantelli-strong-lln-method`) uses the fourth central moment: if $\\mathbb{E}[(X_n - \\mathbb{E}[X_n])^4] = O(n^2)$, then $\\sum_{n=1}^\\infty \\mathbb{P}(|X_n - \\mathbb{E}[X_n]| > n\\varepsilon) \\le C \\varepsilon^{-4} \\sum n^{-2} < \\infty$, so almost surely only finitely many deviations exceed $\\varepsilon$.\n\nBoth elementary tools remain workhorses at the research frontier. They power the recent Weak and Strong Laws of Large Numbers for block counts in the **Ewens–Pitman Model** in the linear regime (`br-la-032`, `br-la-033`).",
+        "entry_ids": [
+          "pr-chebyshev-inequality-lln",
+          "pr-borel-cantelli-strong-lln-method",
+          "pr-ewens-pitman-random-partition-model"
+        ],
+        "bridge_ids": [
+          "br-la-032",
+          "br-la-033"
+        ],
+        "paper_ids": [
+          "2412.11493"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Concentration and Borel–Cantelli",
+          "instructions": "Apply Chebyshev and fourth-moment Markov inequalities to prove weak and strong laws.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-lln-warmup",
+              "difficulty": "warm_up",
+              "prompt": "A sequence of random variables $X_n$ satisfies $\\mathbb{E}[X_n] = 3n$ and $\\operatorname{Var}(X_n) = 4n$. Use Chebyshev's inequality to bound $\\mathbb{P}(|X_n/n - 3| > 0.1)$ and find the smallest $n$ guaranteeing this probability is $\\le 0.01$.",
+              "hint": "Set $\\varepsilon = 0.1$ in $\\operatorname{Var}(X_n) / (n^2 \\varepsilon^2) \\le 0.01$.",
+              "answer": "Bound is $400/n$; smallest $n$ is $40{,}000$.",
+              "worked_solution": "By Chebyshev, $\\mathbb{P}(|X_n - 3n| > 0.1 n) \\le \\frac{4n}{(0.1 n)^2} = \\frac{4n}{0.01 n^2} = \\frac{400}{n}$. Setting $\\frac{400}{n} \\le 0.01$ gives $n \\ge 40{,}000$."
+            },
+            {
+              "problem_id": "prb-pr-lln-core",
+              "difficulty": "core",
+              "prompt": "For i.i.d. mean-zero random variables $X_k$ with $\\mathbb{E}[X_k^4] = M < \\infty$ and $\\mathbb{E}[X_k^2] = \\sigma^2$, expand $\\mathbb{E}[(\\sum_{k=1}^n X_k)^4]$ to prove it is bounded by $O(n^2)$.",
+              "hint": "Any term containing a factor $X_j^1$ has expectation $0$ by independence and mean zero.",
+              "answer": "$\\mathbb{E}[S_n^4] = nM + 3n(n-1)\\sigma^4 = O(n^2)$.",
+              "worked_solution": "Expanding $S_n^4 = \\sum_{i,j,k,l=1}^n X_i X_j X_k X_l$, independence and $\\mathbb{E}[X_i] = 0$ kill every term in which some index appears exactly once. The only surviving patterns are (1) all four indices equal ($n$ terms, each contributing $\\mathbb{E}[X_1^4] = M$), and (2) two distinct indices each appearing twice ($\\binom{n}{2} \\cdot \\binom{4}{2} = 3n(n-1)$ terms, each contributing $\\sigma^4$). Hence $\\mathbb{E}[S_n^4] = nM + 3n(n-1)\\sigma^4 \\le (M + 3\\sigma^4) n^2$."
+            },
+            {
+              "problem_id": "prb-pr-lln-stretch",
+              "difficulty": "stretch",
+              "prompt": "Suppose $X_n$ is a sequence of random variables with $\\operatorname{Var}(X_n) = O(n^{1.5})$ (so $\\sum \\mathbb{P}(|X_n - \\mathbb{E}[X_n]| > n\\varepsilon) = \\sum O(n^{-0.5})$ diverges). Show how applying Chebyshev along the subsequence $n_k = k^4$ still yields a Strong LLN if $X_n$ is a sum of nonnegative i.i.d. variables.",
+              "hint": "Along $n_k = k^4$, the Chebyshev bound is $O(k^{-2})$, which IS summable! Use monotonicity of $S_n$ to sandwich indices between $k^4$ and $(k+1)^4$.",
+              "answer": "$S_{k^4}/k^4 \\to \\mu$ a.s. by Borel–Cantelli, and $(k+1)^4/k^4 \\to 1$ sandwiches all intermediate $S_n/n$.",
+              "worked_solution": "Along $n_k = k^4$, $\\mathbb{P}(|S_{n_k} - \\mathbb{E}S_{n_k}| > n_k\\varepsilon) \\le C n_k^{-0.5} \\varepsilon^{-2} = C k^{-2} \\varepsilon^{-2}$. Since $\\sum k^{-2} < \\infty$, Borel–Cantelli gives $S_{n_k}/n_k \\to \\mu$ almost surely. For $n_k \\le n \\le n_{k+1}$ with nonnegative summands, $S_{n_k} \\le S_n \\le S_{n_{k+1}}$, so $\\frac{n_k}{n_{k+1}} \\frac{S_{n_k}}{n_k} \\le \\frac{S_n}{n} \\le \\frac{n_{k+1}}{n_k} \\frac{S_{n_{k+1}}}{n_{k+1}}$. Since $\\frac{(k+1)^4}{k^4} \\to 1$, both sides converge a.s. to $\\mu$, so $S_n/n \\to \\mu$ a.s."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-clt-levy-continuity",
+        "order_index": 2,
+        "title": "The Central Limit Theorem and Lévy Continuity",
+        "summary": "See why Fourier transforms turn sums of independent random variables into products, proving the universal emergence of the Gaussian bell curve.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Compute the characteristic function φ_X(ξ) = E[e^{iξX}] for simple distributions and its scaling under sums.",
+          "State Lévy's Continuity Theorem relating pointwise convergence of characteristic functions to weak convergence.",
+          "Complete the Taylor-expansion proof of the classical i.i.d. Central Limit Theorem."
+        ],
+        "motivation": "The Law of Large Numbers says a normalized sum converges to a constant. Zoom in by a factor of $\\sqrt{n}$ around that constant, and the fluctuations do not depend on the original shape of the distribution at all. Coins, dice, waiting times, and measurement errors all collapse onto the exact same Gaussian bell curve $e^{-x^2/2}/\\sqrt{2\\pi}$!",
+        "common_example": {
+          "title": "Characteristic function proof of the CLT",
+          "setup": "Let $X_1, X_2, \\dots$ be i.i.d. with $\\mathbb{E}[X_1] = 0$, $\\mathbb{E}[X_1^2] = 1$, and characteristic function $\\varphi(\\xi) = \\mathbb{E}[e^{i\\xi X_1}]$. Set $Z_n = n^{-1/2} \\sum_{k=1}^n X_k$.",
+          "steps": [
+            "Because the $X_k$ are independent, $\\varphi_{Z_n}(\\xi) = \\mathbb{E}[e^{i\\xi n^{-1/2}\\sum X_k}] = \\bigl(\\varphi(\\xi / \\sqrt{n})\\bigr)^n$.",
+            "Use Taylor's theorem around $0$ with $\\varphi(0) = 1$, $\\varphi'(0) = i\\mathbb{E}[X_1] = 0$, and $\\varphi''(0) = -\\mathbb{E}[X_1^2] = -1$: $\\varphi(\\xi/\\sqrt{n}) = 1 - \\frac{\\xi^2}{2n} + o(1/n)$.",
+            "Raise to the $n$-th power and let $n \\to \\infty$: $\\varphi_{Z_n}(\\xi) = \\bigl(1 - \\frac{\\xi^2}{2n} + o(1/n)\\bigr)^n \\to e^{-\\xi^2/2}$, the characteristic function of $\\mathcal{N}(0, 1)$!",
+            "Since $e^{-\\xi^2/2}$ is continuous at $\\xi = 0$, Lévy's Continuity Theorem implies $Z_n \\xrightarrow{d} \\mathcal{N}(0, 1)$."
+          ],
+          "takeaway": "Independence turns convolution into multiplication, letting Taylor's theorem extract the universal $e^{-\\xi^2/2}$ Gaussian limit."
+        },
+        "illustration": {
+          "title": "Standard Normal Density and CLT Convergence",
+          "caption": "The Gaussian fixed point density φ(x) = (2π)^{-1/2} e^{-x²/2} alongside the characteristic function e^{-ξ²/2} that all finite-variance sums converge toward.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Normal density N(0,1)",
+              "points": [
+                [
+                  -3,
+                  0.004
+                ],
+                [
+                  -2,
+                  0.054
+                ],
+                [
+                  -1,
+                  0.242
+                ],
+                [
+                  0,
+                  0.399
+                ],
+                [
+                  1,
+                  0.242
+                ],
+                [
+                  2,
+                  0.054
+                ],
+                [
+                  3,
+                  0.004
+                ]
+              ]
+            },
+            {
+              "label": "Characteristic fn e^{-ξ²/2}",
+              "points": [
+                [
+                  -3,
+                  0.011
+                ],
+                [
+                  -2,
+                  0.135
+                ],
+                [
+                  -1,
+                  0.607
+                ],
+                [
+                  0,
+                  1.0
+                ],
+                [
+                  1,
+                  0.607
+                ],
+                [
+                  2,
+                  0.135
+                ],
+                [
+                  3,
+                  0.011
+                ]
+              ]
+            }
+          ],
+          "points": [
+            {
+              "x": 0.0,
+              "y": 1.0,
+              "label": "φ(0) = 1",
+              "highlight": true
+            },
+            {
+              "x": 0.0,
+              "y": 0.399,
+              "label": "1/√(2π)",
+              "highlight": false
+            }
+          ]
+        },
+        "body_markdown": "The **Central Limit Theorem** (`pr-central-limit-theorem-iid`) is the foundational universality theorem of probability: for any i.i.d. sequence with mean $0$ and variance $1$, $N^{-1/2}\\sum_{k=1}^N X_k$ converges in distribution to $\\mathcal{N}(0, 1)$.\n\nThe cleanest classical proof rests on **Lévy's Continuity Theorem** (`pr-levy-continuity-theorem`), which establishes an exact equivalence between weak convergence of probability measures $\\nu_n \\Rightarrow \\nu$ and pointwise convergence of their characteristic functions $\\varphi_{\\nu_n}(\\xi) \\to \\varphi(\\xi)$ to a limit continuous at $\\xi = 0$.\n\nFar beyond elementary statistics, the CLT resonates across modern mathematics. It supplies Lindeberg replacement ideas for **Wigner Random Matrices** (`br-la-027`), endpoint scaling for **Directed Polymers** (`br-la-028`), and density estimates in **Additive Combinatorics** (`br-la-029`).",
+        "entry_ids": [
+          "pr-central-limit-theorem-iid",
+          "pr-levy-continuity-theorem"
+        ],
+        "bridge_ids": [
+          "br-la-027",
+          "br-la-028"
+        ],
+        "paper_ids": [
+          "2303.13905"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Characteristic Functions and Weak Convergence",
+          "instructions": "Compute characteristic functions and test Lévy's Continuity Theorem.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-clt-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the characteristic function of a Rademacher variable $X$ ($\\mathbb{P}(X = \\pm 1) = 1/2$) and verify that $(\\cos(\\xi/\\sqrt{n}))^n \\to e^{-\\xi^2/2}$ as $n \\to \\infty$.",
+              "hint": "Use $\\cos(\\theta) = 1 - \\theta^2/2 + O(\\theta^4)$.",
+              "answer": "$\\varphi_X(\\xi) = \\cos(\\xi)$, and $(\\cos(\\xi/\\sqrt{n}))^n \\to e^{-\\xi^2/2}$.",
+              "worked_solution": "$\\varphi_X(\\xi) = \\frac{1}{2}e^{i\\xi} + \\frac{1}{2}e^{-i\\xi} = \\cos\\xi$. For $Z_n = n^{-1/2}\\sum_{k=1}^n X_k$, $\\varphi_{Z_n}(\\xi) = (\\cos(\\xi/\\sqrt{n}))^n = (1 - \\frac{\\xi^2}{2n} + O(n^{-2}))^n \\to e^{-\\xi^2/2}$ as $n \\to \\infty$."
+            },
+            {
+              "problem_id": "prb-pr-clt-core",
+              "difficulty": "core",
+              "prompt": "Give an example showing why the assumption 'continuous at $\\xi = 0$' is essential in Lévy's Continuity Theorem.",
+              "hint": "Consider $\\nu_n = \\mathcal{N}(0, n)$ with variance blowing up to $\\infty$.",
+              "answer": "For $\\nu_n = \\mathcal{N}(0, n)$, $\\varphi_{\\nu_n}(\\xi) = e^{-n\\xi^2/2} \\to \\mathbf{1}_{\\{\\xi = 0\\}}$, which is discontinuous at $0$ and not a characteristic function; $\\nu_n$ escapes to infinity and has no weak limit.",
+              "worked_solution": "Let $X_n \\sim \\mathcal{N}(0, n)$. Its characteristic function is $\\varphi_{X_n}(\\xi) = e^{-n\\xi^2/2}$. At $\\xi = 0$, $\\varphi_{X_n}(0) = 1$; for any $\\xi \\ne 0$, $e^{-n\\xi^2/2} \\to 0$. Thus $\\varphi_{X_n}$ converges pointwise everywhere to the indicator function $\\mathbf{1}_{\\{0\\}}(\\xi)$, which is NOT continuous at $0$. Indeed, the mass of $\\mathcal{N}(0, n)$ escapes to $\\pm\\infty$ and does not converge weakly to any probability measure."
+            },
+            {
+              "problem_id": "prb-pr-clt-stretch",
+              "difficulty": "stretch",
+              "prompt": "Let $X_1, X_2, \\dots$ be i.i.d. Cauchy($0, 1$) random variables with characteristic function $\\varphi(\\xi) = e^{-|\\xi|}$. Find the exact distribution of $S_n / n$ and explain why $S_n / \\sqrt{n}$ fails the CLT.",
+              "hint": "Compute $\\varphi_{S_n/n}(\\xi) = (\\varphi(\\xi/n))^n$.",
+              "answer": "$S_n/n \\sim \\operatorname{Cauchy}(0, 1)$ for every $n$; $S_n/\\sqrt{n}$ has infinite variance and escapes to infinity.",
+              "worked_solution": "$\\varphi_{S_n/n}(\\xi) = (e^{-|\\xi|/n})^n = e^{-|\\xi|}$, so $S_n/n$ is *identically* $\\operatorname{Cauchy}(0, 1)$ for every $n \\ge 1$! Meanwhile, $\\varphi_{S_n/\\sqrt{n}}(\\xi) = e^{-\\sqrt{n}|\\xi|} \\to \\mathbf{1}_{\\{0\\}}(\\xi)$, so it does not converge to a Gaussian (nor any probability measure). This shows the finite-variance assumption in the CLT is genuinely needed."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-lindeberg-feller-approx-clt",
+        "order_index": 3,
+        "title": "Lindeberg–Feller and Approximate CLTs",
+        "summary": "Drop the identical-distribution assumption using triangular arrays, and quantify closeness to the Gaussian in Kolmogorov, Wasserstein, and Prokhorov metrics.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "State Lindeberg's condition for a standard triangular array {ξ_{n,k}}.",
+          "Explain how the Unified Approximate CLT replaces 'Lindeberg = 0' with quantitative distance bounds.",
+          "Compare Kolmogorov, Wasserstein, and Prokhorov distances between probability laws."
+        ],
+        "motivation": "Real-world sums, such as errors in a poll, noise in a sensor array, or block counts in a random partition, are rarely identically distributed. The **Lindeberg–Feller CLT** says you only need no single summand to dominate the total variance! And when a single summand *is* slightly large, approximate CLTs tell you *how close* to a Gaussian you still are.",
+        "common_example": {
+          "title": "Checking Lindeberg's condition on a non-identical array",
+          "setup": "Let $Y_k \\in \\{-k, +k\\}$ be independent symmetric variables with variance $k^2$, and set $s_n^2 = \\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6} \\sim \\frac{n^3}{3}$. Define $\\xi_{n,k} = Y_k / s_n$.",
+          "steps": [
+            "Check normalization: $\\mathbb{E}[\\xi_{n,k}] = 0$ and $\\sum_{k=1}^n \\mathbb{E}[\\xi_{n,k}^2] = s_n^2/s_n^2 = 1$.",
+            "Find the maximum possible size of a single term: $|\\xi_{n,k}| \\le \\frac{n}{s_n} \\sim \\frac{\\sqrt{3}}{\\sqrt{n}} \\to 0$ as $n \\to \\infty$.",
+            "For any fixed $\\varepsilon > 0$ and all sufficiently large $n$, $\\frac{\\sqrt{3}}{\\sqrt{n}} < \\varepsilon$, so the event $\\{|\\xi_{n,k}| > \\varepsilon\\}$ is **empty** for every $k \\le n$!",
+            "Hence the Lindeberg sum $L_n(\\varepsilon) = \\sum_{k=1}^n \\mathbb{E}[\\xi_{n,k}^2 \\mathbf{1}_{|\\xi_{n,k}| > \\varepsilon}] = 0$ for all large $n$, so $\\sum \\xi_{n,k} \\xrightarrow{d} \\mathcal{N}(0, 1)$."
+          ],
+          "takeaway": "Lindeberg's condition lets variances grow polynomially as long as no individual term carries a non-negligible fraction of the total variance."
+        },
+        "illustration": {
+          "title": "Refining Lindeberg–Feller into Quantitative Distances",
+          "caption": "Berckmoes–Molenberghs generalize Lindeberg's qualitative limit into explicit upper bounds across three classical probability metrics.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "lf",
+              "label": "Lindeberg–Feller CLT",
+              "sublabel": "Lin = 0 ⇔ N(0,1)",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "ak",
+              "label": "Kolmogorov Metric",
+              "sublabel": "sup |F(x) − Φ(x)|",
+              "tier": 2,
+              "x": 0.18,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "aw",
+              "label": "Wasserstein Metric",
+              "sublabel": "C_W = 8 admissible",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "ap",
+              "label": "Prokhorov Metric",
+              "sublabel": "C_P = 4 admissible",
+              "tier": 2,
+              "x": 0.82,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "lf",
+              "to": "ak",
+              "label": "C_K · Lin",
+              "style": "solid"
+            },
+            {
+              "from": "lf",
+              "to": "aw",
+              "label": "C_W · Lin",
+              "style": "solid"
+            },
+            {
+              "from": "lf",
+              "to": "ap",
+              "label": "C_P · Lin",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Lindeberg–Feller Central Limit Theorem** (`pr-lindeberg-feller-central-limit-theorem`) generalizes the i.i.d. CLT to triangular arrays $\\{\\xi_{n,k}\\}$ of row-wise independent, zero-mean random variables with $\\sum_{k=1}^n \\mathbb{E}[\\xi_{n,k}^2] = 1$. Whenever the Lindeberg functional vanishes, the row sums converge in distribution to $\\mathcal{N}(0, 1)$.\n\nThe **Unified Approximate Central Limit Theorem** (`pr-unified-approximate-clt`) refines this qualitative equivalence into a quantitative bound (`br-la-031`): for each metric $\\delta \\in \\{K, W, P\\}$ (Kolmogorov, Wasserstein, and parametrized Prokhorov), there is a universal constant $C_\\delta > 0$ such that the asymptotic distance from $\\sum_k \\xi_{n,k}$ to $\\mathcal{N}(0, 1)$ is bounded by $C_\\delta \\cdot \\operatorname{Lin}(\\{\\xi_{n,k}\\})$.\n\nRemarkably, the **Approximate CLT (Wasserstein Distance)** (`pr-approximate-clt-wasserstein`) gives the explicit admissible constant $C_W = 8$, while the Prokhorov version gives $C_P = 4$. This turns an abstract limit theorem into a concrete error estimate.",
+        "entry_ids": [
+          "pr-lindeberg-feller-central-limit-theorem",
+          "pr-unified-approximate-clt",
+          "pr-approximate-clt-wasserstein"
+        ],
+        "bridge_ids": [
+          "br-la-031"
+        ],
+        "paper_ids": [
+          "1612.07950"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Lindeberg Condition and Counterexamples",
+          "instructions": "Test when non-identical arrays satisfy or violate the Lindeberg condition.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-lf-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the Lindeberg sum $L_n(\\varepsilon)$ for a sequence where $\\xi_{n,1} \\sim \\mathcal{N}(0, 1/2)$ and $\\xi_{n,2}, \\dots, \\xi_{n,n}$ are i.i.d. $\\mathcal{N}(0, \\frac{1}{2(n-1)})$.",
+              "hint": "As $n \\to \\infty$, the tail from $k \\ge 2$ vanishes, leaving only $k = 1$.",
+              "answer": "$\\lim_{n\\to\\infty} L_n(\\varepsilon) = \\mathbb{E}[\\xi_{n,1}^2 \\mathbf{1}_{|\\xi_{n,1}|>\\varepsilon}] > 0$, so Lindeberg fails (even though the sum IS exactly $\\mathcal{N}(0, 1)$!).",
+              "worked_solution": "For $k \\ge 2$, the variance is $\\frac{1}{2(n-1)}$, so $\\sum_{k=2}^n \\mathbb{E}[\\xi_{n,k}^2 \\mathbf{1}_{|\\xi_{n,k}|>\\varepsilon}] = \\frac{1}{2} \\mathbb{E}[Z^2 \\mathbf{1}_{|Z| > \\varepsilon\\sqrt{2(n-1)}}] \\to 0$ as $n \\to \\infty$. Thus only $k = 1$ survives, giving $L_n(\\varepsilon) \\to \\mathbb{E}[\\xi_{n,1}^2 \\mathbf{1}_{|\\xi_{n,1}|>\\varepsilon}] > 0$. This shows Lindeberg's condition is *sufficient* for normality (and necessary under Feller's smallness condition), not necessary if a single term is already Gaussian."
+            },
+            {
+              "problem_id": "prb-pr-lf-core",
+              "difficulty": "core",
+              "prompt": "State Lyapunov's condition ($\\sum_{k=1}^n \\mathbb{E}[|\\xi_{n,k}|^{2+\\delta}] \\to 0$ for some $\\delta > 0$) and prove that it implies Lindeberg's condition.",
+              "hint": "On the event $\\{|\\xi_{n,k}| > \\varepsilon\\}$, we have $1 \\le (|\\xi_{n,k}|/\\varepsilon)^\\delta$.",
+              "answer": "$L_n(\\varepsilon) \\le \\varepsilon^{-\\delta} \\sum_{k=1}^n \\mathbb{E}[|\\xi_{n,k}|^{2+\\delta}] \\to 0$.",
+              "worked_solution": "For any $\\varepsilon > 0$ and $\\delta > 0$, on the event $\\{|\\xi_{n,k}| > \\varepsilon\\}$ we have $|\\xi_{n,k}|^2 \\le \\varepsilon^{-\\delta} |\\xi_{n,k}|^{2+\\delta}$. Taking expectations and summing over $k = 1, \\dots, n$ yields $L_n(\\varepsilon) = \\sum_{k=1}^n \\mathbb{E}[\\xi_{n,k}^2 \\mathbf{1}_{|\\xi_{n,k}|>\\varepsilon}] \\le \\varepsilon^{-\\delta} \\sum_{k=1}^n \\mathbb{E}[|\\xi_{n,k}|^{2+\\delta}]$. If the right-hand side vanishes as $n \\to \\infty$, so does $L_n(\\varepsilon)$ for every $\\varepsilon > 0$."
+            },
+            {
+              "problem_id": "prb-pr-lf-stretch",
+              "difficulty": "stretch",
+              "prompt": "Let $Y_k = \\pm 1$ with prob $1/2$ be independent and $X_k = c_k Y_k$ with $c_k > 0$. Show that $\\sum_{k=1}^n X_k / s_n \\xrightarrow{d} \\mathcal{N}(0, 1)$ whenever $\\max_{1\\le k\\le n} c_k / s_n \\to 0$.",
+              "hint": "Since $|\\xi_{n,k}| = c_k / s_n$ deterministically, compare with $\\varepsilon$.",
+              "answer": "For large $n$, $\\max_k c_k/s_n < \\varepsilon$, so $L_n(\\varepsilon) = 0$ identically.",
+              "worked_solution": "Here $\\xi_{n,k} = (c_k / s_n) Y_k$, so $|\\xi_{n,k}| = c_k / s_n$ deterministically (with $s_n^2 = \\sum_{k=1}^n c_k^2$). Fix any $\\varepsilon > 0$. Since $\\max_{1\\le k\\le n} c_k / s_n \\to 0$, there exists $N$ such that for all $n \\ge N$ and all $1 \\le k \\le n$, $c_k / s_n < \\varepsilon$. Then $\\mathbf{1}_{|\\xi_{n,k}| > \\varepsilon} = 0$ almost surely for all $k$, so $L_n(\\varepsilon) = 0$. By Lindeberg–Feller, $\\sum_{k=1}^n X_k / s_n \\xrightarrow{d} \\mathcal{N}(0, 1)$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-rg-contraction-clt",
+        "order_index": 4,
+        "title": "The Renormalization Group Proof of the CLT",
+        "summary": "Recast the Central Limit Theorem as a Banach fixed-point contraction on probability measures and connect probability to statistical physics.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Define the renormalization group operator Tν = law of (X + Y)/√2 for i.i.d. X, Y ~ ν.",
+          "Verify that the standard Gaussian γ ~ N(0, 1) is a fixed point Tγ = γ.",
+          "Explain how the contraction rate 2^{-1/2} on (Q_3, d_3) proves the CLT with an explicit n^{-1/2} rate along dyadic scales."
+        ],
+        "motivation": "Instead of summing $n$ variables all at once, what if you just *add two independent copies and rescale by $1/\\sqrt{2}$*, repeating over and over? In statistical physics, this 'block-spin' map is called a **renormalization group (RG)** transformation. The Gaussian bell curve is its unique fixed point, and because the map is a literal contraction, every starting distribution gets sucked into it exponentially fast in RG time!",
+        "common_example": {
+          "title": "Checking that Tγ = γ for the standard Gaussian",
+          "setup": "Define $T\\nu$ as the law of $2^{-1/2}(X + Y)$ where $X, Y \\sim \\nu$ are independent. Let $\\gamma = \\mathcal{N}(0, 1)$.",
+          "steps": [
+            "Compute mean: $\\mathbb{E}[2^{-1/2}(X + Y)] = 2^{-1/2}(0 + 0) = 0$.",
+            "Compute variance: $\\operatorname{Var}(2^{-1/2}(X + Y)) = \\frac{1}{2}(\\operatorname{Var}(X) + \\operatorname{Var}(Y)) = \\frac{1}{2}(1 + 1) = 1$.",
+            "Check characteristic function: $\\varphi_{T\\gamma}(\\xi) = (\\varphi_\\gamma(\\xi/\\sqrt{2}))^2 = (e^{-\\xi^2/4})^2 = e^{-\\xi^2/2} = \\varphi_\\gamma(\\xi)$.",
+            "Hence $T\\gamma = \\gamma$! Iterating $n$ times gives the law of $2^{-n/2} \\sum_{k=1}^{2^n} X_k$, recovering the CLT at $N = 2^n$."
+          ],
+          "takeaway": "The CLT is a dynamical fixed-point theorem: iterating $T$ pulls every finite-third-moment distribution toward $\\gamma$ at geometric rate $2^{-n/2} = N^{-1/2}$."
+        },
+        "illustration": {
+          "title": "Renormalization Group Flow to the Gaussian Fixed Point",
+          "caption": "Successive applications of Tν = [ν^{*2}]_{2^{-1/2}} contract the distance d_3(T^n ν, γ) by a factor of at most 2^{-1/2} per step.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "r0",
+              "label": "ν (arbitrary)",
+              "sublabel": "distance d_3(ν, γ)",
+              "tier": 1,
+              "x": 0.15,
+              "y": 0.8,
+              "highlight": false
+            },
+            {
+              "id": "r1",
+              "label": "Tν = (X_1+X_2)/√2",
+              "sublabel": "≤ 2^{-1/2} d_3",
+              "tier": 2,
+              "x": 0.38,
+              "y": 0.62,
+              "highlight": false
+            },
+            {
+              "id": "r2",
+              "label": "T^n ν (N = 2^n)",
+              "sublabel": "≤ 2^{-n/2} d_3 = N^{-1/2} d_3",
+              "tier": 3,
+              "x": 0.62,
+              "y": 0.42,
+              "highlight": false
+            },
+            {
+              "id": "r3",
+              "label": "γ = N(0, 1)",
+              "sublabel": "unique fixed point",
+              "tier": 4,
+              "x": 0.85,
+              "y": 0.22,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "r0",
+              "to": "r1",
+              "label": "apply T",
+              "style": "solid"
+            },
+            {
+              "from": "r1",
+              "to": "r2",
+              "label": "iterate n−1",
+              "style": "solid"
+            },
+            {
+              "from": "r2",
+              "to": "r3",
+              "label": "n → ∞",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "**Stability of the Gaussian Distribution** (`pr-gaussian-stability-rg-fixed-point`) records the invariance $T\\gamma = \\gamma$ under the renormalization operator $T\\nu = [\\nu^{*2}]_{2^{-1/2}}$.\n\nOtt's modern exposition turns this observation into a complete proof via the **Renormalization Group Contraction Theorem on $(Q_3, d_3)$** (`pr-rg-contraction-theorem-d3`): on the space $Q_3$ of probability measures with mean $0$, variance $1$, and finite third absolute moment, equipped with the Zolotarev-type metric $d_3(\\mu, \\nu) = \\sup_{\\|f'''\\|_\\infty \\le 1} |\\int f\\,d\\mu - \\int f\\,d\\nu|$, the operator $T$ is a strict contraction with constant at most $2^{-1/2}$.\n\nConsequently, $d_3(T^n\\nu, \\gamma) \\le 2^{-n/2} d_3(\\nu, \\gamma)$, which gives both the **Central Limit Theorem** (`br-la-034`) and the exact Berry–Esseen-style $N^{-1/2}$ decay rate along $N = 2^n$ in one transparent geometric argument!",
+        "entry_ids": [
+          "pr-gaussian-stability-rg-fixed-point",
+          "pr-rg-contraction-theorem-d3",
+          "pr-central-limit-theorem-iid"
+        ],
+        "bridge_ids": [
+          "br-la-034"
+        ],
+        "paper_ids": [
+          "2303.13905"
+        ],
+        "worksheet": {
+          "title": "Worksheet: RG Contraction and Stability",
+          "instructions": "Prove the contraction constant of $T$ in the Zolotarev metric $d_3$ and check stability of the third moment.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-rg-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the scaling factor of the third derivative when we rescale a test function $f$ to $g(x) = f(2^{-1/2}(x + y))$.",
+              "hint": "Differentiate $g(x)$ three times with respect to $x$ using the chain rule.",
+              "answer": "$\\|g'''\\|_\\infty = 2^{-3/2} \\|f'''\\|_\\infty$.",
+              "worked_solution": "By the chain rule, $g'(x) = 2^{-1/2} f'(2^{-1/2}(x+y))$, $g''(x) = 2^{-1} f''(2^{-1/2}(x+y))$, and $g'''(x) = 2^{-3/2} f'''(2^{-1/2}(x+y))$. Taking the supremum over $x$ gives $\\|g'''\\|_\\infty = 2^{-3/2}\\|f'''\\|_\\infty$."
+            },
+            {
+              "problem_id": "prb-pr-rg-core",
+              "difficulty": "core",
+              "prompt": "Using your answer to the warm-up and the triangle inequality, prove that $d_3(T\\mu, T\\nu) \\le 2^{-1/2} d_3(\\mu, \\nu)$!",
+              "hint": "Telescope $\\mu * \\mu - \\nu * \\nu = (\\mu - \\nu) * \\mu + \\nu * (\\mu - \\nu)$ and apply the $2^{-3/2}$ scaling to each of the two terms.",
+              "answer": "$d_3(T\\mu, T\\nu) \\le (2^{-3/2} + 2^{-3/2}) d_3(\\mu, \\nu) = 2 \\cdot 2^{-3/2} d_3(\\mu, \\nu) = 2^{-1/2} d_3(\\mu, \\nu)$.",
+              "worked_solution": "For any $f$ with $\\|f'''\\|_\\infty \\le 1$, write $\\int f\\,d(T\\mu) - \\int f\\,d(T\\nu) = \\mathbb{E}[f(2^{-1/2}(X_1+X_2)) - f(2^{-1/2}(Y_1+X_2))] + \\mathbb{E}[f(2^{-1/2}(Y_1+X_2)) - f(2^{-1/2}(Y_1+Y_2))]$ where $X_i \\sim \\mu, Y_i \\sim \\nu$ are independent. Conditioning on $X_2$ in the first term, $g(x) = f(2^{-1/2}(x+X_2))$ satisfies $\\|g'''\\|_\\infty \\le 2^{-3/2}$, so the first term is bounded by $2^{-3/2} d_3(\\mu, \\nu)$. Conditioning on $Y_1$ in the second term gives another $2^{-3/2} d_3(\\mu, \\nu)$. Adding gives $2 \\cdot 2^{-3/2} = 2^{-1/2}$!"
+            },
+            {
+              "problem_id": "prb-pr-rg-stretch",
+              "difficulty": "stretch",
+              "prompt": "What happens to the contraction constant if you try the same proof with the *second*-derivative metric $d_2(\\mu, \\nu) = \\sup_{\\|f''\\|_\\infty \\le 1} |\\int f\\,d\\mu - \\int f\\,d\\nu|$ instead of $d_3$?",
+              "hint": "Compute $2 \\cdot (2^{-1/2})^2$.",
+              "answer": "The constant becomes $2 \\cdot 2^{-1} = 1$, so $T$ is merely non-expansive (not a strict contraction) in $d_2$!",
+              "worked_solution": "Scaling $g(x) = f(2^{-1/2}(x+y))$ multiplies the second derivative by $(2^{-1/2})^2 = 1/2$. Telescoping two terms yields $2 \\cdot (1/2) = 1$, so $d_2(T\\mu, T\\nu) \\le d_2(\\mu, \\nu)$, which is not a strict contraction! That reflects the fact that matching only mean and variance ($d_2$) leaves infinitely many non-Gaussian distributions fixed at distance $d_2$; matching the second moment is *marginal*, and the third derivative ($d_3$) is needed to see strict contraction."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-pr-critical-phenomena-spdes",
+    "title": "Percolation, Ising, KPZ & Random Matrices",
+    "subtitle": "Phase transitions, conformal invariance, stochastic growth, and universal eigenvalue statistics",
+    "description": "A graduate tour of modern mathematical statistical mechanics and universality: explore Bernoulli and Fortuin–Kasteleyn percolation (Kesten's p_c = 1/2 and SLE_6), the Ising and Potts phase transitions, the KPZ 3:2:1 universality class, and Wigner random matrix bulk universality.",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "course_level": "graduate",
+    "track": "Probability & Randomness",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Graduate probability, Markov chains, basic complex analysis, and familiarity with the CLT.",
+    "prerequisite_course_ids": [
+      "crs-pr-limit-theorems-rg"
+    ],
+    "learning_outcomes": [
+      "State Kesten's theorem p_c = 1/2 for 2D bond percolation and connect planar percolation interfaces to chordal SLE_6.",
+      "Explain the Peierls argument for the Ising model and compare the 2D Potts continuity dichotomy (q ≤ 4) with the 3D Ising continuity theorem.",
+      "Describe the KPZ 3:2:1 scaling exponents and the exact narrow-wedge distribution obtained via the Hopf–Cole transform.",
+      "Connect bulk universality of Wigner random matrices to Lindeberg's CLT replacement strategy."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-pr-percolation-kesten-sle6",
+        "order_index": 1,
+        "title": "Percolation, Duality, and Chordal SLE₆",
+        "summary": "Discover sharp phase transitions in Bernoulli and Fortuin–Kasteleyn percolation, self-duality on Z², and the conformal scaling limit SLE₆.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Define bond percolation and the critical probability p_c on Z^d.",
+          "Explain the self-duality of Z² underlying Kesten's theorem p_c = 1/2 and θ(1/2) = 0.",
+          "State how critical percolation exploration paths converge to chordal SLE_6."
+        ],
+        "motivation": "Imagine coffee filtering through ground beans, or electricity crossing a grid of randomly broken wires. Turn a single dial $p$ (the probability an edge is open): below $p_c$, water dies out exponentially fast; above $p_c$, an infinite highway snaps into existence instantly! In 2D, exact duality and Schramm–Loewner Evolution turn this discrete phase transition into conformally invariant fractal geometry.",
+        "common_example": {
+          "title": "Self-duality of an n × (n+1) rectangle in Z² at p = 1/2",
+          "setup": "Consider the $n \\times (n+1)$ rectangle $R_n$ of open edges in $\\mathbb{Z}^2$, paired with the dual $(n+1) \\times n$ rectangle $R_n^*$ of closed dual edges.",
+          "steps": [
+            "Every configuration either has a left-to-right open crossing of $R_n$, OR a top-to-bottom closed crossing of $R_n^*$ (never both).",
+            "Call these complementary events $A$ and $B$, so $\\mathbb{P}_p(A) + \\mathbb{P}_p(B) = 1$.",
+            "By rotating $90^\\circ$, $R_n^*$ is isomorphic to $R_n$, and closed edges occur with probability $1 - p$. Thus $\\mathbb{P}_p(B) = \\mathbb{P}_{1-p}(A)$.",
+            "Setting $p = 1/2$ gives $2\\mathbb{P}_{1/2}(A) = 1$, so $\\mathbb{P}_{1/2}(\\text{crossing } R_n) = 1/2$ for EVERY $n$, the exact hallmark of criticality!"
+          ],
+          "takeaway": "Exact planar self-duality pins down the crossing probability to $1/2$ at every scale when $p = 1/2$, pointing straight to $p_c(\\mathbb{Z}^2) = 1/2$."
+        },
+        "illustration": {
+          "title": "Percolation Models and Conformal Scaling Limits",
+          "caption": "Connecting independent Bernoulli percolation, cluster-weighted Fortuin–Kasteleyn models, and conformally invariant SLE_6 / CLE_6 limits.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "bp",
+              "label": "Bernoulli Percolation",
+              "sublabel": "independent edges (q=1)",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "fk",
+              "label": "FK Percolation",
+              "sublabel": "cluster weight q > 0",
+              "tier": 1,
+              "x": 0.75,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "kes",
+              "label": "Kesten's Theorem",
+              "sublabel": "p_c(Z²) = 1/2, θ(1/2) = 0",
+              "tier": 2,
+              "x": 0.25,
+              "y": 0.65,
+              "highlight": true
+            },
+            {
+              "id": "sle",
+              "label": "SLE_6 Exploration Limit",
+              "sublabel": "Smirnov (2000)",
+              "tier": 2,
+              "x": 0.75,
+              "y": 0.65,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "bp",
+              "to": "fk",
+              "label": "generalizes",
+              "style": "solid"
+            },
+            {
+              "from": "bp",
+              "to": "kes",
+              "label": "Z² duality",
+              "style": "solid"
+            },
+            {
+              "from": "kes",
+              "to": "sle",
+              "label": "critical mesh → 0",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "**Bernoulli Percolation** (`pr-bernoulli-percolation`) declares each edge of a countable graph independently open with probability $p$. Generalizing to dependent cluster weights $q^{k(\\omega)}$ gives **Fortuin–Kasteleyn Percolation** (`pr-fortuin-kasteleyn-percolation`), which couples directly to the $q$-state Potts model via the Edwards–Sokal coupling.\n\nFor 2D bond percolation on $\\mathbb{Z}^2$, **Kesten's Theorem** (`pr-kesten-theorem-pc-half`) proved rigorously that $p_c = 1/2$ and $\\theta(1/2) = 0$ (no infinite cluster right at criticality). In higher dimensions $d \\ge 3$, the $\\theta(p_c) = 0$ conjecture (`pr-theta-pc-zero-conjecture`) remains famously open.\n\nAt criticality in the plane, Smirnov's breakthrough **Convergence of Critical Percolation Exploration Path to Chordal $\\mathrm{SLE}_6$** (`pr-percolation-exploration-sle6-convergence`) proved that the discrete interface on the triangular lattice converges as mesh $\\delta \\to 0$ to $\\mathrm{SLE}_6$, a curve inside the **Schramm–Loewner Evolution ($\\mathrm{SLE}_\\kappa$)** (`pr-schramm-loewner-evolution-2`) family driven by $\\sqrt{\\kappa} B_t$.",
+        "entry_ids": [
+          "pr-bernoulli-percolation",
+          "pr-fortuin-kasteleyn-percolation",
+          "pr-kesten-theorem-pc-half",
+          "pr-percolation-exploration-sle6-convergence"
+        ],
+        "bridge_ids": [
+          "br-pc-015"
+        ],
+        "paper_ids": [
+          "1712.04651",
+          "math/0611116"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Percolation Duality and Thresholds",
+          "instructions": "Compute exact critical probabilities on trees and self-dual rectangles.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-perc-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the exact critical probability $p_c$ of Bernoulli bond percolation on the infinite binary tree $T_2$ (where each vertex has $2$ children).",
+              "hint": "The open cluster containing the root is a Galton–Watson branching process with offspring distribution $\\operatorname{Bin}(2, p)$.",
+              "answer": "$p_c(T_2) = 1/2$.",
+              "worked_solution": "The expected number of open children per vertex is $m = 2p$. By the fundamental theorem of Galton–Watson branching processes, the tree survives with positive probability if and only if $m > 1$, i.e., $2p > 1 \\iff p > 1/2$. Thus $p_c(T_2) = 1/2$."
+            },
+            {
+              "problem_id": "prb-pr-perc-core",
+              "difficulty": "core",
+              "prompt": "Prove that for bond percolation on $\\mathbb{Z}^2$, $p_c \\ge 1/2$ (wait: show $p_c \\ge 1/3$ by counting self-avoiding walks from the origin of length $n$).",
+              "hint": "If the origin is in an infinite cluster, there must be an open self-avoiding walk of length $n$ starting at $0$ for every $n$.",
+              "answer": "There are at most $4 \\cdot 3^{n-1}$ self-avoiding walks of length $n$, so $\\theta(p) \\le 4\\cdot 3^{n-1} p^n \\to 0$ whenever $p < 1/3$.",
+              "worked_solution": "For the origin to belong to an infinite open cluster, there must exist at least one open self-avoiding walk (SAW) of length $n$ starting at $0$ for every $n \\ge 1$. A walk has $4$ choices for its first step and at most $3$ choices for each subsequent step (cannot reverse), giving at most $4\\cdot 3^{n-1}$ SAWs of length $n$. Each specific walk is open with probability $p^n$. By the union bound, $\\theta(p) \\le 4 \\cdot 3^{n-1} p^n = \\frac{4}{3}(3p)^n$. If $p < 1/3$, $(3p)^n \\to 0$ as $n \\to \\infty$, so $\\theta(p) = 0$. Therefore $p_c(\\mathbb{Z}^2) \\ge 1/3$."
+            },
+            {
+              "problem_id": "prb-pr-perc-stretch",
+              "difficulty": "stretch",
+              "prompt": "Check the self-duality relation for the 2D square-lattice Fortuin–Kasteleyn model: if an edge weight $p$ corresponds to dual weight $p^*$ satisfying $\\frac{p p^*}{(1-p)(1-p^*)} = q$, solve for the self-dual point $p_{\\mathrm{sd}}(q)$ and verify it gives $1/2$ when $q = 1$.",
+              "hint": "Set $p = p^* = p_{\\mathrm{sd}}$ and take the positive square root.",
+              "answer": "$p_{\\mathrm{sd}}(q) = \\frac{\\sqrt{q}}{1 + \\sqrt{q}}$, which equals $1/2$ at $q = 1$.",
+              "worked_solution": "Setting $p = p^*$ gives $\\left(\\frac{p}{1-p}\\right)^2 = q$. Since $p \\in (0,1)$, $\\frac{p}{1-p} = \\sqrt{q}$, so $p = \\sqrt{q}(1 - p) \\implies p(1 + \\sqrt{q}) = \\sqrt{q} \\implies p_{\\mathrm{sd}}(q) = \\frac{\\sqrt{q}}{1 + \\sqrt{q}}$. At $q = 1$ (Bernoulli percolation), this gives $p_{\\mathrm{sd}}(1) = 1/2$. At $q = 2$ (Ising model), it gives $\\frac{\\sqrt{2}}{1+\\sqrt{2}} = 2 - \\sqrt{2}$, corresponding to $T_c = 2/\\ln(1+\\sqrt{2})$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-ising-potts-phases",
+        "order_index": 2,
+        "title": "The Ising and Potts Phase Transitions",
+        "summary": "Prove spontaneous magnetization at low temperature via Peierls contours, then explore exact critical temperatures and 2D conformal invariance.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain the Peierls contour argument proving existence of a phase transition for the Ising model in d ≥ 2.",
+          "Evaluate the exact Kramers–Wannier critical temperature T_c = 2/ln(1+√q) for 2D Potts models.",
+          "State the continuity dichotomy for 2D Potts (q ≤ 4) and the continuity theorem for the 3D Ising model."
+        ],
+        "motivation": "Heat a magnet past its Curie temperature and its magnetic field vanishes. Cool it back down and the spins spontaneously align! The **Ising Model** (1924) captures this miracle with binary $\\pm 1$ spins on a lattice. A hundred years later, it remains a goldmine of probability, from Peierls's 1936 energy-entropy proof to Smirnov's conformal invariance of 2D Ising and the 3D continuity theorem.",
+        "common_example": {
+          "title": "Peierls energy–entropy balance on Z²",
+          "setup": "Put $+1$ boundary spins on a finite box $\\Lambda \\subset \\mathbb{Z}^2$ at inverse temperature $\\beta$. Suppose the origin has spin $-1$.",
+          "steps": [
+            "Then the origin must be surrounded by a closed dual contour $\\gamma$ of length $L = |\\gamma| \\ge 4$ separating $-1$ from $+1$ spins.",
+            "Flipping all spins inside $\\gamma$ removes every misaligned bond along $\\gamma$, lowering the Hamiltonian by $2L$ and multiplying the configuration weight by $e^{2\\beta L}$. Hence $\\mathbb{P}^+(\\gamma \\text{ appears}) \\le e^{-2\\beta L}$.",
+            "How many contours $\\gamma$ of length $L$ surround the origin? They must cross the positive $x$-axis at some $x \\in (0, L/2)$, and have at most $3$ choices per step: $\\#\\{\\gamma : |\\gamma| = L\\} \\le L \\cdot 3^L$.",
+            "By the union bound, $\\mathbb{P}^+(\\sigma_0 = -1) \\le \\sum_{L=4}^\\infty L (3 e^{-2\\beta})^L$. Whenever $\\beta > \\frac{1}{2}\\ln 3$, this sum converges and is $< 1/2$ for large $\\beta$, proving spontaneous magnetization!"
+          ],
+          "takeaway": "A phase transition occurs when energy cost ($e^{-2\\beta L}$) defeats combinatorial entropy ($3^L$)."
+        },
+        "illustration": {
+          "title": "Ising & Potts Phase-Transition Diagram",
+          "caption": "Comparing exact critical points, continuity dichotomies in 2D vs. 3D, and the bridge from 2D critical Ising to Euclidean CFT.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "is",
+              "label": "Ising Model (q=2)",
+              "sublabel": "Peierls argument d ≥ 2",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "po",
+              "label": "Potts Model (q≥2)",
+              "sublabel": "T_c = 2/ln(1+√q)",
+              "tier": 1,
+              "x": 0.75,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "c2",
+              "label": "2D Conformal Inv.",
+              "sublabel": "continuous iff q ≤ 4",
+              "tier": 2,
+              "x": 0.35,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "c3",
+              "label": "3D Ising Continuity",
+              "sublabel": "m(T_c) = 0 (2015)",
+              "tier": 2,
+              "x": 0.75,
+              "y": 0.72,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "is",
+              "to": "po",
+              "label": "q-state spin",
+              "style": "solid"
+            },
+            {
+              "from": "is",
+              "to": "c2",
+              "label": "d = 2, T = T_c",
+              "style": "solid"
+            },
+            {
+              "from": "po",
+              "to": "c2",
+              "label": "q ≤ 4 vs q > 4",
+              "style": "dashed"
+            },
+            {
+              "from": "is",
+              "to": "c3",
+              "label": "d = 3, T = T_c",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Ising Model** (`pr-ising-model`) assigns $\\pm 1$ spins to vertices of $\\mathbb{Z}^d$ with weight $\\exp(\\beta \\sum_{v\\sim v'} \\sigma_v\\sigma_{v'})$. The **Peierls Argument** (`pr-peierls-argument`) proves via contour energy–entropy bounds that an ordered phase persists at low temperature in every dimension $d \\ge 2$.\n\nGeneralizing to $q$ spin states yields the **Potts Model** (`pr-potts-model`). On the 2D square lattice, the **Critical Temperature of the 2D Square-Lattice Potts Model** (`pr-kramers-wannier-critical-point`) equals $T_c = 2/\\ln(1 + \\sqrt{q})$. Remarkably, the **Continuity Dichotomy for the 2D Potts Model** (`pr-continuity-dichotomy-2d-potts`) proves the phase transition is continuous if and only if $q \\le 4$, and discontinuous (first-order) for all $q > 4$.\n\nIn 2D at criticality, **Conformal Invariance of the Critical 2D Ising Model** (`pr-conformal-invariance-2d-critical-ising`) connects the scaling limit directly to 2D Conformal Field Theory (`br-pc-016`). In 3D, **Continuity of the Phase Transition in the 3D Ising Model** (`pr-continuity-phase-transition-3d-ising`) proves the magnetization vanishes continuously at $T_c$, even though proving 3D scale invariance remains a famous open problem (`pr-scale-invariance-3d-critical-ising`).",
+        "entry_ids": [
+          "pr-ising-model",
+          "pr-peierls-argument",
+          "pr-continuity-dichotomy-2d-potts",
+          "pr-continuity-phase-transition-3d-ising"
+        ],
+        "bridge_ids": [
+          "br-pc-016"
+        ],
+        "paper_ids": [
+          "2207.03874"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Peierls Bounds and Critical Temperatures",
+          "instructions": "Evaluate exact 2D Potts critical temperatures and test why Peierls fails in 1D.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-ising-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using $T_c = 2/\\ln(1 + \\sqrt{q})$, evaluate the critical temperature for the 2D Ising model ($q = 2$) and the 2D $4$-state Potts model ($q = 4$), and check that $T_c$ decreases with $q$.",
+              "hint": "Substitute $q = 2$ and $q = 4$ directly.",
+              "answer": "$T_c(2) = 2/\\ln(1+\\sqrt{2}) \\approx 2.269$; $T_c(4) = 2/\\ln 3 \\approx 1.820$.",
+              "worked_solution": "For $q = 2$: $T_c(2) = \\frac{2}{\\ln(1+\\sqrt{2})} \\approx \\frac{2}{0.8814} \\approx 2.269$. For $q = 4$: $T_c(4) = \\frac{2}{\\ln(1+2)} = \\frac{2}{\\ln 3} \\approx 1.820$. Because $1 + \\sqrt{q}$ is strictly increasing in $q$, $\\ln(1+\\sqrt{q})$ increases and $T_c(q)$ strictly decreases. More spin states create more disordering entropy, so you must cool further to order the magnet."
+            },
+            {
+              "problem_id": "prb-pr-ising-core",
+              "difficulty": "core",
+              "prompt": "Explain why the Peierls energy–entropy argument *fails* in dimension $d = 1$ (and why the 1D Ising model has no phase transition at any finite $\\beta > 0$).",
+              "hint": "In $d = 1$, what is the energy cost of flipping a block of length $L$, and how many places can you put a single domain wall on $[1, N]$?",
+              "answer": "A single domain wall has constant energy cost $2$ independent of $L$, yet there are $N$ possible locations, so entropy $\\ln N$ always beats energy $2\\beta$ as $N \\to \\infty$.",
+              "worked_solution": "On the 1D interval $\\{1, \\dots, N\\}$ with $+1$ boundary spins, reversing an entire segment $\\{a, \\dots, b\\}$ creates only $2$ domain walls regardless of how long the segment is! So the energy penalty is fixed at $4\\beta$, while the number of pairs $(a, b)$ is $\\binom{N}{2} \\sim N^2/2$. At any finite $\\beta > 0$, choosing $N \\gg e^{2\\beta}$ guarantees domain walls proliferate with probability $\\to 1$, destroying long-range order."
+            },
+            {
+              "problem_id": "prb-pr-ising-stretch",
+              "difficulty": "stretch",
+              "prompt": "Use the Peierls bound $\\mathbb{P}^+(\\sigma_0 = -1) \\le \\sum_{L=4}^\\infty L(3e^{-2\\beta})^L$ to show explicitly that for sufficiently large $\\beta$, the spontaneous magnetization $\\mathbb{E}^+[\\sigma_0] = 1 - 2\\mathbb{P}^+(\\sigma_0 = -1)$ is strictly positive.",
+              "hint": "Let $x = 3e^{-2\\beta} < 1$ and bound $\\sum_{L=4}^\\infty L x^L$ using the derivative of the geometric series $\\sum_{L=4}^\\infty x^L = \\frac{x^4}{1-x}$.",
+              "answer": "For any $x = 3e^{-2\\beta} \\le 1/2$, $\\sum_{L=4}^\\infty L x^L = x^4 \\frac{4-3x}{(1-x)^2} \\le \\frac{1}{16} \\cdot 10 = \\frac{5}{8}$ (or for $x \\le 1/3$, $< 1/2$), giving $\\mathbb{E}^+[\\sigma_0] > 0$.",
+              "worked_solution": "Let $x = 3e^{-2\\beta}$. For $0 < x < 1$, differentiate $\\sum_{L=4}^\\infty x^L = \\frac{x^4}{1-x}$ and multiply by $x$: $\\sum_{L=4}^\\infty L x^L = x \\frac{4x^3(1-x) + x^4}{(1-x)^2} = \\frac{x^4(4 - 3x)}{(1-x)^2}$. Testing $x = 1/3$ (i.e. $e^{2\\beta} = 9 \\implies \\beta = \\ln 3$): $\\frac{(1/81)(3)}{(4/9)} = \\frac{1/27}{4/9} = \\frac{1}{12} < \\frac{1}{2}$. Therefore for all $\\beta \\ge \\ln 3$, $\\mathbb{P}^+(\\sigma_0 = -1) \\le 1/12$, so $\\mathbb{E}^+[\\sigma_0] = 1 - 2\\mathbb{P}^+(\\sigma_0 = -1) \\ge 5/6 > 0$!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-kpz-universality-growth",
+        "order_index": 3,
+        "title": "KPZ Universality and Exact Fluctuations",
+        "summary": "Explore the 3:2:1 scaling exponents of random interface growth, the Hopf–Cole transform, and the exact narrow-wedge distribution.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the 3:2:1 scaling exponents (time t, space t^{2/3}, height t^{1/3}) of the KPZ universality class.",
+          "Contrast Gaussian fluctuations (t^{1/2}) with KPZ Tracy–Widom fluctuations (t^{1/3}).",
+          "Describe the Bertini–Giacomin weak-asymmetry convergence to the stochastic heat equation."
+        ],
+        "motivation": "Watch a coffee stain dry, a piece of paper burn, or a bacterial colony spread. Instead of smooth Gaussian fluctuations of size $t^{1/2}$, these growing interfaces universally fluctuate at scale $t^{1/3}$, correlate across spatial distance $t^{2/3}$, and obey the **Tracy–Widom distribution**, originally discovered for the largest eigenvalue of random matrices!",
+        "common_example": {
+          "title": "Scaling check of the KPZ 3:2:1 exponents",
+          "setup": "Rescale a height function $h(t, x)$ by $h_\\varepsilon(t, x) = \\varepsilon^b h(\\varepsilon^{-z} t, \\varepsilon^{-1} x)$ with dynamic exponent $z$ and roughness exponent $b$.",
+          "steps": [
+            "For the 1D KPZ equation $\\partial_t h = \\nu \\partial_x^2 h + \\frac{\\lambda}{2}(\\partial_x h)^2 + \\sqrt{D}\\xi$, the stationary measure (for fixed time) is two-sided Brownian motion, which fixes the roughness exponent $b = 1/2$!",
+            "Tilt invariance of the KPZ nonlinearity $(\\partial_x h)^2$ (Galilean invariance) forces the scaling identity $b + z = 2$.",
+            "Substituting $b = 1/2$ yields the dynamic exponent $z = 3/2$!",
+            "Rescaling time by $T = \\varepsilon^{-3/2}$ gives space $\\sim T^{1/z} = T^{2/3}$ and height fluctuations $\\sim T^{b/z} = T^{1/3}$, the famous $3 : 2 : 1$ ratio!"
+          ],
+          "takeaway": "Two exact symmetries, Brownian stationarity ($b = 1/2$) and Galilean tilt invariance ($b + z = 2$), lock in the universal KPZ exponents $3 : 2 : 1$."
+        },
+        "illustration": {
+          "title": "KPZ 3:2:1 Scaling vs. Diffusive Edwards–Wilkinson",
+          "caption": "Comparing the growth of spatial correlation length (t^{2/3} vs t^{1/2}) and height fluctuations (t^{1/3} vs t^{1/4}) in log-scale exponents.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 0.25,
+              "label": "EW height: t^{1/4}",
+              "highlight": false
+            },
+            {
+              "x": 0.333,
+              "label": "KPZ height: t^{1/3}",
+              "highlight": true
+            },
+            {
+              "x": 0.5,
+              "label": "EW space: t^{1/2}",
+              "highlight": false
+            },
+            {
+              "x": 0.667,
+              "label": "KPZ space: t^{2/3}",
+              "highlight": true
+            },
+            {
+              "x": 1.0,
+              "label": "Time scale: t^1",
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            "KPZ exponents satisfy 1 : 2/3 : 1/3 (equivalently 3 : 2 : 1)."
+          ]
+        },
+        "body_markdown": "The **KPZ 3:2:1 Universality Conjecture** (`pr-kpz-321-universality-conjecture`) predicts that a vast class of 1+1D random growth models, from directed polymers to exclusion processes, exhibit universal scaling as $t \\to \\infty$: time as $t$, spatial correlation as $t^{2/3}$, and height fluctuations as $t^{1/3}$ (with Tracy–Widom limit laws).\n\nVia the Hopf–Cole transform $H = -\\log Z$, the **Bertini–Giacomin Convergence of Discrete SHE to Continuum SHE** (`pr-bertini-giacomin-near-stationary-convergence`) rigorously connects weakly asymmetric simple exclusion processes (WASEP) to the continuum KPZ equation under weak asymmetry $\\gamma = \\varepsilon^{1/2}$.\n\nFor narrow-wedge initial data ($Z(0, X) = \\delta_{X=0}$), the **Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data** (`pr-kpz-narrow-wedge-exact-distribution`) gives an exact Fredholm-determinant formula $F_T(s)$ for $\\mathbb{P}(H(T, X) - X^2/(2T) - T/24 \\ge -s)$, proving rigorously that as $T \\to \\infty$ the rescaled fluctuations converge to the GUE Tracy–Widom distribution (`br-pc-013`).",
+        "entry_ids": [
+          "pr-kpz-321-universality-conjecture",
+          "pr-bertini-giacomin-near-stationary-convergence",
+          "pr-kpz-narrow-wedge-exact-distribution"
+        ],
+        "bridge_ids": [
+          "br-pc-013",
+          "br-gp-015"
+        ],
+        "paper_ids": [
+          "W2166460007",
+          "1703.04931"
+        ],
+        "worksheet": {
+          "title": "Worksheet: KPZ Exponents and Scaling Identities",
+          "instructions": "Derive the scaling exponents of both the linear Edwards–Wilkinson equation and the nonlinear KPZ equation.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-kpz-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the dynamic exponent $z$ and roughness exponent $b$ of the *linear* Edwards–Wilkinson equation $\\partial_t h = \\partial_x^2 h + \\xi$ under $h_\\varepsilon(t, x) = \\varepsilon^b h(\\varepsilon^{-z} t, \\varepsilon^{-1} x)$.",
+              "hint": "Rewrite the rescaled PDE for $h_\\varepsilon$, set the coefficient of $\\partial_x^2 h_\\varepsilon$ to $1$ to find $z$, and use $\\xi(\\varepsilon^{-z}t, \\varepsilon^{-1}x) \\overset{d}{=} \\varepsilon^{(z+1)/2} \\xi(t, x)$ to find $b$.",
+              "answer": "$z = 2$, $b = 1/2$, giving height fluctuations $t^{1/4}$ and spatial scale $t^{1/2}$.",
+              "worked_solution": "By the chain rule, $\\partial_t h_\\varepsilon = \\varepsilon^{b-z} (\\partial_t h)(\\varepsilon^{-z} t, \\varepsilon^{-1} x)$ and $\\partial_x^2 h_\\varepsilon = \\varepsilon^{b-2} (\\partial_x^2 h)(\\varepsilon^{-z} t, \\varepsilon^{-1} x)$. Substituting $\\partial_t h = \\partial_x^2 h + \\xi$ gives $\\partial_t h_\\varepsilon = \\varepsilon^{2-z} \\partial_x^2 h_\\varepsilon + \\varepsilon^{b-z} \\xi(\\varepsilon^{-z} t, \\varepsilon^{-1} x)$. For 1+1D space-time white noise, $\\mathbb{E}[\\xi(\\varepsilon^{-z}t,\\varepsilon^{-1}x)\\xi(\\varepsilon^{-z}t',\\varepsilon^{-1}x')] = \\varepsilon^{z+1}\\delta(t-t')\\delta(x-x')$, so $\\xi(\\varepsilon^{-z}t,\\varepsilon^{-1}x) \\overset{d}{=} \\varepsilon^{(z+1)/2}\\xi(t,x)$. Matching coefficients requires $2 - z = 0 \\implies z = 2$, and $b - z + (z+1)/2 = 0 \\implies b = (z-1)/2 = 1/2$. Setting $T = \\varepsilon^{-z}$ yields space $\\sim T^{1/z} = T^{1/2}$ and height fluctuations $\\sim \\varepsilon^{-b} = T^{b/z} = T^{1/4}$."
+            },
+            {
+              "problem_id": "prb-pr-kpz-core",
+              "difficulty": "core",
+              "prompt": "Using the same scaling $h_\\varepsilon(t,x) = \\varepsilon^b h(\\varepsilon^{-z}t, \\varepsilon^{-1}x)$, show that keeping the nonlinear term $(\\partial_x h)^2$ invariant in $\\partial_t h_\\varepsilon = \\dots + \\varepsilon^{2-z-b}(\\partial_x h_\\varepsilon)^2$ yields the Galilean relation $b + z = 2$.",
+              "hint": "Compute $\\partial_t h_\\varepsilon = \\varepsilon^{b-z}(\\partial_t h)$ and $(\\partial_x h_\\varepsilon)^2 = \\varepsilon^{2b-2}(\\partial_x h)^2$.",
+              "answer": "Equating the exponents $b - z = 2b - 2$ gives $b + z = 2$.",
+              "worked_solution": "We have $\\partial_t h_\\varepsilon = \\varepsilon^{b-z} (\\partial_t h)(\\varepsilon^{-z}t, \\varepsilon^{-1}x)$ and $(\\partial_x h_\\varepsilon)^2 = \\varepsilon^{2b-2} (\\partial_x h)^2(\\varepsilon^{-z}t, \\varepsilon^{-1}x)$. Substituting $\\partial_t h = (\\partial_x h)^2 + \\dots$ gives $\\partial_t h_\\varepsilon = \\varepsilon^{2-b-z}(\\partial_x h_\\varepsilon)^2 + \\dots$. For the nonlinearity to be invariant under rescaling, the exponent must vanish: $2 - b - z = 0 \\iff b + z = 2$."
+            },
+            {
+              "problem_id": "prb-pr-kpz-stretch",
+              "difficulty": "stretch",
+              "prompt": "Check why the parabolic shift $-X^2/(2T)$ appears in the narrow-wedge KPZ theorem $\\mathbb{P}(H(T, X) - X^2/(2T) - T/24 \\ge -s) = F_T(s)$.",
+              "hint": "Compute the free heat kernel $p_T(X) = (2\\pi T)^{-1/2} e^{-X^2/(2T)}$ and take $-\\log p_T(X)$!",
+              "answer": "$-\\log p_T(X) = +X^2/(2T) + \\frac{1}{2}\\log(2\\pi T)$, so $H(T, X) - X^2/(2T)$ removes the deterministic curved droplet profile.",
+              "worked_solution": "With narrow-wedge initial data $Z(0, X) = \\delta_{X=0}$, the solution without noise is the standard heat kernel $Z_0(T, X) = (2\\pi T)^{-1/2} e^{-X^2/(2T)}$. Taking the negative logarithm gives $H_0(T, X) = -\\log Z_0(T, X) = \\frac{X^2}{2T} + \\frac{1}{2}\\log(2\\pi T)$. Subtracting $\\frac{X^2}{2T}$ recenters the growing curved droplet into a stationary height profile in $X$ (the Airy$_2$ process minus a parabola in the $T \\to \\infty$ limit)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-pr-rmt-universality-frontiers",
+        "order_index": 4,
+        "title": "Wigner Random Matrices and Bulk Universality",
+        "summary": "See how the Central Limit Theorem's universality principle lifts from sums of numbers to eigenvalues of large random matrices.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the concept of bulk universality for Hermitian Wigner random matrices.",
+          "Describe how Tao and Vu's Four Moment Theorem adapts Lindeberg's CLT replacement strategy to matrix entries.",
+          "Connect random matrix statistics to the longest increasing subsequence and the Anderson model."
+        ],
+        "motivation": "Pick a huge $N \\times N$ symmetric matrix filled with random coin flips, and plot the gaps between neighboring eigenvalues in the middle of the spectrum. Now replace the coin flips with dice, Gaussians, or anything with the same mean and variance. The spacing distribution is *identical*! Just like the CLT governs sums of numbers, random matrix universality governs the eigenvalues of complex interacting systems.",
+        "common_example": {
+          "title": "Lindeberg replacement idea for two matrix ensembles",
+          "setup": "Let $M$ and $M'$ be two $N \\times N$ Hermitian Wigner matrices whose independent upper-triangular entries $M_{ij}$ and $M'_{ij}$ match in their first four moments (mean, variance, 3rd, and 4th moments).",
+          "steps": [
+            "Order the $\\binom{N+1}{2}$ upper-triangular entries as $e_1, e_2, \\dots, e_K$.",
+            "Construct a hybrid sequence $M^{(0)} = M, M^{(1)}, \\dots, M^{(K)} = M'$ by swapping one entry $M_{ij} \\mapsto M'_{ij}$ at a time.",
+            "For a smooth test function $F$ of the local eigenvalues, Taylor-expand $F(M^{(r)}) - F(M^{(r-1)})$ in the single swapped entry.",
+            "Because the first four moments match, terms of order $1, 2, 3, 4$ cancel identically! Only the 5th-order remainder survives, which sums over $K \\sim N^2$ swaps to $O(N^{-c}) \\to 0$ as $N \\to \\infty$."
+          ],
+          "takeaway": "Lindeberg's entry-by-entry swapping trick lifts the Central Limit Theorem directly to the local eigenvalue statistics of Wigner matrices."
+        },
+        "illustration": {
+          "title": "Universality Across Probability & Integrable Systems",
+          "caption": "How random matrix universality links the classical CLT, longest increasing subsequences, and open conjectures in mathematical physics.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "clt",
+              "label": "Central Limit Thm",
+              "sublabel": "Lindeberg swapping",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "wig",
+              "label": "Wigner Bulk Univ.",
+              "sublabel": "GUE/GOE local gaps",
+              "tier": 1,
+              "x": 0.75,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "lis",
+              "label": "Longest Inc. Subseq.",
+              "sublabel": "Tracy–Widom (BDJ)",
+              "tier": 2,
+              "x": 0.25,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "and",
+              "label": "Anderson Mobility Edge",
+              "sublabel": "d = 3 open conjecture",
+              "tier": 2,
+              "x": 0.75,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "clt",
+              "to": "wig",
+              "label": "4-moment matching",
+              "style": "solid"
+            },
+            {
+              "from": "wig",
+              "to": "lis",
+              "label": "edge universality",
+              "style": "dashed"
+            },
+            {
+              "from": "wig",
+              "to": "and",
+              "label": "delocalized phase",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "**Bulk Universality for Wigner Random Matrices** (`pr-rmt-bulk-universality-wigner`), established in full generality by Erdős–Schlein–Yau and Tao–Vu, proves that the local eigenvalue correlations in the bulk of the spectrum of broad classes of Wigner matrices depend only on the symmetry class (real symmetric GOE vs. complex Hermitian GUE), not on the entry distribution. The Tao–Vu proof explicitly adapts Lindeberg's swapping method from the **Central Limit Theorem** (`br-la-027`).\n\nRandom matrix universality reaches remarkably far beyond matrices: the Baik–Deift–Johansson theorem proves that the fluctuations of the longest increasing subsequence of a uniform random permutation converge to the Tracy–Widom edge law (`br-pc-017`). And in mathematical physics, the **Anderson Model Delocalization and Mobility Edge Conjecture** (`pr-anderson-model-mobility-edge-conjecture`) predicts that in dimension $d = 3$, the eigenfunctions of a random Schrödinger operator $H = -\\Delta + V$ transition from localized (Poisson eigenvalue gaps) to delocalized (random matrix eigenvalue gaps) across a sharp energy threshold.",
+        "entry_ids": [
+          "pr-rmt-bulk-universality-wigner",
+          "pr-anderson-model-mobility-edge-conjecture",
+          "pr-universality-numerical-algorithms-random-data"
+        ],
+        "bridge_ids": [
+          "br-la-027",
+          "br-pc-017"
+        ],
+        "paper_ids": [
+          "1703.04931"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Wigner Semicircle and Moment Matching",
+          "instructions": "Compute the moments of small Wigner matrices and compare Poisson vs. random-matrix level spacing.",
+          "problems": [
+            {
+              "problem_id": "prb-pr-rmt-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the exact distribution of the eigenvalue gap $\\lambda_2 - \\lambda_1$ for a $2 \\times 2$ GOE matrix $M = \\begin{pmatrix} a & b \\\\ b & c \\end{pmatrix}$ where $a, c \\sim \\mathcal{N}(0, 1)$ and $b \\sim \\mathcal{N}(0, 1/2)$ are independent.",
+              "hint": "Find $\\lambda_{1,2} = \\frac{a+c}{2} \\pm \\sqrt{(\\frac{a-c}{2})^2 + b^2}$ and notice $X = \\frac{a-c}{\\sqrt{2}}$ and $Y = \\sqrt{2}b$ are i.i.d. $\\mathcal{N}(0, 1)$.",
+              "answer": "$\\lambda_2 - \\lambda_1 = \\sqrt{2} \\sqrt{X^2 + Y^2}$, which has the Rayleigh density $s e^{-s^2/4}/2$ (vanishing linearly at $s = 0$!).",
+              "worked_solution": "The characteristic polynomial gives $\\lambda_2 - \\lambda_1 = \\sqrt{(a-c)^2 + 4b^2}$. Since $a-c \\sim \\mathcal{N}(0, 2)$ and $2b \\sim \\mathcal{N}(0, 2)$ are independent, write $a-c = \\sqrt{2}X$ and $2b = \\sqrt{2}Y$ with $X, Y \\stackrel{\\text{i.i.d.}}{\\sim} \\mathcal{N}(0,1)$. Then $S = \\lambda_2 - \\lambda_1 = \\sqrt{2} R$ where $R = \\sqrt{X^2+Y^2}$ has Rayleigh density $r e^{-r^2/2}$. Changing variables yields $f_S(s) = \\frac{s}{2} e^{-s^2/4}$ for $s \\ge 0$. Notice $f_S(0) = 0$: eigenvalues *repel* each other!"
+            },
+            {
+              "problem_id": "prb-pr-rmt-core",
+              "difficulty": "core",
+              "prompt": "Compare the GOE gap density $f_S(s) \\propto s e^{-s^2/4}$ near $s = 0$ with the gap density of independent Poisson points $f_P(s) = e^{-s}$. Which one shows level repulsion, and why does this distinguish localized from delocalized Anderson eigenfunctions?",
+              "hint": "Evaluate both densities at $s = 0$.",
+              "answer": "$f_P(0) = 1$ (no repulsion, localized independent eigenfunctions), while $f_S(0) = 0$ (linear level repulsion, delocalized overlapping eigenfunctions).",
+              "worked_solution": "For independent Poisson eigenvalues (typical of localized states whose wavefunctions do not overlap and hence do not interact), the spacing density is $e^{-s}$, which peaks at $s = 0$. For random matrix ensembles (typical of delocalized states that spread across the whole system and hybridize strongly), the $2 \\times 2$ Wigner surmise vanishes linearly as $s \\to 0$ because two independent parameters ($a-c$ and $b$) must vanish simultaneously to make a degenerate eigenvalue."
+            },
+            {
+              "problem_id": "prb-pr-rmt-stretch",
+              "difficulty": "stretch",
+              "prompt": "Compute the second moment $\\mathbb{E}[\\frac{1}{N} \\operatorname{Tr}((M/\\sqrt{N})^2)]$ of an $N \\times N$ real symmetric Wigner matrix with independent entries of mean $0$ and variance $1$ (on and off diagonal). What is the limit as $N \\to \\infty$, and how does it match the Wigner semicircle law $\\rho(x) = \\frac{1}{2\\pi}\\sqrt{4 - x^2}$ on $[-2, 2]$?",
+              "hint": "Use $\\operatorname{Tr}(M^2) = \\sum_{i,j=1}^N M_{ij}^2$.",
+              "answer": "Limit is $1$, matching the variance $\\int_{-2}^2 x^2 \\rho(x)\\,dx = 1$ of the standard semicircle law.",
+              "worked_solution": "Since $M$ is symmetric, $\\operatorname{Tr}(M^2) = \\sum_{i=1}^N \\sum_{j=1}^N M_{ij}^2$. Taking expectations gives $\\mathbb{E}[\\operatorname{Tr}(M^2)] = N^2 \\cdot 1 = N^2$. Dividing by $N$ (for the normalized trace) and $N$ (from $(1/\\sqrt{N})^2$) yields $\\mathbb{E}[\\frac{1}{N}\\operatorname{Tr}((M/\\sqrt{N})^2)] = \\frac{N^2}{N^2} = 1$. For the standard semicircle law $\\rho(x) = \\frac{1}{2\\pi}\\sqrt{4-x^2}$ on $[-2, 2]$, setting $x = 2\\sin\\theta$ gives $\\int_{-2}^2 x^2 \\rho(x)\\,dx = \\frac{1}{2\\pi} \\int_{-\\pi/2}^{\\pi/2} 16\\sin^2\\theta \\cos^2\\theta\\,d\\theta = \\frac{2}{\\pi} \\int_{-\\pi/2}^{\\pi/2} \\sin^2(2\\theta)\\,d\\theta = 1$."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

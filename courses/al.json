@@ -1,0 +1,1172 @@
+[
+  {
+    "course_id": "crs-al-roots-matrices-and-symmetry",
+    "title": "Polynomials, Matrices & Galois Symmetry",
+    "subtitle": "From the cubic and Abel–Ruffini to Cayley–Hamilton and nilpotent traces",
+    "description": "A rigorous undergraduate course connecting classical equation solving with linear algebra over arbitrary commutative rings. Learners progress from low-degree radical formulas and the Fundamental Theorem of Algebra to the commutator obstruction behind Abel–Ruffini and Galois theory, then master adjugates, Cayley–Hamilton, and Newton–trace identities.",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "course_level": "undergraduate",
+    "track": "Algebra & Symmetry",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Linear algebra (determinants, characteristic polynomials) and comfort with complex numbers and permutations.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Derive Vieta's relations, depress cubic equations, and explain why every nonconstant polynomial has a complex root.",
+      "Use commutators of permutations to explain why rational, single-radical, and quintic radical formulas fail.",
+      "Prove the Cayley–Hamilton theorem over any commutative ring using the fundamental adjugate identity.",
+      "Apply the trace Cayley–Hamilton theorem to relate matrix power traces, characteristic coefficients, and nilpotency."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-al-radicals-and-fta",
+        "order_index": 1,
+        "title": "Solving Low-Degree Polynomials & the Fundamental Theorem of Algebra",
+        "summary": "See how completing the square generalizes to the depressed cubic, how coefficients encode root symmetry, and why $\\mathbb{C}$ guarantees solutions.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Eliminate the $z^{n-1}$ term of a polynomial by a linear shift and relate coefficients to roots via Vieta's formulae.",
+          "Apply Cardano's substitution $Z = v + w$ to solve a depressed cubic $Z^3 + 3PZ + 2Q = 0$.",
+          "State the Fundamental Theorem of Algebra and describe the minimum-modulus idea of its proof."
+        ],
+        "motivation": "Everyone remembers the quadratic formula, yet the story of solving $z^3 + c_2 z^2 + c_1 z + c_0 = 0$ ignited one of the fiercest mathematical rivalries of the Renaissance between Tartaglia and Cardano. Even more remarkably, applying Cardano's formula to a cubic with *three real roots* forced mathematicians to take square roots of negative numbers. Those roots refused to vanish until the real answers popped back out! That paradox gave birth to complex numbers and eventually Gauss's Fundamental Theorem of Algebra.",
+        "common_example": {
+          "title": "Depressing and Solving $z^3 - 3z^2 - 3z + 1 = 0$ via Vieta & Cardano",
+          "setup": "We eliminate the quadratic term of $z^3 + c_2 z^2 + c_1 z + c_0 = 0$ using $Z = z + c_2/3$.",
+          "steps": [
+            "Here $c_2 = -3$, so substitute $z = Z + 1$: $(Z+1)^3 - 3(Z+1)^2 - 3(Z+1) + 1 = Z^3 - 6Z - 4 = 0$.",
+            "Read off $3P = -6 \\Rightarrow P = -2$, and $2Q = -4 \\Rightarrow Q = -2$.",
+            "Set $Z = v + w$ with $vw = -P = 2$; then $v^3 + w^3 = -2Q = 4$ and $v^3 w^3 = 8$, so $v^3, w^3$ satisfy $t^2 - 4t + 8 = 0$, giving $v^3 = 2 + 2i$, $w^3 = 2 - 2i$.",
+            "The cube roots yield $Z = -2$ (so $z = -1$) and $Z = 1 \\pm \\sqrt{3}$ (so $z = 2 \\pm \\sqrt{3}$). Check Vieta: sum $= -1 + (2+\\sqrt{3}) + (2-\\sqrt{3}) = 3 = -c_2$!"
+          ],
+          "takeaway": "Even when all three roots are real, Cardano's formula passes naturally through $\\mathbb{C}$, which the Fundamental Theorem of Algebra guarantees is closed under all polynomial equations."
+        },
+        "illustration": {
+          "title": "Roots of $z^3 - 3z^2 - 3z + 1$ and Cardano's Complex Pair",
+          "caption": "The depressed cubic produces a complex-conjugate pair $v^3 = 2 \\pm 2i$ whose cube roots recombine along the real axis to yield all three real roots of the polynomial.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "r1",
+              "label": "z₁ = −1",
+              "sublabel": "real root",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "r2",
+              "label": "z₂ = 2 − √3",
+              "sublabel": "≈ 0.268",
+              "tier": 1,
+              "x": 0.36,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "r3",
+              "label": "z₃ = 2 + √3",
+              "sublabel": "≈ 3.732",
+              "tier": 1,
+              "x": 0.84,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "vp",
+              "label": "v³ = 2 + 2i",
+              "sublabel": "upper half-plane",
+              "tier": 2,
+              "x": 0.58,
+              "y": 0.22,
+              "highlight": false
+            },
+            {
+              "id": "vm",
+              "label": "w³ = 2 − 2i",
+              "sublabel": "conjugate pair",
+              "tier": 2,
+              "x": 0.58,
+              "y": 0.78,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "vp",
+              "to": "r3",
+              "label": "v + w + 1",
+              "style": "dashed"
+            },
+            {
+              "from": "vm",
+              "to": "r3",
+              "label": "cancel Im",
+              "style": "dashed"
+            },
+            {
+              "from": "vp",
+              "to": "vm",
+              "label": "complex conjugate",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Vieta: s₁ + s₂ + s₃ = 3,  s₁s₂s₃ = −1",
+            "By FTA, every monic degree-n polynomial over ℂ splits into n linear factors"
+          ]
+        },
+        "body_markdown": "The **quadratic formula** (`al-quadratic-formula`) solves $z^2 + c_1 z + c_0 = 0$ by completing the square, using a single square root. The **cubic formula** (`al-cubic-formula`) handles $z^3 + c_2 z^2 + c_1 z + c_0 = 0$ by depressing the equation via $Z = z + c_2/3$ and splitting $Z = v + w$ to reduce a degree-$3$ problem to a quadratic in $v^3$. Behind all such manipulations lie **Vieta's formulae** (`al-vietas-formulae`): expanding $(z - s_1)\\cdots(z - s_n) = 0$ expresses each coefficient as an elementary symmetric polynomial in the roots $s_1, \\ldots, s_n$, proving that coefficients are completely blind to permutations of the roots.\n\nThe **Fundamental Theorem of Algebra** (`al-fundamental-theorem-of-algebra`, Gauss 1799) guarantees that every monic polynomial $f(z)$ of degree $n \\ge 1$ over $\\mathbb{C}$ has exactly $n$ complex roots counted with multiplicity. In an elementary proof using the Bolzano–Weierstrass theorem on a closed disc, one first finds a global minimum $z_0$ of $|f(z)|$ on $\\mathbb{C}$. If $f(z_0) \\neq 0$, expanding $f(z_0 + h) = f(z_0)(1 + a_k h^k + \\cdots)$ and picking $h$ so that $a_k h^k$ points opposite to $+1$ strictly reduces $|f(z_0 + h)| < |f(z_0)|$, a contradiction. Thus $f(z_0) = 0$!",
+        "entry_ids": [
+          "al-quadratic-formula",
+          "al-cubic-formula",
+          "al-vietas-formulae",
+          "al-fundamental-theorem-of-algebra"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2011.05162",
+          "1110.0165"
+        ],
+        "worksheet": {
+          "title": "Symmetric Polynomials & Complex Roots",
+          "instructions": "Show algebraic steps clearly without skipping signs.",
+          "problems": [
+            {
+              "problem_id": "prb-al-fta-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using Vieta's formulae for $z^3 - 6z^2 + 11z - 6 = 0$, compute the sum of squares of its roots $s_1^2 + s_2^2 + s_3^2$ without finding the roots.",
+              "hint": "Use the identity $s_1^2 + s_2^2 + s_3^2 = (s_1 + s_2 + s_3)^2 - 2(s_1 s_2 + s_1 s_3 + s_2 s_3)$.",
+              "answer": "$14$",
+              "worked_solution": "By Vieta's formulae, $s_1 + s_2 + s_3 = 6$ and $s_1 s_2 + s_1 s_3 + s_2 s_3 = 11$. Therefore $s_1^2 + s_2^2 + s_3^2 = 6^2 - 2(11) = 36 - 22 = 14$. (As a sanity check, the roots are $1, 2, 3$, and $1^2 + 2^2 + 3^2 = 14$.)"
+            },
+            {
+              "problem_id": "prb-al-fta-core",
+              "difficulty": "core",
+              "prompt": "Depress the cubic $z^3 + 3z^2 + 6z + 4 = 0$ via $Z = z + 1$ and find its real root using Cardano's substitution $Z = v + w$.",
+              "hint": "After substituting $z = Z - 1$, you should get $Z^3 + 3Z = 0$.",
+              "answer": "$z = -1$ (the only real root; the other two are $-1 \\pm i\\sqrt{3}$).",
+              "worked_solution": "Substitute $z = Z - 1$: $(Z-1)^3 + 3(Z-1)^2 + 6(Z-1) + 4 = (Z^3 - 3Z^2 + 3Z - 1) + (3Z^2 - 6Z + 3) + (6Z - 6) + 4 = Z^3 + 3Z = 0$. Factoring gives $Z(Z^2 + 3) = 0$, so $Z = 0$ or $Z = \\pm i\\sqrt{3}$. Shifting back via $z = Z - 1$ yields the real root $z = -1$ and complex roots $-1 \\pm i\\sqrt{3}$."
+            },
+            {
+              "problem_id": "prb-al-fta-stretch",
+              "difficulty": "stretch",
+              "prompt": "In the minimum-modulus proof of the Fundamental Theorem of Algebra, suppose $f(z_0) \\neq 0$ and write $f(z_0 + h) / f(z_0) = 1 + a_k h^k + h^{k+1} g(h)$ where $a_k \\neq 0$ ($k \\ge 1$). Show explicitly how to choose a small $h \\in \\mathbb{C}$ such that $|f(z_0 + h)| < |f(z_0)|$.",
+              "hint": "Write $a_k = r e^{i\\theta}$ and set $h = \\varepsilon e^{i(\\pi - \\theta)/k}$ with $\\varepsilon > 0$ sufficiently small.",
+              "answer": "For $h = \\varepsilon e^{i(\\pi - \\theta)/k}$, $1 + a_k h^k = 1 - r\\varepsilon^k$, which dominates $|h^{k+1} g(h)| \\le M\\varepsilon^{k+1}$ for small $\\varepsilon$.",
+              "worked_solution": "Write $a_k = r e^{i\\theta}$ with $r > 0$. Set $h = \\varepsilon e^{i(\\pi - \\theta)/k}$ with $\\varepsilon > 0$. Then $a_k h^k = r e^{i\\theta} \\varepsilon^k e^{i(\\pi - \\theta)} = -r\\varepsilon^k$. For $\\varepsilon \\le 1$, $|g(h)|$ is bounded by some constant $M$ and $r\\varepsilon^k < 1$. By the triangle inequality, $|f(z_0 + h)/f(z_0)| \\le |1 - r\\varepsilon^k| + |h|^{k+1}|g(h)| \\le 1 - r\\varepsilon^k + M\\varepsilon^{k+1} = 1 - \\varepsilon^k(r - M\\varepsilon)$. Choosing $0 < \\varepsilon < \\min(1, r/M, r^{-1/k})$ makes the bracket strictly positive, so $|f(z_0 + h)| < |f(z_0)|$, contradicting minimality."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-abel-ruffini-and-galois",
+        "order_index": 2,
+        "title": "Why the Quintic Breaks: Abel–Ruffini & Galois Theory",
+        "summary": "See why permutation commutators kill nested-radical formulas, first for rational functions, then single roots, then degree $n \\ge 5$.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain why no rational formula solves the general quadratic using a single transposition $(1\\,2)$.",
+          "Explain how the commutator $[(1\\,2), (2\\,3)] = (1\\,3\\,2)$ destroys single-radical formulas for degree $n \\ge 3$.",
+          "Connect the solvability of $S_n$ to the Abel–Ruffini theorem and Galois theory."
+        ],
+        "motivation": "After the quadratic, cubic, and quartic formulas fell in quick succession, mathematicians spent nearly three centuries hunting for a *quintic formula*, a combination of $+, -, \\times, \\div$, and $k$-th roots solving $z^5 + c_4 z^4 + \\cdots + c_0 = 0$. In 1824, Niels Henrik Abel (completing Paolo Ruffini's 1799 attempt) proved the shocking truth: **no such formula exists**. Even better, the modern monodromy viewpoint shows this failure is not mysterious. It is the exact same symmetry obstruction that stops you from solving a quadratic without a square root!",
+        "common_example": {
+          "title": "Why One Level of Radicals Cannot Solve the General Cubic",
+          "setup": "A $G$-function is built from coefficients using $+, -, \\times, \\div$ and single (non-nested) roots $\\sqrt[k]{F}$ of rational functions $F$.",
+          "steps": [
+            "Suppose a root $s_1$ moves continuously as we loop the coefficients of the general cubic, permuting the roots by a permutation $\\sigma \\in S_3$.",
+            "Every rational function $F$ is symmetric in the roots (by Vieta), so looping returns $F$ to itself unchanged.",
+            "Every single radical $\\sqrt[k]{F}$ can only pick up a scalar phase $e^{2\\pi i m / k}$, so any *commutator* loop $\\sigma \\tau \\sigma^{-1} \\tau^{-1}$ cancels all phases (since multiplication in $\\mathbb{C}^\\times$ is commutative!) and leaves every $G$-function completely unchanged!",
+            "Yet in $S_3$, the commutator $[(1\\,2), (2\\,3)] = (1\\,2)(2\\,3)(1\\,2)^{-1}(2\\,3)^{-1} = (1\\,3\\,2)$ is **not the identity**. It swaps the roots, contradicting any $G$-function formula!"
+          ],
+          "takeaway": "Each layer of nested radicals can only survive one derived step (taking commutators) of the symmetry group."
+        },
+        "illustration": {
+          "title": "The Commutator Ladder & Nesting Depth",
+          "caption": "Each radical layer kills one commutator layer (derived subgroup). For $n \\le 4$, the derived series of $S_n$ reaches the trivial group $\\{e\\}$. For $n \\ge 5$, it stalls forever at the simple group $A_n$!",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "sn",
+              "label": "S₅",
+              "sublabel": "all 120 permutations",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.24,
+              "highlight": false
+            },
+            {
+              "id": "a5",
+              "label": "[S₅, S₅] = A₅",
+              "sublabel": "60 even permutations",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "a52",
+              "label": "[A₅, A₅] = A₅",
+              "sublabel": "stalls forever!",
+              "tier": 3,
+              "x": 0.72,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "e",
+              "label": "{e} unreachable",
+              "sublabel": "no radical formula",
+              "tier": 4,
+              "x": 0.88,
+              "y": 0.82,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "sn",
+              "to": "a5",
+              "label": "1st radical layer",
+              "style": "solid"
+            },
+            {
+              "from": "a5",
+              "to": "a52",
+              "label": "commutator loop",
+              "style": "solid"
+            },
+            {
+              "from": "a52",
+              "to": "e",
+              "label": "blocked!",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Degree 2: S₂ ⊳ {e}  (1 layer)",
+            "Degree 3: S₃ ⊳ A₃ ⊳ {e}  (2 layers)",
+            "Degree 4: S₄ ⊳ A₄ ⊳ V₄ ⊳ {e}  (3 layers)"
+          ]
+        },
+        "body_markdown": "The exact same commutator mechanism defeats formulas step by step as degree increases. First, **no rational formula** (`al-impossibility-of-rational-root-formula`) can solve the general equation of degree $n \\ge 2$: a transposition $(1\\,2)$ swaps two roots while leaving every rational function of the coefficients fixed. Second, **no single-radical formula** (`al-impossibility-of-single-radical-formula`) can solve degree $n \\ge 3$: looping along the commutator $[(1\\,2), (2\\,3)] = (1\\,3\\,2)$ leaves every single radical $\\sqrt[k]{F}$ invariant while permuting the roots.\n\nIn general, each additional layer of nested radicals strips off one commutator subgroup $G^{(i+1)} = [G^{(i)}, G^{(i)}]$ of the symmetry group. For $n = 3$ and $n = 4$, the derived series of $S_n$ terminates at the identity $\\{e\\}$, which is why the cubic and quartic formulas exist. For $n \\ge 5$, the first commutator subgroup is $A_n$, and $[A_n, A_n] = A_n$ because every 3-cycle is itself a commutator of 3-cycles! That stalls the descent forever, proving the **Abel–Ruffini theorem** (`al-abel-ruffini-theorem`, 1824). Six years later, Évariste Galois generalized this insight into **Galois theory** (`al-galois-theory`), establishing the exact criterion: a *specific* polynomial over $\\mathbb{Q}$ is solvable by radicals if and only if its Galois group is a solvable group.",
+        "entry_ids": [
+          "al-impossibility-of-rational-root-formula",
+          "al-impossibility-of-single-radical-formula",
+          "al-abel-ruffini-theorem",
+          "al-galois-theory"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2011.05162"
+        ],
+        "worksheet": {
+          "title": "Permutations, Commutators & Solvability",
+          "instructions": "Compose permutations from right to left (e.g., $(\\sigma\\tau)(x) = \\sigma(\\tau(x))$).",
+          "problems": [
+            {
+              "problem_id": "prb-al-gal-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the commutator $[(1\\,2), (2\\,3)] = (1\\,2)(2\\,3)(1\\,2)^{-1}(2\\,3)^{-1}$ in $S_3$ and write it as a single 3-cycle.",
+              "hint": "Track where $1$, $2$, and $3$ are sent step by step from right to left.",
+              "answer": "$(1\\,3\\,2)$",
+              "worked_solution": "Since transpositions are self-inverse, we compute $(1\\,2)(2\\,3)(1\\,2)(2\\,3)$: $1 \\mapsto 1 \\mapsto 2 \\mapsto 3 \\mapsto 3$; $3 \\mapsto 2 \\mapsto 1 \\mapsto 1 \\mapsto 2$; $2 \\mapsto 3 \\mapsto 3 \\mapsto 2 \\mapsto 1$. Thus the product is the 3-cycle $(1\\,3\\,2) \\neq e$."
+            },
+            {
+              "problem_id": "prb-al-gal-core",
+              "difficulty": "core",
+              "prompt": "Compute the commutator $[(1\\,2\\,3), (3\\,4\\,5)]$ in $A_5$ to verify that a 3-cycle can be recovered as a commutator of two 3-cycles.",
+              "hint": "Use $(a\\,b\\,c)^{-1} = (a\\,c\\,b)$ and track each element of $\\{1, 2, 3, 4, 5\\}$.",
+              "answer": "$(1\\,4\\,3) \\in A_5$",
+              "worked_solution": "Compute $\\gamma = (1\\,2\\,3)(3\\,4\\,5)(1\\,3\\,2)(3\\,5\\,4)$ from right to left: $1 \\mapsto 1 \\mapsto 3 \\mapsto 4 \\mapsto 4$; $4 \\mapsto 3 \\mapsto 2 \\mapsto 2 \\mapsto 3$; $3 \\mapsto 5 \\mapsto 5 \\mapsto 3 \\mapsto 1$; $2 \\mapsto 2 \\mapsto 1 \\mapsto 1 \\mapsto 2$; and $5 \\mapsto 4 \\mapsto 4 \\mapsto 5 \\mapsto 5$. Thus the commutator is the 3-cycle $(1\\,4\\,3) \\in A_5$."
+            },
+            {
+              "problem_id": "prb-al-gal-stretch",
+              "difficulty": "stretch",
+              "prompt": "Using the fact that $A_5$ is generated by 3-cycles, deduce from the previous computation that $[A_5, A_5] = A_5$, and explain why this immediately shows the derived series of $S_5$ never reaches $\\{e\\}$.",
+              "hint": "Every 3-cycle in $A_5$ is conjugate (by relabeling) to $(1\\,4\\,3)$, hence is itself a commutator of 3-cycles.",
+              "answer": "Every 3-cycle lies in $[A_5, A_5]$; since 3-cycles generate $A_5$, $[A_5, A_5] = A_5$. Thus $S_5^{(k)} = A_5$ for all $k \\ge 1$.",
+              "worked_solution": "Given any 3-cycle $(a\\,b\\,c) \\in A_5$, pick two remaining distinct elements $d, f \\in \\{1,2,3,4,5\\}$. Relabeling $(1, 4, 3, 2, 5) \\mapsto (a, b, c, d, f)$ in the previous identity gives $(a\\,b\\,c) = [(a\\,d\\,c), (c\\,b\\,f)] \\in [A_5, A_5]$. Because the 3-cycles generate $A_5$, we have $A_5 \\subseteq [A_5, A_5] \\subseteq A_5$, so $[A_5, A_5] = A_5$. Since $[S_5, S_5] = A_5$, induction gives $S_5^{(k)} = A_5 \\neq \\{e\\}$ for every $k \\ge 1$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-cayley-hamilton-and-adjugates",
+        "order_index": 3,
+        "title": "The Cayley–Hamilton Theorem & the Adjugate Matrix",
+        "summary": "Prove that every square matrix satisfies its own characteristic polynomial over *any* commutative ring, with no eigenvalues needed.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State and apply the fundamental adjugate identity $A \\cdot \\mathrm{adj}(A) = \\mathrm{adj}(A) \\cdot A = (\\det A) I_n$.",
+          "Give the rigorous ring-theoretic proof of the Cayley–Hamilton theorem (avoiding the 'plug in $t = A$' trap!).",
+          "Express $\\mathrm{adj}(A)$ as a polynomial in $A$ and compute the derivative of the characteristic polynomial."
+        ],
+        "motivation": "Every student hears the tempting one-line 'proof' of Cayley–Hamilton: define $\\chi_A(t) = \\det(tI_n - A)$, plug in $t = A$, and get $\\det(AI_n - A) = \\det(0) = 0$! That argument is famously *invalid* (it mixes up a scalar polynomial with a matrix substitution), yet the theorem is miraculously true over **every** commutative ring, even rings with zero divisors like $\\mathbb{Z}/6\\mathbb{Z}$! The secret to fixing the proof completely is the humble *adjugate matrix* $\\mathrm{adj}(A)$.",
+        "common_example": {
+          "title": "Verifying Cayley–Hamilton and $\\mathrm{adj}(A)$ as a Polynomial in $A$",
+          "setup": "Let $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$ over $\\mathbb{Z}$.",
+          "steps": [
+            "Compute $\\chi_A(t) = \\det\\begin{pmatrix} t-2 & -1 \\\\ -3 & t-4 \\end{pmatrix} = (t-2)(t-4) - 3 = t^2 - 6t + 5$.",
+            "Evaluate $\\chi_A(A) = A^2 - 6A + 5I_2$: $A^2 = \\begin{pmatrix} 7 & 6 \\\\ 18 & 19 \\end{pmatrix}$, $-6A = \\begin{pmatrix} -12 & -6 \\\\ -18 & -24 \\end{pmatrix}$, $+5I_2 = \\begin{pmatrix} 5 & 0 \\\\ 0 & 5 \\end{pmatrix}$, sum $= \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$.",
+            "Rewrite $A(6I_2 - A) = 5I_2 = (\\det A) I_2$!",
+            "Check $\\mathrm{adj}(A) = \\begin{pmatrix} 4 & -1 \\\\ -3 & 2 \\end{pmatrix} = 6I_2 - A = (-1)^{2-1}(c_1 I_2 + c_0 A)$."
+          ],
+          "takeaway": "Cayley–Hamilton holds identically over $\\mathbb{Z}$ and expresses the adjugate (and hence $A^{-1}$ when $\\det A$ is a unit) purely as a polynomial in $A$."
+        },
+        "illustration": {
+          "title": "From the Adjugate Identity to Cayley–Hamilton",
+          "caption": "Passing from a matrix $A \\in K^{n \\times n}$ to $tI_n - A$ over the polynomial ring $K[t]$ allows legitimate comparison of matrix-polynomial coefficients, yielding both Cayley–Hamilton and Jacobi's derivative formula.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "adj",
+              "label": "Adjugate Identity",
+              "sublabel": "B · adj(B) = det(B) I_n",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "poly",
+              "label": "B = tI_n − A ∈ K[t]^{n×n}",
+              "sublabel": "(tI_n − A) · adj(tI_n − A) = χ_A(t) I_n",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "ch",
+              "label": "Cayley–Hamilton",
+              "sublabel": "χ_A(A) = 0",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "der",
+              "label": "χ_A'(t) = Tr(adj(tI_n − A))",
+              "sublabel": "Jacobi's identity",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "adjpoly",
+              "label": "adj(A) ∈ K[A]",
+              "sublabel": "polynomial of degree n−1",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "adj",
+              "to": "poly",
+              "label": "substitute B",
+              "style": "solid"
+            },
+            {
+              "from": "poly",
+              "to": "ch",
+              "label": "eval_A",
+              "style": "solid"
+            },
+            {
+              "from": "ch",
+              "to": "adjpoly",
+              "label": "factor out A",
+              "style": "dashed"
+            },
+            {
+              "from": "poly",
+              "to": "der",
+              "label": "differentiate det",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Works over every commutative ring K with unity. No field or algebraic closure required!"
+          ]
+        },
+        "body_markdown": "For any commutative ring $K$ with unity and any $A \\in K^{n \\times n}$, the **fundamental identity of the adjugate matrix** (`al-adjugate-fundamental-identity`) states $A \\cdot \\mathrm{adj}(A) = \\mathrm{adj}(A) \\cdot A = (\\det A) I_n$, where the $(i, j)$-entry of $\\mathrm{adj}(A)$ is the transposed cofactor $(-1)^{i+j} \\det(A_{j,i})$. Replacing $K$ by the polynomial ring $K[t]$ and applying this identity to $B = tI_n - A$ yields $(tI_n - A)\\,\\mathrm{adj}(tI_n - A) = \\chi_A(t) I_n$. Because $tI_n - A$ commutes with $A$, equating coefficients of $t^k$ and multiplying on the left by $A^k$ produces a telescoping sum that collapses to the **Cayley–Hamilton theorem** (`al-cayley-hamilton-theorem`): $\\chi_A(A) = 0_{n \\times n}$.\n\nTwo gems follow almost immediately. First, isolating the constant term $c_n = (-1)^n \\det A$ of $\\chi_A(t)$ expresses the **adjugate as a polynomial in $A$** (`al-adjugate-as-polynomial-in-matrix`): $\\mathrm{adj}(A) = (-1)^{n-1} \\sum_{i=0}^{n-1} c_{n-1-i} A^i$. Second, differentiating the determinant via the product rule yields the exact **derivative of the characteristic polynomial** (`al-derivative-characteristic-polynomial`): $\\chi_A'(t) = \\mathrm{Tr}(\\mathrm{adj}(tI_n - A))$.",
+        "entry_ids": [
+          "al-adjugate-fundamental-identity",
+          "al-cayley-hamilton-theorem",
+          "al-adjugate-as-polynomial-in-matrix",
+          "al-derivative-characteristic-polynomial"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2510.20689"
+        ],
+        "worksheet": {
+          "title": "Adjugates & Cayley–Hamilton over Rings",
+          "instructions": "Work over a general commutative ring $K$ without assuming inverses or diagonalizability.",
+          "problems": [
+            {
+              "problem_id": "prb-al-ch-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute $\\chi_A(t)$ and $\\mathrm{adj}(A)$ for $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, and verify directly that $\\mathrm{adj}(A) = (\\mathrm{tr}\\,A)I_2 - A$.",
+              "hint": "Recall $\\chi_A(t) = t^2 - (a+d)t + (ad - bc)$.",
+              "answer": "$\\mathrm{adj}(A) = \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix} = (a+d)I_2 - A$.",
+              "worked_solution": "Compute $(a+d)I_2 - A = \\begin{pmatrix} a+d & 0 \\\\ 0 & a+d \\end{pmatrix} - \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix} = \\mathrm{adj}(A)$. And $\\chi_A(t) = t^2 - (a+d)t + (ad - bc)$, so $\\chi_A(A) = A^2 - (a+d)A + (ad-bc)I_2 = 0$."
+            },
+            {
+              "problem_id": "prb-al-ch-core",
+              "difficulty": "core",
+              "prompt": "Using the telescoping proof of Cayley–Hamilton, explain why we multiply the matrix coefficient $B_k$ of $t^k$ in $(tI_n - A)\\,\\mathrm{adj}(tI_n - A) = \\chi_A(t) I_n$ on the *left* by $A^k$ (or right, checking why left/right matters when multiplying non-commuting matrices).",
+              "hint": "Let $\\mathrm{adj}(tI_n - A) = \\sum_{k=0}^{n-1} B_k t^k$. Equate coefficients of $t^k$ to get $B_{k-1} - A B_k = c_{n-k} I_n$.",
+              "answer": "Multiplying on the left by $A^k$ gives $A^k B_{k-1} - A^{k+1} B_k = c_{n-k} A^k$, which telescopes cleanly to $0 = \\chi_A(A)$.",
+              "worked_solution": "Write $\\mathrm{adj}(tI_n - A) = \\sum_{k=0}^{n-1} B_k t^k$ (setting $B_{-1} = B_n = 0$). Expanding $(tI_n - A)\\sum B_k t^k = \\sum (B_{k-1} - A B_k) t^k$ and equating coefficients with $\\chi_A(t) I_n = \\sum_{k=0}^n c_{n-k} I_n t^k$ yields $B_{k-1} - A B_k = c_{n-k} I_n$ for $k = 0, \\ldots, n$. Multiplying on the *left* by $A^k$ gives $A^k B_{k-1} - A^{k+1} B_k = c_{n-k} A^k$. Summing from $k = 0$ to $n$ telescopes completely on the left to $A^0 B_{-1} - A^{n+1} B_n = 0$, leaving $0 = \\sum_{k=0}^n c_{n-k} A^k = \\chi_A(A)$. (Multiplying on the *right* would leave $B_{k-1}A^k - AB_k A^k$, which fails to telescope unless you know $A B_k = B_k A$!)"
+            },
+            {
+              "problem_id": "prb-al-ch-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove that for any commutative ring $K$ and any $A, B \\in K^{n \\times n}$, $\\mathrm{adj}(A)$ commutes with $A$, and deduce that every matrix polynomial in $A$ commutes with $\\mathrm{adj}(A)$.",
+              "hint": "Use $\\mathrm{adj}(A) = (-1)^{n-1} \\sum_{i=0}^{n-1} c_{n-1-i} A^i$.",
+              "answer": "Since $\\mathrm{adj}(A)$ is a polynomial in $A$, it commutes with $A$ and every polynomial in $A$.",
+              "worked_solution": "By the polynomial formula for the adjugate, $\\mathrm{adj}(A) = (-1)^{n-1} \\sum_{i=0}^{n-1} c_{n-1-i} A^i$ where $c_j \\in K$ are scalars. Since scalars commute with all matrices and powers of $A$ commute with one another ($A^i A^m = A^{i+m} = A^m A^i$), $\\mathrm{adj}(A)$ commutes with $A$ and with every $f(A) \\in K[A]$, even when $\\det A = 0$ or $K$ has zero divisors."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-traces-and-nilpotency",
+        "order_index": 4,
+        "title": "Traces, Newton Identities & Nilpotent Matrices",
+        "summary": "Extract the entire characteristic polynomial from traces of powers $\\mathrm{Tr}(A^i)$ and characterize nilpotency cleanly.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Trace Cayley–Hamilton Theorem $k c_k + \\sum_{i=1}^k \\mathrm{Tr}(A^i) c_{k-i} = 0$.",
+          "Apply the trace criterion for nilpotency and explain why the denominator $n!$ matters in positive characteristic.",
+          "State Almkvist's theorem bounding the nilpotency index of $\\mathrm{Tr}(A)$ when $A^{k+1} = 0$."
+        ],
+        "motivation": "Computing the determinant $\\det(tI_n - A)$ of an $n \\times n$ matrix directly is computationally expensive. Yet the *trace* $\\mathrm{Tr}(A)$ is just a sum of diagonal entries! Amazingly, in characteristic $0$ (like $\\mathbb{Q}$ or $\\mathbb{C}$), the single sequence of numbers $\\mathrm{Tr}(A), \\mathrm{Tr}(A^2), \\ldots, \\mathrm{Tr}(A^n)$ determines **every single coefficient** of $\\chi_A(t)$, and tells you instantly whether $A$ is nilpotent!",
+        "common_example": {
+          "title": "Reconstructing $\\chi_A(t)$ from Traces of $A^1, A^2, A^3$",
+          "setup": "Let $A \\in \\mathbb{Q}^{3 \\times 3}$ have traces $\\mathrm{Tr}(A) = 6$, $\\mathrm{Tr}(A^2) = 14$, $\\mathrm{Tr}(A^3) = 36$. Let $\\chi_A(t) = c_0 t^3 + c_1 t^2 + c_2 t + c_3$ with $c_0 = 1$.",
+          "steps": [
+            "For $k = 1$: $1 \\cdot c_1 + \\mathrm{Tr}(A) c_0 = 0 \\implies c_1 = -6$.",
+            "For $k = 2$: $2 c_2 + \\mathrm{Tr}(A) c_1 + \\mathrm{Tr}(A^2) c_0 = 0 \\implies 2c_2 + 6(-6) + 14 = 0 \\implies c_2 = 11$.",
+            "For $k = 3$: $3 c_3 + \\mathrm{Tr}(A) c_2 + \\mathrm{Tr}(A^2) c_1 + \\mathrm{Tr}(A^3) c_0 = 0 \\implies 3c_3 + 66 - 84 + 36 = 0 \\implies c_3 = -6$.",
+            "Thus $\\chi_A(t) = t^3 - 6t^2 + 11t - 6 = (t-1)(t-2)(t-3)$, and $\\det A = -c_3 = 6$!"
+          ],
+          "takeaway": "Traces reconstruct the entire characteristic polynomial recursively by dividing only by $1, 2, \\ldots, n$, which is why $n!$ is the exact obstruction in characteristic $p \\le n$."
+        },
+        "illustration": {
+          "title": "Web of Trace & Characteristic Polynomial Identities",
+          "caption": "Differentiating $\\chi_A(t)$ links $\\mathrm{Tr}(\\mathrm{adj}(tI_n - A))$ to the Trace Cayley–Hamilton recurrence, driving both the trace nilpotency criterion and Almkvist's theorem.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "der",
+              "label": "χ_A'(t) = Tr(adj(tI−A))",
+              "sublabel": "Jacobi identity",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "tch",
+              "label": "Trace Cayley–Hamilton",
+              "sublabel": "k·c_k + Σ Tr(A^i) c_{k-i} = 0",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "nil",
+              "label": "Nilpotency Criterion",
+              "sublabel": "Tr(A^i)=0 ⇒ n! A^n = 0",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "alm",
+              "label": "Almkvist's Theorem",
+              "sublabel": "A^{k+1}=0 ⇒ (Tr A)^{nk+1}=0",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "der",
+              "to": "tch",
+              "label": "expand in t⁻¹",
+              "style": "solid"
+            },
+            {
+              "from": "tch",
+              "to": "nil",
+              "label": "induct on k",
+              "style": "solid"
+            },
+            {
+              "from": "tch",
+              "to": "alm",
+              "label": "ring with zero divisors",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "For K = ℚ-algebra: Tr(A) = … = Tr(A^n) = 0  ⟺  A^n = 0"
+          ]
+        },
+        "body_markdown": "The **Trace Cayley–Hamilton theorem** (`al-trace-cayley-hamilton-theorem`, 1899) asserts that for any commutative ring $K$ with unity, any $A \\in K^{n \\times n}$, and characteristic coefficients $c_j = [t^{n-j}]\\chi_A(t)$, we have $k c_k + \\sum_{i=1}^k \\mathrm{Tr}(A^i) c_{k-i} = 0$ for every integer $k$. (This is the matrix generalization of Newton's identities relating elementary symmetric polynomials and power sums.) Setting $k = n$ recovers $\\det A$ directly from traces whenever $n!$ is invertible in $K$, and setting $c_{n-1}$ matches the **trace of the adjugate** (`al-trace-of-adjugate`): $\\mathrm{Tr}(\\mathrm{adj}\\,A) = (-1)^{n-1}[t^1]\\chi_A(t)$.\n\nIf $\\mathrm{Tr}(A^i) = 0$ for all $i = 1, \\ldots, n$, then induction on the Trace Cayley–Hamilton identity yields $k! c_k = 0$ for all $1 \\le k \\le n$, and multiplying $\\chi_A(A) = 0$ by $n!$ gives the **trace criterion for nilpotency** (`al-trace-nilpotency-criterion`): $n! A^n = 0$. Over a $\\mathbb{Q}$-algebra, $n!$ cancels, so $A$ is nilpotent *if and only if* $\\mathrm{Tr}(A) = \\cdots = \\mathrm{Tr}(A^n) = 0$. In contrast, over rings with zero divisors, a nilpotent matrix can have a *nonzero* trace. Yet **Almkvist's theorem** (`al-almkvist-theorem-nilpotent-traces`, 1973) shows that if $A^{k+1} = 0$, then $(\\mathrm{Tr}\\,A)^{nk+1} = 0$!",
+        "entry_ids": [
+          "al-trace-cayley-hamilton-theorem",
+          "al-trace-nilpotency-criterion",
+          "al-almkvist-theorem-nilpotent-traces",
+          "al-trace-of-adjugate"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2510.20689"
+        ],
+        "worksheet": {
+          "title": "Newton Identities & Nilpotency over Rings",
+          "instructions": "Pay close attention to whether $n!$ is invertible in the base ring $K$.",
+          "problems": [
+            {
+              "problem_id": "prb-al-tr-warmup",
+              "difficulty": "warm_up",
+              "prompt": "For $A \\in \\mathbb{Q}^{2 \\times 2}$ with $\\mathrm{Tr}(A) = 5$ and $\\mathrm{Tr}(A^2) = 13$, find $\\chi_A(t)$ and $\\det(A)$ using Trace Cayley–Hamilton.",
+              "hint": "Use $c_1 = -\\mathrm{Tr}(A)$ and $2c_2 + \\mathrm{Tr}(A)c_1 + \\mathrm{Tr}(A^2) = 0$.",
+              "answer": "$\\chi_A(t) = t^2 - 5t + 6$; $\\det(A) = 6$.",
+              "worked_solution": "With $c_0 = 1$: for $k = 1$, $c_1 = -\\mathrm{Tr}(A) = -5$. For $k = 2$, $2c_2 + 5(-5) + 13 = 0 \\implies 2c_2 = 12 \\implies c_2 = 6$. Thus $\\chi_A(t) = t^2 - 5t + 6 = (t-2)(t-3)$, and $\\det(A) = (-1)^2 c_2 = 6$."
+            },
+            {
+              "problem_id": "prb-al-tr-core",
+              "difficulty": "core",
+              "prompt": "Give a concrete $2 \\times 2$ counterexample over $K = \\mathbb{F}_2$ showing that $\\mathrm{Tr}(A) = \\mathrm{Tr}(A^2) = 0$ does *not* imply $A$ is nilpotent when $2$ is not invertible.",
+              "hint": "Take $A = I_2$ over $\\mathbb{F}_2$!",
+              "answer": "$A = I_2 \\in \\mathbb{F}_2^{2 \\times 2}$ has $\\mathrm{Tr}(I_2) = \\mathrm{Tr}(I_2^2) = 1 + 1 = 0$, yet $I_2^n = I_2 \\neq 0$.",
+              "worked_solution": "Over $\\mathbb{F}_2$, $I_2^k = I_2$ for all $k \\ge 1$, so $\\mathrm{Tr}(I_2^k) = 1 + 1 = 0$ in $\\mathbb{F}_2$ for every $k \\ge 1$. Yet $I_2$ is clearly not nilpotent since $I_2^n = I_2 \\neq 0$ for all $n$. This does not contradict the Trace Nilpotency Criterion because $2! I_2^2 = 2 I_2 = 0$ holds identically in $\\mathbb{F}_2$."
+            },
+            {
+              "problem_id": "prb-al-tr-stretch",
+              "difficulty": "stretch",
+              "prompt": "Over the ring $K = \\mathbb{Z}/4\\mathbb{Z}$, find a $2 \\times 2$ matrix $A$ with $A^2 = 0$ and $\\mathrm{Tr}(A) \\neq 0$. Verify Almkvist's theorem $(\\mathrm{Tr}\\,A)^{nk+1} = 0$ for your example.",
+              "hint": "Try a diagonal matrix with a single nonzero entry $2$ on the diagonal over $\\mathbb{Z}/4\\mathbb{Z}$.",
+              "answer": "$A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 0 \\end{pmatrix}$ over $\\mathbb{Z}/4\\mathbb{Z}$ satisfies $A^2 = 0$, $\\mathrm{Tr}(A) = 2 \\neq 0$, and $(\\mathrm{Tr}\\,A)^3 = 8 \\equiv 0 \\pmod 4$.",
+              "worked_solution": "Take $A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 0 \\end{pmatrix}$ over $K = \\mathbb{Z}/4\\mathbb{Z}$. Then $A^2 = \\begin{pmatrix} 4 & 0 \\\\ 0 & 0 \\end{pmatrix} \\equiv \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix} \\pmod 4$, so $A$ is nilpotent with $k = 1$ ($A^{k+1} = 0$). Its trace is $\\mathrm{Tr}(A) = 2 \\not\\equiv 0 \\pmod 4$. Here $n = 2$ and $k = 1$, so Almkvist's theorem predicts $(\\mathrm{Tr}\\,A)^{nk+1} = (\\mathrm{Tr}\\,A)^3 = 0$, and indeed $2^3 = 8 \\equiv 0 \\pmod 4$ (in fact $2^2 = 4 \\equiv 0$ already)."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-al-higher-categories-and-representations",
+    "title": "Representation Stability & Higher Categories",
+    "subtitle": "From FI-modules and KLR algebras to dg categories and stable ∞-categories",
+    "description": "A graduate course on the structural unification of modern algebra. Learners study how sequences of symmetric-group representations stabilize as FI-modules, how KLR algebras and crystal graphs govern modular representations of $\\Sigma_n$, how dg categories refine derived categories up to Morita equivalence, and how stable $\\infty$-categories generalize homological algebra to spectra.",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "course_level": "graduate",
+    "track": "Algebra & Symmetry",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Graduate algebra (modules, group representations, derived categories) and basic algebraic topology.",
+    "prerequisite_course_ids": [
+      "crs-al-roots-matrices-and-symmetry"
+    ],
+    "learning_outcomes": [
+      "Identify when a sequence of $S_n$-representations is representation stable via finite generation as an FI-module.",
+      "Describe the role of affine KLR algebras and crystal graphs in the modular representation theory of symmetric groups.",
+      "Distinguish dg Morita equivalence, topological Morita equivalence, and bare triangle equivalence of derived categories.",
+      "State the defining pullback-pushout axiom of a stable $\\infty$-category and Schwede–Shipley Morita theory."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-al-fi-modules-and-rep-stability",
+        "order_index": 1,
+        "title": "FI-Modules & Representation Stability",
+        "summary": "Unify entire towers of symmetric-group representations into a single functor from finite sets and injections.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Define an FI-module as a functor $\\mathbf{FI} \\to k\\text{-}\\mathbf{Mod}$ and extract its underlying $S_n$-representations $V_n$.",
+          "State the Church–Ellenberg–Farb equivalence between finite generation and representation stability in characteristic $0$.",
+          "Connect FI-modules to cohomology of configuration spaces and polynomial statistics over $\\mathbb{F}_q$."
+        ],
+        "motivation": "Throughout geometry and combinatorics, families of $S_n$-representations appear naturally as $n$ grows: the homology $H_i(\\mathrm{Conf}_n(M); \\mathbb{Q})$ of $n$ distinct points in a manifold, the diagonal coinvariant algebras, or the cohomology of moduli spaces $\\mathcal{M}_{g,n}$. Staring at each $S_n$ separately looks hopeless as $n \\to \\infty$. Church, Ellenberg, and Farb discovered that packaging all $V_n$ together into a *single module* over the category $\\mathbf{FI}$ of finite sets and injections turns wild infinite families into Noetherian, finitely generated objects!",
+        "common_example": {
+          "title": "The Standard Permutation FI-Module $V_n = k^n$",
+          "setup": "Define a functor $V : \\mathbf{FI} \\to k\\text{-}\\mathbf{Mod}$ sending a finite set $S$ to the free $k$-module $k[S]$ with basis $\\{e_s : s \\in S\\}$, and sending an injection $f : S \\hookrightarrow T$ to $e_s \\mapsto e_{f(s)}$.",
+          "steps": [
+            "Evaluate on $[n] = \\{1, \\ldots, n\\}$: $V_n = k^n$ is the defining permutation representation of $S_n = \\mathrm{Aut}_{\\mathbf{FI}}([n])$, which decomposes over $\\mathbb{Q}$ as $V_n = V_{(n)} \\oplus V_{(n-1, 1)}$.",
+            "Check finite generation: the single element $e_1 \\in V_1$ generates *every* $e_i \\in V_n$ via the injection $1 \\mapsto i$! Thus $V$ is finitely generated in degree $1$.",
+            "Check stability: for all $n \\ge 2$, the irreducible decomposition has *constant* multiplicities: one copy of $V_{(n)}$ and one copy of $V_{(n-1, 1)}$.",
+            "Compute the character $\\chi_{V_n}(\\sigma) = X_1(\\sigma)$ (the number of fixed points of $\\sigma$), a single *character polynomial* independent of $n$!"
+          ],
+          "takeaway": "A single generator in degree $1$ controls the entire infinite sequence of $S_n$-representations and forces its decomposition and character to stabilize."
+        },
+        "illustration": {
+          "title": "FI-Modules Bridge Topology, Algebra & Number Theory",
+          "caption": "Packaging $S_n$-representations as functors $\\mathbf{FI} \\to k\\text{-}\\mathbf{Mod}$ enables Noetherian finite generation, translating topological stability into asymptotic counts over finite fields $\\mathbb{F}_q$.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "fi",
+              "label": "FI-Module V",
+              "sublabel": "FI → k-Mod",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "fg",
+              "label": "Finite Generation",
+              "sublabel": "Noetherian over k",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "rs",
+              "label": "Rep. Stability",
+              "sublabel": "constant mult. c_λ",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "conf",
+              "label": "H^i(Conf_n(ℂ))",
+              "sublabel": "topological stability",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "fq",
+              "label": "Poly Stats / 𝔽_q",
+              "sublabel": "Lefschetz trace",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "fi",
+              "to": "fg",
+              "label": "Noetherianity",
+              "style": "solid"
+            },
+            {
+              "from": "fg",
+              "to": "rs",
+              "label": "iff (char 0)",
+              "style": "solid"
+            },
+            {
+              "from": "rs",
+              "to": "conf",
+              "label": "br-fa-036",
+              "style": "dashed"
+            },
+            {
+              "from": "rs",
+              "to": "fq",
+              "label": "br-fa-037",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Character of any f.g. FI-module is eventually a polynomial P(X₁, …, X_r) in cycle counts"
+          ]
+        },
+        "body_markdown": "The **representation stability framework** (`al-representation-stability-framework`) formalizes what it means for a sequence $\\{V_n\\}$ of $S_n$-representations with equivariant maps $\\varphi_n : V_n \\to V_{n+1}$ to settle down: for $n \\ge N$, $\\varphi_n$ is injective, the $S_{n+1}$-span of $\\varphi_n(V_n)$ is all of $V_{n+1}$, and the multiplicity of each padded irreducible $V(\\lambda)_n$ is independent of $n$. The **theory of FI-modules** (`al-fi-modules-theory`, Church–Ellenberg–Farb 2012) elevates these transition maps into a single functor $V : \\mathbf{FI} \\to k\\text{-}\\mathbf{Mod}$, where $\\mathbf{FI}$ is the category of finite sets and injections.\n\nIn characteristic $0$, the **finite generation vs. representation stability theorem** (`al-fi-finite-generation-vs-rep-stability`) proves an exact equivalence: an FI-module $V$ is finitely generated if and only if $\\{V_n\\}$ is representation stable with finite-dimensional pieces. Because FI-modules are Noetherian over any Noetherian ring $k$, subquotients of finitely generated FI-modules remain finitely generated! Combining this algebraic finiteness with the twisted Grothendieck–Lefschetz trace formula (`br-fa-036`) converts stability of $H^i(\\mathrm{Conf}_n(\\mathbb{C}); \\mathbb{Q})$ into striking asymptotic **stability of polynomial factorization statistics over $\\mathbb{F}_q$** (`br-fa-037`).",
+        "entry_ids": [
+          "al-representation-stability-framework",
+          "al-fi-modules-theory",
+          "al-fi-finite-generation-vs-rep-stability"
+        ],
+        "bridge_ids": [
+          "br-fa-036",
+          "br-fa-037"
+        ],
+        "paper_ids": [
+          "1404.4065"
+        ],
+        "worksheet": {
+          "title": "Working with FI-Modules & Character Polynomials",
+          "instructions": "Identify generators, degrees, and $S_n$-action formulas carefully.",
+          "problems": [
+            {
+              "problem_id": "prb-al-fi-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Let $V$ be the FI-module sending $S$ to $k[S]$ (free module on $S$). Compute the character $\\chi_{V_n}(\\sigma)$ in terms of the cycle-count function $X_1(\\sigma)$ (number of fixed points of $\\sigma$), and evaluate it for $\\sigma = (1\\,2) \\in S_5$.",
+              "hint": "The trace of a permutation matrix equals the number of basis elements fixed by $\\sigma$.",
+              "answer": "$\\chi_{V_n}(\\sigma) = X_1(\\sigma)$; for $\\sigma = (1\\,2) \\in S_5$, $\\chi_{V_5}((1\\,2)) = 3$.",
+              "worked_solution": "In the basis $\\{e_1, \\ldots, e_n\\}$, the matrix of $\\sigma$ has a $1$ in diagonal entry $(i, i)$ iff $\\sigma(i) = i$, and $0$ otherwise. Thus $\\chi_{V_n}(\\sigma) = |\\{i \\in [n] : \\sigma(i) = i\\}| = X_1(\\sigma)$. For $\\sigma = (1\\,2) \\in S_5$, the fixed points are $3, 4, 5$, so $\\chi_{V_5}((1\\,2)) = 3$."
+            },
+            {
+              "problem_id": "prb-al-fi-core",
+              "difficulty": "core",
+              "prompt": "Consider the exterior-square FI-module $W(S) = \\Lambda^2 k[S]$, with basis $\\{e_s \\wedge e_t : s \\neq t\\}$. Show that $W$ is generated in degree $2$ and compute its character polynomial in terms of $X_1$ and $X_2$ (number of 2-cycles).",
+              "hint": "Every basis element $e_s \\wedge e_t$ is the image of $e_1 \\wedge e_2$ under an injection $\\{1, 2\\} \\hookrightarrow S$. For the trace, a 2-element subset $\\{s, t\\}$ is fixed by $\\sigma$ either pointwise (sign $+1$) or swapped (sign $-1$).",
+              "answer": "Generated by $e_1 \\wedge e_2 \\in W([2])$; character is $\\binom{X_1}{2} - X_2$.",
+              "worked_solution": "For any finite set $S$ and any distinct $s, t \\in S$, the injection $f : \\{1, 2\\} \\hookrightarrow S$ sending $1 \\mapsto s, 2 \\mapsto t$ maps $e_1 \\wedge e_2 \\mapsto e_s \\wedge e_t$, so $W$ is generated by the single element $e_1 \\wedge e_2$ in degree $2$. For $\\sigma \\in S_n$, a basis vector $e_s \\wedge e_t$ contributes to $\\mathrm{tr}(\\sigma)$ only when $\\sigma(\\{s, t\\}) = \\{s, t\\}$: there are $\\binom{X_1(\\sigma)}{2}$ pairs fixed pointwise (each contributing $+1$) and $X_2(\\sigma)$ pairs swapped as a $2$-cycle (each sending $e_s \\wedge e_t \\mapsto e_t \\wedge e_s = -e_s \\wedge e_t$, contributing $-1$). Thus $\\chi_{W_n}(\\sigma) = \\binom{X_1(\\sigma)}{2} - X_2(\\sigma)$."
+            },
+            {
+              "problem_id": "prb-al-fi-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the *sign* representations $\\mathrm{sgn}_n$ (where $S_n$ acts by $\\pm 1$) cannot be given the structure of a finitely generated FI-module with nonzero transition maps $\\varphi_n : \\mathrm{sgn}_n \\to \\mathrm{sgn}_{n+1}$ for $n \\ge 2$.",
+              "hint": "Look at the stabilizer of $[n]$ inside $S_{n+1}$, or compare the irreducible partition $\\lambda_n = (1^n)$ with padded partitions!",
+              "answer": "A nonzero FI-transition map $\\varphi_n : \\mathrm{sgn}_n \\to \\mathrm{sgn}_{n+1}$ forces the transposition $(n+1, n+2)$ to act as $+1$ on the image (since it fixes $[n]$ pointwise!), contradicting $\\mathrm{sgn}_{n+2}((n+1, n+2)) = -1$.",
+              "worked_solution": "Consider the standard inclusion $\\iota : [n] \\hookrightarrow [n+2]$ and the transposition $\\tau = (n+1\\,n+2) \\in S_{n+2}$. Because $\\tau$ fixes every element of $[n]$, we have $\\tau \\circ \\iota = \\iota$ in $\\mathbf{FI}$. By functoriality of any FI-module $V$, for every $v \\in V_n$, $\\tau \\cdot \\iota_*(v) = (\\tau \\circ \\iota)_*(v) = \\iota_*(v)$. However, in the sign representation $\\mathrm{sgn}_{n+2}$, $\\tau$ multiplies by $-1$, so $-\\iota_*(v) = \\iota_*(v)$. In characteristic $\\neq 2$, this forces $\\iota_*(v) = 0$ for all $v \\in V_n$, so every composition of two transition maps is zero."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-klr-and-modular-sym-groups",
+        "order_index": 2,
+        "title": "KLR Algebras & Modular Representations of Symmetric Groups",
+        "summary": "Discover the hidden $\\mathbb{Z}$-grading and Lie-theoretic crystal graphs living inside $F\\Sigma_n$ in characteristic $p$.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain why the group algebra $F\\Sigma_n$ becomes non-semisimple in characteristic $p \\le n$.",
+          "Describe the generators (idempotents $1_{\\mathbf{i}}$, polynomial $y_r$, crossing $\\psi_r$) of an affine KLR algebra.",
+          "Summarize the Graded Isomorphism Theorem and the crystal graph realization of irreducible modular representations."
+        ],
+        "motivation": "Over $\\mathbb{C}$, the representation theory of the symmetric group $\\Sigma_n$ is completely semisimple and classified by Young diagrams. Switch to a field $F$ of prime characteristic $p > 0$ (such as $\\mathbb{F}_2$ or $\\mathbb{F}_3$), and the algebra $F\\Sigma_n$ suddenly breaks into tangled, non-semisimple blocks! For decades it seemed almost impossible to track the hidden structure, until Brundan–Kleshchev and Rouquier (2009) proved that every block of $F\\Sigma_n$ is *isomorphic* to a graded Khovanov–Lauda–Rouquier (KLR) algebra of affine type $A^{(1)}_{p-1}$!",
+        "common_example": {
+          "title": "Watching $F\\Sigma_2$ Lose Semisimplicity at $p = 2$",
+          "setup": "Compare $\\mathbb{C}\\Sigma_2$ with $\\mathbb{F}_2\\Sigma_2$, where $\\Sigma_2 = \\{1, s\\}$ with $s^2 = 1$.",
+          "steps": [
+            "Over $\\mathbb{C}$, the element $s$ has eigenvalues $+1$ and $-1$, giving orthogonal idempotents $e_+ = \\frac{1+s}{2}$ and $e_- = \\frac{1-s}{2}$. Thus $\\mathbb{C}\\Sigma_2 \\cong \\mathbb{C} \\times \\mathbb{C}$.",
+            "Over $\\mathbb{F}_2$, we cannot divide by $2$, and $(s - 1)^2 = s^2 - 2s + 1 = 1 + 1 = 0$!",
+            "Set $y = s - 1$: then $\\mathbb{F}_2\\Sigma_2 \\cong \\mathbb{F}_2[y]/(y^2)$, a local *non-semisimple* ring with a single simple module and a nilpotent radical $\\langle y \\rangle$.",
+            "Notice that $\\mathbb{F}_2[y]/(y^2)$ is naturally **$\\mathbb{Z}$-graded** with $\\deg(y) = 2$, the tiniest prototype of a cyclotomic KLR algebra!"
+          ],
+          "takeaway": "In characteristic $p$, $F\\Sigma_n$ carries a breathtaking hidden $\\mathbb{Z}$-grading made visible by the KLR presentation."
+        },
+        "illustration": {
+          "title": "From Symmetric Group Blocks to Crystal Graphs",
+          "caption": "Passing from the ungraded group algebra $F\\Sigma_n$ to its KLR presentation exposes a $\\mathbb{Z}$-grading and identifies the Grothendieck group and simple modules with affine type $A^{(1)}_{p-1}$ crystal theory.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "blk",
+              "label": "Block H_α of FΣ_n",
+              "sublabel": "char p > 0, non-semisimple",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.78,
+              "highlight": false
+            },
+            {
+              "id": "klr",
+              "label": "Affine KLR Algebra A_α",
+              "sublabel": "idempotents 1_i, y_r, ψ_r",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.56,
+              "highlight": true
+            },
+            {
+              "id": "iso",
+              "label": "Graded Isomorphism",
+              "sublabel": "H_α ≅ cyclotomic KLR",
+              "tier": 3,
+              "x": 0.68,
+              "y": 0.34,
+              "highlight": true
+            },
+            {
+              "id": "cry",
+              "label": "Crystal Graph B(Λ₀)",
+              "sublabel": "p-regular partitions / irreps",
+              "tier": 4,
+              "x": 0.86,
+              "y": 0.16,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "blk",
+              "to": "klr",
+              "label": "quotient presentation",
+              "style": "solid"
+            },
+            {
+              "from": "klr",
+              "to": "iso",
+              "label": "Brundan–Kleshchev / Rouquier",
+              "style": "solid"
+            },
+            {
+              "from": "iso",
+              "to": "cry",
+              "label": "ẽ_i, f̃_i via socles",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Every irreducible H_α-module is governed by the Kac–Moody crystal of affine type A_{p−1}^{(1)}"
+          ]
+        },
+        "body_markdown": "The **Khovanov–Lauda–Rouquier (KLR) algebra framework** (`al-klr-algebra-framework`, 2009) constructs a family of infinite-dimensional $\\mathbb{Z}$-graded algebras $A_\\alpha$ attached to any Cartan matrix. For symmetric groups in characteristic $p > 0$, the affine Cartan matrix of type $A^{(1)}_{p-1}$. Its generators are orthogonal word idempotents $\\{1_{\\mathbf{i}}\\mid \\mathbf{i} \\in \\alpha\\}$ (recording sequences of residues mod $p$), polynomial dots $\\{y_1, \\ldots, y_n\\}$ of degree $2$, and strand crossings $\\{\\psi_1, \\ldots, \\psi_{n-1}\\}$ satisfying diagrammatic braid and dot-sliding relations.\n\nThe **graded isomorphism theorem for blocks of symmetric groups** (`al-graded-isomorphism-theorem-klr`) proves that each block $H_\\alpha$ of $F\\Sigma_n$ is isomorphic to a finite-dimensional *cyclotomic quotient* of $A_\\alpha$, mapping the shifted Jucys–Murphy elements to $y_r$ and modified transpositions to $\\psi_r$. This brings the full power of graded representation theory and quantum groups into $F\\Sigma_n$. This leads to the **crystal graph realization of irreducible modular representations** (`al-crystal-structure-symmetric-group-irreps`, Kleshchev–Grojnowski), where the isomorphism classes of simple modules across all $n$ form the highest-weight crystal $B(\\Lambda_0)$ for $\\widehat{\\mathfrak{sl}}_p$!",
+        "entry_ids": [
+          "al-klr-algebra-framework",
+          "al-graded-isomorphism-theorem-klr",
+          "al-crystal-structure-symmetric-group-irreps"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "1405.3326"
+        ],
+        "worksheet": {
+          "title": "Blocks, Grading & Crystal Operators",
+          "instructions": "Work explicitly with relations and check degrees where applicable.",
+          "problems": [
+            {
+              "problem_id": "prb-al-klr-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Verify that for $p = 2$, the group algebra $\\mathbb{F}_2\\Sigma_2$ is isomorphic to the truncated polynomial ring $\\mathbb{F}_2[y]/(y^2)$ under $s \\mapsto 1 + y$.",
+              "hint": "Compute $(1 + y)^2$ in characteristic $2$.",
+              "answer": "$(1 + y)^2 = 1 + 2y + y^2 = 1 + 0 = 1$ in $\\mathbb{F}_2[y]/(y^2)$, matching $s^2 = 1$.",
+              "worked_solution": "Define the $\\mathbb{F}_2$-algebra homomorphism $\\Phi : \\mathbb{F}_2\\Sigma_2 \\to \\mathbb{F}_2[y]/(y^2)$ by $\\Phi(1) = 1$ and $\\Phi(s) = 1 + y$. Check the defining relation: $\\Phi(s)^2 = (1 + y)^2 = 1 + 2y + y^2 = 1$ because $2 = 0$ in $\\mathbb{F}_2$ and $y^2 = 0$ in the quotient. Thus $\\Phi$ is well-defined. Its inverse sends $y \\mapsto s - 1$, since $(s - 1)^2 = s^2 - 2s + 1 = 0$ in $\\mathbb{F}_2\\Sigma_2$. Hence $\\Phi$ is an isomorphism."
+            },
+            {
+              "problem_id": "prb-al-klr-core",
+              "difficulty": "core",
+              "prompt": "Explain conceptually why the residue sequence $\\mathbf{i} = (i_1, \\ldots, i_n) \\in (\\mathbb{Z}/p\\mathbb{Z})^n$ defines a *weight* in the KLR algebra, and why two blocks $H_\\alpha$ and $H_\\beta$ with different sums of residues $\\alpha \\neq \\beta$ share no homomorphisms.",
+              "hint": "Think about orthogonal idempotents $1_{\\mathbf{i}} 1_{\\mathbf{j}} = \\delta_{\\mathbf{i}, \\mathbf{j}} 1_{\\mathbf{i}}$ acting on generalized eigenspaces of Jucys–Murphy elements.",
+              "answer": "Different residue multisets $\\alpha \\neq \\beta$ correspond to orthogonal central block idempotents $e_\\alpha e_\\beta = 0$, decomposing $F\\Sigma_n = \\bigoplus_\\alpha H_\\alpha$.",
+              "worked_solution": "In characteristic $p$, the Jucys–Murphy elements $L_1, \\ldots, L_n$ commute and have eigenvalues in $\\mathbb{Z}/p\\mathbb{Z}$ (the $p$-residues of boxes in a Young diagram). The idempotent $1_{\\mathbf{i}}$ projects onto the simultaneous generalized eigenspace for eigenvalues $(i_1, \\ldots, i_n)$. The symmetric functions of $L_1, \\ldots, L_n$ are central in $F\\Sigma_n$, so they can only see the *unordered multiset* (weight $\\alpha \\in Q_+$) of eigenvalues. Thus $e_\\alpha = \\sum_{\\mathbf{i} \\in \\alpha} 1_{\\mathbf{i}}$ are orthogonal central idempotents, splitting $F\\Sigma_n = \\bigoplus_\\alpha H_\\alpha$ into non-interacting blocks."
+            },
+            {
+              "problem_id": "prb-al-klr-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the KLR grading explain why the category of $F\\Sigma_n$-modules admits *graded lifts* of simple modules and projective indecomposable modules, even though $F\\Sigma_n$ itself was originally presented without a grading?",
+              "hint": "Compare the ungraded presentation (generators $s_r$ with $s_r^2 = 1$, which is NOT homogeneous!) to the KLR presentation (homogeneous relations in $1_{\\mathbf{i}}, y_r, \\psi_r$).",
+              "answer": "The classical relation $s_r^2 = 1$ mixes degree $2$ and degree $0$, hiding the grading; rewriting via the KLR isomorphism replaces it with strictly homogeneous relations.",
+              "worked_solution": "In the Coxeter presentation of $F\\Sigma_n$, setting $\\deg(s_r) > 0$ fails immediately because $s_r^2 = 1$ equates positive degree with degree $0$. For example, in $\\mathbb{F}_2\\Sigma_2$, $s^2 = 1$ hides the grading, whereas the change of variable $y = s - 1$ turns it into $y^2 = 0$, which is homogeneous of degree $4$ when $\\deg(y) = 2$! The Brundan–Kleshchev / Rouquier isomorphism performs the analogous non-trivial change of generators on every block $H_\\alpha$, producing strictly homogeneous KLR relations. Once $H_\\alpha$ is $\\mathbb{Z}$-graded, graded module theory equips simple and projective indecomposable modules with canonical graded lifts (up to shift)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-dg-categories-and-morita",
+        "order_index": 3,
+        "title": "Differential Graded Categories & Derived Morita Theory",
+        "summary": "Fix the notorious defects of triangulated categories by keeping chain-level homomorphisms intact.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Define a differential graded (dg) category as a category enriched in chain complexes.",
+          "Explain what a dg Morita equivalence is and how it compares to a bare triangle equivalence.",
+          "State the Dugger–Shipley strict separation between dg Morita, topological Morita, and triangle equivalence."
+        ],
+        "motivation": "Triangulated categories, such as derived categories $D(A)$ of rings or schemes, are indispensable in modern algebra and algebraic geometry, yet they have a famous flaw: taking the cone of a morphism is *not functorial*, and you cannot glue derived categories on open covers! Passing to **differential graded (dg) categories** cures all of these illnesses at once by remembering the actual *chain complexes* of morphisms rather than collapsing them prematurely to cohomology.",
+        "common_example": {
+          "title": "Viewing a DG Algebra as a One-Object DG Category",
+          "setup": "Let $(A, d)$ be a differential graded $k$-algebra (e.g., the de Rham complex $\\Omega^*(M)$ of a smooth manifold $M$, or a ring $R$ concentrated in degree $0$).",
+          "steps": [
+            "Form a dg category $\\mathcal{A}$ with a single object $\\star$.",
+            "Set the Hom chain complex to be $\\mathcal{A}(\\star, \\star) = (A, d)$.",
+            "Define composition $\\mathcal{A}(\\star, \\star) \\otimes_k \\mathcal{A}(\\star, \\star) \\to \\mathcal{A}(\\star, \\star)$ as the multiplication of $A$; the graded Leibniz rule $d(ab) = (da)b + (-1)^{|a|}a(db)$ says *precisely* that composition is a chain map!",
+            "Then a dg functor $\\mathcal{A}^{\\mathrm{op}} \\to \\mathcal{C}_{\\mathrm{dg}}(k)$ is literally a right dg $A$-module."
+          ],
+          "takeaway": "DG categories are simultaneously 'rings with many objects' and the chain-level enhancements that restore functoriality to homological algebra."
+        },
+        "illustration": {
+          "title": "Hierarchy of Derived Equivalences (Dugger–Shipley)",
+          "caption": "Passing from dg categories to ring spectra to bare triangulated categories forgets progressively more homotopy coherence; Dugger–Shipley proved both implications are strict.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "dg",
+              "label": "DG Morita Equivalence",
+              "sublabel": "D_dg(A) ≃ D_dg(B) in Hmo",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.34,
+              "highlight": true
+            },
+            {
+              "id": "top",
+              "label": "Topological Morita",
+              "sublabel": "Mod_{HA} ≃_Q Mod_{HB}",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.34,
+              "highlight": true
+            },
+            {
+              "id": "tri",
+              "label": "Triangle Equivalence",
+              "sublabel": "D(A) ≃ D(B)",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.34,
+              "highlight": false
+            },
+            {
+              "id": "ainf",
+              "label": "A_∞-Categories",
+              "sublabel": "relaxed associativity",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.74,
+              "highlight": false
+            },
+            {
+              "id": "fm",
+              "label": "Derived Fourier–Mukai",
+              "sublabel": "Fun_c(D_dg(X), D_dg(Y)) ≃ D_dg(X×Y)",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.74,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "dg",
+              "to": "top",
+              "label": "⇒ (strict)",
+              "style": "solid"
+            },
+            {
+              "from": "top",
+              "to": "tri",
+              "label": "⇒ (strict)",
+              "style": "solid"
+            },
+            {
+              "from": "ainf",
+              "to": "dg",
+              "label": "br-ag-028",
+              "style": "dashed"
+            },
+            {
+              "from": "dg",
+              "to": "fm",
+              "label": "Toën (br-ag-035)",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Algebraic K-theory and cyclic homology are invariants of Hmo (dg Morita), not bare D(A)!"
+          ]
+        },
+        "body_markdown": "A **differential graded (dg) category** (`al-differential-graded-categories`) over a commutative ring $k$ is a category enriched over the symmetric monoidal category of chain complexes of $k$-modules. Hom-objects are chain complexes, identities are degree-$0$ cocycles, and composition satisfies the graded Leibniz rule. Relaxing strict associativity to coherent higher homotopies leads directly to $A_\\infty$-categories (`br-ag-028`), which share the same underlying homotopy theory.\n\nIn classical ring theory, two rings are Morita equivalent if their module categories are equivalent. Lifting this idea to derived categories gives the **DG Morita equivalence theorem** (`al-dg-morita-equivalence`, Keller 1994): two small dg categories $\\mathcal{A}$ and $\\mathcal{B}$ are dg Morita equivalent when their dg-derived categories are connected by derived tensor functors, or equivalently when they are isomorphic in Tabuada's Morita homotopy category $\\mathrm{Hmo}$. Importantly, invariants like algebraic $K$-theory and cyclic homology live at this enhanced level. The **Dugger–Shipley theorem** (`al-dugger-shipley-topological-morita-separation`) proves that the hierarchy is *strict*: dg Morita equivalence $\\implies$ topological Morita equivalence (of Eilenberg–MacLane ring spectra $HA$ and $HB$) $\\implies$ triangle equivalence $D(A) \\simeq D(B)$, and *neither* arrow reverses! Meanwhile, Toën's derived Fourier–Mukai theorem (`br-ag-035`) shows that dg enhancements make mapping categories behave like geometric products: $\\mathbf{R}\\mathrm{Hom}_c(D_{\\mathrm{dg}}(X), D_{\\mathrm{dg}}(Y)) \\simeq D_{\\mathrm{dg}}(X \\times_k Y)$.",
+        "entry_ids": [
+          "al-differential-graded-categories",
+          "al-dg-morita-equivalence",
+          "al-dugger-shipley-topological-morita-separation"
+        ],
+        "bridge_ids": [
+          "br-ag-028",
+          "br-ag-035"
+        ],
+        "paper_ids": [
+          "W2063619670"
+        ],
+        "worksheet": {
+          "title": "DG Categories & Morita Enhancements",
+          "instructions": "Verify sign conventions carefully when working with the graded Leibniz rule.",
+          "problems": [
+            {
+              "problem_id": "prb-al-dg-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Check that for a one-object dg category with Hom complex $(A, d)$, the condition that multiplication $\\mu : A \\otimes_k A \\to A$ is a chain map reproduces the graded Leibniz rule.",
+              "hint": "Recall the differential on the tensor product complex: $d_{A \\otimes A}(a \\otimes b) = da \\otimes b + (-1)^{|a|} a \\otimes db$.",
+              "answer": "$d(\\mu(a \\otimes b)) = \\mu(d_{A \\otimes A}(a \\otimes b))$ literally reads $d(ab) = (da)b + (-1)^{|a|} a(db)$.",
+              "worked_solution": "A linear map $\\mu : A \\otimes_k A \\to A$ of degree $0$ is a chain map iff $d_A \\circ \\mu = \\mu \\circ d_{A \\otimes A}$. Evaluating both sides on a homogeneous pure tensor $a \\otimes b$ gives $d_A(ab)$ on the left and $\\mu(da \\otimes b + (-1)^{|a|} a \\otimes db) = (da)b + (-1)^{|a|} a(db)$ on the right. Thus $\\mu$ being a chain map is literally equivalent to the graded Leibniz rule."
+            },
+            {
+              "problem_id": "prb-al-dg-core",
+              "difficulty": "core",
+              "prompt": "Explain why two dg algebras $A, B$ being dg Morita equivalent preserves Hochschild homology $HH_*(A) \\cong HH_*(B)$ and algebraic $K$-theory $K_*(A) \\cong K_*(B)$, whereas a bare triangle equivalence $D(A) \\simeq D(B)$ does not automatically suffice.",
+              "hint": "How are $HH_*(A)$ and $K_*(A)$ defined? They require functorial cones/colimits or bimodules (chain-level data), not just the triangulated homotopy category.",
+              "answer": "Invariants like $K$-theory and Hochschild homology are localizing invariants on $\\mathrm{Hmo}$ that depend on chain-level gluing (functorial cones), which is lost when passing to the triangulated category $D(A)$.",
+              "worked_solution": "In a bare triangulated category $D(A)$, the cone construction is only defined up to *non-canonical* isomorphism, and morphism sets are already replaced by cohomology groups $\\mathrm{Ext}^*(M, N)$. Constructions such as Waldhausen's $S_\\bullet$-construction (for algebraic $K$-theory) and the cyclic bar complex (for Hochschild/cyclic homology) require coherent diagrams and functorial cofibers at the chain level. Because dg Morita equivalence retains the entire dg enhancement (isomorphism in $\\mathrm{Hmo}$), both $K$-theory and cyclic homology are strictly invariant under it, whereas a bare triangle equivalence can destroy them."
+            },
+            {
+              "problem_id": "prb-al-dg-stretch",
+              "difficulty": "stretch",
+              "prompt": "Given a dg category $\\mathcal{A}$, describe its *homotopy category* $H^0(\\mathcal{A})$ (objects and morphisms). Prove that if $F : \\mathcal{A} \\to \\mathcal{B}$ is a quasi-equivalence of dg categories, then $H^0(F) : H^0(\\mathcal{A}) \\to H^0(\\mathcal{B})$ is an ordinary equivalence of categories.",
+              "hint": "A dg functor $F$ is a quasi-equivalence if $F_{X,Y} : \\mathcal{A}(X, Y) \\to \\mathcal{B}(FX, FY)$ is a quasi-isomorphism for all $X, Y$, and $H^0(F)$ is essentially surjective.",
+              "answer": "$H^0(\\mathcal{A})$ has the same objects as $\\mathcal{A}$ and Hom-sets $H^0(\\mathcal{A}(X, Y))$; a quasi-isomorphism induces an isomorphism on $H^0$, making $H^0(F)$ fully faithful and essentially surjective.",
+              "worked_solution": "Define $H^0(\\mathcal{A})$ to have $\\mathrm{Ob}(H^0(\\mathcal{A})) = \\mathrm{Ob}(\\mathcal{A})$ and $\\mathrm{Hom}_{H^0(\\mathcal{A})}(X, Y) = H^0(\\mathcal{A}(X, Y))$ (degree-$0$ cocycles modulo degree-$0$ coboundaries). Composition is well-defined by the graded Leibniz rule. If $F : \\mathcal{A} \\to \\mathcal{B}$ is a quasi-equivalence, then for all $X, Y \\in \\mathcal{A}$, the chain map $F_{X,Y} : \\mathcal{A}(X, Y) \\to \\mathcal{B}(FX, FY)$ induces an isomorphism on all cohomology groups $H^n$, in particular on $H^0$, so $H^0(F)$ is fully faithful. By definition of quasi-equivalence, $H^0(F)$ is also essentially surjective. Hence $H^0(F)$ is an equivalence of ordinary categories."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-al-stable-infinity-and-higher-algebra",
+        "order_index": 4,
+        "title": "Stable ∞-Categories & Higher Categorical Algebra",
+        "summary": "Unify homotopy theory and homological algebra by replacing abelian groups with spectra and rings with $E_\\infty$-ring spectra.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "State Grothendieck's Homotopy Hypothesis connecting spaces and $\\infty$-groupoids.",
+          "Define a stable $\\infty$-category via the equivalence of pullback (cartesian) and pushout (cocartesian) squares.",
+          "State Schwede–Shipley Morita theory and explain how Dold–Kan connects chain complexes to spectra."
+        ],
+        "motivation": "Classical algebra lives inside the category of abelian groups, where addition is strictly associative and commutative. Algebraic topology lives inside the category of spaces, where equalities are replaced by homotopies. **Higher categorical algebra**, pioneered by Quillen, Boardman–Vogt, Rezk, Joyal, and Lurie, fuses the two worlds completely. By replacing sets with spaces (or $\\infty$-groupoids), ordinary rings generalize to *ring spectra*, modules generalize to *module spectra*, and homological algebra becomes *stable homotopy theory*.",
+        "common_example": {
+          "title": "The Fiber–Cofiber Square in a Stable $\\infty$-Category",
+          "setup": "Let $\\mathcal{C}$ be a pointed $\\infty$-category with zero object $0$, and consider a commutative square with top-left $X$, top-right $Y$, bottom-left $0$, and bottom-right $Z$.",
+          "steps": [
+            "If the square is a *pullback* (cartesian), then $X$ is called the **fiber** of $f : Y \\to Z$, written $X = \\mathrm{fib}(f)$.",
+            "If the square is a *pushout* (cocartesian), then $Z$ is called the **cofiber** of $g : X \\to Y$, written $Z = \\mathrm{cofib}(g)$.",
+            "In a **stable** $\\infty$-category (like spectra $\\mathrm{Sp}$ or the $\\infty$-derived category $\\mathcal{D}(\\mathbb{Z})$), these two notions coincide: a square is a pullback *if and only if* it is a pushout!",
+            "Applying this to $X \\to 0 \\to \\Sigma X$ yields the suspension $\\Sigma X \\simeq \\mathrm{cofib}(X \\to 0)$ and loop object $\\Omega Z \\simeq \\mathrm{fib}(0 \\to Z)$, making $\\Sigma$ and $\\Omega$ inverse equivalences!"
+          ],
+          "takeaway": "Stability turns every fiber sequence into a cofiber sequence, automatically putting a triangulated structure on the homotopy category $h\\mathcal{C}$."
+        },
+        "illustration": {
+          "title": "The Cartesian = Cocartesian Square & Higher Algebra",
+          "caption": "In a stable $\\infty$-category, exact triangles come from squares that are simultaneously pullbacks and pushouts. Schwede–Shipley then identifies compactly generated stable $\\infty$-categories with module spectra.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "x",
+              "label": "X = fib(f)",
+              "sublabel": "object",
+              "tier": 1,
+              "x": 0.22,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "y",
+              "label": "Y",
+              "sublabel": "object",
+              "tier": 2,
+              "x": 0.76,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "z0",
+              "label": "0",
+              "sublabel": "zero object",
+              "tier": 1,
+              "x": 0.22,
+              "y": 0.74,
+              "highlight": false
+            },
+            {
+              "id": "z",
+              "label": "Z = cofib(g)",
+              "sublabel": "object",
+              "tier": 2,
+              "x": 0.76,
+              "y": 0.74,
+              "highlight": true
+            },
+            {
+              "id": "mid",
+              "label": "pb ⟺ po",
+              "sublabel": "stability axiom",
+              "tier": 3,
+              "x": 0.49,
+              "y": 0.51,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "x",
+              "to": "y",
+              "label": "g",
+              "style": "solid"
+            },
+            {
+              "from": "x",
+              "to": "z0",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "y",
+              "to": "z",
+              "label": "f",
+              "style": "solid"
+            },
+            {
+              "from": "z0",
+              "to": "z",
+              "label": "",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Dold–Kan (br-ag-037): connective chain complexes ≃ simplicial abelian groups",
+            "Grothendieck Homotopy Hypothesis (br-fa-001): spaces ≃ ∞-groupoids"
+          ]
+        },
+        "body_markdown": "The conceptual foundation of **higher categorical algebra** (`al-higher-categorical-algebra`) is **Grothendieck's Homotopy Hypothesis** (`al-grothendieck-homotopy-hypothesis`, `br-fa-001`): the $\\infty$-category $\\mathcal{S}$ of spaces (modeled by Kan complexes) is equivalent to the $\\infty$-category of $\\infty$-groupoids, categories in which every morphism at every level is invertible up to higher homotopy. Through the **Dold–Kan correspondence** (`br-ag-037`), connective chain complexes match simplicial abelian groups, seamlessly linking classical homological algebra with simplicial homotopy theory.\n\nA **stable $\\infty$-category** (`al-stable-infinity-categories`) is a pointed $\\infty$-category admitting finite limits and colimits in which a commutative square is a pullback if and only if it is a pushout. This single, breathtakingly clean axiom replaces the messy octahedral axiom of triangulated categories, ensures that the suspension functor $\\Sigma$ is an equivalence with inverse $\\Omega$, and equips every stable $\\infty$-category with spectral mapping spaces $\\mathrm{Map}_{\\mathcal{C}}(X, Y) \\in \\mathrm{Sp}$. Finally, **Schwede–Shipley Morita theory** (`al-schwede-shipley-morita-theory`) proves the ultimate generalization of classical Morita theory: a presentable stable $\\infty$-category $\\mathcal{C}$ is compactly generated by a single object $P$ if and only if $\\mathrm{Map}_{\\mathcal{C}}(P, -) : \\mathcal{C} \\xrightarrow{\\sim} \\mathrm{RMod}_{\\mathrm{End}_{\\mathcal{C}}(P)}$ is an equivalence of $\\infty$-categories!",
+        "entry_ids": [
+          "al-grothendieck-homotopy-hypothesis",
+          "al-stable-infinity-categories",
+          "al-schwede-shipley-morita-theory",
+          "al-higher-categorical-algebra"
+        ],
+        "bridge_ids": [
+          "br-fa-001",
+          "br-ag-037"
+        ],
+        "paper_ids": [
+          "1907.02904"
+        ],
+        "worksheet": {
+          "title": "Stability, Loops & Higher Morita Theory",
+          "instructions": "Reason directly from the universal properties of pullback/pushout squares.",
+          "problems": [
+            {
+              "problem_id": "prb-al-inf-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In a stable $\\infty$-category $\\mathcal{C}$, consider the square with vertices $X$ (top-left), $0$ (top-right), $0$ (bottom-left), and $Y$ (bottom-right). Identify $Y$ as a suspension of $X$ and $X$ as a loop object of $Y$, using the stability axiom.",
+              "hint": "Recall $\\Sigma X = 0 \\sqcup_X 0$ (pushout) and $\\Omega Y = 0 \\times_Y 0$ (pullback).",
+              "answer": "$Y \\simeq \\Sigma X$ and $X \\simeq \\Omega Y$, so $\\Omega(\\Sigma X) \\simeq X$ and $\\Sigma(\\Omega Y) \\simeq Y$.",
+              "worked_solution": "In any pointed $\\infty$-category, the suspension $\\Sigma X$ is defined as the pushout of $0 \\leftarrow X \\to 0$, and the loop object $\\Omega Y$ is defined as the pullback of $0 \\to Y \\leftarrow 0$. By stability, a square with vertices $(X, 0, 0, Y)$ is a pushout if and only if it is a pullback. Thus starting with $X$ and forming the pushout gives $Y = \\Sigma X$, and reading the same square as a pullback gives $X \\simeq \\Omega(\\Sigma X)$. Dually, starting with $Y$ yields $\\Sigma(\\Omega Y) \\simeq Y$."
+            },
+            {
+              "problem_id": "prb-al-inf-core",
+              "difficulty": "core",
+              "prompt": "Using the Schwede–Shipley theorem, what is $\\mathrm{End}_{\\mathrm{Sp}}(\\mathbb{S})$ for the compact generator $\\mathbb{S}$ (the sphere spectrum) of the stable $\\infty$-category of spectra $\\mathrm{Sp}$? What does the equivalence say about $\\mathrm{Sp}$?",
+              "hint": "Recall $\\mathrm{Map}_{\\mathrm{Sp}}(\\mathbb{S}, X) \\simeq X$ for every spectrum $X$.",
+              "answer": "$\\mathrm{End}_{\\mathrm{Sp}}(\\mathbb{S}) \\simeq \\mathbb{S}$, so $\\mathrm{Sp} \\simeq \\mathrm{RMod}_{\\mathbb{S}}$ plays the exact role of $\\mathrm{Ab} = \\mathrm{Mod}_{\\mathbb{Z}}$.",
+              "worked_solution": "Because the sphere spectrum $\\mathbb{S}$ is the tensor unit of $\\mathrm{Sp}$, mapping out of $\\mathbb{S}$ is the identity functor: $\\mathrm{Map}_{\\mathrm{Sp}}(\\mathbb{S}, X) \\simeq X$. In particular, $\\mathrm{End}_{\\mathrm{Sp}}(\\mathbb{S}) \\simeq \\mathbb{S}$. Since $\\mathbb{S}$ is a compact generator of $\\mathrm{Sp}$, Schwede–Shipley gives the tautological equivalence $\\mathrm{Sp} \\simeq \\mathrm{RMod}_{\\mathbb{S}}$, which explains why spectra are 'higher abelian groups' and $\\mathbb{S}$ is the 'higher integers'!"
+            },
+            {
+              "problem_id": "prb-al-inf-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the category $\\mathcal{S}_*$ of pointed *spaces* is NOT a stable $\\infty$-category, using the failure of $\\Sigma \\dashv \\Omega$ to be an equivalence on the sphere $S^1$.",
+              "hint": "Compare $\\pi_2(S^1)$ with $\\pi_2(\\Omega \\Sigma S^1) = \\pi_2(\\Omega S^2) \\cong \\pi_3(S^2)$.",
+              "answer": "$\\pi_2(S^1) = 0$, whereas $\\pi_2(\\Omega\\Sigma S^1) = \\pi_2(\\Omega S^2) = \\pi_3(S^2) \\cong \\mathbb{Z}$ (generated by the Hopf fibration), so $S^1 \\not\\simeq \\Omega\\Sigma S^1$.",
+              "worked_solution": "If $\\mathcal{S}_*$ were stable, the unit map $X \\to \\Omega \\Sigma X$ would be a homotopy equivalence for every pointed space $X$. Take $X = S^1$, so $\\Sigma S^1 \\simeq S^2$. Compute the second homotopy group of both sides: $\\pi_2(S^1) = 0$ (since the universal cover of $S^1$ is the contractible line $\\mathbb{R}$), whereas $\\pi_2(\\Omega S^2) \\cong \\pi_3(S^2) \\cong \\mathbb{Z}$ (generated by the Hopf map $\\eta : S^3 \\to S^2$). Since $0 \\not\\cong \\mathbb{Z}$, $S^1$ and $\\Omega\\Sigma S^1$ are not equivalent, proving $\\mathcal{S}_*$ is unstable."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

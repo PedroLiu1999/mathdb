@@ -1,0 +1,1134 @@
+[
+  {
+    "course_id": "crs-tp-fixed-points-to-index",
+    "title": "From Fixed Points to Global Index Theory",
+    "subtitle": "Topological invariants from Brouwer and Borsuk–Ulam to Lefschetz traces and the Atiyah–Singer index theorem",
+    "description": "This undergraduate-friendly course traces one of the most thrilling arcs in topology: how continuous maps force fixed points, antipodal coincidences, and exact counts of PDE solutions. Starting from Brouwer's disk theorem and Borsuk–Ulam's weather prediction, you will climb through Lefschetz's alternating trace formula and Hirzebruch's signature theorem to arrive at the crown jewel of 20th-century geometry: the Atiyah–Singer index theorem.",
+    "primary_field": "Topology & Geometry",
+    "course_level": "undergraduate",
+    "track": "Topology & Geometry",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Multivariable calculus, linear algebra (traces, determinants, kernels/cokernels), and basic point-set topology or curiosity about continuous maps.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Prove the Brouwer fixed point theorem from the no-retraction theorem and generalize it to Kakutani's set-valued version.",
+      "Apply the Borsuk–Ulam theorem to solve fair-division and sphere-covering problems.",
+      "Compute the Lefschetz number of a continuous self-map from its induced action on homology.",
+      "Explain the analytic index of an elliptic operator and how Atiyah–Singer equates it to a topological characteristic-class integral."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-tp-brouwer-and-no-retraction",
+        "order_index": 1,
+        "title": "The Brouwer Fixed Point Theorem and Continuous Deformations",
+        "summary": "Discover why stirring a cup of coffee always leaves at least one molecule in its original spot, and how this single topological principle extends to game theory via Kakutani.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Deduce the Brouwer fixed point theorem on $B^d$ from the non-existence of a continuous retraction $B^d \\to S^{d-1}$.",
+          "Prove the 1-dimensional case directly using the Intermediate Value Theorem.",
+          "Explain how Kakutani's theorem relaxes single-valued maps to convex set-valued correspondences."
+        ],
+        "motivation": "Imagine crumpling a sheet of paper and laying it flat back onto the exact spot where it started. Brouwer's fixed point theorem guarantees that at least one point on the paper sits directly above its original location, no matter how wildly you fold, shrink, or twist it, as long as you don't tear it. This deceptively simple fact underpins Nash equilibria in economics, existence of PDE solutions, and combinatorial lemmas.",
+        "common_example": {
+          "title": "From Fixed-Point-Free Map to Impossible Retraction",
+          "setup": "Suppose for contradiction that a continuous map $f: B^d \\to B^d$ has NO fixed point, meaning $f(x) \\ne x$ for every $x$ in the closed unit ball $B^d$.",
+          "steps": [
+            "For each $x \\in B^d$, draw the ray starting at $f(x)$ and passing through $x$. Since $f(x) \\ne x$, this ray has a well-defined direction $v(x) = x - f(x) \\ne 0$.",
+            "Define $r(x)$ to be the unique point where this ray hits the boundary sphere $S^{d-1}$: $r(x) = f(x) + t(x)(x - f(x))$ with $t(x) > 0$ solving $\\|r(x)\\|^2 = 1$.",
+            "Because the quadratic equation for $t(x)$ has a strictly positive discriminant and continuous coefficients, $r: B^d \\to S^{d-1}$ is continuous.",
+            "If $x \\in S^{d-1}$, the ray hits the boundary right at $x$ (so $t(x) = 1$ and $r(x) = x$). Thus $r$ is a continuous retraction of $B^d$ onto its boundary $S^{d-1}$, contradicting topology ($\\pi_{d-1}(S^{d-1}) \\cong \\mathbb{Z}$ while $\\pi_{d-1}(B^d) = 0$)!"
+          ],
+          "takeaway": "A fixed-point-free self-map of a disk would let you stretch the disk continuously onto its rim without moving the rim, which is topologically impossible."
+        },
+        "illustration": {
+          "title": "The Ray-Projection Retraction Construction on B^2",
+          "caption": "If f(x) ≠ x everywhere on the unit disk B^2, shooting a ray from f(x) through x lands continuously on the boundary circle S^1, keeping boundary points fixed.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "fx",
+              "label": "f(x)",
+              "sublabel": "image in B^2",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.62,
+              "highlight": false
+            },
+            {
+              "id": "x",
+              "label": "x",
+              "sublabel": "input in B^2",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.48,
+              "highlight": true
+            },
+            {
+              "id": "rx",
+              "label": "r(x) ∈ S^1",
+              "sublabel": "boundary hit",
+              "tier": 3,
+              "x": 0.78,
+              "y": 0.32,
+              "highlight": true
+            },
+            {
+              "id": "center",
+              "label": "0",
+              "sublabel": "origin of disk",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "fx",
+              "to": "x",
+              "label": "v = x - f(x)",
+              "style": "solid"
+            },
+            {
+              "from": "x",
+              "to": "rx",
+              "label": "extend ray",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Brouwer Fixed Point Theorem** (1911) states that every continuous map $f: B^d \\to B^d$ of the closed $d$-dimensional unit ball to itself possesses at least one fixed point $x_0 \\in B^d$ satisfying $f(x_0) = x_0$. Because homeomorphisms preserve the existence of fixed points, the theorem applies equally to any compact convex subset of $\\mathbb{R}^d$, such as a simplex $\\Delta^d$ or a closed cube $[0, 1]^d$.\n\nIn dimension $d = 1$, $B^1 = [-1, 1]$ and Brouwer follows directly from the Intermediate Value Theorem applied to $g(x) = f(x) - x$. In higher dimensions, the ray-projection argument above reduces Brouwer cleanly to the no-retraction theorem, which follows from homology (the identity map on $H_{d-1}(S^{d-1}) \\cong \\mathbb{Z}$ cannot factor through $H_{d-1}(B^d) = 0$).\n\nWhen players in a game choose *mixed* best responses, a single optimal strategy may split into a convex set of equally good strategies. The **Kakutani Fixed Point Theorem** extends Brouwer from continuous functions to upper hemicontinuous set-valued maps $F: B^d \\rightrightarrows B^d$ with nonempty compact convex values, guaranteeing a point $x_0$ with $x_0 \\in F(x_0)$. This is the exact tool John Nash used to prove the existence of Nash equilibria in finite games.",
+        "entry_ids": [
+          "tp-brouwer-fixed-point-theorem",
+          "tp-kakutani-fixed-point-theorem"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "1409.7890"
+        ],
+        "worksheet": {
+          "title": "Fixed Points & Retractions",
+          "instructions": "Test the hypotheses of Brouwer's theorem and work with the ray retraction and Kakutani's correspondence.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-brouwer-1d",
+              "difficulty": "warm_up",
+              "prompt": "Prove the 1-dimensional Brouwer fixed point theorem: every continuous map $f: [0, 1] \\to [0, 1]$ has a fixed point $x_0 \\in [0, 1]$.",
+              "hint": "Consider $g(x) = f(x) - x$ and evaluate $g(0)$ and $g(1)$.",
+              "answer": "$g(0) \\ge 0$ and $g(1) \\le 0$, so by the Intermediate Value Theorem there exists $x_0 \\in [0, 1]$ with $g(x_0) = 0$.",
+              "worked_solution": "Step 1: Define $g(x) = f(x) - x$, which is continuous on $[0, 1]$.\nStep 2: Since $f(0) \\in [0, 1]$, we have $g(0) = f(0) - 0 \\ge 0$. Since $f(1) \\in [0, 1]$, we have $g(1) = f(1) - 1 \\le 0$.\nStep 3: If either is $0$, we are done; otherwise $g(0) > 0 > g(1)$, so by the IVT there exists $x_0 \\in (0, 1)$ with $g(x_0) = 0$, i.e. $f(x_0) = x_0$."
+            },
+            {
+              "problem_id": "prb-tp-brouwer-hypotheses",
+              "difficulty": "core",
+              "prompt": "Show by explicit counterexamples that Brouwer's theorem fails if we drop (a) compactness (replace $B^d$ with the open disk $\\mathring{B}^2$), or (b) convexity/simple-connectedness (replace $B^2$ with the circle $S^1$).",
+              "hint": "Try a translation on the open unit interval (or disk) and a rotation on $S^1$.",
+              "answer": "(a) $f(x) = (x+1)/2$ on $(0, 1)$ has no fixed point; (b) rotation $R_\\theta(z) = e^{i\\theta} z$ ($\\theta \\in (0, 2\\pi)$) on $S^1$ has no fixed point.",
+              "worked_solution": "Step 1: For (a), $f: (0, 1) \\to (0, 1)$ defined by $f(x) = (x+1)/2$ is continuous, yet $f(x) = x \\implies x = 1 \\notin (0, 1)$ (on $\\mathring{B}^2$, use $f(x, y) = ((x+1)/2, y/2)$).\nStep 2: For (b), $R_\\pi(z) = -z$ on $S^1$ is a continuous self-map of a compact space with no fixed point, showing that removing the interior hole (convexity) breaks the theorem."
+            },
+            {
+              "problem_id": "prb-tp-kakutani-jump",
+              "difficulty": "stretch",
+              "prompt": "Explain why the Heaviside-like set-valued map $F: [-1, 1] \\rightrightarrows [-1, 1]$ given by $F(x) = \\{1\\}$ for $x < 0$, $F(0) = [-1, 1]$, and $F(x) = \\{-1\\}$ for $x > 0$ satisfies Kakutani's hypotheses and find its fixed point $x_0 \\in F(x_0)$. What happens if we change $F(0)$ to $\\{-1, 1\\}$ (not convex)?",
+              "hint": "Check whether the graph $\\{(x, y) : y \\in F(x)\\}$ is closed and whether each $F(x)$ is convex.",
+              "answer": "It has fixed point $x_0 = 0 \\in [-1, 1]$; if $F(0) = \\{-1, 1\\}$, it has NO fixed point.",
+              "worked_solution": "Step 1: Each value $F(x)$ is a nonempty closed convex interval, and the graph of $F$ is a closed Z-shape in $[-1, 1]^2$, so $F$ is upper hemicontinuous.\nStep 2: For $x < 0$, $x \\notin \\{1\\}$; for $x > 0$, $x \\notin \\{-1\\}$; at $x = 0$, $0 \\in [-1, 1] = F(0)$, giving the unique fixed point $x_0 = 0$.\nStep 3: Changing $F(0)$ to $\\{-1, 1\\}$ preserves the closed graph but destroys convexity, and now $0 \\notin \\{-1, 1\\}$, leaving NO fixed point anywhere!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-borsuk-ulam-symmetry",
+        "order_index": 2,
+        "title": "Antipodes and Symmetry: The Borsuk–Ulam Theorem",
+        "summary": "Explore how antipodal symmetry on a sphere forces pairs of opposite points to collide under continuous maps, powering fair division and combinatorial proofs.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Borsuk–Ulam theorem and derive its consequence about covering $S^d$ by $d + 1$ closed sets.",
+          "Prove the 1-dimensional case on $S^1$ using the Intermediate Value Theorem.",
+          "Explain how Oliver's Theorem I generalizes fixed-point conclusions to finite group actions on $\\mathbb{Z}_p$-acyclic complexes."
+        ],
+        "motivation": "At every instant in time, there exist two exact opposite points on the Earth's surface that share *both* the exact same temperature and the exact same barometric pressure. That astonishing weather guarantee isn't meteorology. It is pure topology: the Borsuk–Ulam theorem for the 2-sphere $S^2$. Because it links symmetry (group actions) to geometry, Borsuk–Ulam has become a powerhouse in combinatorics, famously solving the Kneser conjecture on graph coloring.",
+        "common_example": {
+          "title": "Opposite Points on a Circle Share the Same Temperature",
+          "setup": "Let $f: S^1 \\to \\mathbb{R}$ be any continuous real-valued function on the unit circle (e.g., temperature along the equator).",
+          "steps": [
+            "Define the odd difference function $g: S^1 \\to \\mathbb{R}$ by $g(x) = f(x) - f(-x)$.",
+            "Pick any point $x_0 \\in S^1$. If $g(x_0) = 0$, then $f(x_0) = f(-x_0)$ and we are done.",
+            "Otherwise, $g(-x_0) = f(-x_0) - f(x_0) = -g(x_0)$, so $g(x_0)$ and $g(-x_0)$ have strictly opposite signs.",
+            "By the Intermediate Value Theorem along a semicircle connecting $x_0$ to $-x_0$, there is a point $x^*$ with $g(x^*) = 0$, i.e. $f(x^*) = f(-x^*)$."
+          ],
+          "takeaway": "Antipodal symmetry $g(-x) = -g(x)$ forces a zero by parity, and in higher dimensions the exact same $\\mathbb{Z}/2$-symmetry drives Borsuk–Ulam."
+        },
+        "illustration": {
+          "title": "Antipodal Symmetry on the Sphere S^2",
+          "caption": "Any continuous map f: S^2 → R^2 collapses at least one pair of antipodal points {x, -x} to the same image f(x) = f(-x), equivalently forcing the odd map g(x) = f(x) - f(-x) to vanish somewhere.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "x",
+              "label": "x ∈ S^2",
+              "sublabel": "(T, P)",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "mx",
+              "label": "-x ∈ S^2",
+              "sublabel": "(T, P)",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "img",
+              "label": "f(x) = f(-x)",
+              "sublabel": "Collision in R^2",
+              "tier": 2,
+              "x": 0.62,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "zero",
+              "label": "g(x) = 0",
+              "sublabel": "g(-x) = -g(x)",
+              "tier": 3,
+              "x": 0.88,
+              "y": 0.5,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "x",
+              "to": "mx",
+              "label": "antipode",
+              "style": "dashed"
+            },
+            {
+              "from": "x",
+              "to": "img",
+              "label": "f",
+              "style": "solid"
+            },
+            {
+              "from": "mx",
+              "to": "img",
+              "label": "f",
+              "style": "solid"
+            },
+            {
+              "from": "img",
+              "to": "zero",
+              "label": "g = f(x)-f(-x)",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Borsuk–Ulam Theorem** (1933) asserts that for every continuous map $f: S^d \\to \\mathbb{R}^d$, there exists a point $x \\in S^d$ such that $f(x) = f(-x)$. Equivalently, there is no continuous *odd* (i.e., $\\mathbb{Z}/2$-equivariant) map $g: S^d \\to S^{d-1}$ satisfying $g(-x) = -g(x)$. One celebrated equivalent formulation is the **Lusternik–Schnirelmann theorem**: whenever $S^d$ is covered by $d + 1$ closed sets $A_1, \\dots, A_{d+1}$, at least one of those sets must contain a pair of antipodal points $\\{x, -x\\}$.\n\nBorsuk–Ulam is actually a statement about the free action of the cyclic group $G = \\mathbb{Z}/2$ on the sphere. In equivariant topology, mathematicians ask a much broader question: when does a finite group $G$ acting on a contractible (or acyclic) simplicial complex $\\Delta$ guarantee a global fixed point? **Oliver's Theorem I** (1975) gives a sweeping positive answer: if $G$ has a normal $p$-subgroup $P$ such that the quotient $G/P$ is cyclic, and $G$ acts on a finite $\\mathbb{Z}_p$-acyclic simplicial complex $\\Delta$, then the fixed-point subcomplex $\\Delta^G$ is itself $\\mathbb{Z}_p$-acyclic, and in particular nonempty!",
+        "entry_ids": [
+          "tp-borsuk-ulam-theorem",
+          "tp-oliver-fixed-point-theorem-i"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "1409.7890"
+        ],
+        "worksheet": {
+          "title": "Antipodes, Coverings & Equivariant Actions",
+          "instructions": "Derive classic consequences of Borsuk–Ulam and test the group-theoretic hypothesis of Oliver's Theorem I.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-bu-no-embedding",
+              "difficulty": "warm_up",
+              "prompt": "Deduce from the Borsuk–Ulam theorem that no subset of $\\mathbb{R}^2$ is homeomorphic to the 2-sphere $S^2$.",
+              "hint": "A homeomorphism onto a subset would be an injective continuous map $f: S^2 \\to \\mathbb{R}^2$.",
+              "answer": "Any continuous map $f: S^2 \\to \\mathbb{R}^2$ satisfies $f(x) = f(-x)$ for some $x \\ne -x$, so $f$ cannot be injective.",
+              "worked_solution": "Step 1: Suppose $h: S^2 \\to A \\subset \\mathbb{R}^2$ is a homeomorphism.\nStep 2: Composing with the inclusion $A \\hookrightarrow \\mathbb{R}^2$ gives a continuous map $f: S^2 \\to \\mathbb{R}^2$.\nStep 3: By Borsuk–Ulam, there exists $x \\in S^2$ with $f(x) = f(-x)$. Since $x \\ne -x$, $f$ (and hence $h$) is not injective, a contradiction."
+            },
+            {
+              "problem_id": "prb-tp-ls-from-bu",
+              "difficulty": "core",
+              "prompt": "Given $d + 1$ closed sets $A_1, \\dots, A_{d+1}$ covering $S^d$, define $f: S^d \\to \\mathbb{R}^d$ by $f(x) = (\\operatorname{dist}(x, A_1), \\dots, \\operatorname{dist}(x, A_d))$. Use Borsuk–Ulam to prove that at least one $A_i$ contains an antipodal pair $\\{x, -x\\}$.",
+              "hint": "Let $x^*$ satisfy $f(x^*) = f(-x^*)$ and consider two cases: whether some coordinate is $0$, or all $d$ coordinates are strictly positive.",
+              "answer": "If $\\operatorname{dist}(x^*, A_i) = 0$, then $x^*, -x^* \\in A_i$; otherwise both $x^*$ and $-x^*$ miss $A_1 \\cup \\dots \\cup A_d$, so both lie in $A_{d+1}$.",
+              "worked_solution": "Step 1: Since each $A_i$ is closed, $x \\in A_i \\iff \\operatorname{dist}(x, A_i) = 0$.\nStep 2: By Borsuk–Ulam, there exists $x^* \\in S^d$ with $\\operatorname{dist}(x^*, A_i) = \\operatorname{dist}(-x^*, A_i)$ for all $1 \\le i \\le d$.\nStep 3: If for some $i \\le d$ this distance is $0$, then both $x^*$ and $-x^*$ belong to $A_i$.\nStep 4: If all $d$ distances are strictly positive, then neither $x^*$ nor $-x^*$ belongs to $A_1 \\cup \\dots \\cup A_d$; since $A_1, \\dots, A_{d+1}$ cover $S^d$, both $x^*$ and $-x^*$ must lie in $A_{d+1}$."
+            },
+            {
+              "problem_id": "prb-tp-oliver-groups",
+              "difficulty": "stretch",
+              "prompt": "Which of the following finite groups satisfy the hypothesis of Oliver's Theorem I (has a normal $p$-subgroup $P$ with $G/P$ cyclic, for some prime $p$): (a) $S_3$, (b) $A_4$, (c) $A_5$?",
+              "hint": "Check normal Sylow subgroups and the simplicity of $A_5$.",
+              "answer": "(a) Yes ($P = A_3 \\cong C_3$, $G/P \\cong C_2$); (b) Yes ($P = V_4$, $G/P \\cong C_3$); (c) No ($A_5$ is non-abelian simple).",
+              "worked_solution": "Step 1: For $S_3$, $P = A_3$ is a normal subgroup of order $3$ ($p = 3$) and $S_3 / A_3 \\cong C_2$ is cyclic. Yes!\nStep 2: For $A_4$, the Klein four-group $V_4 = \\{e, (12)(34), (13)(24), (14)(23)\\}$ is a normal $2$-subgroup ($p = 2$) and $A_4 / V_4 \\cong C_3$ is cyclic. Yes!\nStep 3: For $A_5$, it is simple, so its only normal subgroups are $\\{e\\}$ and $A_5$. Neither yields a normal $p$-subgroup with cyclic quotient (since $A_5$ is neither a $p$-group nor cyclic). No!"
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-lefschetz-traces",
+        "order_index": 3,
+        "title": "Counting Fixed Points with Homology: The Lefschetz Trace",
+        "summary": "Upgrade Brouwer from disks to arbitrary finite complexes via the alternating trace on homology, and see how intersection pairings yield the Hirzebruch signature theorem.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Compute the Lefschetz number $L_k(f) = \\sum_i (-1)^i \\operatorname{Tr}(f_* \\mid H_i(\\Delta; k))$ for maps on spheres and tori.",
+          "Explain why Brouwer's fixed point theorem is an immediate corollary of the Lefschetz fixed point theorem.",
+          "Compute the signature $\\operatorname{Sign}(X)$ of a closed oriented $4$-manifold from its intersection form."
+        ],
+        "motivation": "Brouwer works only on contractible spaces like disks. What about a sphere, a torus, or a pretzel? Solomon Lefschetz found a single integer, the alternating sum of traces on homology, that detects fixed points on *any* finite simplicial complex. Amazingly, the exact same alternating-trace formula reappears in algebraic geometry as the Grothendieck–Lefschetz trace formula counting points over finite fields!",
+        "common_example": {
+          "title": "The Antipodal Map on $S^d$",
+          "setup": "Consider the antipodal map $a: S^d \\to S^d$, $a(x) = -x$, which obviously has zero fixed points.",
+          "steps": [
+            "The reduced homology of $S^d$ lives only in degree $d$, so $H_0(S^d; \\mathbb{Q}) = \\mathbb{Q}$ and $H_d(S^d; \\mathbb{Q}) = \\mathbb{Q}$.",
+            "On $H_0$, any map induces the identity, so $\\operatorname{Tr}(a_* \\mid H_0) = 1$.",
+            "On $H_d$, $a$ is a composition of $d + 1$ reflections in $\\mathbb{R}^{d+1}$, so its degree is $(-1)^{d+1}$ and $\\operatorname{Tr}(a_* \\mid H_d) = (-1)^{d+1}$.",
+            "Compute the Lefschetz number: $L(a) = 1 + (-1)^d \\cdot (-1)^{d+1} = 1 - 1 = 0$! Indeed, no fixed points are forced, and for *even* $d$, any map of degree $+1$ (like the identity) has $L(\\mathrm{id}) = 2 \\ne 0$, proving you cannot comb a hairy ball flat!"
+          ],
+          "takeaway": "Whenever the alternating trace $L(f) \\ne 0$, *every* map homotopic to $f$ is forced to have a fixed point."
+        },
+        "illustration": {
+          "title": "Two Worlds of the Lefschetz Trace Formula",
+          "caption": "Lefschetz's alternating trace bridges classical topology (fixed points of continuous maps) to arithmetic geometry (fixed points of Frobenius over finite fields), while cup-product pairings lead to Hirzebruch's signature.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "map",
+              "label": "Self-Map f: |Δ| → |Δ|",
+              "sublabel": "Continuous or simplicial",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.3,
+              "highlight": false
+            },
+            {
+              "id": "hom",
+              "label": "H_i(Δ; k)",
+              "sublabel": "Induced linear map f_*",
+              "tier": 2,
+              "x": 0.42,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "tr",
+              "label": "L_k(f) = Σ(-1)^i Tr(f_*)",
+              "sublabel": "Nonzero ⇒ fixed point",
+              "tier": 3,
+              "x": 0.72,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "frob",
+              "label": "Grothendieck-Lefschetz",
+              "sublabel": "Frobenius on H^i(X, Q_l)",
+              "tier": 3,
+              "x": 0.72,
+              "y": 0.74,
+              "highlight": false
+            },
+            {
+              "id": "sig",
+              "label": "Hirzebruch Signature",
+              "sublabel": "Sign(X) = L(X)[X]",
+              "tier": 2,
+              "x": 0.42,
+              "y": 0.74,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "map",
+              "to": "hom",
+              "label": "functor",
+              "style": "solid"
+            },
+            {
+              "from": "hom",
+              "to": "tr",
+              "label": "alt. trace",
+              "style": "solid"
+            },
+            {
+              "from": "tr",
+              "to": "frob",
+              "label": "structural analogy",
+              "style": "dashed"
+            },
+            {
+              "from": "hom",
+              "to": "sig",
+              "label": "cup pairing",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Lefschetz Fixed Point Theorem** (1923) states that for a finite simplicial complex $\\Delta$ and any field $k$, if a continuous self-map $f: |\\Delta| \\to |\\Delta|$ has nonzero Lefschetz number\n\n$$L_k(f) = \\sum_{i \\ge 0} (-1)^i \\operatorname{Tr}\\bigl(f_* \\mid H_i(\\Delta; k)\\bigr) \\ne 0,$$\n\nthen $f$ and every map homotopic to $f$ must have a fixed point. In particular, if $\\Delta$ is $\\mathbb{Z}_p$-acyclic (same $\\mathbb{Z}_p$-homology as a point), then $L_{\\mathbb{Z}_p}(f) = 1 \\ne 0$, recovering Brouwer immediately! As our bridge highlights, the exact same alternating-trace mechanism appears in the Grothendieck–Lefschetz trace formula in algebraic geometry (and the Atiyah–Bott fixed-point theorem for elliptic complexes).\n\nAnother foundational invariant extracted from middle homology is the signature of a closed oriented smooth $4k$-manifold $X$: the number of positive minus negative eigenvalues of the symmetric cup-product pairing on $H^{2k}(X; \\mathbb{R})$. The **Hirzebruch Signature Theorem** (1954) expresses this purely topological number as the integral of a universal polynomial in Pontryagin classes: $\\operatorname{Sign}(X) = L(X)[X]$ (for $4$-manifolds, $\\operatorname{Sign}(X) = \\frac{1}{3} p_1(X)[X]$). This was a direct precursor to the Atiyah–Singer index theorem!",
+        "entry_ids": [
+          "tp-lefschetz-fixed-point-theorem",
+          "tp-hirzebruch-signature-theorem"
+        ],
+        "bridge_ids": [
+          "br-ag-017"
+        ],
+        "paper_ids": [
+          "1409.7890",
+          "2107.03557"
+        ],
+        "worksheet": {
+          "title": "Lefschetz Numbers & Four-Manifold Signatures",
+          "instructions": "Calculate Lefschetz numbers for maps on spheres and surfaces, and compute the signature of $\\mathbb{CP}^2$.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-lefschetz-cp2",
+              "difficulty": "warm_up",
+              "prompt": "Compute the Lefschetz number $L(f)$ of *every* continuous map $f: \\mathbb{CP}^2 \\to \\mathbb{CP}^2$ whose induced map on $H_2(\\mathbb{CP}^2; \\mathbb{Q}) = \\mathbb{Q}$ is multiplication by an integer $d$. Deduce that every continuous self-map of $\\mathbb{CP}^2$ has a fixed point!",
+              "hint": "On $H_4$, the induced map multiplies by $d^2$ (since $H^4$ is generated by $x^2$ where $f^*(x) = dx$).",
+              "answer": "$L(f) = 1 + d + d^2 > 0$ for all $d \\in \\mathbb{Z}$, so every continuous self-map of $\\mathbb{CP}^2$ has a fixed point.",
+              "worked_solution": "Step 1: The rational homology of $\\mathbb{CP}^2$ is $\\mathbb{Q}$ in degrees $0, 2, 4$ and $0$ otherwise.\nStep 2: On $H_0$, $f_* = 1$. On $H_2$, $f_* = d$. On $H_4$ (dual to $H^4$, generated by $x^2$), $f_* = d^2$.\nStep 3: Thus $L(f) = 1 + d + d^2 = (d + \\frac{1}{2})^2 + \\frac{3}{4} > 0$ for every real number $d$. By Lefschetz, every continuous self-map of $\\mathbb{CP}^2$ has a fixed point."
+            },
+            {
+              "problem_id": "prb-tp-lefschetz-euler",
+              "difficulty": "core",
+              "prompt": "For any finite simplicial complex $\\Delta$, show that $L(\\mathrm{id}_{|\\Delta|}) = \\chi(\\Delta)$ (the Euler characteristic). Use this to show that on a torus $T^2$ (where $\\chi(T^2) = 0$), there exists a continuous map homotopic to the identity with no fixed points.",
+              "hint": "The trace of the identity on a vector space is its dimension; translate $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$.",
+              "answer": "$L(\\mathrm{id}) = \\sum (-1)^i b_i = \\chi(\\Delta)$; on $T^2$, the shift $(x, y) \\mapsto (x + \\frac{1}{2}, y) \\pmod{\\mathbb{Z}^2}$ is homotopic to $\\mathrm{id}$ and fixed-point-free.",
+              "worked_solution": "Step 1: Since $\\mathrm{id}_*$ is the identity on $H_i(\\Delta; \\mathbb{Q})$, its trace is $b_i = \\dim H_i(\\Delta; \\mathbb{Q})$.\nStep 2: Thus $L(\\mathrm{id}) = \\sum_i (-1)^i b_i = \\chi(\\Delta)$.\nStep 3: On $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$, $\\chi(T^2) = 1 - 2 + 1 = 0$. The continuous homotopy $f_t(x, y) = (x + t/2, y) \\pmod{\\mathbb{Z}^2}$ connects $\\mathrm{id}$ to the fixed-point-free translation $f_1$."
+            },
+            {
+              "problem_id": "prb-tp-hirzebruch-cp2-s2s2",
+              "difficulty": "stretch",
+              "prompt": "Compute the signature $\\operatorname{Sign}(X)$ and the first Pontryagin number $p_1(X)[X] = 3\\operatorname{Sign}(X)$ for (a) $X = \\mathbb{CP}^2$, and (b) $X = S^2 \\times S^2$.",
+              "hint": "For $\\mathbb{CP}^2$, the intersection form is $(+1)$; for $S^2 \\times S^2$, it is $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$.",
+              "answer": "(a) $\\operatorname{Sign}(\\mathbb{CP}^2) = 1$, $p_1[\\mathbb{CP}^2] = 3$; (b) $\\operatorname{Sign}(S^2 \\times S^2) = 0$, $p_1[S^2 \\times S^2] = 0$.",
+              "worked_solution": "Step 1: On $\\mathbb{CP}^2$, $H^2 \\cong \\mathbb{Z}$ with self-intersection $+1$. There is $b_2^+ = 1$ positive eigenvalue and $b_2^- = 0$ negative, so $\\operatorname{Sign}(\\mathbb{CP}^2) = 1$ and by Hirzebruch $p_1[\\mathbb{CP}^2] = 3(1) = 3$.\nStep 2: On $S^2 \\times S^2$, the matrix $\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ has eigenvalues $+1$ and $-1$, so $b_2^+ = b_2^- = 1$, $\\operatorname{Sign}(S^2 \\times S^2) = 0$, and $p_1[S^2 \\times S^2] = 0$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-riemann-roch-and-index",
+        "order_index": 4,
+        "title": "From Riemann–Roch to the Atiyah–Singer Index Theorem",
+        "summary": "Unify the Gauss–Bonnet, Hirzebruch signature, and Riemann–Roch theorems under a single master equation equating the analytic index of an elliptic PDE to pure topology.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Compute the analytic (Fredholm) index $\\operatorname{ind}(P) = \\dim \\ker P - \\dim \\operatorname{coker} P$ of an elliptic operator.",
+          "Apply Hirzebruch–Riemann–Roch to compute the holomorphic Euler characteristic of a line bundle on a Riemann surface.",
+          "Explain how Grothendieck–Riemann–Roch generalizes HRR to proper maps and motivates the Atiyah–Singer index theorem."
+        ],
+        "motivation": "Solving a linear differential equation $Pu = f$ on a curved manifold $X$ is hard: both the number of independent solutions ($\\dim \\ker P$) and the number of constraints on $f$ ($\\dim \\operatorname{coker} P$) can jump wildly when you deform the geometry. Yet their *difference*, the Fredholm index, is completely rigid! The Atiyah–Singer index theorem (1962) revealed that this rigid integer is always equal to a purely topological integral computed from characteristic classes.",
+        "common_example": {
+          "title": "Recovering Classical Riemann–Roch on a Curve $X$ of Genus $g$",
+          "setup": "Let $X$ be a smooth projective curve (complex 1-manifold) of genus $g$, and let $L \\to X$ be a holomorphic line bundle of degree $d = c_1(L)[X]$.",
+          "steps": [
+            "Write the Chern character of $L$: $\\operatorname{ch}(L) = e^{c_1(L)} = 1 + c_1(L)$ (all higher terms vanish on a complex curve).",
+            "Write the Todd class of $X$: $\\operatorname{Todd}(X) = 1 + \\frac{1}{2} c_1(TX)$. Since $\\deg(TX) = \\chi(X) = 2 - 2g$, we have $\\frac{1}{2} c_1(TX)[X] = 1 - g$.",
+            "Multiply and pick the top-degree (degree 2 real) component: $(\\operatorname{Todd}(X)\\operatorname{ch}(L))[X] = (c_1(L) + \\frac{1}{2} c_1(TX))[X] = d + 1 - g$.",
+            "Equate to the holomorphic Euler characteristic $\\chi(X, L) = h^0(X, L) - h^1(X, L) = d + 1 - g$, recovering the classical Riemann–Roch theorem in three lines!"
+          ],
+          "takeaway": "Characteristic-class multiplication turns analytic PDE counts ($h^0 - h^1$) into effortless polynomial algebra."
+        },
+        "illustration": {
+          "title": "Climbing to the Atiyah–Singer Index Theorem",
+          "caption": "Gauss–Bonnet, Hirzebruch signature, and Hirzebruch–Riemann–Roch are all special cases of the Atiyah–Singer index theorem, each corresponding to a classical elliptic operator.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "gb",
+              "label": "Gauss–Bonnet",
+              "sublabel": "d + d*: χ(X) = e(X)[X]",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.65,
+              "highlight": false
+            },
+            {
+              "id": "hrr",
+              "label": "Hirzebruch-RR",
+              "sublabel": "∂̄ + ∂̄*: (Todd·ch)[X]",
+              "tier": 2,
+              "x": 0.39,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "grr",
+              "label": "Grothendieck-RR",
+              "sublabel": "Proper map f: X → Y",
+              "tier": 3,
+              "x": 0.63,
+              "y": 0.36,
+              "highlight": false
+            },
+            {
+              "id": "as",
+              "label": "Atiyah–Singer",
+              "sublabel": "ind(P) = top-ind(P)",
+              "tier": 4,
+              "x": 0.87,
+              "y": 0.22,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "gb",
+              "to": "hrr",
+              "label": "complexify",
+              "style": "solid"
+            },
+            {
+              "from": "hrr",
+              "to": "grr",
+              "label": "relative version",
+              "style": "solid"
+            },
+            {
+              "from": "grr",
+              "to": "as",
+              "label": "K-theory & Dirac",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Hirzebruch–Riemann–Roch Theorem** (1954) computes the holomorphic Euler characteristic $\\chi(X, V) = \\sum_q (-1)^q \\dim H^q(X, V)$ of a holomorphic vector bundle $V$ over a projective complex manifold $X$ as $(\\operatorname{Todd}(X)\\operatorname{ch}(V))[X]$. Three years later, the **Grothendieck–Riemann–Roch Theorem** upgraded this from a map $X \\to \\mathrm{pt}$ to any proper morphism $f: X \\to Y$ between smooth quasiprojective varieties:\n\n$$\\operatorname{Todd}(Y) \\operatorname{ch}(f_!(z)) = f_*\\bigl(\\operatorname{Todd}(X) \\operatorname{ch}(z)\\bigr),$$\n\nlinking pushforwards in $K$-theory to pushforwards in cohomology (see our bridge to derived categories).\n\nThe **Atiyah–Singer Index Theorem** (1962) revealed that all of these formulas, along with Gauss–Bonnet and Hirzebruch's signature theorem, are special cases of a single theorem for any linear elliptic (pseudo)differential operator $P: \\Gamma(E_0) \\to \\Gamma(E_1)$ over a closed oriented manifold $X$:\n\n$$\\operatorname{ind}(P) = \\dim \\ker P - \\dim \\operatorname{coker} P = \\operatorname{ind}_{\\mathrm{top}}(P).$$\n\nIn cohomological form, $\\operatorname{ind}(P) = (-1)^n (\\operatorname{ch}(\\sigma(P)) \\operatorname{Todd}(TX \\otimes \\mathbb{C}))[T^*X]$, connecting elliptic PDEs directly to $K$-theory, Dirac operators, and anomalies in quantum Yang–Mills theory (see our bridge to Euclidean Yang–Mills).",
+        "entry_ids": [
+          "tp-hirzebruch-riemann-roch-theorem",
+          "tp-grothendieck-riemann-roch-theorem",
+          "tp-atiyah-singer-index-theorem"
+        ],
+        "bridge_ids": [
+          "br-gp-007",
+          "br-gp-010"
+        ],
+        "paper_ids": [
+          "2107.03557"
+        ],
+        "worksheet": {
+          "title": "Fredholm Indices & Riemann–Roch",
+          "instructions": "Practice computing indices of finite-dimensional and Toeplitz operators, and apply Hirzebruch–Riemann–Roch to curves and surfaces.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-fredholm-shift",
+              "difficulty": "warm_up",
+              "prompt": "Compute the Fredholm index $\\operatorname{ind}(S) = \\dim \\ker S - \\dim \\operatorname{coker} S$ of the right shift operator $S(a_0, a_1, a_2, \\dots) = (0, a_0, a_1, \\dots)$ on $\\ell^2(\\mathbb{N})$ and of the left shift $S^*(a_0, a_1, a_2, \\dots) = (a_1, a_2, \\dots)$.",
+              "hint": "Check injectivity and image of $S$, then note $\\operatorname{ind}(S^*) = -\\operatorname{ind}(S)$.",
+              "answer": "$\\operatorname{ind}(S) = -1$ and $\\operatorname{ind}(S^*) = +1$.",
+              "worked_solution": "Step 1: $S$ is injective ($\\ker S = \\{0\\}$), so $\\dim \\ker S = 0$. Its image consists of sequences with first entry $0$, which has codimension $1$ ($\\dim \\operatorname{coker} S = 1$). Thus $\\operatorname{ind}(S) = 0 - 1 = -1$.\nStep 2: $S^*$ is surjective ($\\dim \\operatorname{coker} S^* = 0$) and its kernel is spanned by $(1, 0, 0, \\dots)$ ($\\dim \\ker S^* = 1$). Thus $\\operatorname{ind}(S^*) = 1 - 0 = +1$."
+            },
+            {
+              "problem_id": "prb-tp-hrr-p1-bundle",
+              "difficulty": "core",
+              "prompt": "Use Hirzebruch–Riemann–Roch on $\\mathbb{CP}^1$ ($g = 0$) to compute $\\chi(\\mathbb{CP}^1, \\mathcal{O}(k))$ for any integer $k$. Check your answer for $k = 2$ and $k = -2$ against the known cohomology of $\\mathcal{O}(k)$.",
+              "hint": "For $\\mathcal{O}(k)$, $\\deg(\\mathcal{O}(k)) = k$.",
+              "answer": "$\\chi(\\mathbb{CP}^1, \\mathcal{O}(k)) = k + 1$. For $k = 2$: $3 - 0 = 3$; for $k = -2$: $0 - 1 = -1$.",
+              "worked_solution": "Step 1: Since $g = 0$ and $d = k$, HRR gives $\\chi(\\mathbb{CP}^1, \\mathcal{O}(k)) = k + 1 - 0 = k + 1$.\nStep 2: For $k = 2$, global sections are homogeneous quadratic polynomials in 2 variables ($h^0 = 3$) and $h^1 = 0$, giving $3 - 0 = 3$.\nStep 3: For $k = -2$, $h^0 = 0$ and by Serre duality $h^1(\\mathcal{O}(-2)) = h^0(\\mathcal{O}(0)) = 1$, giving $0 - 1 = -1$."
+            },
+            {
+              "problem_id": "prb-tp-hrr-noether",
+              "difficulty": "stretch",
+              "prompt": "On a smooth compact complex surface $X$, the Todd class is $\\operatorname{Todd}(X) = 1 + \\frac{1}{2} c_1 + \\frac{1}{12}(c_1^2 + c_2)$. Apply Hirzebruch–Riemann–Roch to the trivial line bundle $V = \\mathcal{O}_X$ to derive Noether's formula for $\\chi(X, \\mathcal{O}_X)$, and verify it on $X = \\mathbb{CP}^2$ (where $c_1 = 3H, c_2 = 3H^2$).",
+              "hint": "For $V = \\mathcal{O}_X$, $\\operatorname{ch}(\\mathcal{O}_X) = 1$.",
+              "answer": "$\\chi(X, \\mathcal{O}_X) = \\frac{1}{12}(c_1^2 + c_2)[X]$; on $\\mathbb{CP}^2$, $\\frac{1}{12}(9 + 3) = 1$.",
+              "worked_solution": "Step 1: With $\\operatorname{ch}(\\mathcal{O}_X) = 1$, HRR reads $\\chi(X, \\mathcal{O}_X) = \\operatorname{Todd}(X)[X] = \\frac{1}{12}(c_1^2 + c_2)[X]$ (Noether's formula).\nStep 2: On $\\mathbb{CP}^2$, $c_1^2[\\mathbb{CP}^2] = (3H)^2 = 9$ and $c_2[\\mathbb{CP}^2] = 3$ (the Euler characteristic $\\chi(\\mathbb{CP}^2) = 3$).\nStep 3: Thus $\\chi(\\mathbb{CP}^2, \\mathcal{O}) = \\frac{9 + 3}{12} = 1$, matching $h^{0,0} - h^{0,1} + h^{0,2} = 1 - 0 + 0 = 1$."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-tp-gauge-symplectic-hydro",
+    "title": "Gauge Theory, Symplectic Floer Theory, and Geometric Hydrodynamics",
+    "subtitle": "Four-manifold invariants, Lagrangian Floer homology, TQFTs, and Euler flows on diffeomorphism groups",
+    "description": "This graduate deep dive explores how elliptic analysis and infinite-dimensional geometry revolutionized topology and mathematical physics. You will extend the Atiyah–Singer index theorem to boundaries, families, and Atiyah–Segal TQFTs; compare Donaldson and Seiberg–Witten invariants of smooth four-manifolds; construct Lagrangian intersection Floer homology for the Arnold conjecture; and interpret incompressible Euler fluid flow as geodesics on the group of volume-preserving diffeomorphisms.",
+    "primary_field": "Topology & Geometry",
+    "course_level": "graduate",
+    "track": "Topology & Geometry",
+    "estimated_hours": 4.0,
+    "prerequisites_summary": "Familiarity with fixed-point theorems, characteristic classes, and the Atiyah–Singer index theorem (e.g. from crs-tp-fixed-points-to-index), plus Riemannian geometry and differential forms.",
+    "prerequisite_course_ids": [
+      "crs-tp-fixed-points-to-index"
+    ],
+    "learning_outcomes": [
+      "Formulate the Atiyah–Patodi–Singer boundary index formula and the symmetric monoidal axioms of an Atiyah–Segal TQFT.",
+      "Contrast non-abelian Donaldson invariants with abelian Seiberg–Witten invariants and state Witten's equivalence formula.",
+      "Explain how pseudo-holomorphic strips define Lagrangian Floer homology and lower-bound Hamiltonian intersections in the Arnold conjecture.",
+      "Derive the incompressible Euler equation as the geodesic equation on the volume-preserving diffeomorphism group $\\mathcal{D}_\\mu(M)$."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-tp-index-families-and-tqft",
+        "order_index": 1,
+        "title": "Boundaries, Families, and Atiyah–Segal TQFTs",
+        "summary": "Extend the Atiyah–Singer index theorem from a single closed manifold to manifolds with boundary and fiber bundles, and axiomatize gluing in Topological Quantum Field Theory.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Interpret the spectral asymmetry term $\\eta_{\\partial X}$ in the Atiyah–Patodi–Singer index theorem.",
+          "Explain why the index of a family of elliptic operators over $S$ is a class in $K^*(S)$ rather than an integer.",
+          "Check the basic functorial gluing rules of an Atiyah–Segal TQFT from $\\operatorname{Bord}_{\\langle d, d+1\\rangle}$ to $\\operatorname{Vect}_k$."
+        ],
+        "motivation": "Quantum field theories and manifolds with corners rarely sit in isolation: you cut a manifold along a codimension-1 slice, compute invariants on each piece, and glue them back together. When Atiyah, Patodi, and Singer pushed index theory onto manifolds with boundary, they discovered a subtle spectral invariant, the $\\eta$-invariant, measuring the asymmetry of boundary eigenvalues. That gluing philosophy crystallized into the Atiyah–Segal axioms for Topological Quantum Field Theory.",
+        "common_example": {
+          "title": "The 2D TQFT of a Commutative Frobenius Algebra",
+          "setup": "A $(1+1)$-dimensional Atiyah–Segal TQFT is a symmetric monoidal functor $Z: \\operatorname{Bord}_{\\langle 1, 2\\rangle} \\to \\operatorname{Vect}_k$. Let $A = Z(S^1)$ be the vector space assigned to a single circle.",
+          "steps": [
+            "Disjoint union maps to tensor product: $Z(S^1 \\sqcup S^1) = A \\otimes A$, and $Z(\\emptyset) = k$.",
+            "The 'pair of pants' bordism $S^1 \\sqcup S^1 \\to S^1$ defines a commutative multiplication $\\mu: A \\otimes A \\to A$, while the cap $\\emptyset \\to S^1$ defines the unit $1 \\in A$.",
+            "The opposite cap $S^1 \\to \\emptyset$ composed with the pair of pants defines a nondegenerate symmetric trace pairing $\\langle a, b \\rangle = \\varepsilon(\\mu(a, b))$.",
+            "Every closed surface $\\Sigma_g$ of genus $g$ decomposes into caps and pairs of pants, so $Z(\\Sigma_g) \\in k$ is computed completely algebraically inside the Frobenius algebra $A$!"
+          ],
+          "takeaway": "Symmetric monoidal functoriality turns geometric cut-and-paste operations on cobordisms into clean algebraic multiplication."
+        },
+        "illustration": {
+          "title": "Index Theory Extensions & TQFT Axioms",
+          "caption": "Extending Atiyah–Singer to manifolds with boundary (APS) and families over a base S leads naturally to categorical gluing formalisms like Atiyah–Segal TQFTs and the cobordism hypothesis.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "as",
+              "label": "Atiyah–Singer",
+              "sublabel": "Closed manifold X",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "aps",
+              "label": "APS Index Theorem",
+              "sublabel": "Boundary ∂X & η-invariant",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "fam",
+              "label": "Families Index",
+              "sublabel": "f: X → S, ind ∈ K*(S)",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.75,
+              "highlight": true
+            },
+            {
+              "id": "tqft",
+              "label": "Atiyah–Segal TQFT",
+              "sublabel": "Bord → Vect_k functor",
+              "tier": 3,
+              "x": 0.76,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "as",
+              "to": "aps",
+              "label": "add ∂X",
+              "style": "solid"
+            },
+            {
+              "from": "as",
+              "to": "fam",
+              "label": "vary over S",
+              "style": "solid"
+            },
+            {
+              "from": "aps",
+              "to": "tqft",
+              "label": "cut & glue",
+              "style": "dashed"
+            },
+            {
+              "from": "fam",
+              "to": "tqft",
+              "label": "anomaly bundles",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Atiyah–Patodi–Singer Index Theorem** (1973) handles a generalized Dirac operator $D_X$ on a compact Riemannian manifold $X$ with boundary $\\partial X$ (equipped with a product metric near the boundary). Using global spectral boundary conditions, it states\n\n$$\\operatorname{ind}(D_X) = \\int_X \\omega - \\frac{\\eta_{\\partial X} + h_{\\partial X}}{2},$$\n\nwhere $\\omega$ is the local Atiyah–Singer integrand, $h_{\\partial X} = \\dim \\ker D_{\\partial X}$, and $\\eta_{\\partial X} = \\eta(0)$ measures the spectral asymmetry of the boundary operator $D_{\\partial X}$ via $\\eta(s) = \\sum_{\\lambda \\ne 0} \\operatorname{sgn}(\\lambda)|\\lambda|^{-s}$.\n\nMeanwhile, the **Atiyah–Singer Families Index Theorem** (1971) takes a proper fiber bundle $f: X \\to S$ with a smooth family $P$ of elliptic operators along the fibers and upgrades the integer index to a homotopy class of Fredholm operators in $K^*(S)$.\n\nFinally, the **Atiyah–Segal Axiom System for Topological Quantum Field Theory** (1988) defines a $(d+1)$-dimensional TQFT as a symmetric monoidal functor $F: \\operatorname{Bord}_{\\langle d, d+1\\rangle} \\to \\operatorname{Vect}_k$, assigning vector spaces to closed $d$-manifolds and linear maps to $(d+1)$-dimensional cobordisms. Modern formulations (see our bridges to symmetric monoidal $\\infty$-categories and the cobordism hypothesis) lift this to fully extended $(\\infty, n)$-categories.",
+        "entry_ids": [
+          "tp-atiyah-patodi-singer-index-theorem",
+          "tp-atiyah-singer-families-index-theorem",
+          "tp-atiyah-segal-tqft-axioms"
+        ],
+        "bridge_ids": [
+          "br-gp-001",
+          "br-gp-002"
+        ],
+        "paper_ids": [
+          "2107.03557"
+        ],
+        "worksheet": {
+          "title": "Spectral Asymmetry & TQFT Cobordisms",
+          "instructions": "Work through the properties of the $\\eta$-invariant and verify the algebraic rules of a 2D TQFT.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-eta-symmetric",
+              "difficulty": "warm_up",
+              "prompt": "If the spectrum of the boundary Dirac operator $D_{\\partial X}$ is symmetric about $0$ (every eigenvalue $\\lambda$ occurs with the same multiplicity as $-\\lambda$), what is $\\eta_{\\partial X}$?",
+              "hint": "Pair up $\\lambda$ and $-\\lambda$ in $\\eta(s) = \\sum_{\\lambda \\ne 0} \\operatorname{sgn}(\\lambda) |\\lambda|^{-s}$.",
+              "answer": "$\\eta_{\\partial X} = 0$.",
+              "worked_solution": "Step 1: For every positive eigenvalue $\\lambda > 0$, there is a matching negative eigenvalue $-\\lambda$ of the same multiplicity.\nStep 2: Their contributions $\\operatorname{sgn}(\\lambda)|\\lambda|^{-s} + \\operatorname{sgn}(-\\lambda)|-\\lambda|^{-s} = |\\lambda|^{-s} - |\\lambda|^{-s} = 0$ cancel identically.\nStep 3: Thus $\\eta(s) \\equiv 0$, so $\\eta_{\\partial X} = \\eta(0) = 0$."
+            },
+            {
+              "problem_id": "prb-tp-tqft-s1-dim",
+              "difficulty": "core",
+              "prompt": "In a $(d+1)$-dimensional Atiyah–Segal TQFT $F$, what number does $F$ assign to the cylinder $M \\times [0, 1]$ viewed as a cobordism from $M$ to $M$? Using this, show that $F(M \\times S^1) = \\dim F(M)$.",
+              "hint": "The cylinder is the identity morphism on $M$; gluing its two ends gives the trace of the identity map.",
+              "answer": "$F(M \\times [0, 1]) = \\mathrm{id}_{F(M)}$, so $F(M \\times S^1) = \\operatorname{Tr}(\\mathrm{id}_{F(M)}) = \\dim F(M)$.",
+              "worked_solution": "Step 1: In $\\operatorname{Bord}_{\\langle d, d+1\\rangle}$, the cylinder $M \\times [0, 1]$ is the identity morphism on $M$. By functoriality, $F(M \\times [0, 1]) = \\mathrm{id}_{F(M)}$.\nStep 2: Gluing the incoming and outgoing copies of $M$ corresponds in $\\operatorname{Vect}_k$ to composing with the evaluation/coevaluation maps (cup and cap), which computes the trace $\\operatorname{Tr}(\\mathrm{id}_{F(M)}) = \\dim F(M)$."
+            },
+            {
+              "problem_id": "prb-tp-aps-gluing",
+              "difficulty": "stretch",
+              "prompt": "Suppose a closed manifold $X = X_1 \\cup_Y X_2$ is glued along a common boundary $Y$ (with opposite orientations on $\\partial X_1 = Y$ and $\\partial X_2 = -Y$). Add the APS index formulas for $X_1$ and $X_2$ and explain how the $\\eta$-invariants cancel to recover the closed Atiyah–Singer formula!",
+              "hint": "Reversing orientation flips the sign of $D_Y$, so $\\eta_{-Y} = -\\eta_Y$, while $h_{-Y} = h_Y$.",
+              "answer": "$\\eta_Y + \\eta_{-Y} = 0$, giving $\\operatorname{ind}(D_{X_1}) + \\operatorname{ind}(D_{X_2}) + h_Y = \\int_{X_1} \\omega + \\int_{X_2} \\omega = \\int_X \\omega$.",
+              "worked_solution": "Step 1: On $X_1$: $\\operatorname{ind}(D_{X_1}) = \\int_{X_1} \\omega - \\frac{\\eta_Y + h_Y}{2}$.\nStep 2: On $X_2$ with $\\partial X_2 = -Y$, $D_{-Y} = -D_Y$, so $\\eta_{-Y} = -\\eta_Y$ and $h_{-Y} = h_Y$. Thus $\\operatorname{ind}(D_{X_2}) = \\int_{X_2} \\omega - \\frac{-\\eta_Y + h_Y}{2}$.\nStep 3: Adding the two equations cancels $\\eta_Y$ exactly: $\\operatorname{ind}(D_{X_1}) + \\operatorname{ind}(D_{X_2}) + h_Y = \\int_X \\omega = \\operatorname{ind}(D_X)$ (where the $+h_Y$ accounts for the $h_Y$ zero-modes on $Y$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-donaldson-seiberg-witten",
+        "order_index": 2,
+        "title": "Smooth Four-Manifolds: Donaldson and Seiberg–Witten Theory",
+        "summary": "See how abelian monopole equations replaced non-abelian Yang–Mills instantons to compute smooth four-manifold invariants far more simply.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Explain the geometric roles of the curvature equation $F^+ = \\bar{M}M$ and Dirac equation $DM = 0$ in Seiberg–Witten theory.",
+          "Contrast the compact moduli spaces of Seiberg–Witten theory with the non-compact instanton moduli spaces of Donaldson theory.",
+          "State Witten's formula expressing the Donaldson generating function in terms of Seiberg–Witten basic classes."
+        ],
+        "motivation": "Dimension 4 is the strangest dimension in all of topology: unlike every other dimension, $\\mathbb{R}^4$ admits uncountably many *exotic* smooth structures! In the 1980s, Simon Donaldson used non-abelian $SU(2)$ Yang–Mills instantons to detect smooth structures invisible to homeomorphism, earning a Fields Medal. Then in 1994, Seiberg and Witten discovered an *abelian* $U(1)$ dual theory whose equations are vastly simpler, collapsing years of instanton computations into a few pages.",
+        "common_example": {
+          "title": "The Vanishing of Seiberg–Witten Invariants for Positive Scalar Curvature",
+          "setup": "Let $(X, g)$ be a closed oriented Riemannian $4$-manifold with $b_2^+ > 1$ and strictly positive scalar curvature $R > 0$ (e.g., $S^4$ or connected sums of $S^1 \\times S^3$).",
+          "steps": [
+            "Write the Weitzenböck formula for the monopole equations $s = F^+ - \\bar{M}M$ and $k = DM$: $\\int_X (\\frac{1}{2}|s|^2 + |k|^2) = \\int_X (\\frac{1}{2}|F^+|^2 + |\\nabla M|^2 + \\frac{1}{4} R |M|^2 + \\frac{1}{2}|M|^4)$.",
+            "Suppose $(A, M)$ solves the monopole equations ($s = 0$ and $k = 0$), so the left-hand side is $0$.",
+            "Every single term on the right-hand side is nonnegative, and $\\frac{1}{4} R |M|^2$ is strictly positive wherever $M \\ne 0$!",
+            "Therefore $M \\equiv 0$ and $F^+ \\equiv 0$. Since $b_2^+ > 1$, a generic metric has no nonzero self-dual harmonic $2$-form $F^+ = 0$ in a nontrivial class, so the moduli space is empty and *all* Seiberg–Witten invariants vanish!"
+          ],
+          "takeaway": "A single integral-by-parts identity (Weitzenböck) forces global compactness of the Seiberg–Witten moduli space AND kills the invariants whenever scalar curvature is positive."
+        },
+        "illustration": {
+          "title": "From Non-Abelian Instantons to Abelian Monopoles",
+          "caption": "Seiberg–Witten electric-magnetic duality replaces difficult non-abelian SU(2) Donaldson instantons with compact abelian U(1) monopole moduli spaces, connected by Witten's explicit generating-function formula.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "don",
+              "label": "Donaldson Theory",
+              "sublabel": "SU(2) instantons F^+ = 0",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "duality",
+              "label": "N=2 SYM Duality",
+              "sublabel": "Seiberg–Witten u-plane",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "sw",
+              "label": "Seiberg–Witten",
+              "sublabel": "U(1): F^+ = M̄M, DM = 0",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "witten",
+              "label": "Witten's Formula",
+              "sublabel": "exp(v^2/2 + 2λ) Σ n_x e^(v·x)",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "don",
+              "to": "duality",
+              "label": "UV theory",
+              "style": "solid"
+            },
+            {
+              "from": "sw",
+              "to": "duality",
+              "label": "IR dual",
+              "style": "solid"
+            },
+            {
+              "from": "don",
+              "to": "witten",
+              "label": "generating func.",
+              "style": "dashed"
+            },
+            {
+              "from": "sw",
+              "to": "witten",
+              "label": "basic classes n_x",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "**Donaldson Theory** defines smooth $4$-manifold invariants by integrating cohomology classes (associated to $2$-cycles $\\Sigma_a$ via $\\mu$-maps $I(\\Sigma_a)$ and a $4$-dimensional class $O$) over moduli spaces of anti-self-dual $SU(2)$ Yang–Mills connections (see our bridge to the Yang–Mills existence problem). It proved astonishing results like the existence of exotic $\\mathbb{R}^4$'s, yet its non-abelian moduli spaces suffer from bubbling and non-compactness.\n\nIn 1994, physicists Seiberg and Witten discovered an electric-magnetic duality (see our bridge to Euclidean Yang–Mills) yielding the **Seiberg–Witten Monopole Equations** for a $\\mathrm{Spin}^c$ structure on $(X, g)$:\n\n$$D_A M = 0, \\qquad F_A^+ = \\bar{M}M.$$\n\nThe Weitzenböck formula guarantees *a priori* $C^0$ bounds on $|M|$, making the moduli space automatically compact! The resulting **Seiberg–Witten Invariants** $n_x \\in \\mathbb{Z}$ are defined for classes $x = -c_1(L^2) \\in H^2(X, \\mathbb{Z})$ congruent to $w_2(X) \\pmod 2$ of virtual dimension $W = 0$ (i.e., $x^2 = 2\\chi + 3\\sigma$). Finally, **Witten's Formula Relating Donaldson and Seiberg–Witten Invariants** recovers the full $SU(2)$ Donaldson generating function for simple-type $4$-manifolds with $b_2^+ > 1$ directly from the finite set of Seiberg–Witten basic classes $n_x$:\n\n$$\\left\\langle \\exp\\left(\\sum_a \\alpha_a I(\\Sigma_a) + \\lambda O\\right) \\right\\rangle = 2^{1+(7\\chi+11\\sigma)/4} \\left[\\exp\\left(\\frac{v^2}{2} + 2\\lambda\\right)\\sum_x n_x e^{v \\cdot x} + \\text{dual term}\\right].$$",
+        "entry_ids": [
+          "tp-donaldson-theory",
+          "tp-seiberg-witten-monopole-equations",
+          "tp-seiberg-witten-invariants",
+          "tp-witten-donaldson-seiberg-witten-formula"
+        ],
+        "bridge_ids": [
+          "br-gp-011",
+          "br-gp-012"
+        ],
+        "paper_ids": [
+          "W2134155718"
+        ],
+        "worksheet": {
+          "title": "Basic Classes, Virtual Dimension & Monopoles",
+          "instructions": "Verify the virtual dimension condition $x^2 = 2\\chi + 3\\sigma$ and apply Witten's formula to a K3 surface.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-sw-k3-dim",
+              "difficulty": "warm_up",
+              "prompt": "A K3 surface has Euler characteristic $\\chi = 24$ and signature $\\sigma = -16$. Compute $2\\chi + 3\\sigma$ and verify that the trivial class $x = 0$ satisfies $x^2 = 2\\chi + 3\\sigma$ (and $x \\equiv w_2(\\mathrm{K3}) = 0 \\pmod 2$).",
+              "hint": "Substitute $\\chi = 24$ and $\\sigma = -16$ into $2\\chi + 3\\sigma$.",
+              "answer": "$2(24) + 3(-16) = 48 - 48 = 0 = 0^2$, so $x = 0$ has virtual dimension $0$.",
+              "worked_solution": "Step 1: $2\\chi + 3\\sigma = 2(24) + 3(-16) = 48 - 48 = 0$.\nStep 2: Since K3 is a spin manifold, $w_2(\\mathrm{K3}) = 0$, so $x = 0$ is characteristic ($0 \\equiv 0 \\pmod 2$).\nStep 3: Its square is $x^2 = 0^2 = 0 = 2\\chi + 3\\sigma$, so the Seiberg–Witten moduli space has virtual dimension $W = \\frac{1}{4}(x^2 - (2\\chi + 3\\sigma)) = 0$."
+            },
+            {
+              "problem_id": "prb-tp-sw-prefactor-k3",
+              "difficulty": "core",
+              "prompt": "Compute the overall numerical prefactor $2^{1 + (7\\chi + 11\\sigma)/4}$ in Witten's formula for a K3 surface ($\\chi = 24, \\sigma = -16$).",
+              "hint": "Evaluate $7(24) + 11(-16)$ carefully before dividing by $4$.",
+              "answer": "$2^{1 + (-8)/4} = 2^{-1} = \\frac{1}{2}$.",
+              "worked_solution": "Step 1: $7\\chi + 11\\sigma = 7(24) + 11(-16) = 168 - 176 = -8$.\nStep 2: Divide by $4$: $(-8)/4 = -2$.\nStep 3: Add $1$: $1 + (-2) = -1$, so the prefactor is $2^{-1} = \\frac{1}{2}$."
+            },
+            {
+              "problem_id": "prb-tp-sw-weitzenbock-bound",
+              "difficulty": "stretch",
+              "prompt": "In the Weitzenböck identity, a solution $(A, M)$ satisfies $\\int_X (\\frac{1}{2}|F^+|^2 + |\\nabla M|^2 + \\frac{1}{4} R |M|^2 + \\frac{1}{2}|M|^4) = 0$. Explain why, even if the scalar curvature $R$ is *negative* in places, $|M|$ still admits a universal pointwise upper bound $\\sup_X |M|^2 \\le \\max_X(-R/2)$.",
+              "hint": "Complete the square in the local maximum principle for $\\Delta |M|^2$ or apply the pointwise Weitzenböck identity at a maximum of $|M|^2$.",
+              "answer": "At a maximum $x_0$ of $|M|^2$, $\\Delta |M|^2 \\le 0$ (using the analyst's sign convention with $-\\nabla^*\\nabla$), so the pointwise identity yields $\\frac{1}{4} R(x_0)|M(x_0)|^2 + \\frac{1}{2}|M(x_0)|^4 \\le 0$, hence $|M(x_0)|^2 \\le -R(x_0)/2$.",
+              "worked_solution": "Step 1: Pointwise, the Weitzenböck identity for a monopole solution reads $0 = \\frac{1}{2}\\nabla^*\\nabla |M|^2 + |\\nabla M|^2 + \\frac{1}{4} R |M|^2 + \\frac{1}{2}|M|^4$ (where $\\nabla^*\\nabla$ is the positive Laplacian, nonnegative at a maximum).\nStep 2: At a global maximum $x_0$ of $|M|^2$, we have $\\nabla^*\\nabla |M|^2(x_0) \\ge 0$ and $|\\nabla M(x_0)|^2 \\ge 0$.\nStep 3: Therefore $\\frac{1}{4} R(x_0)|M(x_0)|^2 + \\frac{1}{2}|M(x_0)|^4 \\le 0$. If $M(x_0) \\ne 0$, divide by $\\frac{1}{2}|M(x_0)|^2$ to obtain $|M(x_0)|^2 \\le -R(x_0)/2$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-floer-and-arnold",
+        "order_index": 3,
+        "title": "Symplectic Rigidity, Lagrangian Floer Homology, and the Arnold Conjecture",
+        "summary": "Replace classical Morse flowlines with pseudo-holomorphic strips between Lagrangian submanifolds to lower-bound fixed points of Hamiltonian diffeomorphisms.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Describe the chain complex $CF(L_0, L_1)$ and the pseudo-holomorphic strip equation defining the Floer differential $\\partial$.",
+          "Explain how the Arnold conjecture compares Hamiltonian fixed points to Morse theory's critical-point bounds.",
+          "Describe the role of FOOO's filtered weak $A_\\infty$-algebra in handling holomorphic disk bubbling."
+        ],
+        "motivation": "Classical mechanics lives on symplectic manifolds $(M, \\omega)$, where time-dependent Hamiltonians generate volume-preserving flows $\\phi_H^t$. Vladimir Arnold conjectured in the 1960s that Hamiltonian flows are far more rigid than ordinary volume-preserving maps: they must have at least as many fixed points as a smooth function has critical points! To prove it, Andreas Floer invented an infinite-dimensional Morse theory whose gradient-flow lines are Cauchy–Riemann holomorphic strips.",
+        "common_example": {
+          "title": "Lagrangian Intersections on the 2-Torus $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$",
+          "setup": "Let $L_0 = \\{(x, 0)\\}$ be a horizontal circle on $T^2$ and $L_1 = \\phi_H^1(L_0)$ be its image under a small Hamiltonian diffeomorphism $H(x, y) = \\varepsilon \\cos(2\\pi x)$.",
+          "steps": [
+            "Compute the Hamiltonian vector field $X_H = (\\partial_y H, -\\partial_x H) = (0, 2\\pi \\varepsilon \\sin(2\\pi x))$.",
+            "The time-1 map pushes $L_0$ vertically to the sine wave $L_1 = \\{(x, 2\\pi \\varepsilon \\sin(2\\pi x))\\}$.",
+            "Intersect $L_0$ and $L_1$: $\\sin(2\\pi x) = 0$ gives two transverse intersection points $p = (0, 0)$ and $q = (\\frac{1}{2}, 0)$.",
+            "Count the bigons (pseudo-holomorphic strips) between $p$ and $q$: there are exactly two bigons (one above $L_0$, one below) of *equal symplectic area* and opposite orientation! Hence $\\partial p = q - q = 0$, so $HF(L_0, L_1) \\cong H_*(S^1) \\cong \\mathbb{Z} \\oplus \\mathbb{Z}$, forcing $\\#(L_0 \\cap L_1) \\ge 2$!"
+          ],
+          "takeaway": "Equal-area cancellation of holomorphic bigons preserves the homology of $L_0$, guaranteeing that a Hamiltonian deformation can never pull $L_1$ completely off $L_0$."
+        },
+        "illustration": {
+          "title": "A Pseudo-Holomorphic Strip Between Lagrangians",
+          "caption": "Lagrangian intersection Floer homology defines its differential ∂p = Σ #M(p, q) q by counting finite-energy solutions u: R × [0,1] → M of the Cauchy–Riemann equation connecting intersection points p and q.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "p",
+              "label": "p ∈ L_0 ∩ L_1",
+              "sublabel": "s → -∞ limit",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "l0",
+              "label": "L_0 boundary",
+              "sublabel": "u(s, 0) ∈ L_0",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.24,
+              "highlight": false
+            },
+            {
+              "id": "l1",
+              "label": "L_1 boundary",
+              "sublabel": "u(s, 1) ∈ L_1",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.76,
+              "highlight": false
+            },
+            {
+              "id": "q",
+              "label": "q ∈ L_0 ∩ L_1",
+              "sublabel": "s → +∞ limit",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "mid",
+              "label": "∂_s u + J ∂_t u = 0",
+              "sublabel": "holomorphic strip",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "p",
+              "to": "l0",
+              "label": "upper arc",
+              "style": "solid"
+            },
+            {
+              "from": "l0",
+              "to": "q",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "p",
+              "to": "l1",
+              "label": "lower arc",
+              "style": "solid"
+            },
+            {
+              "from": "l1",
+              "to": "q",
+              "label": "",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "**Lagrangian Intersection Floer Homology** attaches a homology theory $HF(L_0, L_1)$ to a pair of transverse Lagrangian submanifolds $(L_0, L_1)$ in a symplectic manifold $(M, \\omega)$. Generators of the chain complex are intersection points $p \\in L_0 \\cap L_1$, and the differential counts rigid finite-energy pseudo-holomorphic strips solving the Cauchy–Riemann equation $\\partial_s u + J(t, u)(\\partial_t u - X_H(u)) = 0$ with boundary on $L_0$ and $L_1$ (linking directly to the Fukaya $A_\\infty$-category via our bridge).\n\nFloer designed this theory specifically to prove the **Arnold Conjecture**, which asks whether the number of fixed points of a time-1 Hamiltonian diffeomorphism $\\phi_H^1$ (or Lagrangian intersections $L \\cap \\phi_H^1(L)$) is bounded below by the sum of Betti numbers (in the nondegenerate case) or cup-length + 1 (in general). The bridge to Gromov–Witten theory highlights that both theories count pseudo-holomorphic curves in symplectic manifolds.\n\nWhen $\\pi_2(M, L) \\ne 0$, pseudo-holomorphic disks can bubble off and obstruct $\\partial^2 = 0$. The **FOOO Filtered Weak $A_\\infty$ Algebra of a Lagrangian Submanifold** resolves this obstruction completely via the curved operators $m_k$ ($k \\ge 0$) defined over the Novikov ring $\\Lambda_{\\mathrm{nov}}$, while **Oh's Spectral Invariants for Hamiltonian Paths** extract sharp numerical capacities $\\rho(H; a)$ from the action filtration on Floer homology.",
+        "entry_ids": [
+          "tp-lagrangian-intersection-floer-homology",
+          "tp-arnold-conjecture",
+          "tp-fooo-filtered-a-infinity-algebra",
+          "tp-spectral-invariants-hamiltonian"
+        ],
+        "bridge_ids": [
+          "br-ag-027",
+          "br-ag-029"
+        ],
+        "paper_ids": [
+          "math/0601568"
+        ],
+        "worksheet": {
+          "title": "Symplectic Intersections & Floer Differentials",
+          "instructions": "Work through Hamiltonian deformations on $T^2$ and check how disk bubbling modifies $\\partial^2 = 0$.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-arnold-t2-nonham",
+              "difficulty": "warm_up",
+              "prompt": "On $T^2 = \\mathbb{R}^2/\\mathbb{Z}^2$ with $\\omega = dx \\wedge dy$, give an explicit example of a *symplectic* (area-preserving) diffeomorphism with NO fixed points. Why doesn't it contradict the Arnold conjecture?",
+              "hint": "Try a constant translation $\\phi(x, y) = (x + c, y)$.",
+              "answer": "$\\phi(x, y) = (x + \\frac{1}{2}, y)$ is area-preserving with no fixed points; it is symplectic but NOT Hamiltonian (the flux $c\\,dy$ is not exact).",
+              "worked_solution": "Step 1: The map $\\phi(x, y) = (x + \\frac{1}{2}, y) \\pmod{\\mathbb{Z}^2}$ satisfies $\\phi^*(dx \\wedge dy) = dx \\wedge dy$, so it is symplectic, and clearly has no fixed points.\nStep 2: Its generating vector field $X = (\\frac{1}{2}, 0)$ yields the 1-form $\\iota_X \\omega = \\frac{1}{2} dy$, which is closed but NOT exact on $T^2$. Thus $\\phi$ is not Hamiltonian, so Arnold's bound does not apply."
+            },
+            {
+              "problem_id": "prb-tp-floer-m0-obstruction",
+              "difficulty": "core",
+              "prompt": "In a curved (weak) $A_\\infty$-algebra with curvature term $m_0 \\in C[1]$, the $n = 1$ $A_\\infty$-relation reads $m_1(m_1(x)) + m_2(m_0, x) + (-1)^{|x|} m_2(x, m_0) = 0$. Explain why $m_1^2 = 0$ holds automatically when $L$ bounds no holomorphic disks ($m_0 = 0$) or when $m_0$ is a multiple of the unit $e$.",
+              "hint": "If $m_0 = \\lambda e$ is a scalar multiple of the strict unit $e$, evaluate $m_2(e, x)$ and $m_2(x, e)$.",
+              "answer": "If $m_0 = 0$, the extra terms vanish immediately. If $m_0 = \\lambda e$ (a 'weakly unobstructed' Lagrangian), then $m_2(\\lambda e, x) + (-1)^{|x|} m_2(x, \\lambda e) = \\lambda x - \\lambda x = 0$ (with shifted degree sign), so $m_1^2 = 0$!",
+              "worked_solution": "Step 1: In FOOO theory, $m_0$ counts holomorphic disks with a single boundary marked point on $L$.\nStep 2: If no such disks exist, $m_0 = 0$ and the $n = 1$ relation simplifies strictly to $m_1(m_1(x)) = 0$.\nStep 3: More generally, if $m_0 = \\mathfrak{PO}(b) \\cdot e$ is a scalar multiple of the unit $e$, then for the shifted degree $|x|' = |x| - 1$, $m_2(e, x) + (-1)^{|x|'} m_2(x, e) = x - x = 0$, so $m_1^2 = 0$ still holds!"
+            },
+            {
+              "problem_id": "prb-tp-arnold-betti-bound",
+              "difficulty": "stretch",
+              "prompt": "What is the minimum number of fixed points guaranteed by the nondegenerate Arnold conjecture for a Hamiltonian diffeomorphism $\\phi_H^1$ on (a) $S^2$, (b) $T^2$, and (c) a closed oriented surface $\\Sigma_g$ of genus $g \\ge 1$?",
+              "hint": "Sum the Betti numbers $b_0 + b_1 + b_2$ for each surface.",
+              "answer": "(a) $2$ on $S^2$; (b) $4$ on $T^2$; (c) $2 + 2g$ on $\\Sigma_g$.",
+              "worked_solution": "Step 1: For a closed oriented surface $\\Sigma_g$ of genus $g$, the Betti numbers are $b_0 = 1$, $b_1 = 2g$, and $b_2 = 1$.\nStep 2: The sum of Betti numbers is $1 + 2g + 1 = 2 + 2g$.\nStep 3: For $g = 0$ ($S^2$), this gives $2$; for $g = 1$ ($T^2$), this gives $4$; for general $g \\ge 1$, it gives $2 + 2g$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-tp-arnold-hydrodynamics",
+        "order_index": 4,
+        "title": "Geodesics of Fluids: Arnold's Geometric Hydrodynamics",
+        "summary": "Discover Arnold's breathtaking insight that an ideal incompressible fluid flows along a geodesic in the infinite-dimensional group of volume-preserving diffeomorphisms.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain the parallel between rigid-body rotation on $SO(3)$ and ideal fluid flow on $\\mathcal{D}_\\mu(M)$.",
+          "Contrast the Fredholm property of the $L^2$ exponential map in dimension $n = 2$ with its failure in dimension $n \\ge 3$.",
+          "Describe how Lie groupoids and Brenier's generalized flows extend Arnold's framework to multiphase fluids and vortex sheets."
+        ],
+        "motivation": "In 1966, Vladimir Arnold noticed a stunning analogy: a spinning rigid body traces a geodesic of the kinetic-energy metric on the 3-dimensional Lie group $SO(3)$. What happens if you replace $SO(3)$ by the *infinite-dimensional* group $\\mathcal{D}_\\mu(M)$ of all volume-preserving diffeomorphisms of a fluid tank $M$? The geodesic equation for the $L^2$ kinetic energy metric is literally the incompressible Euler equation of fluid dynamics!",
+        "common_example": {
+          "title": "Rigid Body ($SO(3)$) vs. Incompressible Fluid ($\\mathcal{D}_\\mu(M)$)",
+          "setup": "Equip a Lie group $G$ with a right-invariant Riemannian metric $\\langle u, v \\rangle$ on its Lie algebra $\\mathfrak{g}$. Geodesics $g(t)$ with right-trivialized velocity $u(t) = \\dot{g}(t) g(t)^{-1}$ obey the Euler–Arnold equation $\\partial_t u = -\\operatorname{ad}^*_u u$.",
+          "steps": [
+            "For a rigid body: $G = SO(3)$, $\\mathfrak{g} = \\mathbb{R}^3$ (angular velocities $\\omega$), and $\\langle \\omega_1, \\omega_2 \\rangle = \\omega_1 \\cdot I\\omega_2$ (inertia tensor). Then $\\partial_t (I\\omega) = (I\\omega) \\times \\omega$ is Euler's classical rigid-body equation.",
+            "For an ideal fluid: $G = \\mathcal{D}_\\mu(M)$, $\\mathfrak{g} = \\mathfrak{X}_\\mu(M)$ (divergence-free vector fields $u$), and $\\langle u_1, u_2 \\rangle = \\int_M u_1 \\cdot u_2\\, d\\mu$ ($L^2$ kinetic energy).",
+            "Compute the coadjoint action $\\operatorname{ad}^*_u u$ via integration by parts: it equals $P(u \\cdot \\nabla u)$, where $P$ is the Leray projection onto divergence-free vector fields!",
+            "Therefore $\\partial_t u = -P(u \\cdot \\nabla u)$, which is $\\partial_t u + (u \\cdot \\nabla)u = -\\nabla p$ with $\\operatorname{div} u = 0$, the exact incompressible Euler equation!"
+          ],
+          "takeaway": "Fluid pressure $p$ is nothing more than the Lagrange multiplier keeping the flow curve tangent to the group $\\mathcal{D}_\\mu(M)$ of volume-preserving maps."
+        },
+        "illustration": {
+          "title": "Arnold's Geometric Hydrodynamics Architecture",
+          "caption": "Viewing Euler fluid flow as geodesic motion on the infinite-dimensional Lie group D_μ(M) reveals sharp differences between 2D and 3D fluids and extends via Lie groupoids to multiphase flows and optimal transport.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "so3",
+              "label": "SO(3) Rigid Body",
+              "sublabel": "Finite-dim model",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "dmu",
+              "label": "D_μ(M) Diffeo Group",
+              "sublabel": "Right-invariant L^2 metric",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "euler",
+              "label": "Euler Equation",
+              "sublabel": "∂_t u + u·∇u = -∇p",
+              "tier": 3,
+              "x": 0.78,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "fred",
+              "label": "L^2 Exp Map Fredholm",
+              "sublabel": "True in 2D, fails in 3D!",
+              "tier": 3,
+              "x": 0.78,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "groupoid",
+              "label": "Lie Groupoids",
+              "sublabel": "Multiphase & Brenier flows",
+              "tier": 2,
+              "x": 0.44,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "so3",
+              "to": "dmu",
+              "label": "∞-dim lift",
+              "style": "dashed"
+            },
+            {
+              "from": "dmu",
+              "to": "euler",
+              "label": "geodesic eq.",
+              "style": "solid"
+            },
+            {
+              "from": "dmu",
+              "to": "fred",
+              "label": "exp_e: H^s → D^s_μ",
+              "style": "solid"
+            },
+            {
+              "from": "dmu",
+              "to": "groupoid",
+              "label": "relaxation",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "In **Arnold's Geometric Hydrodynamics Framework** (1966), an ideal incompressible inviscid fluid on a Riemannian manifold $M$ moves along a geodesic of the right-invariant $L^2$ kinetic energy metric on $\\mathcal{D}_\\mu(M)$ (see our bridge to global well-posedness of 3D Navier–Stokes and Euler equations). Remarkably, the sectional curvature of $\\mathcal{D}_\\mu(M)$ is negative in almost all directions, which explains mathematically why weather forecasting is so sensitive to initial conditions!\n\nA deep analytical dichotomy separates 2D from 3D fluids in the **Fredholm Property of the $L^2$ Exponential Map on Diffeomorphism Groups** (Misiołek–Preston): on a 2-dimensional manifold $M$, the Riemannian exponential map $\\exp_e$ on the Sobolev group $\\mathcal{D}_\\mu^s(M)$ is a nonlinear Fredholm map of index $0$ (so conjugate points are isolated and finite-order). In dimension $n \\ge 3$, the Fredholm property fails in general, reflecting the wilder geometry of 3D vortex stretching.\n\nFinally, the **Lie Groupoid Framework for Multiphase Fluids and Vortex Sheets** extends Arnold's picture from Lie groups to infinite-dimensional Lie groupoids of multiphase volume-preserving diffeomorphisms, linking seamlessly to Brenier's optimal-transport theory of generalized fluid flows (see our bridge to Brenier's theorem).",
+        "entry_ids": [
+          "tp-arnold-geometric-hydrodynamics-framework",
+          "tp-l2-exponential-map-fredholm-theorem",
+          "tp-multiphase-fluids-groupoid-framework"
+        ],
+        "bridge_ids": [
+          "br-gp-014",
+          "br-gp-016"
+        ],
+        "paper_ids": [
+          "2205.01143"
+        ],
+        "worksheet": {
+          "title": "Geodesics, Conservation & 2D vs. 3D Fluids",
+          "instructions": "Verify energy conservation for Euler–Arnold equations and compare the geometry of $SO(3)$ with $\\mathcal{D}_\\mu(M)$.",
+          "problems": [
+            {
+              "problem_id": "prb-tp-arnold-energy",
+              "difficulty": "warm_up",
+              "prompt": "Using the incompressible Euler equation $\\partial_t u + (u \\cdot \\nabla)u = -\\nabla p$ on a closed manifold $M$ with $\\operatorname{div} u = 0$, prove that the kinetic energy $E(t) = \\frac{1}{2} \\int_M |u(t, x)|^2\\, d\\mu$ is strictly conserved in time.",
+              "hint": "Differentiate $E(t)$ and integrate by parts using $\\operatorname{div} u = 0$.",
+              "answer": "$\\frac{dE}{dt} = -\\int_M u \\cdot \\nabla(p + \\frac{1}{2}|u|^2)\\, d\\mu = \\int_M (\\operatorname{div} u)(p + \\frac{1}{2}|u|^2)\\, d\\mu = 0$.",
+              "worked_solution": "Step 1: $\\frac{dE}{dt} = \\int_M u \\cdot \\partial_t u\\, d\\mu = -\\int_M u \\cdot (u \\cdot \\nabla u + \\nabla p)\\, d\\mu$.\nStep 2: Note that $u \\cdot (u \\cdot \\nabla u) = u \\cdot \\nabla(\\frac{1}{2}|u|^2)$.\nStep 3: Thus $\\frac{dE}{dt} = -\\int_M u \\cdot \\nabla(\\frac{1}{2}|u|^2 + p)\\, d\\mu = \\int_M (\\operatorname{div} u)(\\frac{1}{2}|u|^2 + p)\\, d\\mu = 0$ by the divergence theorem and $\\operatorname{div} u = 0$."
+            },
+            {
+              "problem_id": "prb-tp-arnold-vorticity-2d",
+              "difficulty": "core",
+              "prompt": "Take the 2D scalar curl ($\\omega = \\partial_x u_2 - \\partial_y u_1$) of the 2D Euler equation to verify that vorticity is simply *transported* by the flow: $\\partial_t \\omega + (u \\cdot \\nabla)\\omega = 0$. Explain why this preserves $\\|\\omega\\|_{L^\\infty}$.",
+              "hint": "Recall $\\operatorname{curl}(\\nabla p) = 0$ and use $\\operatorname{div} u = 0$.",
+              "answer": "$\\partial_t \\omega + (u \\cdot \\nabla)\\omega = 0$, so $\\omega(t, \\phi_t(x)) = \\omega_0(x)$ is constant along fluid particle trajectories!",
+              "worked_solution": "Step 1: Rewrite $(u \\cdot \\nabla)u = \\omega u^\\perp + \\nabla(\\frac{1}{2}|u|^2)$, where $u^\\perp = (-u_2, u_1)$.\nStep 2: Taking the 2D curl kills both gradient terms $\\nabla(\\frac{1}{2}|u|^2)$ and $\\nabla p$, leaving $\\partial_t \\omega + \\operatorname{div}(\\omega u) = 0$.\nStep 3: Since $\\operatorname{div} u = 0$, $\\operatorname{div}(\\omega u) = (u \\cdot \\nabla)\\omega$. Hence $\\frac{d}{dt} \\omega(t, \\phi_t(x)) = 0$, so every $L^p$ norm (including $L^\\infty$) of $\\omega$ is conserved forever."
+            },
+            {
+              "problem_id": "prb-tp-arnold-so3-stability",
+              "difficulty": "stretch",
+              "prompt": "For a rigid body with distinct principal moments of inertia $I_1 < I_2 < I_3$, Euler's equations are $I_1 \\dot{\\omega}_1 = (I_2 - I_3)\\omega_2 \\omega_3$, $I_2 \\dot{\\omega}_2 = (I_3 - I_1)\\omega_3 \\omega_1$, $I_3 \\dot{\\omega}_3 = (I_1 - I_2)\\omega_1 \\omega_2$. Show by linearizing around the intermediate axis $(0, \\Omega, 0)$ that rotation about the middle axis is unstable (the tennis-racket theorem)!",
+              "hint": "Set $\\omega = (\\varepsilon_1, \\Omega + \\varepsilon_2, \\varepsilon_3)$ and drop quadratic terms in $\\varepsilon_i$.",
+              "answer": "$\\ddot{\\varepsilon}_1 = \\frac{(I_2-I_3)(I_1-I_2)}{I_1 I_3} \\Omega^2 \\varepsilon_1$ with a strictly positive coefficient, giving exponential growth!",
+              "worked_solution": "Step 1: Linearizing yields $I_1 \\dot{\\varepsilon}_1 = (I_2 - I_3)\\Omega \\varepsilon_3$, $I_2 \\dot{\\varepsilon}_2 = 0$, and $I_3 \\dot{\\varepsilon}_3 = (I_1 - I_2)\\Omega \\varepsilon_1$.\nStep 2: Differentiate the first equation and substitute the third: $\\ddot{\\varepsilon}_1 = \\frac{(I_2 - I_3)(I_1 - I_2)}{I_1 I_3} \\Omega^2 \\varepsilon_1$.\nStep 3: Since $I_1 < I_2 < I_3$, both $(I_2 - I_3) < 0$ and $(I_1 - I_2) < 0$, so their product is strictly positive! Hence $\\varepsilon_1(t)$ grows exponentially, so the middle axis is unstable."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

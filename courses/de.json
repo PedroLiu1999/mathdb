@@ -1,0 +1,1099 @@
+[
+  {
+    "course_id": "crs-de-navier-stokes-regularity",
+    "title": "Scaling, Energy, and Regularity in Navier–Stokes",
+    "subtitle": "An accessible entry point to incompressible fluids, critical norms, and geometric blow-up criteria",
+    "description": "Learn how dimensional analysis, energy inequalities, and vorticity geometry organize the mathematical study of the 3D incompressible Navier–Stokes equations. This turns a Millennium Prize problem into a concrete, computable set of spaces, exponents, and criteria.",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "course_level": "undergraduate",
+    "track": "Dynamics & PDEs",
+    "estimated_hours": 2.5,
+    "prerequisites_summary": "Multivariable calculus, linear algebra, basic ODEs, and familiarity with the divergence theorem and L^p norms.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Derive the scaling symmetry of the 3D incompressible Navier–Stokes equations and classify space-time Lebesgue norms as subcritical, critical, or supercritical.",
+      "Apply the Ladyženskaja–Prodi–Serrin scaling relation 2/p + 3/q = 1 to evaluate candidate regularity criteria and compare them to the borderline L^∞_t L^3_x space.",
+      "Explain geometrically how vorticity alignment and directional derivatives constrain potential finite-time singularities in incompressible flow.",
+      "Interpret partial regularity (Caffarelli–Kohn–Nirenberg) and shear-flow linearization as concrete bridges from energy bounds to dynamical stability."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-de-ns-scaling-criticality",
+        "order_index": 1,
+        "title": "Scaling Symmetry and the Critical Space L^3",
+        "summary": "Use dimensional rescaling of the Navier–Stokes equations to discover why the borderline L^3(R^3) norm governs global regularity and blow-up.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Compute the exact scaling exponent of any L^p_t L^q_x norm under Navier–Stokes rescaling.",
+          "Distinguish subcritical, critical, and supercritical norms in three spatial dimensions.",
+          "State the Escauriaza–Seregin–Šverák L^3 regularity criterion and contrast it with non-borderline L^p_t L^q_x bounds."
+        ],
+        "motivation": "Why is proving global smoothness for 3D Navier–Stokes so much harder than for 2D? In 1934 Leray constructed global weak solutions with finite kinetic energy, yet energy only controls the L^2 norm, which shrinks under zooming into a small eddy. Understanding which measurements stay invariant under zooming reveals the exact mathematical razor's edge between controlled turbulence and finite-time blow-up.",
+        "common_example": {
+          "title": "Scaling exponent of kinetic energy vs. the L^3 norm in 3D",
+          "setup": "Given a solution $(U, P)$ of $\\partial_t U - \\Delta U + (U\\cdot\\nabla)U + \\nabla P = 0$ on $\\mathbb{R}^3\\times(0,T)$ and a scale factor $\\lambda > 0$, define the rescaled velocity $U_\\lambda(x,t) = \\lambda U(\\lambda x, \\lambda^2 t)$ and pressure $P_\\lambda(x,t) = \\lambda^2 P(\\lambda x, \\lambda^2 t)$.",
+          "steps": [
+            "Check invariance: $\\partial_t U_\\lambda = \\lambda^3 \\partial_t U$, $\\Delta U_\\lambda = \\lambda^3 \\Delta U$, $(U_\\lambda\\cdot\\nabla)U_\\lambda = \\lambda^3 (U\\cdot\\nabla)U$, and $\\nabla P_\\lambda = \\lambda^3 \\nabla P$. Every term scales by $\\lambda^3$, so $(U_\\lambda, P_\\lambda)$ is also a solution.",
+            "Compute the spatial $L^q(\\mathbb{R}^3)$ norm at fixed time using $y = \\lambda x$ ($dy = \\lambda^3 dx$): $\\|U_\\lambda(\\cdot,t)\\|_{L^q} = \\lambda^{1 - 3/q} \\|U(\\cdot,\\lambda^2 t)\\|_{L^q}$.",
+            "Integrate in time to obtain $\\|U_\\lambda\\|_{L^p_t L^q_x} = \\lambda^{1 - 2/p - 3/q} \\|U\\|_{L^p_t L^q_x}$.",
+            "Evaluate the exponent $1 - 2/p - 3/q$: for energy ($p=\\infty, q=2$) it is $-1/2 < 0$ (supercritical); for $L^\\infty_t L^3_x$ ($p=\\infty, q=3$) and $L^5_{x,t}$ ($p=q=5$) it is $0$ (critical)."
+          ],
+          "takeaway": "In 3D, the critical exponent line $2/p + 3/q = 1$ separates norms that grow as we zoom in (supercritical, like energy) from norms that decay (subcritical, giving instant control)."
+        },
+        "illustration": {
+          "title": "Criticality Spectrum for 2/p + 3/q = 1",
+          "caption": "Comparing the scaling exponent α = 1 − 2/p − 3/q for L^∞_t L^q_x norms in 3D: q < 3 is supercritical (uncontrolled at small scales), q = 3 is the critical Escauriaza–Seregin–Šverák threshold, and q > 3 is subcritical.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 1.5,
+              "label": "L^∞_t L^{3/2}_x (supercritical)",
+              "highlight": false
+            },
+            {
+              "x": 2.0,
+              "label": "Energy L^∞_t L^2_x (α = −1/2)",
+              "highlight": false
+            },
+            {
+              "x": 3.0,
+              "label": "Critical L^∞_t L^3_x (α = 0)",
+              "highlight": true
+            },
+            {
+              "x": 4.0,
+              "label": "L^∞_t L^4_x (α = +1/4)",
+              "highlight": false
+            },
+            {
+              "x": 5.0,
+              "label": "L^5_{x,t} (2/5+3/5=1)",
+              "highlight": true
+            },
+            {
+              "x": 6.0,
+              "label": "L^∞_t L^6_x (α = +1/2)",
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            "Zooming in (λ → 0) amplifies supercritical norms (α < 0) and shrinks subcritical norms (α > 0).",
+            "At q = 3, qualitative blow-up (ESS) is proved and quantitative triple-exponential bounds (Tao) hold."
+          ]
+        },
+        "body_markdown": "The 3D incompressible Navier–Stokes system $\\partial_t U - \\Delta U + U \\cdot \\nabla U + \\nabla P = 0$, $\\nabla \\cdot U = 0$ is invariant under the parabolic rescaling $U_\\lambda(x,t) = \\lambda U(\\lambda x, \\lambda^2 t)$. This single symmetry organizes nearly a century of regularity theory into the **criticality hierarchy**.\n\nA space-time Lebesgue norm $L^p_t L^q_x$ is *critical* when $2/p + 3/q = 1$. The classical **Ladyženskaja–Prodi–Serrin Regularity Criterion** (`de-ladyzhenskaya-prodi-serrin-criterion`) establishes that for non-borderline critical pairs ($3 < q \\le \\infty$), finiteness of the norm guarantees smoothness. For instance, $U \\in L^5(\\mathbb{R}^3 \\times (-1,0))$ rules out singularities.\n\nThe borderline case $(p,q) = (\\infty, 3)$ resists direct bootstrapping because $L^\\infty_t L^3_x$ does not gain smallness on shrinking time intervals. In 2003, the **Escauriaza–Seregin–Šverák $L^3$ Regularity Criterion** (`de-escau-seregin-sverak-l3-criterion`) broke through via backward uniqueness for parabolic equations: if a smooth solution develops a first singularity at $T^*$, then $\\limsup_{t\\to T^*} \\|U(\\cdot,t)\\|_{L^3(\\mathbb{R}^3)} = +\\infty$.\n\nMore recently, the **Tao Quantitative $L^3$ Blow-Up Rate** (`de-tao-quantitative-l3-blowup-rate`) replaced this qualitative statement with an explicit bound: $\\|U\\|_{L^\\infty(\\mathbb{R}^3 \\times (-1/2,0))} \\lesssim \\exp\\exp\\exp(\\|U\\|_{L^\\infty(-1,0;L^3)}^c)$. Together, these theorems turn the **3D Navier–Stokes Global Regularity (Millennium Problem)** (`de-navier-stokes-millennium-problem`) into a sharp quantitative question about norm concentration at scale zero.",
+        "entry_ids": [
+          "de-ladyzhenskaya-prodi-serrin-criterion",
+          "de-escau-seregin-sverak-l3-criterion",
+          "de-tao-quantitative-l3-blowup-rate",
+          "de-navier-stokes-millennium-problem"
+        ],
+        "bridge_ids": [
+          "br-gp-022"
+        ],
+        "paper_ids": [
+          "2211.16215"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Parabolic Scaling and Critical Exponents",
+          "instructions": "Work through the scaling calculations for the 3D and 2D Navier–Stokes equations, then analyze candidate regularity spaces.",
+          "problems": [
+            {
+              "problem_id": "prb-de-scaling-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the unique exponent $p$ such that $L^p_t L^4_x$ is scaling-critical for the 3D incompressible Navier–Stokes equations.",
+              "hint": "Substitute $q = 4$ into the criticality equation $2/p + 3/q = 1$.",
+              "answer": "$p = 8$",
+              "worked_solution": "The 3D Ladyženskaja–Prodi–Serrin criticality condition is $\\frac{2}{p} + \\frac{3}{q} = 1$. Setting $q = 4$ gives $\\frac{2}{p} + \\frac{3}{4} = 1$, so $\\frac{2}{p} = \\frac{1}{4}$, hence $p = 8$."
+            },
+            {
+              "problem_id": "prb-de-scaling-core",
+              "difficulty": "core",
+              "prompt": "Show that in two spatial dimensions ($d = 2$), the kinetic energy space $L^\\infty_t L^2_x(\\mathbb{R}^2)$ is critical, whereas in $d = 3$ it is supercritical. Compute the scaling exponent of $\\|U_\\lambda\\|_{L^\\infty_t L^2_x}$ in both dimensions.",
+              "hint": "Use $dy = \\lambda^d dx$ when changing variables in $\\left(\\int_{\\mathbb{R}^d} |\\lambda U(\\lambda x, \\lambda^2 t)|^2 dx\\right)^{1/2}$.",
+              "answer": "In $d=2$, exponent is $0$ (critical); in $d=3$, exponent is $-1/2$ (supercritical).",
+              "worked_solution": "Compute $\\|U_\\lambda(\\cdot,t)\\|_{L^2(\\mathbb{R}^d)} = \\lambda \\left(\\int_{\\mathbb{R}^d} |U(\\lambda x, \\lambda^2 t)|^2 dx\\right)^{1/2} = \\lambda \\cdot \\lambda^{-d/2} \\|U(\\cdot,\\lambda^2 t)\\|_{L^2(\\mathbb{R}^d)} = \\lambda^{1 - d/2} \\|U(\\cdot,\\lambda^2 t)\\|_{L^2(\\mathbb{R}^d)}$. When $d = 2$, the exponent is $1 - 1 = 0$, so energy is scale-invariant (critical). When $d = 3$, the exponent is $1 - 3/2 = -1/2 < 0$, so zooming in ($\\lambda \\to 0$) makes $\\lambda^{-1/2} \\to \\infty$, making energy supercritical."
+            },
+            {
+              "problem_id": "prb-de-scaling-stretch",
+              "difficulty": "stretch",
+              "prompt": "Suppose a smooth 3D Navier–Stokes solution satisfies the Type I bound $|U(x,t)| \\le M (T^* - t)^{-1/2}$. Verify that this pointwise bound is scale-invariant around $(0, T^*)$ and determine whether it implies $U \\in L^\\infty(0, T^*; L^{3,\\infty}(\\mathbb{R}^3))$.",
+              "hint": "Apply the shifted rescaling $U_\\lambda(x,t) = \\lambda U(\\lambda x, T^* + \\lambda^2(t - T^*))$ and compare the decay rate of $(T^*-t)^{-1/2}$ with $|x|^{-1}$ in weak $L^3$.",
+              "answer": "The bound is scale-invariant, and a pure time-dependent bound $(T^*-t)^{-1/2}$ does NOT by itself imply $U \\in L^\\infty_t L^{3,\\infty}_x$.",
+              "worked_solution": "For $U_\\lambda(x,t) = \\lambda U(\\lambda x, T^* + \\lambda^2(t - T^*))$, the bound yields $|U_\\lambda(x,t)| \\le \\lambda M (\\lambda^2 (T^* - t))^{-1/2} = M(T^* - t)^{-1/2}$, so the pointwise Type I bound is exactly scale-invariant. However, $|U(x,t)| \\le M(T^*-t)^{-1/2}$ gives no spatial decay as $|x| \\to \\infty$ (a constant function satisfies it on $\\mathbb{R}^3$), whereas membership in $L^{3,\\infty}(\\mathbb{R}^3)$ requires $\\mu(\\{x : |U(x,t)| > \\alpha\\}) \\le C \\alpha^{-3}$. Thus spatial concentration or decay must be assumed separately (e.g., $|x||U(x,t)| \\le M$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-ns-partial-regularity-concentration",
+        "order_index": 2,
+        "title": "Energy Concentration and Partial Regularity",
+        "summary": "See how local energy inequalities restrict the size of any hypothetical singular set and force critical norms to concentrate near a blow-up point.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Describe the geometric meaning of vanishing parabolic 1-dimensional Hausdorff measure in Caffarelli–Kohn–Nirenberg.",
+          "Explain what the energy measure defect dθ captures at a potential first blow-up time.",
+          "Connect local-in-space smoothing to Type I critical norm concentration."
+        ],
+        "motivation": "Even without knowing whether 3D Navier–Stokes can blow up at a single point, we can still prove that singularities cannot fill a curve, surface, or volume in space-time! Partial regularity theorems measure the maximum possible footprint of chaos inside a turbulent fluid.",
+        "common_example": {
+          "title": "Parabolic Hausdorff dimension of a singular line vs. a point",
+          "setup": "In parabolic space-time $\\mathbb{R}^3 \\times \\mathbb{R}$, a parabolic cylinder $Q_r(x,t) = B_r(x) \\times (t - r^2, t)$ has spatial radius $r$ and temporal length $r^2$. The parabolic $s$-dimensional Hausdorff measure covers a set by cylinders $Q_{r_i}$ and sums $r_i^s$.",
+          "steps": [
+            "For a single spatial time slice $t = T^*$ containing a line segment of length $L$, cover it with $N \\approx L/(2r)$ cylinders of radius $r$.",
+            "Compute the sum $\\sum_{i=1}^N r_i^1 \\approx \\frac{L}{2r} \\cdot r = \\frac{L}{2} > 0$, so a line segment has positive $\\mathcal{P}^1$ measure.",
+            "For a finite collection of $K$ isolated points, cover them with $K$ cylinders of radius $r$. Then $\\sum_{i=1}^K r^1 = K r \\to 0$ as $r \\to 0$, so isolated points have $\\mathcal{P}^1 = 0$.",
+            "For a temporal line $\\{x_0\\} \\times [0, T]$ (a stationary singularity lasting time $T$), cover it with $N \\approx T/r^2$ cylinders of duration $r^2$. Then $\\sum r^1 \\approx T/r \\to \\infty$, so even a stationary point singularity persisting over an interval of time is ruled out!"
+          ],
+          "takeaway": "Caffarelli–Kohn–Nirenberg's $\\mathcal{P}^1(\\widetilde{\\mathcal{S}}) = 0$ says not only can singularities not form a 1D curve in space at a fixed time, a singularity cannot even stay at one fixed point for a positive duration of time."
+        },
+        "illustration": {
+          "title": "From Local Energy to Partial Regularity",
+          "caption": "How local energy estimates, Onsager-regular energy equality, and critical norm concentration interact to bound the size of the singular set.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "ckn",
+              "label": "Caffarelli–Kohn–Nirenberg",
+              "sublabel": "P^1(S) = 0",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "js",
+              "label": "Jia–Šverák Smoothing",
+              "sublabel": "local L^3 smallness",
+              "tier": 1,
+              "x": 0.75,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "bp",
+              "label": "Strong Concentration",
+              "sublabel": "L^3, L^{3,∞}, Besov",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.58,
+              "highlight": true
+            },
+            {
+              "id": "em",
+              "label": "Energy Measure Defect",
+              "sublabel": "dθ = dE − |u(0)|^2 dx",
+              "tier": 3,
+              "x": 0.25,
+              "y": 0.85,
+              "highlight": false
+            },
+            {
+              "id": "ons",
+              "label": "Onsager-Regular Class",
+              "sublabel": "local energy equality",
+              "tier": 3,
+              "x": 0.75,
+              "y": 0.85,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "ckn",
+              "to": "bp",
+              "label": "ε-regularity",
+              "style": "solid"
+            },
+            {
+              "from": "js",
+              "to": "bp",
+              "label": "short-time bounds",
+              "style": "solid"
+            },
+            {
+              "from": "em",
+              "to": "ckn",
+              "label": "defect support",
+              "style": "dashed"
+            },
+            {
+              "from": "ons",
+              "to": "em",
+              "label": "forces dθ = 0",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Caffarelli–Kohn–Nirenberg Partial Regularity Theorem** (`de-caffarelli-kohn-nirenberg-partial-regularity`) shows that for any suitable weak solution of 3D Navier–Stokes, the singular set $\\widetilde{\\mathcal{S}}$ has zero parabolic 1-dimensional Hausdorff measure: $\\mathcal{P}^1(\\widetilde{\\mathcal{S}}) = 0$. The core mechanism is an $\\varepsilon$-regularity criterion: if the dimensionless local energy/dissipation inside a parabolic cylinder is below a small universal constant $\\varepsilon_0$, the solution is bounded in the inner half-cylinder.\n\nTo study what happens when energy *fails* to be conserved at a first blow-up time $t = 0$, the **Energy Measure and Concentration Dimension Framework** (`de-energy-measure-concentration-dimension`) tracks the defect measure $d\\theta = dE - |u(0)|^2 dx$, where $E$ is the weak-$*$ limit of $|u(t)|^2 dx$ as $t \\to 0^-$. Under the **Onsager-Regular Class Local Energy Equality Criterion** (`de-onsager-regular-class-local-energy-equality`), sufficient Besov-like regularity in $L^3$ eliminates this defect measure completely.\n\nOn the modern quantitative frontier, **Jia–Šverák Local-in-Space Short-Time Smoothing** (`de-jia-sverak-local-in-space-smoothing`) proves that rough initial data that is locally small in $L^3(B_0(1))$ immediately smooths out locally. Combining this with Type I bounds yields **Strong Concentration of Critical Norms Under Type I Bounds** (`de-barker-prange-strong-critical-concentration`): any blow-up point $(0, T^*)$ must concentrate a definite quantum of critical $L^3$, weak $L^{3,\\infty}$, and endpoint Besov norm right at the singularity.",
+        "entry_ids": [
+          "de-caffarelli-kohn-nirenberg-partial-regularity",
+          "de-jia-sverak-local-in-space-smoothing",
+          "de-barker-prange-strong-critical-concentration",
+          "de-energy-measure-concentration-dimension"
+        ],
+        "bridge_ids": [
+          "br-gp-024"
+        ],
+        "paper_ids": [
+          "2211.16215",
+          "1705.04420"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Parabolic Measure and Energy Concentration",
+          "instructions": "Test your intuition for parabolic Hausdorff dimension and weak-* energy defect measures.",
+          "problems": [
+            {
+              "problem_id": "prb-de-ckn-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the parabolic Hausdorff dimension of a single point $(x_0, t_0) \\in \\mathbb{R}^3 \\times \\mathbb{R}$ and of a smooth 2D surface $S \\subset \\mathbb{R}^3$ sitting on a single time slice $t = t_0$.",
+              "hint": "Cover a surface of area $A$ with balls of radius $r$; roughly $A/r^2$ balls are needed.",
+              "answer": "Point: $0$; 2D surface on a fixed time slice: $2$.",
+              "worked_solution": "A single point is covered by 1 parabolic cylinder of radius $r$, so $\\sum r_i^s = r^s$, which vanishes for every $s > 0$; thus its dimension is $0$. A smooth 2D surface of area $A$ at fixed time $t_0$ requires $N \\sim A/r^2$ cylinders $B_r(x_i) \\times (t_0 - r^2, t_0)$. Then $\\sum_{i=1}^N r^s \\sim A r^{s-2}$, which is finite and positive at $s = 2$. Hence its parabolic dimension is $2$."
+            },
+            {
+              "problem_id": "prb-de-ckn-core",
+              "difficulty": "core",
+              "prompt": "A sequence of $L^2(\\mathbb{R})$ functions $u_n(x) = n^{1/2} \\varphi(nx)$ (with $\\|\\varphi\\|_{L^2} = 1$) evolves as $n \\to \\infty$. Find the weak $L^2$ limit $u(0)$ and the weak-$*$ limit energy measure $dE$ of $|u_n(x)|^2 dx$, and compute the defect measure $d\\theta = dE - |u(0)|^2 dx$.",
+              "hint": "Test $u_n$ against a smooth compactly supported function $\\psi(x)$ to find $u(0)$, then test $|u_n|^2$ against $\\psi(x)$.",
+              "answer": "$u(0) = 0$, $dE = \\delta_0$, and $d\\theta = \\delta_0$.",
+              "worked_solution": "For any $\\psi \\in C_c^\\infty(\\mathbb{R})$, substituting $y = nx$ gives $\\int u_n(x)\\psi(x)\\,dx = n^{-1/2} \\int \\varphi(y)\\psi(y/n)\\,dy \\to 0$ as $n \\to \\infty$, so $u_n \\rightharpoonup 0 = u(0)$ weakly in $L^2$. Meanwhile, $\\int |u_n(x)|^2 \\psi(x)\\,dx = \\int |\\varphi(y)|^2 \\psi(y/n)\\,dy \\to \\psi(0) \\int |\\varphi(y)|^2\\,dy = \\psi(0)$. Thus $dE = \\delta_0$ (a Dirac delta at the origin), and the defect measure is $d\\theta = dE - 0 = \\delta_0$."
+            },
+            {
+              "problem_id": "prb-de-ckn-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why a suitable weak solution cannot have a self-similar-like blow-up that only violates $L^2$ continuity at the origin while keeping its $L^3$ norm on every ball $B_r(0)$ strictly smaller than a universal $\\varepsilon_0$ uniformly in $t < T^*$.",
+              "hint": "Combine the scaling invariance of $L^3(B_r(0))$ with Jia–Šverák local-in-space smoothing and the CKN $\\varepsilon$-regularity philosophy.",
+              "answer": "Smallness in $L^3(B_r(0))$ uniformly up to $T^*$ triggers local-in-space smoothing and rules out any singularity at $(0, T^*)$.",
+              "worked_solution": "Under the parabolic rescaling around $(0, T^*)$, the integral $\\int_{B_r(0)} |U(x,t)|^3 dx$ is scale-invariant. If it remains below the universal threshold $\\varepsilon_0^3$ for all $t$ close to $T^*$, then by local-in-space smoothing (Jia–Šverák) and $\\varepsilon$-regularity (CKN), the solution remains uniformly bounded in $L^\\infty$ on a smaller parabolic cylinder around $(0, T^*)$. Therefore $(0, T^*)$ is a regular point, contradicting blow-up. In particular, strong concentration of the critical $L^3$ norm at $(0, T^*)$ is forced."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-ns-vorticity-geometry",
+        "order_index": 3,
+        "title": "Vorticity Direction and Geometric Constraints",
+        "summary": "Discover why finite-time blow-up requires huge vorticity alongside wildly twisting vortex filaments and control-breaking derivatives.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Compute the vorticity vector ω = ∇ × u and its cross product with a unit direction e_3.",
+          "State the Constantin–Fefferman vorticity direction criterion and interpret it for coherent vortex tubes.",
+          "Compare two-vorticity-component and one-directional-derivative regularity criteria."
+        ],
+        "motivation": "In 3D turbulence, intense vorticity organizes into thin spaghetti-like tubes (vortex filaments). Amazingly, even if the vorticity magnitude grows enormous inside a neat bundle of nearly parallel filaments, the fluid cannot blow up! Geometry, specifically the alignment of the vorticity direction, brakes singularities.",
+        "common_example": {
+          "title": "Computing the two horizontal vorticity components",
+          "setup": "Let $u = (u_1, u_2, u_3)$ be a smooth 3D velocity field, and let $\\omega = \\nabla \\times u = (\\omega_1, \\omega_2, \\omega_3)$ be its vorticity.",
+          "steps": [
+            "Compute $\\omega = (\\partial_2 u_3 - \\partial_3 u_2,\\; \\partial_3 u_1 - \\partial_1 u_3,\\; \\partial_1 u_2 - \\partial_2 u_1)$.",
+            "Take the cross product with the vertical unit vector $e_3 = (0, 0, 1)$: $e_3 \\times \\omega = (-\\omega_2, \\omega_1, 0)$.",
+            "Take the Euclidean norm: $|e_3 \\times \\omega| = \\sqrt{\\omega_1^2 + \\omega_2^2}$, which completely ignores the vertical component $\\omega_3$!",
+            "Consider a purely 2D flow $u(x_1, x_2) = (u_1, u_2, 0)$: then $\\omega = (0, 0, \\omega_3)$ and $e_3 \\times \\omega \\equiv 0$, so the Chae–Choe integral vanishes identically, matching the global regularity of 2D Navier–Stokes."
+          ],
+          "takeaway": "Both two-component vorticity criteria and one-directional-derivative criteria reduce to zero on 2D flows, measuring the genuinely 3D distortion that could drive blow-up."
+        },
+        "illustration": {
+          "title": "Geometric Blow-Up Criteria",
+          "caption": "Three complementary geometric constraints that must all break down simultaneously for a finite-time 3D Navier–Stokes singularity to occur.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "cf",
+              "label": "Constantin–Fefferman",
+              "sublabel": "η = ω/|ω| direction",
+              "tier": 1,
+              "x": 0.2,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "cc",
+              "label": "Chae–Choe",
+              "sublabel": "e_3 × ω = (−ω_2, ω_1, 0)",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "kz",
+              "label": "Kukavica–Ziane",
+              "sublabel": "∂_3 u in L^p_t L^q_x",
+              "tier": 1,
+              "x": 0.8,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "mil",
+              "label": "Miller Anisotropic",
+              "sublabel": "v(x,t) × ω in L^4_t L^2_x",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "cf",
+              "to": "mil",
+              "label": "local direction",
+              "style": "solid"
+            },
+            {
+              "from": "cc",
+              "to": "mil",
+              "label": "generalizes e_3 → v",
+              "style": "solid"
+            },
+            {
+              "from": "kz",
+              "to": "cc",
+              "label": "directional control",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Constantin–Fefferman Vorticity Direction Criterion** (`de-constantin-fefferman-vorticity-direction-criterion`) reveals that finite-time blow-up in 3D Navier–Stokes is impossible if the unit vorticity direction $\\eta = \\omega/|\\omega|$ remains Lipschitz continuous in regions of high vorticity. In plain terms, smooth, coherent vortex tubes cannot stretch themselves to infinity; the direction field must oscillate wildly.\n\nA second line of geometric theorems reduces the number of components that need to be controlled. The **Chae–Choe Two-Vorticity-Components Regularity Criterion** (`de-chae-choe-two-vorticity-components-criterion`) proves that blow-up at $T_{\\max} < \\infty$ forces $\\int_0^{T_{\\max}} \\|e_3 \\times \\omega(\\cdot,t)\\|_{L^q}^p dt = +\\infty$ for all $2/p + 3/q = 2$ with $3/2 < q < \\infty$. Similarly, the **Kukavica–Ziane One-Directional-Derivative Regularity Criterion** (`de-kukavica-ziane-one-directional-derivative-criterion`) requires only $\\partial_3 u$, a single directional derivative of the velocity, to blow up in $L^p_t L^q_x$ with $2/p + 3/q = 2$ and $9/4 \\le q \\le 3$.\n\nUnifying the global fixed-direction approach with Constantin–Fefferman, the **Miller Locally Anisotropic Vorticity Regularity Criterion** (`de-miller-locally-anisotropic-vorticity-criterion`) allows the reference unit vector $v(x,t)$ to vary smoothly in space-time: if $|v| = 1$ and $\\nabla v \\in L^\\infty$, then blow-up implies $\\int_0^{T_{\\max}} \\|(v \\times \\omega)(\\cdot,t)\\|_{L^2}^4 dt = +\\infty$. Note that the critical endpoint $q = 3/2$ remains open in both the two-component and one-derivative frameworks (`de-endpoint-two-vorticity-components-problem`, `de-endpoint-unidirectional-derivative-problem`).",
+        "entry_ids": [
+          "de-constantin-fefferman-vorticity-direction-criterion",
+          "de-chae-choe-two-vorticity-components-criterion",
+          "de-kukavica-ziane-one-directional-derivative-criterion",
+          "de-miller-locally-anisotropic-vorticity-criterion"
+        ],
+        "bridge_ids": [
+          "br-gp-020"
+        ],
+        "paper_ids": [
+          "2111.00040"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Vorticity Scaling and Anisotropic Criteria",
+          "instructions": "Practice checking scaling exponents for vorticity and computing unit direction fields.",
+          "problems": [
+            {
+              "problem_id": "prb-de-vort-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Find the exponent $p$ matching $q = 2$ in the Chae–Choe vorticity scaling relation $2/p + 3/q = 2$, and confirm that it agrees with the $L^4_t L^2_x$ norm in Miller's criterion.",
+              "hint": "Solve $2/p + 3/2 = 2$ for $p$.",
+              "answer": "$p = 4$, giving $L^4_t L^2_x$.",
+              "worked_solution": "Substituting $q = 2$ into $\\frac{2}{p} + \\frac{3}{q} = 2$ gives $\\frac{2}{p} + \\frac{3}{2} = 2$, so $\\frac{2}{p} = \\frac{1}{2}$ and therefore $p = 4$. Thus the integral is $\\int_0^{T_{\\max}} \\|e_3 \\times \\omega\\|_{L^2}^4 dt$, exactly matching Miller's exponent."
+            },
+            {
+              "problem_id": "prb-de-vort-core",
+              "difficulty": "core",
+              "prompt": "Show why the scaling relation for vorticity $\\omega$ and velocity gradient $\\nabla u$ is $2/p + 3/q = 2$ instead of $2/p + 3/q = 1$.",
+              "hint": "Differentiate $U_\\lambda(x,t) = \\lambda U(\\lambda x, \\lambda^2 t)$ once with respect to $x$.",
+              "answer": "Differentiation adds an extra factor of $\\lambda$, shifting the scaling exponent to $2 - 2/p - 3/q$.",
+              "worked_solution": "Taking a spatial derivative of $U_\\lambda(x,t) = \\lambda U(\\lambda x, \\lambda^2 t)$ multiplies by an extra factor of $\\lambda$ via the chain rule: $\\nabla U_\\lambda(x,t) = \\lambda^2 (\\nabla U)(\\lambda x, \\lambda^2 t)$. Changing variables $y = \\lambda x$ ($dy = \\lambda^3 dx$) and $s = \\lambda^2 t$ ($ds = \\lambda^2 dt$) yields $\\|\\nabla U_\\lambda\\|_{L^p_t L^q_x} = \\lambda^{2 - 2/p - 3/q} \\|\\nabla U\\|_{L^p_t L^q_x}$. Scale invariance therefore requires $2/p + 3/q = 2$."
+            },
+            {
+              "problem_id": "prb-de-vort-stretch",
+              "difficulty": "stretch",
+              "prompt": "Compute the vorticity $\\omega$ and unit direction $\\eta = \\omega/|\\omega|$ for the helical shear flow $u(x_1, x_2, x_3) = (\\sin x_3, \\cos x_3, 0)$. Does its vorticity direction satisfy the Lipschitz condition of Constantin–Fefferman?",
+              "hint": "Differentiate with respect to $x_3$ to find $\\omega$, compute $|\\omega|$, and check $|\\eta(x) - \\eta(y)|/|x - y|$.",
+              "answer": "$\\omega = (\\sin x_3, \\cos x_3, 0)$, $|\\omega| = 1$, $\\eta = (\\sin x_3, \\cos x_3, 0)$, which is globally Lipschitz with constant $1$.",
+              "worked_solution": "Using $\\omega = (\\partial_2 u_3 - \\partial_3 u_2, \\partial_3 u_1 - \\partial_1 u_3, \\partial_1 u_2 - \\partial_2 u_1)$, we obtain $\\omega = (-(-\\sin x_3), \\cos x_3, 0) = (\\sin x_3, \\cos x_3, 0)$. Thus $|\\omega(x)| = \\sqrt{\\sin^2 x_3 + \\cos^2 x_3} = 1$ everywhere, so $\\eta(x) = (\\sin x_3, \\cos x_3, 0)$. Since $|\\eta'(x_3)| = |(\\cos x_3, -\\sin x_3, 0)| = 1$, by the mean value theorem $|\\eta(x) - \\eta(y)| \\le |x_3 - y_3| \\le |x - y|$. So $\\eta$ is globally Lipschitz with constant $1$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-ns-shear-spectrum-orlicz",
+        "order_index": 4,
+        "title": "Shear Flows, Criticality Breaking, and Beyond L^3",
+        "summary": "Bridge from classic PDE regularity to dynamical systems via the spectral stability of shear flows and recent mild criticality-breaking theorems.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain how linearizing the 2D Navier–Stokes operator around a shear flow produces a spectral dichotomy.",
+          "Describe the idea of mild criticality breaking via logarithmic Orlicz norms below L^3.",
+          "Connect the global well-posedness problem to Arnold's geometric hydrodynamics perspective."
+        ],
+        "motivation": "After mastering scaling and vorticity geometry, two big questions remain: how close can we push regularity criteria *past* the critical $L^3$ barrier, and how do incompressible fluids behave as infinite-dimensional dynamical systems near equilibria like shear flows?",
+        "common_example": {
+          "title": "Logarithmic Orlicz weakening of L^3",
+          "setup": "Compare the critical space $L^3(\\mathbb{R}^3)$ with Tao's slightly supercritical Orlicz norm based on $\\Phi_c(u) = \\frac{|u|^3}{(\\log\\log\\log(e^{e^e} + |u|))^c}$ for a small $c > 0$.",
+          "steps": [
+            "For any $u \\ge 0$, the denominator $(\\log\\log\\log(e^{e^e}+u))^c \\ge 1$, so $\\Phi_c(u) \\le |u|^3$ pointwise.",
+            "Consequently, finiteness of $\\|U\\|_{L^3}$ implies finiteness of the Orlicz norm, so the Orlicz norm is strictly *weaker* (supercritical).",
+            "Because it is strictly weaker, bounding it does NOT follow trivially from $L^3$ scaling; instead, Tao's triple-exponential quantitative bound $\\|U\\|_{L^\\infty} \\lesssim \\exp\\exp\\exp(\\|U\\|_{L^\\infty L^3}^c)$ is inverted to control the triple-log factor.",
+            "Inverting $\\exp\\exp\\exp(A^c)$ gives $(\\log\\log\\log M)^{1/c}$, showing how quantitative regularity converts critical control into mildly supercritical blow-up rates."
+          ],
+          "takeaway": "Quantitative bounds do more than refine qualitative theorems. They unlock slightly supercritical blow-up criteria by inverting the growth function."
+        },
+        "illustration": {
+          "title": "The Regularity Ladder Around L^3",
+          "caption": "Ascending from energy (supercritical) through quantitative critical L^3 to mild criticality breaking and open Orlicz blow-up conjectures.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "s1",
+              "label": "Energy L^∞_t L^2_x",
+              "sublabel": "Leray (1934) weak solns",
+              "tier": 1,
+              "x": 0.15,
+              "y": 0.8,
+              "highlight": false
+            },
+            {
+              "id": "s2",
+              "label": "L^3(log log log L)^{-c}",
+              "sublabel": "Mildly supercritical",
+              "tier": 2,
+              "x": 0.38,
+              "y": 0.62,
+              "highlight": false
+            },
+            {
+              "id": "s3",
+              "label": "Borderline L^∞_t L^3_x",
+              "sublabel": "ESS (2003) / Tao (2019)",
+              "tier": 3,
+              "x": 0.62,
+              "y": 0.42,
+              "highlight": true
+            },
+            {
+              "id": "s4",
+              "label": "L^5_{x,t} & L^p_t L^q_x",
+              "sublabel": "Prodi–Serrin (q > 3)",
+              "tier": 4,
+              "x": 0.85,
+              "y": 0.22,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "s1",
+              "to": "s2",
+              "label": "gap remains open",
+              "style": "dashed"
+            },
+            {
+              "from": "s2",
+              "to": "s3",
+              "label": "invert exp^3",
+              "style": "solid"
+            },
+            {
+              "from": "s3",
+              "to": "s4",
+              "label": "easier to prove",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "One of the most striking recent ideas in nonlinear PDE is **mild criticality breaking**: using quantitative critical estimates to rule out blow-up even when a slightly *supercritical* norm stays bounded. The **Barker–Prange Orlicz Norm Blow-Up Theorem** (`de-barker-prange-orlicz-norm-blowup`) and **Mild Criticality Breaking Regularity Criterion** (`de-barker-prange-mild-criticality-breaking`) prove logarithmic-type blow-up rates below the critical $L^3$ scaling, advancing toward the **Tao Orlicz Norm Blow-Up Conjecture** (`de-tao-orlicz-norm-blowup-conjecture`).\n\nIn parallel, studying fluids as infinite-dimensional dynamical systems starts with linearizing around steady shear flows such as $\\Omega = 2\\cos x_1$ on the 2D torus $\\mathbb{T}^2$. **The Spectral Theorem for 2D Linear Navier–Stokes Operator** (`de-spectral-theorem-2d-linear-ns-shear`) characterizes the decoupled Fourier modes of the linearized operator, showing that modes outside a critical disk have no eigenvalues with positive real part. This gives a rigorous foundation for invariant manifolds and instability.\n\nThese two perspectives, analytic regularity criteria and infinite-dimensional geometry, converge in the open problem of **Global Well-Posedness of 3D Navier–Stokes and Euler Equations** (`de-global-well-posedness-3d-ns-euler`), linked via Arnold's geometric hydrodynamics interpretation of Euler flow as geodesics on the group of volume-preserving diffeomorphisms (`br-gp-014`).",
+        "entry_ids": [
+          "de-spectral-theorem-2d-linear-ns-shear",
+          "de-barker-prange-orlicz-norm-blowup",
+          "de-barker-prange-mild-criticality-breaking",
+          "de-global-well-posedness-3d-ns-euler"
+        ],
+        "bridge_ids": [
+          "br-gp-014",
+          "br-gp-019"
+        ],
+        "paper_ids": [
+          "2211.16215",
+          "nlin/0611021"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Shear Stability and Quantitative Inversion",
+          "instructions": "Explore how exponential regularity bounds invert to logarithmic blow-up rates, and check the Fourier linearization of a 2D shear flow.",
+          "problems": [
+            {
+              "problem_id": "prb-de-shear-warmup",
+              "difficulty": "warm_up",
+              "prompt": "If a regularity bound states $M \\le \\exp(\\exp(\\exp(A^c)))$ for some $c > 0$ and $A, M$ sufficiently large, solve for a lower bound on $A$ in terms of $M$.",
+              "hint": "Apply the natural logarithm $\\ln$ three times to both sides.",
+              "answer": "$A \\ge (\\ln\\ln\\ln M)^{1/c}$.",
+              "worked_solution": "Taking $\\ln$ of both sides three times preserves the inequality because $\\ln$ is strictly increasing: $\\ln M \\le \\exp(\\exp(A^c))$, $\\ln\\ln M \\le \\exp(A^c)$, and $\\ln\\ln\\ln M \\le A^c$. Raising both sides to the power $1/c > 0$ yields $A \\ge (\\ln\\ln\\ln M)^{1/c}$."
+            },
+            {
+              "problem_id": "prb-de-shear-core",
+              "difficulty": "core",
+              "prompt": "Consider the 2D vorticity equation $\\partial_t \\omega + u\\cdot\\nabla \\omega = \\nu \\Delta \\omega$ on $\\mathbb{T}^2$. Verify that the steady shear profile $\\Omega(x_1, x_2) = 2\\cos x_1$ satisfies $U \\cdot \\nabla \\Omega = 0$.",
+              "hint": "Find the streamfunction $\\Psi$ with $-\\Delta \\Psi = \\Omega$, compute $U = (-\\partial_2 \\Psi, \\partial_1 \\Psi)$, and check its direction.",
+              "answer": "$\\Psi = 2\\cos x_1$, $U = (0, -2\\sin x_1)$, and $U\\cdot\\nabla\\Omega = 0$ identically.",
+              "worked_solution": "Solve $-\\Delta \\Psi = 2\\cos x_1$ to get $\\Psi(x_1, x_2) = 2\\cos x_1$ (since $-\\partial_1^2(2\\cos x_1) = 2\\cos x_1$). Then the divergence-free velocity is $U = (-\\partial_2 \\Psi, \\partial_1 \\Psi) = (0, -2\\sin x_1)$. Since $\\nabla \\Omega = (-2\\sin x_1, 0)$ is purely in the $x_1$-direction while $U$ is purely in the $x_2$-direction, $U \\cdot \\nabla \\Omega = 0$ identically. (In the viscous case, forcing $f = 2\\nu\\cos x_1$ maintains it as an exact equilibrium.)"
+            },
+            {
+              "problem_id": "prb-de-shear-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain qualitatively why the invariant manifold theorem works for 2D Navier–Stokes near $\\Omega = 2\\cos x_1$ ($\nu > 0$) yet breaks down in the inviscid Euler limit $\\nu \\to 0$.",
+              "hint": "Think about the smoothing effect of $\\nu\\Delta$ on high-frequency modes vs. the loss of spectral gap / compactness as $\\nu \\to 0$.",
+              "answer": "Viscosity $\\nu\\Delta$ creates a dissipative spectral gap and sectorial smoothing; as $\\nu \\to 0$, high modes stop decaying and invariant manifold size shrinks to zero.",
+              "worked_solution": "For any $\\nu > 0$, the Laplacian $\\nu\\Delta$ multiplies Fourier mode $k$ by $-\\nu |k|^2$, dominating the convective term for large $|k|$ and making the linearized operator sectorial with a clean separation between unstable and stable spectrum. This allows contraction mapping proofs of local stable and unstable manifolds. As $\\nu \\to 0$, the damping $-\\nu |k|^2$ vanishes, the essential spectrum touches the imaginary axis, and the analytic radius of the invariant manifolds shrinks to zero, leaving their existence open for the Euler equations."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-de-singular-spdes-turbulence",
+    "title": "Singular SPDEs, Regularity Structures & Fluid Dynamics",
+    "subtitle": "From rough paths and KPZ renormalization to stochastic 3D Navier–Stokes non-uniqueness",
+    "description": "A graduate synthesis of modern stochastic PDEs and infinite-dimensional fluid dynamics: learn how Hairer's regularity structures and Bony's paraproducts tame ill-posed products of distributions in KPZ and $\\Phi^4_3$, and explore open frontiers in Euler heteroclinics and turbulent ergodicity.",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "course_level": "graduate",
+    "track": "Dynamics & PDEs",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Graduate PDE or functional analysis (Hölder/Besov spaces, heat kernel estimates) and familiarity with Brownian motion or scaling arguments.",
+    "prerequisite_course_ids": [
+      "crs-de-navier-stokes-regularity"
+    ],
+    "learning_outcomes": [
+      "Explain why products of rough distributions fail classically and how rough paths and regularity structures restore local well-posedness.",
+      "Apply the Reconstruction Theorem and Multi-Level Schauder Estimate conceptually to close fixed-point arguments for locally subcritical SPDEs.",
+      "Compare the regularity-structures and paracontrolled-distributions approaches to the 1D KPZ and 3D dynamical $\\Phi^4_3$ equations.",
+      "Analyze the open questions of non-unique ergodicity in stochastic 3D Navier–Stokes and heteroclinic orbits in 2D/3D Euler equations."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-de-rough-paths-regularity-structures",
+        "order_index": 1,
+        "title": "From Rough Paths to Regularity Structures",
+        "summary": "Build the conceptual machinery of controlled expansions, the Reconstruction Theorem, and multi-level Schauder estimates.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain why the classical product fg requires the sum of regularities α + β > 0.",
+          "State the purpose of the Reconstruction Theorem R: D^γ → C^α_s.",
+          "Describe how controlled rough paths embed into the broader theory of regularity structures."
+        ],
+        "motivation": "Classical calculus lets us multiply smooth functions and approximate them by Taylor polynomials. But when a differential equation is driven by space-time white noise, the solution is a distribution so rough that its square or cube is literally undefined! Hairer's Fields-Medal-winning theory of regularity structures replaces Taylor polynomials with a custom basis of stochastic building blocks.",
+        "common_example": {
+          "title": "Why the Young integral breaks at Hölder exponent 1/2",
+          "setup": "Consider solving $dY_t = F(Y_t)\\,dX_t$ where $X$ is $\\alpha$-Hölder continuous. To define $\\int_0^T F(Y_t)\\,dX_t$, we look at the Riemann sum approximation $F(Y_s)(X_t - X_s)$.",
+          "steps": [
+            "Compute the defect on a split interval $[s, u] \\cup [u, t]$: $\\delta\\Xi_{s,u,t} = (F(Y_s) - F(Y_u))(X_t - X_u)$.",
+            "Since $Y$ is at most $\\alpha$-Hölder (just like $X$), $|F(Y_s) - F(Y_u)| \\lesssim |u - s|^\\alpha$ and $|X_t - X_u| \\lesssim |t - u|^\\alpha$.",
+            "Thus $|\\delta\\Xi_{s,u,t}| \\lesssim |t - s|^{2\\alpha}$. The Sewing Lemma (1D Reconstruction Theorem) converges if and only if $2\\alpha > 1$, i.e., $\\alpha > 1/2$.",
+            "For Brownian motion, $\\alpha < 1/2$, so $2\\alpha < 1$. Rough paths add the missing second-order term $F'(Y_s)F(Y_s) \\mathbb{X}_{s,t}$, raising the defect error to $|t - s|^{3\\alpha}$ with $3\\alpha > 1$ for $\\alpha > 1/3$."
+          ],
+          "takeaway": "Enriching a rough driver with a finite list of postulated nonlinear objects pushes the local remainder order past the critical threshold where reconstruction becomes unique."
+        },
+        "illustration": {
+          "title": "The Abstract Fixed-Point Loop in Regularity Structures",
+          "caption": "How modelled distributions D^γ cycle through abstract multiplication, the Multi-Level Schauder Estimate K_γ, and the Reconstruction map R to solve singular SPDEs.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "mod",
+              "label": "Modelled Dist. D^γ",
+              "sublabel": "abstract jets F",
+              "tier": 1,
+              "x": 0.2,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "nl",
+              "label": "Abstract Product",
+              "sublabel": "F ↦ Φ(F) in D^{γ'}",
+              "tier": 1,
+              "x": 0.8,
+              "y": 0.3,
+              "highlight": false
+            },
+            {
+              "id": "sch",
+              "label": "Schauder Lift K_γ",
+              "sublabel": "gains β regularity",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.75,
+              "highlight": true
+            },
+            {
+              "id": "rec",
+              "label": "Reconstruction R",
+              "sublabel": "R: D^γ → C^α_s",
+              "tier": 2,
+              "x": 0.15,
+              "y": 0.75,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "mod",
+              "to": "nl",
+              "label": "nonlinearity",
+              "style": "solid"
+            },
+            {
+              "from": "nl",
+              "to": "sch",
+              "label": "convolve with K",
+              "style": "solid"
+            },
+            {
+              "from": "sch",
+              "to": "mod",
+              "label": "fixed point",
+              "style": "solid"
+            },
+            {
+              "from": "mod",
+              "to": "rec",
+              "label": "project to R^d",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "Developed by Lyons and reformulated via controlled rough paths by Gubinelli, **Rough Paths Theory and Controlled Rough Paths** (`de-rough-paths-theory-embedding`) solves ODEs driven by paths of Hölder regularity $\\alpha \\in (1/3, 1/2)$ by tracking both $Y_t$ and its *Gubinelli derivative* $Y'_t$ relative to $X_t$.\n\nHairer's theory of regularity structures lifts this 1D idea to multidimensional SPDEs. The analytic centerpiece is the **Reconstruction Theorem for Regularity Structures** (`de-reconstruction-theorem-regularity-structures`): given a regularity structure $\\mathcal{T} = (A, T, G)$ with model $(\\Pi, \\Gamma)$ and any modelled distribution $f \\in \\mathcal{D}^\\gamma$ with $\\gamma > 0$, there exists a *unique* continuous linear map $\\mathcal{R}: \\mathcal{D}^\\gamma \\to \\mathcal{C}_s^\\alpha$ such that $|(\\mathcal{R}f - \\Pi_x f(x))(\\varphi_x^\\lambda)| \\lesssim \\lambda^\\gamma$ uniformly in $x$ and $\\lambda \\in (0, 1]$.\n\nTo turn a singular SPDE into a contraction mapping on $\\mathcal{D}^\\gamma$, we pair reconstruction with the **Multi-Level Schauder Estimate for Regularity Structures** (`de-multi-level-schauder-estimate`). For a $\\beta$-regularizing kernel $K$ (like the heat kernel, where $\\beta = 2$), the abstract integration operator $\\mathcal{K}_\\gamma$ maps $\\mathcal{D}^\\gamma$ continuously into $\\mathcal{D}^{\\gamma+\\beta}$, closing the fixed-point loop completely deterministically once the probabilistic model is constructed (`br-pc-009`).",
+        "entry_ids": [
+          "de-rough-paths-theory-embedding",
+          "de-reconstruction-theorem-regularity-structures",
+          "de-multi-level-schauder-estimate"
+        ],
+        "bridge_ids": [
+          "br-pc-009",
+          "br-pc-008"
+        ],
+        "paper_ids": [
+          "W2152132117"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Sewing Thresholds and Scaling of Noise",
+          "instructions": "Compute Hölder regularities and check when abstract products and sewing lemmas converge.",
+          "problems": [
+            {
+              "problem_id": "prb-de-rs-warmup",
+              "difficulty": "warm_up",
+              "prompt": "For a rough path with Hölder exponent $\\alpha$, what is the minimum value of $\\alpha$ needed so that the third-order remainder $|t - s|^{3\\alpha}$ satisfies the Sewing Lemma threshold $3\\alpha > 1$?",
+              "hint": "Solve the linear inequality $3\\alpha > 1$.",
+              "answer": "$\\alpha > 1/3$",
+              "worked_solution": "The Sewing Lemma requires the local increment defect $\\delta \\Xi_{s,u,t}$ to vanish strictly faster than $|t - s|^1$. For a second-order rough path expansion, the defect is bounded by $C |t - s|^{3\\alpha}$. Setting $3\\alpha > 1$ gives $\\alpha > 1/3$, which covers standard Brownian motion (whose paths are $\\alpha$-Hölder for every $\\alpha < 1/2$)."
+            },
+            {
+              "problem_id": "prb-de-rs-core",
+              "difficulty": "core",
+              "prompt": "Under parabolic scaling $(t, x) \\mapsto (\\lambda^2 t, \\lambda x)$ in $d$ spatial dimensions, space-time white noise $\\xi$ has scaling regularity $-(d+2)/2$. Compute the regularity of the solution $Z$ to the linear stochastic heat equation $(\\partial_t - \\Delta) Z = \\xi$ for $d = 1, 2, 3$.",
+              "hint": "The heat kernel $(\\partial_t - \\Delta)^{-1}$ gains $\\beta = 2$ degrees of parabolic regularity.",
+              "answer": "$d=1: \\alpha < 1/2$; $d=2: \\alpha < 0$; $d=3: \\alpha < -1/2$.",
+              "worked_solution": "Parabolic space-time dimension is $D = d + 2$. White noise scales as $\\lambda^{-D/2}$, so its regularity is $-(d+2)/2 - \\kappa$ for any $\\kappa > 0$. By Schauder regularity, inverting $\\partial_t - \\Delta$ gains $2$ derivatives, giving $Z$ regularity $2 - (d+2)/2 - \\kappa = 1 - d/2 - \\kappa$. Thus: for $d=1$, $Z$ is a continuous function ($\\alpha = 1/2 - \\kappa > 0$); for $d=2$, $Z$ is barely a distribution ($\\alpha = -\\kappa < 0$); for $d=3$, $Z$ is a rough distribution ($\\alpha = -1/2 - \\kappa$)."
+            },
+            {
+              "problem_id": "prb-de-rs-stretch",
+              "difficulty": "stretch",
+              "prompt": "Using your regularity for $Z$ in $d = 3$, explain why both $Z^2$ and $Z^3$ are ill-posed classically in the dynamical $\\Phi^4_3$ equation $\\partial_t u = \\Delta u - u^3 + \\xi$, yet the equation is still *locally subcritical*.",
+              "hint": "Compare the regularity of $u^3$ with the regularity of the noise $\\xi$, and check whether zooming in shrinks the nonlinearity.",
+              "answer": "$Z$ has regularity $-1/2 - \\kappa < 0$ so $Z^2, Z^3$ fail the product criterion, yet $Z^3$ has regularity $-3/2 - 3\\kappa > -5/2 - \\kappa = \\operatorname{reg}(\\xi)$, gaining $+1$ in regularity under zooming.",
+              "worked_solution": "Since $Z \\in \\mathcal{C}^{-1/2-\\kappa}$, multiplying $Z$ by itself requires $(-1/2-\\kappa)+(-1/2-\\kappa) > 0$, which fails catastrophically. However, local subcriticality compares the scaling of the nonlinearity $u^3$ with the linear operator plus noise: under $(t,x) \\mapsto (\\lambda^2 t, \\lambda x)$ and $u_\\lambda = \\lambda^{1/2} u(\\lambda^2 t, \\lambda x)$ (matching the scaling of $Z$), the equation becomes $\\partial_t u_\\lambda = \\Delta u_\\lambda - \\lambda u_\\lambda^3 + \\xi_\\lambda$. As $\\lambda \\to 0$, the factor $\\lambda$ vanishes, so the noise strictly dominates the nonlinearity at small scales."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-kpz-paraproducts-phi43",
+        "order_index": 2,
+        "title": "KPZ, Paraproducts, and Dynamical Φ⁴₃",
+        "summary": "Apply subcritical renormalization and Bony's paraproduct decomposition to two flagship singular SPDEs: 1D KPZ and 3D dynamical Φ⁴₃.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Decompose a product fg into Bony's paraproducts π_<(f,g) + π_>(f,g) + π_∘(f,g) and identify the singular resonant term.",
+          "Explain why the 1D KPZ equation requires renormalization of (∂_x h)^2 despite being locally subcritical.",
+          "State the renormalized convergence theorem for the dynamical Φ⁴₃ model on T^3."
+        ],
+        "motivation": "Two physical models drove the revolution in singular SPDEs: the 1D Kardar–Parisi–Zhang (KPZ) equation for randomly growing interfaces, and the 3D dynamical $\\Phi^4_3$ equation for near-critical magnets in quantum field theory. Both are *subcritical*, meaning that infinite subtractions (renormalization) yield a finite, universal limit independent of how you smooth the noise!",
+        "common_example": {
+          "title": "Bony's paraproduct decomposition of a product",
+          "setup": "Using Littlewood–Paley frequency blocks $\\Delta_j f$ (supported at frequency $\\sim 2^j$), write $f = \\sum_j \\Delta_j f$ and $g = \\sum_k \\Delta_k g$.",
+          "steps": [
+            "Split the double sum $fg = \\sum_{j,k} \\Delta_j f \\Delta_k g$ into three regions: $\\pi_<(f,g) = \\sum_{j < k-1} \\Delta_j f \\Delta_k g$, $\\pi_>(f,g) = \\sum_{k < j-1} \\Delta_j f \\Delta_k g$, and $\\pi_\\circ(f,g) = \\sum_{|j-k|\\le 1} \\Delta_j f \\Delta_k g$.",
+            "In $\\pi_<(f,g)$, low frequencies of $f$ multiply high frequencies of $g$; the result always has regularity $\\min(\\alpha, 0) + \\beta$ (well-defined for all $\\alpha, \\beta \\in \\mathbb{R}$).",
+            "In the resonant term $\\pi_\\circ(f,g)$, comparable high frequencies $2^j$ and $2^k$ can cancel down to frequency $0$, requiring $\\sum_j 2^{-j(\\alpha+\\beta)} < \\infty$.",
+            "Thus only the resonant term $\\pi_\\circ(f,g)$ fails when $\\alpha + \\beta \\le 0$; paracontrolled distributions exploit this by keeping the rough part explicit."
+          ],
+          "takeaway": "Bony's paraproduct isolates the exact mathematical villain in multiplying distributions: the high-high resonant interaction $\\pi_\\circ(f,g)$."
+        },
+        "illustration": {
+          "title": "Frequency Regions in Bony's Paraproduct",
+          "caption": "Schematic of the (j, k) Littlewood–Paley frequency plane showing the well-defined low-high paraproduct π_<, high-low π_>, and the resonant diagonal band π_∘.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "lh",
+              "label": "π_<(f, g)",
+              "sublabel": "j < k − 1 (always defined)",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "res",
+              "label": "π_∘(f, g)",
+              "sublabel": "|j − k| ≤ 1 (needs α+β > 0)",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "hl",
+              "label": "π_>(f, g)",
+              "sublabel": "k < j − 1 (always defined)",
+              "tier": 3,
+              "x": 0.75,
+              "y": 0.75,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "lh",
+              "to": "res",
+              "label": "j ≈ k",
+              "style": "dashed"
+            },
+            {
+              "from": "res",
+              "to": "hl",
+              "label": "j ≈ k",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **KPZ Equation and Subcritical Renormalisation** (`de-kpz-equation-renormalisation`) studies $\\partial_t h = \\partial_x^2 h + (\\partial_x h)^2 + \\xi$ on the 1D torus driven by space-time white noise $\\xi$. Under parabolic scaling, the solution $h$ has the regularity of Brownian motion in space ($\\alpha = 1/2 - \\kappa$), so its derivative $\\partial_x h$ has regularity $-1/2 - \\kappa$. Squaring $\\partial_x h$ is classically meaningless, yet adding a diverging constant $C_\\varepsilon \\sim \\varepsilon^{-1}$ yields a well-posed renormalized limit independent of the mollifier (`br-pc-010`).\n\nIn three dimensions, **Local Well-Posedness and Renormalised Convergence for the Dynamical $\\Phi^4_3$ Model** (`de-dynamical-phi4-3-well-posedness`) proves that solutions to $\\partial_t u_\\varepsilon = \\Delta u_\\varepsilon + C_\\varepsilon u_\\varepsilon - u_\\varepsilon^3 + \\xi_\\varepsilon$ on $\\mathbb{T}^3$ converge in probability as $\\varepsilon \\to 0$ to a unique limit $u$ for an appropriate mass renormalization $C_\\varepsilon = a/\\varepsilon + b\\log\\varepsilon$.\n\nAs an alternative to regularity structures, **Bony's Paraproduct and Controlled Distributions** (`de-bonys-paraproduct-controlled-distributions`) provides the harmonic-analytic backbone for paracontrolled distributions (`br-pc-011`). By decomposing $u$ into a rough term plus a paraproduct plus a smoother remainder, commutator estimates tame the resonant term $\\pi_\\circ$ without needing an abstract Hopf algebra.",
+        "entry_ids": [
+          "de-kpz-equation-renormalisation",
+          "de-dynamical-phi4-3-well-posedness",
+          "de-bonys-paraproduct-controlled-distributions"
+        ],
+        "bridge_ids": [
+          "br-pc-006",
+          "br-pc-010"
+        ],
+        "paper_ids": [
+          "W2152132117"
+        ],
+        "worksheet": {
+          "title": "Worksheet: KPZ Scaling and Paraproduct Regularity",
+          "instructions": "Verify the subcriticality of KPZ and compute the regularity of each term in Bony's decomposition.",
+          "problems": [
+            {
+              "problem_id": "prb-de-kpz-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the regularity of the three terms $\\pi_<(f,g)$, $\\pi_>(f,g)$, and $\\pi_\\circ(f,g)$ when $f \\in \\mathcal{C}^{1/3}$ and $g \\in \\mathcal{C}^{-1/2}$. Which term fails to be defined?",
+              "hint": "Check the sign of $\\alpha + \\beta = 1/3 + (-1/2)$.",
+              "answer": "$\\pi_< \\in \\mathcal{C}^{-1/2}$, $\\pi_> \\in \\mathcal{C}^{-1/6}$, and $\\pi_\\circ$ fails because $\\alpha + \\beta = -1/6 \\le 0$.",
+              "worked_solution": "Since $\\alpha = 1/3 > 0$, $\\pi_<(f,g)$ inherits the regularity of $g$, giving $\\mathcal{C}^{-1/2}$. Since $\\beta = -1/2 < 0$, $\\pi_>(f,g)$ has regularity $\\alpha + \\beta = 1/3 - 1/2 = -1/6$, so it lies in $\\mathcal{C}^{-1/6}$. The resonant term $\\pi_\\circ(f,g)$ is well-defined only when $\\alpha + \\beta > 0$; here $-1/6 < 0$, so $\\pi_\\circ$ fails."
+            },
+            {
+              "problem_id": "prb-de-kpz-core",
+              "difficulty": "core",
+              "prompt": "Under the diffusive rescaling $h_\\delta(t, x) = \\delta^{-1/2} h(\\delta^2 t, \\delta x)$ of the 1D KPZ equation $\\partial_t h = \\partial_x^2 h + (\\partial_x h)^2 + \\xi$, show that the nonlinear term acquires a factor of $\\delta^{1/2}$ while the linear and noise terms remain unchanged.",
+              "hint": "Recall that 1+1D white noise obeys $\\xi(\\delta^2 t, \\delta x) \\overset{d}{=} \\delta^{-3/2} \\xi(t, x)$.",
+              "answer": "$\\partial_t h_\\delta = \\partial_x^2 h_\\delta + \\delta^{1/2} (\\partial_x h_\\delta)^2 + \\xi_\\delta$.",
+              "worked_solution": "Compute each derivative: $\\partial_t h_\\delta = \\delta^{3/2} (\\partial_t h)(\\delta^2 t, \\delta x)$, $\\partial_x^2 h_\\delta = \\delta^{3/2} (\\partial_x^2 h)(\\delta^2 t, \\delta x)$, and $\\partial_x h_\\delta = \\delta^{1/2} (\\partial_x h)(\\delta^2 t, \\delta x)$. Thus $(\\partial_x h)(\\delta^2 t, \\delta x)^2 = \\delta^{-1} (\\partial_x h_\\delta)^2$. Substituting into $\\partial_t h_\\delta = \\delta^{3/2}(\\partial_x^2 h + (\\partial_x h)^2 + \\xi)$ yields $\\partial_t h_\\delta = \\partial_x^2 h_\\delta + \\delta^{1/2} (\\partial_x h_\\delta)^2 + \\xi_\\delta$, where $\\xi_\\delta = \\delta^{3/2}\\xi(\\delta^2 t, \\delta x) \\overset{d}{=} \\xi$. Because $\\delta^{1/2} \\to 0$ as $\\delta \\to 0$, KPZ is locally subcritical."
+            },
+            {
+              "problem_id": "prb-de-kpz-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the Cole–Hopf transform $Z = e^h$ formally convert KPZ into the multiplicative stochastic heat equation $\\partial_t Z = \\partial_x^2 Z + Z\\xi$, and why is a diverging shift $-C_\\varepsilon$ needed in the exponential?",
+              "hint": "Compute $\\partial_t (e^h)$ and $\\partial_x^2 (e^h)$ using the chain rule, and remember Wick ordering of $Z\\xi$ vs. Itô calculus.",
+              "answer": "For smooth $h$, $\\partial_t Z - \\partial_x^2 Z = Z(\\partial_t h - \\partial_x^2 h - (\\partial_x h)^2) = Z\\xi$. Removing the singularity of $(\\partial_x h_\\varepsilon)^2$ shifts the drift by $C_\\varepsilon$, multiplying $Z_\\varepsilon$ by $e^{-C_\\varepsilon t}$.",
+              "worked_solution": "By the chain rule, $\\partial_t e^h = e^h \\partial_t h$ and $\\partial_x^2 e^h = e^h (\\partial_x^2 h + (\\partial_x h)^2)$. Subtracting gives $\\partial_t Z - \\partial_x^2 Z = Z(\\partial_t h - \\partial_x^2 h - (\\partial_x h)^2) = Z\\xi$. For mollified white noise $\\xi_\\varepsilon$, the expectation $\\mathbb{E}[(\\partial_x h_\\varepsilon)^2]$ diverges like $C_\\varepsilon \\sim c/\\varepsilon$. Subtracting $C_\\varepsilon$ in KPZ yields $\\partial_t h_\\varepsilon = \\partial_x^2 h_\\varepsilon + (\\partial_x h_\\varepsilon)^2 - C_\\varepsilon + \\xi_\\varepsilon$, which corresponds to the Itô-renormalized stochastic heat equation with finite limiting law."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-ergodicity-turbulence-stochastic-ns",
+        "order_index": 3,
+        "title": "Non-Unique Ergodicity in Stochastic 3D Fluids",
+        "summary": "Explore the turbulent ergodic hypothesis and why 3D stochastic Navier–Stokes and Euler equations admit infinitely many invariant measures.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the ergodic hypothesis in turbulence theory in terms of time vs. ensemble averages.",
+          "Contrast uniqueness of invariant measures in 2D stochastic Navier–Stokes with non-unique ergodicity in 3D.",
+          "Connect the ergodic framework to Furstenberg's multiple recurrence via curated bridges."
+        ],
+        "motivation": "Turbulence physicists routinely assume that a single long time average along a chaotic fluid flow equals the statistical average over an ensemble of flows. For 2D stochastic Navier–Stokes with smooth noise, mathematicians proved this ergodic measure is unique. In 2022, convex integration shattered the same hope in 3D!",
+        "common_example": {
+          "title": "Time average vs. ensemble average on a simple dynamical system",
+          "setup": "Let $\\Phi_t$ be a flow on phase space $X$ with invariant probability measure $\\mu$. For an observable $F: X \\to \\mathbb{R}$, compare the time average $\\bar{F}_T(x) = \\frac{1}{T} \\int_0^T F(\\Phi_t x)\\,dt$ with the ensemble average $\\int_X F\\,d\\mu$.",
+          "steps": [
+            "Suppose $\\mu_1 \\ne \\mu_2$ are two distinct *ergodic* invariant probability measures for $\\Phi_t$.",
+            "By Birkhoff's Ergodic Theorem, for $\\mu_1$-almost every $x$, $\\bar{F}_T(x) \\to \\int F\\,d\\mu_1$; for $\\mu_2$-almost every $y$, $\\bar{F}_T(y) \\to \\int F\\,d\\mu_2$.",
+            "Choose a continuous observable $F$ separating $\\mu_1$ and $\\mu_2$ (so $\\int F\\,d\\mu_1 \\ne \\int F\\,d\\mu_2$).",
+            "Then the long-time average depends fundamentally on which basin or statistical state the trajectory lives in. Uniqueness of statistical equilibrium fails."
+          ],
+          "takeaway": "Non-unique ergodicity means that specifying the external noise and equations does not uniquely determine the long-time statistics of a 3D turbulent flow."
+        },
+        "illustration": {
+          "title": "Ergodic Theory Across Combinatorics and Turbulence",
+          "caption": "Invariant measures and multiple recurrence unify statistical turbulence with additive combinatorics through curated MathDB bridges.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "erg",
+              "label": "Ergodic Hypothesis",
+              "sublabel": "time = ensemble avg",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "ns3",
+              "label": "Non-Unique Ergodicity",
+              "sublabel": "3D stoch. NS & Euler",
+              "tier": 2,
+              "x": 0.2,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "fur",
+              "label": "Furstenberg Recurrence",
+              "sublabel": "Szemerédi theorem",
+              "tier": 2,
+              "x": 0.55,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "hkz",
+              "label": "Host–Kra–Ziegler",
+              "sublabel": "nilmanifold limits",
+              "tier": 2,
+              "x": 0.85,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "ns3",
+              "to": "erg",
+              "label": "refutes uniqueness",
+              "style": "solid"
+            },
+            {
+              "from": "fur",
+              "to": "erg",
+              "label": "shared_foundation",
+              "style": "dashed"
+            },
+            {
+              "from": "hkz",
+              "to": "erg",
+              "label": "uses_machinery_from",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Ergodic Hypothesis in Turbulence Theory** (`de-ergodic-hypothesis-turbulence`) asserts that time averages along turbulent trajectories converge to ensemble averages with respect to a flow-invariant probability measure. In the mathematical study of measure-preserving systems, this same shift-invariant machinery bridges directly to additive combinatorics via **Furstenberg's Ergodic Proof of Szemerédi's Theorem** (`br-fa-022`) and **Host–Kra–Ziegler $L^2$-Convergence** (`br-fa-024`).\n\nFor the stochastically forced 3D incompressible Navier–Stokes and Euler equations on the torus $\\mathbb{T}^3$ driven by additive trace-class Wiener noise, **Non-Unique Ergodicity for 3D Stochastic Navier–Stokes and Euler Equations** (`de-non-unique-ergodicity-stochastic-3d-ns-euler`) establishes a dramatic breakdown: there exist infinitely many distinct stationary probabilistically strong (analytically weak) solutions, and hence infinitely many distinct ergodic invariant measures, with prescribed distinct kinetic energies!\n\nThis result does not contradict uniqueness for smooth classical solutions, because the constructed stationary solutions belong to a weak Sobolev regularity class below the Ladyženskaja–Prodi–Serrin threshold. It highlights the profound gap between energy-class weak solutions and smooth turbulence.",
+        "entry_ids": [
+          "de-ergodic-hypothesis-turbulence",
+          "de-non-unique-ergodicity-stochastic-3d-ns-euler"
+        ],
+        "bridge_ids": [
+          "br-fa-022",
+          "br-fa-024"
+        ],
+        "paper_ids": [
+          "2208.08290"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Ergodicity and Energy Balance",
+          "instructions": "Work through the energy balance of stochastically forced Navier–Stokes and convex combinations of invariant measures.",
+          "problems": [
+            {
+              "problem_id": "prb-de-erg-warmup",
+              "difficulty": "warm_up",
+              "prompt": "If $\\mu_1$ and $\\mu_2$ are two distinct invariant probability measures for a Markov semigroup $P_t$, show that for every $\\theta \\in (0, 1)$, $\\mu_\\theta = \\theta \\mu_1 + (1 - \\theta) \\mu_2$ is also an invariant probability measure.",
+              "hint": "Use the linearity of the adjoint $P_t^*$ acting on measures.",
+              "answer": "$P_t^* \\mu_\\theta = \\theta P_t^* \\mu_1 + (1-\\theta) P_t^* \\mu_2 = \\theta \\mu_1 + (1-\\theta)\\mu_2 = \\mu_\\theta$.",
+              "worked_solution": "Since $\\mu_1, \\mu_2$ are probability measures and $\\theta \\in (0,1)$, $\\mu_\\theta$ is nonnegative and satisfies $\\mu_\\theta(X) = \\theta(1) + (1-\\theta)(1) = 1$. For any bounded measurable $F$, $\\int (P_t F)\\,d\\mu_\\theta = \\theta \\int (P_t F)\\,d\\mu_1 + (1-\\theta)\\int (P_t F)\\,d\\mu_2 = \\theta \\int F\\,d\\mu_1 + (1-\\theta)\\int F\\,d\\mu_2 = \\int F\\,d\\mu_\\theta$. Thus $\\mu_\\theta$ is invariant."
+            },
+            {
+              "problem_id": "prb-de-erg-core",
+              "difficulty": "core",
+              "prompt": "For a statistically stationary smooth solution of 3D stochastic Navier–Stokes $du + (\\nabla \\cdot (u\\otimes u) + \\nabla p - \\nu\\Delta u)\\,dt = G\\,dW_t$ on $\\mathbb{T}^3$, apply Itô's formula to $\\frac{1}{2}\\|u\\|_{L^2}^2$ and take expectations to find the steady-state enstrophy identity.",
+              "hint": "Use $\\frac{d}{dt}\\mathbb{E}[\\|u\\|_{L^2}^2] = 0$, the cancellation $\\langle u\\cdot\\nabla u, u\\rangle = 0$, and the Itô correction $\\frac{1}{2}\\operatorname{Tr}(GG^*)$.",
+              "answer": "$\\nu\\,\\mathbb{E}[\\|\\nabla u\\|_{L^2}^2] = \\frac{1}{2}\\operatorname{Tr}(GG^*)$.",
+              "worked_solution": "Applying Itô's formula to $\\frac{1}{2}\\|u(t)\\|_{L^2}^2$ gives $d(\\frac{1}{2}\\|u\\|_{L^2}^2) = \\langle u, \\nu\\Delta u - u\\cdot\\nabla u - \\nabla p\\rangle\\,dt + \\langle u, G\\,dW_t\\rangle + \\frac{1}{2}\\operatorname{Tr}(GG^*)\\,dt$. By incompressibility and integration by parts, $\\langle u, u\\cdot\\nabla u + \\nabla p\\rangle = 0$ and $\\langle u, \\nu\\Delta u\\rangle = -\\nu\\|\\nabla u\\|_{L^2}^2$. Taking expectations removes the martingale term; by stationarity the time derivative is zero, yielding $\\nu\\,\\mathbb{E}[\\|\\nabla u\\|_{L^2}^2] = \\frac{1}{2}\\operatorname{Tr}(GG^*)$."
+            },
+            {
+              "problem_id": "prb-de-erg-stretch",
+              "difficulty": "stretch",
+              "prompt": "Why does the Itô energy balance identity NOT prevent convex integration from constructing infinitely many stationary analytically weak solutions with different kinetic energies $\\mathbb{E}[\\|u\\|_{L^2}^2]$?",
+              "hint": "Compare the energy dissipation term $\\nu \\mathbb{E}[\\|\\nabla u\\|_{L^2}^2]$ with the kinetic energy $\\mathbb{E}[\\|u\\|_{L^2}^2]$, and consider energy *inequality* vs. *equality*.",
+              "answer": "Trace-class noise fixes only the energy injection rate $\\frac{1}{2}\\operatorname{Tr}(GG^*)$, not the kinetic energy itself, and weak solutions need not satisfy energy equality.",
+              "worked_solution": "First, even under exact balance $\\nu\\,\\mathbb{E}[\\|\\nabla u\\|_{L^2}^2] = \\frac{1}{2}\\operatorname{Tr}(GG^*)$, the left-hand side constrains the *gradient* (enstrophy), not the $L^2$ norm directly without extra regularity control. Second, analytically weak solutions constructed via convex integration are bounded in $C_t H^\\beta_x$ for small $\\beta > 0$ and do not obey the smooth Itô energy equality. Anomalous dissipation or added high-frequency oscillations let distinct stationary laws satisfy the same SPDE with different values of $\\mathbb{E}[\\|u\\|_{L^2}^2]$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-de-euler-heteroclinics-frontiers",
+        "order_index": 4,
+        "title": "Heteroclinic Orbits and Open SPDE Frontiers",
+        "summary": "Survey leading open conjectures linking inviscid Euler dynamics, Melnikov chaos criteria, and the dynamical Φ⁴₃ Ising universality conjecture.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Heteroclinics Conjecture for 2D Euler and its symmetry-intersection reduction.",
+          "Explain the concept of a Melnikov integral built from Euler invariants.",
+          "Connect the dynamical Φ⁴₃ equation to the Glauber dynamics conjecture for 3D ferromagnets."
+        ],
+        "motivation": "At the research frontier, deterministic PDEs and stochastic PDEs share a common theme: finding global orbits and invariant laws in infinite dimensions. Whether tracing a heteroclinic orbit between opposite shear flows in Euler's equation or identifying $\\Phi^4_3$ as the scaling limit of a 3D Ising magnet, these open problems define the next decade of mathematical dynamics.",
+        "common_example": {
+          "title": "Phase-portrait picture of a heteroclinic cycle",
+          "setup": "Consider two opposite equilibrium shear flows $\\Omega$ and $-\\Omega$ of the 2D Euler equation, with a discrete symmetry $S$ mapping $\\Omega \\mapsto -\\Omega$, and a reflection hyperplane $\\Sigma = \\{\\omega : \\omega_k = 0 \\text{ for all even } k_2\\}$.",
+          "steps": [
+            "Suppose $\\Omega$ has a 1-dimensional local unstable manifold $W^u(\\Omega)$.",
+            "Track a trajectory $\\omega(t) \\in W^u(\\Omega)$ leaving $\\Omega$ as $t \\to -\\infty$.",
+            "If $\\omega(t_0)$ intersects the fixed-point hyperplane $\\Sigma$ of a time-reversing symmetry $R$ (so $R\\omega(t) = \\omega(2t_0 - t)$), then for $t > t_0$ the orbit mirrors its past and converges to $R\\Omega = -\\Omega$ as $t \\to +\\infty$.",
+            "Applying $S$ produces a second orbit from $-\\Omega$ back to $\\Omega$, completing a heteroclinic cycle in infinite dimensions."
+          ],
+          "takeaway": "Time-reversing symmetry turns a single intersection $W^u(\\Omega) \\cap \\Sigma \\ne \\emptyset$ into an entire global heteroclinic orbit connecting $\\Omega$ and $-\\Omega$."
+        },
+        "illustration": {
+          "title": "Heteroclinic Cycle Between Opposite Shear Flows",
+          "caption": "Schematic of two symmetric heteroclinic orbits connecting Ω and −Ω via intersection with the symmetry hyperplane Σ.",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Upper orbit Ω → −Ω",
+              "points": [
+                [
+                  -1.0,
+                  0.0
+                ],
+                [
+                  -0.5,
+                  0.45
+                ],
+                [
+                  0.0,
+                  0.6
+                ],
+                [
+                  0.5,
+                  0.45
+                ],
+                [
+                  1.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "label": "Lower orbit −Ω → Ω",
+              "points": [
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.5,
+                  -0.45
+                ],
+                [
+                  0.0,
+                  -0.6
+                ],
+                [
+                  -0.5,
+                  -0.45
+                ],
+                [
+                  -1.0,
+                  0.0
+                ]
+              ]
+            },
+            {
+              "label": "Hyperplane Σ",
+              "points": [
+                [
+                  0.0,
+                  -0.75
+                ],
+                [
+                  0.0,
+                  0.75
+                ]
+              ]
+            }
+          ],
+          "points": [
+            {
+              "x": -1.0,
+              "y": 0.0,
+              "label": "+Ω",
+              "highlight": true
+            },
+            {
+              "x": 1.0,
+              "y": 0.0,
+              "label": "−Ω",
+              "highlight": true
+            },
+            {
+              "x": 0.0,
+              "y": 0.6,
+              "label": "W^u ∩ Σ",
+              "highlight": false
+            }
+          ]
+        },
+        "body_markdown": "The **Heteroclinics Conjecture for 2D Euler Equation** (`de-heteroclinics-conjecture-2d-euler`) predicts the existence of a global heteroclinic orbit connecting the unstable shear fixed point $\\Omega = \\Gamma\\cos x_1$ and its negative $-\\Omega$. By the **Symmetry-Intersection Criterion for 2D Euler Heteroclinic Orbits** (`de-theorem-3-1-heteroclinics-criterion-2d-euler`), it suffices to establish a 1-dimensional local unstable manifold $W^u$ intersecting the invariant hyperplane $\\Sigma$. However, the prerequisite **Existence of Invariant Manifolds for Euler Equations** (`de-existence-of-invariant-manifolds-euler`) remains open (`br-gp-018`).\n\nOnce a heteroclinic orbit exists (even approximately), the **Melnikov Integral Criterion for Chaos and Control in Navier–Stokes Equations** (`de-melnikov-integral-method-ns`) evaluates a conserved Euler quantity ($G = \\text{enstrophy} - \\text{energy}$ in 2D; $G = \\text{energy} - \\text{helicity}$ in 3D) along the orbit to detect chaotic horseshoes under viscous and forcing perturbations.\n\nParallel to these deterministic fluid conjectures sits the **Dynamical $\\Phi^4_3$ Glauber Dynamics and Global Invariance Conjecture** (`de-phi4-3-glauber-dynamic-conjecture`), which posits that the renormalized $\\Phi^4_3$ Markov process constructed via regularity structures describes the scaling limit of 3D Ising ferromagnets near criticality and leaves the Euclidean $\\Phi^4_3$ measure invariant (`br-pc-007`).",
+        "entry_ids": [
+          "de-heteroclinics-conjecture-2d-euler",
+          "de-theorem-3-1-heteroclinics-criterion-2d-euler",
+          "de-melnikov-integral-method-ns",
+          "de-phi4-3-glauber-dynamic-conjecture"
+        ],
+        "bridge_ids": [
+          "br-gp-018",
+          "br-pc-007"
+        ],
+        "paper_ids": [
+          "nlin/0611021",
+          "W2152132117"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Symmetries, Melnikov Integrals, and Open Frontiers",
+          "instructions": "Verify the discrete symmetries of 2D Euler and analyze the sign of a Melnikov integral.",
+          "problems": [
+            {
+              "problem_id": "prb-de-het-warmup",
+              "difficulty": "warm_up",
+              "prompt": "For the 2D Euler equation $\\partial_t \\omega + u\\cdot\\nabla\\omega = 0$ on $\\mathbb{T}^2$, verify that if $\\omega(x_1, x_2, t)$ is a solution, then $\\tilde{\\omega}(x_1, x_2, t) = -\\omega(x_1, x_2, -t)$ is also a solution.",
+              "hint": "Check how the streamfunction $\\tilde{\\Psi}$, velocity $\\tilde{u}$, and time derivative $\\partial_t \\tilde{\\omega}$ transform.",
+              "answer": "Every term is evaluated at $(x_1, x_2, -t)$ with the same sign $+1$, so $\\tilde{\\omega}$ solves 2D Euler.",
+              "worked_solution": "Let $\\tilde{\\Psi}(x_1, x_2, t) = -\\Psi(x_1, x_2, -t)$, so $-\\Delta\\tilde{\\Psi} = -(-\\Delta\\Psi)|_{(x_1,x_2,-t)} = \\tilde{\\omega}$. Then $\\tilde{u}(x_1, x_2, t) = (-\\partial_2\\tilde{\\Psi}, \\partial_1\\tilde{\\Psi}) = -u(x_1, x_2, -t)$. By the chain rule, $\\partial_t\\tilde{\\omega} = -(-\\partial_t\\omega)|_{(x_1,x_2,-t)} = (\\partial_t\\omega)|_{(x_1,x_2,-t)}$, while $\\tilde{u}\\cdot\\nabla\\tilde{\\omega} = (-u)\\cdot(-\\nabla\\omega)|_{(x_1,x_2,-t)} = (u\\cdot\\nabla\\omega)|_{(x_1,x_2,-t)}$. Adding gives $\\partial_t\\tilde{\\omega} + \\tilde{u}\\cdot\\nabla\\tilde{\\omega} = (\\partial_t\\omega + u\\cdot\\nabla\\omega)|_{(x_1,x_2,-t)} = 0$."
+            },
+            {
+              "problem_id": "prb-de-het-core",
+              "difficulty": "core",
+              "prompt": "In the 2D Melnikov integral method, let $G = \\mathcal{Z} - \\mathcal{E}$ where $\\mathcal{Z} = \\frac{1}{2}\\|\\omega\\|_{L^2}^2$ is enstrophy and $\\mathcal{E} = \\frac{1}{2}\\|u\\|_{L^2}^2$ is kinetic energy. Verify that $G$ is conserved along smooth solutions of 2D Euler and equals $0$ on the first-mode shear flow $\\Omega = 2\\cos x_1$.",
+              "hint": "Recall $\\mathcal{E} = \\frac{1}{2}\\sum_k |k|^{-2}|\\omega_k|^2$ and $\\mathcal{Z} = \\frac{1}{2}\\sum_k |\\omega_k|^2$.",
+              "answer": "$G = \\frac{1}{2}\\sum_k (1 - |k|^{-2})|\\omega_k|^2$, which is conserved since both $\\mathcal{Z}$ and $\\mathcal{E}$ are conserved, and vanishes when $|k| = 1$.",
+              "worked_solution": "Along smooth 2D Euler solutions on $\\mathbb{T}^2$, both energy $\\mathcal{E}$ and enstrophy $\\mathcal{Z}$ are conserved, so their difference $G = \\mathcal{Z} - \\mathcal{E}$ is conserved. In Fourier modes, $G = \\frac{1}{2}\\sum_{k\\ne 0} (1 - |k|^{-2})|\\omega_k|^2$. For the shear flow $\\Omega = 2\\cos x_1$, the only nonzero wavevectors are $k = (\\pm 1, 0)$, which have $|k| = 1$, so $1 - |k|^{-2} = 0$ and $G(\\Omega) = 0$. Note also that $G(\\omega) > 0$ whenever any mode with $|k| > 1$ is active, making $G$ a natural Lyapunov-like Melnikov functional."
+            },
+            {
+              "problem_id": "prb-de-het-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain conceptually why the dynamical $\\Phi^4_3$ conjecture predicts *global* existence in time despite the local well-posedness theorem only giving a short random existence time $T > 0$ via regularity structures.",
+              "hint": "Use the invariant Euclidean $\\Phi^4_3$ probability measure $\\mu$ (Bourgain's invariance argument / strong dissipativity of $-u^3$).",
+              "answer": "The restoring cubic term $-u^3$ provides a priori bounds that prevent finite-time blow-up, so the global-in-time dynamics leave the Euclidean $\\Phi^4_3$ measure invariant.",
+              "worked_solution": "Hairer's regularity structures theorem closes a local fixed-point argument on $[0, T]$ with $T$ depending on the size of the initial data and noise model. However, the nonlinear term $-u^3$ is *defocusing* (dissipative): multiplying by $u$ yields $-u^4 \\le 0$. Combining local well-posedness with nonlinear damping estimates (coming-down-from-infinity) shows the solution cannot blow up in finite time, and the invariant Euclidean $\\Phi^4_3$ measure provides the equilibrium state matching the critical 3D Ising universality class."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

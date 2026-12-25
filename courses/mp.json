@@ -1,0 +1,1211 @@
+[
+  {
+    "course_id": "crs-mp-rosetta-stone",
+    "title": "The Rosetta Stone: Categories, Diagrams, Logic & Quantum Processes",
+    "subtitle": "Unifying Hilbert spaces, string diagrams, linear logic, and cobordisms via monoidal categories",
+    "description": "An intuitive undergraduate introduction to the structural language of modern mathematical physics. Following Baez and Stay's Rosetta Stone analogy, learners discover how a single algebraic gadget, a closed symmetric monoidal category, simultaneously encodes quantum systems (Hilbert spaces), topological spaces (cobordisms and tangles), resource-sensitive proofs (linear logic), and functional programs (lambda calculus).",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "course_level": "undergraduate",
+    "track": "Quantum & Math Physics",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Linear algebra (vector spaces, tensor products, inner products) and basic proof writing; no prior category theory assumed.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Read and manipulate string diagrams representing morphisms in monoidal and symmetric monoidal categories.",
+      "Apply the zig-zag (snake) equations of compact closed categories to model quantum entanglement and teleportation.",
+      "Connect typed lambda calculus and linear logic to cartesian closed and closed symmetric monoidal categories.",
+      "Translate between the Atiyah-Segal TQFT functor F: nCob -> Hilb and basic link invariants such as the HOMFLY-PT polynomial."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-mp-categories-and-monoidal",
+        "order_index": 1,
+        "title": "Categories, Tensor Products & String Diagrams",
+        "summary": "Meet categories as networks of systems and processes, then add a tensor product to run processes in parallel and draw them as rigorous string diagrams.",
+        "estimated_minutes": 35,
+        "learning_objectives": [
+          "Verify the axioms of a category (objects, morphisms, composition, identities) on Set and FinHilb.",
+          "Explain how a monoidal product (tensor) models composite physical systems in parallel.",
+          "Distinguish symmetric monoidal categories (where swaps square to the identity) from general monoidal categories."
+        ],
+        "motivation": "In quantum mechanics we write tensor products of vectors and matrices; in computer science we pass data through parallel wires; in topology we glue surfaces along their boundaries. For decades each community kept its own notation. Category theory, and especially monoidal categories, reveals that all three are drawing the *exact same* string diagrams: vertical wires for systems, boxes for processes, sequential stacking for time, and side-by-side placement for parallelism.",
+        "common_example": {
+          "title": "Composite Systems in FinHilb as a Monoidal Category",
+          "setup": "Let $\\mathbf{FinHilb}$ be the category whose objects are finite-dimensional complex Hilbert spaces $H$ and whose morphisms are linear maps $f: H_1 \\to H_2$.",
+          "steps": [
+            "Step 1 (Composition & identities): Sequential composition is ordinary matrix multiplication $g \\circ f$, and the identity morphism $1_H$ is the identity matrix.",
+            "Step 2 (Tensor product): Putting two quantum systems side by side uses the tensor product $H_1 \\otimes H_2$, with monoidal unit $I = \\mathbb{C}$ (the trivial 1-dimensional space of global phases).",
+            "Step 3 (Symmetry): The swap map $\\sigma_{H_1, H_2}: H_1 \\otimes H_2 \\to H_2 \\otimes H_1$ sends $|u\\rangle \\otimes |v\\rangle \\mapsto |v\\rangle \\otimes |u\\rangle$.",
+            "Step 4 (Involution): Applying the swap twice returns $|u\\rangle \\otimes |v\\rangle$, so $\\sigma_{H_2, H_1} \\circ \\sigma_{H_1, H_2} = 1_{H_1 \\otimes H_2}$. Hence $\\mathbf{FinHilb}$ is a *symmetric* monoidal category."
+          ],
+          "takeaway": "Ordinary linear algebra naturally lives inside a symmetric monoidal category, where wires represent Hilbert spaces and boxes represent linear operators."
+        },
+        "illustration": {
+          "title": "Hierarchy of Monoidal Categories",
+          "caption": "Adding structure layer by layer: from bare categories to monoidal, braided, and symmetric monoidal categories.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "cat",
+              "label": "Category",
+              "sublabel": "Composition & identities",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "mon",
+              "label": "Monoidal Category",
+              "sublabel": "+ tensor product & unit I",
+              "tier": 1,
+              "x": 0.44,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "braid",
+              "label": "Braided Monoidal",
+              "sublabel": "+ braiding b_{X,Y}",
+              "tier": 2,
+              "x": 0.72,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "sym",
+              "label": "Symmetric Monoidal",
+              "sublabel": "b_{Y,X} b_{X,Y} = id",
+              "tier": 3,
+              "x": 0.88,
+              "y": 0.62,
+              "highlight": true
+            },
+            {
+              "id": "set",
+              "label": "Set, ETCS & Toposes",
+              "sublabel": "Cartesian product x",
+              "tier": 3,
+              "x": 0.44,
+              "y": 0.82,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "cat",
+              "to": "mon",
+              "label": "add tensor",
+              "style": "solid"
+            },
+            {
+              "from": "mon",
+              "to": "braid",
+              "label": "over/under swap",
+              "style": "solid"
+            },
+            {
+              "from": "braid",
+              "to": "sym",
+              "label": "swap^2 = id",
+              "style": "solid"
+            },
+            {
+              "from": "cat",
+              "to": "set",
+              "label": "foundations",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Symmetric monoidal categories host Hilb (with tensor), Set (with x), and nCob (with disjoint union)."
+          ]
+        },
+        "body_markdown": "**Category Theory** strips mathematical structures down to their essential interface: objects $X, Y$, morphism sets $\\mathrm{hom}(X, Y)$, identity morphisms $1_X$, and associative composition. Even set theory itself can be reframed in this style via Lawvere's Elementary Theory of the Category of Sets (ETCS) and **topos theory**, showing that categorical axioms are expressive enough to serve as a foundation for mathematics.\n\nA **Monoidal Category** adds a tensor product functor $\\otimes: \\mathcal{C} \\times \\mathcal{C} \\to \\mathcal{C}$ and a unit object $I$, equipped with coherent associator and unitor isomorphisms. In string diagrams, an object $X$ is a strand, a morphism $f: X \\to Y$ is a box with input $X$ and output $Y$, $g \\circ f$ stacks boxes vertically, and $f \\otimes g$ places them side by side.\n\nA **Symmetric Monoidal Category** adds a swap isomorphism $\\sigma_{X,Y}: X \\otimes Y \\to Y \\otimes X$ satisfying $\\sigma_{Y,X} \\circ \\sigma_{X,Y} = 1_{X \\otimes Y}$. This models systems where exchanging two particles twice does nothing, such as classical sets under Cartesian product $\\times$, vector spaces under $\\otimes$, and $n$-dimensional cobordisms $n\\mathbf{Cob}$ under disjoint union.",
+        "entry_ids": [
+          "mp-category-theory",
+          "mp-monoidal-category",
+          "mp-symmetric-monoidal-category"
+        ],
+        "bridge_ids": [
+          "br-fa-013",
+          "br-fa-015"
+        ],
+        "paper_ids": [
+          "W2145852050"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Composing in Monoidal Categories",
+          "instructions": "Verify categorical axioms and compute tensor products of linear maps explicitly.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-cat-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In $\\mathbf{FinHilb}$, check that the swap map $\\sigma_{\\mathbb{C}^2, \\mathbb{C}^2}$ defined by $\\sigma(|i\\rangle \\otimes |j\\rangle) = |j\\rangle \\otimes |i\\rangle$ satisfies $\\sigma^2 = I_4$.",
+              "hint": "Apply $\\sigma$ twice to each of the four basis states $|00\\rangle, |01\\rangle, |10\\rangle, |11\\rangle$.",
+              "answer": "$\\sigma(|00\\rangle)=|00\\rangle, \\sigma(|01\\rangle)=|10\\rangle, \\sigma(|10\\rangle)=|01\\rangle, \\sigma(|11\\rangle)=|11\\rangle$, so applying $\\sigma$ again gives the identity on all basis states.",
+              "worked_solution": "On the standard basis $\\{|00\\rangle, |01\\rangle, |10\\rangle, |11\\rangle\\}$: $\\sigma^2(|00\\rangle) = \\sigma(|00\\rangle) = |00\\rangle$; $\\sigma^2(|01\\rangle) = \\sigma(|10\\rangle) = |01\\rangle$; $\\sigma^2(|10\\rangle) = \\sigma(|01\\rangle) = |10\\rangle$; $\\sigma^2(|11\\rangle) = \\sigma(|11\\rangle) = |11\\rangle$. By linearity, $\\sigma^2 = I_4$, confirming symmetry."
+            },
+            {
+              "problem_id": "prb-mp-cat-core",
+              "difficulty": "core",
+              "prompt": "Prove the **interchange law** in $\\mathbf{FinHilb}$: for linear maps $f_1: A \\to B$, $f_2: B \\to C$, $g_1: X \\to Y$, and $g_2: Y \\to Z$, verify that $(f_2 \\otimes g_2) \\circ (f_1 \\otimes g_1) = (f_2 \\circ f_1) \\otimes (g_2 \\circ g_1)$ on pure tensors $|a\\rangle \\otimes |x\\rangle$.",
+              "hint": "Remember that $(f \\otimes g)(|a\\rangle \\otimes |x\\rangle) = f(|a\\rangle) \\otimes g(|x\\rangle)$.",
+              "answer": "Both sides map $|a\\rangle \\otimes |x\\rangle$ to $f_2(f_1(|a\\rangle)) \\otimes g_2(g_1(|x\\rangle))$.",
+              "worked_solution": "Evaluating the left-hand side on a pure tensor $|a\\rangle \\otimes |x\\rangle$: $(f_2 \\otimes g_2)((f_1 \\otimes g_1)(|a\\rangle \\otimes |x\\rangle)) = (f_2 \\otimes g_2)(f_1(|a\\rangle) \\otimes g_1(|x\\rangle)) = f_2(f_1(|a\\rangle)) \\otimes g_2(g_1(|x\\rangle))$. Evaluating the right-hand side gives $((f_2 \\circ f_1) \\otimes (g_2 \\circ g_1))(|a\\rangle \\otimes |x\\rangle) = (f_2 \\circ f_1)(|a\\rangle) \\otimes (g_2 \\circ g_1)(|x\\rangle) = f_2(f_1(|a\\rangle)) \\otimes g_2(g_1(|x\\rangle))$. Since pure tensors span $A \\otimes X$, the two linear maps are equal. Diagrammatically, sliding boxes vertically along independent wires leaves the result unchanged."
+            },
+            {
+              "problem_id": "prb-mp-cat-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why a monoid $(M, \\cdot, 1)$ is the same thing as a category with a single object $\\star$, and use the **Eckmann-Hilton argument** to show why a monoid object inside the category of monoids must be *commutative*.",
+              "hint": "Apply the interchange law $(a \\star b) \\circ (c \\star d) = (a \\circ c) \\star (b \\circ d)$ with $b = c = 1$ and $a = d = 1$.",
+              "answer": "If $\\circ$ and $\\star$ share unit $1$ and satisfy interchange, then $x \\circ y = (x \\star 1) \\circ (1 \\star y) = (x \\circ 1) \\star (1 \\circ y) = x \\star y = (1 \\star x) \\circ (y \\star 1) = y \\circ x$.",
+              "worked_solution": "A category with one object $\\star$ has a single hom-set $M = \\mathrm{hom}(\\star, \\star)$ with an associative binary operation (composition) and a two-sided identity ($1_\\star$), which is literally a monoid. Now suppose $M$ has two unital binary operations $\\circ$ and $\\star$ sharing the same unit $1$ (in fact, interchange alone forces the units to agree) and satisfying $(a \\star b) \\circ (c \\star d) = (a \\circ c) \\star (b \\circ d)$. Setting $b = c = 1$ gives $a \\circ d = a \\star d$, so the two operations are equal. Setting $a = d = 1$ then gives $b \\circ c = c \\star b = c \\circ b$, proving commutativity! This is the exact topological reason higher homotopy groups $\\pi_k(X)$ ($k \\ge 2$) are abelian and why 2-fold braided monoidal structures stabilize."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-braiding-and-duality",
+        "order_index": 2,
+        "title": "Braided & Compact Closed Categories: Cups, Caps & Entanglement",
+        "summary": "Drop symmetry for braiding to capture knots and anyons, and add dual objects (cups and caps) so string diagrams bend around corners like quantum entanglement.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the difference between braided and symmetric monoidal categories using over-crossings and under-crossings.",
+          "State the zig-zag (snake) equations for unit i_X and counit e_X in a compact closed category.",
+          "Interpret the cup morphism i_H: C -> H* tensor H as an unnormalized Bell state and verify the snake equation in FinHilb."
+        ],
+        "motivation": "In 2D physics (such as the fractional quantum Hall effect), swapping two identical particles twice does *not* necessarily return the wavefunction to itself. The worldlines braid around one another in 3D spacetime! Meanwhile, quantum teleportation looks mysterious in matrix algebra, yet in a **compact closed category** it becomes nothing more than pulling a bent wire straight using a single 'snake' equation.",
+        "common_example": {
+          "title": "The Cup, Cap, and Snake Equation in FinHilb",
+          "setup": "Let $H = \\mathbb{C}^d$ with orthonormal basis $\\{|k\\rangle\\}_{k=1}^d$ and dual basis $\\{\\langle k|\\}_{k=1}^d$ of $H^*$.",
+          "steps": [
+            "Step 1 (Unit / cup): Define the cup $i_H: \\mathbb{C} \\to H^* \\otimes H$ by $1 \\mapsto \\sum_{k=1}^d \\langle k| \\otimes |k\\rangle$ (for $d=2$, this is the unnormalized Bell pair $|00\\rangle + |11\\rangle$).",
+            "Step 2 (Counit / cap): Define the cap $e_H: H \\otimes H^* \\to \\mathbb{C}$ by $|v\\rangle \\otimes \\langle w| \\mapsto \\langle w | v \\rangle$ (evaluation / Bell measurement).",
+            "Step 3 (Verify the snake equation): Evaluate $(e_H \\otimes 1_H) \\circ (1_H \\otimes i_H)$ on a basis vector $|j\\rangle \\in H$:",
+            "Step 4 (Pulling the wire straight): $|j\\rangle \\mapsto \\sum_k |j\\rangle \\otimes \\langle k| \\otimes |k\\rangle \\mapsto \\sum_k \\langle k | j \\rangle |k\\rangle = |j\\rangle$. The zig-zag equals $1_H$!"
+          ],
+          "takeaway": "Entangled pairs are cups, Bell projections are caps, and the snake equation literally pulls a bent quantum wire straight."
+        },
+        "illustration": {
+          "title": "The Zig-Zag (Snake) Equation as a String Diagram",
+          "caption": "Tracing an input strand |j> up, around a cup i_H, down, around a cap e_H, and back out equals the straight identity wire 1_H.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "in",
+              "label": "Input |j>",
+              "sublabel": "H",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.8,
+              "highlight": false
+            },
+            {
+              "id": "cap",
+              "label": "Cap e_H",
+              "sublabel": "H x H* -> C",
+              "tier": 1,
+              "x": 0.34,
+              "y": 0.24,
+              "highlight": true
+            },
+            {
+              "id": "cup",
+              "label": "Cup i_H",
+              "sublabel": "C -> H* x H",
+              "tier": 1,
+              "x": 0.62,
+              "y": 0.76,
+              "highlight": true
+            },
+            {
+              "id": "out",
+              "label": "Output |j>",
+              "sublabel": "H",
+              "tier": 2,
+              "x": 0.8,
+              "y": 0.2,
+              "highlight": false
+            },
+            {
+              "id": "eq",
+              "label": "= Straight Wire",
+              "sublabel": "1_H : H -> H",
+              "tier": 2,
+              "x": 0.86,
+              "y": 0.56,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "in",
+              "to": "cap",
+              "label": "H",
+              "style": "solid"
+            },
+            {
+              "from": "cap",
+              "to": "cup",
+              "label": "H* (dual)",
+              "style": "solid"
+            },
+            {
+              "from": "cup",
+              "to": "out",
+              "label": "H",
+              "style": "solid"
+            },
+            {
+              "from": "out",
+              "to": "eq",
+              "label": "isotopy",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Every compact closed category is automatically closed monoidal, with internal hom X -o Y = X* tensor Y."
+          ]
+        },
+        "body_markdown": "A **Braided Monoidal Category** weakens symmetry by equipping every pair of objects with a braiding isomorphism $b_{X,Y}: X \\otimes Y \\to Y \\otimes X$ satisfying the hexagon equations, without requiring $b_{Y,X} \\circ b_{X,Y} = 1$. That distinction separates over-crossings from under-crossings, making braided monoidal categories the natural home for tangles in 3-space, anyon exchange statistics, and representations of quantum groups.\n\nTo bend wires backwards in time (representing particles/antiparticles or quantum entanglement), we move to a **Compact Closed Category**: every object $X$ has a dual $X^*$ equipped with a unit (cup) $i_X: I \\to X^* \\otimes X$ and counit (cap) $e_X: X \\otimes X^* \\to I$ obeying the two **zig-zag (snake) equations**.\n\nEvery compact closed category is automatically a **Closed Monoidal Category**, meaning it has an internal hom functor $\\multimap$ satisfying the currying isomorphism $\\mathrm{hom}(X \\otimes Y, Z) \\cong \\mathrm{hom}(Y, X \\multimap Z)$, explicitly realized as $X \\multimap Z = X^* \\otimes Z$. In quantum physics, currying turns a linear operator $H \\to K$ into a bipartite state in $H^* \\otimes K$ (the Choi–Jamiołkowski isomorphism).",
+        "entry_ids": [
+          "mp-braided-monoidal-category",
+          "mp-compact-closed-category",
+          "mp-closed-monoidal-category"
+        ],
+        "bridge_ids": [
+          "br-fa-004",
+          "br-fa-011"
+        ],
+        "paper_ids": [
+          "W2145852050"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Braids, Traces & Duals",
+          "instructions": "Compute categorical traces and verify the Choi-Jamiołkowski correspondence in FinHilb.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-br-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using the cup $i_H: \\mathbb{C} \\to H^* \\otimes H$, cap $e_H: H \\otimes H^* \\to \\mathbb{C}$, and symmetry $\\sigma$, compute the scalar $e_H \\circ \\sigma_{H^*, H} \\circ i_H(1)$ for $H = \\mathbb{C}^d$. What is this number?",
+              "hint": "Follow $1 \\in \\mathbb{C}$ through $i_H$, swap the tensor factors, and evaluate with $e_H$.",
+              "answer": "$d = \\dim(H)$ (the categorical trace of the identity morphism $1_H$, visualized as a closed loop).",
+              "worked_solution": "Starting from $1 \\in \\mathbb{C}$, $i_H(1) = \\sum_{k=1}^d \\langle k| \\otimes |k\\rangle$. Applying the swap $\\sigma_{H^*, H}$ yields $\\sum_{k=1}^d |k\\rangle \\otimes \\langle k|$. Applying the cap $e_H$ evaluates $\\sum_{k=1}^d \\langle k | k \\rangle = \\sum_{k=1}^d 1 = d$. In string diagrams, connecting the cup and cap produces a single closed loop, whose value in $\\mathbf{FinHilb}$ is the dimension $d$."
+            },
+            {
+              "problem_id": "prb-mp-br-core",
+              "difficulty": "core",
+              "prompt": "For any linear operator $f: \\mathbb{C}^d \\to \\mathbb{C}^d$, compute the composition $e_H \\circ (f \\otimes 1_{H^*}) \\circ \\sigma_{H^*, H} \\circ i_H(1)$. Show it equals the usual matrix trace $\\mathrm{tr}(f)$.",
+              "hint": "Apply $f \\otimes 1_{H^*}$ to $\\sum_k |k\\rangle \\otimes \\langle k|$ before capping.",
+              "answer": "$\\sum_{k=1}^d \\langle k | f | k \\rangle = \\mathrm{tr}(f)$.",
+              "worked_solution": "From the warm-up, $\\sigma_{H^*, H} \\circ i_H(1) = \\sum_{k=1}^d |k\\rangle \\otimes \\langle k|$. Applying $f \\otimes 1_{H^*}$ produces $\\sum_{k=1}^d f|k\\rangle \\otimes \\langle k|$. Finally, applying the cap $e_H$ gives $\\sum_{k=1}^d \\langle k | f | k \\rangle$, which is the sum of the diagonal entries of $f$ in the orthonormal basis $\\{|k\\rangle\\}$, which equals $\\mathrm{tr}(f)$."
+            },
+            {
+              "problem_id": "prb-mp-br-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the **braid group** $B_n$ arises from the braiding $b_{X,X}: X \\otimes X \\to X \\otimes X$ in a braided monoidal category, and verify the Yang–Baxter equation $b_1 b_2 b_1 = b_2 b_1 b_2$ conceptually (where $b_1 = b \\otimes 1_X$ and $b_2 = 1_X \\otimes b$).",
+              "hint": "Think of three strands passing from bottom to top and slide one strand past the crossing of the other two.",
+              "answer": "By naturality of the braiding, pulling the third strand across the crossing $b_{X,X}$ yields $(b \\otimes 1)(1 \\otimes b)(b \\otimes 1) = (1 \\otimes b)(b \\otimes 1)(1 \\otimes b)$.",
+              "worked_solution": "Consider the morphism $b_{X, X\\otimes X}: X \\otimes (X \\otimes X) \\to (X \\otimes X) \\otimes X$ composed with $b_{X,X} \\otimes 1_X$. By the hexagon axiom, $b_{X, X\\otimes X} = (1_X \\otimes b_{X,X})(b_{X,X} \\otimes 1_X) = b_2 b_1$. On the other hand, naturality of $b_{X, -}$ applied to the morphism $b_{X,X}: X \\otimes X \\to X \\otimes X$ gives $(b_{X,X} \\otimes 1_X) \\circ b_{X, X\\otimes X} = b_{X, X\\otimes X} \\circ (1_X \\otimes b_{X,X})$. Substituting $b_{X, X\\otimes X} = b_2 b_1$ yields $b_1 b_2 b_1 = b_2 b_1 b_2$, the exact Reidemeister III / Yang-Baxter relation defining the braid group $B_3$ (and higher $B_n$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-logic-and-computation",
+        "order_index": 3,
+        "title": "Lambda Calculus, Linear Logic & the Rosetta Stone",
+        "summary": "Discover why removing copying and deleting from ordinary logic creates linear logic, mirroring the No-Cloning Theorem of quantum mechanics.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the Curry-Howard-Lambek correspondence between intuitionistic logic, typed lambda calculus, and cartesian closed categories.",
+          "Contrast classical/intuitionistic structural rules (weakening, contraction) with linear logic's resource sensitivity.",
+          "State Ambler's equivalence between linear type theories and closed symmetric monoidal categories."
+        ],
+        "motivation": "In standard computer science and mathematics, once you prove a lemma $A$ or compute a variable $x$, you can use it ten times (contraction) or throw it away unused (weakening). In quantum physics, you can do neither: you cannot clone an unknown qubit, and deleting an entangled qubit irreversibly decoheres the rest of the system. In 1987, Jean-Yves Girard invented **linear logic** by removing those exact two rules. He accidentally discovered the logical twin of closed symmetric monoidal categories and quantum mechanics!",
+        "common_example": {
+          "title": "Classical vs. Linear Proof Rules for Modus Ponens",
+          "setup": "Compare proving $B$ from hypotheses in intuitionistic logic (cartesian closed category) versus linear logic (closed symmetric monoidal category).",
+          "steps": [
+            "Step 1 (Linear implication): In linear logic, $A \\multimap B$ means 'consume *one* copy of $A$ to produce *one* copy of $B$'. Thus from $A$ and $A \\multimap B$ you derive $B$ ($\\otimes$-elimination / evaluation).",
+            "Step 2 (No copying): From $A$, you *cannot* prove $A \\otimes A$ in linear logic! In $\\mathbf{FinHilb}$, this matches the **No-Cloning Theorem**: there is no natural linear map $\\Delta: H \\to H \\otimes H$ duplicating every state.",
+            "Step 3 (No deleting): From $A \\otimes B$, you *cannot* prove $A$ in linear logic! In $\\mathbf{FinHilb}$, there is no canonical nonzero scalar map $H \\to \\mathbb{C}$ independent of basis.",
+            "Step 4 (Restoring copying via $!$): Linear logic adds the exponential modality $!A$ ('unlimited copies of $A$'), allowing intuitionistic logic $A \\to B$ to embed faithfully as $(!A) \\multimap B$."
+          ],
+          "takeaway": "Linear logic treats assumptions like physical resources that must be used *exactly once*, the logical counterpart of quantum circuits and string diagrams."
+        },
+        "illustration": {
+          "title": "The Three-Way Logic-Computation-Category Dictionary",
+          "caption": "Parallel equivalences linking intuitionistic logic / lambda calculus (Lambek) and linear logic / quantum processes (Ambler).",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "il",
+              "label": "Intuitionistic Logic",
+              "sublabel": "A and B, A -> B",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "lc",
+              "label": "Typed Lambda Calculus",
+              "sublabel": "Terms & beta-reduction",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "ccc",
+              "label": "Cartesian Closed Cat",
+              "sublabel": "e.g. Set (Lambek)",
+              "tier": 2,
+              "x": 0.84,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "ll",
+              "label": "Linear Logic",
+              "sublabel": "A tensor B, A -o B",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.75,
+              "highlight": true
+            },
+            {
+              "id": "ltt",
+              "label": "Linear Type Theory",
+              "sublabel": "Use each var once",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.75,
+              "highlight": true
+            },
+            {
+              "id": "csmc",
+              "label": "Closed Sym. Monoidal",
+              "sublabel": "e.g. Hilb (Ambler)",
+              "tier": 2,
+              "x": 0.84,
+              "y": 0.75,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "il",
+              "to": "lc",
+              "label": "Curry-Howard",
+              "style": "solid"
+            },
+            {
+              "from": "lc",
+              "to": "ccc",
+              "label": "Lambek (1980)",
+              "style": "solid"
+            },
+            {
+              "from": "ll",
+              "to": "ltt",
+              "label": "linear proofs",
+              "style": "solid"
+            },
+            {
+              "from": "ltt",
+              "to": "csmc",
+              "label": "Ambler (1991)",
+              "style": "solid"
+            },
+            {
+              "from": "il",
+              "to": "ll",
+              "label": "drop copy/delete",
+              "style": "dashed"
+            },
+            {
+              "from": "ccc",
+              "to": "csmc",
+              "label": "generalize x -> tensor",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Every closed symmetric monoidal category hosts a linear type theory, turning proof normalization into diagram simplification."
+          ]
+        },
+        "body_markdown": "Alonzo Church's **Lambda Calculus** models computation purely through variables, function application $f(t)$, and abstraction $\\lambda x. t$. Via the **Curry–Howard correspondence**, types correspond to logical propositions and well-typed programs correspond to proofs. **Lambek's Equivalence** (1980) adds a third vertex to the triangle: typed lambda-theories are categorically equivalent to **cartesian closed categories** (CCCs), where products $\\times$ allow copying $\\Delta: X \\to X \\times X$ and deleting $!: X \\to 1$.\n\nDropping Gentzen's contraction (copying) and weakening (deleting) yields **Linear Logic**, with tensor product $\\otimes$, unit $I$, and linear implication $\\multimap$. **Ambler's Equivalence** (1991) proves that linear type theories, in which every variable occurs linearly, are equivalent to **closed symmetric monoidal categories**. This explains why quantum programming languages rely on linear types: a qubit cannot be duplicated inside a program because $\\mathbf{FinHilb}$ is monoidal closed, not cartesian closed.",
+        "entry_ids": [
+          "mp-lambda-calculus",
+          "mp-linear-logic",
+          "mp-lambek-ccc-equivalence",
+          "mp-ambler-linear-type-theory-equivalence"
+        ],
+        "bridge_ids": [
+          "br-fa-005",
+          "br-fa-010"
+        ],
+        "paper_ids": [
+          "W2145852050"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Linear vs. Cartesian Proofs",
+          "instructions": "Classify type signatures and reduction rules as intuitionistic (cartesian) or linear (monoidal).",
+          "problems": [
+            {
+              "problem_id": "prb-mp-log-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the $\\beta$-reduction of $(\\lambda f.\\, \\lambda x.\\, f(f(x)))\\, (\\lambda y.\\, y + 1)\\, 3$. Does the inner variable $f$ behave linearly?",
+              "hint": "Substitute $f := (\\lambda y.\\, y + 1)$ and $x := 3$, checking how many times $f$ is used.",
+              "answer": "$5$. No. $f$ is used *twice* (contraction), so this term is not linear in $f$.",
+              "worked_solution": "Substituting $f := (\\lambda y.\\, y+1)$ gives $\\lambda x.\\, (\\lambda y.\\, y+1)((\\lambda y.\\, y+1)(x))$. Applying this to $x = 3$ reduces to $(\\lambda y.\\, y+1)(3 + 1) = (\\lambda y.\\, y+1)(4) = 5$. Because $f$ appears twice in the body $f(f(x))$, this is a Church numeral ($2$) requiring contraction. It is valid in intuitionistic lambda calculus, not in pure linear type theory without $!$."
+            },
+            {
+              "problem_id": "prb-mp-log-core",
+              "difficulty": "core",
+              "prompt": "For each sequent below, state whether it is provable in pure multiplicative linear logic ($\\otimes, \\multimap$): (a) $A \\otimes B \\vdash B \\otimes A$, (b) $A \\vdash A \\otimes A$, (c) $A \\otimes (A \\multimap B) \\vdash B$, (d) $A \\otimes B \\vdash A$.",
+              "hint": "Count occurrences of each variable on both sides: every resource must be used *exactly once*.",
+              "answer": "(a) Yes (symmetry), (b) No (requires contraction/cloning), (c) Yes (evaluation/modus ponens), (d) No (requires weakening/deleting $B$).",
+              "worked_solution": "(a) Valid: simply apply the symmetry morphism $\\sigma_{A,B}: A \\otimes B \\to B \\otimes A$. (b) Invalid: requires duplicating $A$, forbidden in linear logic. (c) Valid: this is the counit / evaluation map $\\mathrm{ev}_{A,B}: A \\otimes (A \\multimap B) \\to B$ in any closed symmetric monoidal category. (d) Invalid: requires discarding $B$ without consuming it."
+            },
+            {
+              "problem_id": "prb-mp-log-stretch",
+              "difficulty": "stretch",
+              "prompt": "In a closed symmetric monoidal category, the **exponential** $!$ maps a linear type $A$ to a cocommutative comonoid $!A$ equipped with $\\Delta: !A \\to !A \\otimes !A$ and $\\varepsilon: !A \\to I$. Explain how the classical identity $(A \\times B) \\to C \\cong A \\to (B \\to C)$ translates via $!(A \\mathbin{\\&} B) \\cong !A \\otimes !B$.",
+              "hint": "Translate $X \\to Y$ as $(!X) \\multimap Y$ and apply monoidal currying.",
+              "answer": "$!(A \\mathbin{\\&} B) \\multimap C \\cong (!A \\otimes !B) \\multimap C \\cong !A \\multimap (!B \\multimap C)$, recovering ordinary currying.",
+              "worked_solution": "Girard's translation sends classical implication $X \\to Y$ to $(!X) \\multimap Y$ and Cartesian product $A \\times B$ to the additive conjunction $A \\mathbin{\\&} B$. Using the exponential isomorphism $!(A \\mathbin{\\&} B) \\cong !A \\otimes !B$ and the monoidal closed adjunction $\\mathrm{hom}(X \\otimes Y, Z) \\cong \\mathrm{hom}(X, Y \\multimap Z)$, we obtain $\\mathrm{hom}(!(A \\mathbin{\\&} B), C) \\cong \\mathrm{hom}(!A \\otimes !B, C) \\cong \\mathrm{hom}(!A, !B \\multimap C)$, which is the exact image of $A \\to (B \\to C)$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-tqft-and-links",
+        "order_index": 4,
+        "title": "Topological Quantum Field Theories & Link Invariants",
+        "summary": "Add the fourth column of the Rosetta Stone, topology, by defining a TQFT as a symmetric monoidal functor from cobordisms to Hilbert spaces.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State the Atiyah-Segal definition of an n-dimensional TQFT as a symmetric monoidal functor F: nCob -> Hilb.",
+          "Explain why a 2D TQFT is determined by a commutative Frobenius algebra (value on the circle S^1).",
+          "Use the HOMFLY-PT skein relation to compute small knot invariants like the unknot and trefoil."
+        ],
+        "motivation": "We have connected physics, logic, and computation inside closed symmetric monoidal categories. The fourth column of the **Rosetta Stone** is *topology*: objects are $(n-1)$-dimensional spaces (like circles $S^1$), and morphisms are $n$-dimensional spacetimes (cobordisms, like a pair of pants merging two circles into one). Requiring that a quantum theory depend only on spacetime topology yields a **Topological Quantum Field Theory (TQFT)**, giving both solvable toy models of quantum gravity and powerful polynomial invariants of knots and links.",
+        "common_example": {
+          "title": "A 2D TQFT as a Commutative Frobenius Algebra",
+          "setup": "Let $F: 2\\mathbf{Cob} \\to \\mathbf{FinHilb}$ be a 2-dimensional TQFT, and let $A = F(S^1)$ be the Hilbert space assigned to a single circle.",
+          "steps": [
+            "Step 1 (Multiplication & unit): The 'pair of pants' cobordism $S^1 \\sqcup S^1 \\to S^1$ maps to a linear multiplication $m: A \\otimes A \\to A$; the disk (cap) $\\emptyset \\to S^1$ maps to a unit $\\eta: \\mathbb{C} \\to A$.",
+            "Step 2 (Comultiplication & counit): Turning them upside down gives comultiplication $\\Delta: A \\to A \\otimes A$ and counit $\\varepsilon: A \\to \\mathbb{C}$.",
+            "Step 3 (Topological relations): Because swapping two incoming pants legs is diffeomorphic to the original pants, $m$ is *commutative*. Sliding handles gives the Frobenius law $(m \\otimes 1) \\circ (1 \\otimes \\Delta) = \\Delta \\circ m$.",
+            "Step 4 (Evaluating a genus-$g$ closed surface): Any closed oriented surface $\\Sigma_g$ is built from $\\eta$, $m$, $\\Delta$, and $\\varepsilon$, so $F(\\Sigma_g) \\in \\mathbb{C}$ is computed purely algebraically! For $A = \\mathbb{C}[x]/(x^2)$ (the Khovanov algebra!), $\\dim A = 2$."
+          ],
+          "takeaway": "Topology translates directly into algebra: $2\\mathbf{Cob}$ is the free symmetric monoidal category on a commutative Frobenius algebra."
+        },
+        "illustration": {
+          "title": "The Four Columns of the Rosetta Stone",
+          "caption": "How symmetric monoidal functors connect Topology, Physics, Logic, and Computation along a single conceptual staircase.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "top",
+              "label": "Topology (nCob / Tang)",
+              "sublabel": "Manifolds & cobordisms",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "phys",
+              "label": "Quantum Physics (Hilb)",
+              "sublabel": "States & operators",
+              "tier": 1,
+              "x": 0.4,
+              "y": 0.52,
+              "highlight": true
+            },
+            {
+              "id": "log",
+              "label": "Linear Logic",
+              "sublabel": "Propositions & proofs",
+              "tier": 2,
+              "x": 0.64,
+              "y": 0.34,
+              "highlight": false
+            },
+            {
+              "id": "comp",
+              "label": "Computation",
+              "sublabel": "Types & linear programs",
+              "tier": 3,
+              "x": 0.86,
+              "y": 0.18,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "top",
+              "to": "phys",
+              "label": "TQFT functor F",
+              "style": "solid"
+            },
+            {
+              "from": "phys",
+              "to": "log",
+              "label": "no-cloning <-> linearity",
+              "style": "dashed"
+            },
+            {
+              "from": "log",
+              "to": "comp",
+              "label": "Curry-Howard-Ambler",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "All four columns instantiate closed symmetric (or braided) monoidal categories."
+          ]
+        },
+        "body_markdown": "Atiyah and Segal axiomatized a **Topological Quantum Field Theory (TQFT)** as a symmetric monoidal functor $F: n\\mathbf{Cob} \\to \\mathbf{Hilb}$: it sends each closed $(n-1)$-manifold (space) to a Hilbert space, each $n$-manifold with boundary (spacetime cobordism) to a linear operator, disjoint union to $\\otimes$, and gluing to composition.\n\nThis functorial viewpoint anchors the **Rosetta Stone Analogy of Physics, Topology, Logic and Computation**, extending the two-way Curry–Howard dictionary into a four-way correspondence across symmetric monoidal categories. Its higher-dimensional extension, the **cobordism hypothesis**, predicts that a *fully extended* $n$-dimensional TQFT is determined completely by the value $F(\\mathrm{pt})$ assigned to a single point.\n\nFor knots and links embedded in 3-space, the braided monoidal category of oriented tangles generates classical polynomial invariants such as the **HOMFLY–PT polynomial** $P(L)(v, a) \\in \\mathbb{C}(v)[a^{\\pm 1}]$. Defined by the skein relation $aP(L_+) - a^{-1}P(L_-) = (v - v^{-1})P(L_0)$ and normalized on the unknot, $P(L)$ simultaneously specializes to the Jones polynomial and the Alexander polynomial. This sets the stage for categorification in Course 2.",
+        "entry_ids": [
+          "mp-topological-quantum-field-theory",
+          "mp-rosetta-stone-analogy",
+          "mp-homfly-pt-polynomial"
+        ],
+        "bridge_ids": [
+          "br-fa-012",
+          "br-gp-001"
+        ],
+        "paper_ids": [
+          "W2145852050",
+          "2207.05139"
+        ],
+        "worksheet": {
+          "title": "Worksheet: TQFTs & Skein Relations",
+          "instructions": "Compute values of 2D TQFTs on closed surfaces and apply the HOMFLY-PT skein relation.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-tqft-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using the HOMFLY–PT skein relation $aP(L_+) - a^{-1}P(L_-) = (v - v^{-1})P(L_0)$ and normalization $P(\\text{unknot}) = 1$, compute $P(L_0)$ when $L_0$ is the two-component unlink.",
+              "hint": "Take $L_+$ and $L_-$ to be a positive and negative kink (Reidemeister I twist) on the unknot, both isotopic to the unknot!",
+              "answer": "$P(\\text{2-component unlink}) = \\frac{a - a^{-1}}{v - v^{-1}}$.",
+              "worked_solution": "Consider a single-crossing diagram of the unknot with a positive twist ($L_+$). Changing the crossing gives a negative twist ($L_-$), also isotopic to the unknot. Smoothing the crossing ($L_0$) splits the diagram into two disjoint unknotted circles (the 2-component unlink). Plugging $P(L_+) = P(L_-) = 1$ into the skein relation gives $a(1) - a^{-1}(1) = (v - v^{-1})P(L_0)$, so $P(L_0) = \\frac{a - a^{-1}}{v - v^{-1}}$."
+            },
+            {
+              "problem_id": "prb-mp-tqft-core",
+              "difficulty": "core",
+              "prompt": "In a 2D TQFT with $A = F(S^1) = \\mathbb{C}[x]/(x^2)$, unit $\\eta(1) = 1$, multiplication $x^2 = 0$, counit $\\varepsilon(1) = 0, \\varepsilon(x) = 1$, and comultiplication $\\Delta(1) = 1\\otimes x + x\\otimes 1$, $\\Delta(x) = x \\otimes x$, compute the invariant $F(S^2)$ (the 2-sphere) and $F(T^2)$ (the 2-torus).",
+              "hint": "$S^2$ is $\\varepsilon \\circ \\eta$, while $T^2$ is $\\varepsilon \\circ m \\circ \\Delta \\circ \\eta$.",
+              "answer": "$F(S^2) = 0$ and $F(T^2) = 2$.",
+              "worked_solution": "The 2-sphere is built by gluing a cap ($\\eta$) to a cup ($\\varepsilon$), so $F(S^2) = \\varepsilon(\\eta(1)) = \\varepsilon(1) = 0$. The 2-torus is built by capping off a circle ($\\eta$), splitting into two ($\\Delta$), merging them back ($m$), and closing off ($\\varepsilon$). Step by step: $\\eta(1) = 1$; $\\Delta(1) = 1\\otimes x + x\\otimes 1$; $m(\\Delta(1)) = x + x = 2x$; $\\varepsilon(2x) = 2\\varepsilon(x) = 2$. Notice $F(T^2) = \\dim A = 2$ (a universal identity for every 2D TQFT!)."
+            },
+            {
+              "problem_id": "prb-mp-tqft-stretch",
+              "difficulty": "stretch",
+              "prompt": "Use the same 2D TQFT algebra from the core problem to compute $F(\\Sigma_g)$ for a closed oriented surface $\\Sigma_g$ of genus $g \\ge 0$.",
+              "hint": "Compute the handle-creation operator $H = m \\circ \\Delta: A \\to A$ on both basis elements $1$ and $x$.",
+              "answer": "$F(\\Sigma_0) = 0$, $F(\\Sigma_1) = 2$, and $F(\\Sigma_g) = 0$ for all $g \\ge 2$.",
+              "worked_solution": "A genus-$g$ surface is given by $\\varepsilon \\circ H^g \\circ \\eta$, where $H = m \\circ \\Delta$. We compute $H(1) = m(1\\otimes x + x\\otimes 1) = 2x$ and $H(x) = m(x\\otimes x) = x^2 = 0$. Thus $H^0(1) = 1 \\implies \\varepsilon(1) = 0$; $H^1(1) = 2x \\implies \\varepsilon(2x) = 2$; and for all $g \\ge 2$, $H^g(1) = H^{g-1}(2x) = 2 H^{g-2}(H(x)) = 0$, so $F(\\Sigma_g) = 0$."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-mp-gauge-categorification-langlands",
+    "title": "Categorification, Gauge Theory, Spacetime & Geometric Langlands",
+    "subtitle": "From Khovanov homology and the cobordism hypothesis to Yang-Mills, cosmic censorship, and S-duality",
+    "description": "A research-frontier tour connecting four pillars of contemporary mathematical physics: categorified knot invariants and higher-dimensional TQFTs; constructive Euclidean Yang-Mills theory and Wilson's area law; Strong Cosmic Censorship in general relativity; and the geometric and quantum Langlands correspondences arising from twisted 4d N=4 Super Yang-Mills theory.",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "course_level": "research_frontier",
+    "track": "Quantum & Math Physics",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Completion of The Rosetta Stone course, plus comfort with basic homology/chain complexes, Lie groups, and differential geometry.",
+    "prerequisite_course_ids": [
+      "crs-mp-rosetta-stone"
+    ],
+    "learning_outcomes": [
+      "Explain how Khovanov homology categorifies the Jones polynomial via the cube of resolutions and a 2D Frobenius algebra.",
+      "Relate Soergel's categorification theorem, categorified quantum groups, and the cobordism hypothesis.",
+      "Formulate the Yang-Mills existence problem, Wilson's area law, and the Strong Cosmic Censorship conjecture.",
+      "Describe how S-duality and holomorphic twists of 4d N=4 SYM realize the geometric and quantum Langlands correspondences."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-mp-khovanov-and-rt",
+        "order_index": 1,
+        "title": "Reshetikhin–Turaev Invariants & Khovanov Homology",
+        "summary": "Lift polynomial knot invariants to chain complexes of graded vector spaces, replacing numbers with homology groups.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain how Reshetikhin-Turaev invariants arise from quantum groups and model 3D Chern-Simons theory.",
+          "Outline Khovanov's cube-of-resolutions construction using the Frobenius algebra C[x]/(x^2).",
+          "Describe how Khovanov-Rozansky triply graded homology categorifies the HOMFLY-PT polynomial via Soergel bimodules."
+        ],
+        "motivation": "In 1989, Witten showed that the Jones polynomial emerges from 3D Chern–Simons quantum field theory, formalized mathematically via **Reshetikhin–Turaev invariants** of quantum groups. A decade later, Mikhail Khovanov asked a revolutionary question: can we *categorify* the Jones polynomial, replacing a Laurent polynomial $J(L)(q)$ by a chain complex whose Euler characteristic recovers $J(L)(q)$? The resulting **Khovanov homology** is strictly stronger than the Jones polynomial and opened the search for a 4-dimensional TQFT sensitive to smooth 4-manifold structures.",
+        "common_example": {
+          "title": "Euler Characteristic of Khovanov Homology",
+          "setup": "Let $L$ be an oriented link diagram with $n$ crossings, and let $\\mathrm{Kh}^{i,j}(L)$ denote its Khovanov homology in homological degree $i$ and quantum degree $j$.",
+          "steps": [
+            "Step 1 (Cube of resolutions): Resolve each of the $n$ crossings in two ways ($0$-smoothing or $1$-smoothing), yielding $2^n$ planar collections of circles arranged on the vertices of an $n$-cube.",
+            "Step 2 (Apply 2D TQFT): Assign $V = \\mathbb{C}[x]/(x^2)$ (with $\\deg 1 = +1, \\deg x = -1$) to each circle, so $k$ circles receive $V^{\\otimes k}$. Saddle cobordisms along cube edges become multiplication $m$ or comultiplication $\\Delta$.",
+            "Step 3 (Take homology): Sum along diagonals to form a chain complex $(C^\\bullet(L), d)$ with $d^2 = 0$, and compute $\\mathrm{Kh}^{i,j}(L) = H^i(C^{\\bullet, j}(L))$.",
+            "Step 4 (Decategorify): Taking the graded Euler characteristic recovers the unnormalized Jones polynomial: $\\sum_{i,j} (-1)^i q^j \\dim \\mathrm{Kh}^{i,j}(L) = \\widehat{J}(L)(q)$."
+          ],
+          "takeaway": "Categorification lifts numbers to vector spaces, polynomials to graded chain complexes, and skein identities to exact triangles and cobordism maps."
+        },
+        "illustration": {
+          "title": "The Categorification Staircase for Link Invariants",
+          "caption": "Ascending from classical link polynomials (RT/HOMFLY-PT) to Khovanov homology, triply graded KR homology, and the open 4D TQFT frontier.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "rt",
+              "label": "Reshetikhin-Turaev",
+              "sublabel": "3D TQFT / Jones poly",
+              "tier": 0,
+              "x": 0.16,
+              "y": 0.78,
+              "highlight": false
+            },
+            {
+              "id": "kh",
+              "label": "Khovanov Homology",
+              "sublabel": "Graded chain complex",
+              "tier": 1,
+              "x": 0.4,
+              "y": 0.56,
+              "highlight": true
+            },
+            {
+              "id": "kr",
+              "label": "Triply Graded KR",
+              "sublabel": "Categorifies HOMFLY-PT",
+              "tier": 2,
+              "x": 0.64,
+              "y": 0.36,
+              "highlight": true
+            },
+            {
+              "id": "4tqft",
+              "label": "4D TQFT Frontier",
+              "sublabel": "Open: 4-manifold invariants",
+              "tier": 3,
+              "x": 0.86,
+              "y": 0.16,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "rt",
+              "to": "kh",
+              "label": "categorify sl_2",
+              "style": "solid"
+            },
+            {
+              "from": "kh",
+              "to": "kr",
+              "label": "gl_N unification",
+              "style": "solid"
+            },
+            {
+              "from": "kr",
+              "to": "4tqft",
+              "label": "lift to 4-manifolds?",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Decategorifying (taking the graded Euler characteristic) walks back down the staircase."
+          ]
+        },
+        "body_markdown": "**Reshetikhin–Turaev Invariants** package the representation theory of quantum groups $U_q(\\mathfrak{g})$ into a 3-dimensional TQFT, giving a rigorous mathematical realization of Witten's **Chern–Simons gauge theory** (where Wilson loop expectations compute knot polynomials). For $\\mathfrak{gl}_2$, this reproduces the Jones polynomial.\n\n**Khovanov Homology** replaces the Jones polynomial with a bigraded homology theory $\\mathrm{Kh}(L)$ built from the exact 2D Frobenius algebra $V = \\mathbb{C}[x]/(x^2)$ we computed in Course 1! Even better, link cobordisms (surfaces embedded in $\\mathbb{R}^3 \\times [0,1]$) induce linear maps on Khovanov homology, giving it natural 4-dimensional functoriality.\n\nExtending from $\\mathfrak{gl}_2$ to all ranks simultaneously yields **Triply Graded Khovanov–Rozansky Link Homology** $\\mathrm{KR}(\\widehat{\\beta})$, defined as the normalized Poincaré series of the Hochschild homology of the Rouquier complex of a braid word $\\beta$ in Soergel bimodules. A major open question asks whether Khovanov homology extends to a full 4-dimensional TQFT capable of detecting exotic smooth structures in a way analogous to **Seiberg–Witten invariants**.",
+        "entry_ids": [
+          "mp-reshetikhin-turaev-invariant",
+          "mp-khovanov-homology",
+          "mp-khovanov-rozansky-triply-graded-homology"
+        ],
+        "bridge_ids": [
+          "br-gp-003",
+          "br-gp-004"
+        ],
+        "paper_ids": [
+          "2207.05139"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Categorification & Euler Characteristics",
+          "instructions": "Compute graded dimensions and Euler characteristics of small resolutions.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-kh-warmup",
+              "difficulty": "warm_up",
+              "prompt": "For the unknot (0 crossings), the Khovanov complex is just $V = \\mathbb{C}[x]/(x^2)$ in homological degree $0$, with $\\deg(1) = +1$ and $\\deg(x) = -1$. Compute its graded Euler characteristic.",
+              "hint": "Sum $(-1)^i q^j \\dim \\mathrm{Kh}^{i,j}$ over the two basis vectors $1$ and $x$.",
+              "answer": "$q + q^{-1}$.",
+              "worked_solution": "There is only one homological degree, $i = 0$, so $(-1)^0 = +1$. The basis element $1$ contributes $q^{+1}$ and $x$ contributes $q^{-1}$. Summing gives $\\widehat{J}(\\text{unknot})(q) = q + q^{-1}$, the unnormalized Jones polynomial of the unknot."
+            },
+            {
+              "problem_id": "prb-mp-kh-core",
+              "difficulty": "core",
+              "prompt": "For a 1-crossing unknot diagram whose $0$-smoothing is two circles ($V \\otimes V$) and whose $1$-smoothing is one circle ($V$), compute the alternating sum of graded dimensions $\\mathrm{qdim}(V \\otimes V) - \\mathrm{qdim}(V)$ (with the shift $q$ on $V$). Check that multiplication $m: V \\otimes V \\to V$ is surjective and find $\\ker(m)$.",
+              "hint": "Write down the basis $\\{1\\otimes 1, 1\\otimes x, x\\otimes 1, x\\otimes x\\}$ and apply $m$.",
+              "answer": "$m$ is surjective with 2-dimensional kernel spanned by $\\{1\\otimes x - x\\otimes 1, x\\otimes x\\}$.",
+              "worked_solution": "On the basis of $V \\otimes V$: $m(1\\otimes 1) = 1$, $m(1\\otimes x) = x$, $m(x\\otimes 1) = x$, $m(x\\otimes x) = x^2 = 0$. Clearly $m$ hits both basis elements $1$ and $x$ of $V$, so $\\mathrm{coker}(m) = 0$ (homology vanishes in degree $1$). By rank-nullity, $\\dim \\ker(m) = 4 - 2 = 2$, spanned by $1\\otimes x - x\\otimes 1$ (degree $0$) and $x\\otimes x$ (degree $-2$). Shifting degrees by the standard Khovanov normalization recovers $\\mathrm{Kh}(\\text{unknot}) = V$!"
+            },
+            {
+              "problem_id": "prb-mp-kh-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain conceptually why a chain complex homology theory $\\mathrm{Kh}(L)$ can detect a knot that its Euler characteristic $J(L)(q)$ misses.",
+              "hint": "Consider what happens to two vector spaces of the same quantum degree $j$ sitting in adjacent homological degrees $i$ and $i+1$.",
+              "answer": "Copies of $\\mathbb{C}$ in $(i, j)$ and $(i+1, j)$ cancel in the alternating sum $\\sum (-1)^i q^j \\dim \\mathrm{Kh}^{i,j}$ even when both homology groups are nonzero.",
+              "worked_solution": "Suppose for a knot $L$ that $\\mathrm{Kh}^{i,j}(L)$ and $\\mathrm{Kh}^{i+1,j}(L)$ both contain a copy of $\\mathbb{C}$ in the same quantum degree $j$. In the graded Euler characteristic $\\sum_{i,j} (-1)^i q^j \\dim \\mathrm{Kh}^{i,j}(L)$, these two terms contribute $+q^j$ and $-q^j$ (or vice versa), canceling identically to $0$. Yet in Khovanov homology itself, the homology does *not* cancel! In addition, torsion in integral Khovanov homology is completely invisible to the Euler characteristic over $\\mathbb{C}$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-categorification-cobordism",
+        "order_index": 2,
+        "title": "Soergel Bimodules, Categorified Quantum Groups & the Cobordism Hypothesis",
+        "summary": "See how higher algebra categorifies Hecke algebras and quantum groups, and how extended TQFTs are completely determined by their value at a single point.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "State Soergel's Categorification Theorem identifying the Hecke algebra H_n with the split Grothendieck ring of SBim_n.",
+          "Describe categorified quantum groups via quiver Hecke (KLR) algebras.",
+          "State the Cobordism Hypothesis and explain the stabilization predicted by the Periodic Table of n-Categories."
+        ],
+        "motivation": "Categorifying the Jones polynomial was only the tip of an iceberg. Mathematicians quickly realized that the *underlying algebras*, including Hecke algebras, Kazhdan–Lusztig bases, and Lusztig's quantum groups, all admit graded 2-categorical lifts. At the same time, Baez and Dolan proposed two visionary blueprints for all higher-dimensional TQFTs: the **Periodic Table of $n$-Categories** and the **Cobordism Hypothesis**, asserting that an entire $n$-dimensional quantum field theory can be rebuilt from a single algebraic object attached to a point.",
+        "common_example": {
+          "title": "The Grothendieck Ring of Soergel Bimodules for S_2",
+          "setup": "Let $R = \\mathbb{C}[x_1, x_2]$ with $S_2$ swapping $x_1, x_2$, and let $R^{S_2}$ be the symmetric polynomials. Consider the Bott–Samelson bimodule $B(1) = R \\otimes_{R^{S_2}} R(1)$.",
+          "steps": [
+            "Step 1 (Hecke generator): In the Hecke algebra $H_2$, the Kazhdan–Lusztig basis element $b_1 = H_1 + v$ satisfies $b_1^2 = (v + v^{-1}) b_1$.",
+            "Step 2 (Tensor product of bimodules): Compute $B(1) \\otimes_R B(1) = R \\otimes_{R^{S_2}} R \\otimes_{R^{S_2}} R(2)$.",
+            "Step 3 (Free $R^{S_2}$-module): Because $R \\cong R^{S_2} \\oplus R^{S_2}(-2)$ as a graded $R^{S_2}$-module (with basis $1$ and $x_1$), we get $B(1) \\otimes_R B(1) \\cong B(1)(1) \\oplus B(1)(-1)$.",
+            "Step 4 (Decategorify): Taking classes in $K_0^\\oplus(\\mathbf{SBim}_2)$ gives $[B(1)]^2 = (v + v^{-1})[B(1)]$, which is the Hecke relation!"
+          ],
+          "takeaway": "Multiplication by $v + v^{-1}$ in the Hecke algebra is literally the decategorification of taking a direct sum of two grading-shifted bimodules."
+        },
+        "illustration": {
+          "title": "Higher Categorification & Extended TQFTs",
+          "caption": "Connections between Soergel bimodules, KLR/categorified quantum groups, the Periodic Table of n-categories, and the Cobordism Hypothesis.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "soergel",
+              "label": "Soergel Bimodules",
+              "sublabel": "K_0(SBim_n) = H_n",
+              "tier": 0,
+              "x": 0.18,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "klr",
+              "label": "Categorified Quantum Groups",
+              "sublabel": "2U_v(g) via KLR algebras",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "ptab",
+              "label": "Periodic Table of n-Cats",
+              "sublabel": "k-monoidal n-categories",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "cob",
+              "label": "Cobordism Hypothesis",
+              "sublabel": "TQFT = F(pt)",
+              "tier": 2,
+              "x": 0.84,
+              "y": 0.5,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "soergel",
+              "to": "klr",
+              "label": "diagrammatic calculus",
+              "style": "solid"
+            },
+            {
+              "from": "ptab",
+              "to": "cob",
+              "label": "k-tuply monoidal target",
+              "style": "dashed"
+            },
+            {
+              "from": "klr",
+              "to": "cob",
+              "label": "4D TQFT hopes",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "For n = 1, the Periodic Table gives: categories (k=0), monoidal (k=1), braided (k=2), symmetric (k>=3)."
+          ]
+        },
+        "body_markdown": "**Soergel's Categorification Theorem** establishes a graded algebra isomorphism $\\Upsilon_n: H_n \\xrightarrow{\\sim} K_0^\\oplus(\\mathbf{SBim}_n)$ from the Hecke algebra $H_n$ to the split Grothendieck ring of Soergel bimodules, sending $H_i + v \\mapsto [B(i)]$ and matching Kazhdan–Lusztig basis elements with indecomposable bimodules. Extending this diagrammatic philosophy to Kac–Moody algebras produces **Categorified Quantum Groups** $2\\dot{U}_v(\\mathfrak{g})$ built by Rouquier and Khovanov–Lauda using **quiver Hecke (KLR) algebras**.\n\nIn higher topology, the **Cobordism Hypothesis** (Baez–Dolan, sketched by Lurie) states that a fully extended $n$-dimensional TQFT, a symmetric monoidal functor from the $(\\infty, n)$-category of bordisms $\\mathbf{Bord}_n$ to a target $(\\infty, n)$-category $\\mathcal{C}$, is completely determined by the single fully dualizable object $F(\\mathrm{pt}) \\in \\mathcal{C}$. Complementing this, the **Periodic Table of $n$-Categories** classifies $k$-tuply monoidal $n$-categories, predicting stabilization once $k \\ge n + 2$.",
+        "entry_ids": [
+          "mp-soergel-categorification-theorem",
+          "mp-categorified-quantum-groups",
+          "mp-cobordism-hypothesis",
+          "mp-periodic-table-of-n-categories"
+        ],
+        "bridge_ids": [
+          "br-gp-005"
+        ],
+        "paper_ids": [
+          "2207.05139"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Decategorification & Dualizability",
+          "instructions": "Work with Hecke algebra relations and the Periodic Table stabilization rule.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-cat2-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In the Hecke algebra $H_n$, the generator $H_i$ satisfies $(H_i - v^{-1})(H_i + v) = 0$. Let $b_i = H_i + v$. Compute $b_i^2$ in terms of $b_i$.",
+              "hint": "Expand $H_i^2 + (v - v^{-1})H_i - 1 = 0$ and substitute $H_i = b_i - v$.",
+              "answer": "$b_i^2 = (v + v^{-1}) b_i$.",
+              "worked_solution": "From $(H_i - v^{-1})(H_i + v) = 0$, we have $(H_i + v)(H_i + v) = (v + v^{-1})(H_i + v)$, because $(H_i + v) - (H_i - v^{-1}) = v + v^{-1}$. Thus $b_i^2 = (v + v^{-1}) b_i$, matching $B(i) \\otimes_R B(i) \\cong B(i)(1) \\oplus B(i)(-1)$."
+            },
+            {
+              "problem_id": "prb-mp-cat2-core",
+              "difficulty": "core",
+              "prompt": "Check the **Cobordism Hypothesis** in dimension $n = 1$: what is a 1-dimensional framed TQFT $F: \\mathbf{Bord}_1^{\\mathrm{fr}} \\to \\mathbf{Vect}_k$, and why is it determined by $V = F(\\mathrm{pt}^+)$?",
+              "hint": "A 1-manifold with boundary is built from oriented intervals, cups (evaluation), and caps (coevaluation).",
+              "answer": "It is determined by a single finite-dimensional vector space $V = F(\\mathrm{pt}^+)$ (dualizable object in $\\mathbf{Vect}_k$), assigning $V^*$ to $\\mathrm{pt}^-$ and $\\dim V$ to the circle $S^1$.",
+              "worked_solution": "The oriented point $\\mathrm{pt}^+$ is mapped to a vector space $V$, and its opposite orientation $\\mathrm{pt}^-$ to $V^*$. The elbow cobordisms map to the evaluation and coevaluation maps satisfying the snake equations, which hold in $\\mathbf{Vect}_k$ if and only if $V$ is finite-dimensional (dualizable). Since every compact 1-manifold decomposes into points, intervals, and elbows, $F$ is completely determined by $V$, and indeed $F(S^1) = \\mathrm{tr}(1_V) = \\dim V$."
+            },
+            {
+              "problem_id": "prb-mp-cat2-stretch",
+              "difficulty": "stretch",
+              "prompt": "According to the **Periodic Table of $n$-Categories**, at what value of $k$ does a $k$-tuply monoidal $n$-category stabilize (so adding more monoidal structures gives nothing new)? Verify this for $n = 0$ (sets) and $n = 1$ (categories).",
+              "hint": "The stabilization threshold is $k \\ge n + 2$.",
+              "answer": "At $k = n + 2$. For $n = 0$: sets ($k=0$), monoids ($k=1$), commutative monoids ($k\\ge 2$). For $n = 1$: categories ($k=0$), monoidal ($k=1$), braided monoidal ($k=2$), symmetric monoidal ($k\\ge 3$).",
+              "worked_solution": "For $n = 0$, a $0$-category is a set. Adding $k=1$ composition gives a monoid; adding $k=2$ compatible composition forces commutativity by Eckmann-Hilton, stabilizing for all $k \\ge 2 = 0 + 2$. For $n = 1$, $k=0$ is a category, $k=1$ is a monoidal category, $k=2$ is a braided monoidal category (where braiding need not square to the identity), and $k=3 = 1 + 2$ forces symmetry $b_{Y,X} b_{X,Y} = 1$, stabilizing for all $k \\ge 3$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-yang-mills-and-censorship",
+        "order_index": 3,
+        "title": "Euclidean Yang–Mills, Area Law & Strong Cosmic Censorship",
+        "summary": "Confront two Millennium-scale frontiers of mathematical physics: rigorous 4D quantum gauge theory and the stability of black-hole interiors in general relativity.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Write down the formal Euclidean Yang-Mills measure and explain why defining it in 4D is a Millennium Prize Problem.",
+          "Contrast Wilson's area law (quark confinement) with perimeter law decay for rectangular Wilson loops.",
+          "State the Strong Cosmic Censorship Conjecture in general relativity and explain the role of Cauchy horizons."
+        ],
+        "motivation": "The Standard Model of particle physics is built on **Yang–Mills gauge theory**, and Einstein's general relativity governs black holes and cosmology. Yet despite astonishing experimental agreement, two of the deepest mathematical foundations remain open: rigorously constructing a 4D quantum Yang–Mills measure (a Clay Millennium Problem) and proving whether the interior of a generic rotating black hole hides a breakdown of determinism (**Strong Cosmic Censorship**).",
+        "common_example": {
+          "title": "Area Law vs. Perimeter Law for a Rectangular Wilson Loop",
+          "setup": "Consider a rectangular loop $\\gamma_{R,T}$ of spatial width $R$ and Euclidean time extent $T$ in 4D lattice gauge theory at inverse coupling $\\beta > 0$.",
+          "steps": [
+            "Step 1 (Static quark potential): The expectation value of the Wilson loop satisfies $\\langle W_{\\gamma_{R,T}} \\rangle \\sim e^{-T V(R)}$ for large $T$, where $V(R)$ is the potential energy between a static quark-antiquark pair at distance $R$.",
+            "Step 2 (Perimeter law): If $|\\langle W_{\\gamma_{R,T}} \\rangle| \\sim e^{-c(R + T)}$, then $V(R) \\to c$ approaches a constant. Quarks can be separated to infinity with finite energy (no confinement).",
+            "Step 3 (Area law): If $|\\langle W_{\\gamma_{R,T}} \\rangle| \\le C e^{-\\sigma R T}$ for $\\sigma > 0$, then $V(R) \\ge \\sigma R$ grows *linearly* with separation $R$!",
+            "Step 4 (Confinement): Pulling two quarks apart requires infinite energy, binding them permanently inside hadrons. Proving this bound in 4D lattice Yang–Mills for all $\\beta > 0$ is **Wilson's Area Law**."
+          ],
+          "takeaway": "A simple exponential decay in the area $RT$ of a loop directly encodes linear quark confinement."
+        },
+        "illustration": {
+          "title": "Wilson Loop Decay: Area Law vs. Perimeter Law (T = 10)",
+          "caption": "Log-scale comparison of rectangular Wilson loop expectation decay as spatial separation R grows (fixed T = 10, sigma = 0.08, c = 0.1).",
+          "diagram_type": "function_plot",
+          "series": [
+            {
+              "label": "Area law exp(-0.08 * 10 * R)",
+              "points": [
+                [
+                  0,
+                  1.0
+                ],
+                [
+                  1,
+                  0.449
+                ],
+                [
+                  2,
+                  0.202
+                ],
+                [
+                  3,
+                  0.091
+                ],
+                [
+                  4,
+                  0.041
+                ],
+                [
+                  5,
+                  0.018
+                ],
+                [
+                  6,
+                  0.008
+                ]
+              ]
+            },
+            {
+              "label": "Perimeter law exp(-0.1 * (R + 10))",
+              "points": [
+                [
+                  0,
+                  0.368
+                ],
+                [
+                  1,
+                  0.333
+                ],
+                [
+                  2,
+                  0.301
+                ],
+                [
+                  3,
+                  0.273
+                ],
+                [
+                  4,
+                  0.247
+                ],
+                [
+                  5,
+                  0.223
+                ],
+                [
+                  6,
+                  0.202
+                ]
+              ]
+            }
+          ],
+          "annotations": [
+            "Area law decay extracts a nonzero string tension sigma > 0 and linear potential V(R) ~ sigma * R."
+          ]
+        },
+        "body_markdown": "**Euclidean Yang–Mills Theory** formally defines a probability measure $d\\mu(A) = Z^{-1} \\exp\\bigl(-\\frac{1}{4g^2} S_{\\mathrm{YM}}(A)\\bigr)\\, dA$ on the infinite-dimensional space of $G$-connection $1$-forms on $\\mathbb{R}^n$, where $G \\subseteq U(N)$ is a compact Lie gauge group. Because of ultraviolet divergences and gauge symmetry, making rigorous sense of this measure in dimension $n = 4$ (and verifying a positive mass gap after Wick rotation) is the **Yang–Mills Existence Problem**, one of the seven Millennium Prize Problems. Remarkable topological links tie it to smooth 4-manifold invariants via the **Atiyah–Singer index theorem** and **Donaldson theory**.\n\nOn the lattice, **Wilson's Area Law** asks to prove that for non-Abelian $G$ ($N \\ge 2$) and every inverse coupling $\\beta > 0$, rectangular Wilson loops obey $|\\langle W_{\\gamma_{R,T}} \\rangle| \\le C e^{-\\sigma RT}$ with $\\sigma > 0$, establishing confinement.\n\nIn Lorentzian geometry, Penrose's **Strong Cosmic Censorship Conjecture** asserts that for generic asymptotically flat initial data to Einstein's equations, the Maximal Globally Hyperbolic Development (MGHD) is inextendible, protecting determinism by forbidding smooth extensions across inner Cauchy horizons. Recent breakthroughs (like Dafermos–Luk) prove $C^0$-stability of the Kerr Cauchy horizon while leaving higher-regularity ($C^2$ or $H^1_{\\mathrm{loc}}$) inextendibility actively debated.",
+        "entry_ids": [
+          "mp-euclidean-yang-mills-theory",
+          "mp-yang-mills-existence-millennium-problem",
+          "mp-wilsons-area-law",
+          "mp-strong-cosmic-censorship-conjecture"
+        ],
+        "bridge_ids": [
+          "br-gp-010",
+          "br-gp-011"
+        ],
+        "paper_ids": [
+          "1803.01950",
+          "2501.13180"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Gauge Potentials & Cauchy Horizons",
+          "instructions": "Extract static potentials from Wilson loops and distinguish regularity levels in Cosmic Censorship.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-ym-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Compute the static quark potential $V(R) = -\\lim_{T \\to \\infty} \\frac{1}{T} \\ln \\langle W_{\\gamma_{R,T}} \\rangle$ when $\\langle W_{\\gamma_{R,T}} \\rangle = e^{-\\sigma R T - c(R + T)}$.",
+              "hint": "Take the natural logarithm, divide by $-T$, and let $T \\to \\infty$.",
+              "answer": "$V(R) = \\sigma R + c$.",
+              "worked_solution": "We have $-\\frac{1}{T}\\ln\\langle W_{\\gamma_{R,T}} \\rangle = -\\frac{1}{T}(-\\sigma RT - cR - cT) = \\sigma R + c + \\frac{cR}{T}$. As $T \\to \\infty$, the term $\\frac{cR}{T} \\to 0$, leaving the linear confining potential $V(R) = \\sigma R + c$."
+            },
+            {
+              "problem_id": "prb-mp-ym-core",
+              "difficulty": "core",
+              "prompt": "Explain why a *continuous* ($C^0$) metric extension past a Cauchy horizon does not automatically disprove the $H^1_{\\mathrm{loc}}$ (Christodoulou) formulation of **Strong Cosmic Censorship**.",
+              "hint": "What regularity is needed for a metric to be a weak solution of the Einstein equations?",
+              "answer": "Defining curvature/Einstein's equations in the weak (distributional) sense requires locally square-integrable Christoffel symbols, i.e., metric regularity in $H^1_{\\mathrm{loc}}$, much stronger than mere continuity $C^0$.",
+              "worked_solution": "The Einstein equations are second-order PDEs in the metric $g$. Integrating by parts once against a test function leaves terms quadratic in first derivatives $\\partial g$ (the Christoffel symbols). For these products to be locally integrable ($L^1_{\\mathrm{loc}}$), the metric derivatives must belong to $L^2_{\\mathrm{loc}}$, meaning $g \\in H^1_{\\mathrm{loc}}$. A $C^0$ extension whose first derivatives blow up (mass inflation / weak null singularity) fails to solve Einstein's equations even weakly, so it can coexist with Christodoulou's $H^1_{\\mathrm{loc}}$ formulation of Strong Cosmic Censorship."
+            },
+            {
+              "problem_id": "prb-mp-ym-stretch",
+              "difficulty": "stretch",
+              "prompt": "For an Abelian $U(1)$ gauge theory on a 2D lattice (no interaction between plaquettes), explain why the expectation of a Wilson loop around a curve $\\gamma$ enclosing area $A$ factorizes into the product of $A$ single-plaquette expectations $\\langle U_p \\rangle$. What does this imply for the string tension $\\sigma$?",
+              "hint": "Express the holonomy around $\\gamma$ as the product of holonomies around every interior plaquette using commutativity of $U(1)$.",
+              "answer": "$\\langle W_\\gamma \\rangle = \\langle U_p \\rangle^A = e^{-\\sigma A}$ with $\\sigma = -\\ln \\langle U_p \\rangle > 0$ for all finite $\\beta$.",
+              "worked_solution": "In an Abelian group $U(1)$, edge variables commute, so the product of plaquette holonomies $\\prod_{p \\subset \\mathrm{int}(\\gamma)} U_p$ cancels every interior edge (each traversed once in each direction) and leaves exactly $W_\\gamma$. In 2D free boundary conditions, the plaquette variables $U_p$ are i.i.d. random variables on $S^1$. Hence $\\langle W_\\gamma \\rangle = \\prod_{p} \\langle U_p \\rangle = \\langle U_p \\rangle^A = e^{-(-\\ln\\langle U_p\\rangle)A}$. Since $|\\langle U_p \\rangle| < 1$ for every finite $\\beta$, 2D $U(1)$ lattice gauge theory exhibits an exact area law (while in 4D, $U(1)$ has a deconfining phase transition at large $\\beta$, unlike non-Abelian $SU(N)$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-mp-geometric-langlands",
+        "order_index": 4,
+        "title": "Geometric Langlands & Twists of 4D N=4 Super Yang–Mills",
+        "summary": "See how S-duality in twisted 4D N=4 supersymmetric Yang-Mills theory exchanges gauge groups G and LG to realize the geometric Langlands correspondence.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "State the setup of the Global Geometric Langlands Correspondence on a smooth projective curve X.",
+          "Explain how the Quantum Geometric Langlands Correspondence introduces a coupling parameter kappa.",
+          "Connect the holomorphic twist of 4d N=4 SYM to the moduli stack of Higgs bundles."
+        ],
+        "motivation": "One of the deepest surprises of 21st-century mathematics is that the **Langlands program**, born in number theory to relate Galois representations and automorphic forms, has a direct physical incarnation in quantum field theory. Kapustin and Witten showed that performing a topological twist of 4-dimensional $\\mathcal{N}=4$ Super Yang–Mills theory and applying **electric–magnetic S-duality** exchanges a Lie group $G$ with its Langlands dual ${}^L G$, turning geometric Langlands into a physical duality of branes and boundary conditions!",
+        "common_example": {
+          "title": "The Abelian Case: G = GL_1 (Geometric Class Field Theory)",
+          "setup": "Take $G = \\mathbb{C}^*$ (so ${}^L G = \\mathbb{C}^*$) and let $X$ be a smooth projective complex curve of genus $g$.",
+          "steps": [
+            "Step 1 (Moduli of bundles): $\\mathrm{Bun}_{\\mathbb{C}^*}(X) = \\mathrm{Pic}(X)$ is the Picard variety parametrizing line bundles on $X$ (its connected component $\\mathrm{Pic}^0(X)$ is the Jacobian torus $J(X)$).",
+            "Step 2 (Local systems): A flat $\\mathbb{C}^*$-bundle (rank-1 local system) $E$ on $X$ corresponds to a character $\\rho: \\pi_1(X) \\to \\mathbb{C}^*$.",
+            "Step 3 (Hecke eigensheaf): By the Fourier–Mukai transform on the abelian variety $\\mathrm{Pic}(X)$, each local system $E$ maps to a rank-1 $D$-module (character sheaf) $\\mathrm{Aut}_E$ on $\\mathrm{Pic}(X)$.",
+            "Step 4 (Eigenproperty): Modifying a line bundle $L$ by adding a point $x \\in X$ ($L \\mapsto L(x)$) multiplies $\\mathrm{Aut}_E$ by the fiber $E_x$, verifying the Hecke eigensheaf condition!"
+          ],
+          "takeaway": "In the abelian case, geometric Langlands reduces to the Fourier–Mukai transform on the Jacobian; non-abelian $G$ asks for a sweeping generalization."
+        },
+        "illustration": {
+          "title": "S-Duality and the Geometric Langlands Square",
+          "caption": "Commutative picture linking twisted 4d N=4 SYM for gauge group G and its S-dual group G^v to the classical and quantum geometric Langlands correspondences.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "symg",
+              "label": "4d N=4 SYM (G, kappa)",
+              "sublabel": "Twisted on C x Sigma",
+              "tier": 0,
+              "x": 0.18,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "symd",
+              "label": "4d N=4 SYM (G^v, -kappa^v)",
+              "sublabel": "S-dual theory",
+              "tier": 2,
+              "x": 0.82,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "dmod",
+              "label": "D_kappa(Bun_G(C))",
+              "sublabel": "Twisted D-modules",
+              "tier": 0,
+              "x": 0.18,
+              "y": 0.75,
+              "highlight": false
+            },
+            {
+              "id": "qgl",
+              "label": "D_{-kappa^v}(Bun_{G^v}(C))",
+              "sublabel": "Quantum Langlands target",
+              "tier": 2,
+              "x": 0.82,
+              "y": 0.75,
+              "highlight": false
+            },
+            {
+              "id": "higgs",
+              "label": "Holomorphic Twist",
+              "sublabel": "T[1] Higgs_G(X)",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.5,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "symg",
+              "to": "symd",
+              "label": "S-duality",
+              "style": "solid"
+            },
+            {
+              "from": "symg",
+              "to": "dmod",
+              "label": "compactify on C",
+              "style": "solid"
+            },
+            {
+              "from": "symd",
+              "to": "qgl",
+              "label": "compactify on C",
+              "style": "solid"
+            },
+            {
+              "from": "dmod",
+              "to": "qgl",
+              "label": "Quantum Langlands",
+              "style": "dashed"
+            },
+            {
+              "from": "symg",
+              "to": "higgs",
+              "label": "Q_hol twist",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Compactifying along a Riemann surface C produces A- and B-models on Hitchin moduli space, linking to Homological Mirror Symmetry."
+          ]
+        },
+        "body_markdown": "The **Global Geometric Langlands Correspondence** for a smooth projective complex curve $X$ and a simple Lie group $G$ with Langlands dual ${}^L G$ predicts an association sending each flat holomorphic ${}^L G$-bundle $E = (F, \\nabla)$ (local system) to a **Hecke eigensheaf** $\\mathrm{Aut}_E$, a $D$-module on the moduli stack $\\mathrm{Bun}_G(X)$ of $G$-bundles on $X$. A major constructive milestone is the **Beilinson–Drinfeld Construction of Hecke Eigensheaves for Opers**, which builds these $D$-modules from critical-level representations of affine Kac–Moody algebras.\n\nIntroducing a non-zero invariant pairing (level) $\\kappa$ yields the **Quantum Geometric Langlands Correspondence**, predicting an equivalence of DG categories $D_\\kappa(\\mathrm{Bun}_G(C)) \\simeq D_{-\\kappa^\\vee}(\\mathrm{Bun}_{G^\\vee}(C))$ between twisted $D$-modules on the dual stacks. As $\\kappa \\to \\infty$ (critical level), this degenerates to the classical correspondence.\n\nFrom physics, **S-duality** in topologically twisted 4d $\\mathcal{N}=4$ Super Yang–Mills theory exchanges $G$ and $G^\\vee$ and maps $\\kappa \\mapsto -\\kappa^\\vee$, simultaneously connecting to **Homological Mirror Symmetry** on the Hitchin moduli space. Meanwhile, the **Holomorphic Twist of 4d $\\mathcal{N}=4$ Super Yang–Mills Theory** has classical moduli stack $\\mathrm{EOM}_{\\mathrm{hol}}(X) \\simeq T[1]\\mathrm{Higgs}_G(X)$, organizing all topological twists in a single derived-geometric framework.",
+        "entry_ids": [
+          "mp-global-geometric-langlands-correspondence",
+          "mp-quantum-geometric-langlands-conjecture",
+          "mp-holomorphic-twist-n4-sym",
+          "mp-beilinson-drinfeld-hecke-eigensheaves-theorem"
+        ],
+        "bridge_ids": [
+          "br-ag-007",
+          "br-ag-010"
+        ],
+        "paper_ids": [
+          "math/0611294",
+          "2008.10988"
+        ],
+        "worksheet": {
+          "title": "Worksheet: Langlands Duals & S-Duality",
+          "instructions": "Work with root data for Langlands dual groups and the level transformation under S-duality.",
+          "problems": [
+            {
+              "problem_id": "prb-mp-gl-warmup",
+              "difficulty": "warm_up",
+              "prompt": "State the Langlands dual group ${}^L G$ (over $\\mathbb{C}$) for each of the following groups: (a) $\\mathrm{GL}_n$, (b) $\\mathrm{SL}_n$, (c) $\\mathrm{Sp}_{2n}$, (d) $\\mathrm{SO}_{2n+1}$.",
+              "hint": "Langlands duality swaps roots and coroots, which exchanges types $B_n$ and $C_n$ and dualizes the center/fundamental group.",
+              "answer": "(a) $\\mathrm{GL}_n$, (b) $\\mathrm{PGL}_n$, (c) $\\mathrm{SO}_{2n+1}$, (d) $\\mathrm{Sp}_{2n}$.",
+              "worked_solution": "Exchanging the root datum $(X^*, \\Phi, X_*, \\Phi^\\vee) \\leftrightarrow (X_*, \\Phi^\\vee, X^*, \\Phi)$ leaves type $A_{n-1}$ unchanged while swapping simply connected and adjoint forms: $\\mathrm{GL}_n$ is self-dual, and ${}^L\\mathrm{SL}_n = \\mathrm{PGL}_n$. Swapping long and short roots exchanges types $C_n$ and $B_n$, giving ${}^L\\mathrm{Sp}_{2n} = \\mathrm{SO}_{2n+1}$ and ${}^L\\mathrm{SO}_{2n+1} = \\mathrm{Sp}_{2n}$."
+            },
+            {
+              "problem_id": "prb-mp-gl-core",
+              "difficulty": "core",
+              "prompt": "For a simply laced group (where $r^\\vee = 1$), the quantum geometric Langlands pairing transforms as $\\kappa \\mapsto -\\kappa^\\vee = -1/\\kappa$ (with appropriate normalization shifting from critical level $\\kappa_c$). What is the fixed point of $\\kappa \\mapsto -1/\\kappa$ on the upper half-plane, and what does it correspond to physically?",
+              "hint": "Solve $\\kappa = -1/\\kappa$.",
+              "answer": "$\\kappa = i$ (self-dual coupling $\\tau = i$ in 4d $\\mathcal{N}=4$ SYM).",
+              "worked_solution": "Setting $\\kappa = -1/\\kappa$ yields $\\kappa^2 = -1$, whose solution in the upper half-plane is $\\kappa = i$. Physically, this is the exact self-dual point $\\tau = i$ of the complexified gauge coupling $\\tau = \\frac{\\theta}{2\\pi} + \\frac{4\\pi i}{g^2}$ under Montonen–Olive S-duality $\\tau \\mapsto -1/\\tau$."
+            },
+            {
+              "problem_id": "prb-mp-gl-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the **abelian** geometric Langlands correspondence on an elliptic curve $E$ relates characters $\\rho: \\pi_1(E) \\cong \\mathbb{Z}^2 \\to \\mathbb{C}^*$ to rank-1 local systems on the dual elliptic curve $E^\\vee = \\mathrm{Pic}^0(E)$. Compare with the Fourier transform on $\\mathbb{R}^2$.",
+              "hint": "Think of a flat line bundle on $E = \\mathbb{C}/\\Lambda$ as a character of the lattice $\\Lambda$, and identify $\\mathrm{Pic}^0(E)$ with the space of *unitary* characters.",
+              "answer": "Every unitary character of $\\Lambda$ defines a degree-$0$ line bundle on $E$; more generally, flat $\\mathbb{C}^*$-bundles give rank-1 $D$-modules on $E^\\vee$ via the Fourier–Mukai transform.",
+              "worked_solution": "On an elliptic curve $E = \\mathbb{C}/\\Lambda$, the fundamental group is $\\Lambda \\cong \\mathbb{Z}^2$. A unitary character $\\chi: \\Lambda \\to U(1)$ defines a flat unitary line bundle $L_\\chi \\in \\mathrm{Pic}^0(E) \\cong E^\\vee$, just as the ordinary Fourier transform sends a translation on $\\mathbb{R}^2$ to multiplication by a character $e^{i\\langle k, x\\rangle}$. Extending from unitary characters to all $\\mathbb{C}^*$-characters yields the space of flat $\\mathbb{C}^*$-bundles (local systems), and the Fourier–Mukai equivalence identifies coherent sheaves on the local-system space with $D$-modules on $E^\\vee$, giving the exact $G = \\mathbb{C}^*$ geometric Langlands correspondence."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

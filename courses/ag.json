@@ -1,0 +1,1211 @@
+[
+  {
+    "course_id": "crs-ag-counting-and-geometry",
+    "title": "Counting Points, Shapes, and Symmetries",
+    "subtitle": "An intuitive gateway to algebraic varieties, zeta functions, minimal models, and mirror symmetry",
+    "description": "This accessible on-ramp introduces the big ideas of modern algebraic geometry through concrete counting problems and geometric pictures. Starting from counting solutions of polynomial equations modulo a prime, you will discover why finite-field point counts encode the same shape information as classical topology, how birational geometry simplifies high-dimensional varieties into canonical building blocks, and how mirror symmetry pairs Calabi-Yau shapes whose Hodge numbers swap.",
+    "primary_field": "Algebraic & Complex Geometry",
+    "course_level": "undergraduate",
+    "track": "Algebraic Geometry",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Single-variable calculus, basic linear algebra (eigenvalues and determinants), and familiarity with modular arithmetic and polynomials.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Compute finite-field zeta functions for simple curves and interpret the Hasse-Weil bound on point counts.",
+      "Explain intuitively how étale cohomology and Frobenius eigenvalues mimic classical homology in positive characteristic.",
+      "Describe the three outcomes of the Minimal Model Program (canonically polarized, Calabi-Yau, and Fano fibrations).",
+      "Read a Hodge diamond for a Calabi-Yau threefold and verify the mirror symmetry rotation of Hodge numbers."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ag-curves-finite-fields",
+        "order_index": 1,
+        "title": "Counting Points Over Finite Fields & the Hasse-Weil Bound",
+        "summary": "See how the number of solutions to a polynomial equation over F_q and its extensions packs neatly into a rational zeta function whose roots obey a sharp geometric bound.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Compute the point count of the projective line over $\\mathbb{F}_{q^n}$ and sum its zeta function into a rational expression.",
+          "State the Hasse-Weil bound for a smooth projective curve of genus $g$ and test it on an elliptic curve.",
+          "Connect the genus of a curve over $\\mathbb{C}$ to the error term in finite-field point counting."
+        ],
+        "motivation": "In 1949, André Weil noticed an astonishing pattern while counting solutions to polynomial equations modulo a prime $p$ and its powers $p^n$. Although finite fields have no notion of 'nearby' points or continuous loops, the exact counts behaved as if the equations cut out smooth geometric surfaces with holes counted by Betti numbers. That observation launched the Weil Conjectures and fused number theory with topology forever.",
+        "common_example": {
+          "title": "The Projective Line $\\mathbb{P}^1$ Over $\\mathbb{F}_q$",
+          "setup": "Consider the simplest smooth projective curve of genus $g = 0$: the projective line $\\mathbb{P}^1$, consisting of the affine line $\\mathbb{F}_{q^n}$ together with a single point at infinity.",
+          "steps": [
+            "Count points over every extension field: $N_n = \\#\\mathbb{P}^1(\\mathbb{F}_{q^n}) = q^n + 1$.",
+            "Substitute $N_n$ into the Weil zeta function: $Z(\\mathbb{P}^1, t) = \\exp\\left(\\sum_{n=1}^{\\infty} \\frac{q^n + 1}{n} t^n\\right)$.",
+            "Split the sum and use the Mercator series $-\\ln(1 - u) = \\sum_{n=1}^{\\infty} u^n/n$: $\\sum_{n=1}^{\\infty} \\frac{t^n}{n} + \\sum_{n=1}^{\\infty} \\frac{(qt)^n}{n} = -\\ln(1-t) - \\ln(1-qt)$.",
+            "Exponentiate to obtain the rational function $Z(\\mathbb{P}^1, t) = \\frac{1}{(1 - t)(1 - qt)}$, matching Betti numbers $b_0 = 1$, $b_1 = 0$, $b_2 = 1$."
+          ],
+          "takeaway": "Even a completely discrete list of counts $q+1, q^2+1, q^3+1, \\dots$ collapses into a tiny rational function whose denominator factors encode the topological dimensions $0$ and $2$."
+        },
+        "illustration": {
+          "title": "Hasse-Weil Window for Elliptic Curve Point Counts over F_11",
+          "caption": "For a genus-1 curve over F_11, the expected point count is q + 1 = 12, and every elliptic curve must land inside the Hasse-Weil interval [12 - 2√11, 12 + 2√11] ≈ [5.37, 18.63], so integers from 6 to 18.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 5.37,
+              "label": "q+1-2√q (5.37)",
+              "highlight": false
+            },
+            {
+              "x": 6,
+              "label": "Min #E(F_11) = 6",
+              "highlight": true
+            },
+            {
+              "x": 12,
+              "label": "Center q+1 = 12",
+              "highlight": true
+            },
+            {
+              "x": 18,
+              "label": "Max #E(F_11) = 18",
+              "highlight": true
+            },
+            {
+              "x": 18.63,
+              "label": "q+1+2√q (18.63)",
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            "Width of the window scales like 4g√q",
+            "Genus g = 0 has zero error: #P^1(F_11) = 12 exactly"
+          ]
+        },
+        "body_markdown": "To organize the point counts $N_n = \\#X_0(\\mathbb{F}_{q^n})$ of a smooth projective variety $X_0$ of dimension $d$ over $\\mathbb{F}_q$, we pack them into the generating series\n\n$$Z(X_0, t) = \\exp\\left(\\sum_{n=1}^{\\infty} N_n \\frac{t^n}{n}\\right).$$\n\nThe **Weil Conjectures** predict four remarkable properties of $Z(X_0, t)$: rationality as a quotient of polynomials, a functional equation relating $t$ and $1/(q^d t)$, Betti-number interpretations of the degrees of those polynomials, and the Riemann Hypothesis analogue pinning down the absolute values of all reciprocal roots. The **Cohomological Interpretation of the Zeta Function** makes the factorization completely explicit:\n\n$$Z(X_0, t) = \\prod_{i=0}^{2d} P_i(X_0, t)^{(-1)^{i+1}}, \\qquad P_i(X_0, t) = \\det(1 - F^* t \\mid H^i(X, \\mathbb{Q}_\\ell)).$$\n\nFor a smooth projective curve ($d = 1$) of genus $g$, $P_0(t) = 1 - t$ and $P_2(t) = 1 - qt$, while $P_1(t) = \\prod_{j=1}^{2g}(1 - \\alpha_j t)$ captures the arithmetic complexity of the curve. Expanding $\\ln Z(X_0, t)$ reveals that $N_n = 1 + q^n - \\sum_{j=1}^{2g} \\alpha_j^n$. The **Hasse-Weil Bound** asserts that $|\\alpha_j| = \\sqrt{q}$ for every $j$, which by the triangle inequality gives\n\n$$|N_n - (1 + q^n)| \\le 2g q^{n/2}.$$\n\nFor genus $g = 1$, this recovers Hasse's famous theorem for elliptic curves, connecting the geometric curve world directly to number theory (see the bridge from Hasse-Weil to the Hasse-Weyl theorem).",
+        "entry_ids": [
+          "ag-hasse-weil-bound",
+          "ag-weil-conjectures",
+          "ag-cohomological-interpretation-zeta-function"
+        ],
+        "bridge_ids": [
+          "br-ag-016"
+        ],
+        "paper_ids": [
+          "1807.10812"
+        ],
+        "worksheet": {
+          "title": "Finite-Field Point Counts & Zeta Functions",
+          "instructions": "Work through all three problems carefully. Show how you apply the zeta-function formula or the Hasse-Weil bound before reading the worked solutions.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-p1-zeta-q3",
+              "difficulty": "warm_up",
+              "prompt": "Compute $N_1 = \\#\\mathbb{P}^1(\\mathbb{F}_3)$, $N_2 = \\#\\mathbb{P}^1(\\mathbb{F}_9)$, and write down the rational function $Z(\\mathbb{P}^1, t)$ over $\\mathbb{F}_3$.",
+              "hint": "Recall that $\\mathbb{P}^1(\\mathbb{F}_{q^n})$ has $q^n$ affine points plus $1$ point at infinity.",
+              "answer": "$N_1 = 4$, $N_2 = 10$, and $Z(\\mathbb{P}^1, t) = \\frac{1}{(1-t)(1-3t)}$.",
+              "worked_solution": "Step 1: For $q = 3$, $N_n = 3^n + 1$, so $N_1 = 3 + 1 = 4$ and $N_2 = 9 + 1 = 10$.\nStep 2: $\\ln Z(\\mathbb{P}^1, t) = \\sum_{n=1}^{\\infty} \\frac{1 + 3^n}{n} t^n = -\\ln(1-t) - \\ln(1-3t)$.\nStep 3: Exponentiating yields $Z(\\mathbb{P}^1, t) = \\frac{1}{(1-t)(1-3t)}$."
+            },
+            {
+              "problem_id": "prb-ag-hasse-weil-f7",
+              "difficulty": "core",
+              "prompt": "Let $E$ be an elliptic curve (genus $g=1$) over $\\mathbb{F}_7$. What integer range of point counts $\\#E(\\mathbb{F}_7)$ is permitted by the Hasse-Weil bound? If $\\#E(\\mathbb{F}_7) = 10$, find the trace of Frobenius $a_7 = 8 - \\#E(\\mathbb{F}_7)$ and compute $\\#E(\\mathbb{F}_{49})$.",
+              "hint": "For an elliptic curve, $P_1(t) = 1 - a_q t + q t^2 = (1 - \\alpha t)(1 - \\beta t)$, so $\\alpha^2 + \\beta^2 = a_q^2 - 2q$.",
+              "answer": "$3 \\le \\#E(\\mathbb{F}_7) \\le 13$; $a_7 = -2$; $\\#E(\\mathbb{F}_{49}) = 60$.",
+              "worked_solution": "Step 1: With $q = 7$ and $g = 1$, $2\\sqrt{7} \\approx 5.29$, so $|\\#E(\\mathbb{F}_7) - 8| \\le 5.29$. Since $\\#E(\\mathbb{F}_7)$ is an integer, $3 \\le \\#E(\\mathbb{F}_7) \\le 13$.\nStep 2: Given $\\#E(\\mathbb{F}_7) = 10$, we have $a_7 = 1 + 7 - 10 = -2$.\nStep 3: The Frobenius eigenvalues satisfy $\\alpha + \\beta = -2$ and $\\alpha\\beta = 7$. Thus $\\alpha^2 + \\beta^2 = (\\alpha+\\beta)^2 - 2\\alpha\\beta = 4 - 14 = -10$.\nStep 4: Therefore $\\#E(\\mathbb{F}_{49}) = 1 + 7^2 - (\\alpha^2 + \\beta^2) = 50 - (-10) = 60$."
+            },
+            {
+              "problem_id": "prb-ag-p2-zeta",
+              "difficulty": "stretch",
+              "prompt": "Find the rational zeta function $Z(\\mathbb{P}^2, t)$ of the projective plane over $\\mathbb{F}_q$ using $\\#\\mathbb{P}^2(\\mathbb{F}_{q^n}) = 1 + q^n + q^{2n}$, and verify that it satisfies the Weil functional equation $Z(X_0, 1/(q^2 t)) = \\pm q^{2\\chi/2} t^\\chi Z(X_0, t)$ where $\\chi = 3$.",
+              "hint": "Factor $1 - 1/(q^2 t)$, $1 - 1/(qt)$, and $1 - 1/t$ with common denominator powers of $q$ and $t$.",
+              "answer": "$Z(\\mathbb{P}^2, t) = \\frac{1}{(1-t)(1-qt)(1-q^2 t)}$, and $Z(1/(q^2 t)) = -q^3 t^3 Z(t)$.",
+              "worked_solution": "Step 1: $\\ln Z(\\mathbb{P}^2, t) = \\sum_{n=1}^{\\infty} \\frac{1 + q^n + q^{2n}}{n} t^n = -\\ln(1-t) - \\ln(1-qt) - \\ln(1-q^2 t)$, so $Z(\\mathbb{P}^2, t) = \\frac{1}{(1-t)(1-qt)(1-q^2 t)}$.\nStep 2: Substituting $t \\mapsto 1/(q^2 t)$ gives the denominator $(1 - q^{-2} t^{-1})(1 - q^{-1} t^{-1})(1 - t^{-1}) = \\left(-\\frac{1}{q^2 t}\\right)(1 - q^2 t)\\left(-\\frac{1}{qt}\\right)(1 - qt)\\left(-\\frac{1}{t}\\right)(1 - t) = -\\frac{1}{q^3 t^3}(1-t)(1-qt)(1-q^2 t)$.\nStep 3: Taking the reciprocal gives $Z(\\mathbb{P}^2, 1/(q^2 t)) = -q^3 t^3 Z(\\mathbb{P}^2, t)$, matching $d = 2$ and $\\chi = b_0 + b_2 + b_4 = 3$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-etale-and-lefschetz",
+        "order_index": 2,
+        "title": "Cohomology Without Topology: Étale Cohomology & Frobenius Eigenvalues",
+        "summary": "Discover how Grothendieck replaced open balls with étale covering maps to build a Weil cohomology theory in characteristic p, letting Deligne prove the Riemann Hypothesis for varieties.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Explain intuitively why the Zariski topology is too coarse to detect Betti numbers and how étale maps supply local neighborhoods.",
+          "State Deligne's theorem on the absolute values of Frobenius eigenvalues acting on $H^i(X, \\mathbb{Q}_\\ell)$.",
+          "Connect the Hard Lefschetz isomorphism to the symmetry of the zeta function's polynomial factors."
+        ],
+        "motivation": "In classical geometry over $\\mathbb{C}$, the Lefschetz fixed-point theorem counts fixed points of a continuous map by taking an alternating sum of traces on homology. Weil dreamed of doing the exact same thing with the Frobenius map $x \\mapsto x^q$, whose fixed points are precisely the $\\mathbb{F}_q$-points of a variety. The catch was that algebraic varieties over $\\mathbb{F}_q$ have no classical open balls. Only Grothendieck's invention of étale cohomology could turn Weil's dream into a working machine.",
+        "common_example": {
+          "title": "Unramified Covers of the Punctured Line vs. Zariski Open Sets",
+          "setup": "Over $\\mathbb{C}$, the map $z \\mapsto z^2$ on $\\mathbb{C}^*$ is a 2-to-1 covering space, revealing the fundamental group $\\mathbb{Z}$.",
+          "steps": [
+            "Try to detect this loop using Zariski open sets (complements of finite point sets): every two nonempty Zariski open sets intersect heavily, so the Zariski cohomology $H^1_{\\mathrm{Zar}}$ vanishes.",
+            "Replace open inclusions with étale morphisms, algebraic analogues of local diffeomorphisms, such as the finite map $x \\mapsto x^2$ on $\\mathbb{G}_m$ (away from characteristic $2$).",
+            "Now $x \\mapsto x^2$ forms a genuine 2-sheeted covering on the étale site $X_{\\text{ét}}$, giving nontrivial $\\mu_2$-torsors and hence nontrivial $H^1_{\\text{ét}}(\\mathbb{G}_m, \\mathbb{Z}/2\\mathbb{Z})$.",
+            "Take the inverse limit over $\\ell^r$-torsion coefficients ($\\ell \\ne p$) and tensor with $\\mathbb{Q}_\\ell$ to recover $H^i(X, \\mathbb{Q}_\\ell)$ with the exact classical Betti numbers."
+          ],
+          "takeaway": "Étale cohomology listens to finite unramified covers instead of tiny open balls, so it detects topological holes even in pure characteristic $p$."
+        },
+        "illustration": {
+          "title": "From Finite-Field Geometry to Frobenius Eigenvalues",
+          "caption": "Grothendieck's étale site turns the Frobenius map F into a linear operator on l-adic vector spaces, bridging algebraic geometry directly to the topological Lefschetz trace and Ramanujan's conjecture.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "var",
+              "label": "Variety X_0 / F_q",
+              "sublabel": "Frobenius map F",
+              "tier": 1,
+              "x": 0.12,
+              "y": 0.35,
+              "highlight": false
+            },
+            {
+              "id": "etale",
+              "label": "Étale Site X_et",
+              "sublabel": "Local unramified covers",
+              "tier": 2,
+              "x": 0.38,
+              "y": 0.35,
+              "highlight": true
+            },
+            {
+              "id": "cohom",
+              "label": "H^i(X, Q_l)",
+              "sublabel": "l-adic vector space (l ≠ p)",
+              "tier": 3,
+              "x": 0.65,
+              "y": 0.35,
+              "highlight": true
+            },
+            {
+              "id": "deligne",
+              "label": "Deligne Weight i",
+              "sublabel": "|α| = q^(i/2)",
+              "tier": 4,
+              "x": 0.9,
+              "y": 0.35,
+              "highlight": true
+            },
+            {
+              "id": "lefschetz",
+              "label": "Hard Lefschetz",
+              "sublabel": "H^(n-k) ≅ H^(n+k)",
+              "tier": 3,
+              "x": 0.65,
+              "y": 0.78,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "var",
+              "to": "etale",
+              "label": "cover",
+              "style": "solid"
+            },
+            {
+              "from": "etale",
+              "to": "cohom",
+              "label": "lim H^i(Z/l^r)",
+              "style": "solid"
+            },
+            {
+              "from": "cohom",
+              "to": "deligne",
+              "label": "F* eigenvalues",
+              "style": "solid"
+            },
+            {
+              "from": "lefschetz",
+              "to": "cohom",
+              "label": "η^k cup",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Étale Cohomology and $\\ell$-adic Cohomology** framework defines a site $X_{\\text{ét}}$ whose objects are étale morphisms $U \\to X$ and whose coverings are jointly surjective families. Fixing a prime $\\ell \\ne p = \\operatorname{char}(\\mathbb{F}_q)$, one defines\n\n$$H^i(X, \\mathbb{Q}_\\ell) = \\left(\\varprojlim_r H^i_{\\text{ét}}(X, \\mathbb{Z}/\\ell^r \\mathbb{Z})\\right) \\otimes_{\\mathbb{Z}_\\ell} \\mathbb{Q}_\\ell.$$\n\nThis gives a finite-dimensional $\\mathbb{Q}_\\ell$-vector space carrying a linear action of the geometric Frobenius $F^*$. Its trace yields the exact analogue of the topological Lefschetz fixed-point formula (highlighted in the bridge to the Atiyah-Bott Lefschetz fixed-point theorem), turning the point count $N_n$ into $\\sum_i (-1)^i \\operatorname{Tr}((F^*)^n \\mid H^i(X, \\mathbb{Q}_\\ell))$.\n\nIn 1973, **Deligne's Theorem on Frobenius Eigenvalues** settled the deepest part of the Weil conjectures: every eigenvalue $\\alpha$ of $F^*$ on $H^i(X, \\mathbb{Q}_\\ell)$ is an algebraic number all of whose complex conjugates have absolute value $|\\alpha| = q^{i/2}$. A famous bonus (see the bridge to the Ramanujan-Petersson conjecture) was Deligne's proof that Ramanujan's tau function satisfies $|\\tau(p)| \\le 2p^{11/2}$. Meanwhile, the **Hard Lefschetz Theorem ($\\ell$-adic)** asserts that cupping $k$ times with the hyperplane class $\\eta = c_1(\\mathcal{L}) \\in H^2(X, \\mathbb{Q}_\\ell)$ gives an isomorphism $H^{n-k}(X, \\mathbb{Q}_\\ell) \\xrightarrow{\\sim} H^{n+k}(X, \\mathbb{Q}_\\ell)$, guaranteeing symmetry between the lower and upper Betti numbers.",
+        "entry_ids": [
+          "ag-etale-cohomology",
+          "ag-delignes-theorem-frobenius-eigenvalues",
+          "ag-hard-lefschetz-theorem"
+        ],
+        "bridge_ids": [
+          "br-ag-015",
+          "br-ag-017"
+        ],
+        "paper_ids": [
+          "1807.10812"
+        ],
+        "worksheet": {
+          "title": "Weights, Traces, and Lefschetz Symmetry",
+          "instructions": "Practice reading cohomology weights and applying the Hard Lefschetz isomorphism to smooth projective varieties.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-frobenius-modulus",
+              "difficulty": "warm_up",
+              "prompt": "According to Deligne's theorem, what is the complex modulus $|\\alpha|$ of every Frobenius eigenvalue acting on $H^2(X, \\mathbb{Q}_\\ell)$ and on $H^3(X, \\mathbb{Q}_\\ell)$ for a smooth projective variety over $\\mathbb{F}_{25}$?",
+              "hint": "Use $|\\alpha| = q^{i/2}$ with $q = 25$.",
+              "answer": "$|\\alpha| = 25$ on $H^2$ and $|\\alpha| = 125$ on $H^3$.",
+              "worked_solution": "Step 1: Here $q = 25 = 5^2$.\nStep 2: For $i = 2$, $|\\alpha| = 25^{2/2} = 25$.\nStep 3: For $i = 3$, $|\\alpha| = 25^{3/2} = 5^3 = 125$."
+            },
+            {
+              "problem_id": "prb-ag-lefschetz-trace-k3",
+              "difficulty": "core",
+              "prompt": "A smooth K3 surface $X_0$ over $\\mathbb{F}_q$ has Betti numbers $b_0 = 1, b_1 = 0, b_2 = 22, b_3 = 0, b_4 = 1$. If $F^*$ acts on $H^2(X, \\mathbb{Q}_\\ell)$ with trace $T_2$, write the formula for $\\#X_0(\\mathbb{F}_q)$ and derive a sharp upper bound on $|\\#X_0(\\mathbb{F}_q) - (1 + q^2)|$.",
+              "hint": "Remember $F^*$ acts on $H^0$ as $1$ and on $H^4$ as $q^2$. On $H^2$, every eigenvalue has modulus $q$.",
+              "answer": "$\\#X_0(\\mathbb{F}_q) = 1 + T_2 + q^2$, and $|\\#X_0(\\mathbb{F}_q) - (1 + q^2)| \\le 22q$.",
+              "worked_solution": "Step 1: By the Grothendieck-Lefschetz trace formula, $\\#X_0(\\mathbb{F}_q) = \\sum_{i=0}^4 (-1)^i \\operatorname{Tr}(F^* \\mid H^i)$.\nStep 2: Since $b_1 = b_3 = 0$, the odd terms vanish. On $H^0$ the trace is $1$, on $H^4$ it is $q^2$, and on $H^2$ it is $T_2$. Hence $\\#X_0(\\mathbb{F}_q) = 1 + T_2 + q^2$.\nStep 3: By Deligne's theorem, all $22$ eigenvalues $\\alpha_j$ on $H^2$ satisfy $|\\alpha_j| = q$. Thus $|T_2| = |\\sum_{j=1}^{22} \\alpha_j| \\le 22q$, giving $|\\#X_0(\\mathbb{F}_q) - (1 + q^2)| \\le 22q$."
+            },
+            {
+              "problem_id": "prb-ag-hard-lefschetz-betti",
+              "difficulty": "stretch",
+              "prompt": "Explain why the Hard Lefschetz theorem forces the Betti numbers of a smooth projective threefold ($n = 3$) to be unimodal: $b_0 \\le b_2$ and $b_1 \\le b_3$.",
+              "hint": "If $\\eta^k: H^{n-k} \\to H^{n+k}$ is an isomorphism, what must be true about the very first map $\\eta: H^{n-k} \\to H^{n-k+2}$?",
+              "answer": "Because $\\eta^k$ is an isomorphism, the first step $\\eta: H^{n-k} \\to H^{n-k+2}$ is injective, so $b_{n-k} \\le b_{n-k+2}$.",
+              "worked_solution": "Step 1: For $n = 3$ and $k = 3$, Hard Lefschetz states that $\\eta^3: H^0 \\to H^6$ is an isomorphism. Factoring $\\eta^3 = \\eta^2 \\circ \\eta$, the map $\\eta: H^0 \\to H^2$ must be injective, so $b_0 \\le b_2$.\nStep 2: For $n = 3$ and $k = 2$, $\\eta^2: H^1 \\to H^5$ is an isomorphism. Factoring $\\eta^2 = \\eta \\circ \\eta$, the map $\\eta: H^1 \\to H^3$ must be injective, so $b_1 \\le b_3$.\nStep 3: Combined with Poincaré duality ($b_i = b_{6-i}$), the even and odd Betti numbers satisfy $b_0 \\le b_2 = b_4 \\ge b_6$ and $b_1 \\le b_3 \\ge b_5$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-minimal-models-intuition",
+        "order_index": 3,
+        "title": "Simplifying Shapes: From Surfaces to the Minimal Model Program",
+        "summary": "Learn how algebraic geometers classify varieties up to birational equivalence by contracting unnecessary curves until reaching one of three canonical geometries.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Explain the intuitive meaning of a birational map and blowing down a $(-1)$-curve on a surface.",
+          "Contrast the three terminal outcomes of the Minimal Model Program: $K_Y$ ample/nef, Calabi-Yau ($K_Y \\equiv 0$), and Fano ($-K_Y$ ample).",
+          "State the purpose of the Borisov-Alexeev-Borisov (BAB) boundedness theorem for Fano varieties."
+        ],
+        "motivation": "Just as topologists classify closed surfaces up to homeomorphism by their genus, algebraic geometers want to classify polynomial varieties up to *birational equivalence*, which identifies two shapes that agree almost everywhere. You can always make a smooth surface look messier by 'blowing up' a point into a circle or line. The Minimal Model Program reverses this process, systematically peeling away excess curves until only the purest geometric core remains.",
+        "common_example": {
+          "title": "Classifying Smooth Projective Curves by Canonical Degree",
+          "setup": "For a smooth projective curve $C$ of genus $g$, its canonical divisor $K_C$ has degree $\\deg(K_C) = 2g - 2$. The sign of $2g - 2$ already reveals the exact trichotomy of the Minimal Model Program!",
+          "steps": [
+            "Case $g = 0$ ($\\mathbb{P}^1$): $\\deg(K_C) = -2 < 0$, so $-K_C$ is ample. This is the 1-dimensional **Fano** variety (positively curved sphere).",
+            "Case $g = 1$ (elliptic curve): $\\deg(K_C) = 0$, so $K_C$ is trivial. This is the 1-dimensional **Calabi-Yau** variety (flat torus).",
+            "Case $g \\ge 2$ (higher-genus curve): $\\deg(K_C) = 2g - 2 > 0$, so $K_C$ is ample. This is a **canonically polarized** variety (hyperbolic surface).",
+            "In dimension 1, no contractions are even needed. Every smooth curve is already minimal, and the sign of $K_C$ partitions all curves into three geometric worlds."
+          ],
+          "takeaway": "The canonical divisor $K_Y$ plays the role of minus Ricci curvature: positive $K_Y$ means hyperbolic, zero $K_Y$ means flat (Calabi-Yau), and negative $K_Y$ means positively curved (Fano)."
+        },
+        "illustration": {
+          "title": "The Minimal Model Program Pipeline",
+          "caption": "Starting from any smooth projective variety W, divisorial contractions and flips remove curves with negative canonical intersection K_W · C < 0 until reaching either a minimal model or a Fano fibration.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "start",
+              "label": "Smooth Variety W",
+              "sublabel": "May contain K-negative curves",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "step",
+              "label": "Contract / Flip",
+              "sublabel": "Remove K·C < 0 loci",
+              "tier": 2,
+              "x": 0.39,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "check",
+              "label": "Is K_Y nef?",
+              "sublabel": "Decision gate",
+              "tier": 3,
+              "x": 0.63,
+              "y": 0.5,
+              "highlight": true
+            },
+            {
+              "id": "min",
+              "label": "Minimal Model Y",
+              "sublabel": "K_Y nef (CY / gen. type)",
+              "tier": 4,
+              "x": 0.87,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "fano",
+              "label": "Fano Fibration",
+              "sublabel": "-K_Y relatively ample",
+              "tier": 4,
+              "x": 0.87,
+              "y": 0.75,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "start",
+              "to": "step",
+              "label": "find curve",
+              "style": "solid"
+            },
+            {
+              "from": "step",
+              "to": "check",
+              "label": "mild singularities",
+              "style": "solid"
+            },
+            {
+              "from": "check",
+              "to": "min",
+              "label": "yes",
+              "style": "solid"
+            },
+            {
+              "from": "check",
+              "to": "fano",
+              "label": "no (drops dim)",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Minimal Model Program** (MMP) generalizes the classical classification of algebraic surfaces to arbitrary dimension $d$. Starting from a smooth projective variety $W$, one looks for curves $C$ intersecting the canonical divisor negatively ($K_W \\cdot C < 0$). Contracting them via a divisorial contraction or performing a surgical replacement called a *flip* yields a birationally equivalent variety with mildly controlled singularities (kawamata log terminal, or klt, and log canonical, or lc).\n\nThe **Minimal Model Conjecture** predicts that this process terminates at a projective variety $Y$ where either $K_Y$ is *nef* (intersects every curve non-negatively) or $Y$ admits a Fano fibration $Y \\to Z$ onto a lower-dimensional base with $-K_Y$ ample on the fibers. Remarkably, the special varieties isolated by the MMP, especially Calabi-Yau and Fano varieties, are the exact building blocks of string theory and mathematical physics (see the bridge to quantum geometric Langlands).\n\nOnce Fano varieties are isolated, a natural question is whether they come in only finitely many algebraic families. The **Borisov-Alexeev-Borisov (BAB) Conjecture**, proved by Caucher Birkar (earning him the 2018 Fields Medal), gives a resounding yes: for any fixed dimension $d$ and $\\varepsilon > 0$, all projective $\\varepsilon$-lc pairs $(X, B)$ with $-(K_X + B)$ nef and big form a *bounded family*.",
+        "entry_ids": [
+          "ag-minimal-model-program",
+          "ag-minimal-model-conjecture",
+          "ag-bab-conjecture"
+        ],
+        "bridge_ids": [
+          "br-ag-024"
+        ],
+        "paper_ids": [
+          "1801.00013"
+        ],
+        "worksheet": {
+          "title": "Canonical Divisors & Birational Building Blocks",
+          "instructions": "Classify concrete varieties using the sign of the canonical divisor $K_X$ and explore how blowing up affects $K_X$.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-canonical-hypersurface",
+              "difficulty": "warm_up",
+              "prompt": "For a smooth hypersurface $X_e \\subset \\mathbb{P}^n$ of degree $e$, the adjunction formula gives $K_{X_e} = (e - n - 1)H$, where $H$ is the hyperplane class. Classify the hypersurfaces $X_e \\subset \\mathbb{P}^4$ of degrees $e = 3, 5, 6$ as Fano, Calabi-Yau, or canonically polarized.",
+              "hint": "Evaluate $e - 5$ for each degree $e$.",
+              "answer": "$e = 3$: Fano; $e = 5$: Calabi-Yau; $e = 6$: canonically polarized.",
+              "worked_solution": "Step 1: With $n = 4$, $K_{X_e} = (e - 5)H$.\nStep 2: For $e = 3$, $K_{X_3} = -2H$, so $-K_{X_3} = 2H$ is ample (Fano cubic threefold).\nStep 3: For $e = 5$, $K_{X_5} = 0$ (Calabi-Yau quintic threefold).\nStep 4: For $e = 6$, $K_{X_6} = H$ is ample (canonically polarized sextic threefold)."
+            },
+            {
+              "problem_id": "prb-ag-blowup-surface",
+              "difficulty": "core",
+              "prompt": "When you blow up a point on a smooth surface $S$, you get a map $\\pi: \\widetilde{S} \\to S$ with exceptional curve $E \\cong \\mathbb{P}^1$ satisfying $E^2 = -1$ and $K_{\\widetilde{S}} = \\pi^* K_S + E$. Compute $K_{\\widetilde{S}} \\cdot E$ and explain why the MMP wants to contract $E$.",
+              "hint": "By the projection formula, $\\pi^* K_S \\cdot E = 0$.",
+              "answer": "$K_{\\widetilde{S}} \\cdot E = -1 < 0$, so $E$ is a $K$-negative curve that gets contracted back to a point.",
+              "worked_solution": "Step 1: $K_{\\widetilde{S}} \\cdot E = (\\pi^* K_S + E) \\cdot E = \\pi^* K_S \\cdot E + E^2$.\nStep 2: Since $\\pi(E)$ is a point, $\\pi^* K_S \\cdot E = 0$.\nStep 3: Since $E^2 = -1$, we get $K_{\\widetilde{S}} \\cdot E = -1 < 0$. The MMP targets curves with negative canonical intersection and contracts them to remove redundant blow-ups."
+            },
+            {
+              "problem_id": "prb-ag-bab-boundedness",
+              "difficulty": "stretch",
+              "prompt": "Why does the BAB theorem require the parameter $\\varepsilon > 0$ (the $\\varepsilon$-lc condition) rather than allowing arbitrary lc Fano pairs? Give a qualitative explanation of what can happen as $\\varepsilon \\to 0$.",
+              "hint": "Think about weighted projective planes $\\mathbb{P}(1, 1, n)$ as $n \\to \\infty$.",
+              "answer": "Without a uniform lower bound $\\varepsilon > 0$ on log discrepancies, singularities can get arbitrarily worse (e.g., $\\mathbb{P}(1,1,n)$ has cyclic quotient singularity of order $n$), producing infinitely many families.",
+              "worked_solution": "Step 1: Consider the weighted projective planes $X_n = \\mathbb{P}(1, 1, n)$ for $n \\ge 1$. Each is a Fano surface (since $-K_{X_n}$ has degree $n + 2 > 0$).\nStep 2: $X_n$ has a single cyclic quotient singularity of index $n$, whose minimal log discrepancy is $2/n \\to 0$ as $n \\to \\infty$.\nStep 3: Because the Cartier index and singularity severity grow without bound, the family $\\{X_n\\}_{n \\ge 1}$ is not bounded, showing why a fixed $\\varepsilon > 0$ is essential in BAB."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-mirror-symmetry-hodge",
+        "order_index": 4,
+        "title": "Two Geometries, One Mirror: Hodge Numbers and Calabi-Yau Pairs",
+        "summary": "Explore the symmetry of the Hodge diamond for Calabi-Yau manifolds and see how mirror symmetry turns hard curve-counting problems into classical period integrals.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Interpret the Hodge numbers $h^{p,q} = \\dim H^p(V, \\Omega^q)$ in a Calabi-Yau threefold Hodge diamond.",
+          "Apply the mirror duality rule $h^{p,q}(V) = h^{n-p,q}(W)$ to compute the Hodge diamond of a mirror partner.",
+          "Explain qualitatively how Gromov-Witten invariants encode rational curve counts on the quintic threefold."
+        ],
+        "motivation": "In the early 1990s, string theorists made a prediction that stunned algebraic geometers: for a smooth quintic threefold $V \\subset \\mathbb{P}^4$, they predicted the exact number of rational curves of *every* degree $d$, including lines ($2875$), conics ($609250$), and cubics ($317206375$), by solving a single differential equation on a completely different 'mirror' manifold $W$. Understanding why two totally distinct spaces swap their geometric invariants is one of the grand stories of modern mathematics.",
+        "common_example": {
+          "title": "The Quintic Threefold $V \\subset \\mathbb{P}^4$ and Its Mirror $W$",
+          "setup": "A smooth quintic threefold $V$ is a Calabi-Yau manifold of complex dimension $n = 3$. Its two key independent Hodge numbers are $h^{1,1}(V) = 1$ (Kähler moduli, roughly 'size') and $h^{2,1}(V) = 101$ (complex structure moduli, roughly 'shape').",
+          "steps": [
+            "Write the mirror symmetry rule for $n = 3$: $h^{p,q}(W) = h^{3-p,q}(V)$.",
+            "Compute $h^{1,1}(W) = h^{2,1}(V) = 101$ and $h^{2,1}(W) = h^{1,1}(V) = 1$.",
+            "Check the Euler characteristic: $\\chi(V) = 2(h^{1,1}(V) - h^{2,1}(V)) = 2(1 - 101) = -200$, while $\\chi(W) = 2(101 - 1) = +200 = -\\chi(V)$.",
+            "Notice how the 1-parameter 'shape' family of the mirror $W$ matches the 1-parameter 'size' parameter $t$ counting rational curves of degree $d$ on $V$."
+          ],
+          "takeaway": "Mirror symmetry swaps the 'size' parameters ($h^{1,1}$) of $V$ with the 'shape' parameters ($h^{2,1}$) of $W$, turning enumerative curve counting into classical calculus of period integrals."
+        },
+        "illustration": {
+          "title": "Mirror Rotation of the Calabi-Yau Threefold Hodge Diamond",
+          "caption": "Reflecting the Hodge diamond of a Calabi-Yau 3-fold across a diagonal axis swaps h^(1,1) (Kähler size parameters) with h^(2,1) (complex shape parameters), negating the Euler characteristic.",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "h33",
+              "label": "h^(3,3) = 1",
+              "sublabel": "top class",
+              "tier": 1,
+              "x": 0.5,
+              "y": 0.12,
+              "highlight": false
+            },
+            {
+              "id": "h30",
+              "label": "h^(3,0) = 1",
+              "sublabel": "hol. 3-form",
+              "tier": 2,
+              "x": 0.2,
+              "y": 0.42,
+              "highlight": false
+            },
+            {
+              "id": "h21",
+              "label": "h^(2,1) = 101",
+              "sublabel": "shape moduli",
+              "tier": 2,
+              "x": 0.4,
+              "y": 0.42,
+              "highlight": true
+            },
+            {
+              "id": "h12",
+              "label": "h^(1,2) = 101",
+              "sublabel": "conjugate",
+              "tier": 2,
+              "x": 0.6,
+              "y": 0.42,
+              "highlight": true
+            },
+            {
+              "id": "h03",
+              "label": "h^(0,3) = 1",
+              "sublabel": "anti-hol. 3-form",
+              "tier": 2,
+              "x": 0.8,
+              "y": 0.42,
+              "highlight": false
+            },
+            {
+              "id": "h11",
+              "label": "h^(1,1) = 1",
+              "sublabel": "Kähler size",
+              "tier": 3,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "h00",
+              "label": "h^(0,0) = 1",
+              "sublabel": "constants",
+              "tier": 4,
+              "x": 0.5,
+              "y": 0.9,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "h21",
+              "to": "h11",
+              "label": "mirror swap",
+              "style": "dashed"
+            },
+            {
+              "from": "h11",
+              "to": "h12",
+              "label": "mirror swap",
+              "style": "dashed"
+            },
+            {
+              "from": "h33",
+              "to": "h00",
+              "label": "Poincaré duality",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "The **Mirror Symmetry (Hodge Number Duality)** principle pairs families of $n$-dimensional Calabi-Yau manifolds $V$ and $W$ whose Hodge numbers satisfy the rotated symmetry\n\n$$\\dim H^p(V, \\Omega^q) = \\dim H^{n-p}(W, \\Omega^q).$$\n\nFor a Calabi-Yau threefold ($n = 3$), the boundary entries of the Hodge diamond are fixed ($h^{0,0} = h^{3,0} = h^{0,3} = h^{3,3} = 1$, and all $h^{1,0}, h^{2,0}$ vanish), leaving just two integers: $h^{1,1}$ and $h^{2,1}$. Mirror symmetry swaps them, reversing the sign of the topological Euler characteristic $\\chi = 2(h^{1,1} - h^{2,1})$.\n\nTo make the curve-counting side mathematically rigorous, **Gromov-Witten Invariants and Stable Maps** compactify the moduli space of holomorphic curves of genus $g$ and degree $\\beta \\in H_2(V, \\mathbb{Z})$ with $n$ marked points into the moduli space $\\overline{\\mathcal{M}}_{g,n}(V, \\beta)$. The resulting virtual counts enter the **Mirror Prediction for Rational Curves on Quintic 3-Folds**, which expresses the generating function $F(t) = \\frac{5}{6}t^3 + \\sum_{d \\ge 1} N_d^{\\mathrm{virt}} e^{dt}$ directly in terms of the four period solutions $\\psi_0, \\psi_1, \\psi_2, \\psi_3$ of a Picard-Fuchs ODE on the mirror family. In the next course, we will see Kontsevich's categorical explanation of this duality (linked via the bridge to Kontsevich's homological mirror symmetry).",
+        "entry_ids": [
+          "ag-mirror-symmetry-hodge-duality",
+          "ag-quintic-threefold-mirror-prediction",
+          "ag-gromov-witten-theory"
+        ],
+        "bridge_ids": [
+          "br-ag-026"
+        ],
+        "paper_ids": [
+          "alg-geom/9411018"
+        ],
+        "worksheet": {
+          "title": "Hodge Diamonds & Curve Counting",
+          "instructions": "Use mirror symmetry identities and Euler characteristics to analyze Calabi-Yau pairs.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-cy3-euler",
+              "difficulty": "warm_up",
+              "prompt": "A Calabi-Yau threefold $V$ has $h^{1,1}(V) = 2$ and $h^{2,1}(V) = 86$. Find $h^{1,1}(W)$, $h^{2,1}(W)$, $\\chi(V)$, and $\\chi(W)$ for its mirror partner $W$.",
+              "hint": "Use $h^{1,1}(W) = h^{2,1}(V)$, $h^{2,1}(W) = h^{1,1}(V)$, and $\\chi = 2(h^{1,1} - h^{2,1})$.",
+              "answer": "$h^{1,1}(W) = 86$, $h^{2,1}(W) = 2$, $\\chi(V) = -168$, $\\chi(W) = 168$.",
+              "worked_solution": "Step 1: By mirror symmetry for $n = 3$, $h^{1,1}(W) = h^{2,1}(V) = 86$ and $h^{2,1}(W) = h^{1,1}(V) = 2$.\nStep 2: $\\chi(V) = 2(2 - 86) = -168$.\nStep 3: $\\chi(W) = 2(86 - 2) = +168 = -\\chi(V)$."
+            },
+            {
+              "problem_id": "prb-ag-self-mirror-k3",
+              "difficulty": "core",
+              "prompt": "For a K3 surface ($n = 2$), the nonzero Hodge numbers are $h^{0,0} = h^{2,2} = 1$, $h^{2,0} = h^{0,2} = 1$, and $h^{1,1} = 20$. Check that the mirror symmetry rule $h^{p,q}(W) = h^{2-p,q}(V)$ leaves the Hodge diamond of a K3 surface completely unchanged, and compute $\\chi(\\mathrm{K3})$.",
+              "hint": "Verify every entry $(p, q)$ individually; note that $\\chi = \\sum (-1)^{p+q} h^{p,q}$.",
+              "answer": "All Hodge numbers match ($h^{0,0}=h^{2,0}=h^{0,2}=h^{2,2}=1, h^{1,1}=20$), and $\\chi(\\mathrm{K3}) = 24$.",
+              "worked_solution": "Step 1: For $p = 0, q = 0$: $h^{2,0} = 1 = h^{0,0}$. For $p = 2, q = 2$: $h^{0,2} = 1 = h^{2,2}$.\nStep 2: For $p = 1, q = 1$: $h^{1,1} = 20 = h^{1,1}$. Thus a K3 surface has the exact same Hodge diamond as its mirror.\nStep 3: $\\chi(\\mathrm{K3}) = (1) + (1 + 20 + 1) + (1) = 24$ (matching $b_0 - b_1 + b_2 - b_3 + b_4 = 1 - 0 + 22 - 0 + 1 = 24$)."
+            },
+            {
+              "problem_id": "prb-ag-gw-virtual-dim",
+              "difficulty": "stretch",
+              "prompt": "The virtual dimension of the Gromov-Witten class $I_{g,n;\\beta}$ on a closed symplectic manifold $(V, \\omega)$ of real dimension $\\dim_{\\mathbb{R}} V$ is $D = (\\dim_{\\mathbb{R}} V - 6)(1 - g) + 2n + 2\\int_\\beta c_1(TV)$. Compute $D$ for a Calabi-Yau threefold ($\\dim_{\\mathbb{R}} V = 6$, $c_1(TV) = 0$) with $n = 0$ marked points, and explain why this is ideal for counting curves.",
+              "hint": "Plug in $\\dim_{\\mathbb{R}} V = 6$, $c_1(TV) = 0$, and $n = 0$.",
+              "answer": "$D = 0$ for every genus $g$ and every degree $\\beta$.",
+              "worked_solution": "Step 1: Substituting $\\dim_{\\mathbb{R}} V = 6$, $c_1(TV) = 0$, and $n = 0$ yields $D = (6 - 6)(1 - g) + 0 + 0 = 0$.\nStep 2: A virtual dimension of $0$ means that, after suitable perturbation or virtual fundamental class construction, the moduli space of curves of any genus $g$ and degree $\\beta$ behaves like a finite set of points, which yields a pure rational number $N_{g,\\beta}^{\\mathrm{virt}}$ without needing any extra incidence constraints!"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-ag-derived-arithmetic-frontier",
+    "title": "Derived Categories, Mirror Symmetry, and Arithmetic Geometry",
+    "subtitle": "Homological mirror symmetry, perfectoid spaces, birational complements, and noncommutative Weil conjectures",
+    "description": "This research-frontier deep dive connects the major structural breakthroughs of contemporary algebraic and arithmetic geometry. You will study Kontsevich's A-infinity enhancement of derived categories and the Fukaya category, the WDVV equations governing quantum cohomology, the Hodge conjecture for abelian varieties alongside Tabuada's noncommutative Weil conjectures, and Scholze's perfectoid tilting equivalence alongside Birkar's boundedness of complements.",
+    "primary_field": "Algebraic & Complex Geometry",
+    "course_level": "research_frontier",
+    "track": "Algebraic Geometry",
+    "estimated_hours": 4.0,
+    "prerequisites_summary": "Familiarity with cohomology of varieties, finite-field zeta functions, minimal models, and Calabi-Yau Hodge numbers (e.g. from crs-ag-counting-and-geometry), plus basic homological algebra.",
+    "prerequisite_course_ids": [
+      "crs-ag-counting-and-geometry"
+    ],
+    "learning_outcomes": [
+      "State the higher associativity equations of an A-infinity algebra and explain how Fukaya categories organize Lagrangian intersections.",
+      "Derive the associativity of the quantum product from the genus-zero WDVV equations.",
+      "Compare the classical Hodge and Weil conjectures with their abelian-variety and noncommutative dg-category counterparts.",
+      "Explain the tilting equivalence for perfectoid spaces and how it transports mixed-characteristic questions to characteristic p."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-ag-a-infinity-and-fukaya",
+        "order_index": 1,
+        "title": "A-infinity Algebras, Derived Categories, and the Fukaya Category",
+        "summary": "Relax strict associativity to homotopy associativity to see how Fukaya categories and twisted-complex derived enhancements power homological mirror symmetry.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Write down the first three $A_\\infty$-relations ($n = 1, 2, 3$) for $(m_1, m_2, m_3)$.",
+          "Explain how Bondal-Kapranov twisted complexes turn a dg- or $A_\\infty$-category into a triangulated derived category.",
+          "Describe the objects, morphism spaces, and higher products $m_k$ of the Fukaya category $\\mathcal{F}(V)$."
+        ],
+        "motivation": "In symplectic geometry, composing morphisms between Lagrangian submanifolds means counting holomorphic triangles. That composition is *not* strictly associative on the chain level. It is associative only up to a homotopy given by counting holomorphic rectangles, which in turn obeys higher identities from pentagons (the Stasheff associahedra). To package this geometric data into a clean algebraic object, Kontsevich needed Stasheff's $A_\\infty$-categories and their derived enhancements.",
+        "common_example": {
+          "title": "The First Three $A_\\infty$-Relations",
+          "setup": "An $A_\\infty$-algebra is a $\\mathbb{Z}$-graded vector space $A$ with multilinear maps $m_k: A^{\\otimes k} \\to A$ of degree $2 - k$ ($k \\ge 1$) satisfying the quadratic relations $\\sum_{r+s+t=n} (-1)^{r+st} m_{r+1+t}(\\mathrm{id}^{\\otimes r} \\otimes m_s \\otimes \\mathrm{id}^{\\otimes t}) = 0$.",
+          "steps": [
+            "For $n = 1$: $m_1(m_1(a)) = 0$. Thus $m_1$ is a differential of degree $+1$ making $(A, m_1)$ a cochain complex.",
+            "For $n = 2$: $m_1(m_2(a, b)) = m_2(m_1(a), b) + (-1)^{|a|} m_2(a, m_1(b))$ (up to sign convention). Thus $m_1$ is a derivation of the binary product $m_2$, so $m_2$ descends to cohomology $H^*(A, m_1)$.",
+            "For $n = 3$: $m_2(m_2(a,b), c) - m_2(a, m_2(b,c))$ equals a combination of $m_1$ and $m_3$. Therefore $m_2$ is NOT strictly associative on $A$, yet its associator is a coboundary, so $H^*(A, m_1)$ is a genuine associative algebra!",
+            "When $m_k = 0$ for all $k \\ge 3$, an $A_\\infty$-algebra reduces strictly to a differential graded (dg) algebra."
+          ],
+          "takeaway": "An $A_\\infty$-algebra remembers the entire tower of higher homotopies that witness associativity, turning chain-level symplectic geometry into a rigid algebraic structure."
+        },
+        "illustration": {
+          "title": "Building the Derived Fukaya Category",
+          "caption": "Lagrangian intersection Floer theory feeds holomorphic polygons into the A_∞-operations of Fuk(V), which is then enlarged via twisted complexes to form the triangulated derived category D^b(F(V)).",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "lag",
+              "label": "Lagrangian Submanifolds",
+              "sublabel": "L_0, L_1, ..., L_k ⊂ V",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.3,
+              "highlight": false
+            },
+            {
+              "id": "floer",
+              "label": "Floer Strips & Polygons",
+              "sublabel": "Pseudo-holomorphic disks",
+              "tier": 2,
+              "x": 0.42,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "ainf",
+              "label": "A_∞-Category F(V)",
+              "sublabel": "Higher maps m_k (deg 2-k)",
+              "tier": 3,
+              "x": 0.7,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "tw",
+              "label": "Twisted Complexes",
+              "sublabel": "Bondal-Kapranov",
+              "tier": 3,
+              "x": 0.7,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "db",
+              "label": "D^b(F(V))",
+              "sublabel": "Triangulated enhancement",
+              "tier": 4,
+              "x": 0.9,
+              "y": 0.52,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "lag",
+              "to": "floer",
+              "label": "boundary",
+              "style": "solid"
+            },
+            {
+              "from": "floer",
+              "to": "ainf",
+              "label": "counts m_k",
+              "style": "solid"
+            },
+            {
+              "from": "ainf",
+              "to": "tw",
+              "label": "formal sums",
+              "style": "dashed"
+            },
+            {
+              "from": "tw",
+              "to": "db",
+              "label": "H^0",
+              "style": "solid"
+            }
+          ]
+        },
+        "body_markdown": "**$A_\\infty$-Algebras and $A_\\infty$-Categories** generalize differential graded algebras and categories (see the bridge to dg-categories) by allowing an infinite sequence of higher compositions $m_k$ of degree $2 - k$ obeying Stasheff's quadratic identities, or equivalently a codifferential $d$ of degree $+1$ with $d^2 = 0$ on the bar coalgebra $T(A[1])$.\n\nIn symplectic geometry, given a closed symplectic manifold $(V, \\omega)$ with $c_1(TV) = 0$, the **Fukaya $A_\\infty$-Category** $\\mathcal{F}(V)$ has graded Lagrangian submanifolds $L \\subset V$ (with unitary local systems) as objects. For transverse pairs $(L_0, L_1)$, the morphism complex is the Floer cochain complex generated by intersection points $L_0 \\cap L_1$, and $m_k$ counts rigid pseudo-holomorphic $(k+1)$-gons with boundary on $L_0, \\dots, L_k$ (linked directly via the bridge to Lagrangian intersection Floer homology).\n\nBecause Verdier's bare triangulated derived category $D^b(\\mathcal{C})$ forgets essential cone-functoriality data, **Derived and Triangulated Categories (Enhanced via Twisted Complexes)** construct a triangulated category as $H^0(\\operatorname{Tw}(\\mathcal{C}))$ from Bondal-Kapranov one-sided twisted complexes in a dg- or $A_\\infty$-category. This enhancement is essential for defining $D^b(\\mathcal{F}(V))$ and comparing it cleanly with $D^b(\\operatorname{Coh}(W))$ in mirror symmetry.",
+        "entry_ids": [
+          "ag-a-infinity-algebras-and-categories",
+          "ag-derived-and-triangulated-categories",
+          "ag-fukaya-category"
+        ],
+        "bridge_ids": [
+          "br-ag-027",
+          "br-ag-028"
+        ],
+        "paper_ids": [
+          "alg-geom/9411018"
+        ],
+        "worksheet": {
+          "title": "$A_\\infty$-Relations and Twisted Complexes",
+          "instructions": "Check degree arithmetic, homotopy associativity, and the structure of twisted complexes.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-ainf-degrees",
+              "difficulty": "warm_up",
+              "prompt": "Compute the cohomological degree of the operations $m_1, m_2, m_3, m_4$ in an $A_\\infty$-algebra. Verify that $m_1(m_3(a,b,c))$ and $m_2(m_2(a,b), c)$ have the same total degree.",
+              "hint": "Recall $\\deg(m_k) = 2 - k$.",
+              "answer": "$\\deg(m_1) = 1$, $\\deg(m_2) = 0$, $\\deg(m_3) = -1$, $\\deg(m_4) = -2$; both compositions have degree $|a|+|b|+|c|$.",
+              "worked_solution": "Step 1: Using $\\deg(m_k) = 2 - k$, we get $\\deg(m_1) = 1$, $\\deg(m_2) = 0$, $\\deg(m_3) = -1$, $\\deg(m_4) = -2$.\nStep 2: $\\deg(m_1(m_3(a,b,c))) = 1 + (-1) + |a|+|b|+|c| = |a|+|b|+|c|$.\nStep 3: $\\deg(m_2(m_2(a,b),c)) = 0 + 0 + |a|+|b|+|c| = |a|+|b|+|c|$."
+            },
+            {
+              "problem_id": "prb-ag-ainf-cohomology-assoc",
+              "difficulty": "core",
+              "prompt": "Show explicitly using the $n = 3$ $A_\\infty$-relation that if $a, b, c \\in A$ are cocycles ($m_1(a) = m_1(b) = m_1(c) = 0$), then the induced product on cohomology $H^*(A, m_1)$ is strictly associative.",
+              "hint": "When $a, b, c$ are closed, every term in the $n=3$ relation where $m_1$ hits $a, b,$ or $c$ vanishes.",
+              "answer": "$m_2(m_2(a,b), c) - m_2(a, m_2(b,c)) = \\pm m_1(m_3(a,b,c))$, which is a coboundary and hence $0$ in $H^*(A, m_1)$.",
+              "worked_solution": "Step 1: In the $n = 3$ relation, the terms are $m_2(m_2(a,b),c) - m_2(a,m_2(b,c))$, $m_1(m_3(a,b,c))$, and $m_3(m_1(a),b,c) \\pm m_3(a,m_1(b),c) \\pm m_3(a,b,m_1(c))$.\nStep 2: Since $m_1(a) = m_1(b) = m_1(c) = 0$, the last three terms vanish.\nStep 3: Thus $[m_2(m_2(a,b),c)] - [m_2(a,m_2(b,c))] = [\\pm m_1(m_3(a,b,c))] = 0$ in $H^*(A, m_1)$, proving associativity on cohomology."
+            },
+            {
+              "problem_id": "prb-ag-twisted-complex-cone",
+              "difficulty": "stretch",
+              "prompt": "A one-sided twisted complex in a dg-category consists of a finite direct sum $\\bigoplus_i E_i[n_i]$ with a strictly upper-triangular degree-$1$ matrix $\\delta = (\\delta_{ij})$ satisfying $d\\delta + \\delta^2 = 0$. Write down the Maurer-Cartan condition for a 2-object twisted complex $E_1[1] \\oplus E_2$ with $\\delta_{21} = f: E_1[1] \\to E_2$ and explain what object it represents.",
+              "hint": "Since $\\delta$ is strictly upper-triangular of size $2 \\times 2$, compute $\\delta^2$ first.",
+              "answer": "$\\delta^2 = 0$ automatically and $d\\delta = 0$ says $df = 0$ (i.e., $f$ is a closed morphism $E_1 \\to E_2$). The complex represents the mapping cone $\\operatorname{Cone}(f)$.",
+              "worked_solution": "Step 1: Let $\\delta = \\begin{pmatrix} 0 & 0 \\\\ f & 0 \\end{pmatrix}$. Then $\\delta^2 = \\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix} = 0$.\nStep 2: The Maurer-Cartan equation $d\\delta + \\delta^2 = 0$ reduces to $df = 0$, meaning $f \\in \\operatorname{Hom}^0(E_1, E_2)$ is a cocycle.\nStep 3: The differential on $E_1[1] \\oplus E_2$ becomes $\\begin{pmatrix} -d_{E_1} & 0 \\\\ f & d_{E_2} \\end{pmatrix}$, which is exactly the standard mapping cone $\\operatorname{Cone}(f)$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-hms-and-quantum-cohomology",
+        "order_index": 2,
+        "title": "Homological Mirror Symmetry, WDVV Equations, and Quantum Cohomology",
+        "summary": "Unite the A-side Fukaya category with the B-side derived category of coherent sheaves, and see how genus-zero Gromov-Witten invariants deform the cup product into quantum cohomology.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "State Kontsevich's Homological Mirror Symmetry conjecture comparing $D^b(\\mathcal{F}(V))$ and $D^b(\\operatorname{Coh}(W))$.",
+          "Explain how the third derivatives of the genus-zero prepotential $\\Phi$ encode an associative quantum product via the WDVV PDEs.",
+          "Describe the diagonal Lagrangian correspondence linking Floer cohomology of $V_{\\mathrm{diag}}$ to quantum cohomology."
+        ],
+        "motivation": "Numerical mirror symmetry compares counts of curves with period integrals, a remarkable yet mysterious link. In his 1994 ICM address, Maxim Kontsevich proposed that those numbers are merely shadows of a far deeper equivalence of *categories*. Even more strikingly, this single equivalence connects algebraic geometry to the global geometric Langlands program and topologically twisted 4d super Yang-Mills theory.",
+        "common_example": {
+          "title": "Quantum Cohomology of $\\mathbb{P}^2$ and Kontsevich's Recursion",
+          "setup": "Let $T_0 = 1$, $T_1 = H$, $T_2 = H^2$ be the basis of $H^*(\\mathbb{P}^2; \\mathbb{Q})$ with Poincaré pairing $g_{02} = g_{20} = g_{11} = 1$. The genus-zero prepotential is $\\Phi(t_0, t_1, t_2) = \\frac{1}{2}t_0^2 t_2 + \\frac{1}{2}t_0 t_1^2 + \\sum_{d \\ge 1} N_d \\frac{t_2^{3d-1}}{(3d-1)!} e^{dt_1}$, where $N_d$ counts rational degree-$d$ curves through $3d - 1$ points.",
+          "steps": [
+            "Compute the classical cubic terms: $\\partial_{002}\\Phi = 1$ and $\\partial_{011}\\Phi = 1$, giving the usual cup product $1 \\cdot H^2 = H^2$ and $H \\cdot H = H^2$.",
+            "Compute the quantum derivatives $\\partial_{112}\\Phi = \\Phi_{112}$, $\\partial_{222}\\Phi = \\Phi_{222}$, etc., which carry the curve counts $N_d$.",
+            "Plug $(i, j, k, l) = (1, 1, 2, 2)$ into the WDVV equation $\\sum_{m,m'} \\Phi_{ijm} g^{mm'} \\Phi_{klm'} = \\sum_{m,m'} \\Phi_{ikm} g^{mm'} \\Phi_{jlm'}$.",
+            "Simplifying gives $\\Phi_{222} = \\Phi_{112}^2 - \\Phi_{111}\\Phi_{122}$, which yields the celebrated recursion $N_d = \\sum_{d_1 + d_2 = d} N_{d_1} N_{d_2} \\left(d_1^2 d_2^2 \\binom{3d-4}{3d_1-2} - d_1^3 d_2 \\binom{3d-4}{3d_1-1}\\right)$. This recovers $N_1 = 1$, $N_2 = 1$, $N_3 = 12$, $N_4 = 620$!"
+          ],
+          "takeaway": "Associativity of the quantum product is a nonlinear PDE that solves enumerative geometry recursively from just $N_1 = 1$ line through two points."
+        },
+        "illustration": {
+          "title": "The Web of Homological Mirror Symmetry",
+          "caption": "Kontsevich's categorical equivalence links the A-side symplectic Fukaya category to the B-side derived category of coherent sheaves, while connecting sideways to quantum cohomology and geometric Langlands.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "aside",
+              "label": "A-Side: (V, ω)",
+              "sublabel": "Symplectic CY manifold",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "bside",
+              "label": "B-Side: W",
+              "sublabel": "Complex CY manifold",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "fuk",
+              "label": "D^b(F(V))",
+              "sublabel": "Derived Fukaya category",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "coh",
+              "label": "D^b(Coh(W))",
+              "sublabel": "Coherent sheaves",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "qh",
+              "label": "QH*(V) & WDVV",
+              "sublabel": "HF*(V_diag, V_diag)",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "vhs",
+              "label": "VHS & Periods",
+              "sublabel": "Mirror flat connection ∇",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.72,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "aside",
+              "to": "fuk",
+              "label": "Lagrangians",
+              "style": "solid"
+            },
+            {
+              "from": "bside",
+              "to": "coh",
+              "label": "bundles/sheaves",
+              "style": "solid"
+            },
+            {
+              "from": "fuk",
+              "to": "coh",
+              "label": "HMS equivalence",
+              "style": "dashed"
+            },
+            {
+              "from": "fuk",
+              "to": "qh",
+              "label": "Hochschild",
+              "style": "solid"
+            },
+            {
+              "from": "coh",
+              "to": "vhs",
+              "label": "moduli",
+              "style": "solid"
+            },
+            {
+              "from": "qh",
+              "to": "vhs",
+              "label": "Dubrovin ∇",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Homological Mirror Symmetry Conjecture** (Kontsevich 1994) asserts that for a mirror pair of a $2n$-dimensional closed symplectic manifold $(V, \\omega)$ with $c_1(TV) = 0$ and an $n$-dimensional complex Calabi-Yau manifold $W$, there is an equivalence of triangulated (or $A_\\infty$-enhanced) categories:\n\n$$D^b(\\mathcal{F}(V)) \\simeq D^b(\\operatorname{Coh}(W)).$$\n\nThis categorical duality has deep echoes across physics and number theory: it reduces to the Hitchin-fibration duality behind the global geometric Langlands conjecture and arises from compactifying 4d $\\mathcal{N}=4$ super Yang-Mills theory (see the bridges to geometric Langlands and quantum geometric Langlands).\n\nOn the cohomological shadow level, the **WDVV Associativity Equations (Quantum Cohomology)** state that the genus-zero prepotential $\\Phi$ satisfies the third-order PDE\n\n$$\\sum_{m,m'} (\\partial_{ijm}\\Phi) g^{mm'} (\\partial_{klm'}\\Phi) = \\sum_{m,m'} (\\partial_{ikm}\\Phi) g^{mm'} (\\partial_{jlm'}\\Phi),$$\n\nmaking the deformed quantum product $*$ associative. Two companion results complete the picture: **Floer Cohomology of the Diagonal and Quantum Cohomology** identifies $H^*(\\operatorname{Hom}_{\\mathcal{F}(V \\times V)}(V_{\\mathrm{diag}}, V_{\\mathrm{diag}}))$ with $QH^*(V)$, while the **Mirror Conjecture (Variations of Pure Hodge Structures)** predicts that the flat Dubrovin connection induced by genus-zero Gromov-Witten invariants matches the classical Gauss-Manin variation of Hodge structures on the mirror.",
+        "entry_ids": [
+          "ag-homological-mirror-symmetry-conjecture",
+          "ag-wdvv-associativity-equations",
+          "ag-floer-cohomology-diagonal-quantum-cohomology",
+          "ag-mirror-conjecture-vhs"
+        ],
+        "bridge_ids": [
+          "br-ag-002",
+          "br-ag-010"
+        ],
+        "paper_ids": [
+          "alg-geom/9411018"
+        ],
+        "worksheet": {
+          "title": "WDVV Associativity & Quantum Multiplication",
+          "instructions": "Work through the algebra of the quantum product and Kontsevich's recursion for rational curves in $\\mathbb{P}^2$.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-p2-conics",
+              "difficulty": "warm_up",
+              "prompt": "Using Kontsevich's recursion $N_d = \\sum_{d_1+d_2=d} N_{d_1} N_{d_2} \\left(d_1^2 d_2^2 \\binom{3d-4}{3d_1-2} - d_1^3 d_2 \\binom{3d-4}{3d_1-1}\\right)$ with $N_1 = 1$, compute $N_2$ (the number of conics through $5$ general points in $\\mathbb{P}^2$).",
+              "hint": "There is only one pair $(d_1, d_2) = (1, 1)$.",
+              "answer": "$N_2 = 1$.",
+              "worked_solution": "Step 1: For $d = 2$, $3d - 4 = 2$, and the unique split is $d_1 = 1, d_2 = 1$.\nStep 2: Plug in: $N_2 = N_1 N_1 \\left(1^2 \\cdot 1^2 \\binom{2}{1} - 1^3 \\cdot 1 \\binom{2}{2}\\right) = 1 \\cdot (2 - 1) = 1$, matching the classical fact that a unique conic passes through 5 general points in the plane."
+            },
+            {
+              "problem_id": "prb-ag-p2-cubics",
+              "difficulty": "core",
+              "prompt": "Now use $N_1 = 1$ and $N_2 = 1$ in Kontsevich's recursion to compute $N_3$, the number of nodal rational cubics through $8$ general points in $\\mathbb{P}^2$.",
+              "hint": "Sum over the two ordered pairs $(d_1, d_2) = (1, 2)$ and $(2, 1)$.",
+              "answer": "$N_3 = 12$.",
+              "worked_solution": "Step 1: For $d = 3$, $3d - 4 = 5$.\nStep 2: Term $(1, 2)$: $N_1 N_2 \\left(1^2 \\cdot 2^2 \\binom{5}{1} - 1^3 \\cdot 2 \\binom{5}{2}\\right) = 1 \\cdot (4 \\cdot 5 - 2 \\cdot 10) = 20 - 20 = 0$.\nStep 3: Term $(2, 1)$: $N_2 N_1 \\left(2^2 \\cdot 1^2 \\binom{5}{4} - 2^3 \\cdot 1 \\binom{5}{5}\\right) = 1 \\cdot (4 \\cdot 5 - 8 \\cdot 1) = 20 - 8 = 12$.\nStep 4: Hence $N_3 = 0 + 12 = 12$."
+            },
+            {
+              "problem_id": "prb-ag-wdvv-product-proof",
+              "difficulty": "stretch",
+              "prompt": "Define the quantum product $T_i * T_j = \\sum_{m,m'} (\\partial_{ijm}\\Phi) g^{mm'} T_{m'}$. Show that the associativity condition $(T_i * T_j) * T_k = T_i * (T_j * T_k)$ is directly equivalent to the WDVV PDE system.",
+              "hint": "Pair both sides of $(T_i * T_j) * T_k = T_i * (T_j * T_k)$ with a fourth basis element $T_l$ using $g(T_a, T_b) = g_{ab}$.",
+              "answer": "Pairing $(T_i * T_j) * T_k$ with $T_l$ yields $\\sum_{m,m'} \\Phi_{ijm} g^{mm'} \\Phi_{m'kl}$, and pairing $T_i * (T_j * T_k)$ with $T_l$ yields $\\sum_{m,m'} \\Phi_{jkm} g^{mm'} \\Phi_{m'il}$.",
+              "worked_solution": "Step 1: Since $g$ is nondegenerate, $(T_i * T_j) * T_k = T_i * (T_j * T_k)$ iff $g((T_i * T_j) * T_k, T_l) = g(T_i * (T_j * T_k), T_l)$ for all $l$.\nStep 2: Expand the LHS: $g\\left(\\sum_{m,m'} \\Phi_{ijm} g^{mm'} (T_{m'} * T_k), T_l\\right) = \\sum_{m,m'} \\Phi_{ijm} g^{mm'} \\Phi_{m'kl}$ (using $g(T_a * T_b, T_c) = \\Phi_{abc}$).\nStep 3: Expand the RHS using commutativity ($\\Phi$ is totally symmetric): $\\sum_{m,m'} \\Phi_{jkm} g^{mm'} \\Phi_{m'il}$.\nStep 4: Relabeling $(j, k) \\leftrightarrow (k, j)$ recovers the exact WDVV equation."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-hodge-and-noncommutative-weil",
+        "order_index": 3,
+        "title": "Hodge Conjecture for Abelian Varieties and Noncommutative Weil Theory",
+        "summary": "Explore two grand cycle conjectures: recognizing algebraic cycles inside Hodge classes on abelian varieties, and extending Weil's eigenvalues to smooth proper dg-categories.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "State the Hodge Conjecture for abelian varieties and define the Mumford-Tate group $\\mathrm{MT}(V)$ of a rational Hodge structure.",
+          "Explain why Tabuada's noncommutative Weil conjecture replaces $H^i(X, \\mathbb{Q}_\\ell)$ with periodic cyclic homology $TP_*(A)_{1/p}$.",
+          "Distinguish between classical commutative equivalence $W_{\\mathrm{nc}}(\\operatorname{perf}_{\\mathrm{dg}}(X)) \\Leftrightarrow W(X)$ and the general open conjecture."
+        ],
+        "motivation": "One of the Clay Millennium Problems, the Hodge Conjecture, asks which topological cycles on a complex projective variety are actually cut out by polynomial equations. Even on the friendliest high-dimensional varieties, abelian varieties (complex tori with a polarization), this remains open. Remarkably, a parallel story unfolds over finite fields in noncommutative geometry, where Kontsevich and Tabuada asked whether Weil's eigenvalue theorem still holds when varieties are replaced by pure differential graded categories.",
+        "common_example": {
+          "title": "Divisor Classes ($p = 1$) via Lefschetz $(1,1)$ Theorem",
+          "setup": "For a complex abelian variety $A$ of dimension $g$, its cohomology $H^*(A, \\mathbb{Q})$ is simply the exterior algebra $\\bigwedge^* H^1(A, \\mathbb{Q})$. A rational Hodge class of codimension $p$ lies in $H^{2p}(A, \\mathbb{Q}) \\cap H^{p,p}(A)$.",
+          "steps": [
+            "For $p = 1$, consider any rational class $\\alpha \\in H^2(A, \\mathbb{Q}) \\cap H^{1,1}(A)$.",
+            "The exponential exact sequence $0 \\to \\mathbb{Z} \\to \\mathcal{O}_A \\to \\mathcal{O}_A^* \\to 1$ induces $H^1(A, \\mathcal{O}_A^*) \\xrightarrow{c_1} H^2(A, \\mathbb{Z}) \\to H^2(A, \\mathcal{O}_A)$.",
+            "Because $\\alpha$ has pure type $(1, 1)$, its image in $H^{0,2}(A) \\cong H^2(A, \\mathcal{O}_A)$ vanishes, so a positive integer multiple $m\\alpha$ is $c_1(\\mathcal{L})$ for a holomorphic line bundle $\\mathcal{L}$, and is therefore algebraic!",
+            "For $p \\ge 2$, no exponential sequence exists; one must study the algebraic symmetry group $\\mathrm{MT}(H^1(A, \\mathbb{Q}))$ and the Hodge group $\\mathrm{Hg}(A)$ to detect 'exceptional' Hodge classes."
+          ],
+          "takeaway": "The $p = 1$ case is completely solved by the Lefschetz $(1,1)$ theorem, while $p \\ge 2$ on abelian varieties already encounters subtle exceptional Hodge classes invisible to intersections of divisors."
+        },
+        "illustration": {
+          "title": "Cycle Conjectures: Classical vs. Noncommutative",
+          "caption": "Both the Hodge conjecture for abelian varieties and Tabuada's noncommutative Weil conjecture ask how linear-algebraic invariants (Hodge classes or Frobenius weights on TP_*) reflect geometric/categorical cycles.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "ab",
+              "label": "Abelian Variety A / C",
+              "sublabel": "H^1(A, Q) Hodge structure",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.25,
+              "highlight": false
+            },
+            {
+              "id": "mt",
+              "label": "MT(A) & Hg(A)",
+              "sublabel": "Symmetry groups of H^1",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "hodge",
+              "label": "Hodge Conjecture",
+              "sublabel": "H^(p,p)∩H^(2p,Q) algebraic",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.25,
+              "highlight": true
+            },
+            {
+              "id": "dg",
+              "label": "Smooth Proper dg-Cat A",
+              "sublabel": "Over finite field F_q",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "tp",
+              "label": "TP_0(A), TP_1(A)",
+              "sublabel": "Frobenius F_0, F_1",
+              "tier": 2,
+              "x": 0.48,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "ncw",
+              "label": "NC Weil Conjecture",
+              "sublabel": "|α| = 1 on TP_even/odd",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.72,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "ab",
+              "to": "mt",
+              "label": "h(S) ⊂ GL(V)",
+              "style": "solid"
+            },
+            {
+              "from": "mt",
+              "to": "hodge",
+              "label": "invariants",
+              "style": "solid"
+            },
+            {
+              "from": "dg",
+              "to": "tp",
+              "label": "periodic cyclic",
+              "style": "solid"
+            },
+            {
+              "from": "tp",
+              "to": "ncw",
+              "label": "weights",
+              "style": "solid"
+            },
+            {
+              "from": "hodge",
+              "to": "ncw",
+              "label": "Tate analogy",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Hodge Conjecture for Abelian Varieties** asserts that for every complex abelian variety $A$ and integer $p \\ge 0$, every rational Hodge class in $H^{2p}(A, \\mathbb{Q}) \\cap H^{p,p}(A)$ is a $\\mathbb{Q}$-linear combination of cohomology classes of algebraic cycles of codimension $p$. Because $H^*(A, \\mathbb{Q})$ is generated in degree $1$, the **Theory of Hodge, Mumford-Tate, and Lefschetz Groups** identifies the ring of all Hodge classes on all powers $A^k$ with the invariants of the Hodge group $\\mathrm{Hg}(A) \\subset \\mathrm{GL}(H^1(A, \\mathbb{Q}))$, turning a geometric problem into representation theory (and connecting to the Tate and Beilinson-Bloch-Kato conjectures via our arithmetic bridge).\n\nOver a finite field $k = \\mathbb{F}_q$, the **Noncommutative Weil Conjecture** replaces a smooth proper variety $X$ with a smooth proper $k$-linear dg category $\\mathcal{A}$ (linked via the bridge to differential graded categories) and replaces $\\ell$-adic cohomology with periodic topological cyclic homology $TP_0(\\mathcal{A})_{1/p}$ and $TP_1(\\mathcal{A})_{1/p}$. It conjectures that the cyclotomic Frobenius eigenvalues on $TP_0$ and $TP_1$ are algebraic numbers of complex modulus $1$ (after weight normalization). Crucially, the **Equivalence of Noncommutative and Classical Weil Conjectures** proves that for $\\mathcal{A} = \\operatorname{perf}_{\\mathrm{dg}}(X)$ of a smooth proper scheme $X$, $W_{\\mathrm{nc}}(\\operatorname{perf}_{\\mathrm{dg}}(X)) \\Leftrightarrow W(X)$ holds, placing Deligne's theorem cleanly inside a vast noncommutative framework.",
+        "entry_ids": [
+          "ag-hodge-conjecture-abelian-varieties",
+          "ag-mumford-tate-and-hodge-groups",
+          "ag-noncommutative-weil-conjecture",
+          "ag-equivalence-nc-classical-weil"
+        ],
+        "bridge_ids": [
+          "br-ag-019",
+          "br-ag-025"
+        ],
+        "paper_ids": [
+          "alg-geom/9709030",
+          "1808.00950"
+        ],
+        "worksheet": {
+          "title": "Hodge Classes & Noncommutative Zeta Functions",
+          "instructions": "Compute dimensions of Hodge classes on complex tori and relate weight-normalized Frobenius eigenvalues to classical Weil weights.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-hodge-dim-av",
+              "difficulty": "warm_up",
+              "prompt": "For a complex abelian variety $A$ of dimension $g = 2$ (an abelian surface), compute $\\dim H^{2}(A, \\mathbb{C})$ and the Hodge numbers $h^{2,0}, h^{1,1}, h^{0,2}$ using $H^k(A, \\mathbb{C}) = \\bigwedge^k (H^{1,0} \\oplus H^{0,1})$.",
+              "hint": "$\\dim H^{1,0} = \\dim H^{0,1} = 2$.",
+              "answer": "$\\dim H^2 = 6$, with $h^{2,0} = 1$, $h^{1,1} = 4$, $h^{0,2} = 1$.",
+              "worked_solution": "Step 1: $\\dim H^1(A, \\mathbb{C}) = 4$, so $\\dim H^2(A, \\mathbb{C}) = \\binom{4}{2} = 6$.\nStep 2: $H^{p,q} = \\bigwedge^p H^{1,0} \\otimes \\bigwedge^q H^{0,1}$, so $h^{2,0} = \\binom{2}{2}\\binom{2}{0} = 1$, $h^{1,1} = \\binom{2}{1}\\binom{2}{1} = 4$, and $h^{0,2} = \\binom{2}{0}\\binom{2}{2} = 1$. Check: $1 + 4 + 1 = 6$."
+            },
+            {
+              "problem_id": "prb-ag-lefschetz-group-vs-hg",
+              "difficulty": "core",
+              "prompt": "For a generic abelian surface $A$ ($\\operatorname{End}(A) = \\mathbb{Z}$), its Lefschetz group is $\\mathrm{Sp}_4$. How many linearly independent divisor classes (i.e. $H^{1,1} \\cap H^2(A, \\mathbb{Q})$) does a generic abelian surface carry, and why does every Hodge class in $H^{2,2}$ come from divisors?",
+              "hint": "A generic polarization $\\omega$ is fixed by $\\mathrm{Sp}_4$, and $H^4(A, \\mathbb{Q})$ is 1-dimensional.",
+              "answer": "$\\dim (H^{1,1} \\cap H^2(A, \\mathbb{Q})) = 1$ (spanned by the polarization class $\\omega$); $H^4(A, \\mathbb{Q})$ is spanned by $\\omega^2$.",
+              "worked_solution": "Step 1: Since $\\mathrm{Sp}_4$ fixes only a 1-dimensional subspace of $\\bigwedge^2 \\mathbb{Q}^4$ (spanned by the symplectic polarization form $\\omega$), $\\rho(A) = 1$.\nStep 2: The top cohomology $H^4(A, \\mathbb{Q}) = \\mathbb{Q} \\cdot \\omega^2$ is 1-dimensional and generated by the class of a point (or self-intersection of the divisor $\\omega$).\nStep 3: Thus the Hodge conjecture holds trivially for every abelian surface!"
+            },
+            {
+              "problem_id": "prb-ag-nc-weil-weights",
+              "difficulty": "stretch",
+              "prompt": "For a smooth proper scheme $X$ over $\\mathbb{F}_q$, the even periodic homology $TP_0(\\operatorname{perf}_{\\mathrm{dg}}(X))$ assembles the even cohomologies $\\bigoplus_j H^{2j}(X)$ twisted by Tate shifts $(-j)$ so that each piece is normalized by $q^{-j}$. Explain why this weight normalization turns Deligne's condition $|\\alpha| = q^j$ into the single condition $|\\tilde{\\alpha}| = 1$.",
+              "hint": "On $H^{2j}(X)$, the classical Frobenius eigenvalue has modulus $q^{(2j)/2} = q^j$.",
+              "answer": "Dividing the eigenvalues on $H^{2j}(X)$ by $q^j$ converts $|\\alpha| = q^j$ into $|\\alpha / q^j| = 1$, unifying all even degrees simultaneously.",
+              "worked_solution": "Step 1: In classical cohomology, $F^*$ acts on $H^{2j}(X, \\mathbb{Q}_\\ell)$ with eigenvalues of modulus $q^{(2j)/2} = q^j$.\nStep 2: The Bott-periodic functor $TP_0$ collapses all even degrees together via Tate twists $(j)$, which divide the Frobenius action on $H^{2j}$ by $q^j$.\nStep 3: Therefore the normalized eigenvalue $\\tilde{\\alpha} = \\alpha q^{-j}$ satisfies $|\\tilde{\\alpha}| = 1$ for every $j$ simultaneously, matching the statement of the noncommutative Weil conjecture."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-ag-perfectoid-and-complements",
+        "order_index": 4,
+        "title": "Perfectoid Tilting, p-Divisible Groups, and Birational Complements",
+        "summary": "See how Scholze's tilting functor converts mixed-characteristic p-adic geometry into characteristic p, and how boundedness of complements powers birational geometry.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Compute the tilt $K^\\flat$ of a perfectoid field such as $\\mathbb{Q}_p(p^{1/p^\\infty})^{\\wedge}$.",
+          "Explain the statement of the tilting equivalence and the de Rham comparison theorem for rigid-analytic varieties.",
+          "State the Boundedness of Complements theorem and explain its role in proving the BAB conjecture."
+        ],
+        "motivation": "Working over the $p$-adic field $\\mathbb{Q}_p$ feels frustrating because its characteristic is $0$ while its residue field $\\mathbb{F}_p$ has characteristic $p$, a split behavior known as *mixed characteristic*. Peter Scholze's breakthrough theory of perfectoid spaces builds a lossless bridge called *tilting* that transports geometric problems from mixed characteristic $(0, p)$ straight to equal characteristic $p$, where the Frobenius map works as a powerful symmetry.",
+        "common_example": {
+          "title": "Tilting the Perfectoid Field $K = \\mathbb{Q}_p(p^{1/p^\\infty})^\\wedge$",
+          "setup": "Adjoin all $p$-power roots of $p$ to $\\mathbb{Q}_p$ and complete $p$-adically to obtain $K$, with ring of integers $\\mathcal{O}_K$. Notice that Frobenius $x \\mapsto x^p$ is surjective on $\\mathcal{O}_K / p$.",
+          "steps": [
+            "Form the inverse limit along Frobenius: $\\mathcal{O}_K^\\flat = \\varprojlim_{x \\mapsto x^p} \\mathcal{O}_K / p$. An element is a compatible sequence $(x_0, x_1, x_2, \\dots)$ with $x_{n+1}^p \\equiv x_n \\pmod p$.",
+            "Define multiplication componentwise and addition via limits of $p$-th powers: this makes $\\mathcal{O}_K^\\flat$ a ring of *characteristic $p$*!",
+            "Spot the distinguished element $p^\\flat = (p, p^{1/p}, p^{1/p^2}, \\dots) \\in \\mathcal{O}_K^\\flat$ (reduced mod $p$ in each slot).",
+            "Identify the tilt: $\\mathcal{O}_K^\\flat \\cong \\mathbb{F}_p[[(p^\\flat)^{1/p^\\infty}]]$, and inverting $p^\\flat$ gives the characteristic-$p$ perfectoid field $K^\\flat \\cong \\mathbb{F}_p((t^{1/p^\\infty}))^\\wedge$!"
+          ],
+          "takeaway": "Tilting trades the awkward mixed-characteristic field $\\mathbb{Q}_p(p^{1/p^\\infty})^\\wedge$ for the clean characteristic-$p$ Laurent-series field $\\mathbb{F}_p((t^{1/p^\\infty}))^\\wedge$, without losing its étale site or Galois group."
+        },
+        "illustration": {
+          "title": "The Perfectoid Tilting Bridge",
+          "caption": "Tilting connects mixed-characteristic (0, p) perfectoid algebras and spaces canonically to characteristic-p counterparts, enabling p-adic Hodge comparison theorems and modern local Langlands.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "k",
+              "label": "Perfectoid Field K",
+              "sublabel": "char 0, e.g. Q_p(p^(1/p^∞))^",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.3,
+              "highlight": false
+            },
+            {
+              "id": "modp",
+              "label": "Mod-p Quotient O_K/p",
+              "sublabel": "Frob surjective",
+              "tier": 2,
+              "x": 0.4,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "lim",
+              "label": "lim_Frob O_K/p",
+              "sublabel": "char p ring O_K^♭",
+              "tier": 3,
+              "x": 0.66,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "kflat",
+              "label": "Tilt K^♭",
+              "sublabel": "char p: F_p((t^(1/p^∞)))^",
+              "tier": 4,
+              "x": 0.9,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "comp",
+              "label": "De Rham Comparison",
+              "sublabel": "H^i_et ⊗ B_dR ≅ H^i_dR ⊗ B_dR",
+              "tier": 3,
+              "x": 0.66,
+              "y": 0.74,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "k",
+              "to": "modp",
+              "label": "reduce",
+              "style": "solid"
+            },
+            {
+              "from": "modp",
+              "to": "lim",
+              "label": "inverse limit",
+              "style": "solid"
+            },
+            {
+              "from": "lim",
+              "to": "kflat",
+              "label": "invert p^♭",
+              "style": "solid"
+            },
+            {
+              "from": "kflat",
+              "to": "comp",
+              "label": "same étale site",
+              "style": "dashed"
+            }
+          ]
+        },
+        "body_markdown": "The **Theory of Perfectoid Spaces** rests on Huber's adic spaces and Scholze's **Tilting Equivalence for Perfectoid Algebras and Spaces**, which gives a canonical equivalence between perfectoid $K$-algebras and perfectoid $K^\\flat$-algebras via $R \\mapsto R^\\flat = (\\varprojlim_{\\mathrm{Frob}} R^\\circ / p)[1/p^\\flat]$. Because the equivalence preserves the étale site ($X_{\\text{ét}} \\simeq X^\\flat_{\\text{ét}}$), it transports fundamental problems from mixed characteristic to characteristic $p$, including the Hecke stacks and Fargues-Fontaine moduli spaces of the categorical arithmetic local Langlands program (see our bridge).\n\nUsing these tools, the **De Rham Comparison Theorem for Rigid-Analytic Varieties** proves that for a proper smooth rigid-analytic variety $X$ over a complete discretely valued extension $k/\\mathbb{Q}_p$, its $p$-adic étale cohomology $H^i_{\\text{ét}}(X_{\\bar{k}}, \\mathbb{Q}_p)$ is a de Rham representation of $\\operatorname{Gal}(\\bar{k}/k)$ recovering the filtered de Rham cohomology $H^i_{\\mathrm{dR}}(X)$.\n\nIn a completely different frontier of algebraic geometry, birational geometry, Birkar's **Boundedness of Complements** plays an analogous structural role: given a dimension $d$ and finite set $R \\subset [0, 1] \\cap \\mathbb{Q}$, there exists a *universal* integer $n = n(d, R)$ such that any log canonical pair $(X, B)$ of Fano type admits an $n$-complement $B^+ \\ge B$ with $n(K_X + B^+) \\sim 0$. This uniform bound was the decisive engine behind the proof of the BAB conjecture.",
+        "entry_ids": [
+          "ag-perfectoid-spaces-theory",
+          "ag-tilting-equivalence-perfectoid",
+          "ag-de-rham-comparison-rigid-analytic",
+          "ag-boundedness-of-complements"
+        ],
+        "bridge_ids": [
+          "br-ag-003"
+        ],
+        "paper_ids": [
+          "1303.5948",
+          "1801.00013"
+        ],
+        "worksheet": {
+          "title": "Perfectoid Tilting & Uniform Complements",
+          "instructions": "Work through the basic algebra of tilting and the meaning of $n$-complements on Fano varieties.",
+          "problems": [
+            {
+              "problem_id": "prb-ag-tilt-char-p",
+              "difficulty": "warm_up",
+              "prompt": "Show why the tilt $R^\\flat = \\varprojlim_{x \\mapsto x^p} R^\\circ / p$ is automatically of characteristic $p$, even when $R$ has characteristic $0$.",
+              "hint": "Add the constant sequence $(1, 1, 1, \\dots)$ to itself $p$ times in $R^\\circ / p$.",
+              "answer": "In $\\varprojlim_{\\mathrm{Frob}} R^\\circ/p$, the ring operations preserve the projection to $R^\\circ/p$, where $p \\cdot 1 = 0$, so $p = 0$ in $R^\\flat$.",
+              "worked_solution": "Step 1: The multiplicative monoid $\\varprojlim_{x \\mapsto x^p} R^\\circ/p$ inherits an addition $(x_n) + (y_n) = \\left(\\lim_{m \\to \\infty} (\\tilde{x}_{n+m} + \\tilde{y}_{n+m})^{p^m}\\right)_n$.\nStep 2: Applying this to $p$ copies of $1 = (1, 1, \\dots)$ gives $\\lim_{m \\to \\infty} p^{p^m} \\equiv 0 \\pmod p$ in every coordinate (since $p \\mid p^{p^m}$ for all $m \\ge 0$).\nStep 3: Hence $p = 0$ identically in $R^\\flat$, so $\\operatorname{char}(R^\\flat) = p$."
+            },
+            {
+              "problem_id": "prb-ag-complement-p1",
+              "difficulty": "core",
+              "prompt": "For $X = \\mathbb{P}^1$ with zero boundary $B = 0$, find a $1$-complement $B^+$ (i.e., an effective divisor $B^+$ with $K_{\\mathbb{P}^1} + B^+ \\sim 0$). Also find a $2$-complement with fractional coefficients in $\\{\\frac{1}{2}\\}$.",
+              "hint": "Recall $\\deg(K_{\\mathbb{P}^1}) = -2$.",
+              "answer": "A $1$-complement is $B^+ = [0] + [\\infty]$ (degree $2$); a $2$-complement is $B^+ = \\frac{1}{2}[0] + \\frac{1}{2}[1] + \\frac{1}{2}[\\infty] + \\frac{1}{2}[-1]$.",
+              "worked_solution": "Step 1: A $1$-complement satisfies $1 \\cdot (K_{\\mathbb{P}^1} + B^+) \\sim 0$, so $B^+$ must be an integral effective divisor of degree $2$, such as $B^+ = [0] + [\\infty]$.\nStep 2: A $2$-complement satisfies $2(K_{\\mathbb{P}^1} + B^+) \\sim 0$, so $2B^+$ is an integral effective divisor of degree $4$. Taking four distinct points with coefficient $\\frac{1}{2}$ each gives $B^+ = \\frac{1}{2}([0]+[1]+[\\infty]+[-1])$, which is klt and satisfies $2(K_{\\mathbb{P}^1} + B^+) \\sim 0$."
+            },
+            {
+              "problem_id": "prb-ag-tilt-etale-ramification",
+              "difficulty": "stretch",
+              "prompt": "Why does $\\mathbb{Q}_p$ itself fail to be a perfectoid field, whereas $K = \\mathbb{Q}_p(p^{1/p^\\infty})^\\wedge$ succeeds?",
+              "hint": "Check the two key axioms: non-discrete value group and surjectivity of Frobenius $x \\mapsto x^p$ on $\\mathcal{O}_K/p$.",
+              "answer": "$\\mathbb{Q}_p$ has a discrete value group $p^{\\mathbb{Z}}$ and contains no pseudo-uniformizer $\\varpi$ with $|p| \\le |\\varpi|^p < 1$, violating the non-discrete valuation axiom of perfectoid fields.",
+              "worked_solution": "Step 1: A perfectoid field must have a *non-discrete* rank-1 valuation (so there are elements of arbitrarily small positive valuation) and Frobenius must be surjective on $\\mathcal{O}_K/p$.\nStep 2: For $\\mathbb{Q}_p$, its value group is $p^{\\mathbb{Z}} \\cong \\mathbb{Z}$, which is discrete. It contains no element $\\varpi$ with $|p| \\le |\\varpi|^p < 1$ and no $p$-th roots of $p$.\nStep 3: Adjoining all $p$-power roots $p^{1/p^n}$ and completing gives a dense (non-discrete) value group $p^{\\mathbb{Z}[1/p]}$ and ensures Frobenius is surjective on $\\mathcal{O}_K/p$, making $K$ a perfectoid field."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1180 @@
+[
+  {
+    "course_id": "crs-lo-incompleteness-and-infinity",
+    "title": "Infinity, Provability & Incompleteness",
+    "subtitle": "From Cantor's uncountable continuum to Gödel's limits on formal arithmetic",
+    "description": "A rigorous undergraduate journey into the foundations of modern mathematical logic. Starting with Cantor's revolutionary proofs that the real line outstrips the natural numbers, we climb through weak and strong axiomatic theories of arithmetic (R, Q, and PA) to prove why any consistent, recursively axiomatized system strong enough for basic arithmetic is forever incomplete and unable to verify its own consistency.",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "course_level": "undergraduate",
+    "track": "Logic & Foundations",
+    "estimated_hours": 3.0,
+    "prerequisites_summary": "Comfort with mathematical proof by contradiction, induction, and basic set notation.",
+    "prerequisite_course_ids": [],
+    "learning_outcomes": [
+      "Reconstruct both Cantor's nested-interval proof (1873) and his diagonal argument (1891) for uncountability.",
+      "Compare the expressive and deductive strength of Theory R, Robinson Arithmetic Q, and Peano Arithmetic PA.",
+      "Explain the roles of arithmetization, fixed-point self-reference, and the Hilbert–Bernays–Löb derivability conditions in Gödel's theorems.",
+      "Articulate how algorithmic randomness (Chaitin) and finite combinatorics (Paris–Harrington) yield natural manifestations of incompleteness."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-lo-cantor-uncountability",
+        "order_index": 1,
+        "title": "Cantor's Nested Intervals & Diagonal Argument",
+        "summary": "Discover two landmark proofs that infinite sets come in strictly different sizes, separating the countable natural numbers from the continuum.",
+        "estimated_minutes": 40,
+        "learning_objectives": [
+          "Construct a nested sequence of closed intervals omitting every term of a proposed enumeration of the reals.",
+          "Apply Cantor's diagonalization principle to refute any bijection between $\\mathbb{N}$ and $\\{m, w\\}^{\\mathbb{N}}$.",
+          "Recognize why diagonalization works without relying on decimal expansions or completeness."
+        ],
+        "motivation": "For centuries, mathematicians treated infinity as a single undifferentiated horizon. Galileo even worried that comparing the sizes of infinite sets was paradoxical because the squares match one-to-one with all positive integers. In 1873, Georg Cantor shattered this assumption by proving that no list, however clever, can enumerate all real numbers. Eighteen years later he distilled the idea into a breathtakingly simple grid argument that echoes through Russell's paradox, Turing's halting problem, and Gödel's incompleteness theorems.",
+        "common_example": {
+          "title": "Diagonalizing a Toy List of Binary Sequences",
+          "setup": "Suppose someone claims to list all infinite sequences over $\\{0, 1\\}$ and hands you the first four rows: $E_1 = (0, 1, 0, 1, \\ldots)$, $E_2 = (1, 1, 0, 0, \\ldots)$, $E_3 = (0, 0, 0, 1, \\ldots)$, $E_4 = (1, 0, 1, 1, \\ldots)$.",
+          "steps": [
+            "Read off the diagonal entries $a_{k,k}$: $a_{1,1} = 0$, $a_{2,2} = 1$, $a_{3,3} = 0$, $a_{4,4} = 1$.",
+            "Flip every diagonal entry to define a new sequence $E_0$: $b_k = 1 - a_{k,k}$, giving $E_0 = (1, 0, 1, 0, \\ldots)$.",
+            "Check $E_0$ against any row $E_k$: at coordinate $k$, $E_0$ has $1 - a_{k,k} \\neq a_{k,k}$, so $E_0 \\neq E_k$ for every $k \\ge 1$.",
+            "Conclude that the list omitted $E_0$, so no countable enumeration can contain all binary sequences."
+          ],
+          "takeaway": "Diagonalization is purely combinatorial: instead of chasing a missing element indirectly, it manufactures a witness directly inside the coordinatewise negation of the diagonal."
+        },
+        "illustration": {
+          "title": "Nested Closed Intervals Avoiding an Enumeration",
+          "caption": "In Cantor's 1873 proof, each step shrinks the closed interval $I_k = [a_k, b_k]$ to exclude the enumerated point $r_k$. By completeness of $\\mathbb{R}$, the intersection contains a point missed by the entire list.",
+          "diagram_type": "number_line",
+          "points": [
+            {
+              "x": 0.0,
+              "label": "a0 = 0",
+              "highlight": false
+            },
+            {
+              "x": 0.18,
+              "label": "r1",
+              "highlight": true
+            },
+            {
+              "x": 0.3,
+              "label": "a1",
+              "highlight": false
+            },
+            {
+              "x": 0.44,
+              "label": "r2",
+              "highlight": true
+            },
+            {
+              "x": 0.56,
+              "label": "a2",
+              "highlight": false
+            },
+            {
+              "x": 0.62,
+              "label": "x* ∈ ∩Ik",
+              "highlight": true
+            },
+            {
+              "x": 0.68,
+              "label": "b2",
+              "highlight": false
+            },
+            {
+              "x": 0.82,
+              "label": "b1",
+              "highlight": false
+            },
+            {
+              "x": 1.0,
+              "label": "b0 = 1",
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            "Every I_{k+1} is a proper closed subinterval of I_k with r_{k+1} ∉ I_{k+1}",
+            "Completeness guarantees sup(a_k) ≤ inf(b_k) yields a real x* not in {r_n}"
+          ]
+        },
+        "body_markdown": "Cantor's first proof of the uncountability of the continuum (`lo-cantor-nested-interval-uncountability`, 1873) works directly on the real line $\\mathbb{R}$. Given any proposed sequence $(r_n)_{n \\ge 1}$ of real numbers, we begin with a closed interval $I_0 = [a_0, b_0]$ and inductively pick a closed subinterval $I_k = [a_k, b_k] \\subset (a_{k-1}, b_{k-1})$ that excludes $r_k$. (For instance, if $r_k$ lies inside the open interval $(a_{k-1}, b_{k-1})$, split the interval around $r_k$ and take a smaller closed subinterval in one of the two pieces.) Because $(a_k)$ is increasing and bounded above while $(b_k)$ is decreasing and bounded below, completeness of $\\mathbb{R}$ ensures that $x^* = \\sup_k a_k$ satisfies $x^* \\in I_k$ for all $k$. Thus $x^* \\neq r_k$ for every $k$, contradicting the assumption that $(r_n)$ listed all of $\\mathbb{R}$.\n\nIn 1891, Cantor published his second, even more general proof (`lo-cantor-diagonal-argument`). Replacing real numbers with infinite sequences $E = (x_1, x_2, \\ldots)$ over a two-symbol alphabet $\\{m, w\\}$, suppose $(E_\\nu)_{\\nu \\ge 1}$ is any countable list with $\\mu$-th entry $a_{\\mu,\\nu} \\in \\{m, w\\}$. Define $E_0 = (b_1, b_2, \\ldots)$ by flipping the diagonal: $b_\\nu = w$ if $a_{\\nu,\\nu} = m$, and $b_\\nu = m$ if $a_{\\nu,\\nu} = w$. Then $E_0$ differs from every $E_\\nu$ in coordinate $\\nu$. Unlike the 1873 proof, this requires neither order nor completeness. It works identically to show that the power set $\\mathcal{P}(X)$ always has strictly larger cardinality than $X$, establishing the infinite hierarchy of cardinalities.",
+        "entry_ids": [
+          "lo-cantor-nested-interval-uncountability",
+          "lo-cantor-diagonal-argument"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "math/0403288"
+        ],
+        "worksheet": {
+          "title": "Working with Uncountability & Diagonalization",
+          "instructions": "Complete all three problems. Justify every step clearly, especially when verifying that a constructed element lies outside the given list.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-cantor-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Consider the first three sequences $E_1 = (m, m, w, \\ldots)$, $E_2 = (w, m, m, \\ldots)$, $E_3 = (m, w, w, \\ldots)$ over $\\{m, w\\}$. Compute the first three terms of Cantor's diagonal sequence $E_0$ and verify explicitly that $E_0$ differs from $E_1, E_2, E_3$.",
+              "hint": "Read the diagonal entries $a_{1,1}, a_{2,2}, a_{3,3}$ and switch each $m \\leftrightarrow w$.",
+              "answer": "$(w, w, m, \\ldots)$",
+              "worked_solution": "The diagonal entries are $a_{1,1} = m$, $a_{2,2} = m$, and $a_{3,3} = w$. Flipping each symbol gives $b_1 = w$, $b_2 = w$, and $b_3 = m$, so $E_0 = (w, w, m, \\ldots)$. Comparing coordinates: $b_1 = w \\neq m = a_{1,1}$ so $E_0 \\neq E_1$; $b_2 = w \\neq m = a_{2,2}$ so $E_0 \\neq E_2$; and $b_3 = m \\neq w = a_{3,3}$ so $E_0 \\neq E_3$."
+            },
+            {
+              "problem_id": "prb-lo-cantor-core",
+              "difficulty": "core",
+              "prompt": "Prove using Cantor's diagonal argument (with no appeal to real numbers) that for any nonempty set $X$, there is no surjection $f : X \\to \\mathcal{P}(X)$.",
+              "hint": "Define the subset $D = \\{x \\in X : x \\notin f(x)\\}$ and suppose $D = f(x_0)$ for some $x_0 \\in X$.",
+              "answer": "If $f(x_0) = D$, then $x_0 \\in D \\iff x_0 \\notin D$, a contradiction.",
+              "worked_solution": "Suppose for contradiction that $f : X \\to \\mathcal{P}(X)$ is surjective. Define the diagonal subset $D = \\{x \\in X : x \\notin f(x)\\} \\subseteq X$. Since $f$ is surjective, there exists $x_0 \\in X$ with $f(x_0) = D$. Now ask whether $x_0 \\in D$. By definition of $D$, $x_0 \\in D \\iff x_0 \\notin f(x_0) \\iff x_0 \\notin D$, which is impossible. Therefore no surjection from $X$ onto $\\mathcal{P}(X)$ exists."
+            },
+            {
+              "problem_id": "prb-lo-cantor-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain precisely why applying Cantor's 1891 diagonal argument naively to decimal expansions of numbers in $[0, 1]$ requires extra care to avoid producing a different expansion of an already-listed number, and show how to fix it.",
+              "hint": "Think about terminating decimals versus repeating 9s, such as $0.5000\\ldots = 0.4999\\ldots$.",
+              "answer": "Avoid choosing digits $0$ and $9$ when constructing the diagonal number (e.g., flip to $4$ or $5$).",
+              "worked_solution": "Real numbers with terminating decimal expansions have two distinct representations, e.g., $0.5000\\ldots = 0.4999\\ldots$. If the diagonal procedure flips digits into $0$ or $9$, the resulting decimal string $d$ could differ from every row string yet still equal the same real number as a row ending in repeated $9$s or $0$s. To eliminate this ambiguity, define the $k$-th digit $b_k$ of $d$ by setting $b_k = 4$ if $a_{k,k} \\neq 4$, and $b_k = 5$ if $a_{k,k} = 4$. Because neither $4$ nor $5$ is $0$ or $9$, $d$ has a unique decimal representation in $(0, 1)$ and therefore cannot equal any real number represented by any row."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-fragments-of-arithmetic",
+        "order_index": 2,
+        "title": "From Theory R and Q to Peano Arithmetic",
+        "summary": "Chart the ladder of formal arithmetic systems and see how little is needed to represent all computable functions.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Distinguish the axioms of Theory R, Robinson Arithmetic Q, and Peano Arithmetic PA.",
+          "Explain why Q is finitely axiomatized yet cannot prove basic identities such as $0 + x = x$.",
+          "Connect the absence of induction in Q with its essential undecidability and role in Gödel's theorems."
+        ],
+        "motivation": "If you want to understand why mathematics cannot be completely captured by a single list of rules, it helps to ask: how weak can an axiom system be before it breaks? Most students assume you need calculus, set theory, or at least mathematical induction to trigger Gödelian phenomena. In fact, Tarski, Mostowski, and Robinson discovered in 1953 that a tiny system of seven axioms with no induction at all, and even a weaker non-finitely axiomatizable fragment called Theory R, already suffices to encode every computer program and guarantee undecidability.",
+        "common_example": {
+          "title": "Testing commutativity of addition in Q without induction",
+          "setup": "Robinson Arithmetic $\\mathrm{Q}$ defines addition recursively on the right: $x + 0 = x$ and $x + S(y) = S(x + y)$, with no induction axiom scheme.",
+          "steps": [
+            "Try proving $0 + n = n$ for a specific numeral like $S(S(0))$: $0 + S(S(0)) = S(0 + S(0)) = S(S(0 + 0)) = S(S(0))$. That succeeds in finitely many steps.",
+            "Now try proving $\\forall x\\,(0 + x = x)$ inside $\\mathrm{Q}$: construct a nonstandard model $\\mathbb{N} \\cup \\{a, b\\}$ with $S(a) = a$, $S(b) = b$, and addition defined so that $x + a = b$ and $x + b = a$ (in particular $0 + a = b \\neq a$).",
+            "Define $a + 0 = a$, $b + 0 = b$, $a + m = a$ and $b + m = b$ for all $m \\in \\mathbb{N}$, and $x + S(y) = S(x + y)$ (which holds since $S$ fixes $a, b$). Every axiom Q1–Q7 holds, yet $0 + a = b \\neq a$!",
+            "Because there is no induction to rule out such 'junk' elements, $\\mathrm{Q} \\not\\vdash \\forall x\\,(0 + x = x)$ even though $\\mathrm{Q}$ proves every single concrete instance $0 + \\overline{n} = \\overline{n}$."
+          ],
+          "takeaway": "$\\mathrm{Q}$ knows everything about individual standard numerals $\\overline{n}$, enough to run any algorithm, while remaining blind to universal patterns that require induction."
+        },
+        "illustration": {
+          "title": "Ladder of Formal Theories of Arithmetic",
+          "caption": "Ascending from Theory R to PA adds finite axiomatizability and the full induction scheme, while keeping essential undecidability present at every rung.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "r",
+              "label": "Theory R",
+              "sublabel": "Infinitely axiomatized, numeralwise complete",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.78,
+              "highlight": false
+            },
+            {
+              "id": "q",
+              "label": "Robinson Q",
+              "sublabel": "7 axioms (Q1–Q7), no induction",
+              "tier": 2,
+              "x": 0.4,
+              "y": 0.56,
+              "highlight": true
+            },
+            {
+              "id": "pa",
+              "label": "Peano Arithmetic PA",
+              "sublabel": "Q + full first-order induction",
+              "tier": 3,
+              "x": 0.65,
+              "y": 0.34,
+              "highlight": true
+            },
+            {
+              "id": "soa",
+              "label": "Second-Order SOA",
+              "sublabel": "Set quantifiers & Big Five",
+              "tier": 4,
+              "x": 0.86,
+              "y": 0.16,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "r",
+              "to": "q",
+              "label": "interpretable in",
+              "style": "solid"
+            },
+            {
+              "from": "q",
+              "to": "pa",
+              "label": "+ induction scheme",
+              "style": "solid"
+            },
+            {
+              "from": "pa",
+              "to": "soa",
+              "label": "+ set comprehension",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Every rung above (including R) is essentially undecidable",
+            "Q is finitely axiomatized, making it ideal for interpretability reductions"
+          ]
+        },
+        "body_markdown": "To calibrate where incompleteness begins, logicians study a tower of arithmetic theories in the language $\\{0, S, +, \\times\\}$. At the bottom sits **Theory R** (`lo-theory-r`), introduced in 1953 by Tarski, Mostowski, and Robinson. Theory R is not finitely axiomatizable; it consists of five simple axiom schemes asserting basic equalities and inequalities among concrete numerals $\\overline{n}$ (such as $\\overline{m} + \\overline{n} = \\overline{m+n}$, $\\overline{m} \\cdot \\overline{n} = \\overline{m \\cdot n}$, and $\\forall x\\,(x \\le \\overline{n} \\to x = \\overline{0} \\lor \\cdots \\lor x = \\overline{n})$). Remarkably, R already represents all recursive functions and is **essentially undecidable**: no consistent extension of R is decidable.\n\nJust above R lies **Robinson Arithmetic Q** (`lo-robinson-arithmetic-q`), which captures all of R using only seven finite axioms (Q1–Q7): $0$ is not a successor, $S$ is injective, every nonzero element is a successor (Q3), and the standard recursive equations for $+$ and $\\times$. Because Q has only finitely many axioms, any theory $T$ can be tested for essential undecidability simply by interpreting Q inside $T$. Finally, dropping Q3 (which becomes provable!) and adding the full first-order axiom scheme of mathematical induction yields **Peano Arithmetic** (`lo-peano-arithmetic`), the canonical formalization of elementary number theory and the union of its induction fragments $I\\Sigma_n$.",
+        "entry_ids": [
+          "lo-theory-r",
+          "lo-robinson-arithmetic-q",
+          "lo-peano-arithmetic"
+        ],
+        "bridge_ids": [],
+        "paper_ids": [
+          "2009.04887"
+        ],
+        "worksheet": {
+          "title": "Exploring Weak and Strong Arithmetic",
+          "instructions": "Analyze the differences between R, Q, and PA carefully. When disproving provability in Q, build an explicit countermodel.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-frag-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Using only the recursive axioms of Q ($x + 0 = x$ and $x + S(y) = S(x + y)$), write a step-by-step derivation proving $\\overline{1} + \\overline{2} = \\overline{3}$ (where $\\overline{1} = S(0)$, $\\overline{2} = S(S(0))$, $\\overline{3} = S(S(S(0)))$).",
+              "hint": "Unfold the second argument $\\overline{2} = S(\\overline{1})$ twice until you hit $0$.",
+              "answer": "$S(0) + S(S(0)) = S(S(0) + S(0)) = S(S(S(0) + 0)) = S(S(S(0)))$.",
+              "worked_solution": "Start with $\\overline{1} + \\overline{2} = S(0) + S(S(0))$. Apply $x + S(y) = S(x + y)$ with $x = S(0), y = S(0)$ to get $S(S(0) + S(0))$. Apply the same axiom with $x = S(0), y = 0$ to obtain $S(S(S(0) + 0))$. Finally apply $x + 0 = x$ to reach $S(S(S(0))) = \\overline{3}$."
+            },
+            {
+              "problem_id": "prb-lo-frag-core",
+              "difficulty": "core",
+              "prompt": "Why does PA not need Robinson's axiom Q3 ($\\forall x\\,(x \\neq 0 \\to \\exists y\\,x = S(y))$), even though Q3 must be stated explicitly in Q?",
+              "hint": "Apply the PA induction scheme to the formula $\\varphi(x) \\equiv (x = 0 \\lor \\exists y\\,x = S(y))$.",
+              "answer": "In PA, Q3 is a one-line theorem by induction on $x$.",
+              "worked_solution": "Let $\\varphi(x)$ be the formula $(x = 0 \\lor \\exists y\\,x = S(y))$. Base case: $\\varphi(0)$ holds trivially since $0 = 0$. Inductive step: assume $\\varphi(x)$; we must prove $\\varphi(S(x))$, i.e., $S(x) = 0 \\lor \\exists y\\,S(x) = S(y)$. Taking $y = x$ witnesses the second disjunct immediately (without even using the inductive hypothesis). By induction, PA proves $\\forall x\\,\\varphi(x)$, which is logically equivalent to Q3."
+            },
+            {
+              "problem_id": "prb-lo-frag-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why finite axiomatizability makes Robinson Arithmetic Q so convenient for proving undecidability of another theory $T$ via interpretability, whereas Theory R does not share this exact convenience directly.",
+              "hint": "Consider the single conjunction $\\bigwedge Q$ of all axioms of Q versus an infinite axiom scheme.",
+              "answer": "If $T$ interprets Q, then $T$ proves the finite conjunction of Q's 7 axioms, giving a uniform deduction-theorem reduction to Q's undecidability.",
+              "worked_solution": "Because Q has finitely many axioms $Q_1, \\ldots, Q_7$, its entire theory is captured by a single sentence $\\theta_Q = Q_1 \\land \\cdots \\land Q_7$. If $T$ interprets Q, then a finite fragment of $T$ suffices to prove the translations of all seven axioms. Since Q is essentially undecidable, no consistent extension of $T$ can be decidable (otherwise deciding the translated theorems of Q would decide Q itself), and checking interpretability requires verifying only 7 sentences rather than infinitely many axiom instances as in Theory R."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-godel-first-incompleteness",
+        "order_index": 3,
+        "title": "Gödel's First Incompleteness Theorem & Algorithmic Bounds",
+        "summary": "See how self-reference and computability turn arithmetic into a mirror that proves its own blind spots.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "State Gödel's First Incompleteness Theorem (G1) precisely, including its hypotheses of recursive axiomatizability and consistency.",
+          "Explain the semantic meaning of the Gödel sentence $G_T \\leftrightarrow \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$.",
+          "Connect G1 to computability and algorithmic complexity via Kleene's theorem and Chaitin's incompleteness theorem."
+        ],
+        "motivation": "In 1900, David Hilbert dreamed of placing all of mathematics on an unassailable axiomatic foundation that is complete, consistent, and decidable. Three decades later, a twenty-four-year-old Kurt Gödel proved that the first requirement collides head-on with arithmetic itself: any consistent, effectively listed set of axioms extending Peano Arithmetic leaves true statements about the natural numbers forever unprovable. Later, Alan Turing, Stephen Kleene, and Gregory Chaitin recast the same barrier as a fundamental limit on what computer programs can ever verify.",
+        "common_example": {
+          "title": "Tracing the Truth Value of the Gödel Sentence",
+          "setup": "By the Diagonal Lemma, any consistent recursively axiomatized extension $T$ of PA contains a sentence $G_T$ such that $T \\vdash G_T \\leftrightarrow \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$, where $\\mathrm{Pr}_T$ encodes provability in $T$.",
+          "steps": [
+            "Suppose $T \\vdash G_T$. Then $\\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$ is true and (being $\\Sigma_1^0$) provable in $T$, so $T \\vdash \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$.",
+            "By the fixed-point equivalence, $T \\vdash G_T$ also implies $T \\vdash \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$, contradicting the consistency of $T$. Hence $T \\not\\vdash G_T$.",
+            "Because $T \\not\\vdash G_T$, there is no proof code for $G_T$ in $\\mathbb{N}$, so the $\\Pi_1^0$ sentence $G_T$ is genuinely **true** in the standard model $\\mathbb{N}$.",
+            "If $T$ is $\\omega$-consistent (strengthened to simple consistency by Rosser in 1936), $T$ cannot prove $\\neg G_T$ either, because $\\neg G_T$ asserts the existence of a proof of $G_T$ which contradicts $T \\not\\vdash \\mathrm{Pr}_T(\\ulcorner \\overline{p} \\text{ proves } G_T \\urcorner)$ for every standard numeral $\\overline{p}$."
+          ],
+          "takeaway": "Any consistent, recursively axiomatized extension $T$ of PA contains a sentence $G_T$ that escapes paradox by replacing 'false' with 'unprovable'."
+        },
+        "illustration": {
+          "title": "Incompleteness via Proof Theory and Computability",
+          "caption": "Three roads lead to the same undecidability barrier: Gödel's self-referential sentence, Kleene's undecidable halting sets, and Chaitin's Kolmogorov complexity bound.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "q",
+              "label": "Robinson Q / PA",
+              "sublabel": "Represents all r.e. sets",
+              "tier": 1,
+              "x": 0.18,
+              "y": 0.5,
+              "highlight": false
+            },
+            {
+              "id": "g1",
+              "label": "Gödel G1",
+              "sublabel": "True Π₁⁰ sentence G_T",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.22,
+              "highlight": true
+            },
+            {
+              "id": "kleene",
+              "label": "Kleene's Theorem",
+              "sublabel": "Halting / r.e. separation",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.54,
+              "highlight": true
+            },
+            {
+              "id": "chaitin",
+              "label": "Chaitin's Theorem",
+              "sublabel": "Finite complexity ceiling L_T",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.84,
+              "highlight": true
+            },
+            {
+              "id": "kolm",
+              "label": "Kolmogorov K(x)",
+              "sublabel": "Shortest program length",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.68,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "q",
+              "to": "g1",
+              "label": "Diagonal Lemma",
+              "style": "solid"
+            },
+            {
+              "from": "q",
+              "to": "kleene",
+              "label": "Σ₁ completeness",
+              "style": "solid"
+            },
+            {
+              "from": "kleene",
+              "to": "chaitin",
+              "label": "incompressibility",
+              "style": "dashed"
+            },
+            {
+              "from": "chaitin",
+              "to": "kolm",
+              "label": "br-fa-019",
+              "style": "solid"
+            },
+            {
+              "from": "kleene",
+              "to": "kolm",
+              "label": "br-fa-020",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Any consistent r.e. extension of Q has a finite constant L_T limiting provable K(x) > L_T"
+          ]
+        },
+        "body_markdown": "**Gödel's First Incompleteness Theorem** (`lo-godel-first-incompleteness-theorem`, 1931) states that if $T$ is a recursively axiomatized, $\\omega$-consistent extension of Peano Arithmetic (or even of Q), then there exists a true $\\Pi_1^0$ sentence in $\\mathcal{L}(T)$ that is neither provable nor refutable in $T$. Notice that *every* hypothesis matters: the true theory $\\mathrm{Th}(\\mathbb{N})$ is complete and consistent, so it fails recursive axiomatizability; an inconsistent theory proves every sentence, so it fails consistency; and Presburger arithmetic (addition without multiplication) is complete, consistent, and decidable because it cannot code general computation.\n\nViewing incompleteness through computability reveals why the phenomenon is universal rather than a trick of syntax. Both Kleene's proof of incompleteness (`br-fa-020`) and **Chaitin's incompleteness theorem** (`br-fa-019`) link Gödel's barrier directly to the halting problem and Kolmogorov complexity $K(x)$ (the length of the shortest program that prints string $x$). Chaitin showed that for any consistent, recursively axiomatized extension $T$ of Q, there is a finite constant $L_T$ such that $T$ can never prove a lower bound of the form $K(x) > L_T$ for any string $x$, even though almost all long strings satisfy it! The proof echoes Berry's paradox: if $T$ could prove such bounds, a short program could enumerate all proofs of $T$ until it finds the first string $x$ proved to have $K(x) > L_T$, and then print $x$ using fewer than $L_T$ bits.",
+        "entry_ids": [
+          "lo-godel-first-incompleteness-theorem",
+          "lo-robinson-arithmetic-q"
+        ],
+        "bridge_ids": [
+          "br-fa-019",
+          "br-fa-020"
+        ],
+        "paper_ids": [
+          "2009.04887"
+        ],
+        "worksheet": {
+          "title": "Testing Hypotheses of Incompleteness",
+          "instructions": "Write precise arguments explaining which hypothesis of G1 applies or fails in each scenario.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-g1-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Why does the set of all true arithmetic sentences $\\mathrm{Th}(\\mathbb{N})$ not contradict Gödel's First Incompleteness Theorem?",
+              "hint": "Check whether $\\mathrm{Th}(\\mathbb{N})$ is recursively axiomatizable.",
+              "answer": "$\\mathrm{Th}(\\mathbb{N})$ is not recursively axiomatizable.",
+              "worked_solution": "By definition, $\\mathrm{Th}(\\mathbb{N})$ is consistent and complete (for every sentence $\\varphi$, either $\\mathbb{N} \\models \\varphi$ or $\\mathbb{N} \\models \\neg \\varphi$). Gödel's First Incompleteness Theorem applies only to recursively axiomatized theories extending Q (or PA). Thus G1 implies the contrapositive: $\\mathrm{Th}(\\mathbb{N})$ cannot be recursively axiomatized."
+            },
+            {
+              "problem_id": "prb-lo-g1-core",
+              "difficulty": "core",
+              "prompt": "Suppose $T$ is a consistent, recursively axiomatized extension of PA, and let $G_T$ be its Gödel sentence. Is the new theory $T' = T + \\neg G_T$ consistent? Is it $\\omega$-consistent?",
+              "hint": "Since $T \\not\\vdash G_T$, adding $\\neg G_T$ cannot create a contradiction. Next, check what $T'$ says about the proof code of $G_T$.",
+              "answer": "$T + \\neg G_T$ is consistent, but it is not $\\omega$-consistent.",
+              "worked_solution": "Because $T \\not\\vdash G_T$, by first-order logic $T' = T + \\neg G_T$ is consistent. However, $T'$ proves $\\neg G_T$, which is equivalent in $T$ to $\\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$, i.e., $\\exists p\\,\\mathrm{Proof}_T(p, \\ulcorner G_T \\urcorner)$. Yet for every standard natural number $n$, $n$ is not the Gödel number of a $T$-proof of $G_T$, and since $\\mathrm{Proof}_T$ is decidable, $T$ (and hence $T'$) proves $\\neg \\mathrm{Proof}_T(\\overline{n}, \\ulcorner G_T \\urcorner)$. Thus $T'$ proves an existential statement while refuting every numeral instance, so $T'$ is not $\\omega$-consistent."
+            },
+            {
+              "problem_id": "prb-lo-g1-stretch",
+              "difficulty": "stretch",
+              "prompt": "Use the intuition of Chaitin's incompleteness theorem to explain why the set of incompressible strings $\\{x : K(x) \\ge |x|\\}$ cannot be recursively enumerable.",
+              "hint": "Assume a Turing machine $M$ enumerates an infinite subset of incompressible strings, and construct a short program that outputs a string longer than the program itself.",
+              "answer": "If an r.e. list contained infinitely many incompressible strings, searching it for one of length $> |P|$ would compress that string, a contradiction.",
+              "worked_solution": "Suppose a Turing machine $M$ of description length $c$ enumerates infinitely many strings $x$ with $K(x) \\ge |x|$. Given any integer $L$, consider the program $P_L$ that runs $M$ and outputs the first string $x$ encountered with $|x| > L$. The length of $P_L$ is at most $c + O(\\log L)$ (to encode $M$ and $L$ in binary). For sufficiently large $L$, we have $c + O(\\log L) < L < |x|$, which implies $K(x) \\le |P_L| < |x|$, contradicting the incompressibility of $x$. Hence any r.e. subset of incompressible strings is finite."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-godel-second-and-independence",
+        "order_index": 4,
+        "title": "Consistency, Derivability & Natural Independence",
+        "summary": "Move from Gödel's unprovable consistency statement to genuinely combinatorial independence in Peano Arithmetic.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "List the three Hilbert–Bernays–Löb derivability conditions (D1–D3) and use them to prove Gödel's Second Incompleteness Theorem.",
+          "Explain why $G_T$ and $\\mathrm{Con}(T)$ are provably equivalent in $T$.",
+          "State the Paris–Harrington principle and contrast it with Gödel's metamathematical sentence."
+        ],
+        "motivation": "Skeptics initially hoped Gödel's First Incompleteness Theorem was merely a curiosity about self-referential sentences. Surely ordinary mathematics would never stumble over them! Gödel's Second Incompleteness Theorem destroyed that hope almost immediately by showing that a theory's own consistency statement $\\mathrm{Con}(T)$ is itself unprovable in $T$. Decades later, Jeff Paris and Leo Harrington went even further: they modified finite Ramsey theory by adding a single inequality, $|H| > \\min(H)$, to produce a natural, purely combinatorial theorem that is true in $\\mathbb{N}$ yet unprovable in Peano Arithmetic.",
+        "common_example": {
+          "title": "Deriving $T \\not\\vdash \\mathrm{Con}(T)$ from D1–D3",
+          "setup": "Define $\\mathrm{Con}(T) \\equiv \\neg \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner)$, where $\\mathrm{Pr}_T$ satisfies D1 ($T \\vdash \\varphi \\Rightarrow T \\vdash \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner)$), D2 (internal modus ponens), and D3 ($T \\vdash \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner) \\urcorner)$).",
+          "steps": [
+            "Start with the Gödel sentence equivalence $T \\vdash G_T \\leftrightarrow \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$ and its implication $T \\vdash G_T \\to (\\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\to \\bot)$.",
+            "Apply D1 and D2 inside $T$ to deduce $T \\vdash \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\to (\\mathrm{Pr}_T(\\ulcorner \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner))$.",
+            "Use D3 to eliminate the middle assumption, giving $T \\vdash \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner)$.",
+            "Take the contrapositive: $T \\vdash \\neg \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$, i.e., $T \\vdash \\mathrm{Con}(T) \\to G_T$. Since $T \\not\\vdash G_T$, we conclude $T \\not\\vdash \\mathrm{Con}(T)$."
+          ],
+          "takeaway": "Formalizing the proof of G1 inside $T$ itself immediately yields G2: if $T$ could prove its own consistency, it could prove $G_T$ and therefore become inconsistent."
+        },
+        "illustration": {
+          "title": "Structure of Gödel's Second Incompleteness Proof",
+          "caption": "The derivability conditions D1–D3 lift the proof of G1 inside the object theory $T$, linking $\\mathrm{Con}(T)$ directly to $G_T$ and opening the door to natural independence results like Paris–Harrington.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "d13",
+              "label": "HBL Conditions",
+              "sublabel": "D1, D2, D3 on Pr_T",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.35,
+              "highlight": false
+            },
+            {
+              "id": "diag",
+              "label": "Gödel Sentence G_T",
+              "sublabel": "G_T ↔ ¬Pr_T(⌈G_T⌉)",
+              "tier": 1,
+              "x": 0.16,
+              "y": 0.72,
+              "highlight": false
+            },
+            {
+              "id": "con",
+              "label": "Con(T) → G_T",
+              "sublabel": "provable inside T",
+              "tier": 2,
+              "x": 0.52,
+              "y": 0.52,
+              "highlight": true
+            },
+            {
+              "id": "g2",
+              "label": "Gödel G2",
+              "sublabel": "T ⊬ Con(T)",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.35,
+              "highlight": true
+            },
+            {
+              "id": "ph",
+              "label": "Paris–Harrington",
+              "sublabel": "implies Con(PA) over PA",
+              "tier": 3,
+              "x": 0.84,
+              "y": 0.72,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "d13",
+              "to": "con",
+              "label": "internalize G1",
+              "style": "solid"
+            },
+            {
+              "from": "diag",
+              "to": "con",
+              "label": "contrapositive",
+              "style": "solid"
+            },
+            {
+              "from": "con",
+              "to": "g2",
+              "label": "since T ⊬ G_T",
+              "style": "solid"
+            },
+            {
+              "from": "ph",
+              "to": "g2",
+              "label": "br-fa-018",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Any true sentence that implies Con(PA) over PA is automatically unprovable in PA"
+          ]
+        },
+        "body_markdown": "**Gödel's Second Incompleteness Theorem** (`lo-godel-second-incompleteness-theorem`) shows that no consistent, recursively axiomatized extension $T$ of PA can prove its own canonical consistency statement $\\mathrm{Con}(T)$. The proof runs remarkably cleanly once we abstract the three **Hilbert–Bernays–Löb derivability conditions** (`lo-hilbert-bernays-lob-derivability-conditions`): D1 (necessitation), D2 (distribution over implication), and D3 (internal positive introspection). Notice that the converse implication $T \\vdash G_T \\to \\mathrm{Con}(T)$ also holds, because if $T$ is inconsistent it proves everything including $G_T$, so formalizing that gives $\\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$.\n\nThis gives a powerful recipe for discovering *natural* independent statements: prove that a mathematical theorem implies $\\mathrm{Con}(\\mathrm{PA})$ inside PA, and G2 immediately forbids PA from proving it. The first celebrated combinatorial example is the **Paris–Harrington principle** (`lo-paris-harrington-principle`, 1977), a tiny strengthening of the finite Ramsey theorem: for all $m, n, c \\in \\omega$, there exists $N$ such that every $c$-coloring of $[N]^m$ admits a homogeneous subset $H \\subseteq N$ with $|H| \\ge n$ and $|H| > \\min(H)$ (*relatively large*). By infinite Ramsey theory it is true in $\\mathbb{N}$, yet it implies $\\mathrm{Con}(\\mathrm{PA})$ over PA and grows faster than every provably total computable function of PA (`br-fa-018`).",
+        "entry_ids": [
+          "lo-godel-second-incompleteness-theorem",
+          "lo-hilbert-bernays-lob-derivability-conditions",
+          "lo-paris-harrington-principle"
+        ],
+        "bridge_ids": [
+          "br-fa-018"
+        ],
+        "paper_ids": [
+          "2009.04887"
+        ],
+        "worksheet": {
+          "title": "Derivability Conditions & Independence",
+          "instructions": "Use only the derivability conditions D1–D3 and standard propositional logic inside $T$.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-g2-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Show using D1 and D2 that for any sentence $\\varphi$, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner)$ (formalized explosion).",
+              "hint": "Start with the propositional tautology $T \\vdash \\bot \\to \\varphi$.",
+              "answer": "Apply D1 to $\\bot \\to \\varphi$, then apply D2.",
+              "worked_solution": "In classical logic, $T \\vdash \\bot \\to \\varphi$ (ex falso quodlibet). By derivability condition D1, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\to \\varphi \\urcorner)$. By derivability condition D2, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\to \\varphi \\urcorner) \\to (\\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner))$. By modus ponens, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner)$."
+            },
+            {
+              "problem_id": "prb-lo-g2-core",
+              "difficulty": "core",
+              "prompt": "Use the previous result and the Gödel sentence equivalence to prove that $T \\vdash G_T \\to \\mathrm{Con}(T)$, completing the proof that $T \\vdash G_T \\leftrightarrow \\mathrm{Con}(T)$.",
+              "hint": "Contrapose $\\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$.",
+              "answer": "Contraposition gives $\\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\to \\neg \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner)$, i.e., $G_T \\to \\mathrm{Con}(T)$.",
+              "worked_solution": "Setting $\\varphi = G_T$ in formalized explosion yields $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$. Contraposing inside $T$ gives $T \\vdash \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner) \\to \\neg \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner)$. Since $T \\vdash G_T \\to \\neg \\mathrm{Pr}_T(\\ulcorner G_T \\urcorner)$ and $\\mathrm{Con}(T)$ is $\\neg \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner)$, transitivity yields $T \\vdash G_T \\to \\mathrm{Con}(T)$."
+            },
+            {
+              "problem_id": "prb-lo-g2-stretch",
+              "difficulty": "stretch",
+              "prompt": "Prove Löb's theorem sketch: if $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner) \\to \\varphi$, then $T \\vdash \\varphi$. Explain how G2 follows immediately by setting $\\varphi = \\bot$.",
+              "hint": "Apply the Diagonal Lemma to $\\psi \\leftrightarrow (\\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\to \\varphi)$.",
+              "answer": "If $T \\vdash \\mathrm{Con}(T)$, then $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\bot$, so Löb's theorem yields $T \\vdash \\bot$, contradicting consistency.",
+              "worked_solution": "Assume $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner) \\to \\varphi$. Let $\\psi$ satisfy $T \\vdash \\psi \\leftrightarrow (\\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\to \\varphi)$. By D1 and D2, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\to (\\mathrm{Pr}_T(\\ulcorner \\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner))$. Using D3, this simplifies to $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\to \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner)$. Combining with the hypothesis $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\varphi \\urcorner) \\to \\varphi$ gives $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner) \\to \\varphi$, hence $T \\vdash \\psi$. By D1, $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\psi \\urcorner)$, and by modus ponens $T \\vdash \\varphi$. Setting $\\varphi = \\bot$: if $T \\vdash \\mathrm{Con}(T)$, then $T \\vdash \\mathrm{Pr}_T(\\ulcorner \\bot \\urcorner) \\to \\bot$, so Löb's theorem gives $T \\vdash \\bot$, contradicting consistency."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "course_id": "crs-lo-univalent-and-categorical-foundations",
+    "title": "Categorical & Univalent Foundations",
+    "subtitle": "From membership-free sets and proofs-as-programs to Homotopy Type Theory and the multiverse",
+    "description": "A graduate survey of modern alternatives and extensions to ZFC set theory. We move from Lawvere's structural Elementary Theory of the Category of Sets (ETCS) and toposes, through the Curry–Howard correspondence and Martin-Löf dependent type theory, to Voevodsky's Univalence Axiom and homotopy levels, concluding with higher-order reverse mathematics and the set-theoretic multiverse.",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "course_level": "graduate",
+    "track": "Logic & Foundations",
+    "estimated_hours": 3.5,
+    "prerequisites_summary": "Graduate maturity in mathematical logic (incompleteness, models) plus basic category theory or algebraic topology.",
+    "prerequisite_course_ids": [
+      "crs-lo-incompleteness-and-infinity"
+    ],
+    "learning_outcomes": [
+      "Contrast membership-based foundations (ZFC) with structural, function-based foundations (ETCS and elementary toposes).",
+      "Translate propositions, proofs, and quantifiers into dependent types via the Curry–Howard correspondence.",
+      "Apply the hierarchy of homotopy levels (h-levels) and the Univalence Axiom to identify equivalent structures.",
+      "Navigate modern independence landscapes using higher-order reverse mathematics and the set-theoretic multiverse."
+    ],
+    "lessons": [
+      {
+        "lesson_id": "lsn-lo-etcs-and-toposes",
+        "order_index": 1,
+        "title": "Sets Without Membership: ETCS and Toposes",
+        "summary": "Axiomatize the universe of sets using only objects, functions, and composition, and watch internal logic emerge naturally.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Describe how ETCS replaces the global membership relation $\\in$ with functions $f : X \\to Y$ and composition.",
+          "Explain the defining role of the subobject classifier $\\Omega$ in an elementary topos.",
+          "Connect Lawvere–Tierney toposes to both Grothendieck sheaf toposes and categorical foundations."
+        ],
+        "motivation": "If you ask a working mathematician whether the number $\\pi$ is an element of $\\mathbb{R}^2$, they smile politely. The question is meaningless until you choose an encoding. Yet in ZFC set theory, the global membership predicate $\\in$ allows nonsensical questions like 'is $\\pi \\in 2$?' because every set is coded as a tree of empty sets. In 1964, F. William Lawvere proposed a structural cure: forget global membership and axiomatize the *category* of sets and functions directly.",
+        "common_example": {
+          "title": "Subsets as Characteristic Maps via $\\Omega$",
+          "setup": "In $\\mathbf{Set}$, let $\\Omega = \\{0, 1\\}$ be a two-element set with distinguished element $\\mathrm{true} : 1 \\to \\Omega$ picking out $1$.",
+          "steps": [
+            "Given any subset $A \\hookrightarrow X$, define its characteristic function $\\chi_A : X \\to \\Omega$ by $\\chi_A(x) = 1$ if $x \\in A$ and $0$ otherwise.",
+            "Form the pullback square of $\\chi_A : X \\to \\Omega$ along $\\mathrm{true} : 1 \\to \\Omega$; the pullback object is canonically isomorphic to $A$.",
+            "Conversely, every morphism $\\chi : X \\to \\Omega$ pulls back $\\mathrm{true}$ to a unique subobject $A \\hookrightarrow X$, establishing a bijection $\\mathrm{Sub}(X) \\cong \\mathrm{Hom}(X, \\Omega)$.",
+            "In a sheaf topos $\\mathrm{Sh}(T)$, the exact same universal property works with $\\Omega(U) = \\{\\text{open } V \\subseteq U\\}$, turning logic into Heyting (intuitionistic) logic!"
+          ],
+          "takeaway": "A subobject classifier turns subsets into functions, allowing logical truth values to vary continuously over a space."
+        },
+        "illustration": {
+          "title": "Pullback Characterization of the Subobject Classifier",
+          "caption": "In ETCS and every elementary topos, subobjects $A \\hookrightarrow X$ are in natural bijection with classifying arrows $\\chi_A : X \\to \\Omega$ making this square a pullback.",
+          "diagram_type": "commutative_flow",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "A",
+              "sublabel": "subobject",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.28,
+              "highlight": true
+            },
+            {
+              "id": "one",
+              "label": "1",
+              "sublabel": "terminal object",
+              "tier": 2,
+              "x": 0.72,
+              "y": 0.28,
+              "highlight": false
+            },
+            {
+              "id": "x",
+              "label": "X",
+              "sublabel": "ambient object",
+              "tier": 1,
+              "x": 0.25,
+              "y": 0.74,
+              "highlight": false
+            },
+            {
+              "id": "omega",
+              "label": "Ω",
+              "sublabel": "subobject classifier",
+              "tier": 2,
+              "x": 0.72,
+              "y": 0.74,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "one",
+              "label": "!",
+              "style": "solid"
+            },
+            {
+              "from": "a",
+              "to": "x",
+              "label": "mono i",
+              "style": "solid"
+            },
+            {
+              "from": "one",
+              "to": "omega",
+              "label": "true",
+              "style": "solid"
+            },
+            {
+              "from": "x",
+              "to": "omega",
+              "label": "∃! χ_A",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "ETCS = well-pointed elementary topos with a natural numbers object (NNO) and Choice"
+          ]
+        },
+        "body_markdown": "Lawvere's **Elementary Theory of the Category of Sets** (`lo-etcs`, 1964) axiomatizes sets using ten first-order axioms about objects (sets), arrows (functions), and composition. Elements of a set $X$ are simply functions $x : 1 \\to X$ from the terminal object $1$, so you can never ask whether $x \\in Y$ unless $x$ is already typed as an element of $X$ and compared via an embedding. Because it talks only about structural properties up to isomorphism, ETCS mirrors everyday mathematical practice far more closely than $\\in$-trees (`br-fa-013`).\n\nWhen Lawvere and Tierney later dropped the assumptions that distinguish $\\mathbf{Set}$ (two-valuedness, well-pointedness, and the Axiom of Choice), they arrived at the concept of an **elementary topos** (`lo-topos-theory`, 1972): a category with finite limits, exponentials (function spaces $Y^X$), and a subobject classifier $\\Omega$. Remarkably, Grothendieck's categories of sheaves on a topological space or site are all elementary toposes, unifying algebraic geometry, intuitionistic logic, and categorical set theory (`br-fa-015`). In fact, ETCS with a natural numbers object is equiconsistent with bounded Zermelo set theory, strong enough to formalize virtually all of ordinary mathematics.",
+        "entry_ids": [
+          "lo-etcs",
+          "lo-topos-theory"
+        ],
+        "bridge_ids": [
+          "br-fa-013",
+          "br-fa-015"
+        ],
+        "paper_ids": [
+          "1212.6543"
+        ],
+        "worksheet": {
+          "title": "Categorical Sets & Subobject Classifiers",
+          "instructions": "Work purely with arrows, composition, and universal properties.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-etcs-warmup",
+              "difficulty": "warm_up",
+              "prompt": "In the category $\\mathbf{Set}$, verify that the definition of a global element $x : 1 \\to X$ (where $1 = \\{\\star\\}$) puts arrows $1 \\to X$ in bijection with ordinary elements of $X$. What happens to composition $f \\circ x$?",
+              "hint": "Evaluate $x$ at the unique point $\\star \\in 1$.",
+              "answer": "$x \\mapsto x(\\star)$ is a bijection, and $(f \\circ x)(\\star) = f(x(\\star))$.",
+              "worked_solution": "Since $1 = \\{\\star\\}$ has exactly one element, a function $x : 1 \\to X$ is uniquely determined by the single value $x(\\star) \\in X$. Conversely, each $a \\in X$ defines the constant function $x_a(\\star) = a$. For any $f : X \\to Y$, $(f \\circ x_a)(\\star) = f(x_a(\\star)) = f(a)$, so composition with $f$ literally models function evaluation."
+            },
+            {
+              "problem_id": "prb-lo-etcs-core",
+              "difficulty": "core",
+              "prompt": "In an elementary topos, how is the logical operation of conjunction $\\land : \\Omega \\times \\Omega \\to \\Omega$ defined as a characteristic morphism using only the subobject classifier axiom?",
+              "hint": "Apply the subobject classifier to the arrow $\\langle \\mathrm{true}, \\mathrm{true} \\rangle : 1 \\to \\Omega \\times \\Omega$.",
+              "answer": "$\\land : \\Omega \\times \\Omega \\to \\Omega$ is the unique classifying map of the monomorphism $\\langle \\mathrm{true}, \\mathrm{true} \\rangle : 1 \\to \\Omega \\times \\Omega$.",
+              "worked_solution": "Since $1$ is terminal, any arrow $1 \\to \\Omega \\times \\Omega$ is a split monomorphism (hence a subobject). In particular, $\\langle \\mathrm{true}, \\mathrm{true} \\rangle : 1 \\hookrightarrow \\Omega \\times \\Omega$ represents the truth value pair $(\\mathrm{true}, \\mathrm{true})$. By the universal property of $\\Omega$, there is a unique arrow $\\land : \\Omega \\times \\Omega \\to \\Omega$ making $\\langle \\mathrm{true}, \\mathrm{true} \\rangle$ the pullback of $\\mathrm{true} : 1 \\to \\Omega$. In $\\mathbf{Set}$, this maps $(1, 1) \\mapsto 1$ and all other pairs to $0$."
+            },
+            {
+              "problem_id": "prb-lo-etcs-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the sheaf topos $\\mathrm{Sh}(\\mathbb{R})$ does not satisfy the Law of Excluded Middle ($P \\lor \\neg P = \\mathrm{true}$), using the open-set description of $\\Omega$.",
+              "hint": "Consider the open set $U = \\mathbb{R} \\setminus \\{0\\}$ and compute its pseudocomplement $\\neg U = \\mathrm{int}(\\mathbb{R} \\setminus U)$.",
+              "answer": "$U = \\mathbb{R} \\setminus \\{0\\}$ has $\\neg U = \\emptyset$, so $U \\cup \\neg U = \\mathbb{R} \\setminus \\{0\\} \\neq \\mathbb{R}$.",
+              "worked_solution": "In the Heyting algebra $\\mathcal{O}(\\mathbb{R})$ of open subsets of $\\mathbb{R}$, join is union $\\cup$ and negation is the interior of the complement: $\\neg U = \\mathrm{int}(\\mathbb{R} \\setminus U)$. For the open set $U = \\mathbb{R} \\setminus \\{0\\}$, its complement is the singleton $\\{0\\}$, whose interior is $\\emptyset$. Therefore $U \\lor \\neg U = U \\cup \\emptyset = \\mathbb{R} \\setminus \\{0\\} \\neq \\mathbb{R}$, the top element $\\mathrm{true}$. Thus excluded middle fails in $\\mathrm{Sh}(\\mathbb{R})$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-curry-howard-mltt",
+        "order_index": 2,
+        "title": "Propositions as Types & Martin-Löf Type Theory",
+        "summary": "Unify constructive logic, functional programming, and categorical semantics in a single dependent-type language.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Translate propositional connectives and quantifiers into type constructors ($A \\times B$, $A + B$, $A \\to B$, $\\Pi$, $\\Sigma$).",
+          "Explain how dependent types allow statements about values to be checked algorithmically.",
+          "Describe how Curry–Howard extends to cartesian closed categories (Lambek) and linear logic."
+        ],
+        "motivation": "In 1969, William Howard noticed something uncanny: if you write down the deduction rules of intuitionistic logic side by side with the typing rules of the simply typed $\\lambda$-calculus, they are *symbol-for-symbol identical*. A proof of $A \\to B$ *is* a program taking evidence of $A$ to evidence of $B$. Three years later, Per Martin-Löf expanded this correspondence to full predicate logic by allowing types to depend on values, laying the foundation for modern proof assistants like Lean, Coq, and Agda.",
+        "common_example": {
+          "title": "A Proof of $A \\to (B \\to A)$ as the $K$-Combinator",
+          "setup": "Under Curry–Howard, implication $A \\to B$ is the function type, and proving a theorem means constructing an inhabitant $t : T$.",
+          "steps": [
+            "To inhabit $A \\to (B \\to A)$, assume we are given a witness $a : A$.",
+            "We now need to inhabit $B \\to A$, so assume we are given a witness $b : B$.",
+            "Return the witness $a : A$ (discarding $b$).",
+            "In $\\lambda$-calculus notation, the proof term is $\\lambda a : A.\\,\\lambda b : B.\\,a$, whose type is exactly $A \\to (B \\to A)$."
+          ],
+          "takeaway": "Type-checking a program is literally verifying the correctness of a mathematical proof."
+        },
+        "illustration": {
+          "title": "The Curry–Howard–Lambek Rosetta Triangle",
+          "caption": "Intuitionistic logic, typed $\\lambda$-calculi, and cartesian closed categories form a tight three-way equivalence, with linear type theories refining the resource-sensitive branch.",
+          "diagram_type": "concept_graph",
+          "nodes": [
+            {
+              "id": "logic",
+              "label": "Intuitionistic Logic",
+              "sublabel": "Propositions & proofs",
+              "tier": 1,
+              "x": 0.2,
+              "y": 0.3,
+              "highlight": true
+            },
+            {
+              "id": "types",
+              "label": "Martin-Löf Type Theory",
+              "sublabel": "Dependent types Π, Σ, Id",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.72,
+              "highlight": true
+            },
+            {
+              "id": "ccc",
+              "label": "Cartesian Closed Cats",
+              "sublabel": "Objects & morphisms",
+              "tier": 1,
+              "x": 0.8,
+              "y": 0.3,
+              "highlight": false
+            },
+            {
+              "id": "lin",
+              "label": "Linear Type Theory",
+              "sublabel": "Symmetric monoidal closed",
+              "tier": 3,
+              "x": 0.82,
+              "y": 0.76,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "logic",
+              "to": "types",
+              "label": "Curry–Howard",
+              "style": "solid"
+            },
+            {
+              "from": "logic",
+              "to": "ccc",
+              "label": "Lambek (br-fa-005)",
+              "style": "solid"
+            },
+            {
+              "from": "types",
+              "to": "ccc",
+              "label": "internal language",
+              "style": "dashed"
+            },
+            {
+              "from": "lin",
+              "to": "types",
+              "label": "br-fa-010",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "Normalizing a proof term corresponds to Gentzen's cut elimination"
+          ]
+        },
+        "body_markdown": "The **Curry–Howard correspondence** (`lo-curry-howard-correspondence`) interprets the basic judgment $a : A$ simultaneously as '$a$ is a term of type $A$' and '$a$ is a proof of proposition $A$'. Conjunction $A \\land B$ becomes the product type $A \\times B$; disjunction $A \\lor B$ becomes the disjoint union $A + B$; implication $A \\to B$ becomes the function type $A \\to B$; and falsity $\\bot$ becomes the empty type $\\mathbf{0}$. Through Lambek's equivalence (`br-fa-005`), this two-way dictionary gains a third column in category theory (cartesian closed categories), and dropping weakening and contraction yields linear type theory matching symmetric monoidal closed categories (`br-fa-010`).\n\n**Martin-Löf Type Theory** (`lo-martin-lof-type-theory`, 1972) extends this dictionary to full constructive mathematics by introducing *dependent types*, families $B : A \\to \\mathcal{U}$ indexed by terms of another type. Universal quantification $\\forall x : A,\\,B(x)$ becomes the dependent function type $\\prod_{x:A} B(x)$, and existential quantification $\\exists x : A,\\,B(x)$ becomes the dependent pair type $\\sum_{x:A} B(x)$. Martin-Löf also introduced the **identity type** $\\mathrm{Id}_A(a, b)$, recording *witnesses* that $a$ and $b$ are equal. Because type checking is decidable, Martin-Löf type theory works as both a constructive foundation and a practical programming language for formal proof verification.",
+        "entry_ids": [
+          "lo-curry-howard-correspondence",
+          "lo-martin-lof-type-theory"
+        ],
+        "bridge_ids": [
+          "br-fa-005",
+          "br-fa-010"
+        ],
+        "paper_ids": [
+          "1210.5658"
+        ],
+        "worksheet": {
+          "title": "Constructing Proofs as Terms",
+          "instructions": "Write explicit $\\lambda$-terms for each proposition and verify that every variable's type matches.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-ch-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Write a proof term inhabiting the type $(A \\times B) \\to (B \\times A)$ (commutativity of conjunction) using projections $\\mathrm{fst}, \\mathrm{snd}$ and pairing $(\\cdot, \\cdot)$.",
+              "hint": "Take $p : A \\times B$ and return the swapped pair.",
+              "answer": "$\\lambda p : A \\times B.\\,(\\mathrm{snd}(p),\\, \\mathrm{fst}(p))$",
+              "worked_solution": "Assume $p : A \\times B$. Then $\\mathrm{fst}(p) : A$ and $\\mathrm{snd}(p) : B$. Forming the pair $(\\mathrm{snd}(p), \\mathrm{fst}(p))$ yields an inhabitant of $B \\times A$. Abstracting over $p$ gives $\\lambda p : A \\times B.\\,(\\mathrm{snd}(p), \\mathrm{fst}(p)) : (A \\times B) \\to (B \\times A)$."
+            },
+            {
+              "problem_id": "prb-lo-ch-core",
+              "difficulty": "core",
+              "prompt": "In Martin-Löf type theory, construct a proof term for the distributive/swapping law $\\left(\\sum_{x:A} \\prod_{y:B} R(x, y)\\right) \\to \\left(\\prod_{y:B} \\sum_{x:A} R(x, y)\\right)$ (in words: $\\exists x \\forall y\\,R(x,y) \\to \\forall y \\exists x\\,R(x,y)$).",
+              "hint": "Given $p = (a, f)$ with $a : A$ and $f : \\prod_{y:B} R(a, y)$, produce a function taking $y : B$ to a dependent pair.",
+              "answer": "$\\lambda p.\\,\\lambda y : B.\\,(\\mathrm{pr}_1(p),\\, \\mathrm{pr}_2(p)(y))$",
+              "worked_solution": "Let $p : \\sum_{x:A} \\prod_{y:B} R(x, y)$, so $\\mathrm{pr}_1(p) : A$ and $\\mathrm{pr}_2(p) : \\prod_{y:B} R(\\mathrm{pr}_1(p), y)$. Given any $y : B$, evaluating $\\mathrm{pr}_2(p)(y)$ produces a witness of $R(\\mathrm{pr}_1(p), y)$. Pairing it with $\\mathrm{pr}_1(p)$ gives $(\\mathrm{pr}_1(p), \\mathrm{pr}_2(p)(y)) : \\sum_{x:A} R(x, y)$. Abstracting over $y$ and $p$ completes the proof term."
+            },
+            {
+              "problem_id": "prb-lo-ch-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why the *converse* implication $\\left(\\prod_{y:B} \\sum_{x:A} R(x, y)\\right) \\to \\left(\\sum_{f:B \\to A} \\prod_{y:B} R(f(y), y)\\right)$ (the type-theoretic Axiom of Choice) is trivially provable in Martin-Löf type theory, whereas in set theory AC is independent of ZF.",
+              "hint": "In type theory, a witness of $\\prod_{y:B} \\sum_{x:A} R(x,y)$ already *is* a computable choice function outputting a pair $(a, r)$ for each $y$.",
+              "answer": "Define $f(y) = \\mathrm{pr}_1(g(y))$ and proof $\\lambda y.\\,\\mathrm{pr}_2(g(y))$; no non-constructive choice is needed because $\\Sigma$ carries explicit witnesses.",
+              "worked_solution": "Given $g : \\prod_{y:B} \\sum_{x:A} R(x, y)$, define the proof term $\\lambda g.\\,(\\lambda y.\\,\\mathrm{pr}_1(g(y)),\\,\\lambda y.\\,\\mathrm{pr}_2(g(y)))$. For each $y : B$, $g(y)$ is already a concrete pair consisting of an element $x : A$ and a proof of $R(x, y)$; projection extracts both directly. In ZF set theory, by contrast, $\\exists x\\,R(x,y)$ does not carry a canonical witness, so converting $\\forall y \\exists x$ into a function requires the non-constructive Axiom of Choice (which in HoTT is recovered only after propositional truncation $\\|\\sum\\|_{-1}$)."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-hott-univalence-hlevels",
+        "order_index": 3,
+        "title": "Homotopy Levels, Path Spaces & Univalence",
+        "summary": "Reimagine identity as a path in a space, stratify types by truncation level, and make equivalent structures literally equal.",
+        "estimated_minutes": 50,
+        "learning_objectives": [
+          "Interpret types as spaces, terms as points, and identity types $\\mathrm{Id}_A(a, b)$ as path spaces.",
+          "Classify contractible types, mere propositions, sets, and groupoids in the h-level hierarchy.",
+          "State Voevodsky's Univalence Axiom and explain why it yields function extensionality."
+        ],
+        "motivation": "In standard mathematics, two isomorphic groups, say $\\mathbb{Z}/2\\mathbb{Z}$ and $\\{+1, -1\\}$ under multiplication, are treated as 'the same' in spirit, yet formally they are distinct sets. Vladimir Voevodsky realized that intensional Martin-Löf type theory had already been hiding a geometric secret: an identity proof $p : \\mathrm{Id}_A(a, b)$ behaves like a continuous **path** from $a$ to $b$ in a topological space! Adding his Univalence Axiom turns this insight into a bold foundational principle: *equivalent structures are identical*.",
+        "common_example": {
+          "title": "Why the Booleans Have Two Distinct Self-Equivalences",
+          "setup": "Let $\\mathbf{2} = \\{\\mathrm{true}, \\mathrm{false}\\}$ be the two-element type in a univalent universe $\\mathcal{U}$.",
+          "steps": [
+            "List the equivalences $\\mathbf{2} \\simeq \\mathbf{2}$: there are exactly two, the identity $\\mathrm{id}$ and negation $\\mathrm{not}$.",
+            "By Univalence, the path space $\\mathrm{Id}_{\\mathcal{U}}(\\mathbf{2}, \\mathbf{2})$ is equivalent to $\\mathrm{WEq}(\\mathbf{2}, \\mathbf{2}) \\simeq \\mathbf{2}$.",
+            "Thus $\\mathbf{2}$ is equal to itself in *two* genuinely distinct ways, so the universe $\\mathcal{U}$ is not a set (h-level 2), because its identity types contain nontrivial paths!",
+            "Indeed, transporting a proposition along the path $\\mathrm{ua}(\\mathrm{not}) : \\mathbf{2} = \\mathbf{2}$ flips $\\mathrm{true}$ and $\\mathrm{false}$, proving that $\\mathcal{U}$ is at least a groupoid (h-level 3)."
+          ],
+          "takeaway": "Univalence turns symmetries of a structure into loops in the universe, explaining geometrically why isomorphic structures have identical structural properties."
+        },
+        "illustration": {
+          "title": "Types as Spaces and the Identity Path Space",
+          "caption": "In Homotopy Type Theory, terms $a, b : A$ are points, identity proofs $p, q : \\mathrm{Id}_A(a, b)$ are paths, and higher identity proofs $\\alpha : \\mathrm{Id}_{\\mathrm{Id}_A(a,b)}(p, q)$ are homotopies (2-paths).",
+          "diagram_type": "geometric_sketch",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "a : A",
+              "sublabel": "point",
+              "tier": 1,
+              "x": 0.2,
+              "y": 0.52,
+              "highlight": true
+            },
+            {
+              "id": "b",
+              "label": "b : A",
+              "sublabel": "point",
+              "tier": 1,
+              "x": 0.8,
+              "y": 0.52,
+              "highlight": true
+            },
+            {
+              "id": "p",
+              "label": "p : a = b",
+              "sublabel": "1-path",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.24,
+              "highlight": false
+            },
+            {
+              "id": "q",
+              "label": "q : a = b",
+              "sublabel": "1-path",
+              "tier": 2,
+              "x": 0.5,
+              "y": 0.8,
+              "highlight": false
+            },
+            {
+              "id": "alpha",
+              "label": "α : p = q",
+              "sublabel": "2-path (homotopy)",
+              "tier": 3,
+              "x": 0.5,
+              "y": 0.52,
+              "highlight": true
+            }
+          ],
+          "edges": [
+            {
+              "from": "a",
+              "to": "p",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "p",
+              "to": "b",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "a",
+              "to": "q",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "q",
+              "to": "b",
+              "label": "",
+              "style": "solid"
+            },
+            {
+              "from": "p",
+              "to": "alpha",
+              "label": "",
+              "style": "dashed"
+            },
+            {
+              "from": "alpha",
+              "to": "q",
+              "label": "",
+              "style": "dashed"
+            }
+          ],
+          "annotations": [
+            "h-level 0: contractible | h-level 1: hProp | h-level 2: hSet | h-level 3: groupoid"
+          ]
+        },
+        "body_markdown": "**Homotopy Type Theory** (`lo-homotopy-type-theory`) operationalizes Grothendieck's homotopy hypothesis (`br-fa-001`): types are interpreted as homotopy types (weak $\\infty$-groupoids), terms as points, dependent types as fibrations, and identity types $\\mathrm{Id}_A(a, b)$ as path spaces. Because paths can themselves have paths between them, types naturally carry a **homotopy level (h-level)** (`lo-h-levels`, `br-fa-003`): level $0$ types are contractible (equivalent to $\\mathbf{1}$), level $1$ types are mere propositions (any two inhabitants are equal), level $2$ types are sets (any two paths between points are equal), level $3$ types are groupoids, and so on.\n\nFor any universe $\\mathcal{U}$ of small types and $A, B : \\mathcal{U}$, path induction defines a canonical map $\\iota : \\mathrm{Id}_{\\mathcal{U}}(A, B) \\to \\mathrm{WEq}(A, B)$ sending reflexivity to the identity equivalence. Voevodsky's **Univalence Axiom** (`lo-univalence-axiom`) asserts that $\\iota$ is itself a weak equivalence: $(A =_{\\mathcal{U}} B) \\simeq (A \\simeq B)$. Surprisingly, univalence is powerful enough to *imply* **Function Extensionality** (`lo-function-extensionality`), which says that pointwise homotopic functions $f, g$ are equal, and guarantees that every property expressible in type theory is automatically invariant under equivalence.",
+        "entry_ids": [
+          "lo-homotopy-type-theory",
+          "lo-univalence-axiom",
+          "lo-h-levels",
+          "lo-function-extensionality"
+        ],
+        "bridge_ids": [
+          "br-fa-001",
+          "br-fa-003"
+        ],
+        "paper_ids": [
+          "1210.5658"
+        ],
+        "worksheet": {
+          "title": "Navigating h-Levels & Univalence",
+          "instructions": "Think geometrically: treat equality as a path and equivalence as a homotopy equivalence.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-hott-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Prove that the unit type $\\mathbf{1}$ (with unique constructor $\\star : \\mathbf{1}$) has h-level $0$ (is contractible).",
+              "hint": "Recall $A$ is contractible if there is a center $c : A$ and for every $x : A$ a path $c = x$.",
+              "answer": "Take center $c = \\star$; by $\\mathbf{1}$-induction, every $x : \\mathbf{1}$ satisfies $\\mathrm{refl}_\\star : \\star = x$.",
+              "worked_solution": "To show $\\mathbf{1}$ is contractible, we must inhabit $\\sum_{c:\\mathbf{1}} \\prod_{x:\\mathbf{1}} (c = x)$. Choose $c = \\star$. To inhabit $\\prod_{x:\\mathbf{1}} (\\star = x)$, apply the induction principle for $\\mathbf{1}$: it suffices to check the single case $x = \\star$, which is witnessed by $\\mathrm{refl}_\\star : \\star = \\star$. Thus $\\mathbf{1}$ has h-level $0$."
+            },
+            {
+              "problem_id": "prb-lo-hott-core",
+              "difficulty": "core",
+              "prompt": "Show that if a type $A$ is a mere proposition (h-level $1$), then $A$ is also a set (h-level $2$).",
+              "hint": "Recall that for $A$ of h-level $1$, every identity type $\\mathrm{Id}_A(a, b)$ is contractible (h-level $0$).",
+              "answer": "Every contractible type is a mere proposition, so $\\mathrm{Id}_A(a,b)$ is h-level $1$ for all $a, b : A$.",
+              "worked_solution": "A type $A$ has h-level $1$ iff for all $a, b : A$, there is a path $f(a, b) : a = b$. (Equivalently, $\\mathrm{Id}_A(a, b)$ is contractible.) To prove $A$ has h-level $2$, we must show that for any $a, b : A$ and any two paths $p, q : a = b$, there is a 2-path $p = q$. By contractibility of $\\mathrm{Id}_A(a, b)$, there is a center $c : a = b$ with paths $c = p$ and $c = q$. Composing the inverse of the first with the second yields $p = q$. Hence every proposition is a set."
+            },
+            {
+              "problem_id": "prb-lo-hott-stretch",
+              "difficulty": "stretch",
+              "prompt": "Assume the Univalence Axiom and consider two propositions $P, Q : \\mathrm{hProp}$. Prove that $(P =_{\\mathrm{hProp}} Q) \\simeq (P \\leftrightarrow Q)$ (propositional extensionality).",
+              "hint": "Show that for mere propositions $P$ and $Q$, a pair of maps $f : P \\to Q$ and $g : Q \\to P$ is automatically a weak equivalence.",
+              "answer": "Any maps $f : P \\to Q$ and $g : Q \\to P$ satisfy $g(f(x)) = x$ and $f(g(y)) = y$ automatically since $P, Q$ are h-level 1; apply Univalence.",
+              "worked_solution": "Given $f : P \\to Q$ and $g : Q \\to P$, for any $x : P$ both $g(f(x))$ and $x$ inhabit the mere proposition $P$, so there is automatically a path $g(f(x)) = x$. Symmetrically, $f(g(y)) = y$ for all $y : Q$. Thus $f$ is a weak equivalence, so $\\mathrm{WEq}(P, Q) \\simeq (P \\leftrightarrow Q)$ (using function extensionality to show the homotopy data is contractible). Finally, Univalence gives $(P =_{\\mathcal{U}} Q) \\simeq \\mathrm{WEq}(P, Q)$, and since being a mere proposition is a mere proposition, $(P =_{\\mathrm{hProp}} Q) \\simeq (P =_{\\mathcal{U}} Q) \\simeq (P \\leftrightarrow Q)$."
+            }
+          ]
+        }
+      },
+      {
+        "lesson_id": "lsn-lo-reverse-math-and-multiverse",
+        "order_index": 4,
+        "title": "Reverse Mathematics, Choice & the Set-Theoretic Multiverse",
+        "summary": "Measure the exact axiomatic strength of classical theorems and explore a plurality of set-theoretic universes.",
+        "estimated_minutes": 45,
+        "learning_objectives": [
+          "Order the 'Big Five' subsystems of second-order arithmetic by proof-theoretic strength.",
+          "Explain why uncountable Heine–Borel covers behave differently in higher-order reverse mathematics.",
+          "Articulate the motivation for Hamkins's set-theoretic multiverse and forcing extensions."
+        ],
+        "motivation": "After Gödel and Cohen proved that the Continuum Hypothesis is independent of ZFC, foundations faced a choice: search for one 'true' universe $V$ of sets, or embrace the fact that mathematical practice lives in a family of related models. Simultaneously, logicians launched **Reverse Mathematics**, asking not what axioms *can* prove, but which *minimal* axioms are *equivalent* to classical theorems like Heine–Borel or Bolzano–Weierstrass. Together, these programs turn incompleteness from a negative wall into a precision measuring instrument.",
+        "common_example": {
+          "title": "Countable vs. Uncountable Heine–Borel on $[0, 1]$",
+          "setup": "Compare two versions of compactness on $[0, 1]$: countable covers by rational open intervals vs. Cousin's uncountable canonical cover $\\bigcup_{x \\in [0,1]} (x - \\Psi(x), x + \\Psi(x))$ for $\\Psi : \\mathbb{R} \\to \\mathbb{R}^+$.",
+          "steps": [
+            "In second-order reverse mathematics, the countable Heine–Borel theorem for $[0, 1]$ is equivalent over $\\mathrm{RCA}_0$ to Weak König's Lemma ($\\mathrm{WKL}_0$), a relatively weak subsystem.",
+            "In higher-order reverse mathematics over $\\mathrm{RCA}_0^\\omega$, a gauge function $\\Psi : \\mathbb{R} \\to \\mathbb{R}^+$ is a genuine type-2 object with no assumed modulus of continuity.",
+            "Surprisingly, the uncountable Heine–Borel theorem (Cousin's lemma) is not provable in $\\mathrm{Z}_2^\\omega$ (full second-order arithmetic with classical logic in higher types) unless stronger choice/comprehension axioms like $\\mathrm{NCC}$ or $\\mathrm{BOOT}$ are brought in.",
+            "Thus a tiny change in how a cover is represented dramatically shifts its exact logical strength."
+          ],
+          "takeaway": "Reverse mathematics reveals that equivalent-looking formulations in everyday analysis can sit on completely different rungs of the axiomatic ladder."
+        },
+        "illustration": {
+          "title": "The Big Five Subsystems of Second-Order Arithmetic",
+          "caption": "Most theorems of classical analysis, combinatorics, and algebra calibrate cleanly to one of five canonical subsystems of second-order arithmetic, linearly ordered by deductive strength.",
+          "diagram_type": "step_ladder",
+          "nodes": [
+            {
+              "id": "rca",
+              "label": "RCA₀",
+              "sublabel": "Computable mathematics",
+              "tier": 1,
+              "x": 0.14,
+              "y": 0.82,
+              "highlight": false
+            },
+            {
+              "id": "wkl",
+              "label": "WKL₀",
+              "sublabel": "Compactness / Heine–Borel",
+              "tier": 2,
+              "x": 0.32,
+              "y": 0.66,
+              "highlight": true
+            },
+            {
+              "id": "aca",
+              "label": "ACA₀",
+              "sublabel": "Arithmetical comprehension",
+              "tier": 3,
+              "x": 0.5,
+              "y": 0.49,
+              "highlight": true
+            },
+            {
+              "id": "atr",
+              "label": "ATR₀",
+              "sublabel": "Transfinite recursion",
+              "tier": 4,
+              "x": 0.68,
+              "y": 0.32,
+              "highlight": false
+            },
+            {
+              "id": "pi11",
+              "label": "Π₁¹-CA₀",
+              "sublabel": "Hyperjump / Cantor–Bendixson",
+              "tier": 5,
+              "x": 0.86,
+              "y": 0.16,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "from": "rca",
+              "to": "wkl",
+              "label": "strictly stronger",
+              "style": "solid"
+            },
+            {
+              "from": "wkl",
+              "to": "aca",
+              "label": "strictly stronger",
+              "style": "solid"
+            },
+            {
+              "from": "aca",
+              "to": "atr",
+              "label": "strictly stronger",
+              "style": "solid"
+            },
+            {
+              "from": "atr",
+              "to": "pi11",
+              "label": "strictly stronger",
+              "style": "solid"
+            }
+          ],
+          "annotations": [
+            "Over RCA₀^ω, uncountable Heine–Borel escapes the classical Big Five hierarchy"
+          ]
+        },
+        "body_markdown": "Classical Reverse Mathematics calibrates theorems of ordinary mathematics against the **Big Five subsystems of second-order arithmetic** (`lo-big-five-subsystems-of-soa`): $\\mathrm{RCA}_0$ (recursive comprehension), $\\mathrm{WKL}_0$ (Weak König's Lemma), $\\mathrm{ACA}_0$ (arithmetical comprehension), $\\mathrm{ATR}_0$ (arithmetical transfinite recursion), and $\\Pi_1^1\\text{-}\\mathrm{CA}_0$. When the language is expanded to all finite types over $\\mathrm{RCA}_0^\\omega$, surprising phenomena emerge: the **uncountable Heine–Borel theorem** (Cousin's lemma, `lo-heine-borel-uncountable`, `br-fa-016`) and the weak countable choice principle **NCC** (`lo-ncc`) separate the strength of ordinary analysis from the countable coding conventions of second-order arithmetic.\n\nAt the very top of foundations sits the **set-theoretic multiverse view** (`lo-set-theoretic-multiverse-view`, Hamkins 2011). Rather than treating ZFC as an incomplete description of a single platonic universe $V$, the multiverse view holds that there are many equally legitimate set-theoretic universes, related by forcing extensions $W \\subseteq W[G]$, definable inner models like Gödel's $L$, and ground models studied in set-theoretic geology. Statements like the Continuum Hypothesis are then 'switchable' as one travels from one universe to another, turning independence into a rich geometry of mathematical worlds.",
+        "entry_ids": [
+          "lo-big-five-subsystems-of-soa",
+          "lo-heine-borel-uncountable",
+          "lo-ncc",
+          "lo-set-theoretic-multiverse-view"
+        ],
+        "bridge_ids": [
+          "br-fa-016"
+        ],
+        "paper_ids": [
+          "2006.01614",
+          "W1972672801"
+        ],
+        "worksheet": {
+          "title": "Reverse Mathematics & Multiverse Reasoning",
+          "instructions": "Support your comparisons with concrete definitions and standard equivalences.",
+          "problems": [
+            {
+              "problem_id": "prb-lo-rm-warmup",
+              "difficulty": "warm_up",
+              "prompt": "Why is $\\mathrm{RCA}_0$ considered the natural base theory of 'computable mathematics'?",
+              "hint": "Look at the comprehension axiom $\\Delta_1^0\\text{-}\\mathrm{CA}$ in $\\mathrm{RCA}_0$.",
+              "answer": "$\\Delta_1^0$-comprehension asserts the existence of exactly the recursive (computable) sets relative to parameters.",
+              "worked_solution": "By Post's theorem, a subset $X \\subseteq \\mathbb{N}$ is computable (recursive) if and only if both $X$ and its complement are computably enumerable, i.e., $X$ is $\\Delta_1^0$-definable. Because $\\mathrm{RCA}_0$ grants comprehension only for $\\Delta_1^0$ formulas (along with $\\Sigma_1^0$-induction), its minimal $\\omega$-model consists precisely of the computable subsets of $\\mathbb{N}$."
+            },
+            {
+              "problem_id": "prb-lo-rm-core",
+              "difficulty": "core",
+              "prompt": "Explain the difference between proving a theorem $T$ *from* $\\mathrm{ACA}_0$ versus *reversing* it (showing $\\mathrm{RCA}_0 \\vdash T \\to \\mathrm{ACA}_0$). Why is the reversal the key contribution of Reverse Mathematics?",
+              "hint": "Compare finding an upper bound on axiomatic strength with proving that the bound is tight.",
+              "answer": "A forward proof gives an upper bound; the reversal proves necessity, pinpointing the exact logical strength of $T$ relative to $\\mathrm{RCA}_0$.",
+              "worked_solution": "Showing $\\mathrm{ACA}_0 \\vdash T$ demonstrates only that $\\mathrm{ACA}_0$ is strong enough to prove $T$. It leaves open whether a weaker axiom (such as $\\mathrm{WKL}_0$ or $\\mathrm{RCA}_0$) would already suffice. Proving the reversal $\\mathrm{RCA}_0 + T \\vdash \\mathrm{ACA}_0$ establishes that every axiom of $\\mathrm{ACA}_0$ is *inevitably* hidden inside $T$ (modulo computable reasoning). Together, forward proof and reversal show $\\mathrm{RCA}_0 \\vdash T \\leftrightarrow \\mathrm{ACA}_0$."
+            },
+            {
+              "problem_id": "prb-lo-rm-stretch",
+              "difficulty": "stretch",
+              "prompt": "Explain why Cohen's forcing method supports the set-theoretic multiverse view for the Continuum Hypothesis (CH): starting from any countable transitive model $M$ of ZFC, what two extensions can be produced?",
+              "hint": "Mention adding $\\aleph_2$-many Cohen reals versus forcing with countable partial functions collapsing $\\mathfrak{c}$ to $\\aleph_1$.",
+              "answer": "One forcing extension makes CH true ($2^{\\aleph_0} = \\aleph_1$) and another makes CH false ($2^{\\aleph_0} \\ge \\aleph_2$), so CH is switchable across universes.",
+              "worked_solution": "Given a countable transitive model $M \\models \\mathrm{ZFC}$, forcing with the poset $\\mathrm{Add}(\\omega_1, 1)$ of countable partial functions from $\\omega_1$ to $\\mathcal{P}(\\omega)$ adds a bijection between $\\omega_1$ and $\\mathcal{P}^M(\\omega)$ without adding new reals, yielding a forcing extension $M[G_1] \\models \\mathrm{ZFC} + \\mathrm{CH}$. Conversely, forcing with $\\mathrm{Add}(\\omega, \\omega_2)$ (finite partial functions from $\\omega_2 \\times \\omega$ to $2$) preserves all cardinals and adds $\\aleph_2$-many distinct reals, producing $M[G_2] \\models \\mathrm{ZFC} + \\neg \\mathrm{CH}$. Because both extensions are legitimate models of ZFC sitting above $M$, the multiverse view treats CH as a property of the universe rather than a single absolute truth."
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

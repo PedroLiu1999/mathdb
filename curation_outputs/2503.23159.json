@@ -1,0 +1,2265 @@
+[
+  {
+    "entry_id": "co-halls-marriage-theorem",
+    "name": "Hall's Marriage Theorem",
+    "aliases": [
+      "Hall's Theorem",
+      "On representatives of subsets"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Transversal Theory",
+      "Graph Theory",
+      "Matchings",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D15",
+      "05C70"
+    ],
+    "statement_summary": "A finite tuple (T_1, ..., T_n) of subsets of a finite set S admits a system of distinct representatives (SDR) if and only if, for every 0 <= k <= n, the union of any k of the sets contains at least k elements of S. Equivalently, in a bipartite graph with bipartition {A, B}, there is a matching covering A if and only if every subset X of A has at least |X| neighbors in B.",
+    "originators": [
+      "Philip Hall"
+    ],
+    "year_formulated": 1935,
+    "resolution_details": "Proved by Philip Hall in 1935 by induction on n; equivalent results were proved earlier by Menger (1927), K\u00f6nig (1931), and Egerv\u00e1ry (1931). Efficient polynomial-time algorithms follow from Dinic (1970) and Edmonds\u2013Karp (1972).",
+    "related_entries": [
+      "K\u00f6nig's Theorem",
+      "Menger's Theorem",
+      "Dilworth's Theorem",
+      "Rado's Theorem",
+      "Birkhoff's Theorem",
+      "Aharoni\u2013Haxell Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[17] P. Hall, On representatives of subsets, J. Lond. Math. Soc. (1) 10 (1935), 26\u201331.",
+        "authors": "P. Hall",
+        "year": 1935,
+        "title": "On representatives of subsets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[22] G. A. Miller, On a method due to Galois, Quart. J. Math. 41 (1910), 382\u2013384.",
+        "authors": "G. A. Miller",
+        "year": 1910,
+        "title": "On a method due to Galois",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1779,
+        "y": 0.3224,
+        "width": 0.6418,
+        "height": 0.0567
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.3224,
+          "width": 0.6418,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.3405,
+          "width": 0.6416,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.3589,
+          "width": 0.3953,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 1.1 A necessary and sufficient condition for the existence of an SDR for a tuple (T1, . . . , Tn) of sets is that, for 0 \u2264 k \u2264 n, any k of the sets contain between them at least k elements of S.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1779,
+            "y": 0.3231,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1779,
+              "y": 0.3231,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-halls-theorem-defect-form",
+    "name": "Defect Form of Hall's Marriage Theorem",
+    "aliases": [
+      "Hall's theorem (defect form)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Transversal Theory",
+      "Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D15",
+      "05C70"
+    ],
+    "statement_summary": "Let (T_1, ..., T_n) be a family of subsets of S and d a positive integer such that any k sets (1 <= k <= n) contain between them at least k - d elements. Then there exists a partial system of distinct representatives of size n - d.",
+    "originators": [
+      "Philip Hall"
+    ],
+    "year_formulated": 1935,
+    "resolution_details": "Follows directly from the original form of Hall's theorem by adjoining d dummy elements to every set T_i, finding an SDR, and discarding sets represented by dummy elements.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "K\u00f6nig's Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[17] P. Hall, On representatives of subsets, J. Lond. Math. Soc. (1) 10 (1935), 26\u201331.",
+        "authors": "P. Hall",
+        "year": 1935,
+        "title": "On representatives of subsets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1779,
+        "y": 0.3224,
+        "width": 0.6413,
+        "height": 0.0383
+      },
+      "rects": [
+        {
+          "x": 0.2065,
+          "y": 0.3224,
+          "width": 0.6127,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.3405,
+          "width": 0.5205,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Part (iii) is the defect form of Hall\u2019s theorem. Though apparently more general, it is easily proved from the original form, as follows.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3412,
+            "y": 0.3224,
+            "width": 0.2585,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3412,
+              "y": 0.3224,
+              "width": 0.2585,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Defect Form of Hall's Marriage Theorem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.5201,
+            "y": 0.3224,
+            "width": 0.0797,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.5201,
+              "y": 0.3224,
+              "width": 0.0797,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3428,
+            "y": 0.3405,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3428,
+              "y": 0.3405,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-konig-egervary-theorem",
+    "name": "K\u00f6nig's Theorem",
+    "aliases": [
+      "K\u00f6nig\u2013Egerv\u00e1ry theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Bipartite Matching",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C70"
+    ],
+    "statement_summary": "In any finite bipartite graph, the maximum size of a matching is equal to the minimum size of a vertex cover. Equivalently, in matrix form, an n \u00d7 m matrix admits an injective map f with M_{i,f(i)} != 0 for all i if and only if any k rows contain nonzero entries in at least k columns.",
+    "originators": [
+      "D\u00e9nes K\u00f6nig",
+      "Jen\u0151 Egerv\u00e1ry"
+    ],
+    "year_formulated": 1931,
+    "resolution_details": "Proved in 1931 by K\u00f6nig and Egerv\u00e1ry; shown in Section 2 to be equivalent to Hall's marriage theorem (and its defect form).",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "Defect Form of Hall's Marriage Theorem",
+      "Menger's Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[19] D. K\u00a8onig, Graphen und Matrices, Mat. Fiz. Lapok 38 (1931), 116\u2013119.",
+        "authors": "D. K\u00f6nig",
+        "year": 1931,
+        "title": "Graphen und Matrices",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[10] E. Egerv\u00b4ary, Uber kombinatorische Eigenschaften von Matrizen, \u00a8 Mat. Fiz. Lapok 38 (1931), 16\u201328.",
+        "authors": "E. Egerv\u00e1ry",
+        "year": 1931,
+        "title": "\u00dcber kombinatorische Eigenschaften von Matrizen",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1779,
+        "y": 0.501,
+        "width": 0.6424,
+        "height": 0.0383
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.501,
+          "width": 0.6424,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.5192,
+          "width": 0.3295,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 2.2 The maximum size of a matching in a bipartite graph is equal to the minimum size of a vertex cover.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3403,
+            "y": 0.4299,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3403,
+              "y": 0.4299,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4534,
+            "y": 0.4299,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4534,
+              "y": 0.4299,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1779,
+            "y": 0.4481,
+            "width": 0.0503,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1779,
+              "y": 0.4481,
+              "width": 0.0503,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "1931"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mengers-theorem",
+    "name": "Menger's Theorem",
+    "aliases": [
+      "Menger's graph connectivity theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Graph Connectivity",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C40"
+    ],
+    "statement_summary": "In a graph, the maximum number of edge-disjoint paths between two vertices is equal to the minimum size of an edge cut separating those two vertices.",
+    "originators": [
+      "Karl Menger"
+    ],
+    "year_formulated": 1927,
+    "resolution_details": "Proved in 1927; implies Hall's marriage theorem by adding source and sink vertices connected to the two parts of a bipartite graph, and generalizes to the Max-Flow Min-Cut theorem for edge-weighted graphs.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "Max-Flow Min-Cut Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[21] K. Menger, Zur allgemeinen Kurventheorie, Fund. Math. 10 (1927), 96\u2013115.",
+        "authors": "K. Menger",
+        "year": 1927,
+        "title": "Zur allgemeinen Kurventheorie",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1779,
+        "y": 0.1601,
+        "width": 0.6103,
+        "height": 0.0202
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.1601,
+          "width": 0.6103,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 2.3 In a graph, the maximum number of edge-disjoint paths",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2065,
+            "y": 0.2968,
+            "width": 0.1587,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.2968,
+              "width": 0.1587,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Menger's Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1779,
+            "y": 0.1608,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1779,
+              "y": 0.1608,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2419,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2419,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1779,
+            "y": 0.1601,
+            "width": 0.6347,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.3087,
+              "y": 0.1601,
+              "width": 0.5039,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.1783,
+              "width": 0.5952,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "In a graph, the maximum number of edge-disjoint paths between two vertices is equal to the minimum size of an edge cut separating those two vertices."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-max-flow-min-cut-theorem",
+    "name": "Max-Flow Min-Cut Theorem",
+    "aliases": [
+      "Max-flow Min-cut Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Network Flows",
+      "Combinatorial Optimization",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "90C35",
+      "05C21"
+    ],
+    "statement_summary": "An edge-weighted generalization of Menger's theorem equating maximum flow and minimum cut capacity in a network, closely linked to linear programming duality.",
+    "originators": [
+      "Lester R. Ford Jr.",
+      "Delbert R. Fulkerson"
+    ],
+    "year_formulated": 1956,
+    "resolution_details": "Proved by Ford and Fulkerson (1956); used by Dinic (1970) and Edmonds and Karp (1972) to produce polynomial-time algorithms for finding SDRs in Hall's theorem.",
+    "related_entries": [
+      "Menger's Theorem",
+      "Hall's Marriage Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[15] L. R. Ford Jr. and D. R. Fulkerson, Maximal flow through a network, Canad. J. Math. 8 (1956), 399\u2013404.",
+        "authors": "L. R. Ford Jr. and D. R. Fulkerson",
+        "year": 1956,
+        "title": "Maximal flow through a network",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[7] E. A. Dinic, Algorithm for solution of a problem of maximum flow in a network with power estimation, Soviet Math. (Doklady) 11 (1970), 1277\u20131280.",
+        "authors": "E. A. Dinic",
+        "year": 1970,
+        "title": "Algorithm for solution of a problem of maximum flow in a network with power estimation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[9] J. Edmonds and R. M. Karp, Theoretical improvements in algorithmic efficiency for network flow problems J. ACM 19 (1972), 248\u2013264.",
+        "authors": "J. Edmonds and R. M. Karp",
+        "year": 1972,
+        "title": "Theoretical improvements in algorithmic efficiency for network flow problems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1779,
+        "y": 0.3149,
+        "width": 0.6414,
+        "height": 0.0383
+      },
+      "rects": [
+        {
+          "x": 0.2316,
+          "y": 0.3149,
+          "width": 0.5877,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.3331,
+          "width": 0.6414,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "From this, it is a small step to the Max-flow Min-cut Theorem, for edge-weighted graphs, and so to the Duality Theorem of linear programming.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5438,
+            "y": 0.3149,
+            "width": 0.1582,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.5438,
+              "y": 0.3149,
+              "width": 0.1582,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5444,
+              "y": 0.3331,
+              "width": 0.0797,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "co-max-flow-min-cut-theorem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5438,
+            "y": 0.3149,
+            "width": 0.1582,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.5438,
+              "y": 0.3149,
+              "width": 0.1582,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5444,
+              "y": 0.3331,
+              "width": 0.0797,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Max-Flow Min-Cut Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5444,
+            "y": 0.3331,
+            "width": 0.0797,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.5444,
+              "y": 0.3331,
+              "width": 0.0797,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2419,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2419,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-dilworths-theorem",
+    "name": "Dilworth's Theorem",
+    "aliases": [
+      "Dilworth's chain decomposition theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Order Theory",
+      "Posets",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "06A07"
+    ],
+    "statement_summary": "If the largest antichain in a finite partially ordered set P has cardinality m, then P is the union of m chains.",
+    "originators": [
+      "Robert P. Dilworth"
+    ],
+    "year_formulated": 1950,
+    "resolution_details": "Proved in 1950; implies Hall's marriage theorem and can conversely be derived from it. Asserts that the incomparability graph of a finite poset is perfect.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "Weak Perfect Graph Theorem",
+      "Strong Perfect Graph Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[6] R. P. Dilworth, A decomposition theorem for partially ordered sets, Ann. Math., 51 (1950), 161\u2013166.",
+        "authors": "R. P. Dilworth",
+        "year": 1950,
+        "title": "A decomposition theorem for partially ordered sets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1779,
+        "y": 0.5524,
+        "width": 0.6416,
+        "height": 0.0385
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.5524,
+          "width": 0.6416,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.5707,
+          "width": 0.4055,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 3.1 If the largest antichain in a finite partially ordered set P has cardinality m, then P is the union of m chains.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3334,
+            "y": 0.7255,
+            "width": 0.1738,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3334,
+              "y": 0.7255,
+              "width": 0.1738,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Dilworth's Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1779,
+            "y": 0.5531,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1779,
+              "y": 0.5531,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3626,
+            "y": 0.4705,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3626,
+              "y": 0.4705,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1779,
+            "y": 0.5524,
+            "width": 0.6416,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.3087,
+              "y": 0.5524,
+              "width": 0.5108,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.5707,
+              "width": 0.4055,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "If the largest antichain in a finite partially ordered set P has cardinality m, then P is the union of m chains."
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2028,
+            "y": 0.4705,
+            "width": 0.0503,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2028,
+              "y": 0.4705,
+              "width": 0.0503,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "1950"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-weak-perfect-graph-theorem",
+    "name": "Weak Perfect Graph Theorem",
+    "aliases": [
+      "Weak perfect graph conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Perfect Graphs",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C17"
+    ],
+    "statement_summary": "The complement of a perfect graph (a finite graph in which every induced subgraph has clique number equal to chromatic number) is also perfect.",
+    "originators": [
+      "Claude Berge"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "Proved by L\u00e1szl\u00f3 Lov\u00e1sz in 1972.",
+    "related_entries": [
+      "Strong Perfect Graph Theorem",
+      "Dilworth's Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[3] C. Berge, Perfect graphs, Six Papers on Graph Theory, Indian Statistical Institute, Calcutta, 1963, pp. 1\u201321.",
+        "authors": "C. Berge",
+        "year": 1963,
+        "title": "Perfect graphs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[20] L. Lov\u00b4asz, Normal hypergraphs and the perfect graph conjecture, Discrete Math. 2 (1972), 253\u2013267.",
+        "authors": "L. Lov\u00e1sz",
+        "year": 1972,
+        "title": "Normal hypergraphs and the perfect graph conjecture",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2258,
+        "y": 0.3368,
+        "width": 0.5765,
+        "height": 0.0202
+      },
+      "rects": [
+        {
+          "x": 0.2258,
+          "y": 0.3368,
+          "width": 0.5765,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "The weak conjecture: The complement of a perfect graph is perfect.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2689,
+            "y": 0.4349,
+            "width": 0.0919,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2689,
+              "y": 0.4349,
+              "width": 0.0919,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4014,
+            "y": 0.4349,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4014,
+              "y": 0.4349,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1779,
+            "y": 0.1601,
+            "width": 0.641,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.1601,
+              "width": 0.6124,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.1783,
+              "width": 0.386,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "The complement of a perfect graph (a finite graph in which every induced subgraph has clique number equal to chromatic number) is also perfect."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-strong-perfect-graph-theorem",
+    "name": "Strong Perfect Graph Theorem",
+    "aliases": [
+      "Strong perfect graph conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Perfect Graphs",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C17"
+    ],
+    "statement_summary": "A finite graph is perfect if and only if it has no induced subgraph that is a cycle of odd length greater than 3 or the complement of one.",
+    "originators": [
+      "Claude Berge"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "Proved by Chudnovsky, Robertson, Seymour, and Thomas in 2006.",
+    "related_entries": [
+      "Weak Perfect Graph Theorem",
+      "Dilworth's Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[3] C. Berge, Perfect graphs, Six Papers on Graph Theory, Indian Statistical Institute, Calcutta, 1963, pp. 1\u201321.",
+        "authors": "C. Berge",
+        "year": 1963,
+        "title": "Perfect graphs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[5] M. Chudnovsky, N. Robertson, P. Seymour and R. Thomas, The strong perfect graph theorem, Ann. Math. 164 (2006), 51\u2013229.",
+        "authors": "M. Chudnovsky, N. Robertson, P. Seymour and R. Thomas",
+        "year": 2006,
+        "title": "The strong perfect graph theorem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2258,
+        "y": 0.3677,
+        "width": 0.5935,
+        "height": 0.0567
+      },
+      "rects": [
+        {
+          "x": 0.2258,
+          "y": 0.3677,
+          "width": 0.5935,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2258,
+          "y": 0.3859,
+          "width": 0.5935,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2258,
+          "y": 0.4042,
+          "width": 0.1689,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "The strong conjecture: A graph is perfect if and only if it has no induced subgraph which is a cycle of odd length greater than 3 or the complement of one.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2689,
+            "y": 0.4349,
+            "width": 0.0919,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2689,
+              "y": 0.4349,
+              "width": 0.0919,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4014,
+            "y": 0.4349,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4014,
+              "y": 0.4349,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2258,
+            "y": 0.3677,
+            "width": 0.5935,
+            "height": 0.0567
+          },
+          "rects": [
+            {
+              "x": 0.4356,
+              "y": 0.3677,
+              "width": 0.3837,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2258,
+              "y": 0.3859,
+              "width": 0.5935,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2258,
+              "y": 0.4042,
+              "width": 0.1689,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "A finite graph is perfect if and only if it has no induced subgraph that is a cycle of odd length greater than 3 or the complement of one."
+        },
+        "resolution_details": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1779,
+            "y": 0.4349,
+            "width": 0.6413,
+            "height": 0.0567
+          },
+          "rects": [
+            {
+              "x": 0.4014,
+              "y": 0.4349,
+              "width": 0.0907,
+              "height": 0.0202
+            },
+            {
+              "x": 0.495,
+              "y": 0.4531,
+              "width": 0.3242,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.4715,
+              "width": 0.1224,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Proved by Chudnovsky, Robertson, Seymour, and Thomas in 2006."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rados-theorem",
+    "name": "Rado's Theorem",
+    "aliases": [
+      "Rado's matroid theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Matroid Theory",
+      "Transversal Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05B35",
+      "05D15"
+    ],
+    "statement_summary": "A collection (T_1, ..., T_n) of subsets of the ground set of a matroid (E, I) has a system of independent representatives if and only if for all 0 <= k <= n and any k indices i_1, ..., i_k, the rank of the union T_{i_1} \u222a ... \u222a T_{i_k} is at least k.",
+    "originators": [
+      "Richard Rado"
+    ],
+    "year_formulated": 1942,
+    "resolution_details": "Generalizes Hall's marriage theorem to matroids. Dominic Welsh (1970) showed that many important matroid results, including Edmonds' matroid union theorem, follow from Rado's theorem.",
+    "related_entries": [
+      "Hall's Marriage Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[24] R. Rado, A theorem on independence relations, Quart. J. Math. Oxford 13 (1942), 83\u201389.",
+        "authors": "R. Rado",
+        "year": 1942,
+        "title": "A theorem on independence relations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[26] D. J. A. Welsh, On matroid theorems of Edmonds and Rado, J. Lond. Math. Soc. (2) 2 (1970), 251\u2013256.",
+        "authors": "D. J. A. Welsh",
+        "year": 1970,
+        "title": "On matroid theorems of Edmonds and Rado",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1779,
+        "y": 0.2487,
+        "width": 0.6443,
+        "height": 0.0385
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.2487,
+          "width": 0.6443,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.2667,
+          "width": 0.1473,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Theorem 4.1 Let (T1, . . . , Tn) be a collection of subsets of the ground set of a matroid (E, I).",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2787,
+            "y": 0.1601,
+            "width": 0.2768,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2787,
+              "y": 0.1601,
+              "width": 0.0504,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4271,
+              "y": 0.1601,
+              "width": 0.1283,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Rado's Theorem"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.481,
+            "y": 0.1601,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.481,
+              "y": 0.1601,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.6283,
+            "y": 0.2148,
+            "width": 0.0673,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.6283,
+              "y": 0.2148,
+              "width": 0.0673,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2065,
+            "y": 0.3784,
+            "width": 0.6129,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.3784,
+              "width": 0.1326,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3752,
+              "y": 0.3784,
+              "width": 0.4048,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2181,
+              "y": 0.3966,
+              "width": 0.0828,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3495,
+              "y": 0.3966,
+              "width": 0.47,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Generalizes Hall's marriage theorem to matroids. Dominic Welsh (1970) showed that many important matroid results, including Edmonds' matroid union theorem, follow from Rado's theorem."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-birkhoff-theorem-doubly-stochastic",
+    "name": "Birkhoff's Theorem",
+    "aliases": [
+      "Birkhoff\u2013von Neumann theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Combinatorial Matrix Theory",
+      "Convex Polytopes",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "15B51",
+      "05D15"
+    ],
+    "statement_summary": "The convex hull of the set of n \u00d7 n permutation matrices is equal to the set of n \u00d7 n doubly stochastic matrices (non-negative matrices whose row and column sums are all equal to 1).",
+    "originators": [
+      "Garrett Birkhoff"
+    ],
+    "year_formulated": 1946,
+    "resolution_details": "Proved by induction on the number of non-zero entries of a doubly stochastic matrix using the matrix form of Hall's marriage theorem.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "van der Waerden Conjecture"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[4] G. Birkhoff, Tres observaciones sobre el algebra lineal, Univ. Nac. Tucum\u00b4an. Revista A. 5 (1946), 147\u2013151.",
+        "authors": "G. Birkhoff",
+        "year": 1946,
+        "title": "Tres observaciones sobre el algebra lineal",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1779,
+        "y": 0.8168,
+        "width": 0.6416,
+        "height": 0.0383
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.8168,
+          "width": 0.6416,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.8349,
+          "width": 0.3665,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 5.2 The convex hull of the set of n \u00d7 n permutation matrices is the set of n \u00d7 n doubly stochastic matrices.",
+      "fields": {
+        "entry_id": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2065,
+            "y": 0.7827,
+            "width": 0.2553,
+            "height": 0.0724
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.7827,
+              "width": 0.1622,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3154,
+              "y": 0.8349,
+              "width": 0.1465,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "co-birkhoff-theorem-doubly-stochastic"
+        },
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2065,
+            "y": 0.7827,
+            "width": 0.1622,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.7827,
+              "width": 0.1622,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Birkhoff's Theorem"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2965,
+            "y": 0.7827,
+            "width": 0.0722,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2965,
+              "y": 0.7827,
+              "width": 0.0722,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.6283,
+            "y": 0.2148,
+            "width": 0.0673,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.6283,
+              "y": 0.2148,
+              "width": 0.0673,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1779,
+            "y": 0.8168,
+            "width": 0.6416,
+            "height": 0.0383
+          },
+          "rects": [
+            {
+              "x": 0.3087,
+              "y": 0.8168,
+              "width": 0.5108,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.8349,
+              "width": 0.3665,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "The convex hull of the set of n \u00d7 n permutation matrices is equal to the set of n \u00d7 n doubly stochastic matrices (non-negative matrices whose row and column sums are all equal to 1)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-van-der-waerden-conjecture",
+    "name": "van der Waerden Conjecture",
+    "aliases": [
+      "van der Waerden's permanent conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Combinatorial Matrix Theory",
+      "Permanents",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15B51"
+    ],
+    "statement_summary": "The permanent of any n \u00d7 n doubly stochastic matrix is at least n!/n^n, with equality if and only if every entry of the matrix equals 1/n.",
+    "originators": [
+      "Bartel Leendert van der Waerden"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved independently by G. P. Egorychev and D. I. Falikman in 1980. Implies the lower bound per(M) >= (r/n)^n n! for matchings in r-regular bipartite graphs and a corresponding lower bound on the number of Latin squares.",
+    "related_entries": [
+      "Birkhoff's Theorem",
+      "Hall's Marriage Theorem",
+      "Extension of Latin Rectangles to Latin Squares"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[11] G. P. Egorychev, A solution of the Van der Waerden\u2019s permanent problem, Preprint IFSO-L3 M, Academy of Sciences SSSR, Krasnoyarsk (1980); published in Sib. Mat. Zh. 22 (1981), 6, 65\u201371.",
+        "authors": "G. P. Egorychev",
+        "year": 1981,
+        "title": "A solution of the Van der Waerden\u2019s permanent problem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[12] D. I. Falikman, The proof of the Van der Waerden\u2019s conjecture regarding to doubly stochastic matrices, Mat. Zametki 29 (6) (1981).",
+        "authors": "D. I. Falikman",
+        "year": 1981,
+        "title": "The proof of the Van der Waerden\u2019s conjecture regarding to doubly stochastic matrices",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1779,
+        "y": 0.6452,
+        "width": 0.6414,
+        "height": 0.075
+      },
+      "rects": [
+        {
+          "x": 0.2065,
+          "y": 0.6452,
+          "width": 0.6126,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.6624,
+          "width": 0.6411,
+          "height": 0.0214
+        },
+        {
+          "x": 0.1779,
+          "y": 0.6818,
+          "width": 0.6414,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.7001,
+          "width": 0.2361,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "The van der Waerden conjecture asserted that the permanent of an n\u00d7n doubly stochastic matrix is at least n!/nn , with equality if and only if every entry of the matrix is 1/n. This was proved indepently by Egorychev [11] and Falikman [12] in 1980.",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.245,
+            "y": 0.6452,
+            "width": 0.238,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.245,
+              "y": 0.6452,
+              "width": 0.238,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "co-van-der-waerden-conjecture"
+        },
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.245,
+            "y": 0.6452,
+            "width": 0.238,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.245,
+              "y": 0.6452,
+              "width": 0.238,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "van der Waerden Conjecture"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.393,
+            "y": 0.6452,
+            "width": 0.09,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.393,
+              "y": 0.6452,
+              "width": 0.09,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.5018,
+            "y": 0.6818,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.5018,
+              "y": 0.6818,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1779,
+            "y": 0.6452,
+            "width": 0.6413,
+            "height": 0.0567
+          },
+          "rects": [
+            {
+              "x": 0.5963,
+              "y": 0.6452,
+              "width": 0.2228,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.6624,
+              "width": 0.6411,
+              "height": 0.0214
+            },
+            {
+              "x": 0.1779,
+              "y": 0.6818,
+              "width": 0.235,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "The permanent of any n \u00d7 n doubly stochastic matrix is at least n!/n^n, with equality if and only if every entry of the matrix equals 1/n."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-latin-rectangle-extension",
+    "name": "Extension of Latin Rectangles to Latin Squares",
+    "aliases": [
+      "Latin rectangle extension theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Combinatorial Designs",
+      "Latin Squares",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05B15"
+    ],
+    "statement_summary": "Every m \u00d7 n Latin rectangle (with m <= n) can be extended to an n \u00d7 n Latin square by adding extra rows.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved by applying the r-regular special case of Hall's marriage theorem (Theorem 5.1) to the sets T_i of letters not appearing in column i. Together with the van der Waerden theorem, this yields a lower bound of (n!)^{2n} / n^{n^2} on the number of n \u00d7 n Latin squares.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "van der Waerden Conjecture"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[17] P. Hall, On representatives of subsets, J. Lond. Math. Soc. (1) 10 (1935), 26\u201331.",
+        "authors": "P. Hall",
+        "year": 1935,
+        "title": "On representatives of subsets",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[28] W. J. Youden, Use of incomplete block replication in estimating tobacco-mosaic virus, Contrib. Boyce Thompson Institute 9 (1937), 41\u201348.",
+        "authors": "W. J. Youden",
+        "year": 1937,
+        "title": "Use of incomplete block replication in estimating tobacco-mosaic virus",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1779,
+        "y": 0.3009,
+        "width": 0.6419,
+        "height": 0.0383
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.3009,
+          "width": 0.6419,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.319,
+          "width": 0.1589,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Proposition 6.1 A Latin rectangle can be extended to a Latin square by adding extra rows.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2799,
+            "y": 0.7436,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2799,
+              "y": 0.7436,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1779,
+            "y": 0.2298,
+            "width": 0.6419,
+            "height": 0.1094
+          },
+          "rects": [
+            {
+              "x": 0.6428,
+              "y": 0.2298,
+              "width": 0.0679,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5677,
+              "y": 0.248,
+              "width": 0.0436,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3575,
+              "y": 0.3009,
+              "width": 0.4623,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.319,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Every m \u00d7 n Latin rectangle (with m <= n) can be extended to an n \u00d7 n Latin square by adding extra rows."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-marshall-hall-infinite-sdr",
+    "name": "Marshall Hall's Infinite Marriage Theorem",
+    "aliases": [
+      "Infinite Hall's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Infinite Combinatorics",
+      "Transversal Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D15"
+    ],
+    "statement_summary": "A family (T_i : i \u2208 I) of finite subsets of an infinite set S has a system of distinct representatives if and only if, for every natural number k, any k of the sets contain at least k elements between them.",
+    "originators": [
+      "Marshall Hall Jr."
+    ],
+    "year_formulated": null,
+    "resolution_details": "Resolves the failure of the naive infinite Hall theorem (when sets may be infinite) by requiring each T_i to be finite. A general criterion for arbitrary families of sets was later found by Aharoni, Nash-Williams, and Shelah (1983).",
+    "related_entries": [
+      "Hall's Marriage Theorem"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[16] M. Hall Jr., Combinatorial Theory (2nd ed.), John Wiley & Sons, New York, 1986.",
+        "authors": "M. Hall Jr.",
+        "year": 1986,
+        "title": "Combinatorial Theory (2nd ed.)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[2] R. Aharoni, C. St J. A. Nash-Williams and S. Shelah, A general criterion for the existence of transversals, Proc. Lond. Math. Soc., III. Ser., 47 (1983), 43\u201368.",
+        "authors": "R. Aharoni, C. St J. A. Nash-Williams and S. Shelah",
+        "year": 1983,
+        "title": "A general criterion for the existence of transversals",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1779,
+        "y": 0.6562,
+        "width": 0.6428,
+        "height": 0.0749
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.6562,
+          "width": 0.6423,
+          "height": 0.0207
+        },
+        {
+          "x": 0.1779,
+          "y": 0.6743,
+          "width": 0.6428,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.6927,
+          "width": 0.6418,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1779,
+          "y": 0.7108,
+          "width": 0.053,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 8.1 Let (Ti : i \u2208 I) be a family of finite subsets of an infinite set S. Then the family has a system of distinct representatives if and only if, for every natural number k, any k of the sets contain at least k elements between them.",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2065,
+            "y": 0.6049,
+            "width": 0.4909,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2065,
+              "y": 0.6049,
+              "width": 0.1185,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5648,
+              "y": 0.6049,
+              "width": 0.1327,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Marshall Hall's Infinite Marriage Theorem"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.6167,
+            "y": 0.6049,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.6167,
+              "y": 0.6049,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 10,
+          "box": {
+            "x": 0.4073,
+            "y": 0.6049,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4073,
+              "y": 0.6049,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1779,
+            "y": 0.6562,
+            "width": 0.6428,
+            "height": 0.0749
+          },
+          "rects": [
+            {
+              "x": 0.3828,
+              "y": 0.6562,
+              "width": 0.4374,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.6743,
+              "width": 0.6428,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.6927,
+              "width": 0.6418,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1779,
+              "y": 0.7108,
+              "width": 0.053,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "A family (T_i : i \u2208 I) of finite subsets of an infinite set S has a system of distinct representatives if and only if, for every natural number k, any k of the sets contain at least k elements between them."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-aharoni-haxell-hypergraph-hall",
+    "name": "Aharoni\u2013Haxell Theorem",
+    "aliases": [
+      "Hall's theorem for hypergraphs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Theory",
+      "Topological Combinatorics",
+      "Transversal Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C65",
+      "05D15",
+      "05E45"
+    ],
+    "statement_summary": "A family A = {H_1, ..., H_m} of hypergraphs has a system of distinct representatives (a choice of pairwise disjoint edges, one from each H_i) if, for every subfamily B of A, there is a matching M in \u22c3 B that cannot be pinned by fewer than |B| disjoint edges from \u22c3 B.",
+    "originators": [
+      "Ron Aharoni",
+      "Penny Haxell"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Reduces to Hall's marriage theorem when every edge in every hypergraph is a singleton. Proved using a topological argument via Sperner's lemma.",
+    "related_entries": [
+      "Hall's Marriage Theorem",
+      "Sperner's Lemma"
+    ],
+    "source_paper_id": "2503.23159",
+    "source_paper_url": "https://arxiv.org/abs/2503.23159",
+    "primary_references": [
+      {
+        "citation_text": "[1] R. Aharoni and P. Haxell, Hall\u2019s theorem for hypergraphs, J. Graph Theory 35 (2000), 83\u201388.",
+        "authors": "R. Aharoni and P. Haxell",
+        "year": 2000,
+        "title": "Hall\u2019s theorem for hypergraphs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[25] E. Sperner, Neuer Beweis f\u00a8ur die Invarianz der Dimensionzahl und des Gebietes, Abh. Math. Sem. Univ. Hamburg 6 (1928), 265\u2013272.",
+        "authors": "E. Sperner",
+        "year": 1928,
+        "title": "Neuer Beweis f\u00fcr die Invarianz der Dimensionzahl und des Gebietes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2503.23159",
+      "arxiv": "2503.23159",
+      "file_path": "/home/peter/mathdb/data/downloads/2503.23159/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1779,
+        "y": 0.4969,
+        "width": 0.6415,
+        "height": 0.0727
+      },
+      "rects": [
+        {
+          "x": 0.1779,
+          "y": 0.4969,
+          "width": 0.6415,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1779,
+          "y": 0.5151,
+          "width": 0.6409,
+          "height": 0.0364
+        },
+        {
+          "x": 0.1779,
+          "y": 0.5332,
+          "width": 0.5577,
+          "height": 0.0364
+        }
+      ],
+      "target_text": "Theorem 9.1 A sufficient condition for a family A of hypergraphs to have an SDR is that, for every subfamily B of A, there is a matching M in S B which cannot be pinned by fewer than |B| disjoint edges from S B.",
+      "fields": {
+        "entry_id": {
+          "page_number": 11,
+          "box": {
+            "x": 0.4775,
+            "y": 0.3349,
+            "width": 0.0539,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4775,
+              "y": 0.3349,
+              "width": 0.0539,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "co-aharoni-haxell-hypergraph-hall"
+        },
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2454,
+            "y": 0.7824,
+            "width": 0.3399,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2454,
+              "y": 0.7824,
+              "width": 0.074,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3867,
+              "y": 0.7824,
+              "width": 0.0648,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5109,
+              "y": 0.7824,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Aharoni\u2013Haxell Theorem"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.5109,
+            "y": 0.7824,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.5109,
+              "y": 0.7824,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.5291,
+            "y": 0.5332,
+            "width": 0.2065,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5291,
+              "y": 0.5332,
+              "width": 0.2065,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "A family A = {H_1, ..., H_m} of hypergraphs has a system of distinct representatives (a choice of pairwise disjoint edges, one from each H_i) if, for every subfamily B of A, there is a matching M in \u22c3 B that cannot be pinned by fewer than |B| disjoint edges from \u22c3 B."
+        },
+        "year_formulated": {
+          "page_number": 11,
+          "box": {
+            "x": 0.312,
+            "y": 0.8007,
+            "width": 0.0652,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.312,
+              "y": 0.8007,
+              "width": 0.0652,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "2000"
+        }
+      }
+    }
+  }
+]

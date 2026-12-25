@@ -1,0 +1,4173 @@
+[
+  {
+    "entry_id": "cs-pcp-theorem",
+    "name": "PCP Theorem",
+    "aliases": [
+      "Probabilistically Checkable Proofs Theorem",
+      "NP = PCP(O(log n), O(1))"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Probabilistically Checkable Proofs",
+      "Hardness of Approximation",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68Q17"
+    ],
+    "statement_summary": "There exists a positive integer q such that NP = \u22c3_{c>0} PCP(c log n, q); that is, every language in NP has a polynomial-time probabilistic verifier using O(log n) random bits and querying only O(1) bits of a membership proof, accepting valid proofs with probability 1 and rejecting every purported proof for non-members with probability at least 1/2.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Proved as Theorem 1.2.1 (following from Theorem 2.1.12) by composing a constant-query polylogarithmic-answer inner verifier (Theorem 2.1.9) with itself and with a constant-bit inner verifier (Theorem 2.1.10) via recursive proof checking (Theorem 2.1.8). The paper notes the characterization is likely optimal up to constant factors since if P \u2260 NP then NP \u2288 PCP(o(log n), o(log n)).",
+    "related_entries": [
+      "Probabilistically Checkable Proofs (PCP)",
+      "Arora-Safra PCP Characterization of NP",
+      "Hardness of Approximating MAX-3SAT",
+      "Polynomial-Factor Hardness of Approximating Maximum Clique",
+      "Recursive Proof Checking (Verifier Composition Theorem)",
+      "Constant-Query Polylogarithmic-Answer Inner Verifier",
+      "Constant-Bit Inner Verifier (Parity Verifier)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Babai, L., Fortnow, L., Levin, L., and Szegedy, M. 1991a. Checking computations in polylogarithmic time. In Proceedings of the 23rd Annual ACM Symposium on Theory of Computing, pp. 21\u201331.",
+        "authors": "L\u00e1szl\u00f3 Babai, Lance Fortnow, Leonid Levin, Mario Szegedy",
+        "year": 1991,
+        "title": "Checking computations in polylogarithmic time",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1466,
+        "y": 0.2464,
+        "width": 0.5806,
+        "height": 0.0547
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.2464,
+          "width": 0.5806,
+          "height": 0.022
+        },
+        {
+          "x": 0.3459,
+          "y": 0.2762,
+          "width": 0.0392,
+          "height": 0.0221
+        },
+        {
+          "x": 0.44,
+          "y": 0.2762,
+          "width": 0.2096,
+          "height": 0.0249
+        }
+      ],
+      "target_text": "THEOREM 1.2.1 (MAIN). There is a positive integer q such that NP = \u22c3 c>0 PCP(c log n, q).",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2169,
+            "y": 0.1008,
+            "width": 0.084,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.1008,
+              "width": 0.084,
+              "height": 0.022
+            }
+          ],
+          "target_text": "PCP Theorem"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1261,
+            "y": 0.3546,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.3546,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2213,
+            "y": 0.2201,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2213,
+              "y": 0.2201,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-probabilistically-checkable-proofs",
+    "name": "Probabilistically Checkable Proofs (PCP)",
+    "aliases": [
+      "PCP Hierarchy",
+      "PCP(r(n), q(n))",
+      "RPCP"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Interactive Proof Systems",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "A hierarchy of complexity classes PCP(r(n), q(n)) classifying languages whose membership proofs can be checked by a probabilistic polynomial-time oracle verifier using at most r(n) random bits and examining at most q(n) bits of the proof, with completeness 1 and soundness at most 1/2. The paper also defines restricted PCP classes RPCP(r(n), p(n), c(n), a(n), \u03b5) for outer verifiers.",
+    "originators": [
+      "Sanjeev Arora",
+      "Shmuel Safra"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Builds on the probabilistic oracle verifier model of Fortnow, Rompel, and Sipser (1994) and the query/randomness parameterization highlighted by Feige et al. (1996).",
+    "related_entries": [
+      "PCP Theorem",
+      "MIP = NEXP",
+      "Arora-Safra PCP Characterization of NP",
+      "Recursive Proof Checking (Verifier Composition Theorem)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Fortnow, L., Rompel, J., and Sipser, M. 1994. On the power of multi-prover interactive protocols. Theoret. Comput. Sci. 134, 2 (Nov.), 545\u2013557.",
+        "authors": "Lance Fortnow, John Rompel, Michael Sipser",
+        "year": 1994,
+        "title": "On the power of multi-prover interactive protocols",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1261,
+        "y": 0.1443,
+        "width": 0.746,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.552,
+          "y": 0.1443,
+          "width": 0.1836,
+          "height": 0.022
+        },
+        {
+          "x": 0.8079,
+          "y": 0.1443,
+          "width": 0.0642,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.1609,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.1775,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.1942,
+          "width": 0.4039,
+          "height": 0.022
+        }
+      ],
+      "target_text": "For functions r, q: N \u2192 N, a probabilistic polynomial-time verifier V is (r(n), q(n))-restricted if, for every input of size n, it uses at most r(n) random bits and examines at most q(n) bits in the membership proof while checking it.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4768,
+            "y": 0.1443,
+            "width": 0.0625,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4768,
+              "y": 0.1443,
+              "width": 0.0625,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-max-3sat-inapproximability",
+    "name": "Hardness of Approximating MAX-3SAT",
+    "aliases": [
+      "MAX-3SAT Inapproximability",
+      "MAX-3SAT Non-PTAS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Hardness of Approximation",
+      "Combinatorial Optimization",
+      "cs.CC",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "90C27"
+    ],
+    "statement_summary": "There exists a constant \u03b5 > 0 such that approximating the maximum number of simultaneously satisfiable clauses in a 3-CNF formula within a factor 1 + \u03b5 is NP-hard.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Immediate consequence of the PCP Theorem (Theorem 1.2.1) and the PCP-to-MAX-3SAT reduction (Theorem 1.1.2.3). As noted in Section 8.3, H\u00e5stad (1997) subsequently proved the tight bound that MAX-3SAT is NP-hard to approximate within a factor 7/8 - \u03b5 for every \u03b5 > 0.",
+    "related_entries": [
+      "PCP Theorem",
+      "PCP-to-MAX-3SAT Reduction Theorem",
+      "MAX SNP Hardness and Non-existence of PTAS"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "H\u00e5stad, J. 1997. Some optimal inapproximability results. In Proceedings of the 29th Annual ACM Symposium on the Theory of Computing (El Paso, Tex., May 4\u20136). ACM, New York, pp. 1\u201310.",
+        "authors": "Johan H\u00e5stad",
+        "year": 1997,
+        "title": "Some optimal inapproximability results",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Arora, S., Motwani, R., Safra, S., Sudan, M., and Szegedy, M. 1992. PCP and approximation problems. Unpublished note.",
+        "authors": "Sanjeev Arora, Rajeev Motwani, Shmuel Safra, Madhu Sudan, Mario Szegedy",
+        "year": 1992,
+        "title": "PCP and approximation problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1233,
+        "y": 0.4642,
+        "width": 0.7488,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.4642,
+          "width": 0.7255,
+          "height": 0.022
+        },
+        {
+          "x": 0.1257,
+          "y": 0.4808,
+          "width": 0.7464,
+          "height": 0.022
+        },
+        {
+          "x": 0.1233,
+          "y": 0.4974,
+          "width": 0.2289,
+          "height": 0.022
+        }
+      ],
+      "target_text": "THEOREM 1.2.2. There exists a constant e > 0 such that approximating the maximum number of simultaneously satisfiable clauses in a 3CNF formula within a factor 1 + e is NP-hard.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4535,
+            "y": 0.0842,
+            "width": 0.3754,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4535,
+              "y": 0.0842,
+              "width": 0.3754,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Hardness of Approximating MAX-3SAT"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1261,
+            "y": 0.3546,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.3546,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1233,
+            "y": 0.4642,
+            "width": 0.7488,
+            "height": 0.0553
+          },
+          "rects": [
+            {
+              "x": 0.3141,
+              "y": 0.4642,
+              "width": 0.558,
+              "height": 0.022
+            },
+            {
+              "x": 0.1257,
+              "y": 0.4808,
+              "width": 0.7464,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1233,
+              "y": 0.4974,
+              "width": 0.2289,
+              "height": 0.022
+            }
+          ],
+          "target_text": "There exists a constant \u03b5 > 0 such that approximating the maximum number of simultaneously satisfiable clauses in a 3-CNF formula within a factor 1 + \u03b5 is NP-hard."
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2213,
+            "y": 0.2201,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2213,
+              "y": 0.2201,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-max-snp-ptas-hardness",
+    "name": "MAX SNP Hardness and Non-existence of PTAS",
+    "aliases": [
+      "No PTAS for MAX SNP-hard problems",
+      "MAX SNP \u2288 PTAS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Hardness of Approximation",
+      "Descriptive Complexity",
+      "Combinatorial Optimization",
+      "cs.CC",
+      "cs.LO"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "68Q19",
+      "03C13"
+    ],
+    "statement_summary": "If P \u2260 NP, then no MAX SNP-hard problem has a polynomial-time approximation scheme (PTAS). The class MAX SNP, defined via second-order logic by Papadimitriou and Yannakakis (1991), includes MAX-3SAT, MAX-2SAT, MAX-CUT, vertex cover, metric TSP, Steiner tree, shortest superstrings, MAX-3DM, and multiway cut; for each such problem P there exists a threshold \u03b5_P > 0 such that approximating P within 1 + \u03b5_P is NP-hard.",
+    "originators": [
+      "Christos H. Papadimitriou",
+      "Mihalis Yannakakis",
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Follows from Theorem 1.2.2 (MAX-3SAT is not in PTAS unless P = NP) combined with the approximation-preserving reductions defining MAX SNP-completeness by Papadimitriou and Yannakakis (1991).",
+    "related_entries": [
+      "Hardness of Approximating MAX-3SAT",
+      "PCP Theorem",
+      "Theory of NP-Completeness",
+      "PTAS for Euclidean TSP and Euclidean Steiner Tree"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Papadimitriou, C., and Yannakakis, M. 1991. Optimization, approximation and complexity classes. J. Comput. Syst. Sci. 43, 425\u2013440.",
+        "authors": "Christos Papadimitriou, Mihalis Yannakakis",
+        "year": 1991,
+        "title": "Optimization, approximation and complexity classes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Papadimitriou, C., and Yannakakis, M. 1993. The traveling salesman problem with distances one and two. Math. Oper. Res. 18, 1\u201311.",
+        "authors": "Christos Papadimitriou, Mihalis Yannakakis",
+        "year": 1993,
+        "title": "The traveling salesman problem with distances one and two",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Fagin, R. 1974. Generalized first-order spectra and polynomial-time recognizable sets. In Complexity of Computation, Richard Karp, ed. American Mathematical Society, Providence, R.I.",
+        "authors": "Ronald Fagin",
+        "year": 1974,
+        "title": "Generalized first-order spectra and polynomial-time recognizable sets",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1261,
+        "y": 0.5224,
+        "width": 0.746,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.1465,
+          "y": 0.5224,
+          "width": 0.7255,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5391,
+          "width": 0.2953,
+          "height": 0.022
+        }
+      ],
+      "target_text": "As noted earlier, Theorem 1.2.2 implies that if P \u2260 NP, then no MAX SNP-hard problem is in PTAS.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4905,
+            "y": 0.3712,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4905,
+              "y": 0.3712,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1261,
+            "y": 0.6223,
+            "width": 0.746,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.6223,
+              "width": 0.0345,
+              "height": 0.022
+            },
+            {
+              "x": 0.4616,
+              "y": 0.6223,
+              "width": 0.4105,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.6389,
+              "width": 0.2427,
+              "height": 0.022
+            },
+            {
+              "x": 0.4285,
+              "y": 0.6389,
+              "width": 0.1829,
+              "height": 0.022
+            }
+          ],
+          "target_text": "If P \u2260 NP, then no MAX SNP-hard problem has a polynomial-time approximation scheme (PTAS). The class MAX SNP, defined via second-order logic by Papadimitriou and Yannakakis (1991), includes MAX-3SAT, MAX-2SAT, MAX-CUT, vertex cover, metric TSP, Steiner tree, shortest superstrings, MAX-3DM, and multiway cut; for each such problem P there exists a threshold \u03b5_P > 0 such that approximating P within 1 + \u03b5_P is NP-hard."
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2213,
+            "y": 0.2201,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2213,
+              "y": 0.2201,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-clique-inapproximability-ne",
+    "name": "Polynomial-Factor Hardness of Approximating Maximum Clique",
+    "aliases": [
+      "MAX CLIQUE Inapproximability",
+      "Clique N^\u03b5 Hardness"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Hardness of Approximation",
+      "Graph Theory",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "05C69"
+    ],
+    "statement_summary": "There exists a constant \u03b5 > 0 such that approximating the maximum clique size in an N-vertex graph to within a factor of N^\u03b5 is NP-hard.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Follows from Theorem 1.2.1 (PCP Theorem) and Theorem 1.1.2.1 (Feige et al. 1996), improving on Arora and Safra (1998) who showed hardness within 2^{\u221alog N}. Section 8.3 notes that H\u00e5stad (1996) subsequently proved MAX CLIQUE is hard to approximate within n^{1-\u03b5} for every \u03b5 > 0 unless NP = RP.",
+    "related_entries": [
+      "PCP Theorem",
+      "PCP-to-Clique Hardness Reduction (FGLSS)",
+      "Arora-Safra PCP Characterization of NP",
+      "Inapproximability of Chromatic Number"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Feige, U., Goldwasser, S., Lov\u00e1sz, L., Safra, S., and Szegedy, M. 1996. Interactive proofs and the hardness of approximating cliques. J. ACM 43, 2 (Mar.), 268\u2013292.",
+        "authors": "Uriel Feige, Shafi Goldwasser, L\u00e1szl\u00f3 Lov\u00e1sz, Shmuel Safra, Mario Szegedy",
+        "year": 1996,
+        "title": "Interactive proofs and the hardness of approximating cliques",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "H\u00e5stad, J. 1996b. Clique is hard to approximate within n^{1-\u03b5}. In Proceedings of the 37th Annual Symposium on the Foundations of Computer Science. IEEE, New York.",
+        "authors": "Johan H\u00e5stad",
+        "year": 1996,
+        "title": "Clique is hard to approximate within n^{1-\u03b5}",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1257,
+        "y": 0.6986,
+        "width": 0.7464,
+        "height": 0.0387
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.6986,
+          "width": 0.7255,
+          "height": 0.022
+        },
+        {
+          "x": 0.1257,
+          "y": 0.7152,
+          "width": 0.7064,
+          "height": 0.022
+        }
+      ],
+      "target_text": "THEOREM 1.2.3. There exists a constant e > 0, such that approximating the maximum clique size in an N-vertex graph to within a factor of Ne is NP-hard.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1466,
+            "y": 0.6986,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.6986,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1257,
+            "y": 0.6986,
+            "width": 0.7464,
+            "height": 0.0387
+          },
+          "rects": [
+            {
+              "x": 0.3141,
+              "y": 0.6986,
+              "width": 0.2183,
+              "height": 0.0217
+            },
+            {
+              "x": 0.582,
+              "y": 0.6986,
+              "width": 0.2901,
+              "height": 0.022
+            },
+            {
+              "x": 0.1257,
+              "y": 0.7152,
+              "width": 0.7064,
+              "height": 0.022
+            }
+          ],
+          "target_text": "There exists a constant \u03b5 > 0 such that approximating the maximum clique size in an N-vertex graph to within a factor of N^\u03b5 is NP-hard."
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2213,
+            "y": 0.2201,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2213,
+              "y": 0.2201,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-pcp-to-max-3sat-reduction",
+    "name": "PCP-to-MAX-3SAT Reduction Theorem",
+    "aliases": [
+      "Theorem 1.1.2.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Hardness of Approximation",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68Q17"
+    ],
+    "statement_summary": "If NP \u2286 \u22c3_{c>0} PCP(c log n, q) for some positive integer q, then there exists a constant \u03b5 > 0 such that approximating MAX-3SAT within a factor 1 + \u03b5 is NP-hard. The polynomial-time reduction converts each random string R \u2208 {0,1}^{c_L log n} and the verifier's acceptance predicate on q proof bits into a local 3-CNF formula using at most q auxiliary variables.",
+    "originators": [
+      "Sanjeev Arora",
+      "Rajeev Motwani",
+      "Shmuel Safra",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Proved in Section 3 of the paper by constructing a 3-CNF formula f_x = \u22c0_R f_{x,R} with m \u2264 q 2^q 2^{c_L log n} clauses and gap parameter \u03b5 = 1 / (q 2^{q+1}).",
+    "related_entries": [
+      "PCP Theorem",
+      "Hardness of Approximating MAX-3SAT"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., Motwani, R., Safra, S., Sudan, M., and Szegedy, M. 1992. PCP and approximation problems. Unpublished note.",
+        "authors": "Sanjeev Arora, Rajeev Motwani, Shmuel Safra, Madhu Sudan, Mario Szegedy",
+        "year": 1992,
+        "title": "PCP and approximation problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.125,
+        "y": 0.1272,
+        "width": 0.7474,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.1272,
+          "width": 0.7258,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1254,
+          "y": 0.1438,
+          "width": 0.7467,
+          "height": 0.022
+        },
+        {
+          "x": 0.125,
+          "y": 0.1605,
+          "width": 0.4172,
+          "height": 0.022
+        }
+      ],
+      "target_text": "THEOREM 1.1.2.3 [ARORA ET AL. 1992]. If NP \u2286 \u22c3 c>0 PCP(c log n, q) for some positive integer q, then there exists a constant e > 0, such that approximating MAX-3SAT within a factor 1 + e is NP-hard.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1466,
+            "y": 0.1272,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.1272,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4661,
+            "y": 0.1272,
+            "width": 0.0625,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4661,
+              "y": 0.1272,
+              "width": 0.0625,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1992"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-pcp-to-clique-reduction",
+    "name": "PCP-to-Clique Hardness Reduction (FGLSS)",
+    "aliases": [
+      "FGLSS Reduction",
+      "Theorem 1.1.2.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Hardness of Approximation",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68Q17"
+    ],
+    "statement_summary": "Suppose q: N \u2192 N is a logarithmically bounded nondecreasing function and c is a constant such that 3-SAT \u2208 PCP(c log n, q(n)). Then there exists a constant k such that approximating the clique number in an N \u2265 n-vertex graph to within a factor of N^{1/(k + q(N))} is NP-hard.",
+    "originators": [
+      "Uriel Feige",
+      "Shafi Goldwasser",
+      "L\u00e1szl\u00f3 Lov\u00e1sz",
+      "Shmuel Safra",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Uses error reduction of the verifier via recycled random bits (Cohen and Wigderson 1989; Impagliazzo and Zuckerman 1989).",
+    "related_entries": [
+      "Polynomial-Factor Hardness of Approximating Maximum Clique",
+      "Probabilistically Checkable Proofs (PCP)",
+      "Arora-Safra PCP Characterization of NP"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Feige, U., Goldwasser, S., Lov\u00e1sz, L., Safra, S., and Szegedy, M. 1996. Interactive proofs and the hardness of approximating cliques. J. ACM 43, 2 (Mar.), 268\u2013292.",
+        "authors": "Uriel Feige, Shafi Goldwasser, L\u00e1szl\u00f3 Lov\u00e1sz, Shmuel Safra, Mario Szegedy",
+        "year": 1996,
+        "title": "Interactive proofs and the hardness of approximating cliques",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Impagliazzo, R., and Zuckerman, D. 1989. How to recycle random bits. In Proceedings of the 30th Annual Symposium on the Foundations of Computer Science. IEEE, New York.",
+        "authors": "Russell Impagliazzo, David Zuckerman",
+        "year": 1989,
+        "title": "How to recycle random bits",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1258,
+        "y": 0.6565,
+        "width": 0.7238,
+        "height": 0.0387
+      },
+      "rects": [
+        {
+          "x": 0.1261,
+          "y": 0.6565,
+          "width": 0.7234,
+          "height": 0.0217
+        },
+        {
+          "x": 0.1258,
+          "y": 0.6718,
+          "width": 0.5268,
+          "height": 0.0234
+        }
+      ],
+      "target_text": "Then there exists a constant k such that approximating the clique number in an N \u2265 n-vertex graph to within a factor of N1/(k+q(N)) is NP-hard.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1466,
+            "y": 0.5812,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.5812,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1258,
+            "y": 0.5809,
+            "width": 0.7393,
+            "height": 0.1143
+          },
+          "rects": [
+            {
+              "x": 0.5215,
+              "y": 0.5809,
+              "width": 0.3436,
+              "height": 0.0223
+            },
+            {
+              "x": 0.1261,
+              "y": 0.5979,
+              "width": 0.6071,
+              "height": 0.0217
+            },
+            {
+              "x": 0.3526,
+              "y": 0.6278,
+              "width": 0.2914,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1261,
+              "y": 0.6565,
+              "width": 0.7234,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1258,
+              "y": 0.6731,
+              "width": 0.3201,
+              "height": 0.0217
+            },
+            {
+              "x": 0.543,
+              "y": 0.6731,
+              "width": 0.1096,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Suppose q: N \u2192 N is a logarithmically bounded nondecreasing function and c is a constant such that 3-SAT \u2208 PCP(c log n, q(n)). Then there exists a constant k such that approximating the clique number in an N \u2265 n-vertex graph to within a factor of N^{1/(k + q(N))} is NP-hard."
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3143,
+            "y": 0.1175,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3143,
+              "y": 0.1175,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1996"
+        },
+        "resolution_details": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1261,
+            "y": 0.7499,
+            "width": 0.3538,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.7499,
+              "width": 0.3538,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Uses error reduction of the verifier via recycled random bits (Cohen and Wigderson 1989; Impagliazzo and Zuckerman 1989)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-recursive-proof-checking",
+    "name": "Recursive Proof Checking (Verifier Composition Theorem)",
+    "aliases": [
+      "Proof Composition Theorem",
+      "Outer-Inner Verifier Composition",
+      "Theorem 2.1.8"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Probabilistically Checkable Proofs",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "If a (p, r_1(n), p_1(n), c_1(n), a_1(n), \u03b5_1)-inner verifier system exists for 0 < \u03b5_1 < 1, then for all functions r, c, a: N \u2192 N and every positive fraction \u03b5, RPCP(r(n), p, c(n), a(n), \u03b5) \u2286 RPCP(r(n) + r_1(t), p_1(t), a_1(t), c_1(t), \u03b5 + \u03b5_1 - \u03b5\u03b5_1), where t = c(n).",
+    "originators": [
+      "Sanjeev Arora",
+      "Shmuel Safra"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Rephrased from Arora and Safra (1998) and proved in Section 2.1 by encoding each entry of the outer verifier's oracle with the inner verifier's encoding scheme and replacing the outer verifier's decision circuit check with a simulation of the inner verifier.",
+    "related_entries": [
+      "PCP Theorem",
+      "Constant-Query Polylogarithmic-Answer Inner Verifier",
+      "Constant-Bit Inner Verifier (Parity Verifier)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1232,
+        "y": 0.5332,
+        "width": 0.7489,
+        "height": 0.0572
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.5332,
+          "width": 0.7255,
+          "height": 0.022
+        },
+        {
+          "x": 0.1232,
+          "y": 0.5495,
+          "width": 0.7489,
+          "height": 0.0223
+        },
+        {
+          "x": 0.1233,
+          "y": 0.5662,
+          "width": 0.544,
+          "height": 0.0242
+        }
+      ],
+      "target_text": "THEOREM 2.1.8 (REPHRASING OF RESULTS IN ARORA AND SAFRA [1998]). Let p \u2208 N be such that a (p, r1(n), p1(n), c1(n), a1(n), e1)-inner verifier system exists for some functions r1, p1, c1, a1: N \u2192 N and 0 < e1 < 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1466,
+            "y": 0.5332,
+            "width": 0.0963,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.5332,
+              "width": 0.0963,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1257,
+            "y": 0.5499,
+            "width": 0.7463,
+            "height": 0.1475
+          },
+          "rects": [
+            {
+              "x": 0.6868,
+              "y": 0.5499,
+              "width": 0.1852,
+              "height": 0.0217
+            },
+            {
+              "x": 0.416,
+              "y": 0.5662,
+              "width": 0.1562,
+              "height": 0.0223
+            },
+            {
+              "x": 0.6434,
+              "y": 0.5665,
+              "width": 0.2286,
+              "height": 0.022
+            },
+            {
+              "x": 0.1257,
+              "y": 0.5828,
+              "width": 0.4033,
+              "height": 0.0223
+            },
+            {
+              "x": 0.4254,
+              "y": 0.6162,
+              "width": 0.3724,
+              "height": 0.0224
+            },
+            {
+              "x": 0.126,
+              "y": 0.6756,
+              "width": 0.1125,
+              "height": 0.0217
+            }
+          ],
+          "target_text": "If a (p, r_1(n), p_1(n), c_1(n), a_1(n), \u03b5_1)-inner verifier system exists for 0 < \u03b5_1 < 1, then for all functions r, c, a: N \u2192 N and every positive fraction \u03b5, RPCP(r(n), p, c(n), a(n), \u03b5) \u2286 RPCP(r(n) + r_1(t), p_1(t), a_1(t), c_1(t), \u03b5 + \u03b5_1 - \u03b5\u03b5_1), where t = c(n)."
+        },
+        "year_formulated": {
+          "page_number": 11,
+          "box": {
+            "x": 0.7448,
+            "y": 0.5332,
+            "width": 0.0777,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.7448,
+              "y": 0.5332,
+              "width": 0.0777,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-inner-verifier-polylog",
+    "name": "Constant-Query Polylogarithmic-Answer Inner Verifier",
+    "aliases": [
+      "Theorem 2.1.9",
+      "Parallelized Inner Verifier V_par"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Probabilistically Checkable Proofs",
+      "Algebraic Coding Theory",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "For every constant k \u2208 N, there exist constants c_1, c_2, c_3, p \u2208 N and real number \u03b5 < 1 such that for some functions c(n) = O(log^{c_2} n) and a(n) = O(log^{c_3} n), there exists a (k, c_1 log n, p, c(n), a(n), \u03b5)-inner verifier system.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Proved in Section 7.5 by parallelizing the Arora-Safra polylogarithmic-query inner verifier (Theorem 7.1) using multivariate polynomial encodings, the constant-query low-degree test (Theorem 7.2.1.4), and curve-based query aggregation (Section 7.4).",
+    "related_entries": [
+      "PCP Theorem",
+      "Low-Degree Test Theorem",
+      "Curve-Based Query Aggregation (Curve-Check)",
+      "Recursive Proof Checking (Verifier Composition Theorem)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1261,
+        "y": 0.7835,
+        "width": 0.7459,
+        "height": 0.0572
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.7835,
+          "width": 0.7018,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.7998,
+          "width": 0.7459,
+          "height": 0.0223
+        },
+        {
+          "x": 0.1506,
+          "y": 0.8168,
+          "width": 0.6638,
+          "height": 0.0239
+        }
+      ],
+      "target_text": "THEOREM 2.1.9. For every constant k \u2208 N, there exist constants c1, c2, c3, p \u2208 N and real number e < 1, such that for some functions c(n) = O(logc2 n) and a(n) = O(logc3 n), there exists a (k, c1 log n, p, c(n), a(n), e) inner verifier system.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1466,
+            "y": 0.5332,
+            "width": 0.0963,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.5332,
+              "width": 0.0963,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1261,
+            "y": 0.7835,
+            "width": 0.7459,
+            "height": 0.0572
+          },
+          "rects": [
+            {
+              "x": 0.3131,
+              "y": 0.7835,
+              "width": 0.5352,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.7998,
+              "width": 0.7459,
+              "height": 0.0223
+            },
+            {
+              "x": 0.1506,
+              "y": 0.8168,
+              "width": 0.6638,
+              "height": 0.0239
+            }
+          ],
+          "target_text": "For every constant k \u2208 N, there exist constants c_1, c_2, c_3, p \u2208 N and real number \u03b5 < 1 such that for some functions c(n) = O(log^{c_2} n) and a(n) = O(log^{c_3} n), there exists a (k, c_1 log n, p, c(n), a(n), \u03b5)-inner verifier system."
+        },
+        "year_formulated": {
+          "page_number": 11,
+          "box": {
+            "x": 0.7448,
+            "y": 0.5332,
+            "width": 0.0777,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.7448,
+              "y": 0.5332,
+              "width": 0.0777,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-inner-verifier-constant-bit",
+    "name": "Constant-Bit Inner Verifier (Parity Verifier)",
+    "aliases": [
+      "Theorem 2.1.10",
+      "Parity Verifier V_Q",
+      "Hadamard Inner Verifier"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Property Testing",
+      "Algebraic Coding Theory",
+      "cs.CC",
+      "cs.IT"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "94B05"
+    ],
+    "statement_summary": "For every constant k \u2208 N, there exist constants c_1, p \u2208 N and a positive real number \u03b5 < 1 such that there exists a (k, c_1 n^2, p, 2^p, 1, \u03b5)-inner verifier system. Its oracle uses parity (linear function) encodings over GF(2) for inputs and gate assignments, together with quadratic evaluations quad_z, and queries a constant number (6k + 12) of single bits.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Proved in Sections 5 and 6 using the BLR linearity test (Theorem 5.5), linear self-correction (Proposition 5.7), concatenation consistency (Proposition 5.9), and Freivalds-based quadratic consistency testing (Propositions 5.12\u20135.13).",
+    "related_entries": [
+      "PCP Theorem",
+      "Linearity Testing Theorem (BLR)",
+      "Linear Self-Correction",
+      "Freivalds' Matrix Multiplication Test / Quadratic Consistency"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Blum, M., Luby, M., and Rubinfeld, R. 1993. Self-testing/correcting with applications to numerical problems. J. Comput. Syst. Sci. 47, 3 (Dec.), 549\u2013595.",
+        "authors": "Manuel Blum, Michael Luby, Ronitt Rubinfeld",
+        "year": 1993,
+        "title": "Self-testing/correcting with applications to numerical problems",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1259,
+        "y": 0.8494,
+        "width": 0.7465,
+        "height": 0.0556
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.8494,
+          "width": 0.7256,
+          "height": 0.0223
+        },
+        {
+          "x": 0.1259,
+          "y": 0.865,
+          "width": 0.7465,
+          "height": 0.0234
+        },
+        {
+          "x": 0.1259,
+          "y": 0.8831,
+          "width": 0.1367,
+          "height": 0.022
+        }
+      ],
+      "target_text": "THEOREM 2.1.10. For every constant k \u2208 N, there exist constants c1, p \u2208 N and a positive real number e < 1, such that there exists a (k, c1 n2, p, 2p, 1, e) inner verifier system.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1466,
+            "y": 0.5332,
+            "width": 0.0963,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.5332,
+              "width": 0.0963,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 11,
+          "box": {
+            "x": 0.7448,
+            "y": 0.5332,
+            "width": 0.0777,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.7448,
+              "y": 0.5332,
+              "width": 0.0777,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-low-degree-test",
+    "name": "Low-Degree Test Theorem",
+    "aliases": [
+      "Line-vs-Point Low-Degree Test",
+      "Theorem 7.2.1.4",
+      "Theorem A5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Property Testing",
+      "Finite Fields",
+      "Polynomials over Finite Fields",
+      "cs.CC",
+      "math.AC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "11T06",
+      "68W20"
+    ],
+    "statement_summary": "There exist constants \u03b4_0 > 0 and \u03b1 < \u221e such that for \u03b4 \u2264 \u03b4_0, d \u2208 N, and any finite field F of cardinality at least \u03b1(d+1)^3, the two-query line-versus-point low-degree test Poly-test(f, B; m, d, F) accepts every degree-d polynomial p \u2208 F^m_{(d)} with its line representation lines_p with probability 1, and if Pr[Poly-test(f, B; m, d, F) accepts] \u2265 1 - \u03b4 then there exists p \u2208 F^m_{(d)} with relative distance \u0394(f, p) \u2264 2\u03b4.",
+    "originators": [
+      "Ronitt Rubinfeld",
+      "Madhu Sudan",
+      "Sanjeev Arora",
+      "Shmuel Safra"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Combines the analysis of Rubinfeld and Sudan (1996) with the bivariate low-degree theorem of Arora and Safra (1998, Theorem A9). Proved in Appendix A (Theorem A5). Section 8.4 notes later improvements by Arora and Sudan (1997) and Raz and Safra (1997) allowing error close to 1 - \u03b5.",
+    "related_entries": [
+      "Bivariate Low-Degree Testing Theorem (Arora-Safra)",
+      "Schwartz Lemma (Polynomial Zero-Test)",
+      "Constant-Query Polylogarithmic-Answer Inner Verifier"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Rubinfeld, R., and Sudan, M. 1996. Robust characterizations of polynomials with applications to program testing. SIAM J. Comput. 25, 2 (Apr.), 252\u2013271.",
+        "authors": "Ronitt Rubinfeld, Madhu Sudan",
+        "year": 1996,
+        "title": "Robust characterizations of polynomials with applications to program testing",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Arora, S., and Sudan, M. 1997. Improved low degree testing and its applications. In Proceedings of the 29th Annual ACM Symposium on Theory of Computing, pp. 485\u2013495.",
+        "authors": "Sanjeev Arora, Madhu Sudan",
+        "year": 1997,
+        "title": "Improved low degree testing and its applications",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1626,
+        "y": 0.3935,
+        "width": 0.7095,
+        "height": 0.0404
+      },
+      "rects": [
+        {
+          "x": 0.1626,
+          "y": 0.3935,
+          "width": 0.7095,
+          "height": 0.022
+        },
+        {
+          "x": 0.1635,
+          "y": 0.4087,
+          "width": 0.544,
+          "height": 0.0251
+        }
+      ],
+      "target_text": "If oracles f and B satisfy Pr[Poly-test(f, B; m, d, F) accepts] \u2265 1 - d, then there exists a polynomial p \u2208 F^m_{(d)} such that \u0394(f, p) \u2264 2d.",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1466,
+            "y": 0.2825,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.2825,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 29,
+          "box": {
+            "x": 0.2654,
+            "y": 0.4517,
+            "width": 0.0706,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2654,
+              "y": 0.4517,
+              "width": 0.0706,
+              "height": 0.022
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1635,
+            "y": 0.3935,
+            "width": 0.7086,
+            "height": 0.0404
+          },
+          "rects": [
+            {
+              "x": 0.5581,
+              "y": 0.3935,
+              "width": 0.314,
+              "height": 0.022
+            },
+            {
+              "x": 0.1635,
+              "y": 0.4101,
+              "width": 0.103,
+              "height": 0.0217
+            },
+            {
+              "x": 0.3852,
+              "y": 0.4087,
+              "width": 0.0956,
+              "height": 0.0251
+            }
+          ],
+          "target_text": "There exist constants \u03b4_0 > 0 and \u03b1 < \u221e such that for \u03b4 \u2264 \u03b4_0, d \u2208 N, and any finite field F of cardinality at least \u03b1(d+1)^3, the two-query line-versus-point low-degree test Poly-test(f, B; m, d, F) accepts every degree-d polynomial p \u2208 F^m_{(d)} with its line representation lines_p with probability 1, and if Pr[Poly-test(f, B; m, d, F) accepts] \u2265 1 - \u03b4 then there exists p \u2208 F^m_{(d)} with relative distance \u0394(f, p) \u2264 2\u03b4."
+        },
+        "year_formulated": {
+          "page_number": 29,
+          "box": {
+            "x": 0.3053,
+            "y": 0.2992,
+            "width": 0.0777,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3053,
+              "y": 0.2992,
+              "width": 0.0777,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-bivariate-low-degree-theorem",
+    "name": "Bivariate Low-Degree Testing Theorem (Arora-Safra)",
+    "aliases": [
+      "Theorem A9",
+      "Row-Column Polynomial Agreement Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Property Testing",
+      "Finite Fields",
+      "cs.CC",
+      "math.AC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "11T06"
+    ],
+    "statement_summary": "There are constants \u03b5_0, c > 0 such that for any positive integer d, \u03b5 \u2264 \u03b5_0, and finite field F of cardinality at least c d^3, if f: F^2 \u2192 F satisfies \u0394(f, R) \u2264 \u03b5 and \u0394(f, C) \u2264 \u03b5 (where R and C are formed from the best-approximating degree-d row and column polynomials), then there exists a bivariate polynomial g: F^2 \u2192 F of degree at most d in each variable such that \u0394(f, g) \u2264 4\u03b5.",
+    "originators": [
+      "Sanjeev Arora",
+      "Shmuel Safra"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Used without proof in Appendix A as the m = 2 base case for proving Theorem A5. Section 8.4 notes that Polishchuk and Spielman (1994) later improved the field-size requirement from cubic/quadratic in d to linear in d.",
+    "related_entries": [
+      "Low-Degree Test Theorem"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Polishchuk, A., and Spielman, D. A. 1994. Nearly linear size holographic proofs. In Proceedings of the 26th Annual ACM Symposium on the Theory of Computing, pp. 194\u2013203.",
+        "authors": "Alexander Polishchuk, Daniel A. Spielman",
+        "year": 1994,
+        "title": "Nearly linear size holographic proofs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.1254,
+        "y": 0.4872,
+        "width": 0.7466,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.5145,
+          "y": 0.4872,
+          "width": 0.334,
+          "height": 0.022
+        },
+        {
+          "x": 0.1254,
+          "y": 0.5025,
+          "width": 0.7466,
+          "height": 0.0234
+        },
+        {
+          "x": 0.1259,
+          "y": 0.5205,
+          "width": 0.3065,
+          "height": 0.022
+        }
+      ],
+      "target_text": "If f satisfies \u0394(f, R) \u2264 e and \u0394(f, C) \u2264 e, then there exists a polynomial g: F2 \u2192 F of degree at most d in each of its variables, such that \u0394(f, g) \u2264 4e.",
+      "fields": {
+        "entry_type": {
+          "page_number": 45,
+          "box": {
+            "x": 0.1466,
+            "y": 0.4373,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.4373,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 45,
+          "box": {
+            "x": 0.1261,
+            "y": 0.4373,
+            "width": 0.7483,
+            "height": 0.1052
+          },
+          "rects": [
+            {
+              "x": 0.5475,
+              "y": 0.4373,
+              "width": 0.3245,
+              "height": 0.022
+            },
+            {
+              "x": 0.3959,
+              "y": 0.4539,
+              "width": 0.237,
+              "height": 0.022
+            },
+            {
+              "x": 0.7132,
+              "y": 0.4539,
+              "width": 0.1612,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1261,
+              "y": 0.4692,
+              "width": 0.5624,
+              "height": 0.0234
+            },
+            {
+              "x": 0.4449,
+              "y": 0.4859,
+              "width": 0.4036,
+              "height": 0.0234
+            },
+            {
+              "x": 0.1511,
+              "y": 0.5039,
+              "width": 0.6935,
+              "height": 0.022
+            },
+            {
+              "x": 0.2149,
+              "y": 0.5205,
+              "width": 0.1605,
+              "height": 0.022
+            }
+          ],
+          "target_text": "There are constants \u03b5_0, c > 0 such that for any positive integer d, \u03b5 \u2264 \u03b5_0, and finite field F of cardinality at least c d^3, if f: F^2 \u2192 F satisfies \u0394(f, R) \u2264 \u03b5 and \u0394(f, C) \u2264 \u03b5 (where R and C are formed from the best-approximating degree-d row and column polynomials), then there exists a bivariate polynomial g: F^2 \u2192 F of degree at most d in each variable such that \u0394(f, g) \u2264 4\u03b5."
+        },
+        "year_formulated": {
+          "page_number": 45,
+          "box": {
+            "x": 0.4724,
+            "y": 0.4373,
+            "width": 0.0625,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4724,
+              "y": 0.4373,
+              "width": 0.0625,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-linearity-testing-blr",
+    "name": "Linearity Testing Theorem (BLR)",
+    "aliases": [
+      "BLR Linearity Test",
+      "Theorem 5.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Property Testing",
+      "Program Checking",
+      "Finite Fields",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68W20"
+    ],
+    "statement_summary": "For a function f: GF(2)^n \u2192 GF(2), the 3-query Linearity-test(f; n) accepts with probability 1 if f is linear; if it accepts with probability greater than 1 - \u03b4 for some \u03b4 < 2/9, then there exists a linear function g such that \u0394(f, g) \u2264 2\u03b4.",
+    "originators": [
+      "Manuel Blum",
+      "Michael Luby",
+      "Ronitt Rubinfeld"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "As noted in Remark 5.6, the exact bound stated in Theorem 5.5 can be reconstructed from subsequent work such as Bellare et al. (1996).",
+    "related_entries": [
+      "Linear Self-Correction",
+      "Constant-Bit Inner Verifier (Parity Verifier)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Blum, M., Luby, M., and Rubinfeld, R. 1993. Self-testing/correcting with applications to numerical problems. J. Comput. Syst. Sci. 47, 3 (Dec.), 549\u2013595.",
+        "authors": "Manuel Blum, Michael Luby, Ronitt Rubinfeld",
+        "year": 1993,
+        "title": "Self-testing/correcting with applications to numerical problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Bellare, M., Coppersmith, D., Hastad, J., Kiwi, M., and Sudan, M. 1996. Linearity testing in characteristic two. IEEE Trans. Inf. Theory 42, 6 (Nov.), 1781\u20131795.",
+        "authors": "Mihir Bellare, Don Coppersmith, Johan H\u00e5stad, Marcos Kiwi, Madhu Sudan",
+        "year": 1996,
+        "title": "Linearity testing in characteristic two",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1626,
+        "y": 0.3204,
+        "width": 0.7095,
+        "height": 0.0387
+      },
+      "rects": [
+        {
+          "x": 0.1626,
+          "y": 0.3204,
+          "width": 0.7095,
+          "height": 0.022
+        },
+        {
+          "x": 0.1629,
+          "y": 0.337,
+          "width": 0.6276,
+          "height": 0.022
+        }
+      ],
+      "target_text": "If the probability that the test Linearity test accepts is more than 1 - d for some d < 2/9 then there exists a linear function g such that \u0394(f, g) \u2264 2d.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.701,
+            "y": 0.362,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.701,
+              "y": 0.362,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1261,
+            "y": 0.2843,
+            "width": 0.7461,
+            "height": 0.0747
+          },
+          "rects": [
+            {
+              "x": 0.6598,
+              "y": 0.2843,
+              "width": 0.2123,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1261,
+              "y": 0.3204,
+              "width": 0.2303,
+              "height": 0.022
+            },
+            {
+              "x": 0.5478,
+              "y": 0.3204,
+              "width": 0.3243,
+              "height": 0.022
+            },
+            {
+              "x": 0.2062,
+              "y": 0.337,
+              "width": 0.5207,
+              "height": 0.022
+            }
+          ],
+          "target_text": "For a function f: GF(2)^n \u2192 GF(2), the 3-query Linearity-test(f; n) accepts with probability 1 if f is linear; if it accepts with probability greater than 1 - \u03b4 for some \u03b4 < 2/9, then there exists a linear function g such that \u0394(f, g) \u2264 2\u03b4."
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4091,
+            "y": 0.2593,
+            "width": 0.0571,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4091,
+              "y": 0.2593,
+              "width": 0.0571,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1993"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-linear-self-correction",
+    "name": "Linear Self-Correction",
+    "aliases": [
+      "Proposition 5.7",
+      "BLR Self-Corrector"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Program Checking",
+      "Property Testing",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68W20",
+      "68Q15"
+    ],
+    "statement_summary": "If f: GF(2)^n \u2192 GF(2) is a linear function, Linear-self-corr(f, x; n) outputs f(x) with probability 1. If f is \u03b4-close to some linear function g, then for any x \u2208 GF(2)^n, Linear-self-corr(f, x; n) outputs g(x) with probability at least 1 - 2\u03b4.",
+    "originators": [
+      "Manuel Blum",
+      "Michael Luby",
+      "Ronitt Rubinfeld"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Used in the constant-bit parity verifier V_Q (Section 6) to evaluate the linear and quadratic encodings consistently even when the oracle is only close to a codeword.",
+    "related_entries": [
+      "Linearity Testing Theorem (BLR)",
+      "Constant-Bit Inner Verifier (Parity Verifier)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Blum, M., Luby, M., and Rubinfeld, R. 1993. Self-testing/correcting with applications to numerical problems. J. Comput. Syst. Sci. 47, 3 (Dec.), 549\u2013595.",
+        "authors": "Manuel Blum, Michael Luby, Ronitt Rubinfeld",
+        "year": 1993,
+        "title": "Self-testing/correcting with applications to numerical problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1633,
+        "y": 0.7498,
+        "width": 0.7088,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1635,
+          "y": 0.7498,
+          "width": 0.6828,
+          "height": 0.022
+        },
+        {
+          "x": 0.1635,
+          "y": 0.765,
+          "width": 0.7086,
+          "height": 0.0234
+        },
+        {
+          "x": 0.1633,
+          "y": 0.783,
+          "width": 0.1471,
+          "height": 0.022
+        }
+      ],
+      "target_text": "Given a function f that is d-close to some linear function g, and any point x \u2208 GF(2)n, the procedure Linear-self-corr(f, x; n) outputs g(x) with probability at least 1 - 2d.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.701,
+            "y": 0.362,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.701,
+              "y": 0.362,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1633,
+            "y": 0.7664,
+            "width": 0.7088,
+            "height": 0.0387
+          },
+          "rects": [
+            {
+              "x": 0.5845,
+              "y": 0.7664,
+              "width": 0.2876,
+              "height": 0.022
+            },
+            {
+              "x": 0.1633,
+              "y": 0.783,
+              "width": 0.1134,
+              "height": 0.022
+            }
+          ],
+          "target_text": "If f: GF(2)^n \u2192 GF(2) is a linear function, Linear-self-corr(f, x; n) outputs f(x) with probability 1. If f is \u03b4-close to some linear function g, then for any x \u2208 GF(2)^n, Linear-self-corr(f, x; n) outputs g(x) with probability at least 1 - 2\u03b4."
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1261,
+            "y": 0.4952,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.4952,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1993"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-schwartz-lemma",
+    "name": "Schwartz Lemma (Polynomial Zero-Test)",
+    "aliases": [
+      "Lemma 4.2",
+      "Schwartz-Zippel Lemma (special case)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Algebraic Complexity",
+      "Finite Fields",
+      "Randomized Algorithms",
+      "math.AC",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68W20",
+      "12E05"
+    ],
+    "statement_summary": "If f, g \u2208 F^m_{(d)} are two distinct m-variate polynomials of total degree at most d over a finite field F, then their relative Hamming distance satisfies \u0394(f, g) \u2265 1 - d / |F|. Consequently, the nearest polynomial to a function f is unique when \u03b4 < 1/4 and d / |F| \u2264 1/2.",
+    "originators": [
+      "Jacob T. Schwartz"
+    ],
+    "year_formulated": 1980,
+    "resolution_details": "Foundational distance lower bound ensuring that the redundant evaluation-table representation of low-degree polynomials over finite fields forms an error-correcting code.",
+    "related_entries": [
+      "Low-Degree Test Theorem",
+      "Curve-Based Query Aggregation (Curve-Check)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Schwartz, J. 1980. Probabilistic algorithms for verification of polynomial identities. J. ACM 27, 701\u2013717.",
+        "authors": "Jacob T. Schwartz",
+        "year": 1980,
+        "title": "Probabilistic algorithms for verification of polynomial identities",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1466,
+        "y": 0.7485,
+        "width": 0.5882,
+        "height": 0.0251
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.7485,
+          "width": 0.5882,
+          "height": 0.0251
+        }
+      ],
+      "target_text": "LEMMA 4.2. If f, g \u2208 F^m_{(d)} and f \u2260 g, then \u0394(f, g) \u2265 1 - d/|F|.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 17,
+          "box": {
+            "x": 0.6399,
+            "y": 0.7499,
+            "width": 0.043,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.6399,
+              "y": 0.7499,
+              "width": 0.043,
+              "height": 0.022
+            }
+          ],
+          "target_text": "If f, g \u2208 F^m_{(d)} are two distinct m-variate polynomials of total degree at most d over a finite field F, then their relative Hamming distance satisfies \u0394(f, g) \u2265 1 - d / |F|. Consequently, the nearest polynomial to a function f is unique when \u03b4 < 1/4 and d / |F| \u2264 1/2."
+        },
+        "year_formulated": {
+          "page_number": 17,
+          "box": {
+            "x": 0.392,
+            "y": 0.7248,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.392,
+              "y": 0.7248,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1980"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-freivalds-matrix-test",
+    "name": "Freivalds' Matrix Multiplication Test / Quadratic Consistency",
+    "aliases": [
+      "Freivalds' Test",
+      "Proposition 5.12"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Randomized Algorithms",
+      "Linear Algebra",
+      "Program Checking",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68W20",
+      "15A04"
+    ],
+    "statement_summary": "For distinct n \u00d7 n matrices B and C = xx^T over GF(2), a random vector z_2 \u2208 GF(2)^n satisfies Bz_2 \u2260 Cz_2 with probability at least 1/2, and a random z_1 \u2208 GF(2)^n satisfies z_1^T Bz_2 \u2260 z_1^T Cz_2 with probability at least 1/4. This yields the Quadratic-consistency test verifying whether two linear functions f and f' equal L_x and quad_x for the same x \u2208 GF(2)^n.",
+    "originators": [
+      "R\u016bsi\u0146\u0161 Freivalds"
+    ],
+    "year_formulated": 1979,
+    "resolution_details": "Applied in Proposition 5.12 and extended to an error-correcting version in Proposition 5.13 for the parity verifier V_Q.",
+    "related_entries": [
+      "Constant-Bit Inner Verifier (Parity Verifier)",
+      "Linear Self-Correction"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Freivalds, R. 1979. Fast probabilistic algorithms. In Proceedings of Symposium on Mathematical Foundations of Computer Science. Lecture Notes in Computer Science, vol. 74. Springer-Verlag, New York, pp. 57\u201369.",
+        "authors": "R\u016bsi\u0146\u0161 Freivalds",
+        "year": 1979,
+        "title": "Fast probabilistic algorithms",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1261,
+        "y": 0.3526,
+        "width": 0.746,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.7138,
+          "y": 0.3526,
+          "width": 0.1583,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.3692,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.3845,
+          "width": 0.746,
+          "height": 0.0253
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4025,
+          "width": 0.2995,
+          "height": 0.022
+        }
+      ],
+      "target_text": "Then, Freivalds\u2019 probabilistic test [Frievalds 1979] for matrix identity guarantees that for a randomly chosen bit vector z2, the probability that the vectors Bz2 and Cz2 turn out to be distinct is at least 1/2.",
+      "fields": {
+        "status": {
+          "page_number": 22,
+          "box": {
+            "x": 0.4656,
+            "y": 0.8664,
+            "width": 0.0706,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4656,
+              "y": 0.8664,
+              "width": 0.0706,
+              "height": 0.022
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3996,
+            "y": 0.3692,
+            "width": 0.0571,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3996,
+              "y": 0.3692,
+              "width": 0.0571,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1979"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-np-completeness-theory",
+    "name": "Theory of NP-Completeness",
+    "aliases": [
+      "Cook-Levin Theorem",
+      "NP-Completeness"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68Q17"
+    ],
+    "statement_summary": "Shows that many decision problems such as satisfiability, as well as decision versions of optimization problems including traveling salesman, bin packing, graph coloring, and maximum clique, are NP-complete and therefore polynomial-time equivalent; if P \u2260 NP, no polynomial-time algorithm solves them optimally.",
+    "originators": [
+      "Stephen A. Cook",
+      "Richard M. Karp",
+      "Leonid A. Levin"
+    ],
+    "year_formulated": 1971,
+    "resolution_details": "Foundational framework of complexity theory; extended to approximation classes (FPTAS, PTAS, APX, MAX SNP) and probabilistic proof verification (PCP).",
+    "related_entries": [
+      "PCP Theorem",
+      "MAX SNP Hardness and Non-existence of PTAS"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Cook, S. A. 1971. The complexity of theorem-proving procedures. In Proceedings of the 3rd Annual ACM Symposium on Theory of Computing, pp. 151\u2013158.",
+        "authors": "Stephen A. Cook",
+        "year": 1971,
+        "title": "The complexity of theorem-proving procedures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Karp, R. 1972. Reducibility among combinatorial problems. In Complexity of Computer Computations, R. E. Miller and J. W. Thatcher, ed. Plenum Press, New York, pp. 85\u2013103.",
+        "authors": "Richard M. Karp",
+        "year": 1972,
+        "title": "Reducibility among combinatorial problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Levin, L. 1973. Universal\u2019nyie perebornyie zadachi (Universal Search Problems: in Russian). Problemy Peredachi Informatsii 9, 3, 265\u2013266.",
+        "authors": "Leonid A. Levin",
+        "year": 1973,
+        "title": "Universal\u2019nyie perebornyie zadachi",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1261,
+        "y": 0.4337,
+        "width": 0.746,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.6046,
+          "y": 0.4337,
+          "width": 0.2605,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4503,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.467,
+          "width": 0.6347,
+          "height": 0.022
+        }
+      ],
+      "target_text": "The theory of NP-completeness, developed by Cook [1971], Karp [1972], and Levin [1973], shows that many decision problems of interest, such as satisfiability, are NP-complete.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1261,
+            "y": 0.4337,
+            "width": 0.739,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.6474,
+              "y": 0.4337,
+              "width": 0.2176,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.4503,
+              "width": 0.0516,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Theory of NP-Completeness"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6474,
+            "y": 0.4337,
+            "width": 0.0659,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.6474,
+              "y": 0.4337,
+              "width": 0.0659,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theory"
+        },
+        "primary_field": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3287,
+            "y": 0.4337,
+            "width": 0.3847,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3287,
+              "y": 0.4337,
+              "width": 0.2767,
+              "height": 0.022
+            },
+            {
+              "x": 0.6474,
+              "y": 0.4337,
+              "width": 0.0659,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Theoretical Computer Science, Complexity & Information Theory"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1261,
+            "y": 0.5169,
+            "width": 0.7468,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.849,
+              "y": 0.5169,
+              "width": 0.0238,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.5336,
+              "width": 0.3668,
+              "height": 0.022
+            },
+            {
+              "x": 0.5832,
+              "y": 0.5336,
+              "width": 0.1512,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Shows that many decision problems such as satisfiability, as well as decision versions of optimization problems including traveling salesman, bin packing, graph coloring, and maximum clique, are NP-complete and therefore polynomial-time equivalent; if P \u2260 NP, no polynomial-time algorithm solves them optimally."
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3584,
+            "y": 0.4503,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3584,
+              "y": 0.4503,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1971"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-ip-equals-pspace",
+    "name": "IP = PSPACE",
+    "aliases": [
+      "Interactive Proofs for PSPACE"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Interactive Proof Systems",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "Every language in PSPACE admits an interactive membership proof system in which a probabilistic polynomial-time verifier interacts with an infinitely powerful prover.",
+    "originators": [
+      "Carsten Lund",
+      "Lance Fortnow",
+      "Howard Karloff",
+      "Noam Nisan",
+      "Adi Shamir"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Established by Lund, Fortnow, Karloff, and Nisan (1992) and Shamir (1992), building on the interactive proof models of Goldwasser, Micali, and Rackoff (1989) and Babai (1985).",
+    "related_entries": [
+      "MIP = NEXP",
+      "Probabilistically Checkable Proofs (PCP)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Lund, C., Fortnow, L., Karloff, H., and Nisan, N. 1992. Algebraic methods for interactive proof systems. J. ACM 39, 859\u2013868.",
+        "authors": "Carsten Lund, Lance Fortnow, Howard Karloff, Noam Nisan",
+        "year": 1992,
+        "title": "Algebraic methods for interactive proof systems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Shamir, A. 1992. IP = PSPACE. J. ACM 39, 4 (Oct.), 869\u2013877.",
+        "authors": "Adi Shamir",
+        "year": 1992,
+        "title": "IP = PSPACE",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Goldwasser, S., Micali, S., and Rackoff, C. 1989. The knowledge complexity of interactive proof-systems. SIAM J. Comput. 18, 1 (Feb.), 186\u2013208.",
+        "authors": "Shafi Goldwasser, Silvio Micali, Charles Rackoff",
+        "year": 1989,
+        "title": "The knowledge complexity of interactive proof-systems",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1261,
+        "y": 0.3505,
+        "width": 0.746,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.6855,
+          "y": 0.3505,
+          "width": 0.1866,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.3671,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.3838,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4004,
+          "width": 0.4935,
+          "height": 0.022
+        }
+      ],
+      "target_text": "A surprising recent result, due to Lund et al. [1992] and Shamir [1992], has shown that every language in PSPACE\u2014which is suspected to be a much larger class than NP\u2014admits such \u201cinteractive\u201d membership proofs.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.251,
+            "y": 0.3838,
+            "width": 0.1635,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.251,
+              "y": 0.3838,
+              "width": 0.1635,
+              "height": 0.022
+            }
+          ],
+          "target_text": "IP = PSPACE"
+        },
+        "year_formulated": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3935,
+            "y": 0.3671,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3935,
+              "y": 0.3671,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1992"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-mip-equals-nexp",
+    "name": "MIP = NEXP",
+    "aliases": [
+      "Multi-prover Interactive Proofs Equal NEXP",
+      "NEXP = PCP(poly, poly)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Interactive Proof Systems",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "The class MIP of languages with multi-prover interactive proof systems (mutually noninteracting provers) equals NEXP, the class of languages with deterministically verifiable exponential-time membership proofs. In PCP notation, NEXP = \u22c3_{c>0} PCP(n^c, n^c).",
+    "originators": [
+      "L\u00e1szl\u00f3 Babai",
+      "Lance Fortnow",
+      "Carsten Lund"
+    ],
+    "year_formulated": 1991,
+    "resolution_details": "Uses the multi-prover model of Ben-Or et al. (1988) and the equivalent probabilistic oracle verifier characterization of Fortnow, Rompel, and Sipser (1994). Directly motivated scaling down to NP.",
+    "related_entries": [
+      "IP = PSPACE",
+      "Probabilistically Checkable Proofs (PCP)",
+      "PCP Theorem"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Babai, L., Fortnow, L., and Lund, C. 1991b. Non-deterministic exponential time has two-prover interactive protocols. Computat. Complex. 1, 3\u201340.",
+        "authors": "L\u00e1szl\u00f3 Babai, Lance Fortnow, Carsten Lund",
+        "year": 1991,
+        "title": "Non-deterministic exponential time has two-prover interactive protocols",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Ben-Or, M., Goldwasser, S., Kilian, J., and Wigderson, A. 1988. Multi-prover interactive proofs: How to remove intractability assumptions. In Proceedings of the 20th Annual ACM Symposium on Theory of Computing, pp. 113\u2013131.",
+        "authors": "Michael Ben-Or, Shafi Goldwasser, Joe Kilian, Avi Wigderson",
+        "year": 1988,
+        "title": "Multi-prover interactive proofs: How to remove intractability assumptions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1261,
+        "y": 0.5502,
+        "width": 0.7468,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1466,
+          "y": 0.5502,
+          "width": 0.7263,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5669,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5835,
+          "width": 0.1666,
+          "height": 0.022
+        }
+      ],
+      "target_text": "Babai et al. [1991] recently showed that MIP is exactly NEXP, the class of languages for which membership proofs can be checked deterministically in exponential time.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6704,
+            "y": 0.6168,
+            "width": 0.1421,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.6704,
+              "y": 0.6168,
+              "width": 0.1421,
+              "height": 0.022
+            }
+          ],
+          "target_text": "MIP = NEXP"
+        },
+        "year_formulated": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2666,
+            "y": 0.5502,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2666,
+              "y": 0.5502,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1991"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-arora-safra-pcp",
+    "name": "Arora-Safra PCP Characterization of NP",
+    "aliases": [
+      "NP = PCP(O(log n), O(\u221alog n))"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Probabilistically Checkable Proofs",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "NP = \u22c3_{c>0} PCP(c log n, c \u221alog n); every NP language has a probabilistic proof verifier using O(log n) random bits and querying O(\u221alog n) bits of the proof. As a consequence, approximating the clique number within a factor 2^{\u221alog N} is NP-hard.",
+    "originators": [
+      "Sanjeev Arora",
+      "Shmuel Safra"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Introduced recursive proof checking and the PCP notation; superseded in query complexity by Theorem 1.2.1 (the PCP Theorem) reducing O(\u221alog n) queries to O(1).",
+    "related_entries": [
+      "PCP Theorem",
+      "Probabilistically Checkable Proofs (PCP)",
+      "Recursive Proof Checking (Verifier Composition Theorem)",
+      "Polynomial-Factor Hardness of Approximating Maximum Clique"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S., and Safra, S. 1998. Probabilistic checking of proofs: A new characterization of NP. J. ACM 45, 1 (Jan.), 70\u2013122.",
+        "authors": "Sanjeev Arora, Shmuel Safra",
+        "year": 1998,
+        "title": "Probabilistic checking of proofs: A new characterization of NP",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1261,
+        "y": 0.3985,
+        "width": 0.6009,
+        "height": 0.0425
+      },
+      "rects": [
+        {
+          "x": 0.1261,
+          "y": 0.3985,
+          "width": 0.2599,
+          "height": 0.0225
+        },
+        {
+          "x": 0.45,
+          "y": 0.3985,
+          "width": 0.1009,
+          "height": 0.022
+        },
+        {
+          "x": 0.6149,
+          "y": 0.3985,
+          "width": 0.029,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4185,
+          "width": 0.6009,
+          "height": 0.0225
+        }
+      ],
+      "target_text": "\u2014NP = \u22c3 c>0 PCP(c log n, c \u221alog n) (Arora and Safra [1998])",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4821,
+            "y": 0.7499,
+            "width": 0.39,
+            "height": 0.0553
+          },
+          "rects": [
+            {
+              "x": 0.7098,
+              "y": 0.7499,
+              "width": 0.0622,
+              "height": 0.022
+            },
+            {
+              "x": 0.8166,
+              "y": 0.7499,
+              "width": 0.0554,
+              "height": 0.022
+            },
+            {
+              "x": 0.4821,
+              "y": 0.7832,
+              "width": 0.2176,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Arora-Safra PCP Characterization of NP"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3133,
+            "y": 0.8331,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.3133,
+              "y": 0.8331,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1261,
+            "y": 0.7666,
+            "width": 0.0695,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.7666,
+              "width": 0.0695,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-parallel-repetition-theorem",
+    "name": "Parallel Repetition Theorem",
+    "aliases": [
+      "Parallel Repetition Conjecture",
+      "Raz's Parallel Repetition Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Interactive Proof Systems",
+      "cs.CC",
+      "cs.IT"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "91A05"
+    ],
+    "statement_summary": "Resolves the long-open parallel repetition conjecture for two-prover one-round interactive proof systems, enabling constructions of verifiers that make two queries and whose soundness error decreases exponentially with the answer size.",
+    "originators": [
+      "Ran Raz"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Cited in Section 8.2 as superseding earlier 2-, 3-, and 4-query verifier constructions of Bellare et al. (1993/1994), Feige and Kilian (1994), and Tardos (1994).",
+    "related_entries": [
+      "PCP Theorem",
+      "Hardness of Approximating MAX-3SAT"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Raz, R. 1995. A parallel repetition theorem. In Proceedings of the 27th Annual ACM Symposium on the Theory of Computing (Las Vegas, Nev., May 29\u2013June 1). ACM, New York, pp. 447\u2013456.",
+        "authors": "Ran Raz",
+        "year": 1995,
+        "title": "A parallel repetition theorem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 40,
+      "box": {
+        "x": 0.1257,
+        "y": 0.4254,
+        "width": 0.7465,
+        "height": 0.0886
+      },
+      "rects": [
+        {
+          "x": 0.4735,
+          "y": 0.4254,
+          "width": 0.3985,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.442,
+          "width": 0.7388,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4587,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1257,
+          "y": 0.4753,
+          "width": 0.7464,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.492,
+          "width": 0.1555,
+          "height": 0.022
+        }
+      ],
+      "target_text": "Finally, all these constructions have been effectively superseded by Raz\u2019s [1995] proof of the \u201cparallel repetition conjecture.\u201d This conjecture was open for a long time, and allows constructions of a verifier that makes two queries, and whose error goes down exponentially with the answer size.",
+      "fields": {
+        "entry_type": {
+          "page_number": 40,
+          "box": {
+            "x": 0.5104,
+            "y": 0.2756,
+            "width": 0.099,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.5104,
+              "y": 0.2756,
+              "width": 0.099,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 40,
+          "box": {
+            "x": 0.4254,
+            "y": 0.442,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4254,
+              "y": 0.442,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1995"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-minimum-pcp-query-complexity",
+    "name": "Minimum Query Complexity of NP PCPs",
+    "aliases": [
+      "Smallest q for NP = PCP(O(log n), q)"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Probabilistically Checkable Proofs",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "What is the smallest positive integer q such that NP = \u22c3_{c>0} PCP(c log n, q)?",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Theorem 1.2.1 proves q < \u221e without an explicit bound. Subsequent work reported in Section 8.3 reduced the explicit upper bound from 29 (Bellare et al. 1993/1994) to 22 (Feige and Kilian 1994) to 16 (Bellare et al. 1995) to at most 9 (inferred directly from H\u00e5stad 1997, unoptimized).",
+    "related_entries": [
+      "PCP Theorem",
+      "Probabilistically Checkable Proofs (PCP)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Bellare, M., Goldreich, O., and Sudan, M. 1995/1998. Free bits, PCPs and non-approximability\u2014towards tight results. SIAM J. Comput., to appear.",
+        "authors": "Mihir Bellare, Oded Goldreich, Madhu Sudan",
+        "year": 1995,
+        "title": "Free bits, PCPs and non-approximability\u2014towards tight results",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "H\u00e5stad, J. 1997. Some optimal inapproximability results. In Proceedings of the 29th Annual ACM Symposium on the Theory of Computing, pp. 1\u201310.",
+        "authors": "Johan H\u00e5stad",
+        "year": 1997,
+        "title": "Some optimal inapproximability results",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1261,
+        "y": 0.2351,
+        "width": 0.746,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1465,
+          "y": 0.2351,
+          "width": 0.7256,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.2517,
+          "width": 0.7459,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1261,
+          "y": 0.2684,
+          "width": 0.6868,
+          "height": 0.022
+        }
+      ],
+      "target_text": "A related issue is the following: \u201cWhat is the smallest value of q for which NP = \u22c3 c>0 PCP(c log n, q)?\u201d We have shown that q < \u221e, but did not give an explicit bound (though it could potentially be computed from this paper).",
+      "fields": {
+        "year_formulated": {
+          "page_number": 41,
+          "box": {
+            "x": 0.6323,
+            "y": 0.5674,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.6323,
+              "y": 0.5674,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-transparent-math-proofs",
+    "name": "Transparent (Probabilistically Checkable) Mathematical Proofs",
+    "aliases": [
+      "Holographic Proofs",
+      "Probabilistically Checkable Certificates of Theoremhood"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Proof Theory",
+      "Computational Complexity Theory",
+      "cs.CC",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F20",
+      "68Q15"
+    ],
+    "statement_summary": "For any reasonable axiomatic theory (such as Zermelo\u2013Fraenkel set theory), the language {(\u03c6, 1^n): \u03c6 has a proof of length n in the given system} is in NP. By the PCP Theorem and Remark 2.1.13, there is a polynomial-time transformation turning standard mathematical proofs into certificates that can be probabilistically checked using O(log n) random bits and examining only O(1) bits.",
+    "originators": [
+      "L\u00e1szl\u00f3 Babai",
+      "Lance Fortnow",
+      "Leonid Levin",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1991,
+    "resolution_details": "Babai et al. (1991a) showed proofs could be checked by examining poly(log n) bits; the PCP Theorem (1998) reduces this to O(1) bits. Section 8.4 notes the proof encoding length was improved from poly(n) to n^{2+\u03b5} (Sudan 1992/1996) to n^{1+\u03b5} (Polishchuk and Spielman 1994).",
+    "related_entries": [
+      "PCP Theorem",
+      "MIP = NEXP"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Babai, L., Fortnow, L., Levin, L., and Szegedy, M. 1991a. Checking computations in polylogarithmic time. In Proceedings of the 23rd Annual ACM Symposium on Theory of Computing, pp. 21\u201331.",
+        "authors": "L\u00e1szl\u00f3 Babai, Lance Fortnow, Leonid Levin, Mario Szegedy",
+        "year": 1991,
+        "title": "Checking computations in polylogarithmic time",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Babai, L. 1993. Transparent (holographic) proofs. In Proceedings of the 10th Annual Symposium on Theoretical Aspects of Computer Science. Lecture Notes in Computer Science, vol. 665, pp. 525\u2013534.",
+        "authors": "L\u00e1szl\u00f3 Babai",
+        "year": 1993,
+        "title": "Transparent (holographic) proofs",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 42,
+      "box": {
+        "x": 0.1261,
+        "y": 0.1676,
+        "width": 0.746,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.2808,
+          "y": 0.1676,
+          "width": 0.5913,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.1842,
+          "width": 0.746,
+          "height": 0.022
+        }
+      ],
+      "target_text": "In other words, every theorem of the axiomatic system has a \u201cproof\u201d that can be checked probabilistically by examining only O(1) bits in it.",
+      "fields": {
+        "name": {
+          "page_number": 42,
+          "box": {
+            "x": 0.6761,
+            "y": 0.2508,
+            "width": 0.196,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.6761,
+              "y": 0.2508,
+              "width": 0.196,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Transparent (Probabilistically Checkable) Mathematical Proofs"
+        },
+        "entry_type": {
+          "page_number": 42,
+          "box": {
+            "x": 0.4947,
+            "y": 0.1676,
+            "width": 0.084,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4947,
+              "y": 0.1676,
+              "width": 0.084,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-polynomial-self-correction",
+    "name": "Multivariate Polynomial Self-Correction",
+    "aliases": [
+      "Poly-self-corr",
+      "Proposition 7.2.2.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Program Checking",
+      "Finite Fields",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68W20",
+      "11T06"
+    ],
+    "statement_summary": "Given an oracle A: F^m \u2192 F with relative distance \u0394(A, p) = \u03b5 to a degree-d polynomial p \u2208 F^m_{(d)} and an auxiliary line oracle B, for every x \u2208 F^m the constant-query procedure Poly-self-corr(A, B, x; m, d, F) outputs something other than p(x) or reject with probability at most 2\u221a\u03b5 + d / (|F| - 1), and outputs p(x) with probability 1 when A = p and B = lines_p.",
+    "originators": [
+      "Donald Beaver",
+      "Joan Feigenbaum",
+      "Richard J. Lipton",
+      "Peter Gemmell",
+      "Ronitt Rubinfeld",
+      "Madhu Sudan",
+      "Avi Wigderson"
+    ],
+    "year_formulated": 1991,
+    "resolution_details": "Origins in Beaver and Feigenbaum (1990) and Lipton (1991); specific constant-query analysis borrowed from Gemmell et al. (1991).",
+    "related_entries": [
+      "Low-Degree Test Theorem",
+      "Curve-Based Query Aggregation (Curve-Check)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Gemmell, P., Lipton, R., Rubinfeld, R., Sudan, M., and Wigderson, A. 1991. Self-testing/correcting for polynomials and for approximate functions. In Proceedings of the 23rd Annual ACM Symposium on the Theory of Computing, pp. 32\u201342.",
+        "authors": "Peter Gemmell, Richard Lipton, Ronitt Rubinfeld, Madhu Sudan, Avi Wigderson",
+        "year": 1991,
+        "title": "Self-testing/correcting for polynomials and for approximate functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Lipton, R. 1991. New directions in testing. In Distributed Computing and Cryptography, vol. 2 of DIMACS Series, pp. 191\u2013202.",
+        "authors": "Richard Lipton",
+        "year": 1991,
+        "title": "New directions in testing",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1261,
+        "y": 0.5266,
+        "width": 0.746,
+        "height": 0.0886
+      },
+      "rects": [
+        {
+          "x": 0.7299,
+          "y": 0.5266,
+          "width": 0.1422,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5433,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5599,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5765,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.5932,
+          "width": 0.2127,
+          "height": 0.022
+        }
+      ],
+      "target_text": "The procedure owes its origins to the work of Beaver and Feigenbaum [1990] and Lipton [1991]. The specific analysis given below is borrowed from the work of Gemmell et al. [1991] and allows the number of queries to be independent of d, for error bounded away from 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1466,
+            "y": 0.2825,
+            "width": 0.0964,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1466,
+              "y": 0.2825,
+              "width": 0.0964,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 29,
+          "box": {
+            "x": 0.2654,
+            "y": 0.4517,
+            "width": 0.0706,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2654,
+              "y": 0.4517,
+              "width": 0.0706,
+              "height": 0.022
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1261,
+            "y": 0.5766,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.5766,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1991"
+        },
+        "resolution_details": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1261,
+            "y": 0.5599,
+            "width": 0.746,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.1699,
+              "y": 0.5599,
+              "width": 0.1534,
+              "height": 0.022
+            },
+            {
+              "x": 0.4625,
+              "y": 0.5599,
+              "width": 0.1463,
+              "height": 0.022
+            },
+            {
+              "x": 0.7252,
+              "y": 0.5599,
+              "width": 0.1469,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.5766,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Origins in Beaver and Feigenbaum (1990) and Lipton (1991); specific constant-query analysis borrowed from Gemmell et al. (1991)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-curve-aggregation-check",
+    "name": "Curve-Based Query Aggregation (Curve-Check)",
+    "aliases": [
+      "Curve-corr-check",
+      "Lemma 7.4.9"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computational Complexity Theory",
+      "Algebraic Curves over Finite Fields",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "11T06"
+    ],
+    "statement_summary": "Given l points x_1, \u2026, x_l \u2208 F^m and a degree-(l-1) curve C passing through them, the procedure Curve-corr-check queries only one location in each of three oracles (A, B, and a curve oracle O) to recover (p(x_1), \u2026, p(x_l)) for the unique degree-d polynomial p within distance \u03b5 < 0.01 of A, with failure probability at most 2\u221a\u03b5 + d/(|F|-1) + (dl-1)/|F|.",
+    "originators": [
+      "Sanjeev Arora",
+      "Carsten Lund",
+      "Rajeev Motwani",
+      "Madhu Sudan",
+      "Mario Szegedy"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Key parallelization ingredient enabling Theorem 2.1.9 to aggregate poly(log n) oracle queries into O(1) queries.",
+    "related_entries": [
+      "Constant-Query Polylogarithmic-Answer Inner Verifier",
+      "Multivariate Polynomial Self-Correction",
+      "Schwartz Lemma (Polynomial Zero-Test)"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 33,
+      "box": {
+        "x": 0.1261,
+        "y": 0.0842,
+        "width": 0.746,
+        "height": 0.0558
+      },
+      "rects": [
+        {
+          "x": 0.8285,
+          "y": 0.0842,
+          "width": 0.0436,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.1011,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.118,
+          "width": 0.7078,
+          "height": 0.022
+        }
+      ],
+      "target_text": "The procedure Curve-check described in this section allows us to find all the values by making only O(1) queries to the oracle for p and some auxiliary oracle O."
+    }
+  },
+  {
+    "entry_id": "cs-eucl-tsp-ptas",
+    "name": "PTAS for Euclidean TSP and Euclidean Steiner Tree",
+    "aliases": [
+      "Arora's PTAS for Euclidean TSP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Approximation Algorithms",
+      "Computational Geometry",
+      "Combinatorial Optimization",
+      "cs.CG",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68W25",
+      "68U05",
+      "90C27"
+    ],
+    "statement_summary": "Both the Euclidean traveling salesman problem (TSP) and the Euclidean Steiner tree problem admit a polynomial-time approximation scheme (PTAS), contrasting with the MAX SNP-hardness of their metric (non-Euclidean) counterparts.",
+    "originators": [
+      "Sanjeev Arora",
+      "Joseph S. B. Mitchell"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Discovered by Arora (1996) and independently by Mitchell (1996/1998) a few months later.",
+    "related_entries": [
+      "MAX SNP Hardness and Non-existence of PTAS"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Arora, S. 1996. Polynomial-time approximation schemes for Euclidean TSP and other geometric problems. In Proceedings of the 37th IEEE Symposium on Foundations of Computer Sciences, pp. 2\u201312.",
+        "authors": "Sanjeev Arora",
+        "year": 1996,
+        "title": "Polynomial-time approximation schemes for Euclidean TSP and other geometric problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Mitchell, J. 1998. Guillotine subdivisions approximate polygonal subdivision: Part II - A simple PTAS for geometric k-MST, TSP, and related problems. SIAM J. Comput., to appear.",
+        "authors": "Joseph Mitchell",
+        "year": 1998,
+        "title": "Guillotine subdivisions approximate polygonal subdivision: Part II - A simple PTAS for geometric k-MST, TSP, and related problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 42,
+      "box": {
+        "x": 0.1261,
+        "y": 0.3788,
+        "width": 0.7459,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.345,
+          "y": 0.3788,
+          "width": 0.5199,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.3954,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4121,
+          "width": 0.7459,
+          "height": 0.022
+        },
+        {
+          "x": 0.1261,
+          "y": 0.4287,
+          "width": 0.1376,
+          "height": 0.022
+        }
+      ],
+      "target_text": "Arora [1996] has discovered a polynomial time approximation scheme (PTAS) for Euclidean TSP and the Euclidean Steiner tree problem. (Mitchell [1996/1998] independently discovered similar results a few months later.)",
+      "fields": {
+        "name": {
+          "page_number": 42,
+          "box": {
+            "x": 0.2819,
+            "y": 0.3954,
+            "width": 0.5901,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2819,
+              "y": 0.3954,
+              "width": 0.3183,
+              "height": 0.022
+            },
+            {
+              "x": 0.6466,
+              "y": 0.3954,
+              "width": 0.2254,
+              "height": 0.022
+            }
+          ],
+          "target_text": "PTAS for Euclidean TSP and Euclidean Steiner Tree"
+        },
+        "year_formulated": {
+          "page_number": 42,
+          "box": {
+            "x": 0.4072,
+            "y": 0.3788,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.4072,
+              "y": 0.3788,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1996"
+        },
+        "resolution_details": {
+          "page_number": 42,
+          "box": {
+            "x": 0.1261,
+            "y": 0.3788,
+            "width": 0.7459,
+            "height": 0.0719
+          },
+          "rects": [
+            {
+              "x": 0.345,
+              "y": 0.3788,
+              "width": 0.2868,
+              "height": 0.022
+            },
+            {
+              "x": 0.5588,
+              "y": 0.3954,
+              "width": 0.0414,
+              "height": 0.022
+            },
+            {
+              "x": 0.2174,
+              "y": 0.4121,
+              "width": 0.4514,
+              "height": 0.022
+            },
+            {
+              "x": 0.812,
+              "y": 0.4121,
+              "width": 0.06,
+              "height": 0.022
+            },
+            {
+              "x": 0.1261,
+              "y": 0.4287,
+              "width": 0.1376,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Discovered by Arora (1996) and independently by Mitchell (1996/1998) a few months later."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-set-cover-inapproximability",
+    "name": "Inapproximability of Set Cover",
+    "aliases": [
+      "Set Cover ln n Threshold"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Hardness of Approximation",
+      "Combinatorial Optimization",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "90C27"
+    ],
+    "statement_summary": "Set Cover is hard to approximate to within a factor of (1 - o(1)) ln n in polynomial time unless NP \u2286 DTIME(n^{log log n}). This result is tight.",
+    "originators": [
+      "Uriel Feige"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Improves on Lund and Yannakakis (1994), who showed 0.5 log n hardness assuming NP \u2288 DTIME(n^{poly(log n)}).",
+    "related_entries": [
+      "PCP Theorem",
+      "Hardness of Approximating MAX-3SAT"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Feige, U. 1996. A threshold of ln n for set cover. In Proceedings of the 28th Annual Symposium on the Theory of Computing (Philadelphia, Pa., May 22\u201324). ACM, New York, pp. 314\u2013318.",
+        "authors": "Uriel Feige",
+        "year": 1996,
+        "title": "A threshold of ln n for set cover",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Lund, C., and Yannakakis, M. 1994. On the hardness of approximating minimization problems. J. ACM 41, 5 (Sept.), 960\u2013981.",
+        "authors": "Carsten Lund, Mihalis Yannakakis",
+        "year": 1994,
+        "title": "On the hardness of approximating minimization problems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-27",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1261,
+        "y": 0.173,
+        "width": 0.718,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.1261,
+          "y": 0.173,
+          "width": 0.718,
+          "height": 0.022
+        },
+        {
+          "x": 0.1634,
+          "y": 0.1882,
+          "width": 0.3823,
+          "height": 0.0234
+        }
+      ],
+      "target_text": "(4) Feige [1996] shows that Set Cover is hard to approximate to within (1 - o(1))ln n unless NP \u2286 DTIME(nlog log n).",
+      "fields": {
+        "entry_type": {
+          "page_number": 41,
+          "box": {
+            "x": 0.1261,
+            "y": 0.6839,
+            "width": 0.0908,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.6839,
+              "width": 0.0908,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 41,
+          "box": {
+            "x": 0.1634,
+            "y": 0.173,
+            "width": 0.6807,
+            "height": 0.0675
+          },
+          "rects": [
+            {
+              "x": 0.3964,
+              "y": 0.173,
+              "width": 0.4476,
+              "height": 0.022
+            },
+            {
+              "x": 0.1634,
+              "y": 0.1882,
+              "width": 0.3823,
+              "height": 0.0234
+            },
+            {
+              "x": 0.4399,
+              "y": 0.2184,
+              "width": 0.0551,
+              "height": 0.022
+            }
+          ],
+          "target_text": "Set Cover is hard to approximate to within a factor of (1 - o(1)) ln n in polynomial time unless NP \u2286 DTIME(n^{log log n}). This result is tight."
+        },
+        "year_formulated": {
+          "page_number": 41,
+          "box": {
+            "x": 0.2385,
+            "y": 0.0842,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.2385,
+              "y": 0.0842,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1996"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-chromatic-number-inapproximability",
+    "name": "Inapproximability of Chromatic Number",
+    "aliases": [
+      "Graph Coloring n^{1-\u03b5} Hardness"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Hardness of Approximation",
+      "Graph Theory",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "05C15"
+    ],
+    "statement_summary": "The chromatic number of an n-vertex graph is hard to approximate to within a factor of n^{1-\u03b5} for every positive \u03b5, unless NP = RP. This result is tight.",
+    "originators": [
+      "Uriel Feige",
+      "Joe Kilian",
+      "Johan H\u00e5stad"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Follows from combining Feige and Kilian (1996) with H\u00e5stad (1997). Improves on Lund and Yannakakis (1994), who showed NP-hardness within n^\u03b5 for some \u03b5 > 0.",
+    "related_entries": [
+      "PCP Theorem",
+      "Polynomial-Factor Hardness of Approximating Maximum Clique"
+    ],
+    "source_paper_id": "W2148352980",
+    "source_paper_url": "https://openalex.org/W2148352980",
+    "primary_references": [
+      {
+        "citation_text": "Feige, U., and Kilian, J. 1996. Zero knowledge and chromatic number. In Proceedings of the 11th Annual Conference on Complexity Theory. IEEE, New York.",
+        "authors": "Uriel Feige, Joe Kilian",
+        "year": 1996,
+        "title": "Zero knowledge and chromatic number",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "H\u00e5stad, J. 1997. Some optimal inapproximability results. In Proceedings of the 29th Annual ACM Symposium on the Theory of Computing, pp. 1\u201310.",
+        "authors": "Johan H\u00e5stad",
+        "year": 1997,
+        "title": "Some optimal inapproximability results",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Lund, C., and Yannakakis, M. 1994. On the hardness of approximating minimization problems. J. ACM 41, 5 (Sept.), 960\u2013981.",
+        "authors": "Carsten Lund, Mihalis Yannakakis",
+        "year": 1994,
+        "title": "On the hardness of approximating minimization problems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-28",
+      "paper_id": "W2148352980",
+      "openalex": "W2148352980",
+      "file_path": "/home/peter/mathdb/data/downloads/W2148352980/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1261,
+        "y": 0.1202,
+        "width": 0.746,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1261,
+          "y": 0.1202,
+          "width": 0.746,
+          "height": 0.022
+        },
+        {
+          "x": 0.1635,
+          "y": 0.1369,
+          "width": 0.4623,
+          "height": 0.022
+        },
+        {
+          "x": 0.6827,
+          "y": 0.1369,
+          "width": 0.1894,
+          "height": 0.022
+        },
+        {
+          "x": 0.1635,
+          "y": 0.1535,
+          "width": 0.1653,
+          "height": 0.022
+        }
+      ],
+      "target_text": "(3) Feige and Kilian [1996], combined with H\u00e5stad [1997], show that Chromatic number is hard to approximate to within a factor n1-e, for every positive e, unless NP = RP.",
+      "fields": {
+        "entry_type": {
+          "page_number": 41,
+          "box": {
+            "x": 0.1774,
+            "y": 0.4842,
+            "width": 0.0895,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1774,
+              "y": 0.4842,
+              "width": 0.0895,
+              "height": 0.022
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 41,
+          "box": {
+            "x": 0.1261,
+            "y": 0.7006,
+            "width": 0.0641,
+            "height": 0.022
+          },
+          "rects": [
+            {
+              "x": 0.1261,
+              "y": 0.7006,
+              "width": 0.0641,
+              "height": 0.022
+            }
+          ],
+          "target_text": "1997"
+        }
+      }
+    }
+  }
+]

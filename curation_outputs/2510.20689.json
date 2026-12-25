@@ -1,0 +1,2054 @@
+[
+  {
+    "entry_id": "al-cayley-hamilton-theorem",
+    "name": "Cayley-Hamilton Theorem",
+    "aliases": [
+      "Theorem 2.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A24",
+      "15A15"
+    ],
+    "statement_summary": "For any commutative ring K with unity, any n in N, and any n by n matrix A over K, evaluating the characteristic polynomial chi_A(t) = det(tI_n - A) at A yields the zero matrix chi_A(A) = 0_{n x n}.",
+    "originators": [
+      "Arthur Cayley",
+      "William Rowan Hamilton",
+      "Arthur Buchheim"
+    ],
+    "year_formulated": 1858,
+    "resolution_details": "First stated by Cayley in 1858 for general n (verified explicitly for n <= 3); the earliest known general proof (via expanding adj(tI_n - A) as a polynomial in t with matrix coefficients) was published by Arthur Buchheim in 1884.",
+    "related_entries": [
+      "Trace Cayley-Hamilton Theorem",
+      "Fundamental Identity of the Adjugate Matrix",
+      "Adjugate as a Polynomial in the Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Cayley58] Arthur Cayley, A Memoir on the Theory of Matrices, Philosophical Transactions of the Royal Society of London CXLVIII (1858), pp. 17-37.",
+        "authors": "Arthur Cayley",
+        "year": 1858,
+        "title": "A Memoir on the Theory of Matrices",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[Buchhe84] Arthur Buchheim, Mathematical Notes, #3: An identity in the theory of matrices, The Messenger of mathematics 13 (1883-1884), pp. 65-66.",
+        "authors": "Arthur Buchheim",
+        "year": 1884,
+        "title": "Mathematical Notes, #3: An identity in the theory of matrices",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[Straub83] Howard Straubing, A combinatorial proof of the Cayley-Hamilton theorem, Discrete Mathematics, Volume 43, Issues 2-3, 1983, pp. 273-279. https://doi.org/10.1016/0012-365X(83)90164-4",
+        "authors": "Howard Straubing",
+        "year": 1983,
+        "title": "A combinatorial proof of the Cayley-Hamilton theorem",
+        "doi_or_arxiv": "10.1016/0012-365X(83)90164-4",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.11,
+        "y": 0.5964,
+        "width": 0.7231,
+        "height": 0.0402
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.5964,
+          "width": 0.7231,
+          "height": 0.0216
+        },
+        {
+          "x": 0.11,
+          "y": 0.6154,
+          "width": 0.1473,
+          "height": 0.0211
+        }
+      ],
+      "target_text": "Theorem 2.5 (Cayley-Hamilton theorem). Let n \u2208 N. Let A \u2208 Kn\u00d7n . Then, \u03c7A (A) = 0n\u00d7n.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2347,
+            "y": 0.5989,
+            "width": 0.2607,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2347,
+              "y": 0.5989,
+              "width": 0.2607,
+              "height": 0.0191
+            }
+          ],
+          "target_text": "Cayley-Hamilton Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1101,
+            "y": 0.5992,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.5992,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-trace-cayley-hamilton-theorem",
+    "name": "Trace Cayley-Hamilton Theorem",
+    "aliases": [
+      "Theorem 2.6",
+      "Newton identities for matrix traces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A24"
+    ],
+    "statement_summary": "For any commutative ring K with unity, any n in N, and any n by n matrix A over K with characteristic polynomial chi_A(t) = det(tI_n - A) and coefficients c_j = [t^{n-j}] chi_A (for j in Z), one has k*c_k + sum_{i=1}^k Tr(A^i) c_{k-i} = 0 for every k in N.",
+    "originators": [
+      "Ferdinand Georg Frobenius",
+      "F. R. Gantmacher"
+    ],
+    "year_formulated": 1899,
+    "resolution_details": "Proved over arbitrary commutative rings in the paper without eigenvalues by differentiating chi_A via the adjugate expansion adj(tI_n - A) = sum_{k=0}^{n-1} t^k D_k and using derivative(chi_A) = Tr(adj(tI_n - A)).",
+    "related_entries": [
+      "Cayley-Hamilton Theorem",
+      "Derivative of the Characteristic Polynomial",
+      "Trace Criterion for Nilpotency",
+      "Trace of the Adjugate Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Gantma77] F. R. Gantmacher, The Theory of Matrices, Volume 1, AMS Chelsea Publishing 1977.",
+        "authors": "F. R. Gantmacher",
+        "year": 1977,
+        "title": "The Theory of Matrices, Volume 1",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[Froben99] Ferdinand Georg Frobenius, \u00dcber die Composition der Charaktere einer Gruppe, Sitzungsberichte der K\u00f6niglich Preu\u00dfischen Akademie der Wissenschaften zu Berlin 1899, pp. 330-339.",
+        "authors": "Ferdinand Georg Frobenius",
+        "year": 1899,
+        "title": "\u00dcber die Composition der Charaktere einer Gruppe",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[Zeilbe93] Doron Zeilberger, Gert Almkvist's generalization of a mistake of Bourbaki, Contemporary Mathematics 143 (1993), pp. 609-612.",
+        "authors": "Doron Zeilberger",
+        "year": 1993,
+        "title": "Gert Almkvist's generalization of a mistake of Bourbaki",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1101,
+        "y": 0.6854,
+        "width": 0.7231,
+        "height": 0.0986
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.6854,
+          "width": 0.7231,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1101,
+          "y": 0.7025,
+          "width": 0.5637,
+          "height": 0.0232
+        },
+        {
+          "x": 0.3147,
+          "y": 0.7377,
+          "width": 0.0135,
+          "height": 0.0153
+        },
+        {
+          "x": 0.2553,
+          "y": 0.7473,
+          "width": 0.4329,
+          "height": 0.024
+        },
+        {
+          "x": 0.3058,
+          "y": 0.7685,
+          "width": 0.0313,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "Theorem 2.6 (trace Cayley-Hamilton theorem). Let n \u2208 N. Let A \u2208 Kn\u00d7n . For every j \u2208 Z, define an element cj \u2208 K by cj = [t^{n-j}] \u03c7A. Then, kck + sum_{i=1}^k Tr(A^i) ck-i = 0 for every k \u2208 N.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2314,
+            "y": 0.6879,
+            "width": 0.3089,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2314,
+              "y": 0.6879,
+              "width": 0.3089,
+              "height": 0.0191
+            }
+          ],
+          "target_text": "al-trace-cayley-hamilton-theorem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2314,
+            "y": 0.6879,
+            "width": 0.3089,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2314,
+              "y": 0.6879,
+              "width": 0.3089,
+              "height": 0.0191
+            }
+          ],
+          "target_text": "Trace Cayley-Hamilton Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4478,
+            "y": 0.688,
+            "width": 0.0924,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.4478,
+              "y": 0.688,
+              "width": 0.0924,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-adjugate-fundamental-identity",
+    "name": "Fundamental Identity of the Adjugate Matrix",
+    "aliases": [
+      "Theorem 3.7"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Determinants",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A09"
+    ],
+    "statement_summary": "For any commutative ring K, any n in N, and any n by n matrix A over K, the adjugate matrix adj A satisfies A * adj A = adj A * A = (det A) * I_n.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Standard identity over any commutative ring, used as the foundation for the adjugate-based proofs of Cayley-Hamilton and its trace version.",
+    "related_entries": [
+      "Cayley-Hamilton Theorem",
+      "Anti-Multiplicativity of the Adjugate",
+      "Determinant and Adjugate of an Adjugate Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "survey"
+      },
+      {
+        "citation_text": "[Knapp16] Anthony W. Knapp, Basic Algebra, Digital Second Edition, 2016.",
+        "authors": "Anthony W. Knapp",
+        "year": 2016,
+        "title": "Basic Algebra",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1101,
+        "y": 0.5715,
+        "width": 0.523,
+        "height": 0.0504
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.5715,
+          "width": 0.523,
+          "height": 0.0191
+        },
+        {
+          "x": 0.3226,
+          "y": 0.6028,
+          "width": 0.2989,
+          "height": 0.0191
+        }
+      ],
+      "target_text": "Theorem 3.7. Let n \u2208 N. Let A be an n \u00d7 n-matrix. Then, A \u00b7 adj A = adj A \u00b7 A = det A \u00b7 In.",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.283,
+            "y": 0.5393,
+            "width": 0.2747,
+            "height": 0.114
+          },
+          "rects": [
+            {
+              "x": 0.283,
+              "y": 0.5393,
+              "width": 0.1943,
+              "height": 0.0191
+            },
+            {
+              "x": 0.4108,
+              "y": 0.6344,
+              "width": 0.1468,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "Fundamental Identity of the Adjugate Matrix"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1084,
+            "y": 0.6845,
+            "width": 0.0865,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.1084,
+              "y": 0.6845,
+              "width": 0.0865,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-jacobi-formula-determinant-derivation",
+    "name": "Jacobi's Formula for Derivations of Determinants",
+    "aliases": [
+      "Theorem 3.16"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Commutative Algebra",
+      "Derivations",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "13N15"
+    ],
+    "statement_summary": "Let L be a commutative K-algebra, f: L -> L a K-derivation, n in N, and A an n by n matrix over L. Applying f entrywise gives f(det A) = Tr(f^{n x n}(A) * adj A).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved purely algebraically over any commutative K-algebra using the Leibniz rule for products under a derivation and Laplace expansion of determinants.",
+    "related_entries": [
+      "Derivative of the Characteristic Polynomial",
+      "Trace Cayley-Hamilton Theorem"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe16a] Darij Grinberg, Collected trivialities on algebra derivations, 22 October 2020.",
+        "authors": "Darij Grinberg",
+        "year": 2020,
+        "title": "Collected trivialities on algebra derivations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1101,
+        "y": 0.2713,
+        "width": 0.7164,
+        "height": 0.0677
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.2713,
+          "width": 0.7164,
+          "height": 0.0192
+        },
+        {
+          "x": 0.1101,
+          "y": 0.286,
+          "width": 0.3984,
+          "height": 0.0216
+        },
+        {
+          "x": 0.3195,
+          "y": 0.3167,
+          "width": 0.2854,
+          "height": 0.0223
+        }
+      ],
+      "target_text": "Theorem 3.16. Let L be a commutative K-algebra. Let f : L \u2192 L be a K-derivation. Let n \u2208 N. Let A \u2208 Ln\u00d7n . Then, f (det A) = Tr(f^{n\u00d7n}(A) \u00b7 adj A).",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1101,
+            "y": 0.2716,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.2716,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1101,
+            "y": 0.2713,
+            "width": 0.7164,
+            "height": 0.0677
+          },
+          "rects": [
+            {
+              "x": 0.2515,
+              "y": 0.2713,
+              "width": 0.575,
+              "height": 0.0192
+            },
+            {
+              "x": 0.1101,
+              "y": 0.286,
+              "width": 0.3348,
+              "height": 0.0216
+            },
+            {
+              "x": 0.3195,
+              "y": 0.3167,
+              "width": 0.2854,
+              "height": 0.0223
+            }
+          ],
+          "target_text": "Let L be a commutative K-algebra, f: L -> L a K-derivation, n in N, and A an n by n matrix over L. Applying f entrywise gives f(det A) = Tr(f^{n x n}(A) * adj A)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-derivative-characteristic-polynomial",
+    "name": "Derivative of the Characteristic Polynomial",
+    "aliases": [
+      "Theorem 3.20"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A18"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and A in K^{n x n}, the formal derivative of the characteristic polynomial chi_A(t) = det(tI_n - A) equals Tr(adj(tI_n - A)).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Follows immediately from applying the derivation formula for determinants (Theorem 3.16) to the formal differentiation operator d/dt on K[t] and the matrix tI_n - A.",
+    "related_entries": [
+      "Jacobi's Formula for Derivations of Determinants",
+      "Trace Cayley-Hamilton Theorem"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe16a] Darij Grinberg, Collected trivialities on algebra derivations, 22 October 2020.",
+        "authors": "Darij Grinberg",
+        "year": 2020,
+        "title": "Collected trivialities on algebra derivations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1101,
+        "y": 0.0868,
+        "width": 0.7231,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.0868,
+          "width": 0.7167,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1101,
+          "y": 0.1059,
+          "width": 0.7231,
+          "height": 0.0197
+        },
+        {
+          "x": 0.1101,
+          "y": 0.1236,
+          "width": 0.2057,
+          "height": 0.0192
+        },
+        {
+          "x": 0.3566,
+          "y": 0.1407,
+          "width": 0.2301,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "Theorem 3.20. Let n \u2208 N. Let A \u2208 Kn\u00d7n . Let \u2202 : K [t] \u2192 K [t] be the differentiation operator (i.e., the map that sends every polynomial f \u2208 K [t] to the derivative of f). Then, \u2202\u03c7A = Tr(adj(tIn \u2212 A)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1101,
+            "y": 0.0896,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.0896,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-trace-nilpotency-criterion",
+    "name": "Trace Criterion for Nilpotency",
+    "aliases": [
+      "Corollary 4.1",
+      "Corollary 4.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Nilpotent Matrices",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A24"
+    ],
+    "statement_summary": "If A in K^{n x n} satisfies Tr(A^i) = 0 for all i in {1, ..., n}, then n! A^n = 0_{n x n} and n! chi_A = n! t^n; in particular, if K is a commutative Q-algebra, then A^n = 0_{n x n} and chi_A = t^n. Conversely, chi_A = t^n implies Tr(A^i) = 0 for all positive integers i.",
+    "originators": [
+      "D. W. Robinson"
+    ],
+    "year_formulated": 1961,
+    "resolution_details": "Derived directly from the trace Cayley-Hamilton theorem (Theorem 2.6) by induction on k to show k*c_k = 0 for 1 <= k <= n, then invoking the Cayley-Hamilton theorem.",
+    "related_entries": [
+      "Trace Cayley-Hamilton Theorem",
+      "Cayley-Hamilton Theorem",
+      "Almkvist's Theorem on Traces of Nilpotent Matrices"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Robins61] D. W. Robinson, A Matrix Application of Newton's Identities, The American Mathematical Monthly 68 (1961), pp. 367-369.",
+        "authors": "D. W. Robinson",
+        "year": 1961,
+        "title": "A Matrix Application of Newton's Identities",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1101,
+        "y": 0.5288,
+        "width": 0.7231,
+        "height": 0.1161
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.5288,
+          "width": 0.4915,
+          "height": 0.0216
+        },
+        {
+          "x": 0.2701,
+          "y": 0.5634,
+          "width": 0.3943,
+          "height": 0.0223
+        },
+        {
+          "x": 0.7929,
+          "y": 0.5666,
+          "width": 0.0402,
+          "height": 0.0191
+        },
+        {
+          "x": 0.1301,
+          "y": 0.599,
+          "width": 0.2094,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1301,
+          "y": 0.6233,
+          "width": 0.4838,
+          "height": 0.0216
+        }
+      ],
+      "target_text": "Corollary 4.1. Let n \u2208 N. Let A \u2208 Kn\u00d7n . Assume that Tr(A^i) = 0 for every i \u2208 {1, 2, . . . , n} . (17) (a) Then, n!A^n = 0n\u00d7n. (b) If K is a commutative Q-algebra, then A^n = 0n\u00d7n.",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2734,
+            "y": 0.4808,
+            "width": 0.0865,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2734,
+              "y": 0.4808,
+              "width": 0.0865,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-adjugate-multiplicativity",
+    "name": "Anti-Multiplicativity of the Adjugate",
+    "aliases": [
+      "Theorem 5.10"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A09"
+    ],
+    "statement_summary": "For any commutative ring K, any n in N, and any two n by n matrices A and B over K, adj(AB) = adj B * adj A.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved over arbitrary commutative rings by first proving the case where det A and det B are regular elements, then applying the tI_n + A deformation trick in K[t] and evaluating at t = 0.",
+    "related_entries": [
+      "Fundamental Identity of the Adjugate Matrix",
+      "Determinant and Adjugate of an Adjugate Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 34,
+      "box": {
+        "x": 0.1101,
+        "y": 0.088,
+        "width": 0.6203,
+        "height": 0.0504
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.088,
+          "width": 0.6203,
+          "height": 0.0191
+        },
+        {
+          "x": 0.3614,
+          "y": 0.1187,
+          "width": 0.2204,
+          "height": 0.0197
+        }
+      ],
+      "target_text": "Theorem 5.10. Let n \u2208 N. Let A and B be two n \u00d7 n-matrices. Then, adj(AB) = adj B \u00b7 adj A.",
+      "fields": {
+        "entry_type": {
+          "page_number": 34,
+          "box": {
+            "x": 0.1101,
+            "y": 0.0883,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.0883,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-determinant-and-adjugate-of-adjugate",
+    "name": "Determinant and Adjugate of an Adjugate Matrix",
+    "aliases": [
+      "Theorem 5.12"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A09"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and A in K^{n x n}: (a) if n >= 1, then det(adj A) = (det A)^{n-1}; (b) if n >= 2, then adj(adj A) = (det A)^{n-2} A.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved via the tI_n + A strategy: establish the identities when det A is a regular element of K, then replace A by tI_n + A over K[t] and apply the evaluation homomorphism t -> 0.",
+    "related_entries": [
+      "Fundamental Identity of the Adjugate Matrix",
+      "Anti-Multiplicativity of the Adjugate"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 36,
+      "box": {
+        "x": 0.1101,
+        "y": 0.1392,
+        "width": 0.4755,
+        "height": 0.0697
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.1392,
+          "width": 0.4755,
+          "height": 0.0191
+        },
+        {
+          "x": 0.1301,
+          "y": 0.1593,
+          "width": 0.3784,
+          "height": 0.0233
+        },
+        {
+          "x": 0.1301,
+          "y": 0.1857,
+          "width": 0.4044,
+          "height": 0.0233
+        }
+      ],
+      "target_text": "Theorem 5.12. Let n \u2208 N. Let A be an n \u00d7 n-matrix. (a) If n \u2265 1, then det(adj A) = (det A)^{n\u22121}. (b) If n \u2265 2, then adj(adj A) = (det A)^{n\u22122} A.",
+      "fields": {
+        "entry_id": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1452,
+            "y": 0.0828,
+            "width": 0.3429,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.1452,
+              "y": 0.0828,
+              "width": 0.3429,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "al-determinant-and-adjugate-of-adjugate"
+        },
+        "name": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1452,
+            "y": 0.0828,
+            "width": 0.4864,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.1452,
+              "y": 0.0828,
+              "width": 0.4864,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "Determinant and Adjugate of an Adjugate Matrix"
+        },
+        "entry_type": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1101,
+            "y": 0.1395,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.1395,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1301,
+            "y": 0.1857,
+            "width": 0.4044,
+            "height": 0.0233
+          },
+          "rects": [
+            {
+              "x": 0.1301,
+              "y": 0.1857,
+              "width": 0.4044,
+              "height": 0.0233
+            }
+          ],
+          "target_text": "For any commutative ring K, n in N, and A in K^{n x n}: (a) if n >= 1, then det(adj A) = (det A)^{n-1}; (b) if n >= 2, then adj(adj A) = (det A)^{n-2} A."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-adjugate-as-polynomial-in-matrix",
+    "name": "Adjugate as a Polynomial in the Matrix",
+    "aliases": [
+      "Theorem 5.14"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A24"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and A in K^{n x n} with characteristic polynomial coefficients c_j = [t^{n-j}] chi_A, the adjugate satisfies adj A = (-1)^{n-1} sum_{i=0}^{n-1} c_{n-1-i} A^i. Consequently, every matrix commuting with A also commutes with adj A.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved using Proposition 5.16 (adj(lambda A) = lambda^{n-1} adj A) and the expansion of adj(tI_n - A) from Section 3.",
+    "related_entries": [
+      "Cayley-Hamilton Theorem",
+      "Trace of the Adjugate Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.1101,
+        "y": 0.1587,
+        "width": 0.7231,
+        "height": 0.0983
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.1587,
+          "width": 0.7231,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1103,
+          "y": 0.1759,
+          "width": 0.2835,
+          "height": 0.0232
+        },
+        {
+          "x": 0.487,
+          "y": 0.2109,
+          "width": 0.0354,
+          "height": 0.0154
+        },
+        {
+          "x": 0.3355,
+          "y": 0.2194,
+          "width": 0.2661,
+          "height": 0.0233
+        },
+        {
+          "x": 0.489,
+          "y": 0.2416,
+          "width": 0.0313,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "Theorem 5.14. Let n \u2208 N. Let A \u2208 Kn\u00d7n . For every j \u2208 Z, define an element cj \u2208 K by cj = [t^{n-j}] \u03c7A. Then, adj A = (\u22121)^{n\u22121} sum_{i=0}^{n\u22121} cn\u22121\u2212i A^i.",
+      "fields": {
+        "entry_id": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1999,
+            "y": 0.083,
+            "width": 0.3845,
+            "height": 0.0481
+          },
+          "rects": [
+            {
+              "x": 0.1999,
+              "y": 0.0831,
+              "width": 0.1054,
+              "height": 0.0201
+            },
+            {
+              "x": 0.3678,
+              "y": 0.083,
+              "width": 0.2166,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5067,
+              "y": 0.1122,
+              "width": 0.0652,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "al-adjugate-as-polynomial-in-matrix"
+        },
+        "name": {
+          "page_number": 39,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0829,
+            "width": 0.3242,
+            "height": 0.0482
+          },
+          "rects": [
+            {
+              "x": 0.3404,
+              "y": 0.0829,
+              "width": 0.2721,
+              "height": 0.0215
+            },
+            {
+              "x": 0.2884,
+              "y": 0.1122,
+              "width": 0.1549,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5067,
+              "y": 0.1122,
+              "width": 0.0652,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "Adjugate as a Polynomial in the Matrix"
+        },
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1101,
+            "y": 0.1615,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.1615,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 39,
+          "box": {
+            "x": 0.0883,
+            "y": 0.112,
+            "width": 0.7448,
+            "height": 0.2066
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.1122,
+              "width": 0.1549,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5067,
+              "y": 0.112,
+              "width": 0.3264,
+              "height": 0.0191
+            },
+            {
+              "x": 0.0883,
+              "y": 0.1293,
+              "width": 0.1058,
+              "height": 0.0189
+            },
+            {
+              "x": 0.5062,
+              "y": 0.1613,
+              "width": 0.1064,
+              "height": 0.019
+            },
+            {
+              "x": 0.1503,
+              "y": 0.1788,
+              "width": 0.0242,
+              "height": 0.0175
+            },
+            {
+              "x": 0.2527,
+              "y": 0.1759,
+              "width": 0.0836,
+              "height": 0.0216
+            },
+            {
+              "x": 0.3355,
+              "y": 0.2194,
+              "width": 0.2661,
+              "height": 0.0233
+            },
+            {
+              "x": 0.489,
+              "y": 0.2416,
+              "width": 0.0313,
+              "height": 0.0154
+            },
+            {
+              "x": 0.4934,
+              "y": 0.2824,
+              "width": 0.1774,
+              "height": 0.019
+            },
+            {
+              "x": 0.7342,
+              "y": 0.2825,
+              "width": 0.0989,
+              "height": 0.0189
+            },
+            {
+              "x": 0.2058,
+              "y": 0.2996,
+              "width": 0.1411,
+              "height": 0.019
+            },
+            {
+              "x": 0.397,
+              "y": 0.2997,
+              "width": 0.0421,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "For any commutative ring K, n in N, and A in K^{n x n} with characteristic polynomial coefficients c_j = [t^{n-j}] chi_A, the adjugate satisfies adj A = (-1)^{n-1} sum_{i=0}^{n-1} c_{n-1-i} A^i. Consequently, every matrix commuting with A also commutes with adj A."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-jacobi-theorem-minors-of-adjugate",
+    "name": "Jacobi's Theorem on Minors of the Adjugate",
+    "aliases": [
+      "Theorem 5.22",
+      "Jacobi's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Determinants and Minors",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, A in K^{n x n}, and subsets P, Q of {1, ..., n} with |P| = |Q| >= 1, the (P, Q)-minor of adj A equals (-1)^{sum P + sum Q} (det A)^{|Q|-1} times the complementary (tilde{Q}, tilde{P})-minor of A.",
+    "originators": [
+      "Carl Gustav Jacob Jacobi"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Derived from Lemma 5.23 ([Grinbe15, Corollary 7.255]) over arbitrary commutative rings by cancelling the regular element det(tI_n + A) in K[t] and evaluating at t = 0.",
+    "related_entries": [
+      "Determinant and Adjugate of an Adjugate Matrix",
+      "Fundamental Identity of the Adjugate Matrix"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 42,
+      "box": {
+        "x": 0.1084,
+        "y": 0.2881,
+        "width": 0.7247,
+        "height": 0.067
+      },
+      "rects": [
+        {
+          "x": 0.1084,
+          "y": 0.2881,
+          "width": 0.343,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1101,
+          "y": 0.3157,
+          "width": 0.7231,
+          "height": 0.0235
+        },
+        {
+          "x": 0.1101,
+          "y": 0.3354,
+          "width": 0.2999,
+          "height": 0.0197
+        }
+      ],
+      "target_text": "Now, we can state Jacobi\u2019s theorem13: Theorem 5.22. Let n \u2208 N. For any subset I of {1, 2, . . . , n}, we let eI denote the complement {1, 2, . . . , n} \\ I of I.",
+      "fields": {
+        "entry_type": {
+          "page_number": 42,
+          "box": {
+            "x": 0.1101,
+            "y": 0.3191,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.3191,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-commuting-matrices-determinant-identity",
+    "name": "Determinant Identity for Commuting Matrices",
+    "aliases": [
+      "Theorem 5.25"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Determinants",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "15A27"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and three n by n matrices A, B, S over K such that AB = BA, one has det(AS + B) = det(SA + B).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved when det A is regular from (AS + B)A = A(SA + B), then extended to arbitrary A by replacing A with tI_n + A over K[t] and applying evaluation at t = 0.",
+    "related_entries": [
+      "Block Matrix Determinant Formula for Commuting Blocks"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 46,
+      "box": {
+        "x": 0.1101,
+        "y": 0.2285,
+        "width": 0.723,
+        "height": 0.0534
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.2285,
+          "width": 0.723,
+          "height": 0.0191
+        },
+        {
+          "x": 0.111,
+          "y": 0.2457,
+          "width": 0.1547,
+          "height": 0.019
+        },
+        {
+          "x": 0.3356,
+          "y": 0.2621,
+          "width": 0.2719,
+          "height": 0.0197
+        }
+      ],
+      "target_text": "Theorem 5.25. Let n \u2208 N. Let A, B and S be three n \u00d7 n-matrices such that AB = BA. Then, det(AS + B) = det(SA + B).",
+      "fields": {
+        "entry_type": {
+          "page_number": 46,
+          "box": {
+            "x": 0.1101,
+            "y": 0.2287,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.2287,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-silvester-block-matrix-determinant",
+    "name": "Block Matrix Determinant Formula for Commuting Blocks",
+    "aliases": [
+      "Theorem 5.27",
+      "Silvester's block determinant formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Block Matrices",
+      "Determinants",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and four n by n matrices A, B, C, D over K such that AC = CA, the (2n) by (2n) block matrix [[A, B], [C, D]] satisfies det([[A, B], [C, D]]) = det(AD - CB).",
+    "originators": [
+      "John R. Silvester"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Follows Silvester (2000) using the tI_n + A deformation strategy to reduce to the case where det A is regular.",
+    "related_entries": [
+      "Determinant Identity for Commuting Matrices",
+      "Matrix Determinant Lemma"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Silves00] John R. Silvester, Determinants of Block Matrices, The Mathematical Gazette, Vol. 84, No. 501 (Nov., 2000), pp. 460-467.",
+        "authors": "John R. Silvester",
+        "year": 2000,
+        "title": "Determinants of Block Matrices",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.1101,
+        "y": 0.1513,
+        "width": 0.723,
+        "height": 0.1012
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.1513,
+          "width": 0.723,
+          "height": 0.0191
+        },
+        {
+          "x": 0.4982,
+          "y": 0.1669,
+          "width": 0.0533,
+          "height": 0.0187
+        },
+        {
+          "x": 0.111,
+          "y": 0.1749,
+          "width": 0.3636,
+          "height": 0.0197
+        },
+        {
+          "x": 0.5763,
+          "y": 0.1757,
+          "width": 0.0765,
+          "height": 0.0189
+        },
+        {
+          "x": 0.4985,
+          "y": 0.1841,
+          "width": 0.0546,
+          "height": 0.0187
+        },
+        {
+          "x": 0.3754,
+          "y": 0.2166,
+          "width": 0.0533,
+          "height": 0.0187
+        },
+        {
+          "x": 0.319,
+          "y": 0.2253,
+          "width": 0.0352,
+          "height": 0.0191
+        },
+        {
+          "x": 0.4755,
+          "y": 0.2253,
+          "width": 0.1486,
+          "height": 0.0191
+        },
+        {
+          "x": 0.3756,
+          "y": 0.2338,
+          "width": 0.0546,
+          "height": 0.0187
+        }
+      ],
+      "target_text": "Theorem 5.27. Let n \u2208 N. Let A, B, C and D be four n \u00d7 n-matrices such that AC = CA. Then, the (2n) \u00d7 (2n)-matrix [A B; C D] satisfies det [A B; C D] = det(AD \u2212 CB).",
+      "fields": {
+        "entry_type": {
+          "page_number": 49,
+          "box": {
+            "x": 0.4479,
+            "y": 0.1193,
+            "width": 0.0857,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.4479,
+              "y": 0.1193,
+              "width": 0.0857,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-trace-of-adjugate",
+    "name": "Trace of the Adjugate Matrix",
+    "aliases": [
+      "Theorem 5.32"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Matrices over Commutative Rings",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, and A in K^{n x n} with characteristic polynomial chi_A(t) = det(tI_n - A), Tr(adj A) = (-1)^{n-1} [t^1] chi_A.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Follows immediately from expressing adj A as a polynomial in A (Theorem 5.14) and applying the trace Cayley-Hamilton theorem (Theorem 2.6).",
+    "related_entries": [
+      "Adjugate as a Polynomial in the Matrix",
+      "Trace Cayley-Hamilton Theorem"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 54,
+      "box": {
+        "x": 0.1101,
+        "y": 0.1538,
+        "width": 0.7231,
+        "height": 0.0777
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.1538,
+          "width": 0.7231,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1103,
+          "y": 0.171,
+          "width": 0.2835,
+          "height": 0.0232
+        },
+        {
+          "x": 0.2667,
+          "y": 0.2067,
+          "width": 0.4098,
+          "height": 0.0248
+        }
+      ],
+      "target_text": "Theorem 5.32. Let n \u2208 N. Let A \u2208 Kn\u00d7n . For every j \u2208 Z, define an element cj \u2208 K by cj = [t^{n-j}] \u03c7A. Then, Tr(adj A) = (\u22121)^{n\u22121} cn\u22121 = (\u22121)^{n\u22121} [t^1] \u03c7A.",
+      "fields": {
+        "name": {
+          "page_number": 54,
+          "box": {
+            "x": 0.2818,
+            "y": 0.257,
+            "width": 0.4037,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2818,
+              "y": 0.257,
+              "width": 0.1866,
+              "height": 0.0191
+            },
+            {
+              "x": 0.6022,
+              "y": 0.2571,
+              "width": 0.0833,
+              "height": 0.019
+            }
+          ],
+          "target_text": "Trace of the Adjugate Matrix"
+        },
+        "entry_type": {
+          "page_number": 54,
+          "box": {
+            "x": 0.1101,
+            "y": 0.1566,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.1566,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-matrix-determinant-lemma",
+    "name": "Matrix Determinant Lemma",
+    "aliases": [
+      "Theorem 5.36"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Determinants",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, column vector u in K^{n x 1}, row vector v in K^{1 x n}, and A in K^{n x n}, det(A + uv) = det A + ent(v (adj A) u).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Cited from [Grinbe15, Theorem 7.262] and used with the tI_n + A strategy to prove the bordered block determinant identity Theorem 5.34.",
+    "related_entries": [
+      "Block Matrix Determinant Formula for Commuting Blocks"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Grinbe15] Darij Grinberg, Notes on the combinatorial fundamentals of algebra, 16 September 2022, arXiv:2008.09862v3.",
+        "authors": "Darij Grinberg",
+        "year": 2022,
+        "title": "Notes on the combinatorial fundamentals of algebra",
+        "doi_or_arxiv": "arXiv:2008.09862v3",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 56,
+      "box": {
+        "x": 0.1098,
+        "y": 0.7187,
+        "width": 0.7233,
+        "height": 0.0847
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.7187,
+          "width": 0.7228,
+          "height": 0.0191
+        },
+        {
+          "x": 0.1098,
+          "y": 0.7359,
+          "width": 0.7233,
+          "height": 0.0191
+        },
+        {
+          "x": 0.1101,
+          "y": 0.753,
+          "width": 0.4214,
+          "height": 0.0191
+        },
+        {
+          "x": 0.2875,
+          "y": 0.7837,
+          "width": 0.3681,
+          "height": 0.0197
+        }
+      ],
+      "target_text": "Theorem 5.36. Let n \u2208 N. Let u be a column vector with n entries, and let v be a row vector with n entries. (Thus, uv is an n \u00d7 n-matrix, whereas vu is a 1 \u00d7 1-matrix.) Let A be an n \u00d7 n-matrix. Then, det(A + uv) = det A + ent(v (adj A) u).",
+      "fields": {
+        "name": {
+          "page_number": 56,
+          "box": {
+            "x": 0.0883,
+            "y": 0.6898,
+            "width": 0.2371,
+            "height": 0.0192
+          },
+          "rects": [
+            {
+              "x": 0.0883,
+              "y": 0.6898,
+              "width": 0.2371,
+              "height": 0.0192
+            }
+          ],
+          "target_text": "Matrix Determinant Lemma"
+        },
+        "entry_type": {
+          "page_number": 56,
+          "box": {
+            "x": 0.2671,
+            "y": 0.6729,
+            "width": 0.0865,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2671,
+              "y": 0.6729,
+              "width": 0.0865,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-almkvist-theorem-nilpotent-traces",
+    "name": "Almkvist's Theorem on Traces of Nilpotent Matrices",
+    "aliases": [
+      "Theorem 6.1",
+      "Almkvist's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Commutative Algebra",
+      "Nilpotent Matrices",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15",
+      "13A99"
+    ],
+    "statement_summary": "For any commutative ring K, n in N, k in N, and A in K^{n x n} satisfying A^{k+1} = 0, one has (Tr A)^{nk+1} = 0. Moreover, (Tr A)^{nk} = ((nk)! / (k!)^n) (det A)^k.",
+    "originators": [
+      "Gert Almkvist"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": "Proved by Almkvist in 1973 using exterior algebra (exposed by Zeilberger in 1985 and Lombardi-Quitt\u00e9 in 2016); the paper outlines an exterior-algebra-free proof via a multinomial determinant expansion for (Tr A)^m (Proposition 6.2).",
+    "related_entries": [
+      "Trace Criterion for Nilpotency",
+      "Trace Cayley-Hamilton Theorem"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Almkvi73] Gert Almkvist, Endomorphisms of finetely generated projective modules over a commutative ring, Arkiv f\u00f6r matematik 11 (1973), pp. 263-301.",
+        "authors": "Gert Almkvist",
+        "year": 1973,
+        "title": "Endomorphisms of finetely generated projective modules over a commutative ring",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[Zeilbe85] Doron Zeilberger, A combinatorial approach to matrix algebra, Discrete Mathematics 56 (1985), pp. 61-72.",
+        "authors": "Doron Zeilberger",
+        "year": 1985,
+        "title": "A combinatorial approach to matrix algebra",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 67,
+      "box": {
+        "x": 0.1101,
+        "y": 0.2733,
+        "width": 0.723,
+        "height": 0.0559
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.2733,
+          "width": 0.723,
+          "height": 0.0216
+        },
+        {
+          "x": 0.111,
+          "y": 0.2903,
+          "width": 0.1505,
+          "height": 0.0217
+        },
+        {
+          "x": 0.4011,
+          "y": 0.3059,
+          "width": 0.1413,
+          "height": 0.0233
+        }
+      ],
+      "target_text": "Theorem 6.1. Let n \u2208 N and k \u2208 N. Let A \u2208 Kn\u00d7n be a matrix such that A^{k+1} = 0. Then, (Tr A)^{nk+1} = 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 67,
+          "box": {
+            "x": 0.7466,
+            "y": 0.2253,
+            "width": 0.0865,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.7466,
+              "y": 0.2253,
+              "width": 0.0865,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 67,
+          "box": {
+            "x": 0.2708,
+            "y": 0.2252,
+            "width": 0.0694,
+            "height": 0.0191
+          },
+          "rects": [
+            {
+              "x": 0.2708,
+              "y": 0.2252,
+              "width": 0.0694,
+              "height": 0.0191
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 67,
+          "box": {
+            "x": 0.0883,
+            "y": 0.2253,
+            "width": 0.0519,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.0883,
+              "y": 0.2253,
+              "width": 0.0519,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "1973"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-trace-frobenius-characteristic-p",
+    "name": "Frobenius Trace Identity in Characteristic p",
+    "aliases": [
+      "Theorem 6.8"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Linear Algebra",
+      "Positive Characteristic",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "15A15"
+    ],
+    "statement_summary": "Let p be a prime number and K a commutative ring in which p = 0. Then every n by n matrix A over K satisfies Tr(A^p) = (Tr A)^p.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Folklore identity provable via a cyclic group action (Steinlein 2017 for K = Z/p, adapted with Freshman's Dream), or from Corollary 3.22 or Proposition 6.2.",
+    "related_entries": [
+      "Trace Cayley-Hamilton Theorem",
+      "Almkvist's Theorem on Traces of Nilpotent Matrices"
+    ],
+    "source_paper_id": "2510.20689",
+    "source_paper_url": "https://arxiv.org/abs/2510.20689",
+    "primary_references": [
+      {
+        "citation_text": "[Steinl17] Heinrich Steinlein, Fermat's Little Theorem and Gauss Congruence: Matrix Versions and Cyclic Permutations, The American Mathematical Monthly 124, No. 6 (June-July 2017), pp. 548-553.",
+        "authors": "Heinrich Steinlein",
+        "year": 2017,
+        "title": "Fermat's Little Theorem and Gauss Congruence: Matrix Versions and Cyclic Permutations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2510.20689",
+      "arxiv": "2510.20689",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.20689/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 69,
+      "box": {
+        "x": 0.1101,
+        "y": 0.6224,
+        "width": 0.5878,
+        "height": 0.0676
+      },
+      "rects": [
+        {
+          "x": 0.1101,
+          "y": 0.6224,
+          "width": 0.5878,
+          "height": 0.0191
+        },
+        {
+          "x": 0.1301,
+          "y": 0.637,
+          "width": 0.4038,
+          "height": 0.0216
+        },
+        {
+          "x": 0.3855,
+          "y": 0.6667,
+          "width": 0.1628,
+          "height": 0.0233
+        }
+      ],
+      "target_text": "Theorem 6.8. Let p be a prime number. Assume that p = 0 in K. Let n \u2208 N. Let A \u2208 Kn\u00d7n be a matrix. Then, Tr(A^p) = (Tr A)^p.",
+      "fields": {
+        "entry_type": {
+          "page_number": 69,
+          "box": {
+            "x": 0.1101,
+            "y": 0.6227,
+            "width": 0.0893,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1101,
+              "y": 0.6227,
+              "width": 0.0893,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

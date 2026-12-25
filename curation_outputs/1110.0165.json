@@ -1,0 +1,588 @@
+[
+  {
+    "entry_id": "al-fundamental-theorem-of-algebra",
+    "name": "Fundamental Theorem of Algebra",
+    "aliases": [
+      "FTA"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Polynomials",
+      "Complex Numbers",
+      "math.CA"
+    ],
+    "msc2020_codes": [
+      "12D05",
+      "30A10"
+    ],
+    "statement_summary": "Every nonconstant complex polynomial P(z) = a_0 + a_1 z + ... + a_n z^n with degree n >= 1 and a_n != 0 has at least one root (zero) in C.",
+    "originators": [
+      "Carl Friedrich Gauss",
+      "Jean-Robert Argand"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in the paper using only the four basic arithmetic operations, the norm |z|_1 = |Re(z)| + |Im(z)|, polynomial continuity, and the Bolzano-Weierstrass theorem on minima\u2014avoiding root extraction, angles, transcendental functions, differentiation, integration, series, and induction.",
+    "related_entries": [
+      "Bolzano-Weierstrass Theorem on Minima",
+      "Estermann's Lemma on Complex Powers",
+      "Binomial Formula over C",
+      "Existence and Uniqueness of Positive Real n-th Roots"
+    ],
+    "source_paper_id": "1110.0165",
+    "source_paper_url": "https://arxiv.org/abs/1110.0165",
+    "primary_references": [
+      {
+        "citation_text": "[5] Estermann, T., 'On The Fundamental Theorem of Algebra', J. London Mathematical Society 31 (1956), 238-240.",
+        "authors": "T. Estermann",
+        "year": 1956,
+        "title": "On The Fundamental Theorem of Algebra",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[9] Littlewood, J. E., 'Mathematical notes (14): Every Polynomial has a Root', J. London Mathematical Society 16 (1941), 95-98.",
+        "authors": "J. E. Littlewood",
+        "year": 1941,
+        "title": "Mathematical notes (14): Every Polynomial has a Root",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[10] Oliveira, O. R. B., 'The Fundamental Theorem of Algebra: An Elementary and Direct Proof', The Mathematical Intelligencer 33, No. 2, (2011), 1-2.",
+        "authors": "O. R. B. Oliveira",
+        "year": 2011,
+        "title": "The Fundamental Theorem of Algebra: An Elementary and Direct Proof",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[12] Remmert, R., 'The Fundamental Theorem of Algebra', in H.-D. Ebbinghaus, et al., Numbers, Graduate Texts in Mathematics, no. 123, Springer-Verlag, New York, 1991. Chapters 3 and 4.",
+        "authors": "R. Remmert",
+        "year": 1991,
+        "title": "The Fundamental Theorem of Algebra",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1110.0165",
+      "arxiv": "1110.0165",
+      "file_path": "/home/peter/mathdb/data/downloads/1110.0165/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1686,
+        "y": 0.1601,
+        "width": 0.6318,
+        "height": 0.043
+      },
+      "rects": [
+        {
+          "x": 0.1695,
+          "y": 0.1601,
+          "width": 0.6309,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1686,
+          "y": 0.1846,
+          "width": 0.1725,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Theorem. Let P be a complex polynomial, with degree(P) = n \u2265 1. Then, P has a zero.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.6218,
+            "y": 0.9295,
+            "width": 0.0745,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.6218,
+              "y": 0.9295,
+              "width": 0.0745,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.7154,
+            "y": 0.9295,
+            "width": 0.0676,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.7154,
+              "y": 0.9295,
+              "width": 0.0676,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-binomial-formula-complex",
+    "name": "Binomial Formula over C",
+    "aliases": [
+      "Binomial Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Elementary Algebra",
+      "Complex Numbers"
+    ],
+    "msc2020_codes": [
+      "05A10",
+      "12D05"
+    ],
+    "statement_summary": "For all complex numbers z, w in C and every natural number n in N, (z + w)^n = sum_{j=0}^n C(n, j) z^j w^{n-j}, where C(n, j) = n! / (j!(n-j)!) with 0! = 1.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Used in the paper to give a root-extraction-free and induction-free proof of Estermann's lemma for even k >= 2.",
+    "related_entries": [
+      "Estermann's Lemma on Complex Powers",
+      "Fundamental Theorem of Algebra"
+    ],
+    "source_paper_id": "1110.0165",
+    "source_paper_url": "https://arxiv.org/abs/1110.0165",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1110.0165",
+      "arxiv": "1110.0165",
+      "file_path": "/home/peter/mathdb/data/downloads/1110.0165/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1686,
+        "y": 0.3187,
+        "width": 0.6315,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.1686,
+          "y": 0.3187,
+          "width": 0.6315,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1686,
+          "y": 0.3406,
+          "width": 0.0747,
+          "height": 0.0213
+        },
+        {
+          "x": 0.321,
+          "y": 0.3394,
+          "width": 0.2695,
+          "height": 0.0217
+        },
+        {
+          "x": 0.2838,
+          "y": 0.3505,
+          "width": 0.0504,
+          "height": 0.0149
+        }
+      ],
+      "target_text": "Moreover, in what follows it will be needed the well known Binomial Formula (z + w)^n = \u2211_{j=0}^n C(n,j) z^j w^{n\u2212j}, z \u2208 C, w \u2208 C, n \u2208 N",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3914,
+            "y": 0.429,
+            "width": 0.0862,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3914,
+              "y": 0.429,
+              "width": 0.0862,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3354,
+            "y": 0.5052,
+            "width": 0.0623,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3354,
+              "y": 0.5052,
+              "width": 0.0623,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-estermann-lemma-binomial-sign",
+    "name": "Estermann's Lemma on Complex Powers",
+    "aliases": [
+      "Lemma (Estermann)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Complex Numbers",
+      "Inequalities in C",
+      "math.CA"
+    ],
+    "msc2020_codes": [
+      "30A10",
+      "12D05"
+    ],
+    "statement_summary": "For any even integer k >= 2 and zeta = (1 + i/k)^2, the real and imaginary parts of zeta^k satisfy Re[zeta^k] < 0 < Im[zeta^k].",
+    "originators": [
+      "T. Estermann",
+      "Oswaldo Rio Branco de Oliveira"
+    ],
+    "year_formulated": 1956,
+    "resolution_details": "Originally proved by Estermann (1956) for all nonzero k using root extraction and induction; simplified in this paper for even k >= 2 using only the binomial formula and term-by-term pairing.",
+    "related_entries": [
+      "Fundamental Theorem of Algebra",
+      "Binomial Formula over C"
+    ],
+    "source_paper_id": "1110.0165",
+    "source_paper_url": "https://arxiv.org/abs/1110.0165",
+    "primary_references": [
+      {
+        "citation_text": "[5] Estermann, T., 'On The Fundamental Theorem of Algebra', J. London Mathematical Society 31 (1956), 238-240.",
+        "authors": "T. Estermann",
+        "year": 1956,
+        "title": "On The Fundamental Theorem of Algebra",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1110.0165",
+      "arxiv": "1110.0165",
+      "file_path": "/home/peter/mathdb/data/downloads/1110.0165/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1695,
+        "y": 0.5736,
+        "width": 0.5988,
+        "height": 0.0586
+      },
+      "rects": [
+        {
+          "x": 0.5092,
+          "y": 0.5736,
+          "width": 0.0251,
+          "height": 0.0352
+        },
+        {
+          "x": 0.1695,
+          "y": 0.5811,
+          "width": 0.5988,
+          "height": 0.0218
+        },
+        {
+          "x": 0.4997,
+          "y": 0.5922,
+          "width": 0.0137,
+          "height": 0.014
+        },
+        {
+          "x": 0.3806,
+          "y": 0.6109,
+          "width": 0.1896,
+          "height": 0.0213
+        }
+      ],
+      "target_text": "Lemma (Estermann). For \u03b6 = (1 + i/k)^2 and k even, k \u2265 2, we have Re[\u03b6^k] < 0 < Im[\u03b6^k] .",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3914,
+            "y": 0.429,
+            "width": 0.0862,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3914,
+              "y": 0.429,
+              "width": 0.0862,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3354,
+            "y": 0.5052,
+            "width": 0.0623,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3354,
+              "y": 0.5052,
+              "width": 0.0623,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-bolzano-weierstrass-minima-disc",
+    "name": "Bolzano-Weierstrass Theorem on Minima",
+    "aliases": [
+      "Bolzano-Weierstrass Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Real Analysis",
+      "Compactness"
+    ],
+    "msc2020_codes": [
+      "26B05",
+      "30A10"
+    ],
+    "statement_summary": "Any continuous real-valued function f: D -> R defined on a closed and bounded disc D in C attains a minimum on D.",
+    "originators": [
+      "Bernard Bolzano",
+      "Karl Weierstrass"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Assumed alongside polynomial continuity as the sole analytic ingredient in Oliveira's elementary proof of the Fundamental Theorem of Algebra.",
+    "related_entries": [
+      "Fundamental Theorem of Algebra"
+    ],
+    "source_paper_id": "1110.0165",
+    "source_paper_url": "https://arxiv.org/abs/1110.0165",
+    "primary_references": [
+      {
+        "citation_text": "[13] Rudin, W., Principles of Mathematical Analysis, McGraw-Hill Inc., Tokio, 1963",
+        "authors": "W. Rudin",
+        "year": 1963,
+        "title": "Principles of Mathematical Analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1110.0165",
+      "arxiv": "1110.0165",
+      "file_path": "/home/peter/mathdb/data/downloads/1110.0165/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2164,
+        "y": 0.4287,
+        "width": 0.584,
+        "height": 0.0425
+      },
+      "rects": [
+        {
+          "x": 0.2164,
+          "y": 0.4287,
+          "width": 0.584,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2164,
+          "y": 0.4527,
+          "width": 0.4445,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Bolzano-Weierstrass Theorem: Any continuous function f : D \u2192 R, D a bounded and closed disc, has a minimum on D.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2164,
+            "y": 0.429,
+            "width": 0.4163,
+            "height": 0.0422
+          },
+          "rects": [
+            {
+              "x": 0.2164,
+              "y": 0.429,
+              "width": 0.2611,
+              "height": 0.0185
+            },
+            {
+              "x": 0.606,
+              "y": 0.4527,
+              "width": 0.0267,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Bolzano-Weierstrass Theorem on Minima"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3914,
+            "y": 0.429,
+            "width": 0.0862,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3914,
+              "y": 0.429,
+              "width": 0.0862,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3354,
+            "y": 0.5052,
+            "width": 0.0623,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3354,
+              "y": 0.5052,
+              "width": 0.0623,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-existence-positive-nth-roots",
+    "name": "Existence and Uniqueness of Positive Real n-th Roots",
+    "aliases": [
+      "Remark (4)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Real Numbers",
+      "Polynomial Roots"
+    ],
+    "msc2020_codes": [
+      "12D05"
+    ],
+    "statement_summary": "For every positive real number c and every integer n >= 2, there exists a unique positive real number whose n-th power equals c.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Derived directly as a corollary of the root-extraction-free proof of the Fundamental Theorem of Algebra by first solving z^2 = c to define the modulus |z| = sqrt(z*conj(z)), and then solving z^n = sqrt(c) so that (|z|^2)^n = c.",
+    "related_entries": [
+      "Fundamental Theorem of Algebra"
+    ],
+    "source_paper_id": "1110.0165",
+    "source_paper_url": "https://arxiv.org/abs/1110.0165",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1110.0165",
+      "arxiv": "1110.0165",
+      "file_path": "/home/peter/mathdb/data/downloads/1110.0165/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2164,
+        "y": 0.9092,
+        "width": 0.584,
+        "height": 0.0425
+      },
+      "rects": [
+        {
+          "x": 0.2164,
+          "y": 0.9092,
+          "width": 0.5836,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2164,
+          "y": 0.9331,
+          "width": 0.584,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "It is worth to point out that this proof of the FTA easily implies an independent proof of the existence of a unique positive nth root, n \u2265 2,",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.5991,
+            "y": 0.8735,
+            "width": 0.0745,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.5991,
+              "y": 0.8735,
+              "width": 0.0745,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,403 @@
+[
+  {
+    "entry_id": "nt-euclids-infinitude-of-primes",
+    "name": "Infinitude of Primes",
+    "aliases": [
+      "Euclid's Theorem on Primes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11A41"
+    ],
+    "statement_summary": "There are infinitely many prime numbers. First proved by Euclid, this note recalls that many distinct proofs exist via topology, combinatorics, and number theory, and presents an infinite family of proofs parameterized by integers m \u2265 2.",
+    "originators": [
+      "Euclid"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved originally by Euclid; generalized in this note by L. J. P. Kilford (2006) via a counting argument on mth power-free numbers extending Perott's 1881 proof (m = 2).",
+    "related_entries": [
+      "Perott's Proof of the Infinitude of Primes",
+      "Basel Problem"
+    ],
+    "source_paper_id": "math/0610066",
+    "source_paper_url": "https://arxiv.org/abs/math/0610066",
+    "primary_references": [
+      {
+        "citation_text": "Leonard Eugene Dickson. History of the theory of numbers. Vol. I: Divisibility and primality. Chelsea Publishing Co., New York, 1966.",
+        "authors": "Leonard Eugene Dickson",
+        "year": 1966,
+        "title": "History of the theory of numbers. Vol. I: Divisibility and primality",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Paulo Ribenboim. The little book of bigger primes. Springer-Verlag, New York, 2004.",
+        "authors": "Paulo Ribenboim",
+        "year": 2004,
+        "title": "The little book of bigger primes",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "math/0610066",
+      "arxiv": "math/0610066",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0610066/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2007,
+        "y": 0.2896,
+        "width": 0.5683,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2007,
+          "y": 0.2896,
+          "width": 0.5683,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2007,
+          "y": 0.3047,
+          "width": 0.5682,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2007,
+          "y": 0.3197,
+          "width": 0.1148,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Since Euclid\u2019s proof that there are infinitely many primes, there have been many different proofs of this theorem; some using topology, others combinatorics or number theory.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5407,
+            "y": 0.1433,
+            "width": 0.2259,
+            "height": 0.0247
+          },
+          "rects": [
+            {
+              "x": 0.5407,
+              "y": 0.1433,
+              "width": 0.2259,
+              "height": 0.0247
+            }
+          ],
+          "target_text": "Infinitude of Primes"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3677,
+            "y": 0.3047,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3677,
+              "y": 0.3047,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "source_paper_id": {
+          "page_number": 1,
+          "box": {
+            "x": 0.0203,
+            "y": 0.4613,
+            "width": 0.0434,
+            "height": 0.2407
+          },
+          "rects": [
+            {
+              "x": 0.0203,
+              "y": 0.4613,
+              "width": 0.0434,
+              "height": 0.2407
+            }
+          ],
+          "target_text": "math/0610066"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-perotts-proof-infinitude-of-primes",
+    "name": "Perott's Proof of the Infinitude of Primes",
+    "aliases": [
+      "Kilford's Generalization of Perott's Proof"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11A41"
+    ],
+    "statement_summary": "For any fixed integer m \u2265 2, assuming finitely many primes p1 < ... < pr and partitioning {1, ..., N} into mth power-free numbers (at most m^r) and numbers divisible by some p_i^m (at most sum N/p_i^m) yields N \u2264 m^r + N(1 \u2212 \u03b4) with \u03b4 > 0 since sum_{n=1}^\u221e 1/n^m < 2, contradicting large N. Perott's 1881 proof is the case m = 2; Kilford notes every m \u2265 2 gives a distinct proof.",
+    "originators": [
+      "Joseph Perott",
+      "L. J. P. Kilford"
+    ],
+    "year_formulated": 1881,
+    "resolution_details": "Original proof for m = 2 published by Perott in 1881; generalized to all integers m \u2265 2 by L. J. P. Kilford in 2006.",
+    "related_entries": [
+      "Infinitude of Primes",
+      "Basel Problem"
+    ],
+    "source_paper_id": "math/0610066",
+    "source_paper_url": "https://arxiv.org/abs/math/0610066",
+    "primary_references": [
+      {
+        "citation_text": "Joseph Perott. Sur l\u2019infinit\u00e9 de la suite des nombres premiers. Bulletin des sciences math\u00e9matiques et astronomiques, 5(I):183\u20134, 1881.",
+        "authors": "Joseph Perott",
+        "year": 1881,
+        "title": "Sur l'infinit\u00e9 de la suite des nombres premiers",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Paulo Ribenboim. The little book of bigger primes. Springer-Verlag, New York, 2004.",
+        "authors": "Paulo Ribenboim",
+        "year": 2004,
+        "title": "The little book of bigger primes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "math/0610066",
+      "arxiv": "math/0610066",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0610066/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2007,
+        "y": 0.3197,
+        "width": 0.5686,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.3162,
+          "y": 0.3197,
+          "width": 0.4531,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2007,
+          "y": 0.3349,
+          "width": 0.5683,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2007,
+          "y": 0.35,
+          "width": 0.1683,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In this note, we present a generalization of a method of Perott ([2], given in [3], which references [1], page 413) which gives infinitely many proofs of this theorem.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.4964,
+            "y": 0.1433,
+            "width": 0.2702,
+            "height": 0.0247
+          },
+          "rects": [
+            {
+              "x": 0.4964,
+              "y": 0.1433,
+              "width": 0.2702,
+              "height": 0.0247
+            }
+          ],
+          "target_text": "Perott's Proof of the Infinitude of Primes"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3677,
+            "y": 0.3047,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3677,
+              "y": 0.3047,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 1,
+          "box": {
+            "x": 0.6109,
+            "y": 0.7617,
+            "width": 0.044,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6109,
+              "y": 0.7617,
+              "width": 0.044,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "1881"
+        },
+        "source_paper_id": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2883,
+            "y": 0.7623,
+            "width": 0.1118,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2883,
+              "y": 0.7623,
+              "width": 0.1118,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "math/0610066"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-basel-problem",
+    "name": "Basel Problem",
+    "aliases": [
+      "Convergence of the p-Series for m >= 2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Analytic Number Theory",
+      "Infinite Series",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11M06",
+      "40A05"
+    ],
+    "statement_summary": "The infinite series of reciprocal squares converges to \u03c0^2/6 < 2. Consequently, for every integer m \u2265 2, the series \u2211_{n=1}^\u221e 1/n^m converges to a real number strictly between 1 and 2.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Used in Kilford's note as a well-known fact to ensure that \u2211_{n=1}^\u221e 1/n^m \u2212 1 = 1 \u2212 \u03b4 for some \u03b4 > 0.",
+    "related_entries": [
+      "Perott's Proof of the Infinitude of Primes",
+      "Infinitude of Primes"
+    ],
+    "source_paper_id": "math/0610066",
+    "source_paper_url": "https://arxiv.org/abs/math/0610066",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "math/0610066",
+      "arxiv": "math/0610066",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0610066/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2007,
+        "y": 0.3802,
+        "width": 0.5683,
+        "height": 0.0341
+      },
+      "rects": [
+        {
+          "x": 0.2795,
+          "y": 0.3802,
+          "width": 0.4895,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2007,
+          "y": 0.3967,
+          "width": 0.2512,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "moreover, it converges to a real number which is between 1 and 2, and is strictly less than 2, because",
+      "fields": {
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2999,
+            "y": 0.35,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2999,
+              "y": 0.35,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "source_paper_id": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2883,
+            "y": 0.7623,
+            "width": 0.1118,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2883,
+              "y": 0.7623,
+              "width": 0.1118,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "math/0610066"
+        }
+      }
+    }
+  }
+]

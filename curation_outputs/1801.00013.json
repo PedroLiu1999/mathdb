@@ -1,0 +1,3919 @@
+[
+  {
+    "entry_id": "ag-minimal-model-program",
+    "name": "Minimal Model Program",
+    "aliases": [
+      "MMP"
+    ],
+    "entry_type": "program",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30"
+    ],
+    "statement_summary": "A step-by-step program to classify algebraic varieties up to birational isomorphism by transforming a smooth projective variety W via a sequence of divisorial contractions, flips, and a final canonically trivial contraction into a projective variety Y with good (klt or lc) singularities such that either Y is canonically polarised, admits a Fano fibration, or admits a Calabi-Yau fibration.",
+    "originators": [
+      "Guido Castelnuovo",
+      "Federigo Enriques",
+      "Shigeru Iitaka",
+      "Vasilii Iskovskikh",
+      "Yujiro Kawamata",
+      "J\u00e1nos Koll\u00e1r",
+      "Shigefumi Mori",
+      "Miles Reid",
+      "Vyacheslav Shokurov",
+      "Kenji Ueno"
+    ],
+    "year_formulated": null,
+    "resolution_details": "The two-dimensional case is classical (Castelnuovo, Enriques). The three-dimensional case in characteristic zero was developed in the 1970s-1990s. The higher-dimensional case remains conjectural in general due to the termination of flips conjecture, though contractions and flips exist and minimal models exist for varieties of general type in any dimension.",
+    "related_entries": [
+      "Minimal Model Conjecture",
+      "Abundance Conjecture",
+      "Termination of Flips Conjecture",
+      "Existence of Flips",
+      "Finite Generation of the Canonical Ring"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "J. Koll\u00e1r and S. Mori, Birational geometry of algebraic varieties, Cambridge Tracts in Math. 134, Cambridge Univ. Press, 1998.",
+        "authors": "J. Koll\u00e1r, S. Mori",
+        "year": 1998,
+        "title": "Birational geometry of algebraic varieties",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "C. Birkar, P. Cascini, C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type, J. Amer. Math. Soc. 23 (2010), no. 2, 405-468.",
+        "authors": "C. Birkar, P. Cascini, C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Mori; Flip theorem and the existence of minimal models for 3-folds. J. Amer. Math. Soc. 1 (1988), no. 1, 117-253.",
+        "authors": "S. Mori",
+        "year": 1988,
+        "title": "Flip theorem and the existence of minimal models for 3-folds",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1685,
+        "y": 0.7246,
+        "width": 0.6635,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.6058,
+          "y": 0.7246,
+          "width": 0.2262,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7409,
+          "width": 0.6631,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7573,
+          "width": 0.6628,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "This is achieved via running the MMP which is a step by step program making the canonical divisor KW more positive by successively removing or replacing curves along which KW is not positive.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.205,
+            "y": 0.2283,
+            "width": 0.2358,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.205,
+              "y": 0.2283,
+              "width": 0.2358,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Minimal Model Program"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3528,
+            "y": 0.2283,
+            "width": 0.0879,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.3528,
+              "y": 0.2283,
+              "width": 0.0879,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "program"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3797,
+            "y": 0.4956,
+            "width": 0.0656,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3797,
+              "y": 0.4956,
+              "width": 0.0656,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-minimal-model-conjecture",
+    "name": "Minimal Model Conjecture",
+    "aliases": [
+      "Existence of Minimal Models"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30"
+    ],
+    "statement_summary": "Every algebraic variety W (over an algebraically closed field of characteristic zero) is birational to a projective variety Y with good (klt or lc) singularities such that either KY is nef (intersects every curve non-negatively) or there is a KY-negative fibration Y -> Z (a Fano fibration).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Holds in full generality in dimension at most 4 (Mori, Shokurov, Kawamata) and in any dimension for varieties of general type (Birkar-Cascini-Hacon-McKernan 2010). Reduced to the termination of flips conjecture and implied by the non-vanishing conjecture.",
+    "related_entries": [
+      "Minimal Model Program",
+      "Abundance Conjecture",
+      "Termination of Flips Conjecture",
+      "Non-Vanishing Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, P. Cascini, C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type, J. Amer. Math. Soc. 23 (2010), no. 2, 405-468.",
+        "authors": "C. Birkar, P. Cascini, C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Birkar, On existence of log minimal models. Compositio Math. 146 (2010), 919-928.",
+        "authors": "C. Birkar",
+        "year": 2010,
+        "title": "On existence of log minimal models",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V.V. Shokurov; Letters of a bi-rationalist VII: Ordered termination. Proceedings of the Steklov Institute of Mathematics, 2009, 264, 178-200.",
+        "authors": "V.V. Shokurov",
+        "year": 2009,
+        "title": "Letters of a bi-rationalist VII: Ordered termination",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1685,
+        "y": 0.61,
+        "width": 0.6631,
+        "height": 0.0843
+      },
+      "rects": [
+        {
+          "x": 0.7242,
+          "y": 0.61,
+          "width": 0.1074,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6264,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6427,
+          "width": 0.663,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6591,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6755,
+          "width": 0.0619,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The minimal model conjecture holds in dimension \u2264 4 [42][54][32][52][50] in full generality, and in any dimension for varieties of general type [14] while the abundance conjecture is proved in dimension \u2264 3 [41][31], and in any dimension for varieties of general type [55][34]",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4938,
+            "y": 0.7082,
+            "width": 0.2086,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4938,
+              "y": 0.7082,
+              "width": 0.2086,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Minimal Model Conjecture"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3985,
+            "y": 0.512,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3985,
+              "y": 0.512,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-abundance-conjecture",
+    "name": "Abundance Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14C20"
+    ],
+    "statement_summary": "If a projective variety Y with good singularities is not canonically polarised and does not admit a Fano fibration (i.e., has nef canonical divisor KY), then Y admits a KY-trivial fibration Y -> Z, that is, a Calabi-Yau fibration.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved in dimension at most 3 (Miyaoka 1988, Kawamata 1992) and in any dimension for varieties of general type (Shokurov 1985, Kawamata 1984). Open in general in dimension at least 4.",
+    "related_entries": [
+      "Minimal Model Conjecture",
+      "Non-Vanishing Conjecture",
+      "Minimal Model Program",
+      "Effective Iitaka Fibration Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "Y. Kawamata; Abundance theorem for minimal threefolds. Invent. Math. 108 (1992), no. 2, 229-246.",
+        "authors": "Y. Kawamata",
+        "year": 1992,
+        "title": "Abundance theorem for minimal threefolds",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Y. Miyaoka; Abundance conjecture for 3-folds: case \u03bd = 1. Compositio Math. 68 (1988), no. 2, 203-220.",
+        "authors": "Y. Miyaoka",
+        "year": 1988,
+        "title": "Abundance conjecture for 3-folds: case \u03bd = 1",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V.V. Shokurov; A nonvanishing theorem. (Russian) Izv. Akad. Nauk SSSR Ser. Mat. 49 (1985), no. 3, 635-651.",
+        "authors": "V.V. Shokurov",
+        "year": 1985,
+        "title": "A nonvanishing theorem",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1685,
+        "y": 0.5773,
+        "width": 0.6631,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.3724,
+          "y": 0.5773,
+          "width": 0.4591,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5937,
+          "width": 0.6557,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.61,
+          "width": 0.5519,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The abundance conjecture essentially says that if Y is not canonically polarised and if it does not admit a Fano fibration, then it admits a KY-trivial fibration Y \u2192 Z which means we have a Calabi-Yau fibration.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3738,
+            "y": 0.5284,
+            "width": 0.177,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3738,
+              "y": 0.5284,
+              "width": 0.177,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Abundance Conjecture"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4979,
+            "y": 0.5773,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4979,
+              "y": 0.5773,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-non-vanishing-conjecture",
+    "name": "Non-Vanishing Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14C20"
+    ],
+    "statement_summary": "A special case of a suitable reformulation of the abundance conjecture asserting non-vanishing of pluricanonical sections for varieties with pseudo-effective canonical divisor; it implies the minimal model conjecture.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Birkar (2010, 2011) showed that the non-vanishing conjecture implies the minimal model conjecture.",
+    "related_entries": [
+      "Minimal Model Conjecture",
+      "Abundance Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, On existence of log minimal models. Compositio Math. 146 (2010), 919-928.",
+        "authors": "C. Birkar",
+        "year": 2010,
+        "title": "On existence of log minimal models",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Birkar, On existence of log minimal models II. J. Reine Angew Math. 658 (2011), 99-113.",
+        "authors": "C. Birkar",
+        "year": 2011,
+        "title": "On existence of log minimal models II",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1685,
+        "y": 0.6755,
+        "width": 0.6629,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.6428,
+          "y": 0.6755,
+          "width": 0.1886,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6918,
+          "width": 0.6629,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7082,
+          "width": 0.6001,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "We should also mention that the non-vanishing conjecture which is a special case of (a suitable reformulation of) the abundance conjecture implies the minimal model conjecture [12][11].",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2367,
+            "y": 0.6918,
+            "width": 0.1986,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2367,
+              "y": 0.6918,
+              "width": 0.1986,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Non-Vanishing Conjecture"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3512,
+            "y": 0.6918,
+            "width": 0.0841,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3512,
+              "y": 0.6918,
+              "width": 0.0841,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4026,
+            "y": 0.7082,
+            "width": 0.2997,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4026,
+              "y": 0.7082,
+              "width": 0.2997,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "A special case of a suitable reformulation of the abundance conjecture asserting non-vanishing of pluricanonical sections for varieties with pseudo-effective canonical divisor; it implies the minimal model conjecture."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-finite-generation-of-canonical-ring",
+    "name": "Finite Generation of the Canonical Ring",
+    "aliases": [
+      "Finite Generation of Canonical Algebras"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14C20"
+    ],
+    "statement_summary": "For a smooth projective variety W, the canonical k-algebra R = \u2295_{m \u2265 0} H^0(W, mKW) (and its various log/relative forms) is finitely generated.",
+    "originators": [
+      "Caucher Birkar",
+      "Paolo Cascini",
+      "Christopher D. Hacon",
+      "James McKernan",
+      "Vyacheslav Shokurov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in its various forms by Shokurov (2003), Birkar-Cascini-Hacon-McKernan (2010), and Hacon-McKernan (2010).",
+    "related_entries": [
+      "Minimal Model Program",
+      "Existence of Flips"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, P. Cascini, C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type, J. Amer. Math. Soc. 23 (2010), no. 2, 405-468.",
+        "authors": "C. Birkar, P. Cascini, C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type II, J. Amer. Math. Soc. 23 (2010), no. 2, 469-490.",
+        "authors": "C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type II",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "V.V. Shokurov; Prelimiting flips. Proc. Steklov Inst. Math. 240 (2003), 75-213.",
+        "authors": "V.V. Shokurov",
+        "year": 2003,
+        "title": "Prelimiting flips",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1685,
+        "y": 0.8384,
+        "width": 0.6631,
+        "height": 0.0765
+      },
+      "rects": [
+        {
+          "x": 0.7159,
+          "y": 0.8384,
+          "width": 0.1156,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.8547,
+          "width": 0.396,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4071,
+          "y": 0.8777,
+          "width": 0.1773,
+          "height": 0.0305
+        },
+        {
+          "x": 0.4446,
+          "y": 0.9006,
+          "width": 0.0364,
+          "height": 0.0143
+        }
+      ],
+      "target_text": "An important ingredient is the finite generation of the k-algebra R = M m\u22650 H 0 (W, mKW )",
+      "fields": {
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3797,
+            "y": 0.4956,
+            "width": 0.0656,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3797,
+              "y": 0.4956,
+              "width": 0.0656,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-existence-of-flips",
+    "name": "Existence of Flips",
+    "aliases": [
+      "Flip Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30"
+    ],
+    "statement_summary": "The required flips in the Minimal Model Program exist in characteristic zero (including klt flips and log canonical flips in various settings).",
+    "originators": [
+      "Shigefumi Mori",
+      "Vyacheslav Shokurov",
+      "Caucher Birkar",
+      "Paolo Cascini",
+      "Christopher D. Hacon",
+      "James McKernan"
+    ],
+    "year_formulated": null,
+    "resolution_details": "3-fold flips were proved by Mori (1988) and Shokurov (1993). General higher-dimensional flips were established by Birkar-Cascini-Hacon-McKernan (2010) and Hacon-McKernan (2010), with log canonical flips proved by Birkar (2012).",
+    "related_entries": [
+      "Minimal Model Program",
+      "Termination of Flips Conjecture",
+      "Finite Generation of the Canonical Ring"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, P. Cascini, C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type, J. Amer. Math. Soc. 23 (2010), no. 2, 405-468.",
+        "authors": "C. Birkar, P. Cascini, C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "C. Hacon and J. McKernan, Existence of minimal models for varieties of log general type II, J. Amer. Math. Soc. 23 (2010), no. 2, 469-490.",
+        "authors": "C. Hacon, J. McKernan",
+        "year": 2010,
+        "title": "Existence of minimal models for varieties of log general type II",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S. Mori; Flip theorem and the existence of minimal models for 3-folds. J. Amer. Math. Soc. 1 (1988), no. 1, 117-253.",
+        "authors": "S. Mori",
+        "year": 1988,
+        "title": "Flip theorem and the existence of minimal models for 3-folds",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Birkar, Existence of log canonical flips and a special LMMP, Pub. Math. IHES., 115 (2012), 325-368.",
+        "authors": "C. Birkar",
+        "year": 2012,
+        "title": "Existence of log canonical flips and a special LMMP",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2477,
+        "y": 0.8384,
+        "width": 0.4617,
+        "height": 0.0188
+      },
+      "rects": [
+        {
+          "x": 0.2477,
+          "y": 0.8384,
+          "width": 0.4617,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The required contractions [55][34] and flips [14][22] exist.",
+      "fields": {
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1685,
+            "y": 0.6591,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.6591,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3797,
+            "y": 0.4956,
+            "width": 0.0656,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3797,
+              "y": 0.4956,
+              "width": 0.0656,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-termination-of-flips-conjecture",
+    "name": "Termination of Flips Conjecture",
+    "aliases": [
+      "Termination Conjecture",
+      "Conjecture 1.5"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30"
+    ],
+    "statement_summary": "There is no infinite sequence of flips in the minimal model program.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open in general in higher dimensions. Shokurov (2004) showed that the ACC conjecture for minimal log discrepancies together with Ambro's semi-continuity conjecture for mlds implies the termination conjecture.",
+    "related_entries": [
+      "Minimal Model Conjecture",
+      "Minimal Model Program",
+      "ACC Conjecture for Minimal Log Discrepancies",
+      "ACC for Log Canonical Thresholds"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "V.V. Shokurov; Letters of a bi-rationalist. V. Minimal log discrepancies and termination of log flips. Proc. Steklov Inst. Math. 2004, no. 3 (246), 315-336.",
+        "authors": "V.V. Shokurov",
+        "year": 2004,
+        "title": "Letters of a bi-rationalist. V. Minimal log discrepancies and termination of log flips",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Birkar; Ascending chain condition for log canonical thresholds and termination of log flips. Duke Math. Journal, volume 136, no 1, (2007), 173-180.",
+        "authors": "C. Birkar",
+        "year": 2007,
+        "title": "Ascending chain condition for log canonical thresholds and termination of log flips",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1685,
+        "y": 0.1847,
+        "width": 0.5565,
+        "height": 0.0188
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.1847,
+          "width": 0.5565,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Conjecture 1.5 (Termination). There is no infinite sequence of flips.",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.1426,
+            "width": 0.6639,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.8107,
+              "y": 0.1426,
+              "width": 0.0217,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.159,
+              "width": 0.0434,
+              "height": 0.0188
+            },
+            {
+              "x": 0.491,
+              "y": 0.159,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "ag-termination-of-flips-conjecture"
+        },
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.1426,
+            "width": 0.6639,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.8107,
+              "y": 0.1426,
+              "width": 0.0217,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.159,
+              "width": 0.0434,
+              "height": 0.0188
+            },
+            {
+              "x": 0.491,
+              "y": 0.159,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Termination of Flips Conjecture"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.1854,
+            "width": 0.1049,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.1854,
+              "width": 0.1049,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.1426,
+            "width": 0.6639,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.4336,
+              "y": 0.1426,
+              "width": 0.066,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6759,
+              "y": 0.1426,
+              "width": 0.1564,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.159,
+              "width": 0.0674,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3381,
+              "y": 0.159,
+              "width": 0.1536,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "There is no infinite sequence of flips in the minimal model program."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-iitaka-fibration-effectivity-conjecture",
+    "name": "Effective Iitaka Fibration Conjecture",
+    "aliases": [
+      "Conjecture 1.7"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E05",
+      "14C20"
+    ],
+    "statement_summary": "Let W be a smooth projective variety with Kodaira dimension \u03ba(W) \u2265 0. Then there exists a natural number m depending only on dim W such that the pluricanonical linear system |mKW| defines the Iitaka fibration of W.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Known when W is of general type (\u03ba(W) = dim W) by Hacon-McKernan (2006) and Takayama (2006). For 0 \u2264 \u03ba(W) < dim W, Birkar-Zhang (2016) proved the conjecture assuming bounds on certain invariants of the general fibres of the Iitaka fibration, roughly reducing it to understanding the case \u03ba(W) = 0.",
+    "related_entries": [
+      "Boundedness of Pluricanonical Maps for Varieties of General Type",
+      "Generalised Polarised Pairs",
+      "Abundance Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar and D-Q. Zhang; Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs, Pub. Math. IHES.123 (2016), 283-331.",
+        "authors": "C. Birkar, D.-Q. Zhang",
+        "year": 2016,
+        "title": "Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Hacon and J. McKernan, Boundedness of pluricanonical maps of varieties of general type, Invent. Math. 166 (2006), 1-25.",
+        "authors": "C. Hacon, J. McKernan",
+        "year": 2006,
+        "title": "Boundedness of pluricanonical maps of varieties of general type",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Takayama, Pluricanonical systems on algebraic varieties of general type, Invent. Math. 165 (2006), no. 3, 551-587.",
+        "authors": "S. Takayama",
+        "year": 2006,
+        "title": "Pluricanonical systems on algebraic varieties of general type",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1685,
+        "y": 0.6573,
+        "width": 0.6635,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.6573,
+          "width": 0.6635,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6737,
+          "width": 0.4141,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "Conjecture 1.7. Assume \u03ba(W) \u2265 0. Then there exists m \u2208 N depending only on dimW such that |mKW | defines the Iitaka fibration.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.658,
+            "width": 0.1049,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.658,
+              "width": 0.1049,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.5661,
+            "width": 0.3061,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.4154,
+              "y": 0.5661,
+              "width": 0.0592,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.5824,
+              "width": 0.2068,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Let W be a smooth projective variety with Kodaira dimension \u03ba(W) \u2265 0. Then there exists a natural number m depending only on dim W such that the pluricanonical linear system |mKW| defines the Iitaka fibration of W."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-boundedness-of-pluricanonical-maps",
+    "name": "Boundedness of Pluricanonical Maps for Varieties of General Type",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E05",
+      "14C20"
+    ],
+    "statement_summary": "For smooth projective varieties W of general type (\u03ba(W) = dim W) of a fixed dimension d, there exists a natural number m depending only on d such that the pluricanonical linear system |mKW| defines a birational embedding of W into projective space.",
+    "originators": [
+      "Christopher D. Hacon",
+      "James McKernan",
+      "Shigeharu Takayama"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved independently by Hacon-McKernan (2006) and Takayama (2006), with more recent and more general results by Hacon-McKernan-Xu (2013, 2014).",
+    "related_entries": [
+      "Effective Iitaka Fibration Conjecture",
+      "Effective Birationality for Fano Varieties"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Hacon and J. McKernan, Boundedness of pluricanonical maps of varieties of general type, Invent. Math. 166 (2006), 1-25.",
+        "authors": "C. Hacon, J. McKernan",
+        "year": 2006,
+        "title": "Boundedness of pluricanonical maps of varieties of general type",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S. Takayama, Pluricanonical systems on algebraic varieties of general type, Invent. Math. 165 (2006), no. 3, 551-587.",
+        "authors": "S. Takayama",
+        "year": 2006,
+        "title": "Pluricanonical systems on algebraic varieties of general type",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1685,
+        "y": 0.6993,
+        "width": 0.6631,
+        "height": 0.0679
+      },
+      "rects": [
+        {
+          "x": 0.1879,
+          "y": 0.6993,
+          "width": 0.6437,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7156,
+          "width": 0.6629,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.732,
+          "width": 0.6629,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7484,
+          "width": 0.053,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "If W is of general type, i.e. if \u03ba(W) = dimW, then the conjecture is already known [23][57] (also see [25][24] for more recent and more general results). In this case we can take m such that |mKW | defines a birational embedding of W into some projective space.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1685,
+            "y": 0.732,
+            "width": 0.6629,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.3726,
+              "y": 0.732,
+              "width": 0.3304,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7483,
+              "y": 0.732,
+              "width": 0.0831,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.7484,
+              "width": 0.053,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For smooth projective varieties W of general type (\u03ba(W) = dim W) of a fixed dimension d, there exists a natural number m depending only on d such that the pluricanonical linear system |mKW| defines a birational embedding of W into projective space."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-generalised-pairs",
+    "name": "Generalised Polarised Pairs",
+    "aliases": [
+      "Generalised Pairs"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14B05"
+    ],
+    "statement_summary": "A projective generalised pair (X', B' + M') consists of a normal projective variety X', an R-divisor B' \u2265 0 on X', a projective birational morphism \u03c6: X -> X' from a normal variety, and a nef R-Cartier divisor M on X such that KX' + B' + M' is R-Cartier where M' = \u03c6_*M, capturing the birational polarisation arising in canonical bundle formulas of fibrations.",
+    "originators": [
+      "Caucher Birkar",
+      "De-Qi Zhang"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Introduced in connection with effectivity of Iitaka fibrations (Birkar-Zhang 2016) and used extensively in Birkar's proofs of boundedness of complements, effective birationality, and the BAB conjecture.",
+    "related_entries": [
+      "Effective Iitaka Fibration Conjecture",
+      "Boundedness of Complements",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar and D-Q. Zhang; Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs, Pub. Math. IHES.123 (2016), 283-331.",
+        "authors": "C. Birkar, D.-Q. Zhang",
+        "year": 2016,
+        "title": "Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Birkar, Anti-pluricanonical systems on Fano varieties. arXiv:1603.05765.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Anti-pluricanonical systems on Fano varieties",
+        "doi_or_arxiv": "arXiv:1603.05765",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1685,
+        "y": 0.3406,
+        "width": 0.6632,
+        "height": 0.0514
+      },
+      "rects": [
+        {
+          "x": 0.6058,
+          "y": 0.3406,
+          "width": 0.2259,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.357,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.3732,
+          "width": 0.1407,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "A generalised pair is roughly speaking a pair together with a birational polarisation, that is, a nef divisor on some birational model.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2901,
+            "y": 0.455,
+            "width": 0.1785,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2901,
+              "y": 0.455,
+              "width": 0.1785,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Generalised Polarised Pairs"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1685,
+            "y": 0.455,
+            "width": 0.6631,
+            "height": 0.1332
+          },
+          "rects": [
+            {
+              "x": 0.4691,
+              "y": 0.455,
+              "width": 0.1254,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.4923,
+              "width": 0.2105,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2277,
+              "y": 0.5085,
+              "width": 0.5715,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2277,
+              "y": 0.5262,
+              "width": 0.2601,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.5471,
+              "width": 0.4701,
+              "height": 0.0202
+            },
+            {
+              "x": 0.8003,
+              "y": 0.5485,
+              "width": 0.0313,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2852,
+              "y": 0.568,
+              "width": 0.3584,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "A projective generalised pair (X', B' + M') consists of a normal projective variety X', an R-divisor B' \u2265 0 on X', a projective birational morphism \u03c6: X -> X' from a normal variety, and a nef R-Cartier divisor M on X such that KX' + B' + M' is R-Cartier where M' = \u03c6_*M, capturing the birational polarisation arising in canonical bundle formulas of fibrations."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-theory-of-complements",
+    "name": "Shokurov's Theory of Complements",
+    "aliases": [
+      "Theory of Complements"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14J45",
+      "14C20"
+    ],
+    "statement_summary": "Given an lc pair (X, B) equipped with a projective morphism X -> Z, the theory studies the relative anti-pluricanonical linear systems |-n(KX + B)| via strong n-complements KX + B+ over a point z in Z satisfying (X, B+) lc, n(KX + B+) ~ 0, and B+ \u2265 B over a neighbourhood of z.",
+    "originators": [
+      "Vyacheslav Shokurov"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Introduced by Shokurov (1993) and further developed by Shokurov (2000), Prokhorov-Shokurov (2001, 2009), and Birkar (arXiv:1603.05765, arXiv:1609.05543).",
+    "related_entries": [
+      "Boundedness of Complements",
+      "Reid's General Elephant Conjecture",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "V.V. Shokurov, 3-fold log flips, With an appendix by Yujiro Kawamata. Russian Acad. Sci. Izv. Math. 40 (1993), no. 1, 95-202.",
+        "authors": "V.V. Shokurov",
+        "year": 1993,
+        "title": "3-fold log flips",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "V.V. Shokurov; Complements on surfaces. Algebraic geometry, 10. J. Math. Sci. (New York) 102 (2000), no. 2, 3876-3932.",
+        "authors": "V.V. Shokurov",
+        "year": 2000,
+        "title": "Complements on surfaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Yu. Prokhorov; V.V. Shokurov; The first fundamental Theorem on complements: from global to local. (Russian) Izv. Ross. Akad. Nauk Ser. Mat. 65 (2001), no. 6, 99-128; translation in Izv. Math. 65 (2001), no. 6, 1169-1196.",
+        "authors": "Yu. Prokhorov, V.V. Shokurov",
+        "year": 2001,
+        "title": "The first fundamental Theorem on complements: from global to local",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1685,
+        "y": 0.4881,
+        "width": 0.6631,
+        "height": 0.0679
+      },
+      "rects": [
+        {
+          "x": 0.6279,
+          "y": 0.4881,
+          "width": 0.2036,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5044,
+          "width": 0.6631,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5208,
+          "width": 0.0636,
+          "height": 0.0188
+        },
+        {
+          "x": 0.355,
+          "y": 0.5208,
+          "width": 0.0185,
+          "height": 0.0188
+        },
+        {
+          "x": 0.594,
+          "y": 0.5208,
+          "width": 0.0217,
+          "height": 0.0188
+        },
+        {
+          "x": 0.661,
+          "y": 0.5208,
+          "width": 0.0667,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3483,
+          "y": 0.5371,
+          "width": 0.3556,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The theory of complements is essentially the study of the systems | \u2212 n(KX + B)| where n \u2208 N, in a relative sense over Z. ... The theory was introduced by Shokurov [54].",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.7412,
+            "y": 0.5371,
+            "width": 0.0565,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7412,
+              "y": 0.5371,
+              "width": 0.0565,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theory"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2083,
+            "y": 0.5699,
+            "width": 0.4647,
+            "height": 0.0718
+          },
+          "rects": [
+            {
+              "x": 0.2083,
+              "y": 0.5699,
+              "width": 0.4647,
+              "height": 0.0196
+            },
+            {
+              "x": 0.3028,
+              "y": 0.5862,
+              "width": 0.157,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.6058,
+              "width": 0.1111,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.6221,
+              "width": 0.1796,
+              "height": 0.0196
+            }
+          ],
+          "target_text": "Given an lc pair (X, B) equipped with a projective morphism X -> Z, the theory studies the relative anti-pluricanonical linear systems |-n(KX + B)| via strong n-complements KX + B+ over a point z in Z satisfying (X, B+) lc, n(KX + B+) ~ 0, and B+ \u2265 B over a neighbourhood of z."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-boundedness-of-complements",
+    "name": "Boundedness of Complements",
+    "aliases": [
+      "Theorem 3.3",
+      "Shokurov's Conjecture on Boundedness of Complements"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "14E30",
+      "14C20"
+    ],
+    "statement_summary": "For any natural number d and finite set R \u2282 [0,1] of rational numbers, there exists a natural number n depending only on d and R such that for any lc pair (X, B) of dimension d with coefficients in the hyperstandard set \u03a6(R) and contraction X -> Z of Fano type with -(KX + B) nef over Z, every point z in Z admits a strong n-complement KX + B+ over z (which is also an mn-complement for any m in N).",
+    "originators": [
+      "Vyacheslav Shokurov",
+      "Caucher Birkar"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Conjectured by Shokurov (2000), who proved it in dimension 2. Prokhorov and Shokurov (2001, 2009) proved inductive statements and some unconditional cases in dimension 3. Proved in full generality by Birkar (arXiv:1603.05765).",
+    "related_entries": [
+      "Shokurov's Theory of Complements",
+      "Effective Birationality for Fano Varieties",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture",
+      "Generalised Polarised Pairs"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, Anti-pluricanonical systems on Fano varieties. arXiv:1603.05765.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Anti-pluricanonical systems on Fano varieties",
+        "doi_or_arxiv": "arXiv:1603.05765",
+        "role": "proof"
+      },
+      {
+        "citation_text": "V.V. Shokurov; Complements on surfaces. Algebraic geometry, 10. J. Math. Sci. (New York) 102 (2000), no. 2, 3876-3932.",
+        "authors": "V.V. Shokurov",
+        "year": 2000,
+        "title": "Complements on surfaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Yu. Prokhorov, V.V. Shokurov; Towards the second main theorem on complements. J. Algebraic Geometry, 18 (2009) 151-199.",
+        "authors": "Yu. Prokhorov, V.V. Shokurov",
+        "year": 2009,
+        "title": "Towards the second main theorem on complements",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1685,
+        "y": 0.108,
+        "width": 0.6643,
+        "height": 0.037
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.108,
+          "width": 0.6643,
+          "height": 0.0214
+        },
+        {
+          "x": 0.1685,
+          "y": 0.1262,
+          "width": 0.5708,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Then for any point z \u2208 Z, there is a strong n-complement KX + B+ of KX + B over z. Moreover, the complement is also an mn-complement for any m \u2208 N.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1685,
+            "y": 0.189,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.189,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.6001,
+            "y": 0.1726,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6001,
+              "y": 0.1726,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-general-elephant-conjecture",
+    "name": "Reid's General Elephant Conjecture",
+    "aliases": [
+      "General Elephant Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "14B05"
+    ],
+    "statement_summary": "When X is a 3-fold with terminal singularities, -KX is ample over Z, and B = 0, a general element of the linear system |-KX| relatively over Z has canonical singularities.",
+    "originators": [
+      "Miles Reid"
+    ],
+    "year_formulated": null,
+    "resolution_details": "True in various cases, including when X is Gorenstein and Z is a point (Reid 1983) or when X -> Z is the identity (Reid 1987).",
+    "related_entries": [
+      "Shokurov's Theory of Complements",
+      "Boundedness of Complements"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "M. Reid; Projective morphisms according to Kawamata, preprint, Univ. of Warwick, Coventry, (1983), 22.",
+        "authors": "M. Reid",
+        "year": 1983,
+        "title": "Projective morphisms according to Kawamata",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Reid; Young person's guide to canonical singularities, Algebraic Geometry (Bowdoin, 1985), Proc. Sympos. Pure Math., vol. 46, part 1, Amer. Math. Soc, Providence, RI, (1987), 345-414.",
+        "authors": "M. Reid",
+        "year": 1987,
+        "title": "Young person's guide to canonical singularities",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1685,
+        "y": 0.5681,
+        "width": 0.6639,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.2642,
+          "y": 0.5681,
+          "width": 0.5676,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5844,
+          "width": 0.6639,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6008,
+          "width": 0.5646,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "When X is a 3-fold with terminal singularities, \u2212KX is ample over Z, and B = 0, the general elephant conjecture of Reid asks whether a general element of the linear system | \u2212 KX |, relatively over Z, has canonical singularities.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2899,
+            "y": 0.5844,
+            "width": 0.2147,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2899,
+              "y": 0.5844,
+              "width": 0.2147,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Reid's General Elephant Conjecture"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.4205,
+            "y": 0.5844,
+            "width": 0.0841,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4205,
+              "y": 0.5844,
+              "width": 0.0841,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3785,
+            "y": 0.6008,
+            "width": 0.3546,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3785,
+              "y": 0.6008,
+              "width": 0.3546,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "When X is a 3-fold with terminal singularities, -KX is ample over Z, and B = 0, a general element of the linear system |-KX| relatively over Z has canonical singularities."
+        },
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1685,
+            "y": 0.6008,
+            "width": 0.6633,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.7934,
+              "y": 0.6008,
+              "width": 0.0384,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.6171,
+              "width": 0.1317,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3342,
+              "y": 0.6171,
+              "width": 0.3099,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6818,
+              "y": 0.6171,
+              "width": 0.1496,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.6335,
+              "width": 0.0661,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "True in various cases, including when X is Gorenstein and Z is a point (Reid 1983) or when X -> Z is the identity (Reid 1987)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-effective-birationality-for-fano-varieties",
+    "name": "Effective Birationality for Fano Varieties",
+    "aliases": [
+      "Theorem 3.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "14E05",
+      "14C20"
+    ],
+    "statement_summary": "For any natural number d and real number \u03b5 > 0, there exists a natural number m depending only on d and \u03b5 such that for any \u03b5-lc Fano variety X of dimension d, the anti-pluricanonical linear system |-mKX| defines a birational map (implying vol(-KX) \u2265 1/m^d).",
+    "originators": [
+      "Caucher Birkar"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved in full generality by Birkar (arXiv:1603.05765). Previously known in dimension 2 as a consequence of BAB (Alexeev 1994), in dimension 3 in special cases (Jiang), and independently for canonical singularities (\u03b5 = 1) by Cascini and McKernan.",
+    "related_entries": [
+      "Boundedness of Complements",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture",
+      "Boundedness of Pluricanonical Maps for Varieties of General Type"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, Anti-pluricanonical systems on Fano varieties. arXiv:1603.05765.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Anti-pluricanonical systems on Fano varieties",
+        "doi_or_arxiv": "arXiv:1603.05765",
+        "role": "proof"
+      },
+      {
+        "citation_text": "V. Alexeev; Boundedness and K2 for log surfaces. Internat. J. Math. 5 (1994), no. 6, 779-810.",
+        "authors": "V. Alexeev",
+        "year": 1994,
+        "title": "Boundedness and K2 for log surfaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1685,
+        "y": 0.1099,
+        "width": 0.6636,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.1099,
+          "width": 0.663,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.1262,
+          "width": 0.6636,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.1426,
+          "width": 0.5855,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 3.5 ([8, Theorem 1.2]). Let d be a natural number and \u01eb > 0 a real number. Then there is a natural number m depending only on d and \u01eb such that if X is any \u01eb-lc Fano variety of dimension d, then | \u2212 mKX| defines a birational map.",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1685,
+            "y": 0.2174,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.2174,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 10,
+          "box": {
+            "x": 0.742,
+            "y": 0.2338,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.742,
+              "y": 0.2338,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2328,
+            "y": 0.1426,
+            "width": 0.5212,
+            "height": 0.0611
+          },
+          "rects": [
+            {
+              "x": 0.555,
+              "y": 0.1426,
+              "width": 0.199,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2728,
+              "y": 0.1678,
+              "width": 0.0222,
+              "height": 0.0188
+            },
+            {
+              "x": 0.451,
+              "y": 0.1678,
+              "width": 0.0158,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2328,
+              "y": 0.1841,
+              "width": 0.0767,
+              "height": 0.0196
+            }
+          ],
+          "target_text": "For any natural number d and real number \u03b5 > 0, there exists a natural number m depending only on d and \u03b5 such that for any \u03b5-lc Fano variety X of dimension d, the anti-pluricanonical linear system |-mKX| defines a birational map (implying vol(-KX) \u2265 1/m^d)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-bab-conjecture",
+    "name": "Borisov-Alexeev-Borisov (BAB) Conjecture",
+    "aliases": [
+      "BAB Conjecture",
+      "Boundedness of Fano Varieties",
+      "Theorem 3.7"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "14E30"
+    ],
+    "statement_summary": "For any natural number d and positive real number \u03b5, the projective varieties X of dimension d such that there exists a boundary B with (X, B) \u03b5-lc and -(KX + B) nef and big form a bounded family.",
+    "originators": [
+      "Alexander Borisov",
+      "Lev Borisov",
+      "Valery Alexeev"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in full generality by Birkar (arXiv:1609.05543). Special cases were previously known for surfaces (Alexeev 1994), toric varieties (Borisov-Borisov 1993), smooth Fano varieties (Koll\u00e1r-Miyaoka-Mori 1992), Fano 3-folds with terminal singularities and Picard number 1 (Kawamata 1992), canonical Fano 3-folds (Koll\u00e1r-Miyaoka-Mori-Takagi 2000), spherical Fano varieties (Alexeev-Brion 2004), and fixed Cartier index (Borisov 2001, Hacon-McKernan-Xu 2014).",
+    "related_entries": [
+      "Boundedness of Complements",
+      "Effective Birationality for Fano Varieties",
+      "Ambro's Conjecture on Lower Bounds for Lc Thresholds",
+      "Jordan Property for Birational Automorphism Groups of Rationally Connected Varieties"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, Singularities of linear systems and boundedness of Fano varieties. arXiv:1609.05543.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities of linear systems and boundedness of Fano varieties",
+        "doi_or_arxiv": "arXiv:1609.05543",
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Borisov, L. Borisov; Singular toric Fano varieties. Acad. Sci. USSR Sb. Math. 75 (1993), no. 1, 277-283.",
+        "authors": "A. Borisov, L. Borisov",
+        "year": 1993,
+        "title": "Singular toric Fano varieties",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V. Alexeev; Boundedness and K2 for log surfaces. Internat. J. Math. 5 (1994), no. 6, 779-810.",
+        "authors": "V. Alexeev",
+        "year": 1994,
+        "title": "Boundedness and K2 for log surfaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "J. Koll\u00e1r; Y. Miyaoka; S. Mori; Rationally connectedness and boundedness of Fano manifolds. J. Di. Geom. 36 (1992), 765-769.",
+        "authors": "J. Koll\u00e1r, Y. Miyaoka, S. Mori",
+        "year": 1992,
+        "title": "Rationally connectedness and boundedness of Fano manifolds",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1681,
+        "y": 0.3838,
+        "width": 0.5586,
+        "height": 0.0999
+      },
+      "rects": [
+        {
+          "x": 0.2393,
+          "y": 0.3838,
+          "width": 0.3279,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2277,
+          "y": 0.4035,
+          "width": 0.4446,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2277,
+          "y": 0.4199,
+          "width": 0.2165,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1681,
+          "y": 0.4397,
+          "width": 0.1863,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1879,
+          "y": 0.4649,
+          "width": 0.5387,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Then the projective varieties X such that (X, B) is \u01eb-lc of dimension d for some boundary B, and \u2212(KX + B) is nef and big, form a bounded family. This was known as the Borisov-Alexeev-Borisov or BAB conjecture.",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.3732,
+            "y": 0.4649,
+            "width": 0.3534,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3732,
+              "y": 0.4649,
+              "width": 0.3534,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Borisov-Alexeev-Borisov (BAB) Conjecture"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1685,
+            "y": 0.2174,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.2174,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 10,
+          "box": {
+            "x": 0.7526,
+            "y": 0.2174,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7526,
+              "y": 0.2174,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1681,
+            "y": 0.3674,
+            "width": 0.6642,
+            "height": 0.0911
+          },
+          "rects": [
+            {
+              "x": 0.5381,
+              "y": 0.3674,
+              "width": 0.2941,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2858,
+              "y": 0.3838,
+              "width": 0.2814,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.4035,
+              "width": 0.4446,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.4199,
+              "width": 0.2165,
+              "height": 0.0196
+            },
+            {
+              "x": 0.1681,
+              "y": 0.4397,
+              "width": 0.1863,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any natural number d and positive real number \u03b5, the projective varieties X of dimension d such that there exists a boundary B with (X, B) \u03b5-lc and -(KX + B) nef and big form a bounded family."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-jordan-property-for-cremona-groups",
+    "name": "Jordan Property for Birational Automorphism Groups of Rationally Connected Varieties",
+    "aliases": [
+      "Jordan Property for Cremona Groups",
+      "Corollary 3.9"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Group Theory",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E07",
+      "14J45"
+    ],
+    "statement_summary": "For any natural number d, there exists a natural number h depending only on d such that for any rationally connected variety X of dimension d over an algebraically closed field k of characteristic zero and any finite subgroup G of Bir(X), there is a normal abelian subgroup H of G of index at most h. In particular, the Cremona group Cr_d = Bir(P^d) is Jordan.",
+    "originators": [
+      "Jean-Pierre Serre",
+      "Yuri Prokhorov",
+      "Constantin Shramov",
+      "Caucher Birkar"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Answers a question of Serre (2009) for Cr_d. Prokhorov and Shramov (2016) proved the result assuming the BAB conjecture, which was then proved unconditionally by Birkar (arXiv:1609.05543).",
+    "related_entries": [
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "Yu. Prokhorov and C. Shramov; Jordan property for Cremona groups. Amer. J. Math.,138 (2016), 403-418.",
+        "authors": "Yu. Prokhorov, C. Shramov",
+        "year": 2016,
+        "title": "Jordan property for Cremona groups",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Birkar, Singularities of linear systems and boundedness of Fano varieties. arXiv:1609.05543.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities of linear systems and boundedness of Fano varieties",
+        "doi_or_arxiv": "arXiv:1609.05543",
+        "role": "proof"
+      },
+      {
+        "citation_text": "J.-P. Serre; A Minkowski-style bound for the orders of the finite subgroups of the Cremona group of rank 2 over an arbitrary field. Mosc. Math. J., 9 (2009):193-208.",
+        "authors": "J.-P. Serre",
+        "year": 2009,
+        "title": "A Minkowski-style bound for the orders of the finite subgroups of the Cremona group of rank 2 over an arbitrary field",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1685,
+        "y": 0.6526,
+        "width": 0.6631,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.3846,
+          "y": 0.6526,
+          "width": 0.447,
+          "height": 0.0207
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6689,
+          "width": 0.6628,
+          "height": 0.0216
+        }
+      ],
+      "target_text": "If we take X = P d in the corollary, then we deduce that the Cremona group Crd := Bir(P d ) is Jordan, answering a question of Serre [58, 6.1].",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1685,
+            "y": 0.4862,
+            "width": 0.6628,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.3063,
+              "y": 0.4862,
+              "width": 0.5249,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.5024,
+              "width": 0.1611,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Jordan Property for Birational Automorphism Groups of Rationally Connected Varieties"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.5818,
+            "y": 0.5024,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5818,
+              "y": 0.5024,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.6965,
+            "y": 0.5024,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6965,
+              "y": 0.5024,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1685,
+            "y": 0.5621,
+            "width": 0.6656,
+            "height": 0.1275
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.5621,
+              "width": 0.3025,
+              "height": 0.0188
+            },
+            {
+              "x": 0.692,
+              "y": 0.5621,
+              "width": 0.1397,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.5785,
+              "width": 0.3379,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5638,
+              "y": 0.5785,
+              "width": 0.2679,
+              "height": 0.0188
+            },
+            {
+              "x": 0.364,
+              "y": 0.5949,
+              "width": 0.4701,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.6112,
+              "width": 0.3912,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4765,
+              "y": 0.6381,
+              "width": 0.0391,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6634,
+              "y": 0.6381,
+              "width": 0.0529,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.6689,
+              "width": 0.3587,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "For any natural number d, there exists a natural number h depending only on d such that for any rationally connected variety X of dimension d over an algebraically closed field k of characteristic zero and any finite subgroup G of Bir(X), there is a normal abelian subgroup H of G of index at most h. In particular, the Cremona group Cr_d = Bir(P^d) is Jordan."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-ambro-lct-lower-bound",
+    "name": "Ambro's Conjecture on Lower Bounds for Lc Thresholds",
+    "aliases": [
+      "Theorem 4.2",
+      "Lower Bound on Global Log Canonical Threshold"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14B05",
+      "14J45",
+      "14C20"
+    ],
+    "statement_summary": "For any natural number d and positive real number \u03b5, there exists a positive real number t depending only on d and \u03b5 such that for any projective \u03b5-lc pair (X, B) of dimension d with A := -(KX + B) nef and big, the global log canonical threshold (\u03b1-invariant) satisfies lct(X, B, |A|_R) \u2265 t.",
+    "originators": [
+      "Florin Ambro",
+      "Caucher Birkar"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Conjectured by Ambro (2016), who proved the toric case; proved in dimension two by Jiang; proved in full generality by Birkar (arXiv:1609.05543) as a central step in the proof of the BAB conjecture.",
+    "related_entries": [
+      "Borisov-Alexeev-Borisov (BAB) Conjecture",
+      "Boundedness of Lc Thresholds of R-Linear Systems with Bounded Degree",
+      "Tian's Question on Attainment of the Alpha-Invariant"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "F. Ambro; Variation of Log Canonical Thresholds in Linear Systems. Int. Math. Res. Notices 14 (2016), 4418-4448.",
+        "authors": "F. Ambro",
+        "year": 2016,
+        "title": "Variation of Log Canonical Thresholds in Linear Systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Birkar, Singularities of linear systems and boundedness of Fano varieties. arXiv:1609.05543.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities of linear systems and boundedness of Fano varieties",
+        "doi_or_arxiv": "arXiv:1609.05543",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1685,
+        "y": 0.5997,
+        "width": 0.574,
+        "height": 0.062
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.5997,
+          "width": 0.047,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4228,
+          "y": 0.6174,
+          "width": 0.1544,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1879,
+          "y": 0.6429,
+          "width": 0.5546,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Then lct(X, B, |A|R) \u2265 t. This was conjectured by Ambro [6] who proved it in the toric case.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1685,
+            "y": 0.7834,
+            "width": 0.0867,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.7834,
+              "width": 0.0867,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5199,
+            "y": 0.6429,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5199,
+              "y": 0.6429,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4948,
+            "y": 0.6174,
+            "width": 0.0825,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4948,
+              "y": 0.6174,
+              "width": 0.0825,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any natural number d and positive real number \u03b5, there exists a positive real number t depending only on d and \u03b5 such that for any projective \u03b5-lc pair (X, B) of dimension d with A := -(KX + B) nef and big, the global log canonical threshold (\u03b1-invariant) satisfies lct(X, B, |A|_R) \u2265 t."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-tian-alpha-invariant-attainment",
+    "name": "Tian's Question on Attainment of the Alpha-Invariant",
+    "aliases": [
+      "Theorem 4.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "Fano Varieties",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14B05",
+      "14J45"
+    ],
+    "statement_summary": "For a projective klt pair (X, B) such that A := -(KX + B) is nef and big, if lct(X, B, |A|_R) \u2264 1 then there exists an effective R-divisor D ~_R A attaining the infimum: lct(X, B, |A|_R) = lct(X, B, D). Moreover, if B is a Q-boundary, one may choose D ~_Q A, so the threshold is rational.",
+    "originators": [
+      "Gang Tian",
+      "Ivan Cheltsov",
+      "Constantin Shramov",
+      "Caucher Birkar"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "Asked by Tian (1990, Question 1) for A = -KX and X Fano; generalised to Fano pairs by Cheltsov-Shramov (2008). Shokurov had an unpublished proof in dimension 2. Proved for lct \u2264 1 by Birkar (arXiv:1609.05543).",
+    "related_entries": [
+      "Ambro's Conjecture on Lower Bounds for Lc Thresholds",
+      "K-Polystability and Existence of K\u00e4hler-Einstein Metrics on Fano Manifolds"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "G. Tian; On a set of polarized K\u00e4hler metrics on algebraic manifolds. J. Differential Geom. 32 (1990), 99-130.",
+        "authors": "G. Tian",
+        "year": 1990,
+        "title": "On a set of polarized K\u00e4hler metrics on algebraic manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "I. Cheltsov, C. Shramov; Log canonical thresholds of smooth Fano threefolds. Russian Mathematical Surveys 63 (2008), 859-958.",
+        "authors": "I. Cheltsov, C. Shramov",
+        "year": 2008,
+        "title": "Log canonical thresholds of smooth Fano threefolds",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "C. Birkar, Singularities of linear systems and boundedness of Fano varieties. arXiv:1609.05543.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities of linear systems and boundedness of Fano varieties",
+        "doi_or_arxiv": "arXiv:1609.05543",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1685,
+        "y": 0.7082,
+        "width": 0.6631,
+        "height": 0.0679
+      },
+      "rects": [
+        {
+          "x": 0.2654,
+          "y": 0.7082,
+          "width": 0.5662,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7246,
+          "width": 0.6629,
+          "height": 0.0196
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7409,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.7573,
+          "width": 0.1821,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Tian [59, Question 1] asked whether the infimum is a minimum when A = \u2212KX and X is Fano. The question was reformulated and generalised to Fano pairs in [19, Conjecture 1.12]. The next result gives a positive answer when the lc threshold is at most 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1685,
+            "y": 0.7834,
+            "width": 0.0867,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.7834,
+              "width": 0.0867,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5199,
+            "y": 0.6429,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5199,
+              "y": 0.6429,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1685,
+            "y": 0.8332,
+            "width": 0.5022,
+            "height": 0.0558
+          },
+          "rects": [
+            {
+              "x": 0.4508,
+              "y": 0.8332,
+              "width": 0.1699,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.8538,
+              "width": 0.2636,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5348,
+              "y": 0.8538,
+              "width": 0.1359,
+              "height": 0.0193
+            },
+            {
+              "x": 0.1685,
+              "y": 0.8702,
+              "width": 0.2255,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For a projective klt pair (X, B) such that A := -(KX + B) is nef and big, if lct(X, B, |A|_R) \u2264 1 then there exists an effective R-divisor D ~_R A attaining the infimum: lct(X, B, |A|_R) = lct(X, B, D). Moreover, if B is a Q-boundary, one may choose D ~_Q A, so the threshold is rational."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-boundedness-of-lct-bounded-degree",
+    "name": "Boundedness of Lc Thresholds of R-Linear Systems with Bounded Degree",
+    "aliases": [
+      "Theorem 4.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14B05",
+      "14C20"
+    ],
+    "statement_summary": "For any natural numbers d, r and positive real number \u03b5, there exists a positive real number t depending only on d, r, \u03b5 such that if (X, B) is a projective \u03b5-lc pair of dimension d, A is a very ample divisor on X with A^d \u2264 r, and A - B is ample, then lct(X, B, |A|_R) \u2265 t.",
+    "originators": [
+      "Caucher Birkar"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by Birkar (arXiv:1609.05543) as one of the main ingredients in proving Ambro's conjecture and the BAB conjecture.",
+    "related_entries": [
+      "Ambro's Conjecture on Lower Bounds for Lc Thresholds",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar, Singularities of linear systems and boundedness of Fano varieties. arXiv:1609.05543.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities of linear systems and boundedness of Fano varieties",
+        "doi_or_arxiv": "arXiv:1609.05543",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1685,
+        "y": 0.2206,
+        "width": 0.4508,
+        "height": 0.1223
+      },
+      "rects": [
+        {
+          "x": 0.2512,
+          "y": 0.2206,
+          "width": 0.0668,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2277,
+          "y": 0.2438,
+          "width": 0.3696,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2277,
+          "y": 0.2586,
+          "width": 0.3916,
+          "height": 0.0207
+        },
+        {
+          "x": 0.2277,
+          "y": 0.2768,
+          "width": 0.1324,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.2999,
+          "width": 0.047,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4228,
+          "y": 0.3241,
+          "width": 0.1544,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Assume (X, B) is a projective \u01eb-lc pair of dimension d, A is a very ample divisor on X with Ad \u2264 r, and A \u2212 B is ample. Then lct(X, B, |A|R) \u2265 t.",
+      "fields": {
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.205,
+            "y": 0.1105,
+            "width": 0.5093,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.205,
+              "y": 0.1105,
+              "width": 0.5093,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Boundedness of Lc Thresholds of R-Linear Systems with Bounded Degree"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1685,
+            "y": 0.1886,
+            "width": 0.0867,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.1886,
+              "width": 0.0867,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.4948,
+            "y": 0.3241,
+            "width": 0.0825,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4948,
+              "y": 0.3241,
+              "width": 0.0825,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any natural numbers d, r and positive real number \u03b5, there exists a positive real number t depending only on d, r, \u03b5 such that if (X, B) is a projective \u03b5-lc pair of dimension d, A is a very ample divisor on X with A^d \u2264 r, and A - B is ample, then lct(X, B, |A|_R) \u2265 t."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-acc-for-log-canonical-thresholds",
+    "name": "ACC for Log Canonical Thresholds",
+    "aliases": [
+      "Local and Global ACC"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14B05",
+      "14E30"
+    ],
+    "statement_summary": "The local and global ascending chain condition (ACC) for log canonical thresholds (Hacon-McKernan-Xu 2014) and their generalisations to generalised pairs (Birkar-Zhang 2016).",
+    "originators": [
+      "Christopher D. Hacon",
+      "James McKernan",
+      "Chenyang Xu"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved by Hacon-McKernan-Xu (2014) and generalised to generalised pairs by Birkar-Zhang (2016). Used in Birkar's proof of boundedness of complements.",
+    "related_entries": [
+      "Boundedness of Complements",
+      "Generalised Polarised Pairs",
+      "ACC Conjecture for Minimal Log Discrepancies",
+      "Termination of Flips Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. D. Hacon, J. McKernan and C. Xu, ACC for log canonical thresholds, Ann. of Math. (2) 180 (2014), no. 2, 523-571.",
+        "authors": "C. D. Hacon, J. McKernan, C. Xu",
+        "year": 2014,
+        "title": "ACC for log canonical thresholds",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "C. Birkar and D-Q. Zhang; Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs, Pub. Math. IHES.123 (2016), 283-331.",
+        "authors": "C. Birkar, D.-Q. Zhang",
+        "year": 2016,
+        "title": "Effectivity of Iitaka fibrations and pluricanonical systems of polarized pairs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1685,
+        "y": 0.3246,
+        "width": 0.6629,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.1879,
+          "y": 0.3246,
+          "width": 0.6435,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.3409,
+          "width": 0.6629,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.3573,
+          "width": 0.4939,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "As a consequence of local and global ACC [24, Theorems 1.1 and 1.5] (in practice we need their generalisations to generalised pairs [16, Theorems 1.5 and 1.6]), we can show that the MMP does not contract any component of \u230a\u0398Y \u230b",
+      "fields": {
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.6679,
+            "y": 0.6396,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6679,
+              "y": 0.6396,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-mckernan-mori-fibre-space-conjecture",
+    "name": "McKernan's Conjecture on Singularities of the Base of a Mori Fibre Space",
+    "aliases": [
+      "Conjecture 6.2",
+      "McKernan's Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14J45",
+      "14B05"
+    ],
+    "statement_summary": "For any d in N and \u03b5 > 0, there exists \u03b4 > 0 such that if f: X -> Z is a Mori fibre space where X is \u03b5-lc Q-factorial of dimension d, then Z is \u03b4-lc.",
+    "originators": [
+      "James McKernan"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Generalises the result of Mori-Prokhorov (2008) for 3-fold Mori fibre spaces over surfaces. Known in the toric case (Alexeev-Borisov 2014). Open in general in higher dimensions.",
+    "related_entries": [
+      "Shokurov's Conjecture on Singularities of the Base of a Fano-Type Fibration",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "V. Alexeev, A. Borisov; On the log discrepancies in Mori contractions, Proc. Amer. Math. Soc., 142 (2014), no. 11, 3687-3694.",
+        "authors": "V. Alexeev, A. Borisov",
+        "year": 2014,
+        "title": "On the log discrepancies in Mori contractions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Mori, Yu. Prokhorov; On Q-conic bundles. Publ. Res. Inst. Math. Sci., 44(2):315-369, 2008.",
+        "authors": "S. Mori, Yu. Prokhorov",
+        "year": 2008,
+        "title": "On Q-conic bundles",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1685,
+        "y": 0.397,
+        "width": 0.6658,
+        "height": 0.0534
+      },
+      "rects": [
+        {
+          "x": 0.1685,
+          "y": 0.397,
+          "width": 0.6658,
+          "height": 0.0207
+        },
+        {
+          "x": 0.1685,
+          "y": 0.4152,
+          "width": 0.6626,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.4315,
+          "width": 0.0587,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Conjecture 6.2. Assume d \u2208 N and \u01eb \u2208 R >0 . Then there is \u03b4 \u2208 R >0 such that if f : X \u2192 Z is a Mori fibre space where X is \u01eb-lc Q-factorial of dimension d, then Z is \u03b4-lc.",
+      "fields": {
+        "entry_id": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1685,
+            "y": 0.3749,
+            "width": 0.2557,
+            "height": 0.0591
+          },
+          "rects": [
+            {
+              "x": 0.1879,
+              "y": 0.3749,
+              "width": 0.0874,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.3995,
+              "width": 0.1049,
+              "height": 0.0175
+            },
+            {
+              "x": 0.2932,
+              "y": 0.4152,
+              "width": 0.131,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "ag-mckernan-mori-fibre-space-conjecture"
+        },
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1685,
+            "y": 0.3995,
+            "width": 0.1049,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1685,
+              "y": 0.3995,
+              "width": 0.1049,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1685,
+            "y": 0.397,
+            "width": 0.6658,
+            "height": 0.037
+          },
+          "rects": [
+            {
+              "x": 0.3824,
+              "y": 0.397,
+              "width": 0.4518,
+              "height": 0.0207
+            },
+            {
+              "x": 0.1685,
+              "y": 0.4152,
+              "width": 0.6626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any d in N and \u03b5 > 0, there exists \u03b4 > 0 such that if f: X -> Z is a Mori fibre space where X is \u03b5-lc Q-factorial of dimension d, then Z is \u03b4-lc."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-shokurov-fano-fibration-base-conjecture",
+    "name": "Shokurov's Conjecture on Singularities of the Base of a Fano-Type Fibration",
+    "aliases": [
+      "Conjecture 6.3",
+      "Shokurov's Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E30",
+      "14J45",
+      "14B05"
+    ],
+    "statement_summary": "For any d in N and \u03b5 > 0, there exists \u03b4 > 0 such that if (X, B) is an \u03b5-lc pair of dimension d, f: X -> Z is a contraction with dim Z > 0, KX + B ~_R 0/Z, and -KX is big/Z, then writing KX + B ~_R f*(KZ + BZ + MZ) via canonical bundle adjunction, the generalised pair (Z, BZ + MZ) is \u03b4-lc.",
+    "originators": [
+      "Vyacheslav Shokurov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Known when dim X - dim Z \u2264 1 (Birkar 2016), in particular for surfaces, and when (F, Supp B|F) belongs to a bounded family for a general fibre F (Theorem 6.4). Open in higher dimensions.",
+    "related_entries": [
+      "McKernan's Conjecture on Singularities of the Base of a Mori Fibre Space",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture",
+      "Generalised Polarised Pairs"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Birkar; Singularities on the base of a Fano type fibration. J. Reine Angew Math., 715 (2016), 125-142.",
+        "authors": "C. Birkar",
+        "year": 2016,
+        "title": "Singularities on the base of a Fano type fibration",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Mori, Yu. Prokhorov Multiple fibers of del Pezzo fibrations. Proc. Steklov Inst. Math., 264(1):131-145, 2009.",
+        "authors": "S. Mori, Yu. Prokhorov",
+        "year": 2009,
+        "title": "Multiple fibers of del Pezzo fibrations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1685,
+        "y": 0.6431,
+        "width": 0.6631,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.6324,
+          "y": 0.6431,
+          "width": 0.199,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6594,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.6758,
+          "width": 0.4315,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Shokurov's conjecture is known when dim X \u2212 dim Z \u2264 1 [9], in particular for surfaces, and open in higher dimension but we have the following general result [9].",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2887,
+            "y": 0.6431,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2887,
+              "y": 0.6431,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1685,
+            "y": 0.4941,
+            "width": 0.646,
+            "height": 0.1282
+          },
+          "rects": [
+            {
+              "x": 0.3803,
+              "y": 0.4941,
+              "width": 0.4342,
+              "height": 0.0207
+            },
+            {
+              "x": 0.2277,
+              "y": 0.5152,
+              "width": 0.2996,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.5315,
+              "width": 0.3445,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2277,
+              "y": 0.5479,
+              "width": 0.2985,
+              "height": 0.0196
+            },
+            {
+              "x": 0.3699,
+              "y": 0.5835,
+              "width": 0.2601,
+              "height": 0.0196
+            },
+            {
+              "x": 0.1685,
+              "y": 0.6028,
+              "width": 0.2494,
+              "height": 0.0196
+            }
+          ],
+          "target_text": "For any d in N and \u03b5 > 0, there exists \u03b4 > 0 such that if (X, B) is an \u03b5-lc pair of dimension d, f: X -> Z is a contraction with dim Z > 0, KX + B ~_R 0/Z, and -KX is big/Z, then writing KX + B ~_R f*(KZ + BZ + MZ) via canonical bundle adjunction, the generalised pair (Z, BZ + MZ) is \u03b4-lc."
+        },
+        "resolution_details": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1685,
+            "y": 0.6999,
+            "width": 0.6632,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.6873,
+              "y": 0.6999,
+              "width": 0.1444,
+              "height": 0.0196
+            },
+            {
+              "x": 0.1685,
+              "y": 0.7162,
+              "width": 0.1595,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Known when dim X - dim Z \u2264 1 (Birkar 2016), in particular for surfaces, and when (F, Supp B|F) belongs to a bounded family for a general fibre F (Theorem 6.4). Open in higher dimensions."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-acc-for-mlds-conjecture",
+    "name": "ACC Conjecture for Minimal Log Discrepancies",
+    "aliases": [
+      "ACC for mld's",
+      "Conjecture 6.6"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14B05",
+      "14E30"
+    ],
+    "statement_summary": "For any natural number d and any subset \u03a6 \u2282 [0,1] satisfying the descending chain condition (DCC), the set {mld(X, B) | (X, B) is an lc pair of dimension d and coefficients of B are in \u03a6} satisfies the ascending chain condition (ACC).",
+    "originators": [
+      "Vyacheslav Shokurov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Known for surfaces (Alexeev 1993) but open in dimension \u2265 3. Together with Ambro's semi-continuity conjecture for mlds, it implies the termination of flips conjecture (Shokurov 2004).",
+    "related_entries": [
+      "Termination of Flips Conjecture",
+      "ACC for Log Canonical Thresholds",
+      "Shokurov's Theory of Complements"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "V. Alexeev; Two two-dimensional terminations. Duke Math. J. 69 (1993), no. 3, 527-545.",
+        "authors": "V. Alexeev",
+        "year": 1993,
+        "title": "Two two-dimensional terminations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V.V. Shokurov; Letters of a bi-rationalist. V. Minimal log discrepancies and termination of log flips. Proc. Steklov Inst. Math. 2004, no. 3 (246), 315-336.",
+        "authors": "V.V. Shokurov",
+        "year": 2004,
+        "title": "Letters of a bi-rationalist. V. Minimal log discrepancies and termination of log flips",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Birkar; V.V. Shokurov, Mld's vs thresholds and flips. J. Reine Angew. Math. 638 (2010), 209-234.",
+        "authors": "C. Birkar, V.V. Shokurov",
+        "year": 2010,
+        "title": "Mld's vs thresholds and flips",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1685,
+        "y": 0.2573,
+        "width": 0.6572,
+        "height": 0.0352
+      },
+      "rects": [
+        {
+          "x": 0.1879,
+          "y": 0.2573,
+          "width": 0.6378,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.2737,
+          "width": 0.5825,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "This is known for surfaces [2] but open in dimension \u2265 3. Its importance is in relation with the termination conjecture and other topics of interest [51][15].",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.385,
+            "y": 0.2737,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.385,
+              "y": 0.2737,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1685,
+            "y": 0.2081,
+            "width": 0.5591,
+            "height": 0.0426
+          },
+          "rects": [
+            {
+              "x": 0.3495,
+              "y": 0.2081,
+              "width": 0.3782,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.2318,
+              "width": 0.3687,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any natural number d and any subset \u03a6 \u2282 [0,1] satisfying the descending chain condition (DCC), the set {mld(X, B) | (X, B) is an lc pair of dimension d and coefficients of B are in \u03a6} satisfies the ascending chain condition (ACC)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-k-stability-kahler-einstein-fano",
+    "name": "K-Polystability and Existence of K\u00e4hler-Einstein Metrics on Fano Manifolds",
+    "aliases": [
+      "Yau-Tian-Donaldson Correspondence for Fano Manifolds"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Complex Differential Geometry",
+      "Fano Varieties",
+      "math.AG",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "32Q20"
+    ],
+    "statement_summary": "A Fano manifold admits a K\u00e4hler-Einstein metric if and only if it is K-polystable.",
+    "originators": [
+      "Xiuxiong Chen",
+      "Simon Donaldson",
+      "Song Sun"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Established by Chen-Donaldson-Sun (2015).",
+    "related_entries": [
+      "Boundedness of K-Semistable Fano Varieties",
+      "Ambro's Conjecture on Lower Bounds for Lc Thresholds",
+      "Tian's Question on Attainment of the Alpha-Invariant"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "X. Chen, S. Donaldson, S. Sun; K\u00e4hler-Einstein metrics on Fano manifolds. III: Limits as cone angle approaches 2\u03c0 and completion of the main proof. J. Amer. Math. Soc. 28 (2015), no. 1, 235-278.",
+        "authors": "X. Chen, S. Donaldson, S. Sun",
+        "year": 2015,
+        "title": "K\u00e4hler-Einstein metrics on Fano manifolds. III: Limits as cone angle approaches 2\u03c0 and completion of the main proof",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S.-T. Yau; On the Ricci curvature of a compact K\u00e4hler manifold and the complex Monge-Amp\u00e8re equation I, Commun. Pure Appl. Math. , 31 (1978) pp. 339-411.",
+        "authors": "S.-T. Yau",
+        "year": 1978,
+        "title": "On the Ricci curvature of a compact K\u00e4hler manifold and the complex Monge-Amp\u00e8re equation I",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1685,
+        "y": 0.4158,
+        "width": 0.663,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.4399,
+          "y": 0.4158,
+          "width": 0.3915,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.4321,
+          "width": 0.663,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.4485,
+          "width": 0.0728,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "It is now an established fact that a Fano manifold admits a K\u00e4hler-Einstein metric iff it is so-called K-polystable (see [20] and references therein).",
+      "fields": {
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1685,
+            "y": 0.3226,
+            "width": 0.6572,
+            "height": 0.0794
+          },
+          "rects": [
+            {
+              "x": 0.6959,
+              "y": 0.3226,
+              "width": 0.0353,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2661,
+              "y": 0.3675,
+              "width": 0.0493,
+              "height": 0.0175
+            },
+            {
+              "x": 0.4034,
+              "y": 0.3668,
+              "width": 0.1004,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6626,
+              "y": 0.3668,
+              "width": 0.1631,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.3832,
+              "width": 0.1455,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "K-Polystability and Existence of K\u00e4hler-Einstein Metrics on Fano Manifolds"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1685,
+            "y": 0.4158,
+            "width": 0.6629,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.6997,
+              "y": 0.4158,
+              "width": 0.1317,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.4321,
+              "width": 0.3077,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5458,
+              "y": 0.4321,
+              "width": 0.1028,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "A Fano manifold admits a K\u00e4hler-Einstein metric if and only if it is K-polystable."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-boundedness-of-k-semistable-fano-varieties",
+    "name": "Boundedness of K-Semistable Fano Varieties",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Fano Varieties",
+      "Moduli Theory",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J45",
+      "14D20"
+    ],
+    "statement_summary": "The set of K-semistable Fano varieties X of a fixed dimension with anti-canonical volume vol(-KX) bounded from below forms a bounded family.",
+    "originators": [
+      "Chen Jiang"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved by Chen Jiang (arXiv:1705.02740) using the methods developed for proving BAB.",
+    "related_entries": [
+      "K-Polystability and Existence of K\u00e4hler-Einstein Metrics on Fano Manifolds",
+      "Borisov-Alexeev-Borisov (BAB) Conjecture"
+    ],
+    "source_paper_id": "1801.00013",
+    "source_paper_url": "https://arxiv.org/abs/1801.00013",
+    "primary_references": [
+      {
+        "citation_text": "C. Jiang, Boundedness of Q-Fano varieties with degrees and alpha-invariants bounded from below, arXiv:1705.02740.",
+        "authors": "C. Jiang",
+        "year": 2017,
+        "title": "Boundedness of Q-Fano varieties with degrees and alpha-invariants bounded from below",
+        "doi_or_arxiv": "arXiv:1705.02740",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "1801.00013",
+      "arxiv": "1801.00013",
+      "file_path": "/home/peter/mathdb/data/downloads/1801.00013/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1685,
+        "y": 0.5467,
+        "width": 0.6631,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.2793,
+          "y": 0.5467,
+          "width": 0.5523,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5631,
+          "width": 0.6631,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1685,
+          "y": 0.5794,
+          "width": 0.4452,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Using methods described in Section 5, Jiang [27] proved such a result by showing that the set of K-semistable Fano varieties X of fixed dimension and vol(\u2212KX) bounded from below forms a bounded family.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.3681,
+            "y": 0.5303,
+            "width": 0.4316,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.694,
+              "y": 0.5303,
+              "width": 0.1057,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3681,
+              "y": 0.5631,
+              "width": 0.2489,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "ag-boundedness-of-k-semistable-fano-varieties"
+        },
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.3681,
+            "y": 0.5303,
+            "width": 0.4316,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.694,
+              "y": 0.5303,
+              "width": 0.1057,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3681,
+              "y": 0.5631,
+              "width": 0.2489,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Boundedness of K-Semistable Fano Varieties"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.6673,
+            "y": 0.5467,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6673,
+              "y": 0.5467,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1685,
+            "y": 0.5631,
+            "width": 0.6264,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.3056,
+              "y": 0.5631,
+              "width": 0.4894,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1685,
+              "y": 0.5794,
+              "width": 0.4452,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "The set of K-semistable Fano varieties X of a fixed dimension with anti-canonical volume vol(-KX) bounded from below forms a bounded family."
+        }
+      }
+    }
+  }
+]

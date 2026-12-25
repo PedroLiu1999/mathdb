@@ -1,0 +1,1729 @@
+[
+  {
+    "entry_id": "pr-ising-model",
+    "name": "Ising Model",
+    "aliases": [
+      "Lenz-Ising Model"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Lattice Models",
+      "Probability Theory",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "A lattice model of ferromagnetism on a cubic lattice where each vertex carries a binary spin variable taking values +1 or -1, with nearest-neighbor interaction energy -sigma(v)sigma(v') and configuration probability proportional to exp(-Energy/T). It is believed to provide a universal description of phenomena in which a +/-1 symmetry is broken below a critical temperature.",
+    "originators": [
+      "Ernst Ising",
+      "Wilhelm Lenz"
+    ],
+    "year_formulated": 1924,
+    "resolution_details": "Exhibits no phase transition in dimension d=1 (Ising 1924), a phase transition for d>=2 (Peierls 1936), conformal invariance at criticality in d=2 (Smirnov 2010), continuous phase transition in d=3 (Aizenman, Duminil-Copin, Sidoravicius 2015), and a Gaussian scaling limit at criticality in d=4 (Aizenman, Duminil-Copin 2021).",
+    "related_entries": [
+      "Peierls Argument",
+      "Gibbs Measures (DLR Formalism)",
+      "Potts Model",
+      "Random-Cluster Model",
+      "Universality and Renormalization Group"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, Lectures on the Ising and Potts models on the hypercubic lattice, Random graphs, phase transitions, and the Gaussian free field, Springer Proc. Math. Stat., vol. 304, Springer, Cham, 2020, pp. 35-161.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2020,
+        "title": "Lectures on the Ising and Potts models on the hypercubic lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Hugo Duminil-Copin, 100 Years of the (critical) Ising Model on the Hypercubic Lattice, Proceedings of the International Congress of Mathematicians 2022.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2022,
+        "title": "100 Years of the (critical) Ising Model on the Hypercubic Lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1194,
+        "y": 0.635,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.635,
+          "width": 0.7544,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.6555,
+          "width": 0.7612,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "Ising, and his adviser Lenz, created the model as a model of ferromagnetism, and they imagined a miniature magnet at every site of a lattice pointing in one of two possible directions.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.234,
+            "y": 0.3093,
+            "width": 0.112,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.234,
+              "y": 0.3093,
+              "width": 0.112,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "Ising Model"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-gibbs-measure-dlr",
+    "name": "Gibbs Measures (DLR Formalism)",
+    "aliases": [
+      "Dobrushin-Lanford-Ruelle Equations",
+      "Gibbs States"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Infinite-Volume Limits",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B05",
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "Mathematical definition of equilibrium probability measures on an infinite lattice by specifying linear consistency equations for finite-window conditional probabilities in terms of finite energy differences, rather than a formal infinite-volume Boltzmann weight. Existence at any temperature follows from compactness of probability distributions on finite sets, while multiplicity of extremal (pure) Gibbs measures characterizes phase transitions.",
+    "originators": [
+      "Roland Dobrushin",
+      "Oscar Lanford",
+      "David Ruelle"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Formulated in the 1960s. Non-uniqueness of Gibbs measures corresponds to symmetry breaking and ordered phases; uniqueness corresponds to disorder.",
+    "related_entries": [
+      "Ising Model",
+      "Peierls Argument",
+      "Dobrushin States in Three Dimensions",
+      "Continuity of the Phase Transition in the 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "R. L. Dobrushin, An investigation of Gibbs states for three-dimensional lattice systems, Teor. Verojatnost. i Primenen. 18 (1973), 261-279.",
+        "authors": "R. L. Dobrushin",
+        "year": 1973,
+        "title": "An investigation of Gibbs states for three-dimensional lattice systems",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1194,
+        "y": 0.2746,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.3953,
+          "y": 0.2746,
+          "width": 0.4853,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.2951,
+          "width": 0.5479,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "This key mathematical definition goes back to 1960s and the work of Roland Dobrushin, Oscar Lanford, and David Ruelle.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.6026,
+            "y": 0.8368,
+            "width": 0.0509,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.6026,
+              "y": 0.8368,
+              "width": 0.0509,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-absence-of-order-1d-ising",
+    "name": "Absence of Long-Range Order in the One-Dimensional Ising Model",
+    "aliases": [
+      "1D Ising Model No Phase Transition"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Phase Transitions",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "In spatial dimension d = 1, the zero-temperature perturbation series for the ordered Gibbs measures breaks down at the first term, and the high-temperature disordered behavior persists for all positive temperatures T > 0.",
+    "originators": [
+      "Ernst Ising"
+    ],
+    "year_formulated": 1924,
+    "resolution_details": "Proved by Ernst Ising in his 1924 dissertation.",
+    "related_entries": [
+      "Ising Model",
+      "Peierls Argument"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, 100 Years of the (critical) Ising Model on the Hypercubic Lattice, Proceedings of the International Congress of Mathematicians 2022.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2022,
+        "title": "100 Years of the (critical) Ising Model on the Hypercubic Lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1194,
+        "y": 0.7932,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.7932,
+          "width": 0.7612,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.8137,
+          "width": 0.1558,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "Historically, Ernst Ising studied precisely the d = 1 case and reached this conclusion in his 1924 dissertation.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1194,
+            "y": 0.8137,
+            "width": 0.0496,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.1194,
+              "y": 0.8137,
+              "width": 0.0496,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "1924"
+        },
+        "resolution_details": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1194,
+            "y": 0.7727,
+            "width": 0.7612,
+            "height": 0.0664
+          },
+          "rects": [
+            {
+              "x": 0.533,
+              "y": 0.7727,
+              "width": 0.0284,
+              "height": 0.0254
+            },
+            {
+              "x": 0.226,
+              "y": 0.7932,
+              "width": 0.099,
+              "height": 0.0254
+            },
+            {
+              "x": 0.8265,
+              "y": 0.7932,
+              "width": 0.0541,
+              "height": 0.0254
+            },
+            {
+              "x": 0.1194,
+              "y": 0.8137,
+              "width": 0.1558,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "Proved by Ernst Ising in his 1924 dissertation."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-peierls-argument",
+    "name": "Peierls Argument",
+    "aliases": [
+      "Existence of Phase Transition in the Ising Model for d >= 2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Phase Transitions",
+      "Combinatorics",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "For spatial dimensions d >= 2, the low-temperature perturbation series for the ordered plus and minus Gibbs measures converges because the number of relevant interfaces of a given area is bounded exponentially in the area, proving that the Ising model exhibits both ordered and disordered phases depending on temperature.",
+    "originators": [
+      "Rudolf Peierls"
+    ],
+    "year_formulated": 1936,
+    "resolution_details": "First established in essence by Rudolf Peierls in 1936.",
+    "related_entries": [
+      "Ising Model",
+      "Absence of Long-Range Order in the One-Dimensional Ising Model",
+      "Dobrushin States in Three Dimensions"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, Lectures on the Ising and Potts models on the hypercubic lattice, Random graphs, phase transitions, and the Gaussian free field, Springer Proc. Math. Stat., vol. 304, Springer, Cham, 2020, pp. 35-161.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2020,
+        "title": "Lectures on the Ising and Potts models on the hypercubic lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1194,
+        "y": 0.0668,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.617,
+          "y": 0.0668,
+          "width": 0.2636,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.0873,
+          "width": 0.2271,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "This was first noted, in essense, in 1936 by Rudolf Peierls.",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3441,
+            "y": 0.0873,
+            "width": 0.0636,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3441,
+              "y": 0.0873,
+              "width": 0.0636,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "Peierls Argument"
+        },
+        "year_formulated": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1414,
+            "y": 0.0873,
+            "width": 0.0496,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.1414,
+              "y": 0.0873,
+              "width": 0.0496,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "1936"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-dobrushin-states-3d-ising",
+    "name": "Dobrushin States in Three Dimensions",
+    "aliases": [
+      "Non-Translation-Invariant Gibbs Measures in 3D Ising Model",
+      "Interface Rigidity for d >= 3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Gibbs Measures",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "In contrast to dimension d = 2 where only the two translation-invariant pure Gibbs measures exist for T > 0, in dimensions d >= 3 the low-temperature perturbation series around a flat domain wall converges, producing non-translation-invariant Gibbs measures that break both the +/-1 symmetry and lattice symmetries.",
+    "originators": [
+      "R. L. Dobrushin"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": "Proved by Dobrushin (1973) and further studied by Dobrushin and Shlosman (1985).",
+    "related_entries": [
+      "Gibbs Measures (DLR Formalism)",
+      "Ising Model",
+      "Peierls Argument"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "R. L. Dobrushin, An investigation of Gibbs states for three-dimensional lattice systems, Teor. Verojatnost. i Primenen. 18 (1973), 261-279 (Russian, with English summary).",
+        "authors": "R. L. Dobrushin",
+        "year": 1973,
+        "title": "An investigation of Gibbs states for three-dimensional lattice systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. L. Dobrushin and S. B. Shlosman, The problem of translation invariance of Gibbs states at low temperatures, Mathematical physics reviews, Vol. 5, Soviet Sci. Rev. Sect. C: Math. Phys. Rev., vol. 5, Harwood Academic Publ., Chur, 1985, pp. 53-195.",
+        "authors": "R. L. Dobrushin and S. B. Shlosman",
+        "year": 1985,
+        "title": "The problem of translation invariance of Gibbs states at low temperatures",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1194,
+        "y": 0.2923,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.6348,
+          "y": 0.2923,
+          "width": 0.2459,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.3128,
+          "width": 0.4774,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "The corresponding measures were first studied by Dobrushin and bear his name [10,11]."
+    }
+  },
+  {
+    "entry_id": "pr-conformal-invariance-2d-critical-ising",
+    "name": "Conformal Invariance of the Critical 2D Ising Model",
+    "aliases": [
+      "Smirnov's Theorem on the 2D Ising Model"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Conformal Invariance",
+      "Statistical Mechanics",
+      "Discrete Complex Analysis",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60J67",
+      "30G25"
+    ],
+    "statement_summary": "The scaling limit (lattice mesh going to zero) of the critical two-dimensional Ising model is invariant not only under scaling and rotation, but under all conformal transformations, connecting it to 2D Conformal Field Theory (CFT).",
+    "originators": [
+      "Stanislav Smirnov"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Proved by Stanislav Smirnov, for which he was awarded the 2010 Fields Medal.",
+    "related_entries": [
+      "Ising Model",
+      "Schramm-Loewner Evolution",
+      "Conformal Field Theory",
+      "Scale Invariance of the Critical 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Stanislav Smirnov, Discrete complex analysis and probability, Proceedings of the International Congress of Mathematicians. Volume I, Hindustan Book Agency, New Delhi, 2010.",
+        "authors": "Stanislav Smirnov",
+        "year": 2010,
+        "title": "Discrete complex analysis and probability",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Hugo Duminil-Copin and Stanislav Smirnov, Conformal invariance of lattice models, Probability and statistical physics in two and more dimensions, Clay Math. Proc., vol. 15, Amer. Math. Soc., Providence, RI, 2012, pp. 213-276.",
+        "authors": "Hugo Duminil-Copin and Stanislav Smirnov",
+        "year": 2012,
+        "title": "Conformal invariance of lattice models",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1194,
+        "y": 0.603,
+        "width": 0.7613,
+        "height": 0.0664
+      },
+      "rects": [
+        {
+          "x": 0.1878,
+          "y": 0.603,
+          "width": 0.6928,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.6235,
+          "width": 0.7613,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.644,
+          "width": 0.2518,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "For the proof of conformal invariance of the d = 2 critical Ising model, Stanislav Smirnov was awarded the 2010 Fields Medal, the only Fields Medal previously awarded for the study of the Ising model.",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3295,
+            "y": 0.603,
+            "width": 0.4698,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3295,
+              "y": 0.603,
+              "width": 0.2403,
+              "height": 0.0254
+            },
+            {
+              "x": 0.6219,
+              "y": 0.603,
+              "width": 0.1774,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "Conformal Invariance of the Critical 2D Ising Model"
+        },
+        "year_formulated": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3357,
+            "y": 0.6235,
+            "width": 0.0496,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3357,
+              "y": 0.6235,
+              "width": 0.0496,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "2010"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-potts-model",
+    "name": "Potts Model",
+    "aliases": [
+      "q-state Potts Model"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Lattice Models",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "A generalization of the Ising model in which each lattice vertex takes one of q values in {1, ..., q} and neighboring vertices pay a lower energy when equal than when distinct, giving a model invariant under the symmetric group S_q. The case q = 2 recovers the Ising model.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "In d=2, the phase transition is continuous iff q <= 4 (Duminil-Copin et al. 2017, 2021). In d=3, it is conjectured to be discontinuous for q >= 3.",
+    "related_entries": [
+      "Ising Model",
+      "Continuity Dichotomy for the 2D Potts Model",
+      "Discontinuity of the Phase Transition in the 3D Potts Model for q >= 3",
+      "Random-Cluster Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, Lectures on the Ising and Potts models on the hypercubic lattice, Random graphs, phase transitions, and the Gaussian free field, Springer Proc. Math. Stat., vol. 304, Springer, Cham, 2020, pp. 35-161.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2020,
+        "title": "Lectures on the Ising and Potts models on the hypercubic lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1795,
+        "y": 0.8703,
+        "width": 0.7011,
+        "height": 0.0215
+      },
+      "rects": [
+        {
+          "x": 0.1795,
+          "y": 0.8703,
+          "width": 0.7011,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "The most important example is the q-state Potts model, the Ising model being the q = 2 case of the Potts model.",
+      "fields": {
+        "name": {
+          "page_number": 22,
+          "box": {
+            "x": 0.5462,
+            "y": 0.8663,
+            "width": 0.1125,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.5462,
+              "y": 0.8663,
+              "width": 0.1125,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "Potts Model"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-continuity-dichotomy-2d-potts",
+    "name": "Continuity Dichotomy for the 2D Potts Model",
+    "aliases": [
+      "Theorem 1 (Duminil-Copin et al.)",
+      "Order of Phase Transition in Planar Potts and Random-Cluster Models"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Phase Transitions",
+      "Random-Cluster Model",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "The phase transition in the q-state Potts model (and planar random-cluster model) on the two-dimensional square lattice is continuous if and only if q <= 4.",
+    "originators": [
+      "Hugo Duminil-Copin",
+      "Vladas Sidoravicius",
+      "Vincent Tassion",
+      "Maxime Gagnebin",
+      "Matan Harel",
+      "Ioan Manolescu"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Continuity for 1 <= q <= 4 was proved by Duminil-Copin, Sidoravicius, and Tassion (2017), building on Duminil-Copin (2012). Discontinuity for q > 4 was proved by Duminil-Copin, Gagnebin, Harel, Manolescu, and Tassion (2021). The algebraic distinction corresponds to whether q_param + q_param^{-1} = -sqrt(q) lies on the unit circle (q <= 4) or on the negative real line (q > 4).",
+    "related_entries": [
+      "Potts Model",
+      "Random-Cluster Model",
+      "Critical Temperature of the 2D Square-Lattice Potts Model",
+      "Quantum Groups"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, Vladas Sidoravicius, and Vincent Tassion, Continuity of the phase transition for planar random-cluster and Potts models with 1 <= q <= 4, Comm. Math. Phys. 349 (2017), no. 1, 47-107.",
+        "authors": "Hugo Duminil-Copin, Vladas Sidoravicius, and Vincent Tassion",
+        "year": 2017,
+        "title": "Continuity of the phase transition for planar random-cluster and Potts models with 1 <= q <= 4",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Hugo Duminil-Copin, Maxime Gagnebin, Matan Harel, Ioan Manolescu, and Vincent Tassion, Discontinuity of the phase transition for the planar random-cluster and Potts models with q > 4, Ann. Sci. Ec. Norm. Super. (4) 54 (2021), no. 6, 1363-1413.",
+        "authors": "Hugo Duminil-Copin, Maxime Gagnebin, Matan Harel, Ioan Manolescu, and Vincent Tassion",
+        "year": 2021,
+        "title": "Discontinuity of the phase transition for the planar random-cluster and Potts models with q > 4",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Hugo Duminil-Copin, Divergence of the correlation length for critical planar FK percolation with 1 <= q <= 4 via parafermionic observables, J. Phys. A 45 (2012), no. 49, 494013, 23.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2012,
+        "title": "Divergence of the correlation length for critical planar FK percolation with 1 <= q <= 4 via parafermionic observables",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.1194,
+        "y": 0.0668,
+        "width": 0.7623,
+        "height": 0.0869
+      },
+      "rects": [
+        {
+          "x": 0.1698,
+          "y": 0.0668,
+          "width": 0.7108,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.0873,
+          "width": 0.7623,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1078,
+          "width": 0.7612,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1283,
+          "width": 0.7402,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "The continuity for q <= 4 is proven in the paper [19] by Hugo Duminil-Copin, Vladas Sidoravicius and Vincent Tassion, building, in particular, on the earlier solo work [12] of Hugo Duminil-Copin. The discontinuity for q > 4 is proven in the paper [20] by Hugo Duminil-Copin, Maxime Gagnebin, Matan Harel, Ioan Manolescu, and Vincent Tassion.",
+      "fields": {
+        "entry_type": {
+          "page_number": 24,
+          "box": {
+            "x": 0.6174,
+            "y": 0.6408,
+            "width": 0.0829,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.6174,
+              "y": 0.6408,
+              "width": 0.0829,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-continuity-phase-transition-3d-ising",
+    "name": "Continuity of the Phase Transition in the 3D Ising Model",
+    "aliases": [
+      "Aizenman-Duminil-Copin-Sidoravicius Theorem",
+      "Theorem 2 (3D Ising Continuity)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Phase Transitions",
+      "Random Currents",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "The phase transition in the three-dimensional Ising model is continuous; equivalently, the spontaneous magnetization vanishes at the critical temperature and the plus and free boundary Gibbs measures coincide at criticality.",
+    "originators": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin",
+      "Vladas Sidoravicius"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "Proved using the random current representation of the Ising model, an auxiliary percolation model, and the FKG inequality to reduce continuity to equality of nearest-neighbor two-point correlations between the plus and free measures at criticality.",
+    "related_entries": [
+      "Ising Model",
+      "FKG Inequality",
+      "Random-Cluster Model",
+      "Scale Invariance of the Critical 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Michael Aizenman, Hugo Duminil-Copin, and Vladas Sidoravicius, Random currents and continuity of Ising model's spontaneous magnetization, Comm. Math. Phys. 334 (2015), no. 2, 719-742.",
+        "authors": "Michael Aizenman, Hugo Duminil-Copin, and Vladas Sidoravicius",
+        "year": 2015,
+        "title": "Random currents and continuity of Ising model's spontaneous magnetization",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Hugo Duminil-Copin, Random currents expansion of the Ising model, European Congress of Mathematics, Eur. Math. Soc., Zurich, 2018, pp. 869-889.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2018,
+        "title": "Random currents expansion of the Ising model",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.1194,
+        "y": 0.1488,
+        "width": 0.7612,
+        "height": 0.0664
+      },
+      "rects": [
+        {
+          "x": 0.19,
+          "y": 0.1488,
+          "width": 0.6906,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1693,
+          "width": 0.7544,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1898,
+          "width": 0.2747,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "After the depth of the continuity question has been underscored yet another time by Theorem 1, we can finally state the following result of Michael Aizenman, Hugo Duminil-Copin, and Vladas Sidoravicius.",
+      "fields": {
+        "name": {
+          "page_number": 24,
+          "box": {
+            "x": 0.2736,
+            "y": 0.1488,
+            "width": 0.3827,
+            "height": 0.0976
+          },
+          "rects": [
+            {
+              "x": 0.3706,
+              "y": 0.1488,
+              "width": 0.0922,
+              "height": 0.0254
+            },
+            {
+              "x": 0.553,
+              "y": 0.1693,
+              "width": 0.0266,
+              "height": 0.0254
+            },
+            {
+              "x": 0.2736,
+              "y": 0.2203,
+              "width": 0.2293,
+              "height": 0.026
+            },
+            {
+              "x": 0.5508,
+              "y": 0.2203,
+              "width": 0.1055,
+              "height": 0.026
+            }
+          ],
+          "target_text": "Continuity of the Phase Transition in the 3D Ising Model"
+        },
+        "entry_type": {
+          "page_number": 24,
+          "box": {
+            "x": 0.1194,
+            "y": 0.2196,
+            "width": 0.0885,
+            "height": 0.0272
+          },
+          "rects": [
+            {
+              "x": 0.1194,
+              "y": 0.2196,
+              "width": 0.0885,
+              "height": 0.0272
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-discontinuity-3d-potts-q-geq-3",
+    "name": "Discontinuity of the Phase Transition in the 3D Potts Model for q >= 3",
+    "aliases": [
+      "First-Order Transition for 3D Potts Model"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Phase Transitions",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "The phase transition for the three-dimensional q-state Potts model is expected to be discontinuous for all q >= 3.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open; stated as expected in the source paper citing Duminil-Copin (2020).",
+    "related_entries": [
+      "Potts Model",
+      "Continuity Dichotomy for the 2D Potts Model",
+      "Continuity of the Phase Transition in the 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Hugo Duminil-Copin, Lectures on the Ising and Potts models on the hypercubic lattice, Random graphs, phase transitions, and the Gaussian free field, Springer Proc. Math. Stat., vol. 304, Springer, Cham, 2020, pp. 35-161.",
+        "authors": "Hugo Duminil-Copin",
+        "year": 2020,
+        "title": "Lectures on the Ising and Potts models on the hypercubic lattice",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.1194,
+        "y": 0.2513,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.2513,
+          "width": 0.7612,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.2718,
+          "width": 0.0804,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "It is expected that the phase transition for the d = 3 Potts model is discontinuous for q >= 3, see [16]."
+    }
+  },
+  {
+    "entry_id": "pr-marginal-triviality-4d-ising",
+    "name": "Marginal Triviality of the Critical 4D Ising and Phi^4_4 Models",
+    "aliases": [
+      "Gaussian Scaling Limit of the 4D Critical Ising Model",
+      "Triviality of Phi^4_4",
+      "Theorem 3 (4D Ising Triviality)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Quantum Field Theory",
+      "Scaling Limits",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "81T08",
+      "60G60"
+    ],
+    "statement_summary": "The scaling limit of the critical Ising model (and phi^4_4 models) in dimension d = 4 is Gaussian, meaning all higher cumulants of order >= 3 vanish and the spin field has scaling dimension 1. Together with higher dimensions, the critical Ising model regresses to Gaussian behavior for all d >= 4.",
+    "originators": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved by Michael Aizenman and Hugo Duminil-Copin in Annals of Mathematics (2021).",
+    "related_entries": [
+      "Ising Model",
+      "Universality and Renormalization Group",
+      "Continuity of the Phase Transition in the 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Michael Aizenman and Hugo Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models, Ann. of Math. (2) 194 (2021), no. 1, 163-235.",
+        "authors": "Michael Aizenman and Hugo Duminil-Copin",
+        "year": 2021,
+        "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.1194,
+        "y": 0.3631,
+        "width": 0.6999,
+        "height": 0.0272
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.3631,
+          "width": 0.6999,
+          "height": 0.0272
+        }
+      ],
+      "target_text": "Theorem 3 ([2]). The scaling limit of the critical Ising model in d = 4 is Gaussian.",
+      "fields": {
+        "entry_type": {
+          "page_number": 24,
+          "box": {
+            "x": 0.1194,
+            "y": 0.3631,
+            "width": 0.0885,
+            "height": 0.0272
+          },
+          "rects": [
+            {
+              "x": 0.1194,
+              "y": 0.3631,
+              "width": 0.0885,
+              "height": 0.0272
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kramers-wannier-critical-point",
+    "name": "Critical Temperature of the 2D Square-Lattice Potts Model",
+    "aliases": [
+      "Kramers-Wannier Self-Dual Point",
+      "Beffara-Duminil-Copin Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Random-Cluster Model",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "60K35"
+    ],
+    "statement_summary": "For the q-state Potts model (and random-cluster model) on the two-dimensional square lattice, the critical temperature equals T_c = 2 / ln(1 + sqrt(q)). No analogous exact formula is known for d = 3.",
+    "originators": [
+      "Hendrik Kramers",
+      "Gregory Wannier",
+      "Vincent Beffara",
+      "Hugo Duminil-Copin"
+    ],
+    "year_formulated": 1941,
+    "resolution_details": "Identified by Kramers and Wannier (1941) for the Ising case q = 2, and proved for the general q >= 1 planar random-cluster model by Beffara and Duminil-Copin (2012).",
+    "related_entries": [
+      "Potts Model",
+      "Ising Model",
+      "Continuity Dichotomy for the 2D Potts Model",
+      "Random-Cluster Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Vincent Beffara and Hugo Duminil-Copin, The self-dual point of the two-dimensional random-cluster model is critical for q >= 1, Probab. Theory Related Fields 153 (2012), no. 3-4, 511-542.",
+        "authors": "Vincent Beffara and Hugo Duminil-Copin",
+        "year": 2012,
+        "title": "The self-dual point of the two-dimensional random-cluster model is critical for q >= 1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1194,
+        "y": 0.2373,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.2373,
+          "width": 0.7612,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.2578,
+          "width": 0.5856,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "This goes back to the 1941 work of Kramers and Wannier in the q = 2 Ising case and is proven by Vincent Beffara and Hugo Duminil-Copin in [5] in general.",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.3322,
+            "y": 0.0668,
+            "width": 0.0829,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3322,
+              "y": 0.0668,
+              "width": 0.0829,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 25,
+          "box": {
+            "x": 0.3076,
+            "y": 0.2373,
+            "width": 0.0496,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3076,
+              "y": 0.2373,
+              "width": 0.0496,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "1941"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-fkg-inequality",
+    "name": "FKG Inequality",
+    "aliases": [
+      "Fortuin-Kasteleyn-Ginibre Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Correlation Inequalities",
+      "Statistical Mechanics",
+      "Combinatorics",
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B20",
+      "05A20"
+    ],
+    "statement_summary": "A general correlation inequality on partially ordered sets implying, as a special case for any Gibbs measure of the Ising model, that the expectation of a product of two spins is at least the product of their expectations: <sigma(v)sigma(v')> >= <sigma(v)><sigma(v')>.",
+    "originators": [
+      "Cees Fortuin",
+      "Pieter Kasteleyn",
+      "Jean Ginibre"
+    ],
+    "year_formulated": 1971,
+    "resolution_details": "Published in Communications in Mathematical Physics in 1971. Used in the proof of continuity of the 3D Ising phase transition to bound the squared magnetization by the long-distance limit of the two-point function.",
+    "related_entries": [
+      "Ising Model",
+      "Continuity of the Phase Transition in the 3D Ising Model",
+      "Random-Cluster Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "C. M. Fortuin, P. W. Kasteleyn, and J. Ginibre, Correlation inequalities on some partially ordered sets, Comm. Math. Phys. 22 (1971), 89-103.",
+        "authors": "C. M. Fortuin, P. W. Kasteleyn, and J. Ginibre",
+        "year": 1971,
+        "title": "Correlation inequalities on some partially ordered sets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1194,
+        "y": 0.5325,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.19,
+          "y": 0.5325,
+          "width": 0.6906,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.553,
+          "width": 0.5948,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "On the one hand, as a very special case of a general FKG inequality published in 1971 by Cees Fortuin, Pieter Kasteleyn, and Jean Ginibre [23], one has",
+      "fields": {
+        "name": {
+          "page_number": 27,
+          "box": {
+            "x": 0.6341,
+            "y": 0.5325,
+            "width": 0.1374,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.6341,
+              "y": 0.5325,
+              "width": 0.1374,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "FKG Inequality"
+        },
+        "year_formulated": {
+          "page_number": 27,
+          "box": {
+            "x": 0.1194,
+            "y": 0.553,
+            "width": 0.0496,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.1194,
+              "y": 0.553,
+              "width": 0.0496,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "1971"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-onsager-spontaneous-magnetization",
+    "name": "Onsager's Spontaneous Magnetization Formula",
+    "aliases": [
+      "Onsager-Yang Formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Exactly Solvable Models",
+      "Statistical Mechanics",
+      "math-ph",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "82B23"
+    ],
+    "statement_summary": "For the two-dimensional square-lattice Ising model below the critical temperature T_c (where sinh(2/T_c) = 1), the spontaneous magnetization is given exactly by (1 - 1/sinh^4(2/T))^(1/8), implying continuity of the phase transition and critical exponent beta = 1/8.",
+    "originators": [
+      "Lars Onsager"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Derived using the equality case of the long-distance two-point correlation function for the plus Gibbs measure. Historical accounts are cited in Baxter (2011, 2012).",
+    "related_entries": [
+      "Ising Model",
+      "Critical Temperature of the 2D Square-Lattice Potts Model",
+      "Conformal Field Theory"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "R. J. Baxter, Onsager and Kaufman's calculation of the spontaneous magnetization of the Ising model, J. Stat. Phys. 145 (2011), no. 3, 518-548.",
+        "authors": "R. J. Baxter",
+        "year": 2011,
+        "title": "Onsager and Kaufman's calculation of the spontaneous magnetization of the Ising model",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "R. J. Baxter, Onsager and Kaufman's calculation of the spontaneous magnetization of the Ising model: II, J. Stat. Phys. 149 (2012), no. 6, 1164-1167.",
+        "authors": "R. J. Baxter",
+        "year": 2012,
+        "title": "Onsager and Kaufman's calculation of the spontaneous magnetization of the Ising model: II",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1194,
+        "y": 0.1488,
+        "width": 0.7612,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.19,
+          "y": 0.1488,
+          "width": 0.6907,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1693,
+          "width": 0.5817,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "For instance, the continuity in the d = 2 Ising model case follows at once from the celebrated formula of Onsager (see e.g. [3, 4] for a historical account)",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.3017,
+            "y": 0.0668,
+            "width": 0.0829,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.3017,
+              "y": 0.0668,
+              "width": 0.0829,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-universality-and-renormalization-group",
+    "name": "Universality and Renormalization Group",
+    "aliases": [
+      "Wilson's Renormalization Group"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Renormalization Group",
+      "math-ph",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "82B28",
+      "82B20"
+    ],
+    "statement_summary": "Macroscopic critical behavior depends only on coarse features such as dimension and symmetry, not on microscopic interaction details. Heuristically, iterating a scale-changing renormalization transformation drives microscopic models toward scale-invariant fixed points defining universality classes.",
+    "originators": [
+      "Kenneth Wilson"
+    ],
+    "year_formulated": 1971,
+    "resolution_details": "Rigorous proofs of universality statements remain an enormous mathematical challenge, though the renormalization group picture guides research across statistical physics.",
+    "related_entries": [
+      "Ising Model",
+      "Marginal Triviality of the Critical 4D Ising and Phi^4_4 Models",
+      "Scale Invariance of the Critical 3D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Kenneth Wilson, Renormalization group and critical phenomena. I. Renormalization group and the Kadanoff scaling picture, Physical review B 4 (1971), no. 9, 3174.",
+        "authors": "Kenneth Wilson",
+        "year": 1971,
+        "title": "Renormalization group and critical phenomena. I. Renormalization group and the Kadanoff scaling picture",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "John Cardy, Scaling and renormalization in statistical physics, Cambridge Lecture Notes in Physics, vol. 5, Cambridge University Press, Cambridge, 1996.",
+        "authors": "John Cardy",
+        "year": 1996,
+        "title": "Scaling and renormalization in statistical physics",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Michael Fisher, The renormalization group in the theory of critical behavior, Reviews of Modern Physics 46 (1974), no. 4, 597.",
+        "authors": "Michael Fisher",
+        "year": 1974,
+        "title": "The renormalization group in the theory of critical behavior",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.1194,
+        "y": 0.1283,
+        "width": 0.7612,
+        "height": 0.0463
+      },
+      "rects": [
+        {
+          "x": 0.3973,
+          "y": 0.1283,
+          "width": 0.4833,
+          "height": 0.0254
+        },
+        {
+          "x": 0.1194,
+          "y": 0.1485,
+          "width": 0.6887,
+          "height": 0.026
+        }
+      ],
+      "target_text": "However, there is an appealing heuristic description of the universality classes based on the renormalization group idea of Kenneth Wilson."
+    }
+  },
+  {
+    "entry_id": "pr-scale-invariance-3d-critical-ising",
+    "name": "Scale Invariance of the Critical 3D Ising Model",
+    "aliases": [
+      "Non-Gaussian Fixed Point of the 3D Ising Model"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Statistical Mechanics",
+      "Critical Phenomena",
+      "Scaling Limits",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "82B27"
+    ],
+    "statement_summary": "Prove that the critical three-dimensional Ising model possesses a scale-invariant, non-Gaussian scaling limit. Numerical conformal bootstrap computations predict a spin scaling dimension of approximately 0.518154 and a magnetization exponent beta of approximately 0.326419.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open; no mathematical proof currently exists for d = 3.",
+    "related_entries": [
+      "Ising Model",
+      "Continuity of the Phase Transition in the 3D Ising Model",
+      "Universality and Renormalization Group",
+      "Conformal Invariance of the Critical 2D Ising Model"
+    ],
+    "source_paper_id": "2207.03874",
+    "source_paper_url": "https://arxiv.org/abs/2207.03874",
+    "primary_references": [
+      {
+        "citation_text": "Sheer El-Showk, Miguel F. Paulos, David Poland, Slava Rychkov, David Simmons-Duffin, and Alessandro Vichi, Solving the 3d Ising model with the conformal bootstrap II. c-minimization and precise critical exponents, J. Stat. Phys. 157 (2014), no. 4-5, 869-914.",
+        "authors": "Sheer El-Showk, Miguel F. Paulos, David Poland, Slava Rychkov, David Simmons-Duffin, and Alessandro Vichi",
+        "year": 2014,
+        "title": "Solving the 3d Ising model with the conformal bootstrap II. c-minimization and precise critical exponents",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2207.03874",
+      "arxiv": "2207.03874",
+      "file_path": "/home/peter/mathdb/data/downloads/2207.03874/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1194,
+        "y": 0.0463,
+        "width": 0.5608,
+        "height": 0.0254
+      },
+      "rects": [
+        {
+          "x": 0.1194,
+          "y": 0.0463,
+          "width": 0.5608,
+          "height": 0.0254
+        }
+      ],
+      "target_text": "proof of this for 3 = 3 and it remains an important open problem.",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.5514,
+            "y": 0.0463,
+            "width": 0.1288,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.5514,
+              "y": 0.0463,
+              "width": 0.1288,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 35,
+          "box": {
+            "x": 0.5514,
+            "y": 0.0463,
+            "width": 0.0485,
+            "height": 0.0254
+          },
+          "rects": [
+            {
+              "x": 0.5514,
+              "y": 0.0463,
+              "width": 0.0485,
+              "height": 0.0254
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  }
+]

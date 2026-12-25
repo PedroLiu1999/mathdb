@@ -1,0 +1,3249 @@
+[
+  {
+    "entry_id": "pr-kpz-equation-and-universality-class",
+    "name": "Kardar-Parisi-Zhang (KPZ) Equation and 3:2:1 Universality Class",
+    "aliases": [
+      "KPZ equation",
+      "KPZ universality"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Interacting Particle Systems",
+      "Random Growth",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35",
+      "82C24"
+    ],
+    "statement_summary": "The 1+1 dimensional nonlinear stochastic PDE partial_T H = nu partial_X^2 H + (lambda/2)(partial_X H)^2 + sqrt(D) W_dot modeling random interface growth with smoothing, slope-dependent growth speed, and space-time white noise. Using dynamical renormalization group arguments, Kardar, Parisi, and Zhang predicted universal 3:2:1 scaling (time : spatial correlation : fluctuations = t : t^{2/3} : t^{1/3}) across a wide class of growth models, particle systems, and directed polymers.",
+    "originators": [
+      "Mehran Kardar",
+      "Giorgio Parisi",
+      "Yi-Cheng Zhang"
+    ],
+    "year_formulated": 1986,
+    "resolution_details": "Exponents first identified for the stochastic Burgers equation by Forster, Nelson, and Stephen (1977) and generalized to interface growth by KPZ (1986). Rigorously verified for solvable models (corner growth/TASEP/PASEP, LIS, PNG, KPZ equation one-point narrow-wedge and half-Brownian).",
+    "related_entries": [
+      "Edwards-Wilkinson Universality Class",
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[98] K. Kardar, G. Parisi, Y.Z. Zhang. Dynamic scaling of growing interfaces. Phys. Rev. Lett. 56:889\u2013892 (1986).",
+        "authors": "M. Kardar, G. Parisi, Y.-C. Zhang",
+        "year": 1986,
+        "title": "Dynamic scaling of growing interfaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[73] D. Forster, D.R. Nelson, M.J. Stephen. Large-distance and long-time properties of a randomly stirred fluid. Phys. Rev. A, 16:732\u2013749 (1977).",
+        "authors": "D. Forster, D. R. Nelson, M. J. Stephen",
+        "year": 1977,
+        "title": "Large-distance and long-time properties of a randomly stirred fluid",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.112,
+        "y": 0.6562,
+        "width": 0.7763,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.6562,
+          "width": 0.7555,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.6715,
+          "width": 0.7763,
+          "height": 0.0269
+        },
+        {
+          "x": 0.112,
+          "y": 0.6869,
+          "width": 0.2772,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The scaling exponent predictions of [98] were based on studying a continuum stochastically growing height function H(T, X) given in term of a stochastic PDE (ill-posed however) which is now known as the KPZ equation."
+    }
+  },
+  {
+    "entry_id": "pr-edwards-wilkinson-universality-class",
+    "name": "Edwards-Wilkinson (EW) Universality Class",
+    "aliases": [
+      "EW class",
+      "Additive stochastic heat equation class"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Statistical Mechanics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35"
+    ],
+    "statement_summary": "The linear universality class corresponding to lambda = 0 in the KPZ equation (the additive stochastic heat equation), characterizing symmetric growth models such as SSEP (gamma = 0) with fluctuation exponent 1/4, spatial correlation exponent 1/2, and Gaussian limiting distributions.",
+    "originators": [
+      "Sam F. Edwards",
+      "David R. Wilkinson"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Classical Gaussian universality class; the KPZ equation serves as the crossover mechanism between EW (short time / weak asymmetry) and KPZ (long time / positive asymmetry).",
+    "related_entries": [
+      "KPZ Equation and 3:2:1 Universality Class",
+      "Long-Time and Short-Time Crossover Asymptotics of KPZ"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[65] S. Edwards, D. Wilkinson. The surface statistics of a granular aggregate. Proc. R. Soc. Lond. A, 381:17\u201331 (1982).",
+        "authors": "S. F. Edwards, D. R. Wilkinson",
+        "year": 1982,
+        "title": "The surface statistics of a granular aggregate",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.112,
+        "y": 0.535,
+        "width": 0.7764,
+        "height": 0.034
+      },
+      "rects": [
+        {
+          "x": 0.1618,
+          "y": 0.535,
+          "width": 0.7266,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.5492,
+          "width": 0.704,
+          "height": 0.0198
+        }
+      ],
+      "target_text": "On the other hand, the symmetric case \u03b3 = 0 corresponds to the EW (Edwards-Wilkinson) class [65] and have fluctuations of scale t1/4 with spatial correlation on the scale of t1/2.",
+      "fields": {
+        "entry_id": {
+          "page_number": 13,
+          "box": {
+            "x": 0.112,
+            "y": 0.5196,
+            "width": 0.7761,
+            "height": 0.0331
+          },
+          "rects": [
+            {
+              "x": 0.7888,
+              "y": 0.5196,
+              "width": 0.0993,
+              "height": 0.0177
+            },
+            {
+              "x": 0.112,
+              "y": 0.535,
+              "width": 0.0485,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "pr-edwards-wilkinson-universality-class"
+        },
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.112,
+            "y": 0.535,
+            "width": 0.7764,
+            "height": 0.034
+          },
+          "rects": [
+            {
+              "x": 0.7116,
+              "y": 0.535,
+              "width": 0.1768,
+              "height": 0.0177
+            },
+            {
+              "x": 0.112,
+              "y": 0.5513,
+              "width": 0.0434,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "Edwards-Wilkinson (EW) Universality Class"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.5765,
+            "y": 0.705,
+            "width": 0.0616,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5765,
+              "y": 0.705,
+              "width": 0.0616,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-narrow-wedge-exact-distribution",
+    "name": "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+    "aliases": [
+      "Theorem 1.1 (Amir-Corwin-Quastel)",
+      "KPZ Fredholm determinant formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Integrable Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35",
+      "15B52"
+    ],
+    "statement_summary": "For any T > 0 and X in R, the Hopf-Cole solution H(T, X) = -log Z(T, X) to the KPZ equation with narrow wedge initial data (Z(0, X) = delta_{X=0}) satisfies P(H(T, X) - X^2/(2T) - T/24 >= -s) = F_T(s), where F_T(s) is given explicitly as a contour integral of a Fredholm determinant involving a Fermi-factor-deformed Airy kernel K_{sigma_{T,mu}}.",
+    "originators": [
+      "Gideon Amir",
+      "Ivan Corwin",
+      "Jeremy Quastel",
+      "Tomohiro Sasamoto",
+      "Herbert Spohn"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Rigorously proved by Amir, Corwin, and Quastel (2011, posted 2010) via weakly asymmetric limit of Tracy-Widom's ASEP formula. Independently derived non-rigorously in parallel by Sasamoto and Spohn (2010), and via replica trick/Bethe ansatz by Dotsenko (2010) and Calabrese, Le Doussal, and Rosso (2010).",
+    "related_entries": [
+      "Long-Time and Short-Time Crossover Asymptotics of KPZ",
+      "Tracy-Widom Exact Formula for ASEP"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[5] G. Amir, I. Corwin, J. Quastel. Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions. Comm. Pure Appl. Math., 64:466\u2013537 (2011).",
+        "authors": "G. Amir, I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[147] T. Sasamoto, H. Spohn. Exact height distributions for the KPZ equation with narrow wedge initial condition. Nucl. Phys. B, 834:523\u2013542 (2010).",
+        "authors": "T. Sasamoto, H. Spohn",
+        "year": 2010,
+        "title": "Exact height distributions for the KPZ equation with narrow wedge initial condition",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[62] V. Dotsenko. Bethe ansatz derivation of the Tracy-Widom distribution for one-dimensional directed polymers. Euro. Phys. Lett., 90:20003 (2010).",
+        "authors": "V. Dotsenko",
+        "year": 2010,
+        "title": "Bethe ansatz derivation of the Tracy-Widom distribution for one-dimensional directed polymers",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[41] P. Calabrese,P. Le Doussal,A. Rosso. Free-energy distribution of the directed polymer at high temperature. Euro. Phys. Lett., 90:20002 (2010).",
+        "authors": "P. Calabrese, P. Le Doussal, A. Rosso",
+        "year": 2010,
+        "title": "Free-energy distribution of the directed polymer at high temperature",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.112,
+        "y": 0.7516,
+        "width": 0.7766,
+        "height": 0.0605
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.7516,
+          "width": 0.7766,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.767,
+          "width": 0.7764,
+          "height": 0.0269
+        },
+        {
+          "x": 0.2229,
+          "y": 0.7967,
+          "width": 0.0859,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "Theorem 1.1 ([5]). For any T > 0 and X \u2208 R, the Hopf-Cole solution to KPZ with narrow wedge initial data (given by H(T, X) = \u2212 log Z(T, X) with initial data Z(0, X) = \u03b4X=0) has the following probability distribution:",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.112,
+            "y": 0.7516,
+            "width": 0.0892,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.7516,
+              "width": 0.0892,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.206,
+            "y": 0.4666,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.206,
+              "y": 0.4666,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.207,
+            "y": 0.2863,
+            "width": 0.0431,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.207,
+              "y": 0.2863,
+              "width": 0.0431,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "2010"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-crossover-asymptotics-corollary",
+    "name": "Long-Time (Tracy-Widom GUE) and Short-Time (Gaussian) Crossover Asymptotics of KPZ",
+    "aliases": [
+      "Corollary 1.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Random Matrix Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "15B52",
+      "60F05"
+    ],
+    "statement_summary": "The exact one-point distribution F_T of the Hopf-Cole KPZ solution with narrow wedge initial data satisfies F_T(2^{-1/3} T^{1/3} s) -> F_GUE(s) as T -> infinity and F_T(2^{-1/2} pi^{1/4} T^{1/4} (s - log sqrt(2 pi T))) -> G(s) (standard Gaussian) as T -> 0, proving rigorously that the KPZ equation crosses over between the Edwards-Wilkinson and KPZ universality classes.",
+    "originators": [
+      "Gideon Amir",
+      "Ivan Corwin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved as a corollary of Theorem 1.1 for T -> infinity, and via the Wiener chaos expansion of the multiplicative SHE for T -> 0.",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+      "Tracy-Widom GUE Distribution"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[5] G. Amir, I. Corwin, J. Quastel. Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions. Comm. Pure Appl. Math., 64:466\u2013537 (2011).",
+        "authors": "G. Amir, I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.112,
+        "y": 0.4489,
+        "width": 0.7764,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.4489,
+          "width": 0.7764,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.4643,
+          "width": 0.4183,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Corollary 1.2. The Hopf-Cole solution to the KPZ equation with narrow wedge initial data has the following long-time and short-time asymptotics:",
+      "fields": {
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.157,
+            "y": 0.362,
+            "width": 0.7314,
+            "height": 0.1495
+          },
+          "rects": [
+            {
+              "x": 0.207,
+              "y": 0.362,
+              "width": 0.229,
+              "height": 0.0177
+            },
+            {
+              "x": 0.8171,
+              "y": 0.3774,
+              "width": 0.0713,
+              "height": 0.0177
+            },
+            {
+              "x": 0.5886,
+              "y": 0.3928,
+              "width": 0.2995,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3488,
+              "y": 0.4082,
+              "width": 0.0679,
+              "height": 0.0177
+            },
+            {
+              "x": 0.4534,
+              "y": 0.4082,
+              "width": 0.1766,
+              "height": 0.0177
+            },
+            {
+              "x": 0.157,
+              "y": 0.4236,
+              "width": 0.0223,
+              "height": 0.0177
+            },
+            {
+              "x": 0.2467,
+              "y": 0.4489,
+              "width": 0.6095,
+              "height": 0.0177
+            },
+            {
+              "x": 0.5422,
+              "y": 0.4899,
+              "width": 0.0634,
+              "height": 0.0205
+            },
+            {
+              "x": 0.733,
+              "y": 0.4879,
+              "width": 0.0384,
+              "height": 0.0142
+            },
+            {
+              "x": 0.1818,
+              "y": 0.4927,
+              "width": 0.5527,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "The exact one-point distribution F_T of the Hopf-Cole KPZ solution with narrow wedge initial data satisfies F_T(2^{-1/3} T^{1/3} s) -> F_GUE(s) as T -> infinity and F_T(2^{-1/2} pi^{1/4} T^{1/4} (s - log sqrt(2 pi T))) -> G(s) (standard Gaussian) as T -> 0, proving rigorously that the KPZ equation crosses over between the Edwards-Wilkinson and KPZ universality classes."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-tracy-widom-gue-painleve-ii",
+    "name": "Tracy-Widom GUE Distribution and Hastings-McLeod Painlev\u00e9 II Representation",
+    "aliases": [
+      "F_GUE",
+      "F_2 distribution"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Matrix Theory",
+      "Integrable Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "15B52",
+      "34M55"
+    ],
+    "statement_summary": "The limiting distribution F_GUE(s) of the largest eigenvalue of GUE random matrices (and of KPZ wedge-geometry fluctuations) admits both the Airy-kernel Fredholm determinant representation det(I - K_Ai)_{L^2(s, infinity)} and the Painlev\u00e9 II representation exp(-integral_s^infinity (x - s) q^2(x) dx), where q''(x) = (x + 2q^2(x)) q(x) with q(x) ~ Ai(x) as x -> infinity.",
+    "originators": [
+      "Craig A. Tracy",
+      "Harold Widom"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved by Tracy and Widom (1994). Its upper tail decays like exp(-c s^{3/2}) and its lower tail decays like exp(-c s^3).",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[162] C. Tracy and H. Widom. Level-spacing distributions and the Airy kernel. Comm. Math. Phys., 159:151\u2013174, 1994.",
+        "authors": "C. A. Tracy, H. Widom",
+        "year": 1994,
+        "title": "Level-spacing distributions and the Airy kernel",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.112,
+        "y": 0.5181,
+        "width": 0.7763,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.5181,
+          "width": 0.7561,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.5334,
+          "width": 0.7762,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.5488,
+          "width": 0.2217,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The GUE distribution function was first discovered in [162] and therein was expressed in terms of a Fredholm determinant as well as in terms of the Hastings-McLeod solution to the non-linear ODE known as Painlev\u00e9 II"
+    }
+  },
+  {
+    "entry_id": "pr-wasep-narrow-wedge-she-convergence",
+    "name": "WASEP Convergence to Multiplicative SHE with Delta Initial Data",
+    "aliases": [
+      "Theorem 1.3 (Amir-Corwin-Quastel)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15"
+    ],
+    "statement_summary": "For the corner growth model (WASEP) started with wedge initial condition h_gamma(0, x) = |x| and weak asymmetry gamma = eps^{1/2}, the rescaled discrete Hopf-Cole transformed height function Z_eps(T, X) = (eps^{-1/2}/2) exp(-lambda_eps h_gamma(t/gamma, x) + nu_eps t/gamma) is tight in D_u([0, infinity); D_u(R)) and converges uniquely to the solution of the multiplicative stochastic heat equation with Dirac delta initial data Z(0, X) = delta_{X=0}.",
+    "originators": [
+      "Gideon Amir",
+      "Ivan Corwin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved by Amir, Corwin, and Quastel (2011, Thm. 1.14), extending Bertini-Giacomin (1997) away from near-stationary initial data via the crucial eps^{-1/2}/2 (i.e., log eps height shift) correction.",
+    "related_entries": [
+      "Bertini-Giacomin Convergence of Discrete SHE to Continuum SHE",
+      "G\u00e4rtner's Microscopic Hopf-Cole Transform"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[5] G. Amir, I. Corwin, J. Quastel. Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions. Comm. Pure Appl. Math., 64:466\u2013537 (2011).",
+        "authors": "G. Amir, I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.112,
+        "y": 0.5591,
+        "width": 0.7764,
+        "height": 0.0514
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.5591,
+          "width": 0.7697,
+          "height": 0.0198
+        },
+        {
+          "x": 0.153,
+          "y": 0.575,
+          "width": 0.7355,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2879,
+          "y": 0.5845,
+          "width": 0.0138,
+          "height": 0.0142
+        },
+        {
+          "x": 0.3925,
+          "y": 0.5845,
+          "width": 0.0138,
+          "height": 0.0142
+        },
+        {
+          "x": 0.112,
+          "y": 0.5929,
+          "width": 0.4355,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 1.3 (Theorem 1.14 of [5]). Fix wedge initial conditions. For \u03f5 > 0 set \u03b3 = \u03f51/2, \u03bd\u03f5 = p + q \u2212 2\u221aqp \u2248 12 \u03f5 and \u03bb\u03f5 = 12 log(q/p) \u2248 \u03f51/2 (recall q + p = 1 and q \u2212 p = \u03b3) and define the discrete Hopf-Cole transformed height function as",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.112,
+            "y": 0.5612,
+            "width": 0.0892,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.5612,
+              "width": 0.0892,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2338,
+            "y": 0.246,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2338,
+              "y": 0.246,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-tracy-widom-asep-exact-formula",
+    "name": "Tracy-Widom Exact Fredholm Determinant Formula for ASEP with Step Initial Condition",
+    "aliases": [
+      "Theorem 1.4",
+      "Tracy-Widom ASEP formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Integrable Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "15B52"
+    ],
+    "statement_summary": "For the asymmetric simple exclusion process (corner growth model) with step/wedge initial condition and asymmetry tau = p/q < 1, the probability P(h_gamma(t, x) >= s) (equivalently P(x_gamma(t, m) <= x)) is expressed exactly as a contour integral of infinite products times a Fredholm determinant det(I + mu J_{t,m,x,mu})_{L^2(Gamma_eta)}.",
+    "originators": [
+      "Craig A. Tracy",
+      "Harold Widom"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved in the trilogy Tracy & Widom (2008, 2008, 2009), extending Sch\u00fctz (1997) finite-particle transition formulas via combinatorial identities.",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+      "Tracy-Widom GUE One-Point Fluctuations for PASEP"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[163] C. Tracy, H. Widom. Integral formulas for the asymmetric simple exclusion process. Comm. Math. Phys., 279:815\u2013844 (2008).",
+        "authors": "C. Tracy, H. Widom",
+        "year": 2008,
+        "title": "Integral formulas for the asymmetric simple exclusion process",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[164] C. Tracy, H. Widom. A Fredholm determinant representation in ASEP. J. Stat. Phys., 132:291\u2013300 (2008).",
+        "authors": "C. Tracy, H. Widom",
+        "year": 2008,
+        "title": "A Fredholm determinant representation in ASEP",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[165] C. Tracy, H. Widom. Asymptotics in ASEP with step initial condition. Comm. Math. Phys., 290:129\u2013154 (2009).",
+        "authors": "C. Tracy, H. Widom",
+        "year": 2009,
+        "title": "Asymptotics in ASEP with step initial condition",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[151] G.M. Sch\u00fctz. Exact solution of the master equation for the asymmetric exclusion process. J. Stat. Phys., 88:427\u2013445 (1997).",
+        "authors": "G. M. Sch\u00fctz",
+        "year": 1997,
+        "title": "Exact solution of the master equation for the asymmetric exclusion process",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.112,
+        "y": 0.7699,
+        "width": 0.7767,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.7699,
+          "width": 0.7767,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.7853,
+          "width": 0.7376,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 1.4 (Tracy-Widom ASEP formula [165]). Consider the corner growth model with wedge initial conditions and with q > p such that q + p = 1. Let \u03b3 = q \u2212 p and \u03c4 = p/q.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.112,
+            "y": 0.7699,
+            "width": 0.0892,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.7699,
+              "width": 0.0892,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2338,
+            "y": 0.246,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2338,
+              "y": 0.246,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-pasep-tracy-widom-fluctuations",
+    "name": "Tracy-Widom GUE One-Point Fluctuations for PASEP with Step Initial Condition",
+    "aliases": [
+      "Theorem 1.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Random Matrix Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "15B52"
+    ],
+    "statement_summary": "For all asymmetries gamma in (0, 1] with step initial condition (rho_- = 0, rho_+ = 1), the rescaled height function fluctuation (h(t/gamma, 0) - t/2) / (2^{-1/3} t^{1/3}) converges in distribution as t -> infinity to the Tracy-Widom GUE distribution F_GUE.",
+    "originators": [
+      "Kurt Johansson",
+      "Craig A. Tracy",
+      "Harold Widom"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Proved for TASEP (gamma = 1) by Johansson (2000) and extended to all PASEP (gamma > 0) by Tracy and Widom (2009).",
+    "related_entries": [
+      "Tracy-Widom Exact Formula for ASEP",
+      "Hydrodynamic Limit of ASEP"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[93] K. Johansson. Shape fluctuations and random matrices. Comm. Math. Phys., 209:437\u2013476 (2000).",
+        "authors": "K. Johansson",
+        "year": 2000,
+        "title": "Shape fluctuations and random matrices",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[165] C. Tracy, H. Widom. Asymptotics in ASEP with step initial condition. Comm. Math. Phys., 290:129\u2013154 (2009).",
+        "authors": "C. Tracy, H. Widom",
+        "year": 2009,
+        "title": "Asymptotics in ASEP with step initial condition",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.112,
+        "y": 0.7444,
+        "width": 0.5493,
+        "height": 0.0612
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.7444,
+          "width": 0.4933,
+          "height": 0.0177
+        },
+        {
+          "x": 0.4065,
+          "y": 0.7645,
+          "width": 0.0915,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3431,
+          "y": 0.7784,
+          "width": 0.0321,
+          "height": 0.0177
+        },
+        {
+          "x": 0.4851,
+          "y": 0.7741,
+          "width": 0.1762,
+          "height": 0.0313
+        },
+        {
+          "x": 0.3758,
+          "y": 0.7793,
+          "width": 0.0179,
+          "height": 0.0136
+        },
+        {
+          "x": 0.3391,
+          "y": 0.7867,
+          "width": 0.1528,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 1.5. For all \u03b3 \u2208 (0, 1] and for \u03c1\u2212 = 0 and \u03c1+ = 1 lim t\u2192\u221e P( h(t/\u03b3 , 0) \u2212 t/2 / 2\u22121/3t1/3 \u2265 \u2212s) = FGUE(s).",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.112,
+            "y": 0.7444,
+            "width": 0.0892,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.7444,
+              "width": 0.0892,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.7856,
+            "y": 0.5666,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.7856,
+              "y": 0.5666,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-asep-hydrodynamic-inviscid-burgers",
+    "name": "Hydrodynamic Limit of the Asymmetric Simple Exclusion Process (Inviscid Burgers Equation)",
+    "aliases": [
+      "Rost's hydrodynamic theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Partial Differential Equations",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "35L65"
+    ],
+    "statement_summary": "Under Eulerian scaling t = eps^{-1} T, x = eps^{-1} X for the corner growth model with asymmetry gamma > 0, the rescaled height function eps h_gamma(t/gamma, x) converges as eps -> 0 to the unique entropy weak solution h_bar(T, X) of the inviscid Burgers equation partial_T h_bar = (1 - (partial_X h_bar)^2)/2.",
+    "originators": [
+      "Hermann Rost",
+      "Fraydoun Rezakhanlou",
+      "S. R. S. Varadhan"
+    ],
+    "year_formulated": 1981,
+    "resolution_details": "Classical hydrodynamic limit theorem established by Rost (1981), Rezakhanlou (1991), and Varadhan (2004).",
+    "related_entries": [
+      "Tracy-Widom GUE One-Point Fluctuations for PASEP"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[144] H. Rost. Non-equilibrium behavior of a many particle process: Density profile and the local equilibrium. Z. Wahrsch. Verw. Gebiete, 58:41\u201353 (1981).",
+        "authors": "H. Rost",
+        "year": 1981,
+        "title": "Non-equilibrium behavior of a many particle process: Density profile and the local equilibrium",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[143] F. Rezakhanlou. Hydrodynamic limits for attractive particle systems on Zd. Comm. Math. Phys., 140:417\u2013448 (1991).",
+        "authors": "F. Rezakhanlou",
+        "year": 1991,
+        "title": "Hydrodynamic limits for attractive particle systems on Z^d",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[173] S.R.S. Varadhan. Large deviations for the asymmetric simple exclusion process. Adv. Stud. Pure Math., 39:1\u201327 (2004).",
+        "authors": "S. R. S. Varadhan",
+        "year": 2004,
+        "title": "Large deviations for the asymmetric simple exclusion process",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.112,
+        "y": 0.6047,
+        "width": 0.7764,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.1697,
+          "y": 0.6047,
+          "width": 0.7185,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.618,
+          "width": 0.7764,
+          "height": 0.0198
+        },
+        {
+          "x": 0.112,
+          "y": 0.6355,
+          "width": 0.776,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "If we assume that such a limit exists (in a suitable sense) for T = 0 (and calling the limit h\u00af0(X)) then it is a theorem (see for instance [143, 144, 173]) that the limit exists for all T > 0 and that h\u00af(T, X) is the unique weak solution to the PDE known as the inviscid Burgers equation",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2711,
+            "y": 0.6201,
+            "width": 0.0718,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2711,
+              "y": 0.6201,
+              "width": 0.0718,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-six-fundamental-geometries",
+    "name": "Six Fundamental KPZ Universality Subclasses and Airy Limit Processes",
+    "aliases": [
+      "Six geometries of KPZ universality"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Integrable Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "15B52"
+    ],
+    "statement_summary": "While all 1+1D KPZ class models share the 1/3 and 2/3 scaling exponents, their exact fluctuation statistics depend on the initial growth geometry. Six fundamental geometries arise from combining zero, Brownian, and wedge profiles on the two half-lines: Wedge (F_GUE / Airy_2), Brownian (F_0 / Airy_stat), Flat (F_GOE / Airy_1), Wedge->Brownian ((F_GOE)^2 / Airy_{2->BM}), Wedge->Flat (Airy_{2->1}), and Flat->Brownian (Airy_{1->BM}).",
+    "originators": [
+      "Michael Pr\u00e4hofer",
+      "Herbert Spohn",
+      "Jinho Baik",
+      "Eric M. Rains",
+      "Alexei Borodin",
+      "Patrik L. Ferrari",
+      "Tomohiro Sasamoto"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Completely classified for TASEP (gamma = 1) at the level of one-point and multi-point fixed-time spatial distributions. For the finite-T KPZ equation, exact one-point formulas are proved only for Wedge and Wedge->Brownian.",
+    "related_entries": [
+      "Airy_2 Process and Brownian Gibbs Property",
+      "Open Problem: Full Scope of Solvability for KPZ"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[11] J. Baik, E. Rains. Limiting distributions for a polynuclear growth model with external sources. J. Stat. Phys., 100:523\u2013542 (2000).",
+        "authors": "J. Baik, E. Rains",
+        "year": 2000,
+        "title": "Limiting distributions for a polynuclear growth model with external sources",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[137] M. Pr\u00e4hofer, H. Spohn. Scale invariance of the PNG droplet and the Airy process. J. Stat. Phys., 108:1071\u20131106 (2002).",
+        "authors": "M. Pr\u00e4hofer, H. Spohn",
+        "year": 2002,
+        "title": "Scale invariance of the PNG droplet and the Airy process",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[31] A. Borodin, P.L. Ferrari, M. Pr\u00e4hofer, T. Sasamoto. Fluctuation properties of the TASEP with periodic initial configuration. J. Stat. Phys., 129:1055\u20131080 (2007).",
+        "authors": "A. Borodin, P. L. Ferrari, M. Pr\u00e4hofer, T. Sasamoto",
+        "year": 2007,
+        "title": "Fluctuation properties of the TASEP with periodic initial configuration",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[33] A. Borodin, P.L. Ferrari, T. Sasamoto. Transitions between Airy1 and Airy2 processes and TASEP fluctuations. Commun. Pure Appl. Math., 61:1603\u20131629 (2008).",
+        "authors": "A. Borodin, P. L. Ferrari, T. Sasamoto",
+        "year": 2008,
+        "title": "Transitions between Airy_1 and Airy_2 processes and TASEP fluctuations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.112,
+        "y": 0.2578,
+        "width": 0.7767,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.1675,
+          "y": 0.2578,
+          "width": 0.7212,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.2732,
+          "width": 0.7763,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.2886,
+          "width": 0.5739,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "There are six types of initial data on which we will focus. Each of these cases corresponds to a markedly different geometry, and the spatial limit process associated to each of these has been rigorously derived through asymptotic analysis of exact formulas.",
+      "fields": {
+        "entry_id": {
+          "page_number": 14,
+          "box": {
+            "x": 0.164,
+            "y": 0.1809,
+            "width": 0.4087,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.164,
+              "y": 0.1809,
+              "width": 0.18,
+              "height": 0.0177
+            },
+            {
+              "x": 0.4819,
+              "y": 0.1809,
+              "width": 0.0908,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "pr-kpz-six-fundamental-geometries"
+        },
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.112,
+            "y": 0.2116,
+            "width": 0.0616,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.2116,
+              "width": 0.0616,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-airy2-process-and-brownian-gibbs",
+    "name": "Airy_2 Process and Brownian Gibbs Resampling Property",
+    "aliases": [
+      "Airy line ensemble"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Matrix Theory",
+      "Interacting Particle Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "15B52",
+      "60G17"
+    ],
+    "statement_summary": "The stationary spatial fluctuation process Airy_2 arising in the wedge-geometry scaling limit of TASEP/PNG/LPP has Tracy-Widom F_GUE one-point marginals, continuous sample paths, and finite-dimensional distributions given by Fredholm determinants or PDEs. Its multi-layer extension (the Airy line ensemble) satisfies a Brownian Gibbs resampling property, implying local absolute continuity of Airy_2 with respect to Brownian motion.",
+    "originators": [
+      "Michael Pr\u00e4hofer",
+      "Herbert Spohn",
+      "Kurt Johansson",
+      "Ivan Corwin",
+      "Alan Hammond"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "Introduced by Pr\u00e4hofer & Spohn (2002); continuity proved by Johansson (2003); PDEs by Adler & van Moerbeke (2005) and Tracy & Widom (2003); Brownian Gibbs property and local absolute continuity announced in Corwin & Hammond (2011, in preparation).",
+    "related_entries": [
+      "Six Fundamental KPZ Universality Subclasses",
+      "Multi-Layer Extension of the Stochastic Heat Equation"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[137] M. Pr\u00e4hofer, H. Spohn. Scale invariance of the PNG droplet and the Airy process. J. Stat. Phys., 108:1071\u20131106 (2002).",
+        "authors": "M. Pr\u00e4hofer, H. Spohn",
+        "year": 2002,
+        "title": "Scale invariance of the PNG droplet and the Airy process",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[94] K. Johansson Discrete polynuclear growth and determinantal processes. Comm. Math. Phys., 242:277\u2013329 (2003).",
+        "authors": "K. Johansson",
+        "year": 2003,
+        "title": "Discrete polynuclear growth and determinantal processes",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[48] I. Corwin, A. Hammond The Brownian Gibbs property for the Airy line ensemble. In preparation.",
+        "authors": "I. Corwin, A. Hammond",
+        "year": null,
+        "title": "The Brownian Gibbs property for the Airy line ensemble",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.112,
+        "y": 0.8009,
+        "width": 0.7764,
+        "height": 0.0637
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.8009,
+          "width": 0.7761,
+          "height": 0.0269
+        },
+        {
+          "x": 0.112,
+          "y": 0.8163,
+          "width": 0.7764,
+          "height": 0.0188
+        },
+        {
+          "x": 0.112,
+          "y": 0.8316,
+          "width": 0.7763,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.847,
+          "width": 0.0699,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "where A2 represents the Airy2 process which is stationary, continuous [94], locally absolutely continuous to Brownian motion [48], has FGUE as its one point marginal and has finite dimensional distributions which can be written in terms of Fredholm determinants [137, 94] or certain PDEs [1, 167].",
+      "fields": {
+        "year_formulated": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3712,
+            "y": 0.5698,
+            "width": 0.0431,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3712,
+              "y": 0.5698,
+              "width": 0.0431,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "2002"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-hopf-cole-solution-kpz",
+    "name": "Hopf-Cole Solution to the KPZ Equation and Multiplicative SHE",
+    "aliases": [
+      "Definition 2.2",
+      "Proposition 2.5 (existence, uniqueness, positivity of SHE)"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15"
+    ],
+    "statement_summary": "Defines the physically relevant solution to the ill-posed KPZ equation as H(T, X) = -log Z(T, X), where Z solves the well-posed multiplicative stochastic heat equation partial_T Z = (1/2) partial_X^2 Z - Z W_dot in the mild It\u00f4 sense. For regular positive Borel measure initial data Z_0 (including Dirac delta), Z exists uniquely, is H\u00f6lder < 1/2 in space and < 1/4 in time, and is almost surely strictly positive for all T > 0, X in R.",
+    "originators": [
+      "Lorenzo Bertini",
+      "Nicoletta Cancrini",
+      "Giambattista Giacomin",
+      "Carl Mueller"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Existence and uniqueness established by Bertini & Cancrini (1995); strict positivity by Mueller (1991); physical justification via WASEP scaling limit by Bertini & Giacomin (1997). Contrasted with Wick-ordered KPZ solutions (Chan 2000), which exhibit the wrong long-time scaling.",
+    "related_entries": [
+      "Bertini-Giacomin Convergence of Discrete SHE to Continuum SHE",
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[22] L. Bertini, N. Cancrini. The Stochastic Heat Equation: Feynman-Kac Formula and Intermittence. J. Stat. Phys. 78:1377\u20131401 (1995).",
+        "authors": "L. Bertini, N. Cancrini",
+        "year": 1995,
+        "title": "The Stochastic Heat Equation: Feynman-Kac Formula and Intermittence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[124] C. Muller. On the support of solutions to the heat equation with noise. Stochastics, 37:225\u2013246 (1991).",
+        "authors": "C. Mueller",
+        "year": 1991,
+        "title": "On the support of solutions to the heat equation with noise",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[23] L. Bertini, G. Giacomin. Stochastic Burgers and KPZ equations from particle systems. Comm. Math. Phys. 183:571\u2013607 (1997).",
+        "authors": "L. Bertini, G. Giacomin",
+        "year": 1997,
+        "title": "Stochastic Burgers and KPZ equations from particle systems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[43] Chan, T. Scaling Limits of Wick Ordered KPZ Equation. Comm. Math. Phys. 209:671\u2013690 (2000).",
+        "authors": "T. Chan",
+        "year": 2000,
+        "title": "Scaling Limits of Wick Ordered KPZ Equation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 28,
+      "box": {
+        "x": 0.112,
+        "y": 0.4076,
+        "width": 0.7761,
+        "height": 0.0423
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.4076,
+          "width": 0.7761,
+          "height": 0.0269
+        },
+        {
+          "x": 0.112,
+          "y": 0.423,
+          "width": 0.6566,
+          "height": 0.0269
+        }
+      ],
+      "target_text": "Definition 2.2. H(T, X) is the Hopf-Cole solution to KPZ if Z(T, X) = exp{\u2212H(T, X)} solves the SHE (see equation (4) or Definition 2.3 below) with Z0(X) = exp{\u2212H0(X)}.",
+      "fields": {
+        "entry_id": {
+          "page_number": 28,
+          "box": {
+            "x": 0.3738,
+            "y": 0.4076,
+            "width": 0.2239,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3738,
+              "y": 0.4076,
+              "width": 0.2239,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "pr-hopf-cole-solution-kpz"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-gartner-discrete-hopf-cole-transform",
+    "name": "G\u00e4rtner's Microscopic Hopf-Cole Transform",
+    "aliases": [
+      "Discrete Hopf-Cole linearization of ASEP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15"
+    ],
+    "statement_summary": "For the corner growth model / ASEP height function h_gamma(t, x), choosing lambda_eps = (1/2) log(q/p), nu_eps = p + q - 2 sqrt(pq), and D_eps = (eps^{1/2}/gamma) 2 sqrt(pq) transforms Z_eps(T, X) = c_eps exp(-lambda_eps h_gamma + nu_eps t/gamma) into a solution of the linear discrete-space continuous-time multiplicative stochastic heat equation partial_T Z_eps = (1/2) D_eps Delta_eps Z_eps + Z_eps dM_eps.",
+    "originators": [
+      "J\u00fcrgen G\u00e4rtner"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Proved by G\u00e4rtner (1988); serves as the indispensable algebraic starting point for proving WASEP convergence to KPZ.",
+    "related_entries": [
+      "Bertini-Giacomin Convergence of Discrete SHE to Continuum SHE",
+      "WASEP Convergence to Multiplicative SHE with Delta Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[74] J. G\u00e4rtner. Convergence towards Burgers equation and propagation of chaos for weakly asymmetric exclusion process. Stoch. Proc. Appl., 27:233\u2013260 (1988).",
+        "authors": "J. G\u00e4rtner",
+        "year": 1988,
+        "title": "Convergence towards Burgers equation and propagation of chaos for weakly asymmetric exclusion process",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.112,
+        "y": 0.8018,
+        "width": 0.7765,
+        "height": 0.0617
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.8018,
+          "width": 0.7563,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.8172,
+          "width": 0.417,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4272,
+          "y": 0.8447,
+          "width": 0.1452,
+          "height": 0.0188
+        },
+        {
+          "x": 0.8491,
+          "y": 0.8447,
+          "width": 0.039,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The critical observation of G\u00e4rtner [74] is that we can choose values of \u03bb\u03f5, \u03bd\u03f5 and a new parameter D\u03f5 so that our equation is linearized via \u2126\u03f5Z\u03f5 = 12 D\u03f5\u2206\u03f5Z\u03f5 (48)"
+    }
+  },
+  {
+    "entry_id": "pr-bertini-giacomin-near-stationary-convergence",
+    "name": "Bertini-Giacomin Convergence of Discrete SHE to Continuum SHE",
+    "aliases": [
+      "Theorem 2.7",
+      "Proposition 2.9 (SHE martingale problem uniqueness)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15"
+    ],
+    "statement_summary": "Under near-stationary initial data (converging in C(R_+) with at most linear exponential growth and uniform L^p H\u00f6lder < 1/2 bounds) and weak asymmetry gamma = eps^{1/2}, the laws Q_eps of the discrete Hopf-Cole transform Z_eps of WASEP are tight in D_u([0, T], C(R_+)), concentrate on continuous paths, and converge uniquely to the law of the continuum multiplicative SHE (characterized uniquely by the SHE martingale problem).",
+    "originators": [
+      "Lorenzo Bertini",
+      "Giambattista Giacomin"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Proved by Bertini and Giacomin (1997) using tightness via Burkholder-Davis-Gundy/Gronwall estimates and uniqueness via the martingale problem plus a key quadratic variation cancellation lemma (Lemma 4.8). Applies to Brownian, flat, and flat->Brownian initial geometries.",
+    "related_entries": [
+      "G\u00e4rtner's Microscopic Hopf-Cole Transform",
+      "WASEP Convergence to Multiplicative SHE with Delta Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[23] L. Bertini, G. Giacomin. Stochastic Burgers and KPZ equations from particle systems. Comm. Math. Phys. 183:571\u2013607 (1997).",
+        "authors": "L. Bertini, G. Giacomin",
+        "year": 1997,
+        "title": "Stochastic Burgers and KPZ equations from particle systems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 34,
+      "box": {
+        "x": 0.112,
+        "y": 0.4333,
+        "width": 0.7771,
+        "height": 0.0575
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.4333,
+          "width": 0.7768,
+          "height": 0.0188
+        },
+        {
+          "x": 0.112,
+          "y": 0.4485,
+          "width": 0.7771,
+          "height": 0.0269
+        },
+        {
+          "x": 0.112,
+          "y": 0.4639,
+          "width": 0.6351,
+          "height": 0.0269
+        }
+      ],
+      "target_text": "Theorem 2.7 (Theorem 2.3 of [23]). Let Q\u03f5 denote the law of Z\u03f5(\u00b7, \u00b7) on Du([0, T], C(R+)). Then the family {Q\u03f5}\u03f5>0 is tight, concentrates on C([0, T], C(R+)), and furthermore has a unique limit point which coincides in law with the solution to the SHE with initial data Z0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 34,
+          "box": {
+            "x": 0.2318,
+            "y": 0.4333,
+            "width": 0.0851,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2318,
+              "y": 0.4333,
+              "width": 0.0851,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-half-brownian-exact-distribution",
+    "name": "Exact One-Point Distribution for KPZ with Half-Brownian Initial Data and BBP Transition",
+    "aliases": [
+      "Theorem 3.4",
+      "Edge crossover distribution"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Random Matrix Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35",
+      "15B52"
+    ],
+    "statement_summary": "For any T > 0 and X in R, the Hopf-Cole solution H(T, X) to the KPZ equation with half-Brownian initial data (Z(0, X) = e^{B(X)} 1_{X >= 0}) has an explicit one-point distribution F^{edge}_{T,X}(s) expressed as a contour integral of a Fredholm determinant involving Gamma-deformed Airy functions. Under s ~ T^{1/3}, X ~ T^{2/3} scaling as T -> infinity, it converges to the BBP transition distribution of Baik, Ben Arous, and P\u00e9ch\u00e9 (2006).",
+    "originators": [
+      "Ivan Corwin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Rigorously proved by Corwin and Quastel (2010) from Tracy-Widom's (2010) two-sided Bernoulli ASEP formula; also rederived via replica trick by Imamura and Sasamoto (2011).",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+      "KPZ 1/3 Scaling Exponent for Stationary (Brownian) Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[49] I. Corwin, J. Quastel. Universal distribution of fluctuations at the edge of the rarefaction fan. arXiv:1006.1338.",
+        "authors": "I. Corwin, J. Quastel",
+        "year": 2010,
+        "title": "Universal distribution of fluctuations at the edge of the rarefaction fan",
+        "doi_or_arxiv": "arXiv:1006.1338",
+        "role": "proof"
+      },
+      {
+        "citation_text": "[166] C. Tracy, H. Widom. Formulas for ASEP with Two-Sided Bernoulli Initial Condition. J. Stat. Phys., 140:619\u2013634 (2010).",
+        "authors": "C. Tracy, H. Widom",
+        "year": 2010,
+        "title": "Formulas for ASEP with Two-Sided Bernoulli Initial Condition",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[8] J. Baik, G. Ben Arous, S. Pech\u00e9 Phase transition of the largest eigenvalue for non-null complex sample covariance matrices. Ann. Probab., 33:1643\u20131697 (2006).",
+        "authors": "J. Baik, G. Ben Arous, S. P\u00e9ch\u00e9",
+        "year": 2006,
+        "title": "Phase transition of the largest eigenvalue for non-null complex sample covariance matrices",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.112,
+        "y": 0.4848,
+        "width": 0.7788,
+        "height": 0.0492
+      },
+      "rects": [
+        {
+          "x": 0.112,
+          "y": 0.4848,
+          "width": 0.7788,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.4989,
+          "width": 0.7764,
+          "height": 0.029
+        },
+        {
+          "x": 0.112,
+          "y": 0.5163,
+          "width": 0.3332,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 3.4 ([49]). For any T > 0 and X \u2208 R, the Hopf-Cole solution to KPZ with half Brownian initial data (given by H(T, X) = \u2212 log Z(T, X) with initial data Z(0, X) = eB(X)1X\u22650) has the following probability distribution:",
+      "fields": {
+        "entry_id": {
+          "page_number": 43,
+          "box": {
+            "x": 0.2298,
+            "y": 0.3657,
+            "width": 0.5464,
+            "height": 0.0331
+          },
+          "rects": [
+            {
+              "x": 0.4585,
+              "y": 0.3657,
+              "width": 0.0505,
+              "height": 0.0177
+            },
+            {
+              "x": 0.6408,
+              "y": 0.3657,
+              "width": 0.1354,
+              "height": 0.0177
+            },
+            {
+              "x": 0.2298,
+              "y": 0.3811,
+              "width": 0.0487,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "pr-kpz-half-brownian-exact-distribution"
+        },
+        "entry_type": {
+          "page_number": 43,
+          "box": {
+            "x": 0.112,
+            "y": 0.4848,
+            "width": 0.0892,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.112,
+              "y": 0.4848,
+              "width": 0.0892,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-brownian-initial-data-scaling-exponent",
+    "name": "KPZ 1/3 Scaling Exponent for Stationary (Brownian) Initial Data",
+    "aliases": [
+      "Bal\u00e1zs-Quastel-Sepp\u00e4l\u00e4inen scaling exponent theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Interacting Particle Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35"
+    ],
+    "statement_summary": "For the Hopf-Cole solution of the KPZ equation (equivalently stochastic Burgers equation) started with stationary two-sided Brownian motion initial data, the variance and moments of the height fluctuations scale as T^{1/3} (and spatial correlations on scale T^{2/3}).",
+    "originators": [
+      "M\u00e1rton Bal\u00e1zs",
+      "Jeremy Quastel",
+      "Timo Sepp\u00e4l\u00e4inen"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved by Bal\u00e1zs, Quastel, and Sepp\u00e4l\u00e4inen (2009); extended to moment and upper tail bounds using a new FKG inequality for the SHE in Corwin and Quastel (2010). Exact one-point distribution remains open in this survey.",
+    "related_entries": [
+      "Rigorous 1/3 and 2/3 Scaling Exponents for General ASEP"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[15] M. Bal\u00e1zs, J. Quastel, T. Sepp\u00e4l\u00e4inen. Scaling exponent for the Hopf-Cole solution of KPZ/stochastic Burgers. arXiv:0909.4816v1.",
+        "authors": "M. Bal\u00e1zs, J. Quastel, T. Sepp\u00e4l\u00e4inen",
+        "year": 2009,
+        "title": "Scaling exponent for the Hopf-Cole solution of KPZ/stochastic Burgers",
+        "doi_or_arxiv": "arXiv:0909.4816v1",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.112,
+        "y": 0.1536,
+        "width": 0.7762,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.2108,
+          "y": 0.1536,
+          "width": 0.6774,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.169,
+          "width": 0.3944,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "It was not until the work of [15] that these exponents were proved rigorously for the KPZ equation with equilibrium initial data.",
+      "fields": {
+        "status": {
+          "page_number": 26,
+          "box": {
+            "x": 0.7112,
+            "y": 0.1536,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.7112,
+              "y": 0.1536,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-balazs-seppalainen-asep-exponent",
+    "name": "Rigorous 1/3 and 2/3 Scaling Exponents for General ASEP",
+    "aliases": [
+      "Order of current variance and diffusivity in ASEP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35"
+    ],
+    "statement_summary": "For the stationary asymmetric simple exclusion process with any positive asymmetry gamma > 0, the current variance / height fluctuation exponent is rigorously 1/3 and the diffusivity (spatial correlation) exponent is 2/3.",
+    "originators": [
+      "M\u00e1rton Bal\u00e1zs",
+      "Timo Sepp\u00e4l\u00e4inen"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Proved by Bal\u00e1zs and Sepp\u00e4l\u00e4inen (2009, 2010) using coupling/second-class particle methods without requiring exact determinantal formulas.",
+    "related_entries": [
+      "KPZ 1/3 Scaling Exponent for Stationary (Brownian) Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[16] M. Bal\u00e1zs, T. Sepp\u00e4l\u00e4inen. Order of current variance and diffusivity in the asymmetric simple exclusion process. Ann. Math. 171:1237\u20131265 (2010).",
+        "authors": "M. Bal\u00e1zs, T. Sepp\u00e4l\u00e4inen",
+        "year": 2010,
+        "title": "Order of current variance and diffusivity in the asymmetric simple exclusion process",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[17] M. Bal\u00e1zs, T. Sepp\u00e4l\u00e4inen. Fluctuation bounds for the asymmetric simple exclusion process. ALEA, 6: 1\u201324 (2009).",
+        "authors": "M. Bal\u00e1zs, T. Sepp\u00e4l\u00e4inen",
+        "year": 2009,
+        "title": "Fluctuation bounds for the asymmetric simple exclusion process",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.112,
+        "y": 0.6467,
+        "width": 0.7763,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.8205,
+          "y": 0.6467,
+          "width": 0.0676,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.6621,
+          "width": 0.7763,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1507,
+          "y": 0.6775,
+          "width": 0.2254,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Slightly earlier, [16] rigorously proved the 1/3 and 2/3 exponents for the corner growth model with any \u03b3 > 0 (see also work [142, 17]).",
+      "fields": {
+        "status": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2945,
+            "y": 0.6621,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2945,
+              "y": 0.6621,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-directed-polymers-weak-strong-disorder",
+    "name": "Directed Polymers in Random Media: Weak vs. Strong Disorder Dichotomy",
+    "aliases": [
+      "Bolthausen martingale dichotomy",
+      "Imbrie-Spencer diffusion theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Directed Polymers",
+      "Random Environments",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K37",
+      "82D60"
+    ],
+    "statement_summary": "For a d+1 dimensional directed polymer in an i.i.d. random environment at inverse temperature beta, the renormalized partition function W_n = Z^beta_Q / E[Z^beta_Q] is a positive martingale whose limit W_infinity satisfies a zero-one law (either a.s. > 0, weak disorder, or a.s. = 0, strong disorder), with critical value beta_c = 0 for d in {1, 2} and 0 < beta_c <= infinity for d >= 3.",
+    "originators": [
+      "David A. Huse",
+      "Christopher L. Henley",
+      "John Z. Imbrie",
+      "Thomas Spencer",
+      "Erwin Bolthausen"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Diffusivity in d >= 3 at small beta proved by Imbrie & Spencer (1988); CLT and martingale observation by Bolthausen (1989); weak disorder invariance principle by Comets & Yoshida (2006); beta_c = 0 in d = 1, 2 and atomic localization in strong disorder reviewed in Comets-Shiga-Yoshida (2004).",
+    "related_entries": [
+      "Continuum Directed Random Polymer and Intermediate Disorder Universality"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[87] D.A. Huse, C. L. Henley. Pinning and roughening of domain walls in Ising systems due to random impurities. Phys. Rev. Lett., 54:2708\u20132711 (1985).",
+        "authors": "D. A. Huse, C. L. Henley",
+        "year": 1985,
+        "title": "Pinning and roughening of domain walls in Ising systems due to random impurities",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[92] J.Z. Imbrie, T. Spencer. Diffusion of directed polymers in a random environment. J. Stat. Phys., 52:609\u2013626 (1988).",
+        "authors": "J. Z. Imbrie, T. Spencer",
+        "year": 1988,
+        "title": "Diffusion of directed polymers in a random environment",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[26] E. Bolthausen. A note on diffusion of directed polymers in a random environment. Comm. Math. Phys., 123:529\u2013534 (1989).",
+        "authors": "E. Bolthausen",
+        "year": 1989,
+        "title": "A note on diffusion of directed polymers in a random environment",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[44] F. Comets, T. Shiga, N. Yoshida. Probabilistic analysis of directed polymers in a random environment: A review. (ed. T. Funaki and H. Osada) Stochastic Analysis on Large Scale Interacting Systems 115\u2013142. Math. Soc. Japan, Tokyo (2004).",
+        "authors": "F. Comets, T. Shiga, N. Yoshida",
+        "year": 2004,
+        "title": "Probabilistic analysis of directed polymers in a random environment: A review",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[45] F. Comets, N. Yoshida. Directed polymers in random environment are diffusive at weak disorder. Ann. Probab., 34:1746\u20131770 (2006).",
+        "authors": "F. Comets, N. Yoshida",
+        "year": 2006,
+        "title": "Directed polymers in random environment are diffusive at weak disorder",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.112,
+        "y": 0.2825,
+        "width": 0.7764,
+        "height": 0.0423
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.2825,
+          "width": 0.7562,
+          "height": 0.0188
+        },
+        {
+          "x": 0.112,
+          "y": 0.2979,
+          "width": 0.5465,
+          "height": 0.0269
+        }
+      ],
+      "target_text": "There is a critical value \u03b2c such that weak disorder holds for \u03b2 < \u03b2c and strong for \u03b2 > \u03b2c. It is known that \u03b2c = 0 for d \u2208 {1, 2} [44] and 0 < \u03b2c \u2264 \u221e for d \u2265 3.",
+      "fields": {
+        "entry_type": {
+          "page_number": 45,
+          "box": {
+            "x": 0.5791,
+            "y": 0.1696,
+            "width": 0.0718,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5791,
+              "y": 0.1696,
+              "width": 0.0718,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 45,
+          "box": {
+            "x": 0.5392,
+            "y": 0.1388,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.5392,
+              "y": 0.1388,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-cdrp-five-equivalent-formulations",
+    "name": "Continuum Directed Random Polymer (CDRP) and Intermediate Disorder Universality",
+    "aliases": [
+      "Free energy of CDRP",
+      "Weak-noise directed polymer scaling limit"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Directed Polymers",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K37",
+      "82D60"
+    ],
+    "statement_summary": "The free energy F(T, X) = log E[:exp:(-integral_0^T W_dot(t, b(t)) dt)] of the 1+1D continuum directed random polymer (CDRP) equals (up to deterministic shift) the Hopf-Cole solution to the KPZ equation, and is obtained equivalently via Wiener chaos series, multiplicative SHE, spatial noise smoothing, weak-noise scaling of discrete directed polymers (n = eps^{-4} T, y = eps^{-2} X, beta = eps alpha), and WASEP.",
+    "originators": [
+      "Lorenzo Bertini",
+      "Nicoletta Cancrini",
+      "Tom Alberts",
+      "Konstantin Khanin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Equivalence of chaos series, multiplicative SHE, and spatial smoothing proved in Bertini & Cancrini (1995); WASEP convergence in Amir-Corwin-Quastel (2011). General universality for discrete directed polymers under weak noise (intermediate disorder regime) announced and in progress in Alberts, Khanin, and Quastel (2010).",
+    "related_entries": [
+      "Hopf-Cole Solution to the KPZ Equation",
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[2] T. Alberts, K. Khanin, J. Quastel. The Intermediate Disorder Regime for Directed Polymers in Dimension 1 + 1. Phys. Rev. Lett., 105:090603 (2010).",
+        "authors": "T. Alberts, K. Khanin, J. Quastel",
+        "year": 2010,
+        "title": "The Intermediate Disorder Regime for Directed Polymers in Dimension 1 + 1",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[22] L. Bertini, N. Cancrini. The Stochastic Heat Equation: Feynman-Kac Formula and Intermittence. J. Stat. Phys. 78:1377\u20131401 (1995).",
+        "authors": "L. Bertini, N. Cancrini",
+        "year": 1995,
+        "title": "The Stochastic Heat Equation: Feynman-Kac Formula and Intermittence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 47,
+      "box": {
+        "x": 0.112,
+        "y": 0.6775,
+        "width": 0.7764,
+        "height": 0.0642
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.6775,
+          "width": 0.751,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.6908,
+          "width": 0.6671,
+          "height": 0.0198
+        },
+        {
+          "x": 0.8562,
+          "y": 0.6929,
+          "width": 0.0322,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.7065,
+          "width": 0.77,
+          "height": 0.029
+        },
+        {
+          "x": 0.112,
+          "y": 0.724,
+          "width": 0.4732,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "As observed by Calabrese-Le Doussal-Rosso [41] and Alberts-Khanin-Quastel [2], under diffusive time-space scaling of n = \u03f5\u22124T, y = \u03f5\u22122X and under weak noise scaling \u03b2 = \u03f5\u03b1, the normalized partition function Z\u02dc\u03b2(n, y) converges to Z(\u03b14T, \u03b12X) where Z solves the multiplicative noise stochastic heat equation with delta initial data."
+    }
+  },
+  {
+    "entry_id": "pr-attractive-delta-bose-gas-replica",
+    "name": "Attractive Delta-Bose Gas Bethe Ansatz and Replica Trick for KPZ",
+    "aliases": [
+      "Lieb-Liniger attractive delta-Bose gas"
+    ],
+    "entry_type": "theory",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Integrable Systems",
+      "Mathematical Physics",
+      "Stochastic PDEs",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "81R12",
+      "60H15",
+      "82B23"
+    ],
+    "statement_summary": "The n-th joint moments E[prod_{i=1}^n Z(T, X_i)] of the multiplicative stochastic heat equation satisfy the imaginary-time Schr\u00f6dinger equation for the attractive 1D delta-Bose gas (Lieb-Liniger Hamiltonian). Eigenfunctions are constructed as string states via Bethe ansatz, enabling replica-trick derivations of KPZ one-point and conjectural multi-point/flat distributions.",
+    "originators": [
+      "Elliott H. Lieb",
+      "Werner Liniger",
+      "James B. McGuire",
+      "Mehran Kardar",
+      "Pasquale Calabrese",
+      "Jean-S\u00e9bastien Caux",
+      "Victor Dotsenko",
+      "Pierre Le Doussal",
+      "Alberto Rosso"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "Moments grow like exp(c n^3), making the moment problem ill-posed; hence passing from moments to Laplace transforms/distributions via replica trick is non-rigorous. Completeness on R proved by analytic continuation in Prolhac & Spohn (2011). Yielded conjectural flat-initial-data formula (Calabrese & Le Doussal 2011) and spatial Airy_2 limit (Prolhac & Spohn 2011).",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+      "Open Problem: Full Scope of Solvability for KPZ"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[114] E.H. Lieb, W. Liniger. Exact Analysis of an Interacting Bose Gas. I. The General Solution and the Ground State. Phys. Rev. Lett. 130:1605\u20131616 (1963).",
+        "authors": "E. H. Lieb, W. Liniger",
+        "year": 1963,
+        "title": "Exact Analysis of an Interacting Bose Gas. I. The General Solution and the Ground State",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[123] J. B. McGuire. Study of exactly soluble one-dimensional N-body problems. J. Math. Phys. 5622 (1964).",
+        "authors": "J. B. McGuire",
+        "year": 1964,
+        "title": "Study of exactly soluble one-dimensional N-body problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[40] P. Calabrese, J. S. Caux. Dynamics of the attractive 1D Bose gas: analytical treatment from integrability. J. Stat. Mech., P08032 (2007).",
+        "authors": "P. Calabrese, J. S. Caux",
+        "year": 2007,
+        "title": "Dynamics of the attractive 1D Bose gas: analytical treatment from integrability",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[141] S. Prolhac, H. Spohn. The propagator of the attractive delta-Bose gas in one dimension. arXiv:1109.3404.",
+        "authors": "S. Prolhac, H. Spohn",
+        "year": 2011,
+        "title": "The propagator of the attractive delta-Bose gas in one dimension",
+        "doi_or_arxiv": "arXiv:1109.3404",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[42] P. Calabrese,P. Le Doussal. An exact solution for the KPZ equation with flat initial conditions. arXiv: 1104.1993.",
+        "authors": "P. Calabrese, P. Le Doussal",
+        "year": 2011,
+        "title": "An exact solution for the KPZ equation with flat initial conditions",
+        "doi_or_arxiv": "arXiv:1104.1993",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 50,
+      "box": {
+        "x": 0.112,
+        "y": 0.5662,
+        "width": 0.7767,
+        "height": 0.0637
+      },
+      "rects": [
+        {
+          "x": 0.6394,
+          "y": 0.5662,
+          "width": 0.249,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.5815,
+          "width": 0.7764,
+          "height": 0.0269
+        },
+        {
+          "x": 0.112,
+          "y": 0.5969,
+          "width": 0.7767,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.6123,
+          "width": 0.776,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The replica approach [62, 41] uses the polymer formulation of Z to express the moments of Z(T, X) (with respect to the disorder induced by the white noise potential) in terms of the solution to a quantum many body system governed by a the Lieb-Liniger Hamiltonian with two-body attractive delta interaction.",
+      "fields": {
+        "entry_id": {
+          "page_number": 50,
+          "box": {
+            "x": 0.3123,
+            "y": 0.5662,
+            "width": 0.4265,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3123,
+              "y": 0.5662,
+              "width": 0.2066,
+              "height": 0.0177
+            },
+            {
+              "x": 0.6791,
+              "y": 0.5662,
+              "width": 0.0597,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "pr-attractive-delta-bose-gas-replica"
+        },
+        "name": {
+          "page_number": 50,
+          "box": {
+            "x": 0.3123,
+            "y": 0.5662,
+            "width": 0.4265,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3123,
+              "y": 0.5662,
+              "width": 0.3243,
+              "height": 0.0177
+            },
+            {
+              "x": 0.6791,
+              "y": 0.5662,
+              "width": 0.0597,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "Attractive Delta-Bose Gas Bethe Ansatz and Replica Trick for KPZ"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-solvable-finite-temp-polymers-grsk",
+    "name": "Solvable Finite-Temperature Polymers, Tropical RSK, and Whittaker Functions",
+    "aliases": [
+      "Geometric RSK (gRSK)",
+      "Log-gamma polymer",
+      "O'Connell-Yor semi-discrete polymer"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Integrable Probability",
+      "Directed Polymers",
+      "Algebraic Combinatorics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K37",
+      "05E05",
+      "60J10"
+    ],
+    "statement_summary": "Extends zero-temperature LPP solvability (classical RSK and Schur measures) to positive temperature using Kirillov's tropical/geometric RSK correspondence (replacing max -> + and + -> x) for the O'Connell-Yor semi-discrete Brownian polymer and Sepp\u00e4l\u00e4inen's inverse-gamma discrete polymer. Intertwining relations and Markov function theory diagonalize the resulting Markov chains in terms of Whittaker functions, yielding rigorous exact Laplace transforms of polymer partition functions via the Bump-Stade identity.",
+    "originators": [
+      "Anatol N. Kirillov",
+      "Timo Sepp\u00e4l\u00e4inen",
+      "Neil O'Connell",
+      "Ivan Corwin",
+      "Nikos Zygouras"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Semi-discrete Brownian polymer solved by O'Connell (2009); inverse-gamma polymer introduced by Sepp\u00e4l\u00e4inen (2009) and solved via gRSK and Whittaker functions in Corwin, O'Connell, Sepp\u00e4l\u00e4inen, and Zygouras (2011, in preparation).",
+    "related_entries": [
+      "Continuum Directed Random Polymer and Intermediate Disorder Universality"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[129] N. O\u2019Connell. Directed polymers and the quantum Toda lattice arXiv:0910.0069.",
+        "authors": "N. O'Connell",
+        "year": 2009,
+        "title": "Directed polymers and the quantum Toda lattice",
+        "doi_or_arxiv": "arXiv:0910.0069",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[152] T. Sepp\u00e4l\u00e4inen. Scaling for a one-dimensional directed polymer with boundary conditions. arXiv: 0911.2446.",
+        "authors": "T. Sepp\u00e4l\u00e4inen",
+        "year": 2009,
+        "title": "Scaling for a one-dimensional directed polymer with boundary conditions",
+        "doi_or_arxiv": "arXiv:0911.2446",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[51] I. Corwin, N. O\u2019Connell, T. Sepp\u00e4l\u00e4inen, N. Zygouras. Tropical combinatorics and Whittaker functions. In preparation.",
+        "authors": "I. Corwin, N. O'Connell, T. Sepp\u00e4l\u00e4inen, N. Zygouras",
+        "year": null,
+        "title": "Tropical combinatorics and Whittaker functions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[103] A. N. Kirillov Introduction to tropical combinatorics, in Physics and Combinatorics. (ed. A.N. Kirillov and N. Liskova). Proceedings of the Nagoya 2000 International Workshop, 82\u2013150, World Scientific, 2001.",
+        "authors": "A. N. Kirillov",
+        "year": 2001,
+        "title": "Introduction to tropical combinatorics",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.112,
+        "y": 0.7317,
+        "width": 0.7762,
+        "height": 0.0639
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.7317,
+          "width": 0.7561,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.7471,
+          "width": 0.7703,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.7625,
+          "width": 0.7762,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.7779,
+          "width": 0.4086,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Last passage percolation represents a zero temperature polymer model, and thus in order to access the statistics of the KPZ equation, it is necessary to find solvable finite temperature polymers. This is accomplished in [129] for semi-discrete Brownian polymer and [51] for a particular discrete polymer involving inverse-gamma weights"
+    }
+  },
+  {
+    "entry_id": "pr-kpz-full-solvability-open-problem",
+    "name": "Full Scope of Solvability and Multi-Point Statistics for the KPZ Equation",
+    "aliases": [
+      "Open problem (1): KPZ solvability and T^{2/3} spatial correlation"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Integrable Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35"
+    ],
+    "statement_summary": "Derive and prove exact one-point distributions for the remaining four of the six fundamental KPZ initial data (flat, Brownian, wedge->flat, flat->Brownian), establish rigorous finite-time multi-point spatial correlation formulas (and the T^{2/3} correlation scaling) for the KPZ equation, and find a systematic algebraic explanation for Tracy and Widom's combinatorial ASEP identities.",
+    "originators": [
+      "Ivan Corwin"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Open; Prolhac & Spohn (2011) derived a conjectural finite-T spatial formula via replica trick using a factorization assumption that may be false at finite T.",
+    "related_entries": [
+      "Six Fundamental KPZ Universality Subclasses",
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[139] S. Prolhac, H. Spohn. The one-dimensional KPZ equation and the Airy process. J. Stat. Mech. P03020 (2011).",
+        "authors": "S. Prolhac, H. Spohn",
+        "year": 2011,
+        "title": "The one-dimensional KPZ equation and the Airy process",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[50] I. Corwin, J. Quastel. Renormalization fixed point of the KPZ universality class. arXiv:1103.3422.",
+        "authors": "I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Renormalization fixed point of the KPZ universality class",
+        "doi_or_arxiv": "arXiv:1103.3422",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1731,
+        "y": 0.2059,
+        "width": 0.7153,
+        "height": 0.0639
+      },
+      "rects": [
+        {
+          "x": 0.6505,
+          "y": 0.2059,
+          "width": 0.2377,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.2213,
+          "width": 0.7153,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.2367,
+          "width": 0.7153,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.2521,
+          "width": 0.6615,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Figure 4 highlighted the fact that for the KPZ equation we presently do not have one-point distribution results for four of the six fundamental initial data for which we expect solvability. Moreover, we do not have any rigorous results for spatial processes for the KPZ equation at finite time",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2165,
+            "y": 0.2059,
+            "width": 0.4321,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2165,
+              "y": 0.2059,
+              "width": 0.4321,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "Full Scope of Solvability and Multi-Point Statistics for the KPZ Equation"
+        },
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2052,
+            "y": 0.1703,
+            "width": 0.0509,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2052,
+              "y": 0.1703,
+              "width": 0.0509,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2052,
+            "y": 0.1703,
+            "width": 0.0509,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2052,
+              "y": 0.1703,
+              "width": 0.0509,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-energy-solutions-uniqueness",
+    "name": "Uniqueness of Energy Solutions and Weak Universality of the KPZ Equation",
+    "aliases": [
+      "Gon\u00e7alves-Jara energy solutions uniqueness problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Interacting Particle Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35"
+    ],
+    "statement_summary": "Prove whether the class of 'energy solutions' to the KPZ equation (introduced by Gon\u00e7alves and Jara to establish tightness of fluctuation fields for general weakly asymmetric exclusion processes with non-nearest-neighbor jumps or local-environment rates) contains only the unique Hopf-Cole solution, thereby establishing weak universality of KPZ beyond nearest-neighbor ASEP.",
+    "originators": [
+      "Patr\u00edcia Gon\u00e7alves",
+      "Milton Jara"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Open; Gon\u00e7alves & Jara (2010) proved tightness within energy solutions, which contains the Hopf-Cole solution, but uniqueness was unknown.",
+    "related_entries": [
+      "Hopf-Cole Solution to the KPZ Equation",
+      "Bertini-Giacomin Convergence of Discrete SHE to Continuum SHE"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[76] P. Goncalves, M. Jara. Universality of KPZ equation. arXiv:1003.4478.",
+        "authors": "P. Gon\u00e7alves, M. Jara",
+        "year": 2010,
+        "title": "Universality of KPZ equation",
+        "doi_or_arxiv": "arXiv:1003.4478",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1731,
+        "y": 0.3076,
+        "width": 0.7161,
+        "height": 0.0945
+      },
+      "rects": [
+        {
+          "x": 0.8167,
+          "y": 0.3076,
+          "width": 0.0726,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.3229,
+          "width": 0.7153,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.3382,
+          "width": 0.715,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.3536,
+          "width": 0.7151,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.369,
+          "width": 0.7152,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.3844,
+          "width": 0.1887,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Work of [76] deals with these more general processes and shows tightness of the fluctuation field within a class of so called \u201cenergy solutions\u201d to the KPZ equation. This class certainly contains the unique Hopf-Cole solution (by virtue of the work of [23, 5, 49]) but it is far from clear whether it is the only element of whether there are (possibly infinitely) many other energy solutions.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3288,
+            "y": 0.8163,
+            "width": 0.0481,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.3288,
+              "y": 0.8163,
+              "width": 0.0481,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "2010"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kpz-large-deviations-integro-differential",
+    "name": "Tail Estimates and Integro-Differential Painlev\u00e9 II Generalization for KPZ",
+    "aliases": [
+      "Open problem (4): Large deviations of finite-T KPZ"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Integrable Systems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60F10",
+      "34M55"
+    ],
+    "statement_summary": "Analyze the integro-differential equation generalizing Painlev\u00e9 II derived in Amir-Corwin-Quastel (2011) for the finite-time narrow-wedge KPZ distribution F_T(s) to prove upper and lower tail decay estimates analogous to Tracy-Widom's exp(-c s^{3/2}) and exp(-c s^3) bounds, and clarify its connection to integrable systems and inverse scattering.",
+    "originators": [
+      "Gideon Amir",
+      "Ivan Corwin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Open; upper tail estimates for various KPZ initial conditions were obtained in Corwin & Quastel (2010), while lower tail asymptotics via the integro-differential equation remain unproved.",
+    "related_entries": [
+      "Exact One-Point Distribution for KPZ with Narrow Wedge Initial Data",
+      "Tracy-Widom GUE Distribution"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[5] G. Amir, I. Corwin, J. Quastel. Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions. Comm. Pure Appl. Math., 64:466\u2013537 (2011).",
+        "authors": "G. Amir, I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Probability Distribution of the Free Energy of the Continuum Directed Random Polymer in 1 + 1 dimensions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1731,
+        "y": 0.8316,
+        "width": 0.7152,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.2495,
+          "y": 0.8316,
+          "width": 0.6388,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1731,
+          "y": 0.847,
+          "width": 0.7151,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "In [5] an integro-differential equation generalizing the Painlev\u00e9 II equation was derived. However, it has not yet been analyzed to the point of being able to prove tail estimates of the sort described above, nor has the connection with integrable systems been sufficiently understood",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3236,
+            "y": 0.8163,
+            "width": 0.4909,
+            "height": 0.033
+          },
+          "rects": [
+            {
+              "x": 0.4137,
+              "y": 0.8163,
+              "width": 0.1403,
+              "height": 0.0177
+            },
+            {
+              "x": 0.7697,
+              "y": 0.8163,
+              "width": 0.0447,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3236,
+              "y": 0.8316,
+              "width": 0.1534,
+              "height": 0.0177
+            },
+            {
+              "x": 0.6842,
+              "y": 0.8316,
+              "width": 0.0942,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "Tail Estimates and Integro-Differential Painlev\u00e9 II Generalization for KPZ"
+        },
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.7642,
+            "y": 0.1703,
+            "width": 0.0449,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.7642,
+              "y": 0.1703,
+              "width": 0.0449,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2052,
+            "y": 0.1703,
+            "width": 0.0509,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.2052,
+              "y": 0.1703,
+              "width": 0.0509,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-multilayer-she-free-energy-process",
+    "name": "Multi-Layer Extension of the Stochastic Heat Equation and Free Energy Process",
+    "aliases": [
+      "O'Connell-Warren multi-layer SHE",
+      "Finite-temperature Airy line ensemble"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Integrable Probability",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K37",
+      "15B52"
+    ],
+    "statement_summary": "A partition function hierarchy Z_n(T, X) constructed via chaos series weighted by k-point correlation functions of n non-intersecting Brownian bridges defines a multi-layer free energy process F_n(T, X) = log(Z_n/Z_{n-1}) - log p(T, X) extending the CDRP/KPZ solution. Computing its finite-T statistics and proving a finite-temperature Brownian Gibbs resampling property remain open.",
+    "originators": [
+      "Neil O'Connell",
+      "Jon Warren"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Constructed by O'Connell & Warren (2011) building on O'Connell (2009); finite-T statistics and resampling properties remain open.",
+    "related_entries": [
+      "Airy_2 Process and Brownian Gibbs Resampling Property",
+      "Continuum Directed Random Polymer"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[130] N. O\u2019Connell, J. Warren. A multi-layer extension of the stochastic heat equation arXiv:1104.3509.",
+        "authors": "N. O'Connell, J. Warren",
+        "year": 2011,
+        "title": "A multi-layer extension of the stochastic heat equation",
+        "doi_or_arxiv": "arXiv:1104.3509",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[129] N. O\u2019Connell. Directed polymers and the quantum Toda lattice arXiv:0910.0069.",
+        "authors": "N. O'Connell",
+        "year": 2009,
+        "title": "Directed polymers and the quantum Toda lattice",
+        "doi_or_arxiv": "arXiv:0910.0069",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.112,
+        "y": 0.6339,
+        "width": 0.7762,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.1322,
+          "y": 0.6339,
+          "width": 0.7561,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.6493,
+          "width": 0.0495,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "For completeness let us briefly review the construction of the multi-layer extension as done in [130].",
+      "fields": {
+        "entry_type": {
+          "page_number": 49,
+          "box": {
+            "x": 0.4399,
+            "y": 0.5416,
+            "width": 0.0449,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.4399,
+              "y": 0.5416,
+              "width": 0.0449,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 49,
+          "box": {
+            "x": 0.4399,
+            "y": 0.5416,
+            "width": 0.0449,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.4399,
+              "y": 0.5416,
+              "width": 0.0449,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-slow-decorrelation-kpz-growth",
+    "name": "Universality of Slow Decorrelation in KPZ Growth",
+    "aliases": [
+      "Corwin-Ferrari-P\u00e9ch\u00e9 slow decorrelation theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Random Growth",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35"
+    ],
+    "statement_summary": "In 1+1D KPZ growth models along characteristics, height fluctuations at two macroscopically close times T_1 and T_2 = T_1 + o(1) (on the t^{1/3} scale) converge in probability to one another as eps -> 0, demonstrating slow temporal decorrelation along characteristic directions.",
+    "originators": [
+      "Ivan Corwin",
+      "Patrik L. Ferrari",
+      "Sandrine P\u00e9ch\u00e9"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Proved in Corwin, Ferrari, and P\u00e9ch\u00e9 (submitted, cited as [47]).",
+    "related_entries": [
+      "KPZ Equation and 3:2:1 Universality Class"
+    ],
+    "source_paper_id": "W2166460007",
+    "source_paper_url": "https://openalex.org/W2166460007",
+    "primary_references": [
+      {
+        "citation_text": "[47] I. Corwin, P.L. Ferrari and S. Pech\u00e9. Universality of slow decorrelation in KPZ growth. Submitted.",
+        "authors": "I. Corwin, P. L. Ferrari, S. P\u00e9ch\u00e9",
+        "year": null,
+        "title": "Universality of slow decorrelation in KPZ growth",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "W2166460007",
+      "openalex": "W2166460007",
+      "file_path": "/home/peter/mathdb/data/downloads/W2166460007/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.112,
+        "y": 0.123,
+        "width": 0.7763,
+        "height": 0.0485
+      },
+      "rects": [
+        {
+          "x": 0.5071,
+          "y": 0.123,
+          "width": 0.3812,
+          "height": 0.0177
+        },
+        {
+          "x": 0.112,
+          "y": 0.1384,
+          "width": 0.7763,
+          "height": 0.0188
+        },
+        {
+          "x": 0.112,
+          "y": 0.1538,
+          "width": 0.1921,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Presently, all that is known rigorously of this important question is that if T2 = T1 + o(1) then they two fluctuations converge in probability (as \u03f5 goes to zero) [47].",
+      "fields": {
+        "status": {
+          "page_number": 27,
+          "box": {
+            "x": 0.6493,
+            "y": 0.1846,
+            "width": 0.0601,
+            "height": 0.0177
+          },
+          "rects": [
+            {
+              "x": 0.6493,
+              "y": 0.1846,
+              "width": 0.0601,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  }
+]

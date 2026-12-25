@@ -1,0 +1,3853 @@
+[
+  {
+    "entry_id": "ap-kissing-number-problem",
+    "name": "Kissing Number Problem",
+    "aliases": [
+      "Thirteen-Sphere Problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Conic Optimization",
+      "Semidefinite Programming",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "90C22"
+    ],
+    "statement_summary": "The kissing number in dimension n is the maximum number of non-overlapping unit spheres in R^n that can simultaneously touch a central unit sphere, equivalently the independence number alpha(G(S^{n-1}, (0, pi/3))) of the spherical distance graph with forbidden angles (0, pi/3).",
+    "originators": [
+      "Isaac Newton",
+      "David Gregory"
+    ],
+    "year_formulated": 1694,
+    "resolution_details": "Exact values are known in dimension 2 (6), dimension 3 (12, proved by Sch\u00fctte and van der Waerden in 1953), dimension 4 (24, proved by Musin in 2008; uniqueness proved by de Laat, Leijenhorst, and de Muinck Keizer in 2024), dimension 8 (240, Odlyzko\u2013Sloane and Levenshtein, 1979), and dimension 24 (196560, Odlyzko\u2013Sloane and Levenshtein, 1979). Upper and lower bounds remain separated in dimensions 5\u20137 and 9\u201323 (Table 1).",
+    "related_entries": [
+      "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound",
+      "Bachoc\u2013Vallentin Three-Point Semidefinite Programming Bound",
+      "Lasserre Hierarchy for Topological Packing Graphs",
+      "Optimality and Uniqueness of the D4 Root System",
+      "Sphere Packing Problem"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "K. Sch\u00fctte and B. L. van der Waerden, Das Problem der dreizehn Kugeln, Math. Ann., 125 (1953), pp. 325\u2013334, https://doi.org/10.1007/BF01343127.",
+        "authors": "K. Sch\u00fctte and B. L. van der Waerden",
+        "year": 1953,
+        "title": "Das Problem der dreizehn Kugeln",
+        "doi_or_arxiv": "10.1007/BF01343127",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "O. R. Musin, The kissing number in four dimensions, Ann. of Math. (2), 168 (2008), pp. 1\u201332, https://doi.org/10.4007/annals.2008.168.1.",
+        "authors": "O. R. Musin",
+        "year": 2008,
+        "title": "The kissing number in four dimensions",
+        "doi_or_arxiv": "10.4007/annals.2008.168.1",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "J. H. Conway and N. J. A. Sloane, Sphere packings, lattices and groups, vol. 290 of Grundlehren der mathematischen Wissenschaften, Springer-Verlag, New York, third ed., 1999, https://doi.org/10.1007/978-1-4757-6568-7.",
+        "authors": "J. H. Conway and N. J. A. Sloane",
+        "year": 1999,
+        "title": "Sphere packings, lattices and groups",
+        "doi_or_arxiv": "10.1007/978-1-4757-6568-7",
+        "role": "survey"
+      },
+      {
+        "citation_text": "A. Novikov et al., Alphaevolve: A coding agent for scientific and algorithmic discovery, 2025, https://arxiv.org/abs/2506.13131.",
+        "authors": "A. Novikov et al.",
+        "year": 2025,
+        "title": "Alphaevolve: A coding agent for scientific and algorithmic discovery",
+        "doi_or_arxiv": "arXiv:2506.13131",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4195,
+        "width": 0.5921,
+        "height": 0.0471
+      },
+      "rects": [
+        {
+          "x": 0.7612,
+          "y": 0.4195,
+          "width": 0.0346,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4345,
+          "width": 0.5921,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4478,
+          "width": 0.5531,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "The kissing number in dimension n is the maximum number of non-overlapping unit spheres in R n that can simultaneously touch (\u201ckiss\u201d) a central unit sphere.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5704,
+            "y": 0.4195,
+            "width": 0.1822,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5704,
+              "y": 0.4195,
+              "width": 0.1822,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Kissing Number Problem"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2971,
+            "y": 0.4195,
+            "width": 0.0644,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2971,
+              "y": 0.4195,
+              "width": 0.0644,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 1,
+          "box": {
+            "x": 0.6456,
+            "y": 0.5403,
+            "width": 0.0636,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.6456,
+              "y": 0.5403,
+              "width": 0.0636,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "partially_resolved"
+        },
+        "year_formulated": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3353,
+            "y": 0.495,
+            "width": 0.0391,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3353,
+              "y": 0.495,
+              "width": 0.0391,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "1694"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-tarski-decidability-theorem",
+    "name": "Tarski's Theorem on Decidability of Real Closed Fields",
+    "aliases": [
+      "Tarski's algorithm",
+      "Decidability of the first-order theory of real closed fields"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Real Algebraic Geometry",
+      "Mathematical Logic",
+      "Automatic Reasoning",
+      "math.LO",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "03C10",
+      "14P10"
+    ],
+    "statement_summary": "The first-order theory of real closed fields is decidable: there exists an algorithm that decides whether any first-order sentence over real closed fields (such as the thirteen-sphere problem) is true or false.",
+    "originators": [
+      "Alfred Tarski"
+    ],
+    "year_formulated": 1930,
+    "resolution_details": "Obtained around 1930 and published in 1948 by Tarski. Later algorithms solve the existential theory of the reals in polynomial space (thus exponential time), though applying them directly to the thirteen-sphere problem remains out of reach.",
+    "related_entries": [
+      "Kissing Number Problem"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "A. Tarski, A Decision Method for Elementary Algebra and Geometry, The Rand Corporation, Santa Monica, CA, 1948.",
+        "authors": "A. Tarski",
+        "year": 1948,
+        "title": "A Decision Method for Elementary Algebra and Geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. Basu, R. Pollack, and M.-F. Roy, Algorithms in real algebraic geometry, vol. 10 of Algorithms and Computation in Mathematics, Springer-Verlag, Berlin, second ed., 2006.",
+        "authors": "S. Basu, R. Pollack, and M.-F. Roy",
+        "year": 2006,
+        "title": "Algorithms in real algebraic geometry",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7402,
+        "width": 0.5921,
+        "height": 0.0471
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.7402,
+          "width": 0.5726,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7553,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.771,
+          "width": 0.4568,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "It is a famous theorem of Tarski [78] (obtained around 1930 and published in 1948) that the first-order theory of real closed fields is decidable, so there is an algorithm that decides whether such a formula is true or false.",
+      "fields": {
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3313,
+            "y": 0.7409,
+            "width": 0.0644,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3313,
+              "y": 0.7409,
+              "width": 0.0644,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 1,
+          "box": {
+            "x": 0.6293,
+            "y": 0.7409,
+            "width": 0.0391,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.6293,
+              "y": 0.7409,
+              "width": 0.0391,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "1930"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-kepler-conjecture",
+    "name": "Kepler Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Sphere Packing",
+      "Formal Verification",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17"
+    ],
+    "statement_summary": "Asks for the highest possible density of sphere packings in three-dimensional Euclidean space R^3.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Resolved by Thomas Hales (2005) using deep mathematical insight combined with an elaborate computer-assisted argument, and later fully formalized and verified by Hales et al. (2017).",
+    "related_entries": [
+      "Sphere Packing Problem",
+      "Sphere Packing Theorems in Dimensions 8 and 24"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "T. C. Hales, A proof of the Kepler conjecture, Ann. of Math. (2), 162 (2005), pp. 1065\u20131185, https://doi.org/10.4007/annals.2005.162.1065.",
+        "authors": "T. C. Hales",
+        "year": 2005,
+        "title": "A proof of the Kepler conjecture",
+        "doi_or_arxiv": "10.4007/annals.2005.162.1065",
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. Hales et al., A formal proof of the Kepler conjecture, Forum Math. Pi, 5 (2017), pp. e2, 29, https://doi.org/10.1017/fmp.2017.1.",
+        "authors": "T. Hales et al.",
+        "year": 2017,
+        "title": "A formal proof of the Kepler conjecture",
+        "doi_or_arxiv": "10.1017/fmp.2017.1",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3014,
+        "width": 0.592,
+        "height": 0.0471
+      },
+      "rects": [
+        {
+          "x": 0.2603,
+          "y": 0.3014,
+          "width": 0.5354,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3171,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3323,
+          "width": 0.0889,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Perhaps the most famous example is Hales\u2019 resolution [46] of the Kepler conjecture, which asks for the highest possible density of sphere packings in three dimensions.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.7422,
+            "y": 0.3021,
+            "width": 0.0535,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.7422,
+              "y": 0.3021,
+              "width": 0.0535,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Kepler Conjecture"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3172,
+            "width": 0.0838,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3172,
+              "width": 0.0838,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2514,
+            "y": 0.2384,
+            "width": 0.0636,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2514,
+              "y": 0.2384,
+              "width": 0.0636,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-thomson-problem",
+    "name": "Thomson Problem",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Energy Minimization",
+      "Potential Theory",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17"
+    ],
+    "statement_summary": "Asks for the minimal-energy configuration of N points on the unit sphere V = S^2 interacting via the Coulomb potential p(r) = 1/r, where r denotes the Euclidean distance between two points.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "For N = 12, the vertices of a regular icosahedron on S^2 are optimal for many potential functions, a phenomenon termed universal optimality by Cohn and Kumar (2007).",
+    "related_entries": [
+      "Universal Optimality"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "H. Cohn and A. Kumar, Universally optimal distribution of points on spheres, J. Amer. Math. Soc., 20 (2007), pp. 99\u2013148, https://doi.org/10.1090/S0894-0347-06-00546-7.",
+        "authors": "H. Cohn and A. Kumar",
+        "year": 2007,
+        "title": "Universally optimal distribution of points on spheres",
+        "doi_or_arxiv": "10.1090/S0894-0347-06-00546-7",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. V. Borodachov, D. P. Hardin, and E. B. Saff, Discrete energy on rectifiable sets, Springer Monographs in Mathematics, Springer, New York, 2019, https://doi.org/10.1007/978-0-387-84808-2.",
+        "authors": "S. V. Borodachov, D. P. Hardin, and E. B. Saff",
+        "year": 2019,
+        "title": "Discrete energy on rectifiable sets",
+        "doi_or_arxiv": "10.1007/978-0-387-84808-2",
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2603,
+        "y": 0.2562,
+        "width": 0.5355,
+        "height": 0.0618
+      },
+      "rects": [
+        {
+          "x": 0.4683,
+          "y": 0.2562,
+          "width": 0.3275,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2603,
+          "y": 0.2714,
+          "width": 0.5355,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2603,
+          "y": 0.2847,
+          "width": 0.5351,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2603,
+          "y": 0.3018,
+          "width": 0.3734,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "A classical example is the Thomson problem, which asks for the minimal-energy configuration of N points on the unit sphere V = S 2 interacting via the Coulomb potential p(r) = 1/r, where r denotes the Euclidean distance between two points.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.6579,
+            "y": 0.2565,
+            "width": 0.1379,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.6579,
+              "y": 0.2565,
+              "width": 0.1379,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Thomson Problem"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.7297,
+            "y": 0.2565,
+            "width": 0.0661,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.7297,
+              "y": 0.2565,
+              "width": 0.0661,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4862,
+            "y": 0.2565,
+            "width": 0.0636,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4862,
+              "y": 0.2565,
+              "width": 0.0636,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2603,
+            "y": 0.2714,
+            "width": 0.5355,
+            "height": 0.0465
+          },
+          "rects": [
+            {
+              "x": 0.3081,
+              "y": 0.2714,
+              "width": 0.4877,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2603,
+              "y": 0.2847,
+              "width": 0.5351,
+              "height": 0.0189
+            },
+            {
+              "x": 0.2603,
+              "y": 0.3018,
+              "width": 0.3734,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Asks for the minimal-energy configuration of N points on the unit sphere V = S^2 interacting via the Coulomb potential p(r) = 1/r, where r denotes the Euclidean distance between two points."
+        },
+        "resolution_details": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2603,
+            "y": 0.3318,
+            "width": 0.5358,
+            "height": 0.0618
+          },
+          "rects": [
+            {
+              "x": 0.6182,
+              "y": 0.3318,
+              "width": 0.1776,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5706,
+              "y": 0.3451,
+              "width": 0.0467,
+              "height": 0.0182
+            },
+            {
+              "x": 0.6767,
+              "y": 0.3469,
+              "width": 0.1194,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2603,
+              "y": 0.362,
+              "width": 0.2876,
+              "height": 0.0165
+            },
+            {
+              "x": 0.6953,
+              "y": 0.3621,
+              "width": 0.1005,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2603,
+              "y": 0.3772,
+              "width": 0.2069,
+              "height": 0.0162
+            },
+            {
+              "x": 0.5683,
+              "y": 0.3771,
+              "width": 0.1539,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "For N = 12, the vertices of a regular icosahedron on S^2 are optimal for many potential functions, a phenomenon termed universal optimality by Cohn and Kumar (2007)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-universal-optimality",
+    "name": "Universal Optimality",
+    "aliases": [
+      "Universally optimal point configurations"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Energy Minimization",
+      "Harmonic Analysis",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17"
+    ],
+    "statement_summary": "The phenomenon whereby certain highly symmetric configurations of finitely many points on a compact metric space (such as the 12 vertices of a regular icosahedron on S^2) simultaneously minimize potential energy for a broad class of natural potential functions.",
+    "originators": [
+      "Henry Cohn",
+      "Abhinav Kumar"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": null,
+    "related_entries": [
+      "Thomson Problem",
+      "Kissing Number Problem"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "H. Cohn and A. Kumar, Universally optimal distribution of points on spheres, J. Amer. Math. Soc., 20 (2007), pp. 99\u2013148, https://doi.org/10.1090/S0894-0347-06-00546-7.",
+        "authors": "H. Cohn and A. Kumar",
+        "year": 2007,
+        "title": "Universally optimal distribution of points on spheres",
+        "doi_or_arxiv": "10.1090/S0894-0347-06-00546-7",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2603,
+        "y": 0.3167,
+        "width": 0.5358,
+        "height": 0.0774
+      },
+      "rects": [
+        {
+          "x": 0.2799,
+          "y": 0.3167,
+          "width": 0.5159,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2603,
+          "y": 0.3318,
+          "width": 0.5355,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2603,
+          "y": 0.3451,
+          "width": 0.5358,
+          "height": 0.0183
+        },
+        {
+          "x": 0.2603,
+          "y": 0.362,
+          "width": 0.5355,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2603,
+          "y": 0.3765,
+          "width": 0.4971,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Remarkably, certain highly symmetric configurations of a small number of points are optimal for a broad class of natural potential functions. For instance, the configuration of twelve points on S 2 forming the vertices of a regular icosahedron is optimal for many such functions. This phenomenon, termed universal optimality, was identified by Cohn and Kumar [20].",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3155,
+            "y": 0.3772,
+            "width": 0.1517,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3155,
+              "y": 0.3772,
+              "width": 0.1517,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Universal Optimality"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-conic-optimization-duality",
+    "name": "Conic Optimization and Semidefinite Programming Duality",
+    "aliases": [
+      "Conic programming duality",
+      "Semidefinite programming"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Convex Optimization",
+      "Conic Optimization",
+      "Semidefinite Programming",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "90C25"
+    ],
+    "statement_summary": "Maximizing a linear function <C, X> over the intersection of a convex cone K of symmetric matrices and an affine subspace <A_j, X> = b_j yields a dual minimization problem over the dual cone K* = {Y : <X, Y> >= 0 for all X in K}. Weak duality p* <= d* always holds, and strong duality p* = d* holds under extra assumptions such as strict feasibility. The positive semidefinite cone is self-dual, while the dual of the completely positive cone is the copositive cone.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Under mild technical assumptions, semidefinite programs can be approximated to any desired precision in polynomial time using the ellipsoid method or interior-point methods.",
+    "related_entries": [
+      "Lov\u00e1sz Theta Number",
+      "Completely Positive Formulation of the Independence Number",
+      "Lasserre Hierarchy for 0/1 Polynomial Optimization"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "A. Ben-Tal and A. Nemirovski, Lectures on modern convex optimization: Analysis, algorithms, and engineering applications, MPS/SIAM Series on Optimization, SIAM/MPS, Philadelphia, PA, 2001, https://doi.org/10.1137/1.9780898718829.",
+        "authors": "A. Ben-Tal and A. Nemirovski",
+        "year": 2001,
+        "title": "Lectures on modern convex optimization: Analysis, algorithms, and engineering applications",
+        "doi_or_arxiv": "10.1137/1.9780898718829",
+        "role": "survey"
+      },
+      {
+        "citation_text": "A. Nemirovski, Advances in convex optimization: conic programming, in International Congress of Mathematicians. Vol. I, Eur. Math. Soc., Z\u00fcrich, 2007, pp. 413\u2013444, https://doi.org/10.4171/022-1/17.",
+        "authors": "A. Nemirovski",
+        "year": 2007,
+        "title": "Advances in convex optimization: conic programming",
+        "doi_or_arxiv": "10.4171/022-1/17",
+        "role": "survey"
+      },
+      {
+        "citation_text": "E. de Klerk and F. Vallentin, On the Turing model complexity of interior point methods for semidefinite programming, SIAM J. Optim., 26 (2016), pp. 1944\u20131961, https://doi.org/10.1137/15M103114X.",
+        "authors": "E. de Klerk and F. Vallentin",
+        "year": 2016,
+        "title": "On the Turing model complexity of interior point methods for semidefinite programming",
+        "doi_or_arxiv": "10.1137/15M103114X",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2037,
+        "y": 0.1479,
+        "width": 0.5925,
+        "height": 0.0615
+      },
+      "rects": [
+        {
+          "x": 0.6378,
+          "y": 0.1479,
+          "width": 0.151,
+          "height": 0.0163
+        },
+        {
+          "x": 0.2037,
+          "y": 0.1622,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.1773,
+          "width": 0.5919,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.193,
+          "width": 0.2376,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Weak duality p \u2217 \u2264 d \u2217 always holds between (2) and (3) and we have strong duality p \u2217 = d \u2217 under some extra assumptions, like strict feasibility (the existence of feasible solutions which lie in the interior of the cones).",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2686,
+            "width": 0.581,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.2686,
+              "width": 0.1692,
+              "height": 0.0162
+            },
+            {
+              "x": 0.5892,
+              "y": 0.2686,
+              "width": 0.1955,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Conic Optimization and Semidefinite Programming Duality"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5196,
+            "y": 0.2686,
+            "width": 0.0522,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5196,
+              "y": 0.2686,
+              "width": 0.0522,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        },
+        "resolution_details": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2037,
+            "y": 0.1931,
+            "width": 0.592,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.4468,
+              "y": 0.1931,
+              "width": 0.3489,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2082,
+              "width": 0.1281,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3831,
+              "y": 0.2082,
+              "width": 0.2,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2233,
+              "width": 0.1494,
+              "height": 0.0162
+            },
+            {
+              "x": 0.4058,
+              "y": 0.2233,
+              "width": 0.3576,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2384,
+              "width": 0.1911,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Under mild technical assumptions, semidefinite programs can be approximated to any desired precision in polynomial time using the ellipsoid method or interior-point methods."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lovasz-theta-number",
+    "name": "Lov\u00e1sz Theta Number",
+    "aliases": [
+      "Theta number",
+      "Lov\u00e1sz\u2013Schrijver theta prime number"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Combinatorial Optimization",
+      "Semidefinite Programming",
+      "Graph Theory",
+      "math.OC",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "05C69"
+    ],
+    "statement_summary": "For a finite graph G = (V, E), the Lov\u00e1sz theta number theta(G) = theta(G, PSD(V)) maximizes <J, A> subject to tr(A) = 1, A(x, y) = 0 for {x, y} in E, and A in PSD(V). It is a polynomial-time-computable semidefinite programming upper bound on the independence number alpha(G). Adding entrywise nonnegativity NN(V) yields the strengthened parameter theta'(G) = theta(G, PSD(V) cap NN(V)).",
+    "originators": [
+      "L\u00e1szl\u00f3 Lov\u00e1sz"
+    ],
+    "year_formulated": 1979,
+    "resolution_details": "Originally introduced by Lov\u00e1sz (1979) to determine the Shannon capacity of the 5-cycle graph C_5; the strengthening theta'(G) was introduced independently by McEliece, Rodemich, and Rumsey (1978) and Schrijver (1979). For perfect graphs, theta(G) = alpha(G) holds.",
+    "related_entries": [
+      "Conic Optimization and Semidefinite Programming Duality",
+      "Completely Positive Formulation of the Independence Number",
+      "Lasserre Hierarchy for 0/1 Polynomial Optimization"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "L. Lov\u00e1sz, On the Shannon capacity of a graph, IEEE Trans. Inform. Theory, 25 (1979), pp. 1\u20137, https://doi.org/10.1109/TIT.1979.1055985.",
+        "authors": "L. Lov\u00e1sz",
+        "year": 1979,
+        "title": "On the Shannon capacity of a graph",
+        "doi_or_arxiv": "10.1109/TIT.1979.1055985",
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. J. McEliece, E. R. Rodemich, and H. C. Rumsey, Jr., The Lov\u00e1sz bound and some generalizations, J. Combin. Inform. System Sci., 3 (1978), pp. 134\u2013152.",
+        "authors": "R. J. McEliece, E. R. Rodemich, and H. C. Rumsey, Jr.",
+        "year": 1978,
+        "title": "The Lov\u00e1sz bound and some generalizations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "A. Schrijver, A comparison of the Delsarte and Lov\u00e1sz bounds, IEEE Trans. Inform. Theory, 25 (1979), pp. 425\u2013429, https://doi.org/10.1109/TIT.1979.1056072.",
+        "authors": "A. Schrijver",
+        "year": 1979,
+        "title": "A comparison of the Delsarte and Lov\u00e1sz bounds",
+        "doi_or_arxiv": "10.1109/TIT.1979.1056072",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4093,
+        "width": 0.5921,
+        "height": 0.0623
+      },
+      "rects": [
+        {
+          "x": 0.4653,
+          "y": 0.4093,
+          "width": 0.3305,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4244,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4389,
+          "width": 0.5921,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.454,
+          "width": 0.2211,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "One of the best polynomial-time-computable upper bounds for the independence number of a finite graph is the theta number, a graph parameter introduced by Lov\u00e1sz [58] to determine the Shannon capacity \u0398(C5) of the 5-cycle graph C5."
+    }
+  },
+  {
+    "entry_id": "ap-completely-positive-independence-number",
+    "name": "Completely Positive Formulation of the Independence Number",
+    "aliases": [
+      "Theorem 3.1",
+      "Copositive/completely positive formulation of alpha(G)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Conic Optimization",
+      "Combinatorial Optimization",
+      "Graph Theory",
+      "math.OC",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "05C69"
+    ],
+    "statement_summary": "For any finite graph G = (V, E), theta(G, PSD(V)) >= theta(G, PSD(V) cap NN(V)) >= theta(G, C(V)) = alpha(G), where C(V) = cone{f tensor f : f >= 0} is the cone of completely positive matrices. Moreover, using the Boolean-quadratic cone BQC(V) = cone{f tensor f : f in {0,1}^V} subseteq C(V), one also has theta(G, BQC(V)) = alpha(G).",
+    "originators": [
+      "Etienne de Klerk",
+      "Dmitrii V. Pasechnik",
+      "Theodore S. Motzkin",
+      "Ernst G. Straus"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "De Klerk and Pasechnik (2002) observed that the Motzkin\u2013Straus theorem (1965) implies theta(G, C(V)) = alpha(G).",
+    "related_entries": [
+      "Lov\u00e1sz Theta Number",
+      "Completely Positive Formulation for Distance-Avoiding Sets",
+      "Conic Optimization and Semidefinite Programming Duality"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "E. de Klerk and D. V. Pasechnik, Approximation of the stability number of a graph via copositive programming, SIAM J. Optim., 12 (2002), pp. 875\u2013892, https://doi.org/10.1137/S1052623401383248.",
+        "authors": "E. de Klerk and D. V. Pasechnik",
+        "year": 2002,
+        "title": "Approximation of the stability number of a graph via copositive programming",
+        "doi_or_arxiv": "10.1137/S1052623401383248",
+        "role": "origin"
+      },
+      {
+        "citation_text": "T. S. Motzkin and E. G. Straus, Maxima for graphs and a new proof of a theorem of Tur\u00e1n, Canadian J. Math., 17 (1965), pp. 533\u2013540, https://doi.org/10.4153/CJM-1965-053-6.",
+        "authors": "T. S. Motzkin and E. G. Straus",
+        "year": 1965,
+        "title": "Maxima for graphs and a new proof of a theorem of Tur\u00e1n",
+        "doi_or_arxiv": "10.4153/CJM-1965-053-6",
+        "role": "related"
+      },
+      {
+        "citation_text": "M. M. Deza and M. Laurent, Geometry of cuts and metrics, vol. 15 of Algorithms and Combinatorics, Springer-Verlag, Berlin, 1997, https://doi.org/10.1007/978-3-642-04295-9.",
+        "authors": "M. M. Deza and M. Laurent",
+        "year": 1997,
+        "title": "Geometry of cuts and metrics",
+        "doi_or_arxiv": "10.1007/978-3-642-04295-9",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2119,
+        "width": 0.5929,
+        "height": 0.0327
+      },
+      "rects": [
+        {
+          "x": 0.3876,
+          "y": 0.2119,
+          "width": 0.409,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.227,
+          "width": 0.4477,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "De Klerk and Pasechnik [26] observed that a theorem of Motzkin and Straus [64] implies that \u03d1(G, C(V )) equals \u03b1(G)",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2977,
+            "y": 0.8095,
+            "width": 0.4458,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.6006,
+              "y": 0.8095,
+              "width": 0.1428,
+              "height": 0.0163
+            },
+            {
+              "x": 0.2977,
+              "y": 0.8246,
+              "width": 0.1615,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-completely-positive-independence-number"
+        },
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2037,
+            "y": 0.8094,
+            "width": 0.5865,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.6006,
+              "y": 0.8094,
+              "width": 0.1896,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.8245,
+              "width": 0.2555,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Completely Positive Formulation of the Independence Number"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4893,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.4893,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-completely-positive-distance-avoiding-sets",
+    "name": "Completely Positive Formulation for Distance-Avoiding Sets",
+    "aliases": [
+      "Theorem 3.2",
+      "Infinite-dimensional completely positive formulation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Conic Optimization",
+      "Discrete Geometry",
+      "Harmonic Analysis",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "52C10",
+      "46N10"
+    ],
+    "statement_summary": "For compact locally independent graphs such as G(S^{n-1}, {pi/2}), theta(G, C(V)) = theta(G, BQC(V)) = alpha_omega(G). For translation-invariant distance graphs G(R^n, D) with closed D subseteq (0, infinity), theta(G(R^n, D), C(R^n)) = theta(G(R^n, D), BQC(R^n)) = alpha_{\\bar\\delta}(G(R^n, D)).",
+    "originators": [
+      "Evan DeCorte",
+      "Fernando M\u00e1rio de Oliveira Filho",
+      "Frank Vallentin"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved by DeCorte, de Oliveira Filho, and Vallentin (2022) using Choquet theory and density-point arguments. Castro-Silva (2021) gave an alternative proof on the sphere via finite-rank approximation and supersaturation. The PSD relaxation theta(G(R^n, D), PSD(R^n)) was earlier introduced by de Oliveira Filho and Vallentin (2010).",
+    "related_entries": [
+      "Completely Positive Formulation of the Independence Number",
+      "Kalai's Double Cap Conjecture",
+      "Erd\u0151s's Conjecture on Measurable One-Avoiding Sets"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "E. DeCorte, F. M. de Oliveira Filho, and F. Vallentin, Complete positivity and distance-avoiding sets, Math. Program., 191 (2022), pp. 487\u2013558, https://doi.org/10.1007/s10107-020-01562-6.",
+        "authors": "E. DeCorte, F. M. de Oliveira Filho, and F. Vallentin",
+        "year": 2022,
+        "title": "Complete positivity and distance-avoiding sets",
+        "doi_or_arxiv": "10.1007/s10107-020-01562-6",
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. M. de Oliveira Filho and F. Vallentin, Fourier analysis, linear programming, and densities of distance avoiding sets in R^n, J. Eur. Math. Soc. (JEMS), 12 (2010), pp. 1417\u20131428, https://doi.org/10.4171/JEMS/236.",
+        "authors": "F. M. de Oliveira Filho and F. Vallentin",
+        "year": 2010,
+        "title": "Fourier analysis, linear programming, and densities of distance avoiding sets in R^n",
+        "doi_or_arxiv": "10.4171/JEMS/236",
+        "role": "related"
+      },
+      {
+        "citation_text": "D. Castro-Silva, Extremal sets with forbidden configurations and the independence ratio of geometric hypergraphs, dissertation, University of Cologne, 2021.",
+        "authors": "D. Castro-Silva",
+        "year": 2021,
+        "title": "Extremal sets with forbidden configurations and the independence ratio of geometric hypergraphs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3291,
+        "width": 0.5922,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.3291,
+          "width": 0.5922,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3449,
+          "width": 0.0373,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2746,
+          "y": 0.3635,
+          "width": 0.4506,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 3.2 (Theorem 6.3 and Theorem 7.3 in [35]). If D \u2286 (0, \u221e) is closed, then \u03d1(G(R n , D), C(R n )) = \u03d1(G(R n , D), BQC(R n )) = \u03b1\u03b4\u00af(G(R n , D)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3298,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3298,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.3035,
+            "y": 0.3037,
+            "width": 0.054,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3035,
+              "y": 0.3037,
+              "width": 0.054,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lasserre-hierarchy",
+    "name": "Lasserre Hierarchy for 0/1 Polynomial Optimization",
+    "aliases": [
+      "Lasserre bound",
+      "Sum-of-squares/moment hierarchy"
+    ],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Semidefinite Programming",
+      "Polynomial Optimization",
+      "Combinatorial Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "90C23"
+    ],
+    "statement_summary": "A sequence of semidefinite programs las_t(G) indexed by step t >= 1 using combinatorial moment matrices M_t(y) in PSD(I_t) over independent sets of size at most t. It starts at las_1(G) = theta'(G), is monotonically nonincreasing, and converges in finitely many steps to the independence number alpha(G), with exactness las_t(G) = alpha(G) for all t >= alpha(G).",
+    "originators": [
+      "Jean B. Lasserre"
+    ],
+    "year_formulated": 2001,
+    "resolution_details": "Finite convergence was proved by Lasserre (2001) using Putinar's Positivstellensatz (1993), and a combinatorial proof for the graph independence number via M\u00f6bius inversion was given by Laurent (2003).",
+    "related_entries": [
+      "Putinar's Positivstellensatz",
+      "Lov\u00e1sz Theta Number",
+      "Lasserre Hierarchy for Topological Packing Graphs"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "J. B. Lasserre, An explicit exact SDP relaxation for nonlinear 0-1 programs, in Integer programming and combinatorial optimization (Utrecht, 2001), vol. 2081 of Lecture Notes in Comput. Sci., Springer, Berlin, 2001, pp. 293\u2013303, https://doi.org/10.1007/3-540-45535-3_23.",
+        "authors": "J. B. Lasserre",
+        "year": 2001,
+        "title": "An explicit exact SDP relaxation for nonlinear 0-1 programs",
+        "doi_or_arxiv": "10.1007/3-540-45535-3_23",
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Laurent, A comparison of the Sherali-Adams, Lov\u00e1sz-Schrijver, and Lasserre relaxations for 0-1 programming, Math. Oper. Res., 28 (2003), pp. 470\u2013496, https://doi.org/10.1287/moor.28.3.470.16391.",
+        "authors": "M. Laurent",
+        "year": 2003,
+        "title": "A comparison of the Sherali-Adams, Lov\u00e1sz-Schrijver, and Lasserre relaxations for 0-1 programming",
+        "doi_or_arxiv": "10.1287/moor.28.3.470.16391",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Putinar, Positive polynomials on compact semi-algebraic sets, Indiana Univ. Math. J., 42 (1993), pp. 969\u2013984, https://doi.org/10.1512/iumj.1993.42.42045.",
+        "authors": "M. Putinar",
+        "year": 1993,
+        "title": "Positive polynomials on compact semi-algebraic sets",
+        "doi_or_arxiv": "10.1512/iumj.1993.42.42045",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2037,
+        "y": 0.5138,
+        "width": 0.5921,
+        "height": 0.0471
+      },
+      "rects": [
+        {
+          "x": 0.5138,
+          "y": 0.5138,
+          "width": 0.282,
+          "height": 0.0163
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5282,
+          "width": 0.5866,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5433,
+          "width": 0.5302,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The Lasserre hierarchy was introduced by Lasserre in [51]. He proved that it converges in finitely many steps using Putinar\u2019s Positivstellensatz [70], a powerful result in real algebraic geometry.",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4684,
+            "width": 0.5867,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.4749,
+              "y": 0.4684,
+              "width": 0.3155,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4836,
+              "width": 0.068,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Lasserre Hierarchy for 0/1 Polynomial Optimization"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-putinar-positivstellensatz",
+    "name": "Putinar's Positivstellensatz",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Real Algebraic Geometry",
+      "Polynomial Optimization",
+      "math.AG",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "14P10",
+      "90C23"
+    ],
+    "statement_summary": "A representation theorem for positive polynomials on compact semi-algebraic sets, cited as the key tool used by Lasserre (2001) to prove finite convergence of the Lasserre SDP hierarchy for 0/1 polynomial optimization.",
+    "originators": [
+      "Mihai Putinar"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": null,
+    "related_entries": [
+      "Lasserre Hierarchy for 0/1 Polynomial Optimization"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "M. Putinar, Positive polynomials on compact semi-algebraic sets, Indiana Univ. Math. J., 42 (1993), pp. 969\u2013984, https://doi.org/10.1512/iumj.1993.42.42045.",
+        "authors": "M. Putinar",
+        "year": 1993,
+        "title": "Positive polynomials on compact semi-algebraic sets",
+        "doi_or_arxiv": "10.1512/iumj.1993.42.42045",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2037,
+        "y": 0.5287,
+        "width": 0.5866,
+        "height": 0.0321
+      },
+      "rects": [
+        {
+          "x": 0.3473,
+          "y": 0.5287,
+          "width": 0.443,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5433,
+          "width": 0.5302,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "He proved that it converges in finitely many steps using Putinar\u2019s Positivstellensatz [70], a powerful result in real algebraic geometry.",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2037,
+            "y": 0.5289,
+            "width": 0.5866,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.7528,
+              "y": 0.5289,
+              "width": 0.0375,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.544,
+              "width": 0.1697,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Putinar's Positivstellensatz"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3298,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3298,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.3724,
+            "y": 0.5289,
+            "width": 0.054,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3724,
+              "y": 0.5289,
+              "width": 0.054,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lasserre-hierarchy-topological-packing",
+    "name": "Lasserre Hierarchy for Topological Packing Graphs",
+    "aliases": [
+      "Theorem 3.3",
+      "de Laat\u2013Vallentin SDP hierarchy"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Conic Optimization",
+      "Semidefinite Programming",
+      "Discrete Geometry",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "52C17"
+    ],
+    "statement_summary": "If G is a compact topological packing graph, its generalized Lasserre bounds (obtained by replacing positive semidefinite matrices with continuous positive kernels in the dual SDP) satisfy las_1(G) >= las_2(G) >= ... >= las_{alpha(G)}(G) = alpha(G).",
+    "originators": [
+      "David de Laat",
+      "Frank Vallentin"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "For the kissing number graph G(S^{n-1}, (0, pi/3)), las_1 coincides with the Delsarte\u2013Goethals\u2013Seidel LP bound (Bachoc\u2013Nebe\u2013de Oliveira Filho\u2013Vallentin, 2009), and las_2 was computed by de Laat, Leijenhorst, and de Muinck Keizer (2024). Cohn and Salmon (2021) defined the Euclidean limit for sphere packing G(R^n, (0, 1)), showing convergence as t -> infinity and recovering the Cohn\u2013Elkies bound at t = 1.",
+    "related_entries": [
+      "Lasserre Hierarchy for 0/1 Polynomial Optimization",
+      "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound",
+      "Cohn\u2013Elkies Linear Programming Bound",
+      "Kissing Number Problem",
+      "Optimality and Uniqueness of the D4 Root System"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "D. de Laat and F. Vallentin, A semidefinite programming hierarchy for packing problems in discrete geometry, Math. Program., 151 (2015), pp. 529\u2013553, https://doi.org/10.1007/s10107-014-0843-4.",
+        "authors": "D. de Laat and F. Vallentin",
+        "year": 2015,
+        "title": "A semidefinite programming hierarchy for packing problems in discrete geometry",
+        "doi_or_arxiv": "10.1007/s10107-014-0843-4",
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. Cohn and A. Salmon, Sphere packing bounds via rescaling, 2021, https://arxiv.org/abs/2108.10936.",
+        "authors": "H. Cohn and A. Salmon",
+        "year": 2021,
+        "title": "Sphere packing bounds via rescaling",
+        "doi_or_arxiv": "arXiv:2108.10936",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2467,
+        "width": 0.4727,
+        "height": 0.039
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.2467,
+          "width": 0.4727,
+          "height": 0.0165
+        },
+        {
+          "x": 0.3347,
+          "y": 0.2681,
+          "width": 0.3305,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.3. If G be a compact topological packing graph, then las1(G) \u2265 las2(G) \u2265 . . . \u2265 las\u03b1(G)(G) = \u03b1(G).",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2469,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.2469,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-delsarte-goethals-seidel-bound",
+    "name": "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound",
+    "aliases": [
+      "DGS bound",
+      "Two-point bound for kissing numbers"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Linear Programming Bounds",
+      "Spherical Codes",
+      "Discrete Geometry",
+      "math.OC",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "90C05",
+      "94B65"
+    ],
+    "statement_summary": "A linear programming upper bound on the kissing number alpha(G(S^{n-1}, (0, pi/3))) minimizing lambda over f_0, f_1, ... >= 0 with sum f_k = lambda - 1 and sum f_k P_k^n(t) <= -1 for all t in [-1, 1/2], where P_k^n are normalized Gegenbauer/Jacobi polynomials. It coincides with the first step las_1 of the Lasserre hierarchy for the kissing number graph.",
+    "originators": [
+      "Philippe Delsarte",
+      "Jean-Marie Goethals",
+      "Johan J. Seidel"
+    ],
+    "year_formulated": 1977,
+    "resolution_details": "Used by Odlyzko and Sloane (1979) and Levenshtein (1979) to solve the kissing number problem in dimensions 8 and 24, and combined with geometric arguments by Musin (2008) to solve dimension 4.",
+    "related_entries": [
+      "Kissing Number Problem",
+      "Schoenberg's Characterization of Positive Definite Functions on Spheres",
+      "Lasserre Hierarchy for Topological Packing Graphs",
+      "Bachoc\u2013Vallentin Three-Point Semidefinite Programming Bound"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "P. Delsarte, J. M. Goethals, and J. J. Seidel, Spherical codes and designs, Geometriae Dedicata, 6 (1977), pp. 363\u2013388, https://doi.org/10.1007/bf03187604.",
+        "authors": "P. Delsarte, J. M. Goethals, and J. J. Seidel",
+        "year": 1977,
+        "title": "Spherical codes and designs",
+        "doi_or_arxiv": "10.1007/bf03187604",
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Delsarte, An algebraic approach to the association schemes of coding theory, Philips Res. Rep. Suppl., (1973), pp. vi+97.",
+        "authors": "P. Delsarte",
+        "year": 1973,
+        "title": "An algebraic approach to the association schemes of coding theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "A. M. Odlyzko and N. J. A. Sloane, New bounds on the number of unit spheres that can touch a unit sphere in n dimensions, J. Combin. Theory Ser. A, 26 (1979), pp. 210\u2013214, https://doi.org/10.1016/0097-3165(79)90074-8.",
+        "authors": "A. M. Odlyzko and N. J. A. Sloane",
+        "year": 1979,
+        "title": "New bounds on the number of unit spheres that can touch a unit sphere in n dimensions",
+        "doi_or_arxiv": "10.1016/0097-3165(79)90074-8",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V. I. Levenshtein, Boundaries for packings in n-dimensional Euclidean space, Dokl. Akad. Nauk SSSR, 245 (1979), pp. 1299\u20131303.",
+        "authors": "V. I. Levenshtein",
+        "year": 1979,
+        "title": "Boundaries for packings in n-dimensional Euclidean space",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3233,
+        "width": 0.5931,
+        "height": 0.0472
+      },
+      "rects": [
+        {
+          "x": 0.3338,
+          "y": 0.3233,
+          "width": 0.4631,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3378,
+          "width": 0.5921,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3529,
+          "width": 0.0282,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The first step coincides with the Delsarte-Goethals-Seidel linear programming bound [38] as first realized by Bachoc, Nebe, Oliveira, and Vallentin [3].",
+      "fields": {
+        "entry_id": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3018,
+            "y": 0.3234,
+            "width": 0.4486,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.5708,
+              "y": 0.3234,
+              "width": 0.1796,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3018,
+              "y": 0.3385,
+              "width": 0.0485,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-delsarte-goethals-seidel-bound"
+        },
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3234,
+            "width": 0.5931,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.5708,
+              "y": 0.3234,
+              "width": 0.2261,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.3385,
+              "width": 0.1465,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2469,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.2469,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-cohn-elkies-lp-bound",
+    "name": "Cohn\u2013Elkies Linear Programming Bound",
+    "aliases": [
+      "Cohn\u2013Elkies bound",
+      "Two-point bound for sphere packing"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Linear Programming Bounds",
+      "Sphere Packing",
+      "Fourier Analysis",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "42B10",
+      "90C05"
+    ],
+    "statement_summary": "A two-point linear programming upper bound on the sphere-packing density alpha_Delta(G(R^n, (0, 1))) that coincides with the first step of the Euclidean limit of the Lasserre hierarchy (Cohn\u2013Salmon, 2021).",
+    "originators": [
+      "Henry Cohn",
+      "Noam Elkies"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Known to be tight in dimensions 1, 8 (Viazovska, 2017), and 24 (Cohn, Kumar, Miller, Radchenko, and Viazovska, 2017). Three-point SDP bounds improving upon it in dimensions 4\u20137 and 9\u201316 were computed by Cohn, de Laat, and Salmon (2022).",
+    "related_entries": [
+      "Sphere Packing Problem",
+      "Sphere Packing Theorems in Dimensions 8 and 24",
+      "Conjecture on Tightness of the Cohn\u2013Elkies Bound",
+      "Lasserre Hierarchy for Topological Packing Graphs"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "H. Cohn and N. Elkies, New upper bounds on sphere packings. I, Ann. of Math. (2), 157 (2003), pp. 689\u2013714, https://doi.org/10.4007/annals.2003.157.689.",
+        "authors": "H. Cohn and N. Elkies",
+        "year": 2003,
+        "title": "New upper bounds on sphere packings. I",
+        "doi_or_arxiv": "10.4007/annals.2003.157.689",
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. Cohn, D. de Laat, and A. Salmon, Three-point bounds for sphere packing, 2022, https://arxiv.org/abs/2206.15373.",
+        "authors": "H. Cohn, D. de Laat, and A. Salmon",
+        "year": 2022,
+        "title": "Three-point bounds for sphere packing",
+        "doi_or_arxiv": "arXiv:2206.15373",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3836,
+        "width": 0.5922,
+        "height": 0.0616
+      },
+      "rects": [
+        {
+          "x": 0.4924,
+          "y": 0.3836,
+          "width": 0.3035,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3982,
+          "width": 0.5921,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4138,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4291,
+          "width": 0.0604,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "They showed that the first step coincides with the Cohn\u2013Elkies linear programming bound [19], and that for each t, the Euclidean limit of the t-th step provides an upper bound on the sphere-packing density.",
+      "fields": {
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2742,
+            "y": 0.3987,
+            "width": 0.293,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2742,
+              "y": 0.3987,
+              "width": 0.293,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Cohn\u2013Elkies Linear Programming Bound"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2469,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.2469,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-bochner-invariant-positive-kernels",
+    "name": "Bochner's Theorem for Invariant Positive Kernels",
+    "aliases": [
+      "Theorem 4.1",
+      "Peter\u2013Weyl parametrization of invariant positive kernels"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Harmonic Analysis",
+      "Representation Theory",
+      "Invariant Semidefinite Programming",
+      "math.FA",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "43A35",
+      "22E46",
+      "90C22"
+    ],
+    "statement_summary": "For a compact matrix group Gamma acting transitively on V with Haar measure mu and a Peter\u2013Weyl complete orthonormal basis e_{k,i,l} of L^2(V), every Gamma-invariant positive kernel A in PSD(V)^Gamma can be expanded in L^2 as A(x, y) = sum_{k=0}^infinity <F_k, Z_k(x, y)>, where each matrix-valued Fourier coefficient F_k is Hermitian positive semidefinite.",
+    "originators": [
+      "Salomon Bochner"
+    ],
+    "year_formulated": 1941,
+    "resolution_details": "Forms the theoretical backbone for symmetry reduction of infinite-dimensional invariant semidefinite programs (surveyed by Bachoc, Gijswijt, Schrijver, and Vallentin, 2012).",
+    "related_entries": [
+      "Schoenberg's Characterization of Positive Definite Functions on Spheres",
+      "Bachoc\u2013Vallentin Three-Point Semidefinite Programming Bound"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "S. Bochner, Hilbert distances and positive definite functions, Ann. of Math. (2), 42 (1941), pp. 647\u2013656, https://doi.org/10.2307/1969252.",
+        "authors": "S. Bochner",
+        "year": 1941,
+        "title": "Hilbert distances and positive definite functions",
+        "doi_or_arxiv": "10.2307/1969252",
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Bachoc, D. C. Gijswijt, A. Schrijver, and F. Vallentin, Invariant semidefinite programs, in Handbook on semidefinite, conic and polynomial optimization, vol. 166, Springer, New York, 2012, pp. 219\u2013269, https://doi.org/10.1007/978-1-4614-0769-0_9.",
+        "authors": "C. Bachoc, D. C. Gijswijt, A. Schrijver, and F. Vallentin",
+        "year": 2012,
+        "title": "Invariant semidefinite programs",
+        "doi_or_arxiv": "10.1007/978-1-4614-0769-0_9",
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.2037,
+        "y": 0.6644,
+        "width": 0.5923,
+        "height": 0.0472
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.6644,
+          "width": 0.5727,
+          "height": 0.0175
+        },
+        {
+          "x": 0.2037,
+          "y": 0.6795,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.694,
+          "width": 0.3468,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The complete orthonormal system ek,i,l of the Peter-Weyl theorem is very useful to characterize \u0393-invariant, positive kernels. This is the content of the following theorem which essentially is due to Bochner [9].",
+      "fields": {
+        "entry_id": {
+          "page_number": 14,
+          "box": {
+            "x": 0.3162,
+            "y": 0.6797,
+            "width": 0.2114,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3162,
+              "y": 0.6797,
+              "width": 0.2114,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-bochner-invariant-positive-kernels"
+        },
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.4054,
+            "y": 0.3662,
+            "width": 0.0644,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4054,
+              "y": 0.3662,
+              "width": 0.0644,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 14,
+          "box": {
+            "x": 0.2427,
+            "y": 0.8548,
+            "width": 0.0636,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2427,
+              "y": 0.8548,
+              "width": 0.0636,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-schoenberg-positive-definite-spheres",
+    "name": "Schoenberg's Characterization of Positive Definite Functions on Spheres",
+    "aliases": [
+      "Schoenberg's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Harmonic Analysis",
+      "Spherical Harmonics",
+      "Conic Optimization",
+      "math.FA",
+      "math.CA"
+    ],
+    "msc2020_codes": [
+      "43A35",
+      "33C45"
+    ],
+    "statement_summary": "A symmetric kernel A in L^2_{sym}(S^{n-1} x S^{n-1}) is O(n)-invariant, continuous, and positive if and only if A(x, y) = sum_{k=0}^infinity f_k P_k^n(x . y) for nonnegative scalars f_k with sum f_k < infinity, where P_k^n are the normalized orthogonal (Jacobi/Gegenbauer/ultraspherical) polynomials with respect to (1 - t^2)^{(n-3)/2} dt.",
+    "originators": [
+      "Isaac J. Schoenberg"
+    ],
+    "year_formulated": 1942,
+    "resolution_details": "Serves as the key technical tool transforming the SDP defining las_1(G(S^{n-1}, (0, pi/3))) into the Delsarte\u2013Goethals\u2013Seidel linear programming bound.",
+    "related_entries": [
+      "Bochner's Theorem for Invariant Positive Kernels",
+      "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "I. J. Schoenberg, Positive definite functions on spheres, Duke Math. J., 9 (1942), pp. 96\u2013108.",
+        "authors": "I. J. Schoenberg",
+        "year": 1942,
+        "title": "Positive definite functions on spheres",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4754,
+        "width": 0.592,
+        "height": 0.1234
+      },
+      "rects": [
+        {
+          "x": 0.5948,
+          "y": 0.4754,
+          "width": 0.184,
+          "height": 0.0205
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4917,
+          "width": 0.592,
+          "height": 0.0183
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5045,
+          "width": 0.4887,
+          "height": 0.0216
+        },
+        {
+          "x": 0.483,
+          "y": 0.5151,
+          "width": 0.0302,
+          "height": 0.0129
+        },
+        {
+          "x": 0.4795,
+          "y": 0.5317,
+          "width": 0.03,
+          "height": 0.033
+        },
+        {
+          "x": 0.4078,
+          "y": 0.5428,
+          "width": 0.1844,
+          "height": 0.0195
+        },
+        {
+          "x": 0.5323,
+          "y": 0.5511,
+          "width": 0.0135,
+          "height": 0.0129
+        },
+        {
+          "x": 0.4795,
+          "y": 0.5631,
+          "width": 0.0302,
+          "height": 0.0129
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5825,
+          "width": 0.0482,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "A kernel A \u2208 L 2 sym(S n\u22121 \u00d7 S n\u22121 ) is O(n)-invariant, continuous, and positive if and only if there are nonnegative numbers f0, f1, . . . so that the series P\u221e k=0 fk converges and so that A(x, y) = X\u221e k=0 fkP n k (x \u00b7 y) holds.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4754,
+            "width": 0.592,
+            "height": 0.0869
+          },
+          "rects": [
+            {
+              "x": 0.5948,
+              "y": 0.4754,
+              "width": 0.184,
+              "height": 0.0205
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4917,
+              "width": 0.4391,
+              "height": 0.0183
+            },
+            {
+              "x": 0.6788,
+              "y": 0.4936,
+              "width": 0.1168,
+              "height": 0.0162
+            },
+            {
+              "x": 0.394,
+              "y": 0.5087,
+              "width": 0.0291,
+              "height": 0.0162
+            },
+            {
+              "x": 0.4658,
+              "y": 0.5045,
+              "width": 0.0658,
+              "height": 0.0216
+            },
+            {
+              "x": 0.483,
+              "y": 0.5151,
+              "width": 0.0302,
+              "height": 0.0129
+            },
+            {
+              "x": 0.4078,
+              "y": 0.5446,
+              "width": 0.0565,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "A symmetric kernel A in L^2_{sym}(S^{n-1} x S^{n-1}) is O(n)-invariant, continuous, and positive if and only if A(x, y) = sum_{k=0}^infinity f_k P_k^n(x . y) for nonnegative scalars f_k with sum f_k < infinity, where P_k^n are the normalized orthogonal (Jacobi/Gegenbauer/ultraspherical) polynomials with respect to (1 - t^2)^{(n-3)/2} dt."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-bachoc-vallentin-three-point-bound",
+    "name": "Bachoc\u2013Vallentin Three-Point Semidefinite Programming Bound",
+    "aliases": [
+      "Three-point bound for kissing numbers"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Semidefinite Programming",
+      "Harmonic Analysis",
+      "Discrete Geometry",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "90C22",
+      "52C17"
+    ],
+    "statement_summary": "By characterizing the cone PSD(S^{n-1})^{O(n-1)} via multivariate orthogonal polynomials Y_k^n(u, v, t), Bachoc and Vallentin obtained a semidefinite programming upper bound on the kissing number alpha(G(S^{n-1}, (0, pi/3))) incorporating three-point distance constraints.",
+    "originators": [
+      "Christine Bachoc",
+      "Frank Vallentin"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Inspired by Schrijver's (2005) three-point bound for binary error-correcting codes, which Laurent (2007) showed lies between the first and second steps of the Lasserre hierarchy. Improved implementations by Mittelmann\u2013Vallentin (2010), Machado\u2013de Oliveira Filho (2018), and Leijenhorst\u2013de Laat (2024) produced most current record upper bounds for kissing numbers in dimensions 5\u201323.",
+    "related_entries": [
+      "Kissing Number Problem",
+      "Delsarte\u2013Goethals\u2013Seidel Linear Programming Bound",
+      "Lasserre Hierarchy for Topological Packing Graphs"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "C. Bachoc and F. Vallentin, New upper bounds for kissing numbers from semidefinite programming, J. Amer. Math. Soc., 21 (2008), pp. 909\u2013924, https://doi.org/10.1090/S0894-0347-07-00589-9.",
+        "authors": "C. Bachoc and F. Vallentin",
+        "year": 2008,
+        "title": "New upper bounds for kissing numbers from semidefinite programming",
+        "doi_or_arxiv": "10.1090/S0894-0347-07-00589-9",
+        "role": "origin"
+      },
+      {
+        "citation_text": "A. Schrijver, New code upper bounds from the Terwilliger algebra and semidefinite programming, IEEE Trans. Inform. Theory, 51 (2005), pp. 2859\u20132866, https://doi.org/10.1109/TIT.2005.851748.",
+        "authors": "A. Schrijver",
+        "year": 2005,
+        "title": "New code upper bounds from the Terwilliger algebra and semidefinite programming",
+        "doi_or_arxiv": "10.1109/TIT.2005.851748",
+        "role": "related"
+      },
+      {
+        "citation_text": "N. Leijenhorst and D. de Laat, Solving clustered low-rank semidefinite programs arising from polynomial optimization, Math. Program. Comput., 16 (2024), pp. 503\u2013534, https://doi.org/10.1007/s12532-024-00264-w.",
+        "authors": "N. Leijenhorst and D. de Laat",
+        "year": 2024,
+        "title": "Solving clustered low-rank semidefinite programs arising from polynomial optimization",
+        "doi_or_arxiv": "10.1007/s12532-024-00264-w",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4912,
+        "width": 0.5932,
+        "height": 0.0488
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.4912,
+          "width": 0.5737,
+          "height": 0.0187
+        },
+        {
+          "x": 0.2037,
+          "y": 0.508,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5238,
+          "width": 0.2958,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "The characterization of the cone PSD(S n\u22121 ) O(n\u22121) leads to the three-point bound for the kissing number by Bachoc and Vallentin [4] where constraints on the three point distribution are taken into account.",
+      "fields": {
+        "entry_id": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2037,
+            "y": 0.5087,
+            "width": 0.592,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.3918,
+              "y": 0.5087,
+              "width": 0.1587,
+              "height": 0.0162
+            },
+            {
+              "x": 0.753,
+              "y": 0.5087,
+              "width": 0.0427,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.5238,
+              "width": 0.0436,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-bachoc-vallentin-three-point-bound"
+        },
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2648,
+            "y": 0.554,
+            "width": 0.0698,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2648,
+              "y": 0.554,
+              "width": 0.0698,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-d4-root-system-uniqueness",
+    "name": "Optimality and Uniqueness of the D4 Root System",
+    "aliases": [
+      "Four-dimensional kissing number theorem",
+      "Uniqueness of the 24-cell kissing configuration"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Semidefinite Programming",
+      "Discrete Geometry",
+      "Spherical Codes",
+      "math.OC",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "90C22"
+    ],
+    "statement_summary": "The kissing number in dimension 4 is 24, and the configuration of 24 points arising from the D4 root system (equivalently the 24-cell) is the unique optimal kissing configuration in R^4 up to orthogonal transformations.",
+    "originators": [
+      "Oleg R. Musin",
+      "David de Laat",
+      "Nando M. Leijenhorst",
+      "Willem H. H. de Muinck Keizer"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Optimality (kissing number 24) was first announced by Musin in 2004 (published 2008) combining the Delsarte\u2013Goethals\u2013Seidel LP bound with geometric arguments. In 2024, de Laat, Leijenhorst, and de Muinck Keizer proved las_2(G(S^3, (0, pi/3))) = 24, establishing uniqueness up to orthogonal transformations.",
+    "related_entries": [
+      "Kissing Number Problem",
+      "Lasserre Hierarchy for Topological Packing Graphs"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "O. R. Musin, The kissing number in four dimensions, Ann. of Math. (2), 168 (2008), pp. 1\u201332, https://doi.org/10.4007/annals.2008.168.1.",
+        "authors": "O. R. Musin",
+        "year": 2008,
+        "title": "The kissing number in four dimensions",
+        "doi_or_arxiv": "10.4007/annals.2008.168.1",
+        "role": "origin"
+      },
+      {
+        "citation_text": "D. de Laat, N. M. Leijenhorst, and W. H. H. de Muinck Keizer, Optimality and uniqueness of the D4 root system, 2024, https://arxiv.org/abs/2404.18794.",
+        "authors": "D. de Laat, N. M. Leijenhorst, and W. H. H. de Muinck Keizer",
+        "year": 2024,
+        "title": "Optimality and uniqueness of the D4 root system",
+        "doi_or_arxiv": "arXiv:2404.18794",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7826,
+        "width": 0.5923,
+        "height": 0.0622
+      },
+      "rects": [
+        {
+          "x": 0.4146,
+          "y": 0.7826,
+          "width": 0.3811,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7957,
+          "width": 0.5923,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8121,
+          "width": 0.587,
+          "height": 0.0181
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8271,
+          "width": 0.498,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "More recently, de Laat, Leijenhorst, and de Muinck Keizer [30] proved that las2(G(S 3 ,(0, \u03c0/3))) = 24. This allowed them to establish that the configuration of 24 points arising from the D4 root system (or equivalently from the 24-cell) is unique, up to orthogonal transformations.",
+      "fields": {
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2857,
+            "y": 0.7977,
+            "width": 0.054,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2857,
+              "y": 0.7977,
+              "width": 0.054,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2037,
+            "y": 0.7524,
+            "width": 0.587,
+            "height": 0.0924
+          },
+          "rects": [
+            {
+              "x": 0.513,
+              "y": 0.7524,
+              "width": 0.1856,
+              "height": 0.0164
+            },
+            {
+              "x": 0.681,
+              "y": 0.7826,
+              "width": 0.0327,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2408,
+              "y": 0.8126,
+              "width": 0.5499,
+              "height": 0.0175
+            },
+            {
+              "x": 0.2037,
+              "y": 0.8271,
+              "width": 0.498,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "The kissing number in dimension 4 is 24, and the configuration of 24 points arising from the D4 root system (equivalently the 24-cell) is the unique optimal kissing configuration in R^4 up to orthogonal transformations."
+        },
+        "year_formulated": {
+          "page_number": 18,
+          "box": {
+            "x": 0.5522,
+            "y": 0.1629,
+            "width": 0.0436,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5522,
+              "y": 0.1629,
+              "width": 0.0436,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "2004"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-sphere-packing-problem",
+    "name": "Sphere Packing Problem",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Conic Optimization",
+      "math.MG",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "90C22"
+    ],
+    "statement_summary": "Asks for the highest possible upper density alpha_Delta(G(R^n, (0, 1))) of packings of non-overlapping congruent spheres of radius 1/2 in n-dimensional Euclidean space R^n.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Resolved in dimensions 1, 3 (Kepler conjecture, Hales 2005/2017), 8 (Viazovska 2017), and 24 (Cohn\u2013Kumar\u2013Miller\u2013Radchenko\u2013Viazovska 2017). Three-point SDP bounds recently improved upper bounds in dimensions 4\u20137 and 9\u201316 (Cohn\u2013de Laat\u2013Salmon 2022).",
+    "related_entries": [
+      "Kepler Conjecture",
+      "Sphere Packing Theorems in Dimensions 8 and 24",
+      "Cohn\u2013Elkies Linear Programming Bound",
+      "Conjecture on Tightness of the Cohn\u2013Elkies Bound"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "J. H. Conway and N. J. A. Sloane, Sphere packings, lattices and groups, vol. 290, Springer-Verlag, New York, third ed., 1999, https://doi.org/10.1007/978-1-4757-6568-7.",
+        "authors": "J. H. Conway and N. J. A. Sloane",
+        "year": 1999,
+        "title": "Sphere packings, lattices and groups",
+        "doi_or_arxiv": "10.1007/978-1-4757-6568-7",
+        "role": "survey"
+      },
+      {
+        "citation_text": "H. Cohn, D. de Laat, and A. Salmon, Three-point bounds for sphere packing, 2022, https://arxiv.org/abs/2206.15373.",
+        "authors": "H. Cohn, D. de Laat, and A. Salmon",
+        "year": 2022,
+        "title": "Three-point bounds for sphere packing",
+        "doi_or_arxiv": "arXiv:2206.15373",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2603,
+        "y": 0.2484,
+        "width": 0.5359,
+        "height": 0.0322
+      },
+      "rects": [
+        {
+          "x": 0.5602,
+          "y": 0.2484,
+          "width": 0.2356,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2603,
+          "y": 0.2623,
+          "width": 0.5359,
+          "height": 0.0183
+        }
+      ],
+      "target_text": "The independent sets in G(V, D) are the sets of centers of spheres in a packing of spheres of radius 1/2 in R n .",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2935,
+            "y": 0.234,
+            "width": 0.1749,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.2935,
+              "y": 0.234,
+              "width": 0.1749,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Sphere Packing Problem"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4018,
+            "y": 0.234,
+            "width": 0.0666,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4018,
+              "y": 0.234,
+              "width": 0.0666,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-sphere-packing-dimensions-8-24",
+    "name": "Sphere Packing Theorems in Dimensions 8 and 24",
+    "aliases": [
+      "Viazovska's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Harmonic Analysis",
+      "Linear Programming Bounds",
+      "math.MG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "11F11"
+    ],
+    "statement_summary": "Solutions of the sphere packing problem in Euclidean dimensions 8 and 24 establishing that the Cohn\u2013Elkies linear programming bound is tight in both dimensions.",
+    "originators": [
+      "Maryna S. Viazovska",
+      "Henry Cohn",
+      "Abhinav Kumar",
+      "Stephen D. Miller",
+      "Danylo Radchenko"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Dimension 8 was proved by Viazovska (2017), and dimension 24 by Cohn, Kumar, Miller, Radchenko, and Viazovska (2017), both via the Cohn\u2013Elkies linear programming bound.",
+    "related_entries": [
+      "Sphere Packing Problem",
+      "Cohn\u2013Elkies Linear Programming Bound",
+      "Conjecture on Tightness of the Cohn\u2013Elkies Bound"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "M. S. Viazovska, The sphere packing problem in dimension 8, Ann. of Math. (2), 185 (2017), pp. 991\u20131015, https://doi.org/10.4007/annals.2017.185.3.7.",
+        "authors": "M. S. Viazovska",
+        "year": 2017,
+        "title": "The sphere packing problem in dimension 8",
+        "doi_or_arxiv": "10.4007/annals.2017.185.3.7",
+        "role": "proof"
+      },
+      {
+        "citation_text": "H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, and M. Viazovska, The sphere packing problem in dimension 24, Ann. of Math. (2), 185 (2017), pp. 1017\u20131033, https://doi.org/10.4007/annals.2017.185.3.8.",
+        "authors": "H. Cohn, A. Kumar, S. D. Miller, D. Radchenko, and M. Viazovska",
+        "year": 2017,
+        "title": "The sphere packing problem in dimension 24",
+        "doi_or_arxiv": "10.4007/annals.2017.185.3.8",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3773,
+        "width": 0.5921,
+        "height": 0.0473
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.3773,
+          "width": 0.5921,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.393,
+          "width": 0.592,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4082,
+          "width": 0.3485,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "The Cohn\u2013Elkies linear programming bound (being a two-point bound) played a pivotal role in these improvements and, in particular, led to the solution of the sphere packing problem in dimensions 8 and 24.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4082,
+            "width": 0.3485,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.4082,
+              "width": 0.1115,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3963,
+              "y": 0.4082,
+              "width": 0.1558,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-sphere-packing-dimensions-8-24"
+        },
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4082,
+            "width": 0.3485,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.4082,
+              "width": 0.1115,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3774,
+              "y": 0.4082,
+              "width": 0.1748,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Sphere Packing Theorems in Dimensions 8 and 24"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-cohn-elkies-tightness-conjecture",
+    "name": "Conjecture on Tightness of the Cohn\u2013Elkies Bound",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sphere Packing",
+      "Linear Programming Bounds",
+      "math.MG",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "52C17",
+      "90C05"
+    ],
+    "statement_summary": "The Cohn\u2013Elkies linear programming bound for sphere packing density is known to be tight in dimensions 1, 8, and 24, is conjectured to be tight in dimension 2, and is conjectured not to be tight in all other dimensions.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open for dimension 2 and for all dimensions other than 1, 8, and 24.",
+    "related_entries": [
+      "Cohn\u2013Elkies Linear Programming Bound",
+      "Sphere Packing Problem",
+      "Sphere Packing Theorems in Dimensions 8 and 24"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "H. Cohn and N. Elkies, New upper bounds on sphere packings. I, Ann. of Math. (2), 157 (2003), pp. 689\u2013714, https://doi.org/10.4007/annals.2003.157.689.",
+        "authors": "H. Cohn and N. Elkies",
+        "year": 2003,
+        "title": "New upper bounds on sphere packings. I",
+        "doi_or_arxiv": "10.4007/annals.2003.157.689",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4384,
+        "width": 0.592,
+        "height": 0.0615
+      },
+      "rects": [
+        {
+          "x": 0.7103,
+          "y": 0.4384,
+          "width": 0.0854,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4535,
+          "width": 0.5866,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4684,
+          "width": 0.592,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4837,
+          "width": 0.0449,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "it is known to give tight bounds in dimensions 1, 8, and 24, and conjecturally also in dimension 2. In all other dimensions, the Cohn\u2013Elkies bound is conjectured not to be tight.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4151,
+            "y": 0.744,
+            "width": 0.0793,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4151,
+              "y": 0.744,
+              "width": 0.0793,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.3123,
+            "y": 0.7591,
+            "width": 0.0404,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3123,
+              "y": 0.7591,
+              "width": 0.0404,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4384,
+            "width": 0.592,
+            "height": 0.0464
+          },
+          "rects": [
+            {
+              "x": 0.5719,
+              "y": 0.4384,
+              "width": 0.2238,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4535,
+              "width": 0.021,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2586,
+              "y": 0.4535,
+              "width": 0.0404,
+              "height": 0.0162
+            },
+            {
+              "x": 0.356,
+              "y": 0.4535,
+              "width": 0.2342,
+              "height": 0.0162
+            },
+            {
+              "x": 0.7404,
+              "y": 0.4535,
+              "width": 0.0499,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4684,
+              "width": 0.592,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "The Cohn\u2013Elkies linear programming bound for sphere packing density is known to be tight in dimensions 1, 8, and 24, is conjectured to be tight in dimension 2, and is conjectured not to be tight in all other dimensions."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-kalai-double-cap-conjecture",
+    "name": "Kalai's Double Cap Conjecture",
+    "aliases": [
+      "Measurable pi/2-avoiding sets problem",
+      "Witsenhausen's problem"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Conic Optimization",
+      "Completely Positive Programming",
+      "math.MG",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "52C10",
+      "90C22"
+    ],
+    "statement_summary": "Asks for the maximum normalized surface measure alpha_omega(G(S^{n-1}, {pi/2})) of a measurable subset of the unit sphere S^{n-1} containing no pairs of orthogonal vectors. Kalai conjectured that two antipodal open spherical caps of radius pi/4 are optimal for all n.",
+    "originators": [
+      "Hans S. Witsenhausen",
+      "Gil Kalai"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "First posed by Witsenhausen (1974), who proved the upper bound 1/n, which is sharp for S^1 (n = 2, value 0.5). Kalai's conjecture remains open for all n >= 3. The best upper bounds for n = 3..8 are from Bekker, Kuryatnikova, de Oliveira Filho, and Vera (2023) using an SDP hierarchy approximating the completely positive cone strengthened with Boolean-quadratic cone inequalities.",
+    "related_entries": [
+      "Completely Positive Formulation for Distance-Avoiding Sets",
+      "Moser's Conjecture on Distance-1-Avoiding Subsets of the Unit Ball"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "H. S. Witsenhausen, Spherical sets without orthogonal point pairs, Amer. Math. Monthly, 81 (1974), pp. 1101\u20131102, https://doi.org/10.2307/2319047.",
+        "authors": "H. S. Witsenhausen",
+        "year": 1974,
+        "title": "Spherical sets without orthogonal point pairs",
+        "doi_or_arxiv": "10.2307/2319047",
+        "role": "origin"
+      },
+      {
+        "citation_text": "G. Kalai, Some old and new problems in combinatorial geometry I: around Borsuk\u2019s problem, in Surveys in combinatorics 2015, vol. 424 of London Math. Soc. Lecture Note Ser., Cambridge Univ. Press, Cambridge, 2015, pp. 147\u2013174.",
+        "authors": "G. Kalai",
+        "year": 2015,
+        "title": "Some old and new problems in combinatorial geometry I: around Borsuk\u2019s problem",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "B. Bekker, O. Kuryatnikova, F. M. de Oliveira Filho, and J. C. Vera, Optimization hierarchies for distance-avoiding sets in compact spaces, 2023, https://arxiv.org/abs/2304.05429.",
+        "authors": "B. Bekker, O. Kuryatnikova, F. M. de Oliveira Filho, and J. C. Vera",
+        "year": 2023,
+        "title": "Optimization hierarchies for distance-avoiding sets in compact spaces",
+        "doi_or_arxiv": "arXiv:2304.05429",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7137,
+        "width": 0.5922,
+        "height": 0.0616
+      },
+      "rects": [
+        {
+          "x": 0.3006,
+          "y": 0.7137,
+          "width": 0.4952,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7282,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.744,
+          "width": 0.5921,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.759,
+          "width": 0.246,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Indeed, two antipodal open spherical caps of radius \u03c0/4 form a subset with no pairs of orthogonal vectors. Kalai [49, Conjecture 2.8] conjectured that this construction is optimal. This conjecture is known as Kalai\u2019s double cap conjecture, and it remains open for all n \u2265 3.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4591,
+            "y": 0.7288,
+            "width": 0.3367,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.4591,
+              "y": 0.7288,
+              "width": 0.156,
+              "height": 0.0164
+            },
+            {
+              "x": 0.6351,
+              "y": 0.744,
+              "width": 0.1607,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "ap-kalai-double-cap-conjecture"
+        },
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.5797,
+            "y": 0.744,
+            "width": 0.2161,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5797,
+              "y": 0.744,
+              "width": 0.2161,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Kalai's Double Cap Conjecture"
+        },
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4151,
+            "y": 0.744,
+            "width": 0.0793,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4151,
+              "y": 0.744,
+              "width": 0.0793,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4586,
+            "y": 0.7138,
+            "width": 0.0404,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4586,
+              "y": 0.7138,
+              "width": 0.0404,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-erdos-one-avoiding-sets-conjecture",
+    "name": "Erd\u0151s's Conjecture on Measurable One-Avoiding Sets",
+    "aliases": [
+      "Measurable one-avoiding sets in the plane"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Conic Optimization",
+      "Combinatorial Geometry",
+      "math.MG",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "52C10",
+      "90C22"
+    ],
+    "statement_summary": "The upper density alpha_{\\bar\\delta}(G(R^2, {1})) of any Lebesgue-measurable subset of the Euclidean plane containing no two points at unit distance is strictly less than 1/4.",
+    "originators": [
+      "Paul Erd\u0151s",
+      "William O. J. Moser"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Resolved by Ambrus, Csisz\u00e1rik, Matolcsi, Varga, and Zs\u00e1mboki (2024), who proved alpha_{\\bar\\delta}(G(R^2, {1})) < 0.2470 by strengthening the PSD bound with Boolean-quadratic cone inequalities selected via large-scale beam search. The best lower bound remains 0.22936 due to Croft (1967).",
+    "related_entries": [
+      "Completely Positive Formulation for Distance-Avoiding Sets",
+      "Moser's Conjecture on Distance-1-Avoiding Subsets of the Unit Ball"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s, Problems and results in combinatorial geometry, in Discrete geometry and convexity (New York, 1982), vol. 440 of Ann. New York Acad. Sci., 1985, pp. 1\u201311, https://doi.org/10.1111/j.1749-6632.1985.tb14533.x.",
+        "authors": "P. Erd\u0151s",
+        "year": 1985,
+        "title": "Problems and results in combinatorial geometry",
+        "doi_or_arxiv": "10.1111/j.1749-6632.1985.tb14533.x",
+        "role": "origin"
+      },
+      {
+        "citation_text": "G. Ambrus, A. Csisz\u00e1rik, M. Matolcsi, D. Varga, and P. Zs\u00e1mboki, The density of planar sets avoiding unit distances, Math. Program., 207 (2024), pp. 303\u2013327, https://doi.org/10.1007/s10107-023-02012-9.",
+        "authors": "G. Ambrus, A. Csisz\u00e1rik, M. Matolcsi, D. Varga, and P. Zs\u00e1mboki",
+        "year": 2024,
+        "title": "The density of planar sets avoiding unit distances",
+        "doi_or_arxiv": "10.1007/s10107-023-02012-9",
+        "role": "proof"
+      },
+      {
+        "citation_text": "H. T. Croft, Incidence incidents, Eureka, 30 (1967), pp. 22\u201326.",
+        "authors": "H. T. Croft",
+        "year": 1967,
+        "title": "Incidence incidents",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.2037,
+        "y": 0.5963,
+        "width": 0.5925,
+        "height": 0.0323
+      },
+      "rects": [
+        {
+          "x": 0.3841,
+          "y": 0.5963,
+          "width": 0.4116,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.6097,
+          "width": 0.5925,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "More recently, Ambrus, Csisz\u00e1rik, Matolcsi, Varga, and Zs\u00e1mboki [1] resolved Erd\u0151s\u2019s conjecture by proving that \u03b1\u03b4\u00af(G(R 2 , {1})) < 0.2470.",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3081,
+            "y": 0.3853,
+            "width": 0.4075,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.5384,
+              "y": 0.3853,
+              "width": 0.1772,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3081,
+              "y": 0.4003,
+              "width": 0.213,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Erd\u0151s's Conjecture on Measurable One-Avoiding Sets"
+        },
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.5384,
+            "y": 0.3853,
+            "width": 0.0912,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5384,
+              "y": 0.3853,
+              "width": 0.0912,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-moser-larman-rogers-conjecture",
+    "name": "Moser's Conjecture on Distance-1-Avoiding Subsets of the Unit Ball",
+    "aliases": [
+      "Larman\u2013Rogers Conjecture 1"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Discrete Geometry",
+      "Measure Theory",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "52C10"
+    ],
+    "statement_summary": "Asserts that the maximum measure of a subset of the unit ball in R^n containing no pair of points at distance 1 is at most 1/2^n times the measure of the unit ball (which would imply alpha_{\\bar\\delta}(G(R^n, {1})) <= 1/2^n for all n >= 2).",
+    "originators": [
+      "William O. J. Moser"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Disproved by de Oliveira Filho and Vallentin (2019), who constructed a counterexample showing that the behavior of subsets of the unit ball avoiding distance 1 resembles that predicted by Kalai's double cap conjecture.",
+    "related_entries": [
+      "Erd\u0151s's Conjecture on Measurable One-Avoiding Sets",
+      "Kalai's Double Cap Conjecture"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "D. G. Larman and C. A. Rogers, The realization of distances within sets in Euclidean space, Mathematika, 19 (1972), pp. 1\u201324, https://doi.org/10.1112/S0025579300004903.",
+        "authors": "D. G. Larman and C. A. Rogers",
+        "year": 1972,
+        "title": "The realization of distances within sets in Euclidean space",
+        "doi_or_arxiv": "10.1112/S0025579300004903",
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. M. de Oliveira Filho and F. Vallentin, A counterexample to a conjecture of Larman and Rogers on sets avoiding distance 1, Mathematika, 65 (2019), pp. 785\u2013787, https://doi.org/10.1112/s0025579319000160.",
+        "authors": "F. M. de Oliveira Filho and F. Vallentin",
+        "year": 2019,
+        "title": "A counterexample to a conjecture of Larman and Rogers on sets avoiding distance 1",
+        "doi_or_arxiv": "10.1112/s0025579319000160",
+        "role": "disproof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4757,
+        "width": 0.5929,
+        "height": 0.0472
+      },
+      "rects": [
+        {
+          "x": 0.3023,
+          "y": 0.4757,
+          "width": 0.4943,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.489,
+          "width": 0.5925,
+          "height": 0.0183
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5053,
+          "width": 0.4953,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Moser\u2019s conjecture asserts that the maximum measure of a subset of the unit ball containing no pair of points at distance 1 is at most 1/2 n times the measure of the unit ball. This conjecture was shown to be false [34]",
+      "fields": {
+        "entry_id": {
+          "page_number": 20,
+          "box": {
+            "x": 0.495,
+            "y": 0.4455,
+            "width": 0.1658,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.495,
+              "y": 0.4455,
+              "width": 0.1658,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "ap-moser-larman-rogers-conjecture"
+        },
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4758,
+            "width": 0.4015,
+            "height": 0.0615
+          },
+          "rects": [
+            {
+              "x": 0.3023,
+              "y": 0.4758,
+              "width": 0.1386,
+              "height": 0.0162
+            },
+            {
+              "x": 0.5265,
+              "y": 0.4909,
+              "width": 0.0787,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2673,
+              "y": 0.5059,
+              "width": 0.2363,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.521,
+              "width": 0.1906,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Moser's Conjecture on Distance-1-Avoiding Subsets of the Unit Ball"
+        },
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3616,
+            "y": 0.4758,
+            "width": 0.0793,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3616,
+              "y": 0.4758,
+              "width": 0.0793,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4757,
+            "width": 0.5929,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.4397,
+              "y": 0.4757,
+              "width": 0.3569,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.489,
+              "width": 0.5925,
+              "height": 0.0183
+            }
+          ],
+          "target_text": "Asserts that the maximum measure of a subset of the unit ball in R^n containing no pair of points at distance 1 is at most 1/2^n times the measure of the unit ball (which would imply alpha_{\\bar\\delta}(G(R^n, {1})) <= 1/2^n for all n >= 2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-euclidean-ramsey-triangle-conjecture",
+    "name": "Positive-Density Triangle Configuration Conjecture",
+    "aliases": [
+      "Castro-Silva Conjecture 1"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Euclidean Ramsey Theory",
+      "Geometric Hypergraphs",
+      "Conic Optimization",
+      "math.CO",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "52C10"
+    ],
+    "statement_summary": "Let A subseteq R^2 be a set of positive upper density and let u, v, w in R^2 be noncollinear points. Then there exists t_0 > 0 such that for any t >= t_0, the set A contains a configuration congruent to {tu, tv, tw}.",
+    "originators": [
+      "Davi Castro-Silva"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Open; stated in Castro-Silva (2023, Conjecture 1) and related to results of Bourgain (1986) and Furstenberg, Katznelson, and Weiss (1990). Has so far resisted attack by conic optimization techniques for geometric hypergraphs.",
+    "related_entries": [
+      "Completely Positive Formulation for Distance-Avoiding Sets"
+    ],
+    "source_paper_id": "2510.06960",
+    "source_paper_url": "https://arxiv.org/abs/2510.06960",
+    "primary_references": [
+      {
+        "citation_text": "D. Castro-Silva, Geometrical sets with forbidden configurations, Forum Math. Sigma, 11 (2023), pp. Paper No. e44, 45, https://doi.org/10.1017/fms.2023.43.",
+        "authors": "D. Castro-Silva",
+        "year": 2023,
+        "title": "Geometrical sets with forbidden configurations",
+        "doi_or_arxiv": "10.1017/fms.2023.43",
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. Bourgain, A Szemer\u00e9di type theorem for sets of positive density in R^k, Israel J. Math., 54 (1986), pp. 307\u2013316, https://doi.org/10.1007/BF02764959.",
+        "authors": "J. Bourgain",
+        "year": 1986,
+        "title": "A Szemer\u00e9di type theorem for sets of positive density in R^k",
+        "doi_or_arxiv": "10.1007/BF02764959",
+        "role": "related"
+      },
+      {
+        "citation_text": "H. Furstenberg, Y. Katznelson, and B. Weiss, Ergodic theory and configurations in sets of positive density, in Mathematics of Ramsey theory, vol. 5 of Algorithms Combin., Springer, Berlin, 1990, pp. 184\u2013198, https://doi.org/10.1007/978-3-642-72905-8_13.",
+        "authors": "H. Furstenberg, Y. Katznelson, and B. Weiss",
+        "year": 1990,
+        "title": "Ergodic theory and configurations in sets of positive density",
+        "doi_or_arxiv": "10.1007/978-3-642-72905-8_13",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "2510.06960",
+      "arxiv": "2510.06960",
+      "file_path": "/home/peter/mathdb/data/downloads/2510.06960/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2667,
+        "width": 0.5934,
+        "height": 0.0641
+      },
+      "rects": [
+        {
+          "x": 0.616,
+          "y": 0.2667,
+          "width": 0.1811,
+          "height": 0.0182
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2818,
+          "width": 0.5923,
+          "height": 0.0183
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2985,
+          "width": 0.5923,
+          "height": 0.0177
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3132,
+          "width": 0.1091,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Let A \u2286 R 2 be a set of positive upper density and let u, v, w \u2208 R 2 be noncollinear points. Then there exists t0 > 0 such that for any t \u2265 t0, the set A contains a configuration congruent to {tu, tv, tw}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3614,
+            "y": 0.2233,
+            "width": 0.0838,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3614,
+              "y": 0.2233,
+              "width": 0.0838,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2667,
+            "width": 0.5934,
+            "height": 0.0641
+          },
+          "rects": [
+            {
+              "x": 0.616,
+              "y": 0.2667,
+              "width": 0.1811,
+              "height": 0.0182
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2818,
+              "width": 0.5923,
+              "height": 0.0183
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2985,
+              "width": 0.5923,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2037,
+              "y": 0.3132,
+              "width": 0.1091,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let A subseteq R^2 be a set of positive upper density and let u, v, w in R^2 be noncollinear points. Then there exists t_0 > 0 such that for any t >= t_0, the set A contains a configuration congruent to {tu, tv, tw}."
+        },
+        "year_formulated": {
+          "page_number": 21,
+          "box": {
+            "x": 0.5665,
+            "y": 0.683,
+            "width": 0.038,
+            "height": 0.014
+          },
+          "rects": [
+            {
+              "x": 0.5665,
+              "y": 0.683,
+              "width": 0.038,
+              "height": 0.014
+            }
+          ],
+          "target_text": "2023"
+        },
+        "resolution_details": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2226,
+            "width": 0.5921,
+            "height": 0.0924
+          },
+          "rects": [
+            {
+              "x": 0.4458,
+              "y": 0.2226,
+              "width": 0.2392,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7192,
+              "y": 0.2233,
+              "width": 0.0766,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2383,
+              "width": 0.4729,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5491,
+              "y": 0.2534,
+              "width": 0.2466,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2685,
+              "width": 0.4085,
+              "height": 0.0165
+            },
+            {
+              "x": 0.3681,
+              "y": 0.2987,
+              "width": 0.026,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Open; stated in Castro-Silva (2023, Conjecture 1) and related to results of Bourgain (1986) and Furstenberg, Katznelson, and Weiss (1990). Has so far resisted attack by conic optimization techniques for geometric hypergraphs."
+        }
+      }
+    }
+  }
+]

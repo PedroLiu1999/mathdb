@@ -1,0 +1,3890 @@
+[
+  {
+    "entry_id": "co-sauer-shelah-lemma",
+    "name": "Sauer\u2013Shelah Lemma",
+    "aliases": [
+      "Vapnik\u2013Chervonenkis Lemma",
+      "Sauer's Lemma"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Extremal Set Theory",
+      "Ramsey Theory",
+      "Local Theory of Banach Spaces",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D05",
+      "46B07"
+    ],
+    "statement_summary": "Let S be a non-empty finite set, 1 <= k <= |S|, and F be a family of subsets of S with |F| > sum_{i=0}^{k-1} C(|S|, i). Then there exists a subset A of S with |A| = k shattered by F, i.e., such that the trace F[A] = {F intersect A : F in F} is the entire powerset of A.",
+    "originators": [
+      "N. Sauer",
+      "S. Shelah"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Independently proved by N. Sauer and S. Shelah in 1972. First applied to Banach space theory by J. Elton (1983), and used in all non-trivial upper bounds for the Banach\u2013Mazur distance to the cube.",
+    "related_entries": [
+      "Elton's Infinite Sauer\u2013Shelah Theorem",
+      "Distance from the Cube Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "N. Sauer, On the density of families of sets, J. Comb. Theory Ser. A, 13 (1972), 145-147.",
+        "authors": "N. Sauer",
+        "year": 1972,
+        "title": "On the density of families of sets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. Shelah, A combinatorial problem: stability and order for models and theories in infinitary languages, Pacific J. Math., 41 (1972), 247-261.",
+        "authors": "S. Shelah",
+        "year": 1972,
+        "title": "A combinatorial problem: stability and order for models and theories in infinitary languages",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. Elton, Sign-embeddings of \u2113n1, Trans. Amer. Math. Soc., 279 (1983), 113-124.",
+        "authors": "J. Elton",
+        "year": 1983,
+        "title": "Sign-embeddings of \u2113n1",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7862,
+        "width": 0.5925,
+        "height": 0.0354
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7862,
+          "width": 0.5925,
+          "height": 0.0266
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8039,
+          "width": 0.1537,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Then there exists a subset A of S with |A| = k such that the trace F[A] of F on A is the powerset of A.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3034,
+            "y": 0.6917,
+            "width": 0.1621,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3034,
+              "y": 0.6917,
+              "width": 0.1621,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Sauer\u2013Shelah Lemma"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6917,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.6917,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-banach-mazur-distance-from-cube-problem",
+    "name": "Distance from the Cube Problem",
+    "aliases": [
+      "Problem 1 (Pe\u0142czy\u0144ski)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Local Theory of Banach Spaces",
+      "Asymptotic Geometric Analysis",
+      "math.FA",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "46B07",
+      "05D05"
+    ],
+    "statement_summary": "Determine the asymptotic behavior of R_infty^n = max { d_BM(X, l_infty^n) : dim(X) = n } as n -> infty, where d_BM is the Banach\u2013Mazur distance.",
+    "originators": [
+      "A. Pe\u0142czy\u0144ski"
+    ],
+    "year_formulated": 1983,
+    "resolution_details": "Open. Best known lower bound is c sqrt(n) log n (Szarek, 1990). Best known upper bound is C n^{5/6} (Giannopoulos, 1995). All non-trivial upper bounds use variants of the Sauer\u2013Shelah Lemma.",
+    "related_entries": [
+      "Sauer\u2013Shelah Lemma"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "A. Pe\u0142czy\u0144ski, Structural theory of Banach spaces and its interplay with analysis and probability, Proceedings of the ICM 1983, PWN-North Holland 1984, 237-269.",
+        "authors": "A. Pe\u0142czy\u0144ski",
+        "year": 1984,
+        "title": "Structural theory of Banach spaces and its interplay with analysis and probability",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. J. Szarek, Spaces with large distance to \u2113n\u221e and random matrices, Amer. J. Math., 112 (1990), 899-942.",
+        "authors": "S. J. Szarek",
+        "year": 1990,
+        "title": "Spaces with large distance to \u2113n\u221e and random matrices",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "A. Giannopoulos, A note on the Banach-Mazur distance to the cube, Operator Theory: Advances and Applications, 77 (1995), 67-73.",
+        "authors": "A. Giannopoulos",
+        "year": 1995,
+        "title": "A note on the Banach-Mazur distance to the cube",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3653,
+        "width": 0.5866,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3653,
+          "width": 0.3361,
+          "height": 0.0176
+        },
+        {
+          "x": 0.5948,
+          "y": 0.3653,
+          "width": 0.1956,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3813,
+          "width": 0.3139,
+          "height": 0.0195
+        }
+      ],
+      "target_text": "Problem 1. (Distance from the cube \u2013 A. Pe\u0142czy\u0144ski [65]) Determine the asymptotic behavior of Rn\u221e as n tends to infinity.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3022,
+            "y": 0.3653,
+            "width": 0.1787,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3022,
+              "y": 0.3653,
+              "width": 0.1787,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Distance from the Cube Problem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3653,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3653,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-elton-infinite-sauer-shelah-theorem",
+    "name": "Elton's Infinite Sauer\u2013Shelah Theorem",
+    "aliases": [
+      "Theorem 2 (Elton)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Infinite Combinatorics",
+      "Ramsey Theory",
+      "math.CO",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05D05"
+    ],
+    "statement_summary": "Let F be a compact family of finite subsets of N (i.e., a closed subset of 2^N). Then there exists an infinite subset L in [N]^infty such that the trace F[L] = {F intersect L : F in F} is hereditary.",
+    "originators": [
+      "J. Elton"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Discrete analogue of partial unconditionality in Banach spaces, as presented in Argyros\u2013Godefroy\u2013Rosenthal (2003).",
+    "related_entries": [
+      "Sauer\u2013Shelah Lemma",
+      "Elton's Partial Unconditionality Theorem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. A. Argyros, G. Godefroy and H. P. Rosenthal, Descriptive Set Theory and Banach spaces, Handbook of the Geometry of Banach Spaces, Volume 2, Edited by W. B. Johnson and J. Lindenstrauss, Elsevier, 2003.",
+        "authors": "S. A. Argyros, G. Godefroy and H. P. Rosenthal",
+        "year": 2003,
+        "title": "Descriptive Set Theory and Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2038,
+        "y": 0.255,
+        "width": 0.5925,
+        "height": 0.0443
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.255,
+          "width": 0.5925,
+          "height": 0.0266
+        },
+        {
+          "x": 0.2038,
+          "y": 0.271,
+          "width": 0.4711,
+          "height": 0.0283
+        }
+      ],
+      "target_text": "Theorem 2. (J. Elton \u2013 see [7]) Let F be a compact family of finite subsets of N. Then there exists L \u2208 [N]\u221e such that F[L] is a hereditary family.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.255,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.255,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.255,
+            "width": 0.5925,
+            "height": 0.0443
+          },
+          "rects": [
+            {
+              "x": 0.4442,
+              "y": 0.255,
+              "width": 0.3521,
+              "height": 0.0266
+            },
+            {
+              "x": 0.2038,
+              "y": 0.271,
+              "width": 0.4171,
+              "height": 0.0283
+            }
+          ],
+          "target_text": "Let F be a compact family of finite subsets of N (i.e., a closed subset of 2^N). Then there exists an infinite subset L in [N]^infty such that the trace F[L] = {F intersect L : F in F} is hereditary."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-elton-near-unconditionality-theorem",
+    "name": "Elton's Partial Unconditionality Theorem",
+    "aliases": [
+      "Elton's Theorem",
+      "Theorem 4 (Elton)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "46B15",
+      "05D10"
+    ],
+    "statement_summary": "For every 0 < delta <= 1, there exists a constant K = K(delta) >= 1 such that every normalized weakly null sequence (e_n) in a Banach space has a subsequence (x_n) that is delta-near unconditional with constant K.",
+    "originators": [
+      "J. Elton"
+    ],
+    "year_formulated": 1978,
+    "resolution_details": "Proved in J. Elton's 1978 Ph.D. thesis, providing a striking positive partial analogue despite the Maurey\u2013Rosenthal (1977) example of a normalized weakly null sequence with no unconditional subsequence.",
+    "related_entries": [
+      "Elton Unconditionality Constant Problem",
+      "Elton's Infinite Sauer\u2013Shelah Theorem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "J. Elton, Weakly null normalized sequences in Banach spaces, Ph.D. Thesis, Yale University, 1978.",
+        "authors": "J. Elton",
+        "year": 1978,
+        "title": "Weakly null normalized sequences in Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "B. Maurey and H. P. Rosenthal, Normalized weakly null sequence with no unconditional subsequence, Studia Math., 61 (1977), 77-98.",
+        "authors": "B. Maurey and H. P. Rosenthal",
+        "year": 1977,
+        "title": "Normalized weakly null sequence with no unconditional subsequence",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2038,
+        "y": 0.8158,
+        "width": 0.5937,
+        "height": 0.0711
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.8158,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8335,
+          "width": 0.5927,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8514,
+          "width": 0.5937,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8693,
+          "width": 0.2284,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4. (J. Elton [24]) Let 0 < \u03b4 6 1. Then there exists a constant K > 1, possibly depending on \u03b4, such that for every normalized weakly null sequence (en) in a Banach space E there exists a subsequence (xn) of (en) such that (xn) is \u03b4-near unconditional with constant K.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.8158,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.8158,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2197,
+            "y": 0.4488,
+            "width": 0.064,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2197,
+              "y": 0.4488,
+              "width": 0.064,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.8158,
+            "width": 0.5937,
+            "height": 0.0711
+          },
+          "rects": [
+            {
+              "x": 0.4438,
+              "y": 0.8158,
+              "width": 0.3525,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3773,
+              "y": 0.8335,
+              "width": 0.4192,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.8514,
+              "width": 0.5937,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.8693,
+              "width": 0.2284,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For every 0 < delta <= 1, there exists a constant K = K(delta) >= 1 such that every normalized weakly null sequence (e_n) in a Banach space has a subsequence (x_n) that is delta-near unconditional with constant K."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-elton-unconditionality-constant-problem",
+    "name": "Elton Unconditionality Constant Problem",
+    "aliases": [
+      "Problem 2 (Dilworth\u2013Odell\u2013Schlumprecht\u2013Zs\u00e1k)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "46B15",
+      "05D10"
+    ],
+    "statement_summary": "Let K(delta) be the infimum of constants K such that every normalized weakly null sequence has a delta-near unconditional subsequence with constant K. Does there exist a uniform constant M >= 1 such that K(delta) <= M for all 0 < delta <= 1?",
+    "originators": [
+      "S. J. Dilworth",
+      "E. Odell",
+      "Th. Schlumprecht",
+      "A. Zs\u00e1k"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Open. Known bounds are 5/4 <= sup_{0 < delta <= 1} K(delta) and K(delta) <= C log(1/delta) (Dilworth\u2013Kalton\u2013Kutzarova 2003; Odell 1980).",
+    "related_entries": [
+      "Elton's Partial Unconditionality Theorem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. J. Dilworth, E. Odell, Th. Schlumprecth and A. Zs\u00e1k, Partial unconditionality, Houston J. Math., 35 (2009), 1251-1311.",
+        "authors": "S. J. Dilworth, E. Odell, Th. Schlumprecht and A. Zs\u00e1k",
+        "year": 2009,
+        "title": "Partial unconditionality",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. J. Dilworth, N. J. Kalton and D. Kutzarova, On the existence of almost greedy bases in Banach spaces, Studia Math., 159 (2003), 67-101.",
+        "authors": "S. J. Dilworth, N. J. Kalton and D. Kutzarova",
+        "year": 2003,
+        "title": "On the existence of almost greedy bases in Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2034,
+        "y": 0.2109,
+        "width": 0.5928,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2109,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2288,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2034,
+          "y": 0.2465,
+          "width": 0.1526,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 2. (Elton unconditionality constant \u2013 S. J. Dilworth, E. Odell, Th. Schlumprecht and A. Zs\u00e1k [21]) Does there exist M > 1 such that K(\u03b4) 6 M for every 0 < \u03b4 6 1?",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3073,
+            "y": 0.2109,
+            "width": 0.2446,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3073,
+              "y": 0.2109,
+              "width": 0.2446,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-elton-unconditionality-constant-problem"
+        },
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3073,
+            "y": 0.2109,
+            "width": 0.2446,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3073,
+              "y": 0.2109,
+              "width": 0.2446,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Elton Unconditionality Constant Problem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2109,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2109,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2034,
+            "y": 0.1471,
+            "width": 0.593,
+            "height": 0.117
+          },
+          "rects": [
+            {
+              "x": 0.3663,
+              "y": 0.1471,
+              "width": 0.2745,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.165,
+              "width": 0.5926,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.1827,
+              "width": 0.1289,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4461,
+              "y": 0.2288,
+              "width": 0.3496,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2034,
+              "y": 0.2465,
+              "width": 0.1526,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let K(delta) be the infimum of constants K such that every normalized weakly null sequence has a delta-near unconditional subsequence with constant K. Does there exist a uniform constant M >= 1 such that K(delta) <= M for all 0 < delta <= 1?"
+        },
+        "resolution_details": {
+          "page_number": 4,
+          "box": {
+            "x": 0.713,
+            "y": 0.2109,
+            "width": 0.0491,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.713,
+              "y": 0.2109,
+              "width": 0.0491,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Open. Known bounds are 5/4 <= sup_{0 < delta <= 1} K(delta) and K(delta) <= C log(1/delta) (Dilworth\u2013Kalton\u2013Kutzarova 2003; Odell 1980)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-zippin-perfectly-homogeneous-basis-theorem",
+    "name": "Zippin's Theorem on Perfectly Homogeneous Bases",
+    "aliases": [
+      "Theorem 5 (Zippin)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Basis Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B15"
+    ],
+    "statement_summary": "Every perfectly homogeneous normalized basic sequence (x_n) (meaning every normalized block sequence is equivalent to (x_n)) is equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty.",
+    "originators": [
+      "M. Zippin"
+    ],
+    "year_formulated": 1966,
+    "resolution_details": "Proved by M. Zippin in 1966.",
+    "related_entries": [
+      "Rosenthal Basis Problem",
+      "Block Homogeneous Basis Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "M. Zippin, On perfectly homogeneous bases in Banach spaces, Israel J. Math., 4 (1966), 265-272.",
+        "authors": "M. Zippin",
+        "year": 1966,
+        "title": "On perfectly homogeneous bases in Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4871,
+        "width": 0.5926,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4871,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5049,
+          "width": 0.5026,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Theorem 5. (M. Zippin [84]) Every perfectly homogeneous basic sequence (xn) is equivalent to the standard unit vector basis of c0 or \u2113p for some 1 6 p < +\u221e.",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3373,
+            "y": 0.4871,
+            "width": 0.2985,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.3373,
+              "y": 0.4871,
+              "width": 0.0526,
+              "height": 0.0176
+            },
+            {
+              "x": 0.473,
+              "y": 0.4871,
+              "width": 0.1628,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4746,
+              "y": 0.5049,
+              "width": 0.0398,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-zippin-perfectly-homogeneous-basis-theorem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4871,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4871,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6163,
+            "y": 0.4233,
+            "width": 0.064,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6163,
+              "y": 0.4233,
+              "width": 0.064,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5509,
+            "width": 0.5933,
+            "height": 0.0991
+          },
+          "rects": [
+            {
+              "x": 0.5042,
+              "y": 0.5509,
+              "width": 0.2385,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2789,
+              "y": 0.6147,
+              "width": 0.5182,
+              "height": 0.0185
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6324,
+              "width": 0.0562,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Every perfectly homogeneous normalized basic sequence (x_n) (meaning every normalized block sequence is equivalent to (x_n)) is equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rosenthal-basis-problem",
+    "name": "Rosenthal Basis Problem",
+    "aliases": [
+      "Problem 3 (Rosenthal)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Basis Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B15"
+    ],
+    "statement_summary": "A normalized basic sequence (x_n) is a Rosenthal basis if every normalized block sequence (v_n) has a subsequence equivalent to (x_n). Is every Rosenthal basis equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty?",
+    "originators": [
+      "H. P. Rosenthal"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Open. Known to hold if there exists a uniform constant C >= 1 such that every normalized block sequence has a subsequence C-equivalent to (x_n) (Ferenczi\u2013Pelczar\u2013Rosendal, 2004). Implied by an affirmative answer to the Unique Spreading Model Problem.",
+    "related_entries": [
+      "Zippin's Theorem on Perfectly Homogeneous Bases",
+      "Unique Spreading Model Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "V. Ferenczi, A. M. Pelczar and C. Rosendal, On a question of Haskell P. Rosenthal concerning a characterization of c0 and \u2113p, Bull. London Math. Soc. 36 (2004), 396-406.",
+        "authors": "V. Ferenczi, A. M. Pelczar and C. Rosendal",
+        "year": 2004,
+        "title": "On a question of Haskell P. Rosenthal concerning a characterization of c0 and \u2113p",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5968,
+        "width": 0.5933,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5968,
+          "width": 0.593,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6147,
+          "width": 0.5933,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6324,
+          "width": 0.0861,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 3. (Rosenthal basis problem \u2013 H. P. Rosenthal [26]) Is it true that every Rosenthal basis (xn) is equivalent to the standard unit vector basis of c0 or \u2113p for some 1 6 p < +\u221e?",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3012,
+            "y": 0.5968,
+            "width": 0.1858,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3012,
+              "y": 0.5968,
+              "width": 0.1858,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Rosenthal Basis Problem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5968,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5968,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.533,
+            "width": 0.5935,
+            "height": 0.117
+          },
+          "rects": [
+            {
+              "x": 0.4659,
+              "y": 0.533,
+              "width": 0.2727,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3179,
+              "y": 0.5509,
+              "width": 0.4794,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.5686,
+              "width": 0.172,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6147,
+              "width": 0.5933,
+              "height": 0.0185
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6324,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "A normalized basic sequence (x_n) is a Rosenthal basis if every normalized block sequence (v_n) has a subsequence equivalent to (x_n). Is every Rosenthal basis equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-unique-spreading-model-problem",
+    "name": "Unique Spreading Model Problem",
+    "aliases": [
+      "Problem 4 (Argyros)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46B15",
+      "05D10"
+    ],
+    "statement_summary": "Let X be a reflexive Banach space in which all normalized weakly null sequences generate a unique spreading model up to equivalence. Must this unique spreading model be equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty?",
+    "originators": [
+      "S. A. Argyros"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Open. Reflexivity is known to be essential (Dilworth\u2013Odell\u2013Sari, 2007). An affirmative answer implies an affirmative answer to the Rosenthal Basis Problem.",
+    "related_entries": [
+      "Countable Spreading Models Problem",
+      "Rosenthal Basis Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "G. Androulakis, E. Odell, Th. Schlumprecht and N.Tomczak-Jaegermann, On the structure of the spreading models of a Banach space, Canad. J. Math., 57 (2005), 673-707.",
+        "authors": "G. Androulakis, E. Odell, Th. Schlumprecht and N. Tomczak-Jaegermann",
+        "year": 2005,
+        "title": "On the structure of the spreading models of a Banach space",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. J. Dilworth, E. Odell and B. Sari, Lattice structures and spreading models, Israel J. Math., 161 (2007), 387-410.",
+        "authors": "S. J. Dilworth, E. Odell and B. Sari",
+        "year": 2007,
+        "title": "Lattice structures and spreading models",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2615,
+        "width": 0.5933,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2615,
+          "width": 0.5929,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2793,
+          "width": 0.5933,
+          "height": 0.0266
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2971,
+          "width": 0.5149,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 4. (Unique spreading model problem \u2013 S. A. Argyros [2]) Let X be a reflexive Banach space such that |SPw(X)/ \u223c | = 1 (i.e. all normalized weakly null sequences in X generate a unique spreading model up to equivalence).",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3046,
+            "y": 0.2615,
+            "width": 0.2526,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3046,
+              "y": 0.2615,
+              "width": 0.2526,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-unique-spreading-model-problem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3046,
+            "y": 0.2615,
+            "width": 0.2526,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3046,
+              "y": 0.2615,
+              "width": 0.2526,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Unique Spreading Model Problem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4926,
+            "y": 0.2615,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4926,
+              "y": 0.2615,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6003,
+            "y": 0.1201,
+            "width": 0.0438,
+            "height": 0.013
+          },
+          "rects": [
+            {
+              "x": 0.6003,
+              "y": 0.1201,
+              "width": 0.0438,
+              "height": 0.013
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2615,
+            "width": 0.5933,
+            "height": 0.0897
+          },
+          "rects": [
+            {
+              "x": 0.7093,
+              "y": 0.2615,
+              "width": 0.0874,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2793,
+              "width": 0.1653,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4379,
+              "y": 0.2793,
+              "width": 0.3592,
+              "height": 0.0266
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2971,
+              "width": 0.5149,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2365,
+              "y": 0.315,
+              "width": 0.5589,
+              "height": 0.018
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3327,
+              "width": 0.1532,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Let X be a reflexive Banach space in which all normalized weakly null sequences generate a unique spreading model up to equivalence. Must this unique spreading model be equivalent to the standard unit vector basis of c_0 or l_p for some 1 <= p < infty?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-countable-spreading-models-problem",
+    "name": "Countable Spreading Models Problem",
+    "aliases": [
+      "Problem 5 (Dilworth\u2013Odell\u2013Sari)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46B15",
+      "05D10"
+    ],
+    "statement_summary": "Let X be a reflexive Banach space having at most countably many equivalence classes of spreading models generated by normalized weakly null sequences. Must X contain a normalized weakly null sequence generating a spreading model equivalent to the standard basis of c_0 or l_p for some 1 <= p < infty?",
+    "originators": [
+      "S. J. Dilworth",
+      "E. Odell",
+      "B. Sari"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Open; proved under the additional assumption that |SP_w(Y*)/~| <= aleph_0 for every infinite-dimensional subspace Y of X (Dilworth\u2013Odell\u2013Sari, 2007).",
+    "related_entries": [
+      "Unique Spreading Model Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. J. Dilworth, E. Odell and B. Sari, Lattice structures and spreading models, Israel J. Math., 161 (2007), 387-410.",
+        "authors": "S. J. Dilworth, E. Odell and B. Sari",
+        "year": 2007,
+        "title": "Lattice structures and spreading models",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4368,
+        "width": 0.5926,
+        "height": 0.0443
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4368,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4546,
+          "width": 0.5513,
+          "height": 0.0266
+        }
+      ],
+      "target_text": "Problem 5. (Countable spreading models problem \u2013 S. J. Dilworth, E. Odell and B. Sari [20]) Let X be a reflexive Banach space such that |SPw(X)/ \u223c | 6 \u21350.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3018,
+            "y": 0.4368,
+            "width": 0.2766,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3018,
+              "y": 0.4368,
+              "width": 0.2766,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-countable-spreading-models-problem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3018,
+            "y": 0.4368,
+            "width": 0.2766,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3018,
+              "y": 0.4368,
+              "width": 0.2766,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Countable Spreading Models Problem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5138,
+            "y": 0.4368,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5138,
+              "y": 0.4368,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6003,
+            "y": 0.1201,
+            "width": 0.0438,
+            "height": 0.013
+          },
+          "rects": [
+            {
+              "x": 0.6003,
+              "y": 0.1201,
+              "width": 0.0438,
+              "height": 0.013
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-block-homogeneous-basis-problem",
+    "name": "Block Homogeneous Basis Problem",
+    "aliases": [
+      "Problem 6"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Basis Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46B15"
+    ],
+    "statement_summary": "Let X be a Banach space with a normalized block homogeneous Schauder basis (every normalized block sequence spans a subspace isomorphic to X). Must X be isomorphic to c_0 or l_p for some 1 <= p < infty?",
+    "originators": [
+      "V. Ferenczi",
+      "C. Rosendal"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Open. An affirmative answer would strengthen Zippin's theorem and, combined with Szankowski (1978), yield a proof of the Homogeneous Banach Space Problem avoiding Gowers's dichotomy (2002).",
+    "related_entries": [
+      "Zippin's Theorem on Perfectly Homogeneous Bases"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "A. Szankowski, Subspaces without the approximation property, Israel J. Math., 30 (1978), 123-129.",
+        "authors": "A. Szankowski",
+        "year": 1978,
+        "title": "Subspaces without the approximation property",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "W. T. Gowers, An infinite Ramsey theorem and some Banach space dichotomies, Ann. Math., 156 (2002), 797-833.",
+        "authors": "W. T. Gowers",
+        "year": 2002,
+        "title": "An infinite Ramsey theorem and some Banach space dichotomies",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7014,
+        "width": 0.5927,
+        "height": 0.0541
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7014,
+          "width": 0.5927,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7193,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.737,
+          "width": 0.2763,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Problem 6. (Block homogeneous basis problem \u2013 see [27]) Let X be a Banach space with a normalized block homogeneous Schauder basis. Is it true that X is isomorphic to c0 or \u2113p for some 1 6 p < +\u221e?",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3052,
+            "y": 0.7014,
+            "width": 0.2607,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3052,
+              "y": 0.7014,
+              "width": 0.2607,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-block-homogeneous-basis-problem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3052,
+            "y": 0.7014,
+            "width": 0.2607,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3052,
+              "y": 0.7014,
+              "width": 0.2607,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Block Homogeneous Basis Problem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7014,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.7014,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6003,
+            "y": 0.1201,
+            "width": 0.0438,
+            "height": 0.013
+          },
+          "rects": [
+            {
+              "x": 0.6003,
+              "y": 0.1201,
+              "width": 0.0438,
+              "height": 0.013
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5867,
+            "width": 0.5928,
+            "height": 0.0893
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5867,
+              "width": 0.2283,
+              "height": 0.0185
+            },
+            {
+              "x": 0.2232,
+              "y": 0.6405,
+              "width": 0.21,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4848,
+              "y": 0.6405,
+              "width": 0.1333,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6658,
+              "y": 0.6405,
+              "width": 0.1245,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6583,
+              "width": 0.3059,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5916,
+              "y": 0.6583,
+              "width": 0.2049,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let X be a Banach space with a normalized block homogeneous Schauder basis (every normalized block sequence spans a subspace isomorphic to X). Must X be isomorphic to c_0 or l_p for some 1 <= p < infty?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-complemented-subspace-problem-c01",
+    "name": "Complemented Subspace Problem for C[0, 1]",
+    "aliases": [
+      "Problem 9"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Functional Analysis",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46E15"
+    ],
+    "statement_summary": "Is every complemented subspace of the classical Banach space C[0, 1] isomorphic to a C(K) space for some closed subset K of [0, 1]?",
+    "originators": [
+      "C. Bessaga",
+      "A. Pe\u0142czy\u0144ski",
+      "J. Lindenstrauss",
+      "D. E. Wulbert"
+    ],
+    "year_formulated": 1960,
+    "resolution_details": "Open. Strongest result to date is Rosenthal's theorem (1972) that every complemented subspace of C[0, 1] with non-separable dual is isomorphic to C[0, 1].",
+    "related_entries": [
+      "Rosenthal's Operator Fixing Theorem on C[0, 1]",
+      "Fixing Properties of Operators on C[0, 1] Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "C. Bessaga and A. Pe\u0142czy\u0144ski, Spaces of continuous functions IV, Studia Math., 19 (1960), 53-62.",
+        "authors": "C. Bessaga and A. Pe\u0142czy\u0144ski",
+        "year": 1960,
+        "title": "Spaces of continuous functions IV",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. P. Rosenthal, On factors of C([0, 1]) with non-separable dual, Israel J. Math., 13 (1972), 361-378.",
+        "authors": "H. P. Rosenthal",
+        "year": 1972,
+        "title": "On factors of C([0, 1]) with non-separable dual",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5633,
+        "width": 0.5933,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5633,
+          "width": 0.593,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5812,
+          "width": 0.5933,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5989,
+          "width": 0.2215,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 9. (Complemented Subspace Problem for C[0, 1] \u2013 see [12, 52, 63]) Is it true that every complemented subspace of C[0, 1] is isomorphic to a C(K) space for some closed subset K of [0, 1].",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.302,
+            "y": 0.5633,
+            "width": 0.3307,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.302,
+              "y": 0.5633,
+              "width": 0.3307,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Complemented Subspace Problem for C[0, 1]"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2997,
+            "y": 0.518,
+            "width": 0.1066,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2997,
+              "y": 0.518,
+              "width": 0.1066,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2997,
+            "y": 0.518,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2997,
+              "y": 0.518,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5812,
+            "width": 0.5933,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.2701,
+              "y": 0.5812,
+              "width": 0.527,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.5989,
+              "width": 0.2215,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Is every complemented subspace of the classical Banach space C[0, 1] isomorphic to a C(K) space for some closed subset K of [0, 1]?"
+        },
+        "resolution_details": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6265,
+            "width": 0.5928,
+            "height": 0.0532
+          },
+          "rects": [
+            {
+              "x": 0.7254,
+              "y": 0.6265,
+              "width": 0.0713,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6443,
+              "width": 0.1711,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4167,
+              "y": 0.6443,
+              "width": 0.0771,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6091,
+              "y": 0.6443,
+              "width": 0.1873,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6621,
+              "width": 0.5134,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Open. Strongest result to date is Rosenthal's theorem (1972) that every complemented subspace of C[0, 1] with non-separable dual is isomorphic to C[0, 1]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rosenthal-c01-operator-fixing-theorem",
+    "name": "Rosenthal's Operator Fixing Theorem on C[0, 1]",
+    "aliases": [
+      "Theorem 6 (Rosenthal)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Operator Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "47B38",
+      "46E15"
+    ],
+    "statement_summary": "If T : C[0, 1] -> C[0, 1] is a bounded linear operator whose dual T* has non-separable range, then T fixes a copy of C[0, 1] (i.e., T restricts to an isomorphic embedding on a subspace Y isomorphic to C[0, 1]).",
+    "originators": [
+      "H. P. Rosenthal"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Proved by H. P. Rosenthal in 1972, implying that every complemented subspace of C[0, 1] with non-separable dual is isomorphic to C[0, 1].",
+    "related_entries": [
+      "Complemented Subspace Problem for C[0, 1]",
+      "Fixing Properties of Operators on C[0, 1] Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "H. P. Rosenthal, On factors of C([0, 1]) with non-separable dual, Israel J. Math., 13 (1972), 361-378.",
+        "authors": "H. P. Rosenthal",
+        "year": 1972,
+        "title": "On factors of C([0, 1]) with non-separable dual",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7252,
+        "width": 0.5949,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7252,
+          "width": 0.5935,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.743,
+          "width": 0.5949,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7608,
+          "width": 0.057,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 6. (H. P. Rosenthal [68]) Let T : C[0, 1] \u2192 C[0, 1] be a bounded linear operator such that its dual T\u2217 has non-separable range. Then T fixes a copy of C[0, 1]",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7252,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.7252,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5708,
+            "y": 0.5359,
+            "width": 0.064,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5708,
+              "y": 0.5359,
+              "width": 0.064,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7252,
+            "width": 0.5949,
+            "height": 0.0532
+          },
+          "rects": [
+            {
+              "x": 0.4997,
+              "y": 0.7252,
+              "width": 0.2976,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.743,
+              "width": 0.0657,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3673,
+              "y": 0.743,
+              "width": 0.4313,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4042,
+              "y": 0.7608,
+              "width": 0.1718,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6222,
+              "y": 0.7608,
+              "width": 0.1742,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "If T : C[0, 1] -> C[0, 1] is a bounded linear operator whose dual T* has non-separable range, then T fixes a copy of C[0, 1] (i.e., T restricts to an isomorphic embedding on a subspace Y isomorphic to C[0, 1])."
+        },
+        "resolution_details": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6443,
+            "width": 0.5926,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.3742,
+              "y": 0.6443,
+              "width": 0.1197,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6091,
+              "y": 0.6443,
+              "width": 0.1873,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6621,
+              "width": 0.5134,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Proved by H. P. Rosenthal in 1972, implying that every complemented subspace of C[0, 1] with non-separable dual is isomorphic to C[0, 1]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rosenthal-fixing-properties-problem",
+    "name": "Fixing Properties of Operators on C[0, 1] Problem",
+    "aliases": [
+      "Problem 10 (Rosenthal)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Operator Theory",
+      "Ramsey Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "47B38",
+      "46E15"
+    ],
+    "statement_summary": "Let T : C[0, 1] -> C[0, 1] be a bounded linear operator fixing a copy of a separable Banach space X that does not contain c_0. Must T fix a copy of C[0, 1] (equivalently, must T* have non-separable range)?",
+    "originators": [
+      "H. P. Rosenthal"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Open. Partial positive results: Bourgain (1980) for cotype spaces; Gasparis (2005) for asymptotic l_1 spaces using the Galvin\u2013Prikry theorem.",
+    "related_entries": [
+      "Rosenthal's Operator Fixing Theorem on C[0, 1]",
+      "Complemented Subspace Problem for C[0, 1]"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "H. P. Rosenthal, The Banach spaces C(K), Handbook of the Geometry of Banach Spaces, Volume 2, Edited by W. B. Johnson and J. Lindenstrauss, Elsevier, 2003.",
+        "authors": "H. P. Rosenthal",
+        "year": 2003,
+        "title": "The Banach spaces C(K)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. Bourgain, A result on operators on C[0, 1], J. Operator Theory, 3 (1980), 275-289.",
+        "authors": "J. Bourgain",
+        "year": 1980,
+        "title": "A result on operators on C[0, 1]",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "I. Gasparis, Operators on C[0, 1] preserving copies of asymptotic \u21131 spaces, Math. Annalen, 333 (2005), 831-858.",
+        "authors": "I. Gasparis",
+        "year": 2005,
+        "title": "Operators on C[0, 1] preserving copies of asymptotic \u21131 spaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.8514,
+        "width": 0.5927,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.8514,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8693,
+          "width": 0.5927,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 10. (Fixing properties of operators on C[0, 1] \u2013 H. P. Rosenthal [69]) Let T : C[0, 1] \u2192 C[0, 1] be a bounded linear operator and X be a separable Banach space not containing a copy c0.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3379,
+            "y": 0.4927,
+            "width": 0.3452,
+            "height": 0.0429
+          },
+          "rects": [
+            {
+              "x": 0.3379,
+              "y": 0.4927,
+              "width": 0.3452,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3416,
+              "y": 0.518,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Fixing Properties of Operators on C[0, 1] Problem"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2997,
+            "y": 0.518,
+            "width": 0.1066,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2997,
+              "y": 0.518,
+              "width": 0.1066,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2997,
+            "y": 0.518,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2997,
+              "y": 0.518,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-dodos-tree-basis-dichotomy",
+    "name": "Dodos's Tree Basis Characterization of Operators with Non-Separable Dual Range",
+    "aliases": [
+      "Theorem 9 (Dodos)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "Tree Combinatorics",
+      "math.FA",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "47B38",
+      "05D10"
+    ],
+    "statement_summary": "For a bounded operator T : X -> Y between separable Banach spaces: (a) if X contains no copy of l_1, T* has non-separable range iff there is a sequence (x_t)_{t in 2^{<N}} in X such that both (x_t) and (T(x_t)) are tree bases; (b) if X contains l_1, T* has non-separable range iff T fixes l_1 or there is a bounded sequence (x_t) with (T(x_t)) a tree basis.",
+    "originators": [
+      "P. Dodos"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved by P. Dodos (2009) using the Halpern\u2013L\u00e4uchli Theorem and Ramsey families of subtrees of the dyadic tree.",
+    "related_entries": [
+      "Rosenthal's Operator Fixing Theorem on C[0, 1]",
+      "Halpern\u2013L\u00e4uchli Theorem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "P. Dodos, Operators whose dual has non-separable range, 2009 (preprint).",
+        "authors": "P. Dodos",
+        "year": 2009,
+        "title": "Operators whose dual has non-separable range",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "J. D. Halpern and H. L\u00e4uchli, A partition theorem, Trans. Amer. Math. Soc., 124 (1966), 360-367.",
+        "authors": "J. D. Halpern and H. L\u00e4uchli",
+        "year": 1966,
+        "title": "A partition theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6244,
+        "width": 0.593,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.6244,
+          "width": 0.593,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6423,
+          "width": 0.197,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 9. (P. Dodos [22]) Let X and Y be separable Banach spaces. Also let T : X \u2192 Y be an operator.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6244,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.6244,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2305,
+            "y": 0.7162,
+            "width": 0.5661,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.2305,
+              "y": 0.7162,
+              "width": 0.1478,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4954,
+              "y": 0.7162,
+              "width": 0.2198,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3977,
+              "y": 0.7339,
+              "width": 0.0696,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5222,
+              "y": 0.7339,
+              "width": 0.0875,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6534,
+              "y": 0.7339,
+              "width": 0.1432,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a bounded operator T : X -> Y between separable Banach spaces: (a) if X contains no copy of l_1, T* has non-separable range iff there is a sequence (x_t)_{t in 2^{<N}} in X such that both (x_t) and (T(x_t)) are tree bases; (b) if X contains l_1, T* has non-separable range iff T fixes l_1 or there is a bounded sequence (x_t) with (T(x_t)) a tree basis."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-odell-schlumprecht-distortion-theorem",
+    "name": "Odell\u2013Schlumprecht Distortion Theorem",
+    "aliases": [
+      "Solution of the Distortion Problem",
+      "Theorem 10 (Odell\u2013Schlumprecht)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46B20"
+    ],
+    "statement_summary": "For every 1 < p < infty, the classical sequence space l_p is arbitrarily distortable (i.e., lambda-distortable for every lambda > 1).",
+    "originators": [
+      "E. Odell",
+      "Th. Schlumprecht"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Solved the classical Distortion Problem for l_p (1 < p < infty), contrasting with James's theorem (1972) that c_0 and l_1 are not distortable and Tsirelson's (1974) first distortable space.",
+    "related_entries": [
+      "Bounded Distortion Problem",
+      "Gowers's Oscillation Stability Theorem for c_0"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "E. Odell and Th. Schlumprecht, The distortion problem, Acta Math., 173 (1994), 259-281.",
+        "authors": "E. Odell and Th. Schlumprecht",
+        "year": 1994,
+        "title": "The distortion problem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "B. S. Tsirelson, Not every Banach space contains an imdedding of \u2113p or c0, Funct. Anal. Appl., 8 (1974), 138-141.",
+        "authors": "B. S. Tsirelson",
+        "year": 1974,
+        "title": "Not every Banach space contains an imdedding of \u2113p or c0",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4411,
+        "width": 0.5926,
+        "height": 0.0364
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4411,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4589,
+          "width": 0.2417,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Theorem 10. (E. Odell and Th. Schlumprecht [61]) For any 1 < p < +\u221e the space \u2113p is arbitrarily distortable.",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4126,
+            "width": 0.0798,
+            "height": 0.0461
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4126,
+              "width": 0.0792,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4411,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-odell-schlumprecht-distortion-theorem"
+        },
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4126,
+            "width": 0.0798,
+            "height": 0.0461
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4126,
+              "width": 0.0792,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4411,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Odell\u2013Schlumprecht Distortion Theorem"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4411,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4411,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.4318,
+            "y": 0.3414,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4318,
+              "y": 0.3414,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-bounded-distortion-problem",
+    "name": "Bounded Distortion Problem",
+    "aliases": [
+      "Problem 11",
+      "Distortion of Tsirelson's Space"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B03",
+      "46B20"
+    ],
+    "statement_summary": "Does there exist a boundedly distortable Banach space (one that is lambda-distortable for some lambda > 1, but not for all lambda > 1)? In particular (Problem 12, Rosenthal), is Tsirelson's space T or its dual boundedly distortable?",
+    "originators": [
+      "E. Odell",
+      "Th. Schlumprecht",
+      "H. P. Rosenthal"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Open. Tsirelson's space T is known to be (2 - epsilon)-distortable for every epsilon > 0, but it is unknown whether T is arbitrarily distortable.",
+    "related_entries": [
+      "Odell\u2013Schlumprecht Distortion Theorem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "E. Odell and Th. Schlumprecht, Distortion and asymptotic structure, Handbook of the Geometry of Banach spaces, Volume 2, Edited by W. B. Johnson and J. Lindenstrauss, Elsevier, 2003.",
+        "authors": "E. Odell and Th. Schlumprecht",
+        "year": 2003,
+        "title": "Distortion and asymptotic structure",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5336,
+        "width": 0.5867,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5336,
+          "width": 0.5867,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5515,
+          "width": 0.17,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 11. (Bounded distortion \u2013 see [62]) Does there exist a boundedly distortable Banach space?",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3146,
+            "y": 0.5336,
+            "width": 0.152,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3146,
+              "y": 0.5336,
+              "width": 0.152,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Bounded Distortion Problem"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5336,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5336,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-gowers-oscillation-stability-c0",
+    "name": "Gowers's Oscillation Stability Theorem for c_0",
+    "aliases": [
+      "Theorem 11 (Gowers)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Ramsey Theory",
+      "Topological Dynamics",
+      "math.FA",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "46B20"
+    ],
+    "statement_summary": "Every real-valued uniformly continuous map on the unit sphere of c_0 is oscillation stable: for every epsilon > 0 there exists an infinite-dimensional subspace Y of c_0 on whose unit sphere the map oscillates by at most epsilon.",
+    "originators": [
+      "W. T. Gowers"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Proved by W. T. Gowers in 1992 using topological dynamics on beta N (ultrafilters). Finding a purely combinatorial proof avoiding ultrafilters is noted as an open problem.",
+    "related_entries": [
+      "Odell\u2013Schlumprecht Distortion Theorem",
+      "Converse Aharoni Problem"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "W. T. Gowers, Lipschitz functions on classical spaces, European J. Comb., 13 (1992), 141-151.",
+        "authors": "W. T. Gowers",
+        "year": 1992,
+        "title": "Lipschitz functions on classical spaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1471,
+        "width": 0.5925,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1471,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.165,
+          "width": 0.3209,
+          "height": 0.018
+        }
+      ],
+      "target_text": "Theorem 11. (W. T. Gowers [35]) Every real-valued uniformly continuous map on the unit sphere of c0 is oscillation stable.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1471,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1471,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-aharoni-lipschitz-embedding-theorem",
+    "name": "Aharoni's Universal Lipschitz Embedding Theorem into c_0",
+    "aliases": [
+      "Theorem 12 (Aharoni)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Metric Embeddings",
+      "Nonlinear Functional Analysis",
+      "math.FA",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "46B80",
+      "46T99"
+    ],
+    "statement_summary": "Every separable metric space is Lipschitz isomorphic to a subset of c_0.",
+    "originators": [
+      "I. Aharoni"
+    ],
+    "year_formulated": 1974,
+    "resolution_details": "Proved by I. Aharoni in 1974; the best embedding constant was later computed by Kalton and Lancien (2008).",
+    "related_entries": [
+      "Converse Aharoni Problem",
+      "Gowers's Oscillation Stability Theorem for c_0"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "I. Aharoni, Every separable metric space is Lipschitz equivalent to a subset of c0, Israel J. Math., 19 (1974), 284-291.",
+        "authors": "I. Aharoni",
+        "year": 1974,
+        "title": "Every separable metric space is Lipschitz equivalent to a subset of c0",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. J. Kalton and G. Lancien, Best constants for Lipschitz embeddings of metric spaces into c0, Fund. Math., 199 (2008), 249-272.",
+        "authors": "N. J. Kalton and G. Lancien",
+        "year": 2008,
+        "title": "Best constants for Lipschitz embeddings of metric spaces into c0",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3594,
+        "width": 0.5922,
+        "height": 0.0354
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3594,
+          "width": 0.5922,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3771,
+          "width": 0.1268,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 12. (I. Aharoni [1]) Every separable metric space is Lipschitz isomorphic to a subset of c0.",
+      "fields": {
+        "entry_id": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3594,
+            "width": 0.3653,
+            "height": 0.0825
+          },
+          "rects": [
+            {
+              "x": 0.3334,
+              "y": 0.3594,
+              "width": 0.0642,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4142,
+              "y": 0.4064,
+              "width": 0.1549,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4243,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "co-aharoni-lipschitz-embedding-theorem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3594,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3594,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4891,
+            "width": 0.5866,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.4642,
+              "y": 0.4891,
+              "width": 0.1128,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6354,
+              "y": 0.4891,
+              "width": 0.155,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.507,
+              "width": 0.2114,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6344,
+              "y": 0.507,
+              "width": 0.0488,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Every separable metric space is Lipschitz isomorphic to a subset of c_0."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-converse-aharoni-problem",
+    "name": "Converse Aharoni Problem",
+    "aliases": [
+      "Problem 13"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Metric Embeddings",
+      "Nonlinear Functional Analysis",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "46B80",
+      "46T99"
+    ],
+    "statement_summary": "Let X be a separable Banach space such that every separable Banach space is Lipschitz isomorphic to a subset of X. Must X contain a linear isomorphic copy of c_0?",
+    "originators": [
+      "N. J. Kalton"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Open. It is known that the class of subspaces of c_0 is stable under Lipschitz isomorphisms (Godefroy\u2013Kalton\u2013Lancien, 2000).",
+    "related_entries": [
+      "Aharoni's Universal Lipschitz Embedding Theorem into c_0",
+      "Gowers's Oscillation Stability Theorem for c_0"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "G. Godefroy, N. J. Kalton and G. Lancien, Subspaces of c0(N) and Lipschitz isomorphisms, Geom. Funct. Anal., 10 (2000), 798-820.",
+        "authors": "G. Godefroy, N. J. Kalton and G. Lancien",
+        "year": 2000,
+        "title": "Subspaces of c0(N) and Lipschitz isomorphisms",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "N. J. Kalton, The nonlinear geometry of Banach spaces, Rev. Mat. Complut., 21 (2008), 7-60.",
+        "authors": "N. J. Kalton",
+        "year": 2008,
+        "title": "The nonlinear geometry of Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4714,
+        "width": 0.5924,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4714,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4891,
+          "width": 0.5866,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.507,
+          "width": 0.4794,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 13. (Converse Aharoni problem \u2013 see [11, 44]) Let X be a separable Banach space with the property that every separable Banach space is Lipschitz isomorphic to a subset of X. Is it true that X contains a copy of c0?",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3154,
+            "y": 0.4714,
+            "width": 0.2075,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3154,
+              "y": 0.4714,
+              "width": 0.2075,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Converse Aharoni Problem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.5526,
+            "y": 0.2691,
+            "width": 0.0744,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5526,
+              "y": 0.2691,
+              "width": 0.0744,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.6507,
+            "y": 0.7789,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6507,
+              "y": 0.7789,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4714,
+            "width": 0.5924,
+            "height": 0.0532
+          },
+          "rects": [
+            {
+              "x": 0.6358,
+              "y": 0.4714,
+              "width": 0.1604,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4891,
+              "width": 0.102,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4309,
+              "y": 0.4891,
+              "width": 0.3596,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.507,
+              "width": 0.2114,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5832,
+              "y": 0.507,
+              "width": 0.1,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let X be a separable Banach space such that every separable Banach space is Lipschitz isomorphic to a subset of X. Must X contain a linear isomorphic copy of c_0?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-separable-quotient-problem",
+    "name": "Separable Quotient Problem",
+    "aliases": [
+      "Banach\u2013Pe\u0142czy\u0144ski Quotient Problem",
+      "Problems 14 and 15"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Banach Space Theory",
+      "Set-Theoretic Analysis",
+      "math.FA",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "46B26",
+      "46B15"
+    ],
+    "statement_summary": "Does every infinite-dimensional Banach space have a non-trivial infinite-dimensional separable quotient (and equivalently, by Johnson\u2013Rosenthal, an infinite-dimensional quotient with a Schauder basis)?",
+    "originators": [
+      "S. Banach",
+      "A. Pe\u0142czy\u0144ski"
+    ],
+    "year_formulated": 1932,
+    "resolution_details": "Open for general non-separable spaces. Solved for all spaces of density < b (Johnson\u2013Rosenthal, 1972), for dual spaces and representable spaces (Argyros\u2013Dodos\u2013Kanellopoulos, 2008), and when X* contains an infinite-dimensional subspace with separable dual (Hagler\u2013Johnson, 1977).",
+    "related_entries": [
+      "P-Ideal Dichotomy and Uncountable Biorthogonal Systems"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. Banach, Th\u00e9orie des op\u00e9rations lin\u00e9aires, Warszawa, 1932.",
+        "authors": "S. Banach",
+        "year": 1932,
+        "title": "Th\u00e9orie des op\u00e9rations lin\u00e9aires",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "W. B. Johnson and H. P. Rosenthal, On weak* basic sequences and their applications to the study of Banach spaces, Studia Math., 43 (1972), 77-92.",
+        "authors": "W. B. Johnson and H. P. Rosenthal",
+        "year": 1972,
+        "title": "On weak* basic sequences and their applications to the study of Banach spaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. A. Argyros, P. Dodos and V. Kanellopoulos, A classification of separable Rosenthal compacta and its applications, Dissertationes Math., 449 (2008), 1-52.",
+        "authors": "S. A. Argyros, P. Dodos and V. Kanellopoulos",
+        "year": 2008,
+        "title": "A classification of separable Rosenthal compacta and its applications",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.2038,
+        "y": 0.235,
+        "width": 0.587,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.235,
+          "width": 0.587,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2529,
+          "width": 0.5022,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 15. (Separable quotient problem) Does every infinite-dimensional Banach space have a non-trivial infinite-dimensional separable quotient?",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.3136,
+            "y": 0.235,
+            "width": 0.2178,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3136,
+              "y": 0.235,
+              "width": 0.2178,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Separable Quotient Problem"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2038,
+            "y": 0.235,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.235,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2038,
+            "y": 0.235,
+            "width": 0.587,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.5314,
+              "y": 0.235,
+              "width": 0.2594,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2529,
+              "width": 0.5022,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Does every infinite-dimensional Banach space have a non-trivial infinite-dimensional separable quotient (and equivalently, by Johnson\u2013Rosenthal, an infinite-dimensional quotient with a Schauder basis)?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-p-ideal-dichotomy-biorthogonal-systems",
+    "name": "P-Ideal Dichotomy and Uncountable Biorthogonal Systems",
+    "aliases": [
+      "Theorem 17 (Todorcevic)",
+      "Corollary 18 (Todorcevic)"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Set Theory",
+      "Infinite Ramsey Theory",
+      "Non-Separable Banach Spaces",
+      "math.LO",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "03E02",
+      "46B26"
+    ],
+    "statement_summary": "Assuming the P-ideal dichotomy (PID), every non-separable Banach space X of density < m has a quotient with a Schauder basis of length omega_1. Consequently, under PID and m > aleph_1, every non-separable Banach space has an uncountable biorthogonal system.",
+    "originators": [
+      "S. Todorcevic"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved under PID by S. Todorcevic (2006). By contrast, under b = aleph_1 there exists an Asplund C(K) space without uncountable biorthogonal systems (Todorcevic, 1989). Problem 17 asks whether under PID, every non-separable Banach space having an uncountable biorthogonal system is equivalent to b = aleph_2.",
+    "related_entries": [
+      "Separable Quotient Problem",
+      "Rolewicz's Problem on Support Sets"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. Todorcevic, Biorthogonal systems and quotient spaces via Baire category methods, Math. Annalen, 335 (2006), 687-715.",
+        "authors": "S. Todorcevic",
+        "year": 2006,
+        "title": "Biorthogonal systems and quotient spaces via Baire category methods",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S. Todorcevic, A dichotomy for P-ideals of countable sets, Fund. Math., 166 (2000), 251-267.",
+        "authors": "S. Todorcevic",
+        "year": 2000,
+        "title": "A dichotomy for P-ideals of countable sets",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3274,
+        "width": 0.5926,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3274,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3453,
+          "width": 0.4921,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 17. (S. Todorcevic [79]) Assume PID. Every nonseparable Banach space X of density < m has a quotient with a Schauder basis of length \u03c91.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3274,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3274,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rolewicz-support-sets-problem",
+    "name": "Rolewicz's Problem on Support Sets",
+    "aliases": [
+      "Problems 18 and 19 (Rolewicz; Todorcevic)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Non-Separable Banach Spaces",
+      "Set Theory",
+      "math.FA",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "46B26",
+      "03E35"
+    ],
+    "statement_summary": "Which Banach spaces admit support sets (nonempty convex sets C where every point is a support point of C)? Do all non-separable Banach spaces, or all Banach spaces of density > aleph_1, have support sets?",
+    "originators": [
+      "S. Rolewicz",
+      "S. Todorcevic"
+    ],
+    "year_formulated": 1978,
+    "resolution_details": "Open. Consistently there exist C(K) spaces of density aleph_1 without support sets (Koszmider, 2009), whereas every C(K) space of density > aleph_1 has a support set (Todorcevic, 2006). Under PID and m > aleph_1, every non-separable Banach space has a support set.",
+    "related_entries": [
+      "P-Ideal Dichotomy and Uncountable Biorthogonal Systems"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "S. Rolewicz, On convex sets containing only points of support, Comment. Math., Prace Math. Special issue 1 (1978), 279-281.",
+        "authors": "S. Rolewicz",
+        "year": 1978,
+        "title": "On convex sets containing only points of support",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Koszmider, On a problem of Rolewicz about Banach spaces that admit support sets, J. Funct. Anal., 257 (2009), 2723-2741.",
+        "authors": "P. Koszmider",
+        "year": 2009,
+        "title": "On a problem of Rolewicz about Banach spaces that admit support sets",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Todorcevic, Biorthogonal systems and quotient spaces via Baire category methods, Math. Annalen, 335 (2006), 687-715.",
+        "authors": "S. Todorcevic",
+        "year": 2006,
+        "title": "Biorthogonal systems and quotient spaces via Baire category methods",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1933,
+        "width": 0.5931,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1933,
+          "width": 0.5931,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2112,
+          "width": 0.3465,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 18. (S. Rolewicz [67]) Which Banach spaces admit support sets? Do all non-separable Banach spaces have support sets?",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1933,
+            "width": 0.542,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1933,
+              "width": 0.202,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6465,
+              "y": 0.1933,
+              "width": 0.0992,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Rolewicz's Problem on Support Sets"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.7273,
+            "y": 0.4956,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7273,
+              "y": 0.4956,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3661,
+            "y": 0.4956,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3661,
+              "y": 0.4956,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-unconditional-basic-sequences-nonseparable-problem",
+    "name": "Unconditional Basic Sequences in Non-Separable Banach Spaces",
+    "aliases": [
+      "Problem 20"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Non-Separable Banach Spaces",
+      "Infinite Ramsey Theory",
+      "Set Theory",
+      "math.FA",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "46B26",
+      "03E02",
+      "05D10"
+    ],
+    "statement_summary": "Does every Banach space X of density > c contain an infinite unconditional basic sequence? Does reflexivity lower the threshold (e.g. density > aleph_1)?",
+    "originators": [
+      "P. Dodos",
+      "J. Lopez-Abad",
+      "S. Todorcevic"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "There exist a hereditarily indecomposable space of density c without infinite unconditional sequences (Argyros\u2013Arvanitakis\u2013Tolias, 2006) and a reflexive space of density aleph_1 without infinite unconditional sequences (Argyros\u2013Lopez-Abad\u2013Todorcevic, 2005). Conversely, it is consistent that every Banach space of density > aleph_omega contains an infinite unconditional sequence (Dodos\u2013Lopez-Abad\u2013Todorcevic, 2008).",
+    "related_entries": [
+      "Ketonen's Theorem on Sub-Symmetric Sequences and Erd\u0151s Cardinals"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "P. Dodos, J. Lopez-Abad and S. Todorcevic, Unconditional basic sequences in spaces of large density, 2008 (preprint).",
+        "authors": "P. Dodos, J. Lopez-Abad and S. Todorcevic",
+        "year": 2008,
+        "title": "Unconditional basic sequences in spaces of large density",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. A. Argyros, A. D. Arvanitakis and A. G. Tolias, Saturated extensions, the attractors method and hereditarily James tree spaces, Methods in Banach spaces, LMS Lecture Notes, 337, Cambridge Univ. Press, 2006.",
+        "authors": "S. A. Argyros, A. D. Arvanitakis and A. G. Tolias",
+        "year": 2006,
+        "title": "Saturated extensions, the attractors method and hereditarily James tree spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "S. A. Argyros, J. Lopez-Abad and S. Todorcevic, A class of Banach spaces with few non-strictly singular operators, J. Funct. Anal., 222 (2005), 306-384.",
+        "authors": "S. A. Argyros, J. Lopez-Abad and S. Todorcevic",
+        "year": 2005,
+        "title": "A class of Banach spaces with few non-strictly singular operators",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6309,
+        "width": 0.593,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.6309,
+          "width": 0.593,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6488,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6665,
+          "width": 0.4051,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Problem 20. (Unconditional basic sequences in non-separable spaces) Does every Banach space X of density > c have an infinite unconditional basic sequence? Does additional properties, like reflexivity, make a difference?",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3107,
+            "y": 0.6309,
+            "width": 0.4038,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3107,
+              "y": 0.6309,
+              "width": 0.4038,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Unconditional Basic Sequences in Non-Separable Banach Spaces"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6309,
+            "width": 0.0762,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.6309,
+              "width": 0.0762,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-ketonen-subsymmetric-sequence-theorem",
+    "name": "Ketonen's Theorem on Sub-Symmetric Sequences and Erd\u0151s Cardinals",
+    "aliases": [
+      "Theorem 25 (Ketonen)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Infinite Ramsey Theory",
+      "Large Cardinals",
+      "Non-Separable Banach Spaces",
+      "math.LO",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "03E55",
+      "03E02",
+      "46B26"
+    ],
+    "statement_summary": "Every Banach space of density at least the first Erd\u0151s cardinal contains an infinite sub-symmetric basic sequence.",
+    "originators": [
+      "J. Ketonen"
+    ],
+    "year_formulated": 1974,
+    "resolution_details": "Proved by J. Ketonen in 1974. Whether every (or every reflexive) Banach space of density > c (respectively > aleph_1) has an infinite sub-symmetric sequence remains open (Problem 21).",
+    "related_entries": [
+      "Unconditional Basic Sequences in Non-Separable Banach Spaces"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "J. Ketonen, Banach spaces and large cardinals, Fund. Math., 81 (1974), 291-303.",
+        "authors": "J. Ketonen",
+        "year": 1974,
+        "title": "Banach spaces and large cardinals",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3386,
+        "width": 0.5932,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3386,
+          "width": 0.5932,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3547,
+          "width": 0.4029,
+          "height": 0.0195
+        }
+      ],
+      "target_text": "Theorem 25. (J. Ketonen [47]) Every Banach space of density at least the first Erd\u0151s cardinal5 has an infinite sub-symmetric sequence.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3386,
+            "width": 0.0798,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3386,
+              "width": 0.0798,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2956,
+            "y": 0.7524,
+            "width": 0.0484,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.2956,
+              "y": 0.7524,
+              "width": 0.0484,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "1974"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-fremlin-compact-hereditary-family-omega1-problem",
+    "name": "Fremlin's Problem on Compact Hereditary Families on omega_1",
+    "aliases": [
+      "Problem 23 (Fremlin)",
+      "Non-Separable Schreier Family Problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Infinite Combinatorics",
+      "Set Theory",
+      "Ramsey Theory",
+      "math.CO",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "03E05"
+    ],
+    "statement_summary": "Does there exist a compact hereditary family F of finite subsets of omega_1 containing all singletons such that every finite subset of omega_1 contains a subset of half its size belonging to F?",
+    "originators": [
+      "D. H. Fremlin"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Open; linked to Problem 22 asking whether there exists a non-separable Tsirelson-like Banach space.",
+    "related_entries": [
+      "Elton's Infinite Sauer\u2013Shelah Theorem",
+      "Unconditional Basic Sequences in Non-Separable Banach Spaces"
+    ],
+    "source_paper_id": "1006.2668",
+    "source_paper_url": "https://arxiv.org/abs/1006.2668",
+    "primary_references": [
+      {
+        "citation_text": "D. H. Fremlin, Problems; Version of 11.1.10, University of Essex, Colchester, England.",
+        "authors": "D. H. Fremlin",
+        "year": 2010,
+        "title": "Problems; Version of 11.1.10",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "1006.2668",
+      "arxiv": "1006.2668",
+      "file_path": "/home/peter/mathdb/data/downloads/1006.2668/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.597,
+        "width": 0.5928,
+        "height": 0.0622
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.597,
+          "width": 0.5928,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6147,
+          "width": 0.5928,
+          "height": 0.018
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6326,
+          "width": 0.483,
+          "height": 0.0266
+        }
+      ],
+      "target_text": "Problem 23. (D. H. Fremlin [29]) Is there a compact hereditary family of finite subsets of \u03c91 containing the singletons and having the property that every finite subset of \u03c91 has a subset half of its size belonging to the family F?",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.5059,
+            "y": 0.4024,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5059,
+              "y": 0.4024,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.6236,
+            "y": 0.4024,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6236,
+              "y": 0.4024,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2038,
+            "y": 0.597,
+            "width": 0.5928,
+            "height": 0.0622
+          },
+          "rects": [
+            {
+              "x": 0.4856,
+              "y": 0.597,
+              "width": 0.311,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6147,
+              "width": 0.2885,
+              "height": 0.018
+            },
+            {
+              "x": 0.6738,
+              "y": 0.6147,
+              "width": 0.1228,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6326,
+              "width": 0.483,
+              "height": 0.0266
+            }
+          ],
+          "target_text": "Does there exist a compact hereditary family F of finite subsets of omega_1 containing all singletons such that every finite subset of omega_1 contains a subset of half its size belonging to F?"
+        },
+        "year_formulated": {
+          "page_number": 13,
+          "box": {
+            "x": 0.7107,
+            "y": 0.7969,
+            "width": 0.0484,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.7107,
+              "y": 0.7969,
+              "width": 0.0484,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "2010"
+        }
+      }
+    }
+  }
+]

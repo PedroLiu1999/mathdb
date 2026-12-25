@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathDB Cross-Field Bridge",
+  "description": "A literature-grounded cross-domain mathematical bridge connecting two entries in different MSC2020 primary fields.",
+  "type": "object",
+  "required": [
+    "bridge_id",
+    "source_entry_id",
+    "source_name",
+    "source_field",
+    "target_entry_id",
+    "target_name",
+    "target_field",
+    "relation_type",
+    "mechanism",
+    "source_paper_id",
+    "source_paper_url",
+    "provenance"
+  ],
+  "properties": {
+    "bridge_id": {
+      "type": "string",
+      "pattern": "^br-[a-z0-9-]+$"
+    },
+    "source_entry_id": { "type": "string" },
+    "source_name": { "type": "string" },
+    "source_field": { "type": "string" },
+    "target_entry_id": { "type": "string" },
+    "target_name": { "type": "string" },
+    "target_field": { "type": "string" },
+    "relation_type": {
+      "type": "string",
+      "enum": [
+        "proves",
+        "disproves",
+        "implies",
+        "equivalent_to",
+        "generalizes",
+        "dual_to",
+        "uses_machinery_from",
+        "structural_analogy",
+        "shared_foundation"
+      ]
+    },
+    "mechanism": {
+      "type": "string",
+      "minLength": 20,
+      "description": "1-3 precise mathematical sentences explaining how the two entries connect, grounded strictly in the cited local paper."
+    },
+    "source_paper_id": { "type": "string" },
+    "source_paper_url": { "type": "string" },
+    "provenance": {
+      "type": "object",
+      "required": ["paper_id", "file_path", "source_type", "type", "page_number", "target_text"],
+      "properties": {
+        "paper_id": { "type": "string" },
+        "file_path": { "type": "string", "pattern": "^data/downloads/" },
+        "source_type": { "type": "string", "enum": ["pdf_text", "pdf_table"] },
+        "type": { "type": "string", "enum": ["text"] },
+        "page_number": { "type": "integer", "minimum": 1 },
+        "target_text": { "type": "string", "minLength": 15 }
+      }
+    }
+  }
+}

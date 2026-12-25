@@ -1,0 +1,2362 @@
+[
+  {
+    "entry_id": "ap-smale-17th-problem-real",
+    "name": "Smale's 17th Problem over the Reals",
+    "aliases": [
+      "Real Smale's 17th problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Real Algebraic Geometry",
+      "Complexity of Real Computation",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25",
+      "14P05"
+    ],
+    "statement_summary": "Given a random system F(x) = (F_1(x), ..., F_n(x)) of n homogeneous polynomial equations in d real variables with independent real Gaussian coefficients (rotational invariance in law), can an approximate solution on the unit sphere S^{d-1} (or FALSE when no real solution exists) be computed in polynomial time in the total number of coefficients N with high probability or on average?",
+    "originators": [
+      "Steve Smale"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Before this paper, the real case remained open aside from univariate trinomials (Rojas-Ye 2005), SDP characterizations not known to run in polynomial time (Lasserre-Laurent-Rostalski 2008), and polyhedral homotopy for sparse polynomials (Ergur-de Wolff 2023). Montanari and Subag (2024) give a polynomial-time algorithm with complexity O(N^{5.5+delta'}) succeeding with probability at least 1 - epsilon for n = floor(d - A(d log d)^{1/2}) when p_max < d^2, and for n = d - 1 when p_max >= d^2 or in the bounded regime.",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "Polynomial-Time Algorithm for Real Random Homogeneous Polynomial Systems",
+      "High-Probability Existence of Real Zeros (Kostlan-Shub-Smale Model)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Steve Smale, Mathematical problems for the next century, Mathematical Intelligencer 20 (1998), no. 2, 7\u201315.",
+        "authors": "Steve Smale",
+        "year": 1998,
+        "title": "Mathematical problems for the next century",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, On Smale's 17th problem over the reals, arXiv:2405.01735 (2024).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2024,
+        "title": "On Smale's 17th problem over the reals",
+        "doi_or_arxiv": "arXiv:2405.01735",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "J Maurice Rojas and Yinyu Ye, On solving univariate sparse polynomials in logarithmic time, Journal of Complexity 21 (2005), no. 1, 87\u2013110.",
+        "authors": "J Maurice Rojas, Yinyu Ye",
+        "year": 2005,
+        "title": "On solving univariate sparse polynomials in logarithmic time",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Jean Bernard Lasserre, Monique Laurent, and Philipp Rostalski, Semidefinite characterization and computation of zero-dimensional real radical ideals, Foundations of Computational Mathematics 8 (2008), 607\u2013647.",
+        "authors": "Jean Bernard Lasserre, Monique Laurent, Philipp Rostalski",
+        "year": 2008,
+        "title": "Semidefinite characterization and computation of zero-dimensional real radical ideals",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Alperen A Erg\u00fcr and Timo de Wolff, A polyhedral homotopy algorithm for real zeros, Arnold Mathematical Journal 9 (2023), no. 3, 305\u2013338.",
+        "authors": "Alperen A Erg\u00fcr, Timo de Wolff",
+        "year": 2023,
+        "title": "A polyhedral homotopy algorithm for real zeros",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8577,
+        "width": 0.771,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.3102,
+          "y": 0.8577,
+          "width": 0.5752,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8748,
+          "width": 0.6203,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "Indeed, after stating the problem in [Sma98], Smale also mentioned that the same problem is very interesting, and even more difficult, in the real case.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5071,
+            "y": 0.8577,
+            "width": 0.0693,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.5071,
+              "y": 0.8577,
+              "width": 0.0693,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1387,
+            "y": 0.3036,
+            "width": 0.0419,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1387,
+              "y": 0.3036,
+              "width": 0.0419,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-smale-17th-problem-complex",
+    "name": "Smale's 17th Problem (Complex Case)",
+    "aliases": [
+      "Smale's 17th problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "proved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Computational Algebraic Geometry",
+      "Complexity of Real Computation",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "Can a zero of n random complex homogeneous polynomial equations in d = n + 1 unknowns (with independent complex Gaussian coefficients scaled by multinomial square roots) be found approximately, on the average, in polynomial time in the input size N with a uniform algorithm?",
+    "originators": [
+      "Steve Smale"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Resolved in the complex case through a sequence of breakthroughs: Beltr\u00e1n and Pardo (2008, 2009) produced a randomized average-polynomial-time algorithm; B\u00fcrgisser and Cucker (2011) gave a deterministic almost-polynomial-time algorithm via smoothed analysis with complexity N^{O(log log N)}; and Lairez (2017) de-randomized Beltr\u00e1n-Pardo to obtain a deterministic average-polynomial-time algorithm. Further improvements were established by Lairez (2020) and B\u00fcrgisser-Cucker-Lairez (2023).",
+    "related_entries": [
+      "Smale's 17th Problem over the Reals",
+      "Shub-Smale B\u00e9zout Series",
+      "Beltr\u00e1n-Pardo Probabilistic Solution to Smale's 17th Problem",
+      "Lairez Deterministic Average-Polynomial-Time Algorithm"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Steve Smale, Mathematical problems for the next century, Mathematical Intelligencer 20 (1998), no. 2, 7\u201315.",
+        "authors": "Steve Smale",
+        "year": 1998,
+        "title": "Mathematical problems for the next century",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Carlos Beltr\u00e1n and Luis Miguel Pardo, Smale's 17th problem: average polynomial time to compute affine and projective solutions, J. Amer. Math. Soc. 22 (2009), no. 2, 363\u2013385.",
+        "authors": "Carlos Beltr\u00e1n, Luis Miguel Pardo",
+        "year": 2009,
+        "title": "Smale's 17th problem: average polynomial time to compute affine and projective solutions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Peter B\u00fcrgisser and Felipe Cucker, On a problem posed by Steve Smale, Ann. of Math. (2) 174 (2011), no. 3, 1785\u20131836.",
+        "authors": "Peter B\u00fcrgisser, Felipe Cucker",
+        "year": 2011,
+        "title": "On a problem posed by Steve Smale",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Pierre Lairez, A deterministic algorithm to compute approximate roots of polynomial systems in polynomial average time, Found. Comput. Math. 17 (2017), no. 5, 1265\u20131292.",
+        "authors": "Pierre Lairez",
+        "year": 2017,
+        "title": "A deterministic algorithm to compute approximate roots of polynomial systems in polynomial average time",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1589,
+        "y": 0.3511,
+        "width": 0.6819,
+        "height": 0.036
+      },
+      "rects": [
+        {
+          "x": 0.1589,
+          "y": 0.3511,
+          "width": 0.6819,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.3682,
+          "width": 0.4933,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Can a zero of n complex polynomial equations in n unknowns be found approximately, on the average, in polynomial time with a uniform algorithm?",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2318,
+            "y": 0.3036,
+            "width": 0.23,
+            "height": 0.0663
+          },
+          "rects": [
+            {
+              "x": 0.2318,
+              "y": 0.3036,
+              "width": 0.0526,
+              "height": 0.0215
+            },
+            {
+              "x": 0.3521,
+              "y": 0.3207,
+              "width": 0.1097,
+              "height": 0.0215
+            },
+            {
+              "x": 0.295,
+              "y": 0.3511,
+              "width": 0.0678,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "ap-smale-17th-problem-complex"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4033,
+            "y": 0.8236,
+            "width": 0.0693,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.4033,
+              "y": 0.8236,
+              "width": 0.0693,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1387,
+            "y": 0.3036,
+            "width": 0.0419,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1387,
+              "y": 0.3036,
+              "width": 0.0419,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-real-smale-17th-polynomial-time-theorem",
+    "name": "Polynomial-Time Algorithm for Real Random Homogeneous Polynomial Systems (Theorem 1)",
+    "aliases": [
+      "Montanari-Subag Theorem 1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Random Polynomial Systems",
+      "Optimization",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "There exist absolute constants A, C, delta_0 such that for any delta in (0, delta_0) and any delta' > 0, there is an algorithm solving the random real homogeneous polynomial system F(x) = 0 on S^{d-1} with probability at least 1 - epsilon (where epsilon = C exp(-d/C) and n = floor(d - A(d log d)^{1/2}) if p_max < d^2 and C exp(-d/C) < delta; epsilon = p_max^{-d} and n = d - 1 if p_max >= d^2 and p_max^{-d} < delta; otherwise epsilon = delta and n = d - 1) whose real complexity chi satisfies chi <= C_0(delta, delta') N^{5.5+delta'}.",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 10 by combining Hessian Descent (Theorem 2) for large d and moderate p_max < d^2 with Multi-Scale Search (Theorem 3) for large p_max >= d^2 or bounded (d, p_max).",
+    "related_entries": [
+      "Smale's 17th Problem over the Reals",
+      "Hessian Descent Algorithm for Random Homogeneous Polynomial Systems",
+      "Multi-Scale Search Algorithm for Real Polynomial Systems"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, On Smale's 17th problem over the reals, arXiv:2405.01735 (2024).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2024,
+        "title": "On Smale's 17th problem over the reals",
+        "doi_or_arxiv": "arXiv:2405.01735",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5677,
+        "width": 0.7717,
+        "height": 0.0702
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5677,
+          "width": 0.7717,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5849,
+          "width": 0.7291,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.602,
+          "width": 0.0443,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4505,
+          "y": 0.6161,
+          "width": 0.1203,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "Then, there exists an algorithm which solves F(x) = 0 with probability at least 1 \u2212 \u03b5 (hence with probability at least 1\u2212\u03b4) whose real complexity \u03c7 is bounded, for an appropriate constant C0(\u03b4, \u03b4\u2032) > 0, by \u03c7 \u2264 C0(\u03b4, \u03b4\u2032)N^{5.5+\u03b4\u2032}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1499,
+            "y": 0.659,
+            "width": 0.0693,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1499,
+              "y": 0.659,
+              "width": 0.0693,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2918,
+            "y": 0.7959,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.2918,
+              "y": 0.7959,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-hessian-descent-real-polynomials",
+    "name": "Hessian Descent Algorithm for Random Homogeneous Polynomial Systems (Theorem 2)",
+    "aliases": [
+      "Algorithm 1: Hessian descent"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Nonconvex Optimization",
+      "Numerical Analysis",
+      "Random Polynomial Systems",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "90C26"
+    ],
+    "statement_summary": "Assuming p_max <= d^2 and n = floor(d - A(d log d)^{1/2}) >= 1, the Hessian descent algorithm minimizing H(x) = (1/2)||F(x)||^2 on S^{d-1} by taking orthogonal steps along approximate minimal-eigenvalue directions of the spherical Hessian and projecting back to S^{d-1} has real complexity chi <= C_0 N d^{9/2} p_max^5 log(p_max)^2 and outputs an approximate solution with probability at least 1 - C exp(-d/C).",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 8.1 using the good event E(d, n) (Definition 5.1), the descent analysis of Theorem 5, the direction-finding subroutine Algorithm 3 (Lemma 7.1), and the sufficient condition for approximate solutions in Proposition 6.3.",
+    "related_entries": [
+      "Hessian Descent for Spherical Mixed p-Spin Models",
+      "Uniform Upper Bound on Smallest Hessian Eigenvalue (Theorem 4)",
+      "Convergence Analysis of Hessian Descent (Theorem 5)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Eliran Subag, Following the ground-states of full-RSB spherical spin glasses, arXiv:1812.04588 (2018).",
+        "authors": "Eliran Subag",
+        "year": 2018,
+        "title": "Following the ground-states of full-RSB spherical spin glasses",
+        "doi_or_arxiv": "arXiv:1812.04588",
+        "role": "related"
+      },
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, Solving overparametrized systems of random equations: I. model and algorithms for approximate solutions, arXiv:2306.13326 (2023).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2023,
+        "title": "Solving overparametrized systems of random equations: I. model and algorithms for approximate solutions",
+        "doi_or_arxiv": "arXiv:2306.13326",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1589,
+        "y": 0.1893,
+        "width": 0.7269,
+        "height": 0.0382
+      },
+      "rects": [
+        {
+          "x": 0.1589,
+          "y": 0.1915,
+          "width": 0.3378,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5238,
+          "y": 0.1893,
+          "width": 0.362,
+          "height": 0.021
+        },
+        {
+          "x": 0.1589,
+          "y": 0.2086,
+          "width": 0.4682,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The output is an approximate solution xalg \u2208 Sd\u22121 with probability at least 1 \u2212 Ce\u2212d/C (and, in particular, it solves F(x) = 0 with the same probability).",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.0925,
+            "width": 0.0861,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.0925,
+              "width": 0.0861,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4148,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4148,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-multi-scale-search-polynomial-systems",
+    "name": "Multi-Scale Search Algorithm for Real Polynomial Systems (Theorem 3)",
+    "aliases": [
+      "Algorithm 2: MSS",
+      "MSS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Global Optimization",
+      "Random Polynomial Systems",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "For general p_max, d >= 2 and n = d - 1, and parameters u_1 >= 1 >= u_2 > 0, u_3 > 0, the recursive Multi-Scale Search algorithm starts from [-1,1]^d and refines only dyadic blocks intersecting S^{d-1} where ||F(x_hat)|| <= D*L, checking an approximate minimal singular value at scale k_0. It solves F(x) = 0 with probability at least 1 - 2 exp(-d(u_1-1)^2/C) - C u_2 - (C/u_3)(log u_1 v log(1/u_2) v d log p_max) and complexity bounded by N u_3 (u_1 C_0 p_max sqrt(d log p_max))^{d-1} (log u_1 v log(1/u_2) v d log p_max).",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 9 using the good event E(d, u_1, u_2, u_3, k_0) (Definition 5.3, Lemma 5.4), the singular value approximation subroutine (Lemma 7.3), and Corollary 6.4.",
+    "related_entries": [
+      "Polynomial-Time Algorithm for Real Random Homogeneous Polynomial Systems (Theorem 1)",
+      "Quadratic Convergence of Projected Newton's Method (Proposition 6.1)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, On Smale's 17th problem over the reals, arXiv:2405.01735 (2024).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2024,
+        "title": "On Smale's 17th problem over the reals",
+        "doi_or_arxiv": "arXiv:2405.01735",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5509,
+        "width": 0.7712,
+        "height": 0.0557
+      },
+      "rects": [
+        {
+          "x": 0.8224,
+          "y": 0.5509,
+          "width": 0.0632,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.568,
+          "width": 0.7712,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5851,
+          "width": 0.4682,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "Instead of scanning the whole grid, we start from a coarse grid and refine it gradually, keeping at each stage only the blocks that have a chance of containing a solution.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1344,
+            "y": 0.3916,
+            "width": 0.0752,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1344,
+              "y": 0.3916,
+              "width": 0.0752,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-blum-shub-smale-machine",
+    "name": "Blum\u2013Shub\u2013Smale Model of Real Computation",
+    "aliases": [
+      "BSS machine",
+      "BSS model"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Complexity of Real Computation",
+      "Numerical Analysis"
+    ],
+    "msc2020_codes": [
+      "68Q05",
+      "68Q25"
+    ],
+    "statement_summary": "A formal model of computation over the real numbers that allows storing real numbers and measures complexity by the number of read/writes and elementary operations with real numbers (augmented in this paper with unit-cost square roots of positive real numbers).",
+    "originators": [
+      "Lenore Blum",
+      "Michael Shub",
+      "Steve Smale"
+    ],
+    "year_formulated": 1989,
+    "resolution_details": "Used throughout the paper to define the real complexity chi and distinguish uniform from non-uniform algorithms.",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "Smale's 17th Problem over the Reals"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Lenore Blum, Michael Shub, and Steve Smale, On a theory of computation and complexity over the real numbers: NP-completeness, recursive functions and universal machines, Bull. Amer. Math. Soc. (N.S.) 21 (1989), no. 1, 1\u201346.",
+        "authors": "Lenore Blum, Michael Shub, Steve Smale",
+        "year": 1989,
+        "title": "On a theory of computation and complexity over the real numbers: NP-completeness, recursive functions and universal machines",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Lenore Blum, Felipe Cucker, Michael Shub, and Steve Smale, Complexity and real computation, Springer-Verlag, New York, 1998, With a foreword by Richard M. Karp.",
+        "authors": "Lenore Blum, Felipe Cucker, Michael Shub, Steve Smale",
+        "year": 1998,
+        "title": "Complexity and real computation",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6695,
+        "width": 0.771,
+        "height": 0.0557
+      },
+      "rects": [
+        {
+          "x": 0.4039,
+          "y": 0.6695,
+          "width": 0.4815,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6866,
+          "width": 0.7709,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7037,
+          "width": 0.3805,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "The model of computation allows storing real numbers and complexity is measured by the number of read/writes and elementary operations with real numbers (formally, a Blum-Shub-Smale machine [BSS89]).",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2061,
+            "y": 0.7037,
+            "width": 0.2128,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.2061,
+              "y": 0.7037,
+              "width": 0.2128,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "ap-blum-shub-smale-machine"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3508,
+            "y": 0.2328,
+            "width": 0.0643,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.3508,
+              "y": 0.2328,
+              "width": 0.0643,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theory"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6695,
+            "width": 0.771,
+            "height": 0.0728
+          },
+          "rects": [
+            {
+              "x": 0.2381,
+              "y": 0.6695,
+              "width": 0.0728,
+              "height": 0.0215
+            },
+            {
+              "x": 0.4039,
+              "y": 0.6695,
+              "width": 0.4815,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6866,
+              "width": 0.0904,
+              "height": 0.0215
+            },
+            {
+              "x": 0.2992,
+              "y": 0.6866,
+              "width": 0.5861,
+              "height": 0.0215
+            },
+            {
+              "x": 0.8178,
+              "y": 0.7037,
+              "width": 0.0675,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7209,
+              "width": 0.0564,
+              "height": 0.0215
+            },
+            {
+              "x": 0.2065,
+              "y": 0.7209,
+              "width": 0.1332,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "A formal model of computation over the real numbers that allows storing real numbers and measures complexity by the number of read/writes and elementary operations with real numbers (augmented in this paper with unit-cost square roots of positive real numbers)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-approximate-solution-projected-newton",
+    "name": "Approximate Solution via Projected Newton's Method",
+    "aliases": [
+      "Approximate zero",
+      "Shub's projective Newton method"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Nonlinear Equations"
+    ],
+    "msc2020_codes": [
+      "65H10"
+    ],
+    "statement_summary": "A point x on the unit sphere S^{d-1} is an approximate solution of F(z) = 0 if the projected Newton iteration x^0 = x, x^{i+1} = Phi_NM(x^i) satisfies ||x^i - z||_2 <= 2^{1 - 2^i} ||x^0 - z||_2 for all i >= 0 for some exact zero z on S^{d-1}, i.e., immediate quadratic convergence.",
+    "originators": [
+      "Michael Shub"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Extended in this paper from n = d - 1 complex equations in projective space to real systems on S^{d-1} allowing n < d - 1 by taking the minimum-norm orthogonal Newton step v perpendicular to x and ker(DF(x)).",
+    "related_entries": [
+      "Quadratic Convergence of Projected Newton's Method (Proposition 6.1)",
+      "Shub-Smale B\u00e9zout Series"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Michael Shub, Some remarks on Bezout's theorem and complexity theory, From Topology to Computation: Proceedings of the Smalefest, Springer, New York, 1993, pp. 443\u2013455.",
+        "authors": "Michael Shub",
+        "year": 1993,
+        "title": "Some remarks on Bezout's theorem and complexity theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1089,
+        "width": 0.7712,
+        "height": 0.0457
+      },
+      "rects": [
+        {
+          "x": 0.3589,
+          "y": 0.1089,
+          "width": 0.5268,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1223,
+          "width": 0.64,
+          "height": 0.0324
+        }
+      ],
+      "target_text": "We say that x is an approximate solution of the system F if there exists z \u2208 Sd\u22121 such that F(z) = 0 and kxi \u2212 zk2 \u2264 2^{1\u22122^i} kx0 \u2212 zk2 for all i \u2265 0."
+    }
+  },
+  {
+    "entry_id": "ap-bezout-series-homotopy-continuation",
+    "name": "Shub\u2013Smale B\u00e9zout Series (Homotopy Continuation Framework)",
+    "aliases": [
+      "B\u00e9zout series",
+      "Homotopy continuation method"
+    ],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Computational Algebraic Geometry"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "65H20"
+    ],
+    "statement_summary": "A sequence of papers (1993\u20131996) studying homotopy continuation along the linear interpolation tF + (1-t)F_bar between a target homogeneous polynomial system F and a starting system F_bar with a known root x_0, tracking roots via Newton's method with step sizes governed by a condition number.",
+    "originators": [
+      "Michael Shub",
+      "Steve Smale"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "In the final paper (1994), Shub and Smale proved non-constructively that a good starting system and root exist; Beltr\u00e1n and Pardo (2008, 2009) later showed how to choose a random starting pair.",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "Beltr\u00e1n-Pardo Probabilistic Solution to Smale's 17th Problem",
+      "Lairez Deterministic Average-Polynomial-Time Algorithm"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Michael Shub and Steve Smale, Complexity of B\u00e9zout's theorem. I. Geometric aspects, J. Amer. Math. Soc. 6 (1993), no. 2, 459\u2013501.",
+        "authors": "Michael Shub, Steve Smale",
+        "year": 1993,
+        "title": "Complexity of B\u00e9zout's theorem. I. Geometric aspects",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Michael Shub and Steve Smale, Complexity of Bezout's theorem. V. Polynomial time, vol. 133, 1994, Selected papers of the Workshop on Continuous Algorithms and Complexity (Barcelona, 1993), pp. 141\u2013164.",
+        "authors": "Michael Shub, Steve Smale",
+        "year": 1994,
+        "title": "Complexity of Bezout's theorem. V. Polynomial time",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Franz-Josef Drexler, Eine Methode zur Berechnung s\u00e4mtlicher L\u00f6sungen von Polynomgleichungssystemen, Numer. Math. 29 (1977/78), no. 1, 45\u201358.",
+        "authors": "Franz-Josef Drexler",
+        "year": 1978,
+        "title": "Eine Methode zur Berechnung s\u00e4mtlicher L\u00f6sungen von Polynomgleichungssystemen",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7018,
+        "width": 0.7711,
+        "height": 0.0568
+      },
+      "rects": [
+        {
+          "x": 0.5436,
+          "y": 0.7018,
+          "width": 0.3418,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7179,
+          "width": 0.7711,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1144,
+          "y": 0.735,
+          "width": 0.7485,
+          "height": 0.0235
+        }
+      ],
+      "target_text": "The basic idea of this approach is to define an interpolation tF + (1 \u2212 t)F\u00af , t \u2208 [0, 1], between the system one wishes to solve F and another system F\u00af of homogeneous polynomials of the same degrees with a root x0 which we know of."
+    }
+  },
+  {
+    "entry_id": "ap-beltran-pardo-probabilistic-solution",
+    "name": "Beltr\u00e1n\u2013Pardo Probabilistic Solution to Smale's 17th Problem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Computational Algebraic Geometry"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "A constructive randomized homotopy continuation algorithm that chooses a good starting polynomial system and root at random and solves Smale's 17th problem over the complex numbers in average polynomial time.",
+    "originators": [
+      "Carlos Beltr\u00e1n",
+      "Luis Miguel Pardo"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Solved the complex version of Smale's 17th problem up to the use of randomization rather than a deterministic algorithm.",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "B\u00fcrgisser-Cucker Smoothed Analysis of Beltr\u00e1n-Pardo Algorithm",
+      "Lairez Deterministic Average-Polynomial-Time Algorithm"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Carlos Beltr\u00e1n and Luis Miguel Pardo, On Smale's 17th problem: a probabilistic positive solution, Found. Comput. Math. 8 (2008), no. 1, 1\u201343.",
+        "authors": "Carlos Beltr\u00e1n, Luis Miguel Pardo",
+        "year": 2008,
+        "title": "On Smale's 17th problem: a probabilistic positive solution",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Carlos Beltr\u00e1n and Luis Miguel Pardo, Smale's 17th problem: average polynomial time to compute affine and projective solutions, J. Amer. Math. Soc. 22 (2009), no. 2, 363\u2013385.",
+        "authors": "Carlos Beltr\u00e1n, Luis Miguel Pardo",
+        "year": 2009,
+        "title": "Smale's 17th problem: average polynomial time to compute affine and projective solutions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1748,
+        "width": 0.7713,
+        "height": 0.0557
+      },
+      "rects": [
+        {
+          "x": 0.6309,
+          "y": 0.1748,
+          "width": 0.2547,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1919,
+          "width": 0.771,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.209,
+          "width": 0.7208,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "In major breakthroughs [BP08, BP09], Beltr\u00e1n and Pardo had an ingenious idea for how to choose a good system and a starting solution at random, which led to a randomized polynomial time algorithm (on average).",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1919,
+            "width": 0.477,
+            "height": 0.0557
+          },
+          "rects": [
+            {
+              "x": 0.1734,
+              "y": 0.1919,
+              "width": 0.1522,
+              "height": 0.0215
+            },
+            {
+              "x": 0.5691,
+              "y": 0.1919,
+              "width": 0.0223,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.209,
+              "width": 0.0675,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1702,
+              "y": 0.2262,
+              "width": 0.141,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "Beltr\u00e1n\u2013Pardo Probabilistic Solution to Smale's 17th Problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-burgisser-cucker-smoothed-analysis",
+    "name": "B\u00fcrgisser\u2013Cucker Smoothed Analysis of Beltr\u00e1n\u2013Pardo Algorithm",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Smoothed Analysis",
+      "Complexity of Real Computation"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "A smoothed analysis of the Beltr\u00e1n-Pardo homotopy algorithm yielding a deterministic algorithm for complex homogeneous polynomial systems of almost-polynomial average complexity N^{O(log log N)}.",
+    "originators": [
+      "Peter B\u00fcrgisser",
+      "Felipe Cucker"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Provided the first deterministic near-polynomial-time resolution of Smale's 17th problem in the complex case, later improved to true polynomial average time by Lairez (2017).",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "Beltr\u00e1n-Pardo Probabilistic Solution to Smale's 17th Problem",
+      "Lairez Deterministic Average-Polynomial-Time Algorithm"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Peter B\u00fcrgisser and Felipe Cucker, On a problem posed by Steve Smale, Ann. of Math. (2) 174 (2011), no. 3, 1785\u20131836.",
+        "authors": "Peter B\u00fcrgisser, Felipe Cucker",
+        "year": 2011,
+        "title": "On a problem posed by Steve Smale",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2433,
+        "width": 0.7719,
+        "height": 0.0556
+      },
+      "rects": [
+        {
+          "x": 0.2085,
+          "y": 0.2433,
+          "width": 0.6772,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2603,
+          "width": 0.7719,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2774,
+          "width": 0.3554,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "Another breakthrough was made by B\u00fcrgisser and Cucker [BC11] who performed a smoothed analysis of the algorithm of Beltr\u00e1n and Pardo, leading to a deterministic algorithm of (almost polynomial) complexity N^{O(log log N)}.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2433,
+            "width": 0.5666,
+            "height": 0.0384
+          },
+          "rects": [
+            {
+              "x": 0.5045,
+              "y": 0.2433,
+              "width": 0.1765,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2603,
+              "width": 0.4605,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "B\u00fcrgisser\u2013Cucker Smoothed Analysis of Beltr\u00e1n\u2013Pardo Algorithm"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lairez-deterministic-polynomial-systems",
+    "name": "Lairez Deterministic Average-Polynomial-Time Algorithm",
+    "aliases": [
+      "Rigid continuation paths"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Computational Algebraic Geometry"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "A de-randomization of the Beltr\u00e1n-Pardo algorithm that uses the random complex polynomial input itself to generate the initial starting system and root, yielding a deterministic algorithm computing approximate roots in polynomial average time.",
+    "originators": [
+      "Pierre Lairez"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Completed the full resolution of Smale's 17th problem in the complex case; further refined to quasilinear average complexity in Lairez (2020) and structured polynomial systems in B\u00fcrgisser-Cucker-Lairez (2023).",
+    "related_entries": [
+      "Smale's 17th Problem (Complex Case)",
+      "Beltr\u00e1n-Pardo Probabilistic Solution to Smale's 17th Problem"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Pierre Lairez, A deterministic algorithm to compute approximate roots of polynomial systems in polynomial average time, Found. Comput. Math. 17 (2017), no. 5, 1265\u20131292.",
+        "authors": "Pierre Lairez",
+        "year": 2017,
+        "title": "A deterministic algorithm to compute approximate roots of polynomial systems in polynomial average time",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Pierre Lairez, Rigid continuation paths I. Quasilinear average complexity for solving polynomial systems, J. Amer. Math. Soc. 33 (2020), no. 2, 487\u2013526.",
+        "authors": "Pierre Lairez",
+        "year": 2020,
+        "title": "Rigid continuation paths I. Quasilinear average complexity for solving polynomial systems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Peter B\u00fcrgisser, Felipe Cucker, and Pierre Lairez, Rigid continuation paths II. structured polynomial systems, Forum Math. Pi 11 (2023), Paper No. e12, 44.",
+        "authors": "Peter B\u00fcrgisser, Felipe Cucker, Pierre Lairez",
+        "year": 2023,
+        "title": "Rigid continuation paths II. structured polynomial systems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2774,
+        "width": 0.7712,
+        "height": 0.0557
+      },
+      "rects": [
+        {
+          "x": 0.4826,
+          "y": 0.2774,
+          "width": 0.403,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2945,
+          "width": 0.771,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3116,
+          "width": 0.0946,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "Finally, Lairez [Lai17] found a remarkable way to de-randomize the algorithm of Beltr\u00e1n and Pardo by using the random input itself to generate the initial pair.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.505,
+            "y": 0.209,
+            "width": 0.2183,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.505,
+              "y": 0.209,
+              "width": 0.2183,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "Lairez Deterministic Average-Polynomial-Time Algorithm"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.6357,
+            "y": 0.1406,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.6357,
+              "y": 0.1406,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-real-kostlan-shub-smale-existence",
+    "name": "High-Probability Existence of Real Zeros (Kostlan\u2013Shub\u2013Smale Model)",
+    "aliases": [
+      "Concentration for the zero set of random polynomial systems"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Random Polynomial Systems",
+      "Probability Theory"
+    ],
+    "msc2020_codes": [
+      "60G15",
+      "14P05"
+    ],
+    "statement_summary": "For a system of n = d - 1 independent real rotationally invariant homogeneous Gaussian polynomials on S^{d-1} of arbitrary degrees, a real solution exists with probability at least 1 - C'/sqrt(d) for a universal constant C' > 0.",
+    "originators": [
+      "Eliran Subag",
+      "Mario Wschebor"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "First proved in the i.i.d. equal-degree case p_i = p by Wschebor (2005), and extended to arbitrary degree sequences by Subag (2023).",
+    "related_entries": [
+      "Smale's 17th Problem over the Reals",
+      "Kac-Rice Formula for Random Polynomial Zero Sets"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Mario Wschebor, On the Kostlan-Shub-Smale model for random polynomial systems. Variance of the number of roots, J. Complexity 21 (2005), no. 6, 773\u2013789.",
+        "authors": "Mario Wschebor",
+        "year": 2005,
+        "title": "On the Kostlan-Shub-Smale model for random polynomial systems. Variance of the number of roots",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Eliran Subag, Concentration for the zero set of random polynomial systems, arXiv:2303.11924 (2023).",
+        "authors": "Eliran Subag",
+        "year": 2023,
+        "title": "Concentration for the zero set of random polynomial systems",
+        "doi_or_arxiv": "arXiv:2303.11924",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7445,
+        "width": 0.7713,
+        "height": 0.0398
+      },
+      "rects": [
+        {
+          "x": 0.1499,
+          "y": 0.7445,
+          "width": 0.7358,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7616,
+          "width": 0.7713,
+          "height": 0.0227
+        }
+      ],
+      "target_text": "It was recently proved in [Sub23] that a solution exists with probability at least 1 \u2212 C\u2032/\u221ad for some universal C\u2032 > 0 (previously, this was known in the i.i.d. case pi \u2261 p with n = d \u2212 1 [Wsc05]).",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1499,
+            "y": 0.659,
+            "width": 0.0693,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.1499,
+              "y": 0.659,
+              "width": 0.0693,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2918,
+            "y": 0.7959,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.2918,
+              "y": 0.7959,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-spherical-p-spin-hessian-descent",
+    "name": "Hessian Descent for Spherical Mixed p-Spin Models",
+    "aliases": [
+      "Algorithmic optimization of spin glasses"
+    ],
+    "entry_type": "theory",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Spin Glasses",
+      "Nonconvex Optimization",
+      "Probability Theory"
+    ],
+    "msc2020_codes": [
+      "82D30",
+      "90C26"
+    ],
+    "statement_summary": "A Hessian descent algorithm that minimizes the energy of a spherical mixed p-spin model by constructing a discrete path from the origin to the sphere whose orthogonal increments lie approximately in the span of eigenvectors corresponding to minimal eigenvalues of the Hessian. Related Approximate Message Passing algorithms exist for Ising models on the hypercube {+1, -1}^d.",
+    "originators": [
+      "Eliran Subag",
+      "Andrea Montanari",
+      "Ahmed El Alaoui",
+      "Mark Sellke"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Both spherical Hessian descent (Subag 2018) and AMP algorithms for Ising spin glasses (Montanari 2019; El Alaoui-Montanari-Sellke 2021) were proved optimal within a large class of Lipschitz algorithms by Huang and Sellke (2021).",
+    "related_entries": [
+      "Hessian Descent Algorithm for Random Homogeneous Polynomial Systems (Theorem 2)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Eliran Subag, Following the ground-states of full-RSB spherical spin glasses, arXiv:1812.04588 (2018).",
+        "authors": "Eliran Subag",
+        "year": 2018,
+        "title": "Following the ground-states of full-RSB spherical spin glasses",
+        "doi_or_arxiv": "arXiv:1812.04588",
+        "role": "origin"
+      },
+      {
+        "citation_text": "Andrea Montanari, Optimization of the sherrington-kirkpatrick hamiltonian, 2019 IEEE 60th Annual Symposium on Foundations of Computer Science (FOCS), IEEE, 2019, pp. 1417\u20131433.",
+        "authors": "Andrea Montanari",
+        "year": 2019,
+        "title": "Optimization of the sherrington-kirkpatrick hamiltonian",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Ahmed El Alaoui, Andrea Montanari, and Mark Sellke, Optimization of mean-field spin glasses, The Annals of Probability 49 (2021), no. 6, 2922\u20132960.",
+        "authors": "Ahmed El Alaoui, Andrea Montanari, Mark Sellke",
+        "year": 2021,
+        "title": "Optimization of mean-field spin glasses",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Brice Huang and Mark Sellke, Tight Lipschitz Hardness for Optimizing Mean Field Spin Glasses, arXiv:2110.07847 (2021).",
+        "authors": "Brice Huang, Mark Sellke",
+        "year": 2021,
+        "title": "Tight Lipschitz Hardness for Optimizing Mean Field Spin Glasses",
+        "doi_or_arxiv": "arXiv:2110.07847",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4259,
+        "width": 0.7712,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.1499,
+          "y": 0.4259,
+          "width": 0.7357,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.443,
+          "width": 0.2861,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "In [Sub18] an algorithm for minimizing the energy of a spherical mixed p-spin model by Hessian descent was proposed and analyzed.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4259,
+            "width": 0.7712,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.5696,
+              "y": 0.4259,
+              "width": 0.1774,
+              "height": 0.0215
+            },
+            {
+              "x": 0.8202,
+              "y": 0.4259,
+              "width": 0.0654,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.443,
+              "width": 0.063,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "ap-spherical-p-spin-hessian-descent"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3357,
+            "y": 0.4259,
+            "width": 0.4113,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3357,
+              "y": 0.4259,
+              "width": 0.0277,
+              "height": 0.0215
+            },
+            {
+              "x": 0.5696,
+              "y": 0.4259,
+              "width": 0.1774,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "Hessian Descent for Spherical Mixed p-Spin Models"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4549,
+            "y": 0.3233,
+            "width": 0.0595,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.4549,
+              "y": 0.3233,
+              "width": 0.0595,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.8052,
+            "y": 0.5284,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.8052,
+              "y": 0.5284,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4259,
+            "width": 0.7713,
+            "height": 0.1071
+          },
+          "rects": [
+            {
+              "x": 0.556,
+              "y": 0.4259,
+              "width": 0.3295,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.443,
+              "width": 0.063,
+              "height": 0.0215
+            },
+            {
+              "x": 0.4025,
+              "y": 0.443,
+              "width": 0.1177,
+              "height": 0.0215
+            },
+            {
+              "x": 0.6054,
+              "y": 0.443,
+              "width": 0.122,
+              "height": 0.0215
+            },
+            {
+              "x": 0.8124,
+              "y": 0.443,
+              "width": 0.073,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4601,
+              "width": 0.1544,
+              "height": 0.0215
+            },
+            {
+              "x": 0.4018,
+              "y": 0.4601,
+              "width": 0.1784,
+              "height": 0.0215
+            },
+            {
+              "x": 0.674,
+              "y": 0.4601,
+              "width": 0.2117,
+              "height": 0.0227
+            },
+            {
+              "x": 0.3,
+              "y": 0.4772,
+              "width": 0.5853,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4943,
+              "width": 0.7712,
+              "height": 0.0215
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5115,
+              "width": 0.0652,
+              "height": 0.0215
+            },
+            {
+              "x": 0.4988,
+              "y": 0.5115,
+              "width": 0.0554,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "A Hessian descent algorithm that minimizes the energy of a spherical mixed p-spin model by constructing a discrete path from the origin to the sphere whose orthogonal increments lie approximately in the span of eigenvectors corresponding to minimal eigenvalues of the Hessian. Related Approximate Message Passing algorithms exist for Ising models on the hypercube {+1, -1}^d."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-hessian-minimum-eigenvalue-bound",
+    "name": "Uniform Upper Bound on Smallest Hessian Eigenvalue (Theorem 4)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Random Matrix Theory",
+      "Nonconvex Optimization",
+      "Probability Theory"
+    ],
+    "msc2020_codes": [
+      "60B20",
+      "90C26"
+    ],
+    "statement_summary": "For sufficiently under-determined random homogeneous polynomial systems (n <= d - 4 A# (d log d)^{1/2} and n <= d - B# d^{1/2}), with probability at least 1 - C_* e^{-d/C_*}, uniformly for all x in B^d(rho, 1), the s-th smallest eigenvalue of the spherical Hessian H(x) satisfies lambda_s(H(x)) <= -(1/10) sqrt((d-n) xi''_min(rho^2) H(x)).",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 3 by restricting the Hessian to the null space of the tangent Jacobian DF(x)|_{T_x} and applying GOE semicircle large deviations (Lemma B.1), Wishart smallest singular value bounds (Lemma B.2), and net arguments.",
+    "related_entries": [
+      "Hessian Descent Algorithm for Random Homogeneous Polynomial Systems (Theorem 2)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "G. Ben Arous and A. Guionnet, Large deviations for wigner's law and voiculescu's non-commutative entropy, Probability Theory and Related Fields 108 (1997), no. 4, 517\u2013542.",
+        "authors": "G. Ben Arous, A. Guionnet",
+        "year": 1997,
+        "title": "Large deviations for wigner's law and voiculescu's non-commutative entropy",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3804,
+        "width": 0.68,
+        "height": 0.0672
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3804,
+          "width": 0.68,
+          "height": 0.0224
+        },
+        {
+          "x": 0.4546,
+          "y": 0.4096,
+          "width": 0.0154,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2012,
+          "y": 0.416,
+          "width": 0.2158,
+          "height": 0.0316
+        },
+        {
+          "x": 0.4879,
+          "y": 0.416,
+          "width": 0.301,
+          "height": 0.0251
+        },
+        {
+          "x": 0.4503,
+          "y": 0.4284,
+          "width": 0.0243,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "If n \u2264 d \u2212 4A#(d log d)^{1/2}, n \u2264 d \u2212 B#d^{1/2}, then the following holds for all d \u2265 d0(s): P(\u2200x \u2208 Bd(\u03c1, 1) \u03bbs(H(x)) \u2264 \u22121/10 sqrt((d\u2212n)\u03be''_min(\u03c1^2)H(x))) \u2265 1 \u2212 C\u2217e^{\u2212d/C\u2217}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2168,
+            "width": 0.0861,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2168,
+              "width": 0.0861,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-kac-rice-formula",
+    "name": "Kac\u2013Rice Formula for Random Polynomial Zero Sets",
+    "aliases": [
+      "Kac-Rice formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Probability Theory",
+      "Random Fields",
+      "Random Polynomial Systems"
+    ],
+    "msc2020_codes": [
+      "60G15",
+      "60G60"
+    ],
+    "statement_summary": "Expresses the expected (d - 1 - n)-dimensional Hausdorff measure of the zero set {x in S^{d-1} : F(x) = 0, sigma_min(DF(x) U_x) <= tau} as an integral over S^{d-1} of the zero density of F(x) times the conditional expectation of |det(Delta(x) Delta(x)^T)|^{1/2} 1{sigma_min(Delta(x)) <= tau} given F(x) = 0.",
+    "originators": [
+      "Jean-Marc Aza\u00efs",
+      "Mario Wschebor"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Applied in Lemma 4.3 (using Aza\u00efs-Wschebor 2009, Theorem 6.8) to bound the expected volume of near-singular solution sets.",
+    "related_entries": [
+      "High-Probability Existence of Real Zeros (Kostlan-Shub-Smale Model)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "J.-M. Aza\u00efs and M. Wschebor, Level sets and extrema of random processes and fields, John Wiley & Sons, Inc., Hoboken, NJ, 2009.",
+        "authors": "J.-M. Aza\u00efs, M. Wschebor",
+        "year": 2009,
+        "title": "Level sets and extrema of random processes and fields",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7404,
+        "width": 0.771,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.1699,
+          "y": 0.7404,
+          "width": 0.7155,
+          "height": 0.0215
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7575,
+          "width": 0.2465,
+          "height": 0.0215
+        }
+      ],
+      "target_text": "The expectation EVold\u22121\u2212n(\u03a8(\u03c4)) can be expressed by a variant of the Kac-Rice formula, e.g. as in [AW09, Theorem 6.8]",
+      "fields": {
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.2526,
+            "y": 0.7575,
+            "width": 0.0752,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.2526,
+              "y": 0.7575,
+              "width": 0.0752,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-quadratic-convergence-projected-newton",
+    "name": "Quadratic Convergence of Projected Newton's Method (Proposition 6.1)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Nonlinear Equations"
+    ],
+    "msc2020_codes": [
+      "65H10"
+    ],
+    "statement_summary": "Assuming F(x) = 0 has a non-zero solution, let L = Lip(DF; S^{d-1}) v Lip_perp(DF; S^{d-1}), M = sup_{x in S^{d-1}} ||DF(x) x||, T = inf_k sigma_min(DF(alpha^k)|_{T_{alpha^k}}) > 0, and B = 3 + (8L + 4M)/T. If ||x^0 - alpha^0|| <= 1/B, then the projected Newton iterates satisfy ||x^{k+1} - alpha^{k+1}|| <= ||x^{k+1} - alpha^k|| <= B ||x^k - alpha^k||^2 for all k >= 0.",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 6 using geodesic integration along S^{d-1}, the implicit function theorem, and Wedin's singular subspace perturbation theorem.",
+    "related_entries": [
+      "Approximate Solution via Projected Newton's Method",
+      "Wedin's Singular Subspace Perturbation Theorem"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, On Smale's 17th problem over the reals, arXiv:2405.01735 (2024).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2024,
+        "title": "On Smale's 17th problem over the reals",
+        "doi_or_arxiv": "arXiv:2405.01735",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4647,
+        "width": 0.7712,
+        "height": 0.0776
+      },
+      "rects": [
+        {
+          "x": 0.8365,
+          "y": 0.4647,
+          "width": 0.0491,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4819,
+          "width": 0.4343,
+          "height": 0.0308
+        },
+        {
+          "x": 0.2663,
+          "y": 0.5133,
+          "width": 0.0588,
+          "height": 0.0289
+        },
+        {
+          "x": 0.3722,
+          "y": 0.5108,
+          "width": 0.1029,
+          "height": 0.0314
+        },
+        {
+          "x": 0.513,
+          "y": 0.5108,
+          "width": 0.1514,
+          "height": 0.0314
+        }
+      ],
+      "target_text": "If the initial point x0 \u2208 Sd\u22121 satisfies kx0 \u2212 \u03b10k \u2264 1/B, then \u2200k \u2265 0 : kxk+1 \u2212 \u03b1k+1k \u2264 kxk+1 \u2212 \u03b1kk \u2264 Bkxk \u2212 \u03b1kk2.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 30,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4305,
+            "width": 0.8051,
+            "height": 0.0725
+          },
+          "rects": [
+            {
+              "x": 0.5626,
+              "y": 0.4305,
+              "width": 0.1129,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7701,
+              "y": 0.4305,
+              "width": 0.1096,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4454,
+              "width": 0.3664,
+              "height": 0.021
+            },
+            {
+              "x": 0.5652,
+              "y": 0.4476,
+              "width": 0.0224,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6987,
+              "y": 0.4473,
+              "width": 0.2207,
+              "height": 0.0289
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4625,
+              "width": 0.2765,
+              "height": 0.0236
+            },
+            {
+              "x": 0.5142,
+              "y": 0.4647,
+              "width": 0.3714,
+              "height": 0.0188
+            },
+            {
+              "x": 0.211,
+              "y": 0.4819,
+              "width": 0.0827,
+              "height": 0.0206
+            },
+            {
+              "x": 0.4648,
+              "y": 0.4841,
+              "width": 0.0839,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Assuming F(x) = 0 has a non-zero solution, let L = Lip(DF; S^{d-1}) v Lip_perp(DF; S^{d-1}), M = sup_{x in S^{d-1}} ||DF(x) x||, T = inf_k sigma_min(DF(alpha^k)|_{T_{alpha^k}}) > 0, and B = 3 + (8L + 4M)/T. If ||x^0 - alpha^0|| <= 1/B, then the projected Newton iterates satisfy ||x^{k+1} - alpha^{k+1}|| <= ||x^{k+1} - alpha^k|| <= B ||x^k - alpha^k||^2 for all k >= 0."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-hessian-descent-convergence-theorem",
+    "name": "Convergence Analysis of Hessian Descent (Theorem 5)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Nonconvex Optimization",
+      "Numerical Analysis"
+    ],
+    "msc2020_codes": [
+      "90C26",
+      "65H10"
+    ],
+    "statement_summary": "Along any spherical Hessian descent sequence with v_i satisfying <nabla^2 H(x_i), v_i^{otimes 2}> <= -(1/20) sqrt((d-n) H(x_i)) under fourth-order derivative bounds, either H(x_{i+1}) - H(x_i) <= -(3/8) C_1 d p_max^2 log(p_max) (large energy phase) or H(x_j) decays geometrically and ||x_i - x_j||_2 <= c_2 H(x_i)^{1/4} p_max^2 sqrt(d log p_max) (Cauchy convergence phase).",
+    "originators": [
+      "Andrea Montanari",
+      "Eliran Subag"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 8 via a fourth-order Taylor expansion and step-size control, implying convergence of the iterates to an exact root alpha with F(alpha) = 0.",
+    "related_entries": [
+      "Hessian Descent Algorithm for Random Homogeneous Polynomial Systems (Theorem 2)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Andrea Montanari and Eliran Subag, On Smale's 17th problem over the reals, arXiv:2405.01735 (2024).",
+        "authors": "Andrea Montanari, Eliran Subag",
+        "year": 2024,
+        "title": "On Smale's 17th problem over the reals",
+        "doi_or_arxiv": "arXiv:2405.01735",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 37,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1089,
+        "width": 0.6512,
+        "height": 0.1043
+      },
+      "rects": [
+        {
+          "x": 0.7441,
+          "y": 0.1089,
+          "width": 0.0214,
+          "height": 0.0188
+        },
+        {
+          "x": 0.363,
+          "y": 0.1343,
+          "width": 0.2919,
+          "height": 0.0218
+        },
+        {
+          "x": 0.5463,
+          "y": 0.1434,
+          "width": 0.0323,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1655,
+          "width": 0.0398,
+          "height": 0.0188
+        },
+        {
+          "x": 0.504,
+          "y": 0.1756,
+          "width": 0.0154,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3301,
+          "y": 0.182,
+          "width": 0.3397,
+          "height": 0.0218
+        },
+        {
+          "x": 0.504,
+          "y": 0.1911,
+          "width": 0.0819,
+          "height": 0.0221
+        }
+      ],
+      "target_text": "If sqrt((d\u2212n)H(xi)) \u2265 30C1dp3_max log(pmax) then H(xi+1) \u2212 H(xi) \u2264 \u22123/8 C1dp2_max log(pmax)."
+    }
+  },
+  {
+    "entry_id": "ap-wedin-sin-theta-theorem",
+    "name": "Wedin's Singular Subspace Perturbation Theorem",
+    "aliases": [
+      "Wedin's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Linear Algebra",
+      "Perturbation Theory"
+    ],
+    "msc2020_codes": [
+      "15A18",
+      "15A42"
+    ],
+    "statement_summary": "For two matrices A_0, A_1 in R^{m x n} with singular value gap Delta = sigma_{k(1)}(A_1) - sigma_{k(0)+1}(A_0) > 0, the operator norm of the product of complementary right singular subspace projectors satisfies ||(I_n - P_0) P_1||_op <= (1/Delta) max(||(I - Q_0)(A_0 - A_1)P_1||_op, ||Q_1(A_0 - A_1)(I - P_0)||_op).",
+    "originators": [
+      "Per-\u00c5ke Wedin"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Used in Appendix A (Theorem 6 and Corollary A.1) and in the proof of Proposition 6.1 to bound perturbations of the kernel of DF(x).",
+    "related_entries": [
+      "Quadratic Convergence of Projected Newton's Method (Proposition 6.1)"
+    ],
+    "source_paper_id": "2405.01735",
+    "source_paper_url": "https://arxiv.org/abs/2405.01735",
+    "primary_references": [
+      {
+        "citation_text": "Per-\u00c5ke Wedin, Perturbation bounds in connection with singular value decomposition, BIT Numerical Mathematics 12 (1972), no. 1, 99\u2013111.",
+        "authors": "Per-\u00c5ke Wedin",
+        "year": 1972,
+        "title": "Perturbation bounds in connection with singular value decomposition",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2405.01735",
+      "arxiv": "2405.01735",
+      "file_path": "/home/peter/mathdb/data/downloads/2405.01735/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.1144,
+        "y": 0.12,
+        "width": 0.7512,
+        "height": 0.0692
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.12,
+          "width": 0.348,
+          "height": 0.0227
+        },
+        {
+          "x": 0.4977,
+          "y": 0.1204,
+          "width": 0.3679,
+          "height": 0.021
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1394,
+          "width": 0.0569,
+          "height": 0.0289
+        },
+        {
+          "x": 0.4318,
+          "y": 0.1654,
+          "width": 0.1275,
+          "height": 0.0225
+        },
+        {
+          "x": 0.5434,
+          "y": 0.174,
+          "width": 0.0139,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 6 (Wedin [Wed72]). Let A0, A1 \u2208 Rm\u00d7n have singular value decomposition (for a \u2208 {0, 1}) Aa = Ua\u03a3aV^T_a",
+      "fields": {
+        "entry_type": {
+          "page_number": 43,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1233,
+            "width": 0.0861,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1233,
+              "width": 0.0861,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 43,
+          "box": {
+            "x": 0.7316,
+            "y": 0.8765,
+            "width": 0.0579,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.7316,
+              "y": 0.8765,
+              "width": 0.0579,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 43,
+          "box": {
+            "x": 0.2712,
+            "y": 0.4208,
+            "width": 0.019,
+            "height": 0.012
+          },
+          "rects": [
+            {
+              "x": 0.2712,
+              "y": 0.4208,
+              "width": 0.019,
+              "height": 0.012
+            }
+          ],
+          "target_text": "For two matrices A_0, A_1 in R^{m x n} with singular value gap Delta = sigma_{k(1)}(A_1) - sigma_{k(0)+1}(A_0) > 0, the operator norm of the product of complementary right singular subspace projectors satisfies ||(I_n - P_0) P_1||_op <= (1/Delta) max(||(I - Q_0)(A_0 - A_1)P_1||_op, ||Q_1(A_0 - A_1)(I - P_0)||_op)."
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,2828 @@
+[
+  {
+    "entry_id": "ag-mirror-symmetry-hodge-duality",
+    "name": "Mirror Symmetry (Hodge Number Duality)",
+    "aliases": [
+      "Mirror Symmetry"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Calabi-Yau Manifolds",
+      "Symplectic Geometry",
+      "math.AG",
+      "math.SG",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "14J32",
+      "53D37"
+    ],
+    "statement_summary": "A duality discovered in string theory between families of n-dimensional Calabi-Yau manifolds V and W exhibiting the rotated Hodge number symmetry dim H^p(V, \u03a9^q) = dim H^{n-p}(W, \u03a9^q), mathematically relating counts of rational (and higher-genus) curves on V (A-model / symplectic structure) to Taylor coefficients of periods of Hodge structures on the moduli space of complex structures on W (B-model).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Conjectured in string theory that conformal field theories associated with mirror varieties are equivalent. Kontsevich proposes the homological mirror symmetry conjecture as a conceptual framework explaining the numerical predictions.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "Mirror Conjecture (Variations of Pure Hodge Structures)",
+      "Quantum Kodaira-Spencer Theory",
+      "Conformal Field Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "S. T. Yau, ed., Essays on Mirror Manifolds, Iternational Press Co., Hong Kong, 1992.",
+        "authors": "S. T. Yau",
+        "year": 1992,
+        "title": "Essays on Mirror Manifolds",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "D. R. Morrison, Mirror symmetry and rational curves on quintic threefolds: a guide for mathematicians, Jour. Amer. Math. Soc. 6 (1993), 223-247.",
+        "authors": "D. R. Morrison",
+        "year": 1993,
+        "title": "Mirror symmetry and rational curves on quintic threefolds: a guide for mathematicians",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3358,
+        "width": 0.5857,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.3358,
+          "width": 0.543,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3509,
+          "width": 0.5801,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3659,
+          "width": 0.5857,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3811,
+          "width": 0.4371,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Mirror Symmetry was discovered several years ago in string theory as a duality between families of 3-dimensional Calabi-Yau manifolds (more precisely, complex algebraic manifolds possessing holomorphic volume elements without zeroes). The name comes from the symmetry among Hodge numbers.",
+      "fields": {
+        "status": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2999,
+            "y": 0.6176,
+            "width": 0.0816,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2999,
+              "y": 0.6176,
+              "width": 0.0816,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2999,
+            "y": 0.6176,
+            "width": 0.0816,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2999,
+              "y": 0.6176,
+              "width": 0.0816,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3358,
+            "width": 0.5864,
+            "height": 0.2076
+          },
+          "rects": [
+            {
+              "x": 0.3111,
+              "y": 0.3358,
+              "width": 0.0799,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5112,
+              "y": 0.3358,
+              "width": 0.1832,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3509,
+              "width": 0.1674,
+              "height": 0.0176
+            },
+            {
+              "x": 0.383,
+              "y": 0.3509,
+              "width": 0.16,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6589,
+              "y": 0.3509,
+              "width": 0.0356,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3659,
+              "width": 0.0359,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2753,
+              "y": 0.3811,
+              "width": 0.1045,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3961,
+              "width": 0.1406,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5044,
+              "y": 0.3961,
+              "width": 0.021,
+              "height": 0.0176
+            },
+            {
+              "x": 0.271,
+              "y": 0.4278,
+              "width": 0.2519,
+              "height": 0.02
+            },
+            {
+              "x": 0.2905,
+              "y": 0.4805,
+              "width": 0.1211,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6713,
+              "y": 0.4805,
+              "width": 0.0232,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4956,
+              "width": 0.0473,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2295,
+              "y": 0.4956,
+              "width": 0.1578,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5103,
+              "y": 0.4956,
+              "width": 0.1905,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5108,
+              "width": 0.2049,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4897,
+              "y": 0.5108,
+              "width": 0.2048,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5258,
+              "width": 0.0359,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "A duality discovered in string theory between families of n-dimensional Calabi-Yau manifolds V and W exhibiting the rotated Hodge number symmetry dim H^p(V, \u03a9^q) = dim H^{n-p}(W, \u03a9^q), mathematically relating counts of rational (and higher-genus) curves on V (A-model / symplectic structure) to Taylor coefficients of periods of Hodge structures on the moduli space of complex structures on W (B-model)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-bogomolov-tian-todorov-theorem",
+    "name": "Bogomolov-Tian-Todorov Theorem",
+    "aliases": [
+      "Unobstructedness of Calabi-Yau Deformations"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Deformation Theory",
+      "Calabi-Yau Manifolds",
+      "math.AG",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "14J32",
+      "32G05",
+      "14D15"
+    ],
+    "statement_summary": "If V is a compact complex manifold with c_1(V) = 0 admitting a K\u00e4hler structure, then the deformation theory of complex structures on V is unobstructed, and the local moduli space can be identified with a domain in the affine space H^1(V, T_V^{hol}).",
+    "originators": [
+      "Fedor Bogomolov",
+      "Gang Tian",
+      "Andrey Todorov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Established theorem cited as the complex-geometric analogue of Moser's theorem for symplectic deformations.",
+    "related_entries": [
+      "Mirror Symmetry (Hodge Number Duality)",
+      "Kodaira-Spencer Theory",
+      "Moser's Theorem"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4644,
+        "width": 0.5857,
+        "height": 0.0655
+      },
+      "rects": [
+        {
+          "x": 0.5654,
+          "y": 0.4644,
+          "width": 0.1346,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4796,
+          "width": 0.5856,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4947,
+          "width": 0.5857,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.508,
+          "width": 0.3828,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1675,
+          "y": 0.516,
+          "width": 0.0163,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "If c1(V ) = 0 and V admits a K\u00e4hler structure then the deformation theory of V is unobstructed and the local moduli space can be identified with a domain in the affine space H1 (V, T hol V ) (the Bogomolov-Tian-Todorov theorem).",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2348,
+            "y": 0.5097,
+            "width": 0.2624,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2348,
+              "y": 0.5097,
+              "width": 0.2624,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-bogomolov-tian-todorov-theorem"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2348,
+            "y": 0.5097,
+            "width": 0.2624,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2348,
+              "y": 0.5097,
+              "width": 0.2624,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Bogomolov-Tian-Todorov Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4218,
+            "y": 0.5097,
+            "width": 0.0754,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4218,
+              "y": 0.5097,
+              "width": 0.0754,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4644,
+            "width": 0.5857,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.5654,
+              "y": 0.4644,
+              "width": 0.1346,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1891,
+              "y": 0.4796,
+              "width": 0.5109,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4947,
+              "width": 0.5857,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.508,
+              "width": 0.0803,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "If V is a compact complex manifold with c_1(V) = 0 admitting a K\u00e4hler structure, then the deformation theory of complex structures on V is unobstructed, and the local moduli space can be identified with a domain in the affine space H^1(V, T_V^{hol})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-dijkgraaf-mirror-symmetry-elliptic-curves",
+    "name": "Mirror Symmetry for Two-Dimensional Tori (Dijkgraaf's Theorem)",
+    "aliases": [
+      "Quasimodularity of Generating Series of Ramified Covers of Elliptic Curves"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Modular Forms",
+      "Mirror Symmetry",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "11F11",
+      "14N35"
+    ],
+    "statement_summary": "For a complex elliptic curve \u03a3 and g \u2265 2, the generating series F_g(q) counting (with weight 1/|Aut(\u03c6)|) degree-d holomorphic maps \u03c6: C -> \u03a3 from smooth connected genus-g curves with simple double ramification over 2g-2 fixed distinct points belongs to the polynomial ring Q[E_2, E_4, E_6] generated by the Eisenstein series E_2, E_4, E_6, and has weighted degree 6g - 6.",
+    "originators": [
+      "Robbert Dijkgraaf",
+      "Michael Douglas",
+      "Don Zagier",
+      "Masanobu Kaneko"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Rigorously established due to the efforts of R. Dijkgraaf, M. Douglas, D. Zagier, and M. Kaneko.",
+    "related_entries": [
+      "Mirror Symmetry (Hodge Number Duality)",
+      "Homological Mirror Symmetry for Two-Dimensional Tori",
+      "Quantum Kodaira-Spencer Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3191,
+        "width": 0.5859,
+        "height": 0.0815
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.3191,
+          "width": 0.5489,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3341,
+          "width": 0.42,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3308,
+          "y": 0.3582,
+          "width": 0.1399,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3821,
+          "width": 0.3171,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "The following statement is now rigorously established due to efforts of several people (R. Dijkgraaf, M. Douglas, D. Zagier, M. Kaneko): Fg \u2208 Q[E2, E4, E6] , where Ek are the classical Eisenstein series",
+      "fields": {
+        "resolution_details": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1656,
+            "y": 0.3191,
+            "width": 0.4829,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.3742,
+              "y": 0.3191,
+              "width": 0.2743,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1656,
+              "y": 0.3341,
+              "width": 0.3688,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Rigorously established due to the efforts of R. Dijkgraaf, M. Douglas, D. Zagier, and M. Kaneko."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-clemens-conjecture",
+    "name": "Clemens Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Calabi-Yau Manifolds",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14J32",
+      "14N10"
+    ],
+    "statement_summary": "Smooth rational curves on a generic quintic 3-fold in P^4 are isolated.",
+    "originators": [
+      "Herbert Clemens"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Checked up to degree 9 as reported in the source paper; open in general.",
+    "related_entries": [
+      "Mirror Prediction for Rational Curves on Quintic 3-Folds",
+      "Gromov-Witten Invariants and Stable Maps"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2689,
+        "width": 0.5857,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.2689,
+          "width": 0.5486,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2841,
+          "width": 0.4054,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "H. Clemens conjectured that smooth rational curves on a generic quintic 3-fold are isolated. Recently it was checked up to degree 9.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2474,
+            "y": 0.3596,
+            "width": 0.1493,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2474,
+              "y": 0.3596,
+              "width": 0.1493,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Clemens Conjecture"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3126,
+            "y": 0.3596,
+            "width": 0.084,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3126,
+              "y": 0.3596,
+              "width": 0.084,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-aspinwall-morrison-multiple-cover-formula",
+    "name": "Aspinwall-Morrison Multiple Cover Formula",
+    "aliases": [
+      "Multiple Cover Formula"
+    ],
+    "entry_type": "principle",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Calabi-Yau Manifolds",
+      "math.AG",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "14N35"
+    ],
+    "statement_summary": "In counting degree-d rational maps P^1 -> V into a Calabi-Yau 3-fold, a degree-k multiple covering of a rational curve contributes 1/k^3, yielding the virtual curve count N_d^{virt} = \u03a3_{k|d} k^{-3} N_{d/k} and the generating function F(t) = \u03a3_{d\u22651} d^{-3} exp(dt) for a single isolated rational curve, which matches \u03c8_3/\u03c8_0 for the trilogarithm Li_3(z).",
+    "originators": [
+      "Paul S. Aspinwall",
+      "David R. Morrison"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Argued physically by Aspinwall and Morrison (1993).",
+    "related_entries": [
+      "Mirror Prediction for Rational Curves on Quintic 3-Folds",
+      "Gromov-Witten Invariants and Stable Maps"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "P. S. Aspinwall, D. R. Morrison, Topological field theory and rational curves, Commun. Math. Phys. 151 (1993), 245-262.",
+        "authors": "P. S. Aspinwall, D. R. Morrison",
+        "year": 1993,
+        "title": "Topological field theory and rational curves",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4941,
+        "width": 0.5854,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.681,
+          "y": 0.4941,
+          "width": 0.0187,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5093,
+          "width": 0.5854,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5227,
+          "width": 0.3928,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "It was argued first by Aspinwall and Morrison [AM] that the factor associated with multiple coverings of degree k should be equal to 1/k3 ."
+    }
+  },
+  {
+    "entry_id": "ag-quintic-threefold-mirror-prediction",
+    "name": "Mirror Prediction for Rational Curves on Quintic 3-Folds",
+    "aliases": [
+      "Candelas-de la Ossa-Green-Parkes Prediction"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Mirror Symmetry",
+      "Calabi-Yau Manifolds",
+      "math.AG",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "14N35",
+      "14J32"
+    ],
+    "statement_summary": "For a smooth quintic 3-fold V \u2282 P^4, the generating function F(t) = (5/6)t^3 + \u03a3_{d\u22651} N_d^{virt} exp(dt) of virtual numbers of rational curves satisfies F(\u03c8_1/\u03c8_0) = (5/2)(\u03c8_1 \u03c8_2 - \u03c8_0 \u03c8_3)/\u03c8_0^2, where \u03c8_0, \u03c8_1, \u03c8_2, \u03c8_3 are periods solving the Picard-Fuchs differential equation of the mirror family W(z) = {\u03a3 x_i^5 = z \u220f x_i}/(Z/5Z)^3.",
+    "originators": [
+      "Philip Candelas",
+      "Xenia de la Ossa",
+      "Paul S. Green",
+      "Linda Parkes"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Kontsevich defines N_d^{virt} := \u222b_{M_{0,0}(P^4, d)} c_{5d+1}(E_d) via stable maps, verified it up to degree 4, and obtained a closed expression reducing the mirror prediction to an explicit identity (arXiv:hep-th/9405035).",
+    "related_entries": [
+      "Mirror Symmetry (Hodge Number Duality)",
+      "Aspinwall-Morrison Multiple Cover Formula",
+      "Gromov-Witten Invariants and Stable Maps",
+      "Clemens Conjecture"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "P. Candelas, X. de la Ossa, P. S. Green, L. Parkes, A pair of Calabi-Yau manifolds as an exactly soluble superconformal theory, in [Y], pp. 31-95.",
+        "authors": "P. Candelas, X. de la Ossa, P. S. Green, L. Parkes",
+        "year": 1992,
+        "title": "A pair of Calabi-Yau manifolds as an exactly soluble superconformal theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Kontsevich, Enumeration of rational curves via torus actions, MPI preprint and hep-th/9405035 (1994).",
+        "authors": "M. Kontsevich",
+        "year": 1994,
+        "title": "Enumeration of rational curves via torus actions",
+        "doi_or_arxiv": "hep-th/9405035",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1514,
+        "y": 0.5103,
+        "width": 0.3536,
+        "height": 0.1332
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.5103,
+          "width": 0.2617,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3232,
+          "y": 0.538,
+          "width": 0.1818,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2938,
+          "y": 0.5465,
+          "width": 0.0188,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3232,
+          "y": 0.5536,
+          "width": 0.1454,
+          "height": 0.0201
+        },
+        {
+          "x": 0.455,
+          "y": 0.5613,
+          "width": 0.013,
+          "height": 0.0139
+        },
+        {
+          "x": 0.1514,
+          "y": 0.5827,
+          "width": 0.2796,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3761,
+          "y": 0.6079,
+          "width": 0.0236,
+          "height": 0.0185
+        },
+        {
+          "x": 0.332,
+          "y": 0.6164,
+          "width": 0.1403,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3761,
+          "y": 0.625,
+          "width": 0.0236,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "The predictions of physicists is that F ( \u03c81 / \u03c80 ) = 5/2 \u00b7 (\u03c81\u03c82 \u2212 \u03c80\u03c83) / \u03c80^2 . One of miracles in this formula is that exp ( \u03c81 / \u03c80 ) \u2208 Z[[z]] ."
+    }
+  },
+  {
+    "entry_id": "ag-gromov-witten-theory",
+    "name": "Gromov-Witten Invariants and Stable Maps",
+    "aliases": [
+      "Gromov-Witten Theory",
+      "Gromov-Witten Classes"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Symplectic Geometry",
+      "math.AG",
+      "math.SG"
+    ],
+    "msc2020_codes": [
+      "14N35",
+      "53D45"
+    ],
+    "statement_summary": "A theory attaching homology classes I_{g,n;\u03b2} \u2208 H_D(M\u0304_{g,n}(C) \u00d7 V^n; Q) of virtual dimension D = (dim V - 6)(1-g) + 2n + 2\u222b_\u03b2 c_1(TV) to a closed symplectic manifold (V, \u03c9), class \u03b2 \u2208 H_2(V, Z), and integers g, n \u2265 0 with 2 - 2g - n < 0, expected to be deformation-invariant under continuous deformations of \u03c9 and to extend algebraically to Chow groups of smooth projective varieties over arbitrary fields.",
+    "originators": [
+      "Mikhail Gromov",
+      "Edward Witten",
+      "Maxim Kontsevich",
+      "Yuri Manin",
+      "Yongbin Ruan",
+      "Gang Tian"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Two rigorous approaches described in the paper: Ruan-Tian (1993) for genus zero on semi-positive manifolds (giving integral classes), and Kontsevich's stable maps approach (1994, hep-th/9405035), giving purely algebro-geometric genus-zero invariants for complete intersections in projective spaces.",
+    "related_entries": [
+      "Kontsevich-Manin Splitting Axiom for Gromov-Witten Classes",
+      "WDVV Associativity Equations (Quantum Cohomology)",
+      "Mirror Conjecture (Variations of Pure Hodge Structures)",
+      "Symplectic Geometry",
+      "Topological Quantum Field Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "M. Kontsevich, Yu. Manin, Gromov-Witten classes, quantum cohomology and enumerative geometry, Commun. Math. Phys. 164 (1994), 525-562.",
+        "authors": "M. Kontsevich, Yu. Manin",
+        "year": 1994,
+        "title": "Gromov-Witten classes, quantum cohomology and enumerative geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Gromov, Pseudo holomorphic curves in symplectic manifolds, Invent. Math. 82 (1985), 307-347.",
+        "authors": "M. Gromov",
+        "year": 1985,
+        "title": "Pseudo holomorphic curves in symplectic manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Y. Ruan, G. Tian, Mathematical theory of quantum cohomology, preprint (1993).",
+        "authors": "Y. Ruan, G. Tian",
+        "year": 1993,
+        "title": "Mathematical theory of quantum cohomology",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Kontsevich, Enumeration of rational curves via torus actions, MPI preprint and hep-th/9405035 (1994).",
+        "authors": "M. Kontsevich",
+        "year": 1994,
+        "title": "Enumeration of rational curves via torus actions",
+        "doi_or_arxiv": "hep-th/9405035",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3494,
+        "width": 0.5857,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.3494,
+          "width": 0.543,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3646,
+          "width": 0.5857,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3796,
+          "width": 0.5856,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3947,
+          "width": 0.4599,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "We describe here a not yet completely constructed theory which has potentially wider domain of applications than mirror symmetry. It is based on pioneering ideas of M. Gromov [G] on the role of \u2202-equations in symplectic geometry, and certain physical intuition proposed by E. Witten [W1], [W2].",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5199,
+            "y": 0.3494,
+            "width": 0.0524,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5199,
+              "y": 0.3494,
+              "width": 0.0524,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-kontsevich-manin-splitting-axiom",
+    "name": "Kontsevich-Manin Splitting Axiom for Gromov-Witten Classes",
+    "aliases": [
+      "Splitting Axiom"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Moduli of Curves",
+      "math.AG",
+      "math.SG"
+    ],
+    "msc2020_codes": [
+      "14N35",
+      "14H10"
+    ],
+    "statement_summary": "A formalization of 2-dimensional topological field theory coupled with gravity requiring that the pullback of the Gromov-Witten map J_{g,n;\u03b2}: H*(V, Q)^{\u2297n} -> H*(M\u0304_{g,n}, Q) along the gluing inclusion i_{g*,n*}: M\u0304_{g_1,n_1} \u00d7 M\u0304_{g_2,n_2} \u21aa M\u0304_{g,n} equals \u03a3_{\u03b2_1+\u03b2_2=\u03b2} (J_{g_1,n_1;\u03b2_1} \u2297 J_{g_2,n_2;\u03b2_2}) applied after inserting the Poincar\u00e9 dual \u2206 of the diagonal V \u2282 V \u00d7 V.",
+    "originators": [
+      "Maxim Kontsevich",
+      "Yuri Manin"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "In the genus-zero case (g_1 = g_2 = 0), checked by Ruan and Tian for semi-positive manifolds and by Kontsevich for complete intersections via stable maps.",
+    "related_entries": [
+      "Gromov-Witten Invariants and Stable Maps",
+      "WDVV Associativity Equations (Quantum Cohomology)",
+      "Topological Quantum Field Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "M. Kontsevich, Yu. Manin, Gromov-Witten classes, quantum cohomology and enumerative geometry, Commun. Math. Phys. 164 (1994), 525-562.",
+        "authors": "M. Kontsevich, Yu. Manin",
+        "year": 1994,
+        "title": "Gromov-Witten classes, quantum cohomology and enumerative geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "E. Witten, Two-dimensional gravity and intersection theory on moduli space, Surveys in Diff. Geom. 1 (1991), 243-310.",
+        "authors": "E. Witten",
+        "year": 1991,
+        "title": "Two-dimensional gravity and intersection theory on moduli space",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3468,
+        "width": 0.5856,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.3468,
+          "width": 0.5485,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3618,
+          "width": 0.5855,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.377,
+          "width": 0.1876,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The splitting axiom in the case g1 = g2 = 0 was checked by Y. Ruan and G. Tian for semi-positive manifolds and by me for complete intersections using the stable map approach.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2515,
+            "y": 0.3468,
+            "width": 0.0497,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2515,
+              "y": 0.3468,
+              "width": 0.0497,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "axiom_system"
+        },
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3468,
+            "width": 0.5856,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.3011,
+              "y": 0.3468,
+              "width": 0.3989,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3618,
+              "width": 0.5416,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.377,
+              "width": 0.0763,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "In the genus-zero case (g_1 = g_2 = 0), checked by Ruan and Tian for semi-positive manifolds and by Kontsevich for complete intersections via stable maps."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-prepotential-convergence-conjecture",
+    "name": "Convergence Conjecture for the Genus-Zero Prepotential",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Symplectic Geometry",
+      "math.AG",
+      "math.SG"
+    ],
+    "msc2020_codes": [
+      "14N35",
+      "53D45"
+    ],
+    "statement_summary": "For a compact symplectic manifold (V, \u03c9), the genus-zero Gromov-Witten prepotential series \u03a6(\u03b3) = \u03a3_{\u03b2 \u2208 H_2(V,Z)} e^{-\u222b_\u03b2 \u03c9} \u03a3_{n\u22653} (1/n!) \u222b_{I_{0,n;\u03b2}} 1_{M\u0304_{0,n}} \u2297 \u03b3^{\u2297n} is absolutely convergent in a neighbourhood U of 0 in the total cohomology supermanifold H = \u2295_k H^k(V, C) if the cohomology class [\u03c9] \u2208 H^2(V, R) is sufficiently positive.",
+    "originators": [
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Open; without assuming convergence one works over the field of fractions of the semigroup ring Q[B].",
+    "related_entries": [
+      "Gromov-Witten Invariants and Stable Maps",
+      "WDVV Associativity Equations (Quantum Cohomology)"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6335,
+        "width": 0.5859,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6335,
+          "width": 0.5859,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6468,
+          "width": 0.4657,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "Conjecture. The series \u03a6 is absolutely convergent in a neighbourhood U of 0 in H, if the cohomology class [\u03c9] \u2208 H2 (V, R) is sufficiently positive.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6335,
+            "width": 0.1015,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6335,
+              "width": 0.1015,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6106,
+            "width": 0.5859,
+            "height": 0.0555
+          },
+          "rects": [
+            {
+              "x": 0.454,
+              "y": 0.6106,
+              "width": 0.0499,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2189,
+              "y": 0.6335,
+              "width": 0.4814,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6485,
+              "width": 0.4657,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a compact symplectic manifold (V, \u03c9), the genus-zero Gromov-Witten prepotential series \u03a6(\u03b3) = \u03a3_{\u03b2 \u2208 H_2(V,Z)} e^{-\u222b_\u03b2 \u03c9} \u03a3_{n\u22653} (1/n!) \u222b_{I_{0,n;\u03b2}} 1_{M\u0304_{0,n}} \u2297 \u03b3^{\u2297n} is absolutely convergent in a neighbourhood U of 0 in the total cohomology supermanifold H = \u2295_k H^k(V, C) if the cohomology class [\u03c9] \u2208 H^2(V, R) is sufficiently positive."
+        },
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1514,
+            "y": 0.6702,
+            "width": 0.4365,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.1514,
+              "y": 0.6702,
+              "width": 0.1671,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1999,
+              "y": 0.6852,
+              "width": 0.3881,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Open; without assuming convergence one works over the field of fractions of the semigroup ring Q[B]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-wdvv-associativity-equations",
+    "name": "WDVV Associativity Equations (Quantum Cohomology)",
+    "aliases": [
+      "Associativity Equation",
+      "Quantum Cohomology Ring"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Enumerative Geometry",
+      "Integrable Systems",
+      "math.AG",
+      "math.SG",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "14N35",
+      "53D45",
+      "37K10"
+    ],
+    "statement_summary": "On its domain of definition, the genus-zero prepotential \u03a6 satisfies the system of third-order nonlinear PDEs \u03a3_{m,m'} (\u2202_{ijm}\u03a6) g^{mm'} (\u2202_{klm'}\u03a6) = \u03a3_{m,m'} (\u2202_{ikm}\u03a6) g^{mm'} (\u2202_{jlm'}\u03a6), which is equivalent to associativity of the supercommutative product (quantum cohomology) with structure constants A_{ij}^k = \u03a3_{k'} g^{kk'} \u2202_{ijk'}\u03a6 and to flatness of the Dubrovin connection \u2207 = \u2207_0 + A.",
+    "originators": [
+      "Robbert Dijkgraaf",
+      "Erik Verlinde",
+      "Herman Verlinde",
+      "Edward Witten",
+      "Boris Dubrovin",
+      "Maxim Kontsevich",
+      "Yuri Manin"
+    ],
+    "year_formulated": 1991,
+    "resolution_details": "Follows from the Kontsevich-Manin splitting axiom and the linear equivalence relation of boundary divisors in M\u0304_{0,n}. Conversely, it is necessary and sufficient to reconstruct the full genus-zero GW-classes from \u03a6. Dubrovin (1992) showed it is a completely integrable system in many cases (e.g., equivalent to Painlev\u00e9 VI for P^2).",
+    "related_entries": [
+      "Kontsevich-Manin Splitting Axiom for Gromov-Witten Classes",
+      "Gromov-Witten Invariants and Stable Maps",
+      "Painlev\u00e9 VI Equation",
+      "Floer Cohomology of the Diagonal and Quantum Cohomology"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "E. Witten, Two-dimensional gravity and intersection theory on moduli space, Surveys in Diff. Geom. 1 (1991), 243-310.",
+        "authors": "E. Witten",
+        "year": 1991,
+        "title": "Two-dimensional gravity and intersection theory on moduli space",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "B. Dubrovin, Integrable systems in topological field theory, Nucl. Phys. B379 (1992), 627-685.",
+        "authors": "B. Dubrovin",
+        "year": 1992,
+        "title": "Integrable systems in topological field theory",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Kontsevich, Yu. Manin, Gromov-Witten classes, quantum cohomology and enumerative geometry, Commun. Math. Phys. 164 (1994), 525-562.",
+        "authors": "M. Kontsevich, Yu. Manin",
+        "year": 1994,
+        "title": "Gromov-Witten classes, quantum cohomology and enumerative geometry",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2449,
+        "width": 0.5856,
+        "height": 0.0784
+      },
+      "rects": [
+        {
+          "x": 0.5469,
+          "y": 0.2449,
+          "width": 0.1529,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.26,
+          "width": 0.5856,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2752,
+          "width": 0.3303,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1514,
+          "y": 0.2906,
+          "width": 0.5485,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3056,
+          "width": 0.5305,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In invariant terms it means that \u03a6 defines a supercommutative associative multiplication on the tangent bundle to H (the quantum cohomology ring). The associativity equation follows from the splitting axiom and from a certain linear relation among components of the compactification divisor of M0,n."
+    }
+  },
+  {
+    "entry_id": "ag-mirror-conjecture-vhs",
+    "name": "Mirror Conjecture (Variations of Pure Hodge Structures)",
+    "aliases": [
+      "Numerical Mirror Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Hodge Theory",
+      "Mirror Symmetry",
+      "Gromov-Witten Theory",
+      "math.AG",
+      "math.SG"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "14D07",
+      "14N35"
+    ],
+    "statement_summary": "For a compact symplectic manifold V with c_1(V) = 0, the complex variation of pure Hodge structures constructed on the classical moduli space U^{cl} = U \u2229 H^2(V, C) from the flat connection \u2207 induced by genus-zero Gromov-Witten invariants is locally equivalent to an algebro-geometric variation of pure Hodge structures (a subquotient of variations on cohomology groups of algebraic families of complex projective manifolds).",
+    "originators": [
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Open in general; includes rigid Calabi-Yau manifolds where mirrors are expected to arise from substructures in cohomology of Fano varieties rather than Calabi-Yau manifolds.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "Gromov-Witten Invariants and Stable Maps",
+      "WDVV Associativity Equations (Quantum Cohomology)",
+      "Mirror Symmetry (Hodge Number Duality)"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5096,
+        "width": 0.5865,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5096,
+          "width": 0.5865,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5247,
+          "width": 0.5857,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5399,
+          "width": 0.3061,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Mirror Conjecture. Complex variations of pure Hodge structures constructed using Gromov-Witten invariants of symplectic manifold V as above are locally equivalent to algebro-geometric variations.",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5096,
+            "width": 0.4991,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5096,
+              "width": 0.1651,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3505,
+              "y": 0.5096,
+              "width": 0.263,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Mirror Conjecture (Variations of Pure Hodge Structures)"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1779,
+            "y": 0.5096,
+            "width": 0.1015,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1779,
+              "y": 0.5096,
+              "width": 0.1015,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-quantum-kodaira-spencer-theory",
+    "name": "Quantum Kodaira-Spencer Theory",
+    "aliases": [
+      "Kodaira-Spencer Theory of Gravity",
+      "Holomorphic Anomaly"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Mirror Symmetry",
+      "Mathematical Physics",
+      "math.AG",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "81T40"
+    ],
+    "statement_summary": "A higher-genus generalization of mirror symmetry proposed by Bershadsky, Cecotti, Ooguri, and Vafa (BCOV) relating Gromov-Witten invariants in cases g = 1 (arbitrary dimension n) or n = 3 (arbitrary genus g) to structures on the moduli of mirror varieties more complicated than variations of Hodge structures.",
+    "originators": [
+      "Michael Bershadsky",
+      "Sergio Cecotti",
+      "Hirosi Ooguri",
+      "Cumrun Vafa"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Not yet understood mathematically at the time of the paper. Dijkgraaf's elliptic curve theorem is described as a 1-dimensional version of this theory.",
+    "related_entries": [
+      "Mirror Symmetry (Hodge Number Duality)",
+      "Mirror Symmetry for Two-Dimensional Tori (Dijkgraaf's Theorem)",
+      "Gromov-Witten Invariants and Stable Maps"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "M. Bershadsky, S. Cecotti, H. Ooguri, C. Vafa, Kodaira-Spencer Theory of Gravity and Exact Results for Quantum String Amplitudes, preprint HUTP-93/A025, RIMS-946, SISSA-142/93/EP, to appear in Commun. Math. Phys.",
+        "authors": "M. Bershadsky, S. Cecotti, H. Ooguri, C. Vafa",
+        "year": 1993,
+        "title": "Kodaira-Spencer Theory of Gravity and Exact Results for Quantum String Amplitudes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4217,
+        "width": 0.5857,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.4217,
+          "width": 0.5484,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4368,
+          "width": 0.5857,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.452,
+          "width": 0.1146,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The Harvard group of physicists in the remarkable paper [BCOV] proposed a procedure (\u201cquantum Kodaira-Spencer theory\u201d) giving numbers of curves for cases g = 1 or n = 3.",
+      "fields": {
+        "entry_id": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1887,
+            "y": 0.4368,
+            "width": 0.2714,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1887,
+              "y": 0.4368,
+              "width": 0.2714,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-quantum-kodaira-spencer-theory"
+        },
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1887,
+            "y": 0.4368,
+            "width": 0.2714,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1887,
+              "y": 0.4368,
+              "width": 0.2714,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Quantum Kodaira-Spencer Theory"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3931,
+            "y": 0.4368,
+            "width": 0.067,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3931,
+              "y": 0.4368,
+              "width": 0.067,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-hochschild-kostant-rosenberg-theorem",
+    "name": "Hochschild-Kostant-Rosenberg Decomposition for Smooth Varieties",
+    "aliases": [
+      "Hochschild Cohomology of Structure Sheaf"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Homological Algebra",
+      "Deformation Theory",
+      "math.AG",
+      "math.KT"
+    ],
+    "msc2020_codes": [
+      "14F06",
+      "16E40",
+      "14D15"
+    ],
+    "statement_summary": "For a smooth (not necessarily compact) algebraic variety W over a field of characteristic zero, the Hochschild cohomology of the structure sheaf HH*(O_W) := Ext*_{W\u00d7W}(\u03b4_*(O_W), \u03b4_*(O_W)) admits a canonical isomorphism HH^n(O_W) \u2243 \u2295_{k+l=n} H^k(W, \u2227^l T_W). In particular, HH^2(O_W) decomposes into ordinary first-order deformations H^1(W, T_W), global Poisson brackets H^0(W, \u2227^2 T_W), and H^2(W, O_W) (locally trivial deformations of the sheaf of abelian categories of O_W-modules).",
+    "originators": [
+      "Murray Gerstenhaber",
+      "Samuel D. Schack"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Proven in hidden form by Gerstenhaber and Schack (1988) and highlighted by Kontsevich as the tangent space to the extended moduli space of complex structures.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "A-infinity Algebras and A-infinity Categories",
+      "Hochschild Cohomology"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "M. Gerstenhaber, S. D. Schack, Algebraic cohomology and deformation theory, NATO ASI Ser. C (1988), 11-264.",
+        "authors": "M. Gerstenhaber, S. D. Schack",
+        "year": 1988,
+        "title": "Algebraic cohomology and deformation theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3665,
+        "width": 0.5878,
+        "height": 0.0867
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3665,
+          "width": 0.5878,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3817,
+          "width": 0.3758,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3816,
+          "y": 0.4015,
+          "width": 0.112,
+          "height": 0.0517
+        },
+        {
+          "x": 0.2791,
+          "y": 0.4112,
+          "width": 0.2385,
+          "height": 0.0208
+        },
+        {
+          "x": 0.3742,
+          "y": 0.4315,
+          "width": 0.0458,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "Theorem. For smooth (and not necessarily compact) variety W over a field of characteristic zero there is a canonical isomorphism HHn (OW ) \u2243 M k+l=n H k (W, \u2227l TW ) .",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3665,
+            "width": 0.0851,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3665,
+              "width": 0.0851,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3665,
+            "width": 0.5878,
+            "height": 0.1832
+          },
+          "rects": [
+            {
+              "x": 0.2022,
+              "y": 0.3665,
+              "width": 0.5,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3817,
+              "width": 0.1362,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3079,
+              "y": 0.3817,
+              "width": 0.1822,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4285,
+              "y": 0.4063,
+              "width": 0.0652,
+              "height": 0.0248
+            },
+            {
+              "x": 0.3742,
+              "y": 0.4315,
+              "width": 0.0458,
+              "height": 0.0139
+            },
+            {
+              "x": 0.344,
+              "y": 0.4527,
+              "width": 0.243,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6373,
+              "y": 0.4544,
+              "width": 0.0624,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1954,
+              "y": 0.4678,
+              "width": 0.336,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6716,
+              "y": 0.4696,
+              "width": 0.0228,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4842,
+              "width": 0.3294,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5859,
+              "y": 0.4859,
+              "width": 0.1144,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5011,
+              "width": 0.1637,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2675,
+              "y": 0.5162,
+              "width": 0.4325,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5312,
+              "width": 0.1965,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "For a smooth (not necessarily compact) algebraic variety W over a field of characteristic zero, the Hochschild cohomology of the structure sheaf HH*(O_W) := Ext*_{W\u00d7W}(\u03b4_*(O_W), \u03b4_*(O_W)) admits a canonical isomorphism HH^n(O_W) \u2243 \u2295_{k+l=n} H^k(W, \u2227^l T_W). In particular, HH^2(O_W) decomposes into ordinary first-order deformations H^1(W, T_W), global Poisson brackets H^0(W, \u2227^2 T_W), and H^2(W, O_W) (locally trivial deformations of the sheaf of abelian categories of O_W-modules)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-a-infinity-algebras-and-categories",
+    "name": "A-infinity Algebras and A-infinity Categories",
+    "aliases": [
+      "A\u221e-Algebras",
+      "A\u221e-Categories",
+      "Stasheff Algebras"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Homological Algebra",
+      "Category Theory",
+      "math.CT",
+      "math.KT",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "18G70",
+      "16E45"
+    ],
+    "statement_summary": "An A\u221e-algebra is a Z-graded vector space A equipped with maps m_k: A^{\u2297k} -> A of degree 2 - k (k \u2265 1) satisfying higher associativity identities (equivalently, a codifferential d of degree 1 with d^2 = 0 on the cofree coassociative coalgebra cogenerated by A[1]). An A\u221e-category generalizes this to objects with Z-graded morphism spaces Hom_C(X, Y), higher compositions, and identity morphisms, yielding an additive cohomology category H(C) via H^0 with respect to m_1.",
+    "originators": [
+      "James Stasheff",
+      "Kenji Fukaya",
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "A\u221e-algebras were introduced by Stasheff (1963); A\u221e-categories were introduced by Fukaya (1993) and used by Kontsevich to formulate homological mirror symmetry.",
+    "related_entries": [
+      "Fukaya A-infinity Category",
+      "Derived and Triangulated Categories (Enhanced via Twisted Complexes)",
+      "Homological Mirror Symmetry Conjecture",
+      "Category Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "J. Stasheff, On the homotopy associativity of H-Spaces I, II, Trans. AMS 108 (1963), 275-312.",
+        "authors": "J. Stasheff",
+        "year": 1963,
+        "title": "On the homotopy associativity of H-Spaces I, II",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "K. Fukaya, Morse Homotopy, A\u221e-category and Floer Homologies, MSRI preprint No. 020-94 (1993).",
+        "authors": "K. Fukaya",
+        "year": 1993,
+        "title": "Morse Homotopy, A\u221e-category and Floer Homologies",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Kontsevich, Formal (non)-commutative symplectic geometry, The Gelfand Mathematical Seminars, 1990-1992, Birkhauser, 1993, pp. 173-187.",
+        "authors": "M. Kontsevich",
+        "year": 1993,
+        "title": "Formal (non)-commutative symplectic geometry",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6118,
+        "width": 0.5856,
+        "height": 0.0646
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.6118,
+          "width": 0.5483,
+          "height": 0.0195
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6286,
+          "width": 0.5855,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6421,
+          "width": 0.5856,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6588,
+          "width": 0.177,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "A\u221e-algebras were introduced by J.Stasheff in 1963 (see [S]). Let A = \u2295Ak be a Z-graded vector space. The structure of A\u221e-algebra on A is an infinite sequence of linear maps mk : A\u2297k \u2212\u2192 A, k \u2265 1, deg mk = 2 \u2212 k satisfying the (higher) associativity conditions",
+      "fields": {
+        "year_formulated": {
+          "page_number": 13,
+          "box": {
+            "x": 0.4752,
+            "y": 0.6136,
+            "width": 0.0394,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4752,
+              "y": 0.6136,
+              "width": 0.0394,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "1963"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-derived-and-triangulated-categories",
+    "name": "Derived and Triangulated Categories (Enhanced via Twisted Complexes)",
+    "aliases": [
+      "Enhanced Triangulated Categories",
+      "Bounded Derived Category",
+      "Twisted Complexes"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Homological Algebra",
+      "Category Theory",
+      "math.CT",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "18G80",
+      "14F08",
+      "18G70"
+    ],
+    "statement_summary": "Verdier's triangulated derived category D^b(C) of an abelian category C is enhanced via Bondal-Kapranov's notion of (one-sided) twisted complexes in a dg-category, extended by Kontsevich to any A\u221e-category C with shifts: a finite family (X^{(i)}) with morphisms d_{ij} \u2208 Hom_C(X^{(i)}, X^{(j)})^{j-i} (i < j) satisfying a generalized Maurer-Cartan equation, so that D^b(C) := H(twisted complexes of C) satisfies Verdier's axioms for a triangulated category.",
+    "originators": [
+      "Jean-Louis Verdier",
+      "Alexey Bondal",
+      "Mikhail Kapranov",
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1977,
+    "resolution_details": "Verdier introduced derived and triangulated categories (1977); Bondal and Kapranov introduced dg-enhancements via twisted complexes (1991); Kontsevich extends the construction to A\u221e-categories.",
+    "related_entries": [
+      "A-infinity Algebras and A-infinity Categories",
+      "Fukaya A-infinity Category",
+      "Homological Mirror Symmetry Conjecture",
+      "Category Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "J. L. Verdier, Cat\u00e9gories d\u00e9riv\u00e9es. Quelques resultats (\u00e9tat 0), Seminar de G\u00e9ometrie Alg\u00e9brique du Bois-Marie (SGA 4 1/2), Lecture Notes in Mathematics, vol. 569, Springer-Verlag, Berlin, 1977, pp. 262-311.",
+        "authors": "J. L. Verdier",
+        "year": 1977,
+        "title": "Cat\u00e9gories d\u00e9riv\u00e9es. Quelques resultats (\u00e9tat 0)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Math. USSR Sb. 70 (1991), 93-107.",
+        "authors": "A. I. Bondal, M. M. Kapranov",
+        "year": 1991,
+        "title": "Enhanced triangulated categories",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1608,
+        "width": 0.471,
+        "height": 0.0713
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.1608,
+          "width": 0.434,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2718,
+          "y": 0.1853,
+          "width": 0.2705,
+          "height": 0.02
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2144,
+          "width": 0.3593,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "One can check without difficulties that the derived category D b (C) := H(twisted complexes of C) satisfies Verdier axioms for triangulated category."
+    }
+  },
+  {
+    "entry_id": "ag-fukaya-category",
+    "name": "Fukaya A-infinity Category",
+    "aliases": [
+      "Fukaya Category",
+      "F(V)"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Symplectic Topology",
+      "Homological Algebra",
+      "Mirror Symmetry",
+      "math.SG",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "53D37",
+      "53D40",
+      "18G70"
+    ],
+    "statement_summary": "For a closed symplectic manifold (V, \u03c9) with c_1(TV) = 0, an A\u221e-category F(V) whose objects are graded Lagrangian submanifolds L \u2282 V (optionally equipped with unitary local systems E), whose morphism spaces for transverse intersections are Hom_F(L_1, L_2) = C^{L_1 \u2229 L_2} Z-graded by the Maslov index (or \u2295_{p \u2208 L_1 \u2229 L_2} Hom(E_1|_p, E_2|_p)), and whose differential m_1 and higher compositions m_k are defined by counting pseudo-holomorphic discs D^2 -> V with boundary on the Lagrangians weighted by \u00b1exp(-\u222b_{D^2} \u03c6*\u03c9) (times holonomy trace for local systems).",
+    "originators": [
+      "Kenji Fukaya",
+      "Simon Donaldson",
+      "Andreas Floer",
+      "Graeme Segal"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Proposed by Fukaya (1993) based on ideas of Donaldson, Floer, and Segal; Kontsevich adds unitary local systems and the Z-grading lift to the universal cover of the Lagrangian Grassmannian bundle. Convergence and transversality remain to be worked out rigorously in full generality.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "A-infinity Algebras and A-infinity Categories",
+      "Floer Cohomology of the Diagonal and Quantum Cohomology",
+      "Symplectic Topology",
+      "Floer Homology"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "K. Fukaya, Morse Homotopy, A\u221e-category and Floer Homologies, MSRI preprint No. 020-94 (1993).",
+        "authors": "K. Fukaya",
+        "year": 1993,
+        "title": "Morse Homotopy, A\u221e-category and Floer Homologies",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3885,
+        "width": 0.5849,
+        "height": 0.0348
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.3885,
+          "width": 0.5479,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4056,
+          "width": 0.5658,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Objects of Fukaya\u2019s category F(V ) are Lagrangian submanifolds L \u2282 V endowed with a continuous lift of the evident map L \u2212\u2192 LV to a map L \u2212\u2192 LVg."
+    }
+  },
+  {
+    "entry_id": "ag-homological-mirror-symmetry-conjecture",
+    "name": "Homological Mirror Symmetry Conjecture",
+    "aliases": [
+      "Homological Mirror Conjecture",
+      "HMS"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Mirror Symmetry",
+      "Symplectic Topology",
+      "Derived Categories",
+      "math.AG",
+      "math.SG",
+      "math.CT"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "53D37",
+      "14F08",
+      "18G80"
+    ],
+    "statement_summary": "For a 2n-dimensional closed symplectic manifold (V, \u03c9) with c_1(V) = 0 and a dual n-dimensional complex algebraic (Calabi-Yau) manifold W, the bounded derived category D^b(F(V)) constructed from the Fukaya A\u221e-category (or a suitably enlarged version) is equivalent as a triangulated category to the bounded derived category of coherent sheaves D^b(Coh(W)) (more precisely, D^b(F(V)) embeds as a full triangulated subcategory of D^b(Coh(W))).",
+    "originators": [
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proposed by Kontsevich as a conceptual conjecture expected to imply the numerical mirror conjecture. Supported by matching deformations (Floer cohomology of the diagonal vs. quantum cohomology vs. Hochschild cohomology), matching open string boundary conditions (A-branes vs. B-branes), and matching Serre duality.",
+    "related_entries": [
+      "Fukaya A-infinity Category",
+      "Derived and Triangulated Categories (Enhanced via Twisted Complexes)",
+      "Mirror Symmetry (Hodge Number Duality)",
+      "Mirror Conjecture (Variations of Pure Hodge Structures)",
+      "Homological Mirror Symmetry for Two-Dimensional Tori",
+      "Symplectic Topology",
+      "Category Theory",
+      "Topological Open String Theory"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "K. Fukaya, Morse Homotopy, A\u221e-category and Floer Homologies, MSRI preprint No. 020-94 (1993).",
+        "authors": "K. Fukaya",
+        "year": 1993,
+        "title": "Morse Homotopy, A\u221e-category and Floer Homologies",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "E. Witten, Chern-Simons Gauge Theory as a String Theory, preprint IASSNS-HEP-92/45 and hep-th/9207094.",
+        "authors": "E. Witten",
+        "year": 1992,
+        "title": "Chern-Simons Gauge Theory as a String Theory",
+        "doi_or_arxiv": "hep-th/9207094",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1777,
+        "width": 0.5858,
+        "height": 0.079
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.1777,
+          "width": 0.5434,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1927,
+          "width": 0.5858,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2079,
+          "width": 0.2127,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1514,
+          "y": 0.2222,
+          "width": 0.5483,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2372,
+          "width": 0.3175,
+          "height": 0.0195
+        }
+      ],
+      "target_text": "The derived category constructed from the Fukaya category F(V ) (or a suitably enlarged one) is equivalent to the derived category of coherent sheaves on a complex algebraic variety W. More precisely, we expect that there is an embedding of Db (F(V )) as a full triangulated subcategory into Db (Coh(W)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2885,
+            "y": 0.1315,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2885,
+              "y": 0.1315,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.5547,
+            "y": 0.5005,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5547,
+              "y": 0.5005,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1465,
+            "width": 0.5858,
+            "height": 0.1102
+          },
+          "rects": [
+            {
+              "x": 0.4291,
+              "y": 0.1465,
+              "width": 0.2709,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1617,
+              "width": 0.5495,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1514,
+              "y": 0.1777,
+              "width": 0.5434,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1927,
+              "width": 0.0996,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2518,
+              "y": 0.1927,
+              "width": 0.4484,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1514,
+              "y": 0.2239,
+              "width": 0.1136,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5405,
+              "y": 0.2222,
+              "width": 0.1593,
+              "height": 0.0193
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2372,
+              "width": 0.3175,
+              "height": 0.0195
+            }
+          ],
+          "target_text": "For a 2n-dimensional closed symplectic manifold (V, \u03c9) with c_1(V) = 0 and a dual n-dimensional complex algebraic (Calabi-Yau) manifold W, the bounded derived category D^b(F(V)) constructed from the Fukaya A\u221e-category (or a suitably enlarged version) is equivalent as a triangulated category to the bounded derived category of coherent sheaves D^b(Coh(W)) (more precisely, D^b(F(V)) embeds as a full triangulated subcategory of D^b(Coh(W)))."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-floer-cohomology-diagonal-quantum-cohomology",
+    "name": "Floer Cohomology of the Diagonal and Quantum Cohomology",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Symplectic Topology",
+      "Floer Homology",
+      "math.SG",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "53D40",
+      "53D45",
+      "53D37"
+    ],
+    "statement_summary": "For a closed symplectic manifold (V, \u03c9) with diagonal Lagrangian V_{diag} \u2282 (V \u00d7 V, (\u03c9, -\u03c9)), there is a canonical isomorphism between the Floer cohomology H*(Hom_{F(V\u00d7V)}(V_{diag}, V_{diag})) and the ordinary topological cohomology H*(V, C), and the Yoneda product on Floer cohomology is expected to reproduce the quantum cohomology product on H*(V).",
+    "originators": [
+      "Andreas Floer",
+      "Kenji Fukaya",
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Canonical isomorphism of vector spaces cited as a version of Floer's theorem (see Fukaya 1993); identification of the Yoneda product with quantum cohomology is conjectured as evidence for homological mirror symmetry.",
+    "related_entries": [
+      "Fukaya A-infinity Category",
+      "WDVV Associativity Equations (Quantum Cohomology)",
+      "Homological Mirror Symmetry Conjecture",
+      "Symplectic Topology",
+      "Floer Homology"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [
+      {
+        "citation_text": "K. Fukaya, Morse Homotopy, A\u221e-category and Floer Homologies, MSRI preprint No. 020-94 (1993).",
+        "authors": "K. Fukaya",
+        "year": 1993,
+        "title": "Morse Homotopy, A\u221e-category and Floer Homologies",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1681,
+        "y": 0.3193,
+        "width": 0.5327,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.5806,
+          "y": 0.3193,
+          "width": 0.1203,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1681,
+          "y": 0.3344,
+          "width": 0.5316,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1681,
+          "y": 0.3477,
+          "width": 0.5265,
+          "height": 0.0207
+        },
+        {
+          "x": 0.3683,
+          "y": 0.3545,
+          "width": 0.042,
+          "height": 0.0139
+        },
+        {
+          "x": 0.1681,
+          "y": 0.3628,
+          "width": 0.1942,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "By a version of Floer\u2019s theorem (see [F]) there is a canonical isomorphism between the Floer cohomology H\u2217 (HomF (V \u00d7V )(Vdiag, Vdiag)) and the ordinary topological cohomology H\u2217 (V, C).",
+      "fields": {
+        "name": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1681,
+            "y": 0.3041,
+            "width": 0.5327,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.3844,
+              "y": 0.3041,
+              "width": 0.0991,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2619,
+              "y": 0.3193,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6803,
+              "y": 0.3193,
+              "width": 0.0206,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1681,
+              "y": 0.3494,
+              "width": 0.1326,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Floer Cohomology of the Diagonal and Quantum Cohomology"
+        },
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2238,
+            "y": 0.3344,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2238,
+              "y": 0.3344,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1681,
+            "y": 0.2891,
+            "width": 0.5323,
+            "height": 0.1232
+          },
+          "rects": [
+            {
+              "x": 0.3011,
+              "y": 0.2891,
+              "width": 0.0261,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5897,
+              "y": 0.2891,
+              "width": 0.1102,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2369,
+              "y": 0.3041,
+              "width": 0.4634,
+              "height": 0.0185
+            },
+            {
+              "x": 0.324,
+              "y": 0.3344,
+              "width": 0.3757,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1681,
+              "y": 0.3477,
+              "width": 0.1556,
+              "height": 0.0193
+            },
+            {
+              "x": 0.5122,
+              "y": 0.3494,
+              "width": 0.1824,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1681,
+              "y": 0.3628,
+              "width": 0.5322,
+              "height": 0.0193
+            },
+            {
+              "x": 0.6471,
+              "y": 0.3797,
+              "width": 0.0381,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3397,
+              "y": 0.3947,
+              "width": 0.0404,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a closed symplectic manifold (V, \u03c9) with diagonal Lagrangian V_{diag} \u2282 (V \u00d7 V, (\u03c9, -\u03c9)), there is a canonical isomorphism between the Floer cohomology H*(Hom_{F(V\u00d7V)}(V_{diag}, V_{diag})) and the ordinary topological cohomology H*(V, C), and the Yoneda product on Floer cohomology is expected to reproduce the quantum cohomology product on H*(V)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-derived-equivalence-birational-calabi-yau",
+    "name": "Derived Equivalence of Birational Calabi-Yau Manifolds",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Birational Geometry",
+      "Derived Categories",
+      "Calabi-Yau Manifolds",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14F08",
+      "14E30",
+      "14J32"
+    ],
+    "statement_summary": "If W and W' are birationally equivalent Calabi-Yau manifolds, their bounded derived categories of coherent sheaves D^b(Coh(W)) and D^b(Coh(W')) are expected to be equivalent.",
+    "originators": [
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Motivated by the physical belief that B-models on birationally equivalent Calabi-Yau manifolds are isomorphic and the observation that Hodge structures on total cohomology depend only on the birational type in known examples.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "Fourier-Mukai Transform",
+      "Derived and Triangulated Categories (Enhanced via Twisted Complexes)"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1305,
+        "width": 0.5858,
+        "height": 0.0781
+      },
+      "rects": [
+        {
+          "x": 0.4399,
+          "y": 0.1305,
+          "width": 0.2602,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1439,
+          "width": 0.5858,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1608,
+          "width": 0.5858,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1758,
+          "width": 0.5856,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1892,
+          "width": 0.1605,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "Also, the B-models on birationally equivalent Calabi-Yau manifolds W, W\u2032 are beleived to be isomorphic. In all known examples the Hodge structures on total cohomology depend only on a birational type. Thus, we expect that the derived categories of coherent sheaves on W and on W\u2032 are equivalent.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1842,
+            "y": 0.2061,
+            "width": 0.084,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1842,
+              "y": 0.2061,
+              "width": 0.084,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "resolution_details": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1305,
+            "width": 0.5858,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.4827,
+              "y": 0.1305,
+              "width": 0.2174,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1456,
+              "width": 0.234,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3965,
+              "y": 0.1456,
+              "width": 0.0285,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5222,
+              "y": 0.1456,
+              "width": 0.178,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1608,
+              "width": 0.5858,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1758,
+              "width": 0.0422,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Motivated by the physical belief that B-models on birationally equivalent Calabi-Yau manifolds are isomorphic and the observation that Hodge structures on total cohomology depend only on the birational type in known examples."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-homological-mirror-symmetry-elliptic-curve",
+    "name": "Homological Mirror Symmetry for Two-Dimensional Tori",
+    "aliases": [
+      "HMS for Elliptic Curves"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Mirror Symmetry",
+      "Symplectic Topology",
+      "Derived Categories",
+      "math.AG",
+      "math.SG"
+    ],
+    "msc2020_codes": [
+      "14J33",
+      "53D37",
+      "14H52"
+    ],
+    "statement_summary": "For a standard flat 2-torus \u03a3 = S^1 \u00d7 S^1 with symplectic form \u03c9, the triangulated category constructed from the Fukaya category F(\u03a3) enlarged by unitary local systems is equivalent to the bounded derived category of coherent sheaves D^b(Coh(E)) on the elliptic curve E with modular parameter \u03c4 = exp(-area(\u03a3)). The composition m_2 on three simple closed geodesics evaluates to classical theta-functions, and A\u221e-associativity reduces to the bilinear identity for theta-functions.",
+    "originators": [
+      "Maxim Kontsevich"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Presented as a plausible verification of homological mirror symmetry in the simplest case.",
+    "related_entries": [
+      "Homological Mirror Symmetry Conjecture",
+      "Fukaya A-infinity Category",
+      "Mirror Symmetry for Two-Dimensional Tori (Dijkgraaf's Theorem)"
+    ],
+    "source_paper_id": "alg-geom/9411018",
+    "source_paper_url": "https://arxiv.org/abs/alg-geom/9411018",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "alg-geom/9411018",
+      "arxiv": "alg-geom/9411018",
+      "file_path": "/home/peter/mathdb/data/downloads/alg-geom_9411018/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6696,
+        "width": 0.5858,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1514,
+          "y": 0.6696,
+          "width": 0.5483,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6846,
+          "width": 0.5853,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6997,
+          "width": 0.5858,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7149,
+          "width": 0.2857,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "It seems very plausible that the triangulated category constructed from the Fukaya category F(\u03a3) enlarged using unitary local systems is equivalent to the bounded derived category of coherent sheaves on the elliptic curve with the real modular parameter \u03c4 := exp (\u2212 area of (\u03a3)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1842,
+            "y": 0.2061,
+            "width": 0.084,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1842,
+              "y": 0.2061,
+              "width": 0.084,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  }
+]

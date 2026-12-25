@@ -1,0 +1,2895 @@
+[
+  {
+    "entry_id": "cs-length-depth-tower-bound",
+    "name": "Tower-Function Upper Bound on Logical Length in Terms of Logical Depth",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Finite Model Theory",
+      "Graph Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For every finite graph G, its logical length L(G) satisfies L(G) < Tower(D(G) + log* D(G) + 2), where D(G) is the minimum quantifier depth of a first-order sentence defining G up to isomorphism. Moreover, at most Tower(k + log* k + 2) graphs have logical depth at most k.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved via Hintikka-type normal formulas; nearly tight by Theorem 7.13, which exhibits infinitely many graphs with L(G) >= Tower(D(G) - 7).",
+    "related_entries": [
+      "Tower-Function Inevitability for Logical Length and Prenex Depth"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Succinct definitions in first-order graph theory. Annals of Pure and Applied Logic 139:74\u2013109 (2006).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2006,
+        "title": "Succinct definitions in first-order graph theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.141,
+        "y": 0.7171,
+        "width": 0.5177,
+        "height": 0.0456
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.7171,
+          "width": 0.4736,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3246,
+          "y": 0.7396,
+          "width": 0.3342,
+          "height": 0.0231
+        }
+      ],
+      "target_text": "Theorem 2.2 (Pikhurko, Spencer, and Verbitsky [61]). L(G) < Tower(D(G) + log\u2217 D(G) + 2).",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.141,
+            "y": 0.7178,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.7178,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-ehrenfeucht-fraisse-theorem",
+    "name": "Ehrenfeucht-Fra\u00efss\u00e9 Theorem and Finite-Variable/Counting Variants",
+    "aliases": [
+      "Ehrenfeucht theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Finite Model Theory",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For non-isomorphic finite graphs G and H: D(G,H) equals the minimum number of rounds r for Spoiler to win Ehr_r(G,H); D_k(G,H) corresponds to the k-alternation game; W(G,H) equals the minimum number of pebbles k for Spoiler to win Ehr^k_r(G,H) for some r; D^k(G,H) equals the minimum rounds with k pebbles; and analogous characterizations hold for counting logic using counting moves.",
+    "originators": [
+      "Andrzej Ehrenfeucht",
+      "Roland Fra\u00efss\u00e9",
+      "Neil Immerman",
+      "Bruno Poizat",
+      "Enrico Pezzoli",
+      "Eric Lander"
+    ],
+    "year_formulated": 1954,
+    "resolution_details": "Foundational equivalence theorem of finite model theory.",
+    "related_entries": [
+      "Weisfeiler-Lehman Logical Characterization"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "A. Ehrenfeucht. An application of games to the completeness problem for formalized theories. Fundam. Math. 49:129\u2013141 (1961).",
+        "authors": "A. Ehrenfeucht",
+        "year": 1961,
+        "title": "An application of games to the completeness problem for formalized theories",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. Fra\u00efss\u00e9. Sur quelques classifications des systems de relations. Publ. Sci. Univ. Alger 1:35\u2013182 (1954).",
+        "authors": "R. Fra\u00efss\u00e9",
+        "year": 1954,
+        "title": "Sur quelques classifications des systems de relations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Immerman. Upper and lower bounds for first-order expressibility. J. Comput. Syst. Sci. 25:76\u201398 (1982).",
+        "authors": "N. Immerman",
+        "year": 1982,
+        "title": "Upper and lower bounds for first-order expressibility",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "N. Immerman, E. Lander. Describing graphs: a first-order approach to graph canonization. In: Complexity theory retrospective, pages 59\u201381. Springer (1990).",
+        "authors": "N. Immerman, E. Lander",
+        "year": 1990,
+        "title": "Describing graphs: a first-order approach to graph canonization",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2026,
+        "y": 0.624,
+        "width": 0.6405,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.4805,
+          "y": 0.624,
+          "width": 0.3627,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2026,
+          "y": 0.6418,
+          "width": 0.3946,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "D(G, H) equals the minimum r such that Spoiler has a winning strategy in Ehrr(G, H).",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.421,
+            "y": 0.5857,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.421,
+              "y": 0.5857,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-weisfeiler-lehman-logic-characterization",
+    "name": "Weisfeiler-Lehman Logical Characterization",
+    "aliases": [
+      "CFI Equivalence"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Graph Isomorphism",
+      "Descriptive Complexity",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The r-round k-dimensional Weisfeiler-Lehman algorithm (k-dim WL) distinguishes two graphs G and H iff they are distinguishable in the (k+1)-variable counting logic (and in standard (k+1)-variable first-order logic for the count-free variant). In particular, r-round k-dim WL works correctly for G if k >= W#(G) - 1 and r >= D^{k+1}_#(G) - 1, and only if k >= W#(G) - 1 and r >= D^{k+1}_#(G) - k.",
+    "originators": [
+      "Jin-Yi Cai",
+      "Martin F\u00fcrer",
+      "Neil Immerman"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Proved via the Ehrenfeucht pebble game with counting moves.",
+    "related_entries": [
+      "Ehrenfeucht-Fra\u00efss\u00e9 Theorem",
+      "Cai-F\u00fcrer-Immerman Linear Width Lower Bound"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "J.-Y. Cai, M. F\u00fcrer, N. Immerman. An optimal lower bound on the number of variables for graph identification. Combinatorica 12:389\u2013410 (1992).",
+        "authors": "J.-Y. Cai, M. F\u00fcrer, N. Immerman",
+        "year": 1992,
+        "title": "An optimal lower bound on the number of variables for graph identification",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1411,
+        "y": 0.6787,
+        "width": 0.5494,
+        "height": 0.087
+      },
+      "rects": [
+        {
+          "x": 0.1411,
+          "y": 0.6787,
+          "width": 0.5494,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3238,
+          "y": 0.7004,
+          "width": 0.3357,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1411,
+          "y": 0.7275,
+          "width": 0.0998,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3207,
+          "y": 0.7431,
+          "width": 0.342,
+          "height": 0.0226
+        }
+      ],
+      "target_text": "Theorem 4.4. The r-round k-dim WL works correctly for G if k \u2265 W#(G) \u2212 1 and r \u2265 D k+1 # (G) \u2212 1 and only if k \u2265 W#(G) \u2212 1 and r \u2265 D k+1 # (G) \u2212 k.",
+      "fields": {
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.1411,
+            "y": 0.6795,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1411,
+              "y": 0.6795,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-wl-parallel-isomorphism-tc1-ac1",
+    "name": "Parallel Graph Isomorphism via Logarithmic Logical Depth",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Parallel Complexity",
+      "Graph Isomorphism",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For any constant k >= 2, if a class of graphs C satisfies D^k_#(G) = O(log n) for all G in C, then Graph Isomorphism for C is solvable in TC^1. Without counting quantifiers, if D^k(G) = O(log n) for all G in C, then Graph Isomorphism for C is solvable in AC^1.",
+    "originators": [
+      "Martin Grohe",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Follows from implementing O(log n) rounds of k-dim WL in TC^1 (or AC^1 for count-free WL).",
+    "related_entries": [
+      "Weisfeiler-Lehman Logical Characterization",
+      "Bounded Treewidth Logical Complexity"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "M. Grohe, O. Verbitsky. Testing graph isomorphism in parallel by playing a game. In: Proc. of the 33rd Int. Colloquium on Automata, Languages, and Programming. Lecture Notes in Computer Science, Vol. 4051, 3\u201314 (2006).",
+        "authors": "M. Grohe, O. Verbitsky",
+        "year": 2006,
+        "title": "Testing graph isomorphism in parallel by playing a game",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.2026,
+        "y": 0.4972,
+        "width": 0.6344,
+        "height": 0.0409
+      },
+      "rects": [
+        {
+          "x": 0.2026,
+          "y": 0.4972,
+          "width": 0.6344,
+          "height": 0.0245
+        },
+        {
+          "x": 0.2026,
+          "y": 0.5163,
+          "width": 0.2635,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "Let C be a class of graphs G with Dk #(G) = O(log n). Then Graph Isomorphism for C is solvable in TC1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.141,
+            "y": 0.4771,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.4771,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1775,
+            "y": 0.4763,
+            "width": 0.6595,
+            "height": 0.0971
+          },
+          "rects": [
+            {
+              "x": 0.4026,
+              "y": 0.4763,
+              "width": 0.0818,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1775,
+              "y": 0.4996,
+              "width": 0.0236,
+              "height": 0.0187
+            },
+            {
+              "x": 0.2359,
+              "y": 0.4989,
+              "width": 0.2136,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5079,
+              "y": 0.4989,
+              "width": 0.3291,
+              "height": 0.0228
+            },
+            {
+              "x": 0.2026,
+              "y": 0.518,
+              "width": 0.0559,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1775,
+              "y": 0.5365,
+              "width": 0.0236,
+              "height": 0.0187
+            },
+            {
+              "x": 0.2361,
+              "y": 0.5357,
+              "width": 0.2148,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4938,
+              "y": 0.534,
+              "width": 0.3432,
+              "height": 0.0218
+            },
+            {
+              "x": 0.2026,
+              "y": 0.5516,
+              "width": 0.2635,
+              "height": 0.0218
+            }
+          ],
+          "target_text": "For any constant k >= 2, if a class of graphs C satisfies D^k_#(G) = O(log n) for all G in C, then Graph Isomorphism for C is solvable in TC^1. Without counting quantifiers, if D^k(G) = O(log n) for all G in C, then Graph Isomorphism for C is solvable in AC^1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-k-variable-quantifier-depth-bound",
+    "name": "Upper Bound on Quantifier Depth in k-Variable Logic",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Finite-Variable Logic",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a graph G of order n >= 2 is definable in the l-variable logic (l > 2), then D^l(G) <= n^{l-1} (improved from n^{l-1} + l - 2 via initial Weisfeiler-Lehman coloring analysis in Appendix A).",
+    "originators": [
+      "Oleg Pikhurko",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Improves an earlier bound D^l(G) <= n^l + l + 1 of Dawar, Lindell, and Weinstein (1995).",
+    "related_entries": [
+      "Weisfeiler-Lehman Logical Characterization"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "A. Dawar, S. Lindell, S. Weinstein, Infinitary logic and inductive definability over finite structures. Information and Computation 119:160\u2013175 (1995).",
+        "authors": "A. Dawar, S. Lindell, S. Weinstein",
+        "year": 1995,
+        "title": "Infinitary logic and inductive definability over finite structures",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 57,
+      "box": {
+        "x": 0.2907,
+        "y": 0.2264,
+        "width": 0.5456,
+        "height": 0.021
+      },
+      "rects": [
+        {
+          "x": 0.2907,
+          "y": 0.2264,
+          "width": 0.5456,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Moreover, if G is definable in the k-variable logic, then Dk (G) \u2264 n k\u22121.",
+      "fields": {
+        "entry_id": {
+          "page_number": 57,
+          "box": {
+            "x": 0.461,
+            "y": 0.1467,
+            "width": 0.1616,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.461,
+              "y": 0.1467,
+              "width": 0.1616,
+              "height": 0.0169
+            }
+          ],
+          "target_text": "cs-k-variable-quantifier-depth-bound"
+        },
+        "name": {
+          "page_number": 57,
+          "box": {
+            "x": 0.2616,
+            "y": 0.1462,
+            "width": 0.5767,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2616,
+              "y": 0.1467,
+              "width": 0.1233,
+              "height": 0.0169
+            },
+            {
+              "x": 0.461,
+              "y": 0.1467,
+              "width": 0.1843,
+              "height": 0.0169
+            },
+            {
+              "x": 0.6838,
+              "y": 0.1462,
+              "width": 0.1545,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Upper Bound on Quantifier Depth in k-Variable Logic"
+        },
+        "entry_type": {
+          "page_number": 57,
+          "box": {
+            "x": 0.141,
+            "y": 0.1966,
+            "width": 0.0867,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.1966,
+              "width": 0.0867,
+              "height": 0.0147
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-trees-logical-complexity-counting",
+    "name": "Logical Width and Logarithmic Counting Depth of Trees",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Graph Isomorphism",
+      "Descriptive Complexity",
+      "Trees"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The color refinement algorithm succeeds on all trees, giving W#(T) <= 2 for every tree T. With three variables, every n-vertex tree satisfies D^3_#(T) < 3 log n, implying that 2-dim WL solves tree isomorphism in NC^2.",
+    "originators": [
+      "Neil Immerman",
+      "Eric Lander",
+      "Oleg Pikhurko",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "W#(T) <= 2 is due to Immerman and Lander (1990) based on Edmonds' algorithm; D^3_#(T) < 3 log n is proved via a single-vertex separator strategy in the counting Ehrenfeucht game.",
+    "related_entries": [
+      "Bounded Treewidth Logical Complexity",
+      "Weisfeiler-Lehman Logical Characterization"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "N. Immerman, E. Lander. Describing graphs: a first-order approach to graph canonization. In: Complexity theory retrospective, pages 59\u201381. Springer (1990).",
+        "authors": "N. Immerman, E. Lander",
+        "year": 1990,
+        "title": "Describing graphs: a first-order approach to graph canonization",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1411,
+        "y": 0.7499,
+        "width": 0.4662,
+        "height": 0.0475
+      },
+      "rects": [
+        {
+          "x": 0.1411,
+          "y": 0.7499,
+          "width": 0.4662,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4167,
+          "y": 0.7724,
+          "width": 0.1499,
+          "height": 0.0251
+        }
+      ],
+      "target_text": "Theorem 5.2. For every tree T on n vertices we have D 3 #(T) < 3 log n.",
+      "fields": {
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1411,
+            "y": 0.7507,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1411,
+              "y": 0.7507,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-bounded-degree-trees-logical-depth",
+    "name": "Logical Depth of Bounded-Degree Trees",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Let D(n,d) be the maximum first-order logical depth D(T) over all n-vertex trees with maximum degree at most d = d(n). If both d and log n / log d tend to infinity, then D(n,d) = (1/2 + o(1)) d log n / log d.",
+    "originators": [
+      "Tom Bohman",
+      "Alan Frieze",
+      "Tomasz Luczak",
+      "Oleg Pikhurko",
+      "Clifford Smyth",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Exact asymptotic determination for growing d with log n / log d -> infinity.",
+    "related_entries": [
+      "Logical Depth of Random Trees"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "T. Bohman, A. Frieze, T. Luczak, O. Pikhurko, C. Smyth, J. Spencer, O. Verbitsky. first-order definability of trees and sparse random graphs. Combinatorics, Probability and Computing 16:375-400 (2007).",
+        "authors": "T. Bohman, A. Frieze, T. Luczak, O. Pikhurko, C. Smyth, J. Spencer, O. Verbitsky",
+        "year": 2007,
+        "title": "First-order definability of trees and sparse random graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.2026,
+        "y": 0.688,
+        "width": 0.6397,
+        "height": 0.0819
+      },
+      "rects": [
+        {
+          "x": 0.484,
+          "y": 0.688,
+          "width": 0.3583,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2026,
+          "y": 0.7057,
+          "width": 0.0426,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4644,
+          "y": 0.7196,
+          "width": 0.1507,
+          "height": 0.0503
+        },
+        {
+          "x": 0.361,
+          "y": 0.7301,
+          "width": 0.0679,
+          "height": 0.0202
+        },
+        {
+          "x": 0.554,
+          "y": 0.7301,
+          "width": 0.0165,
+          "height": 0.0201
+        },
+        {
+          "x": 0.4644,
+          "y": 0.7405,
+          "width": 0.0161,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5699,
+          "y": 0.7405,
+          "width": 0.0443,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "If both d and log n/ log d tend to infinity, then D(n, d) = ( 1 2 + o(1) ) d log n log d .",
+      "fields": {
+        "name": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1997,
+            "y": 0.5352,
+            "width": 0.6054,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1997,
+              "y": 0.5352,
+              "width": 0.1362,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4491,
+              "y": 0.5352,
+              "width": 0.0781,
+              "height": 0.0202
+            },
+            {
+              "x": 0.7456,
+              "y": 0.5352,
+              "width": 0.0595,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Logical Depth of Bounded-Degree Trees"
+        },
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.6667,
+            "y": 0.9075,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.6667,
+              "y": 0.9075,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 23,
+          "box": {
+            "x": 0.2026,
+            "y": 0.6704,
+            "width": 0.6397,
+            "height": 0.0995
+          },
+          "rects": [
+            {
+              "x": 0.2026,
+              "y": 0.6704,
+              "width": 0.4872,
+              "height": 0.0202
+            },
+            {
+              "x": 0.7948,
+              "y": 0.6704,
+              "width": 0.0419,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2026,
+              "y": 0.688,
+              "width": 0.6397,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2026,
+              "y": 0.7057,
+              "width": 0.0426,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4644,
+              "y": 0.7196,
+              "width": 0.1507,
+              "height": 0.0503
+            },
+            {
+              "x": 0.4644,
+              "y": 0.7405,
+              "width": 0.0161,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Let D(n,d) be the maximum first-order logical depth D(T) over all n-vertex trees with maximum degree at most d = d(n). If both d and log n / log d tend to infinity, then D(n,d) = (1/2 + o(1)) d log n / log d."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-bounded-treewidth-logical-complexity",
+    "name": "Logical Complexity of Graphs of Bounded Treewidth",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Isomorphism",
+      "Treewidth"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a graph G has treewidth k, then W#(G) <= k + 2 (Grohe-Mari\u00f1o). Moreover, for an n-vertex graph G of treewidth k, D^{4k+4}_#(G) < 2(k + 1) log n + 8k + 9 (Grohe-Verbitsky), placing isomorphism testing for bounded treewidth graphs in TC^1 via (4k+3)-dim WL.",
+    "originators": [
+      "Martin Grohe",
+      "Julian Mari\u00f1o",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "W#(G) <= k + 2 proved in 1999; logarithmic depth bound and TC^1 isomorphism algorithm proved in 2006.",
+    "related_entries": [
+      "Parallel Graph Isomorphism via Logarithmic Logical Depth",
+      "Excluded-Minor Bounded Counting Width"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "M. Grohe, J. Mari\u00f1o. Definability and descriptive complexity on databases of bounded treewidth. In: Proc. of the 7th Int. Conf. on Database Theory, Lecture Notes in Computer Science, Vol. 1540, 70\u201382 (1999).",
+        "authors": "M. Grohe, J. Mari\u00f1o",
+        "year": 1999,
+        "title": "Definability and descriptive complexity on databases of bounded treewidth",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Grohe, O. Verbitsky. Testing graph isomorphism in parallel by playing a game. In: Proc. of the 33rd Int. Colloquium on Automata, Languages, and Programming. Lecture Notes in Computer Science, Vol. 4051, 3\u201314 (2006).",
+        "authors": "M. Grohe, O. Verbitsky",
+        "year": 2006,
+        "title": "Testing graph isomorphism in parallel by playing a game",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.2026,
+        "y": 0.4146,
+        "width": 0.6399,
+        "height": 0.0876
+      },
+      "rects": [
+        {
+          "x": 0.435,
+          "y": 0.4146,
+          "width": 0.4067,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3393,
+          "y": 0.4372,
+          "width": 0.3048,
+          "height": 0.0226
+        },
+        {
+          "x": 0.2026,
+          "y": 0.4645,
+          "width": 0.6399,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2026,
+          "y": 0.4804,
+          "width": 0.6329,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "If a graph G on n vertices has treewidth k, then D 4k+4 # (G) < 2(k + 1) log n + 8k + 9. Consequently, isomorphism of graphs whose treewidth does not exceed k is recognizable by the (4k+3)-dimensional Weisfeiler-Lehman algorithm in TC1.",
+      "fields": {
+        "name": {
+          "page_number": 24,
+          "box": {
+            "x": 0.141,
+            "y": 0.6775,
+            "width": 0.7009,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.684,
+              "y": 0.6775,
+              "width": 0.158,
+              "height": 0.0202
+            },
+            {
+              "x": 0.141,
+              "y": 0.6951,
+              "width": 0.0833,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Logical Complexity of Graphs of Bounded Treewidth"
+        },
+        "entry_type": {
+          "page_number": 24,
+          "box": {
+            "x": 0.1634,
+            "y": 0.749,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1634,
+              "y": 0.749,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 24,
+          "box": {
+            "x": 0.4373,
+            "y": 0.7666,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4373,
+              "y": 0.7666,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 24,
+          "box": {
+            "x": 0.1775,
+            "y": 0.3969,
+            "width": 0.6647,
+            "height": 0.1053
+          },
+          "rects": [
+            {
+              "x": 0.4134,
+              "y": 0.3969,
+              "width": 0.4289,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1775,
+              "y": 0.4146,
+              "width": 0.0903,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3048,
+              "y": 0.4146,
+              "width": 0.086,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3393,
+              "y": 0.4372,
+              "width": 0.3048,
+              "height": 0.0226
+            },
+            {
+              "x": 0.3261,
+              "y": 0.4645,
+              "width": 0.1979,
+              "height": 0.0202
+            },
+            {
+              "x": 0.3573,
+              "y": 0.4821,
+              "width": 0.174,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "If a graph G has treewidth k, then W#(G) <= k + 2 (Grohe-Mari\u00f1o). Moreover, for an n-vertex graph G of treewidth k, D^{4k+4}_#(G) < 2(k + 1) log n + 8k + 9 (Grohe-Verbitsky), placing isomorphism testing for bounded treewidth graphs in TC^1 via (4k+3)-dim WL."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-planar-graphs-logarithmic-logical-depth",
+    "name": "Logarithmic Logical Depth of Outerplanar and 3-Connected Planar Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Planar Graphs",
+      "Graph Isomorphism"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Without counting quantifiers, every n-vertex biconnected outerplanar graph satisfies D(G) < 22 log n + 9, and every n-vertex 3-connected planar graph satisfies D^15(G) < 11 log n + 45. This yields an AC^1 isomorphism test for planar graphs via the count-free Weisfeiler-Lehman algorithm.",
+    "originators": [
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Uses Whitney's theorem on unique sphere embeddings of 3-connected planar graphs represented as rotation systems.",
+    "related_entries": [
+      "Parallel Graph Isomorphism via Logarithmic Logical Depth",
+      "Excluded-Minor Bounded Counting Width"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Verbitsky. The first-order definability of graphs with separators via the Ehrenfeucht game. Theoretical Computer Science 343:158\u2013176 (2005).",
+        "authors": "O. Verbitsky",
+        "year": 2005,
+        "title": "The first-order definability of graphs with separators via the Ehrenfeucht game",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "O. Verbitsky. Planar graphs: logical complexity and parallel isomorphism tests. In: Proc. of the 24th Symp. on Theoretical Aspects of Computer Science, Lecture Notes in Computer Science, Vol. 4393, 682\u2013693 (2007).",
+        "authors": "O. Verbitsky",
+        "year": 2007,
+        "title": "Planar graphs: logical complexity and parallel isomorphism tests",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.2026,
+        "y": 0.2359,
+        "width": 0.6398,
+        "height": 0.0202
+      },
+      "rects": [
+        {
+          "x": 0.2026,
+          "y": 0.2359,
+          "width": 0.6398,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "For a 3-connected planar graph G of order n we have D15(G) < 11 log n+45.",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.1605,
+            "y": 0.4427,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1605,
+              "y": 0.4427,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 25,
+          "box": {
+            "x": 0.442,
+            "y": 0.9071,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.442,
+              "y": 0.9071,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-excluded-minor-bounded-counting-width",
+    "name": "Bounded Counting Width for Graphs with an Excluded Minor",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Minor Theory",
+      "Graph Isomorphism"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a graph G does not contain the complete graph K_h as a minor, then its counting logical width W#(G) is bounded by a constant c = c(h) depending only on h.",
+    "originators": [
+      "Martin Grohe"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Announced in LICS 2010, extending Grohe's earlier results for planar graphs (1998), graphs on fixed surfaces (2000), and K_5-minor-free graphs (2008).",
+    "related_entries": [
+      "Bounded Treewidth Logical Complexity",
+      "Weisfeiler-Lehman Logical Characterization"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "M. Grohe. Fixed-point definability and Polynomial Time on graphs with excluded minors. In: Proc. of the 25th Symp. on Logic in Computer Science, 179\u2013188 (2010).",
+        "authors": "M. Grohe",
+        "year": 2010,
+        "title": "Fixed-point definability and Polynomial Time on graphs with excluded minors",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.141,
+        "y": 0.8543,
+        "width": 0.7012,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.6763,
+          "y": 0.8543,
+          "width": 0.1656,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.8719,
+          "width": 0.7012,
+          "height": 0.0212
+        },
+        {
+          "x": 0.141,
+          "y": 0.8895,
+          "width": 0.2969,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Grohe [38] recently announced a proof that, if a graph G does not contain Kh as a minor, then W#(G) is bounded by a constant c = c(h).",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.1605,
+            "y": 0.4427,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1605,
+              "y": 0.4427,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 25,
+          "box": {
+            "x": 0.442,
+            "y": 0.9071,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.442,
+              "y": 0.9071,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-cai-furer-immerman-linear-width-lower-bound",
+    "name": "Cai-F\u00fcrer-Immerman Linear Lower Bound on Counting Width",
+    "aliases": [
+      "CFI graphs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Isomorphism",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For infinitely many n there exist non-isomorphic twin-free, connected 3-regular graphs G and H of order n such that W#(G, H) >= c n for a positive constant c (specifically c = 0.00465 per Pikhurko et al.).",
+    "originators": [
+      "Jin-Yi Cai",
+      "Martin F\u00fcrer",
+      "Neil Immerman"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Rules out sublinear worst-case bounds for k-dim WL even with counting quantifiers and maximum degree 3.",
+    "related_entries": [
+      "Weisfeiler-Lehman Logical Characterization",
+      "Upper Bound on Counting Width"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "J.-Y. Cai, M. F\u00fcrer, N. Immerman. An optimal lower bound on the number of variables for graph identification. Combinatorica 12:389\u2013410 (1992).",
+        "authors": "J.-Y. Cai, M. F\u00fcrer, N. Immerman",
+        "year": 1992,
+        "title": "An optimal lower bound on the number of variables for graph identification",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.141,
+        "y": 0.1452,
+        "width": 0.7015,
+        "height": 0.0555
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.1452,
+          "width": 0.7013,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.1628,
+          "width": 0.7015,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.1805,
+          "width": 0.2028,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 5.7 (Cai, F\u00fcrer, and Immerman [15]). For infinitely many n there are non-isomorphic graphs G and H both of order n such that W#(G, H) \u2265 c n, where c is a positive constant.",
+      "fields": {
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.141,
+            "y": 0.146,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.146,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-graph-identification-and-twin-free-depth-bounds",
+    "name": "Half-n Upper Bounds for Graph Identification and Twin-Free Definability",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For every two non-isomorphic graphs G and H of the same order n, D(G, H) <= (n + 3)/2. Moreover, if G is twin-free, then D_1(G) <= (n + 5)/2 (requiring at most one quantifier alternation). For graphs of maximum degree d >= 2 with no isolated vertex or edge, D_1(G) < c_d n + d^2 + d + 4 with c_d < 1/2.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Helmut Veith",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved using the Weak Sieve Strategy in the Ehrenfeucht game. The factor 1/2 is asymptotically best possible without counting; improving it for counting logic remains open.",
+    "related_entries": [
+      "Cai-F\u00fcrer-Immerman Linear Width Lower Bound"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, H. Veith, O. Verbitsky. The first-order definability of graphs: upper bounds for quantifier depth. Discrete Applied Mathematics 154:2511\u20132529 (2006).",
+        "authors": "O. Pikhurko, H. Veith, O. Verbitsky",
+        "year": 2006,
+        "title": "The first-order definability of graphs: upper bounds for quantifier depth",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.141,
+        "y": 0.5516,
+        "width": 0.7018,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.5516,
+          "width": 0.7018,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.5692,
+          "width": 0.5763,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 5.8 (Pikhurko, Veith, and Verbitsky [63]). For every two non-isomorphic graphs G and H of the same order n we have D(G, H) \u2264 (n + 3)/2.",
+      "fields": {
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.141,
+            "y": 0.5524,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.5524,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-random-graph-counting-depth-exact",
+    "name": "Exact 2-Variable Counting Depth of Random Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Random Graphs",
+      "Descriptive Complexity",
+      "Graph Isomorphism"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "In the Erd\u0151s-R\u00e9nyi random graph G_{n,1/2}, two rounds of color refinement yield singleton color classes with probability > 1 - 1/n^{1/7} (Babai-Erd\u0151s-Selkow), and three rounds do so with probability > 1 - 2^{-cn} (Babai-Ku\u010dera). Combining with a matching lower bound, D^2_#(G_{n,1/2}) = 4 with high probability (and W#(G_{n,1/2}) = 2).",
+    "originators": [
+      "L\u00e1szl\u00f3 Babai",
+      "Paul Erd\u0151s",
+      "Stanley M. Selkow",
+      "Lud\u011bk Ku\u010dera",
+      "Oleg Pikhurko",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 1980,
+    "resolution_details": "Exact value D^2_#(G_{n,1/2}) = 4 whp established in the survey; whether D#(G_{n,1/2}) is typically 3 or 4 remains open.",
+    "related_entries": [
+      "Logical Complexity of Random Graphs without Counting"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "L. Babai, P. Erd\u0151s, S. M. Selkow. Random graph isomorphism. SIAM J. Comput. 9:628\u2013635 (1980).",
+        "authors": "L. Babai, P. Erd\u0151s, S. M. Selkow",
+        "year": 1980,
+        "title": "Random graph isomorphism",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Babai, L. Ku\u010dera. Canonical labeling of graphs in linear average time. In: Proc. of the 20th IEEE Symp. Found. Computer Sci. 39\u201346 (1979).",
+        "authors": "L. Babai, L. Ku\u010dera",
+        "year": 1979,
+        "title": "Canonical labeling of graphs in linear average time",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1411,
+        "y": 0.7419,
+        "width": 0.3181,
+        "height": 0.0245
+      },
+      "rects": [
+        {
+          "x": 0.1411,
+          "y": 0.7419,
+          "width": 0.3181,
+          "height": 0.0245
+        }
+      ],
+      "target_text": "Theorem 6.3. Whp D2 #(Gn,1/2) = 4.",
+      "fields": {
+        "entry_type": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1411,
+            "y": 0.7443,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1411,
+              "y": 0.7443,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 31,
+          "box": {
+            "x": 0.385,
+            "y": 0.6177,
+            "width": 0.0673,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.385,
+              "y": 0.6177,
+              "width": 0.0673,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-random-graph-first-order-complexity",
+    "name": "First-Order Logical Width and Depth of Random Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Random Graphs",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For any slowly increasing omega(n), with high probability log n - 2 log log n + log log e + 1 - o(1) <= W(G_{n,1/2}) <= D_1(G_{n,1/2}) <= log n - log log n + omega. Moreover, for infinitely many n, D_2(G_{n,1/2}) <= log n - 2 log log n + log log e + 6 + o(1) whp, yielding concentration of D(G) and W(G) on at most 5\u20136 values.",
+    "originators": [
+      "Jeong Han Kim",
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Lower bound uses the k-extension property; general upper bound uses the Weak Sieve Strategy and Azuma's inequality.",
+    "related_entries": [
+      "Convergence Rate of the Zero-One Law"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "J.-H. Kim, O. Pikhurko, J. Spencer, O. Verbitsky. How complex are random graphs in first-order logic? Random Structures and Algorithms 26:119\u2013145 (2005).",
+        "authors": "J.-H. Kim, O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2005,
+        "title": "How complex are random graphs in first-order logic?",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.1605,
+        "y": 0.2177,
+        "width": 0.624,
+        "height": 0.043
+      },
+      "rects": [
+        {
+          "x": 0.1605,
+          "y": 0.2177,
+          "width": 0.4365,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5365,
+          "y": 0.2405,
+          "width": 0.2479,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "log n \u2212 2 log log n + log log e + 1 \u2212 o(1) \u2264 W(Gn,1/2) \u2264 \u2264 D1(Gn,1/2) \u2264 log n \u2212 log log n + \u03c9.",
+      "fields": {
+        "entry_type": {
+          "page_number": 32,
+          "box": {
+            "x": 0.141,
+            "y": 0.1725,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.1725,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-zero-one-law-convergence-rate",
+    "name": "Zero-One Law and Its Quantifier-Depth Convergence Threshold",
+    "aliases": [
+      "Glebskii-Kogan-Liogonkii-Talanov / Fagin 0-1 Law"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Finite Model Theory",
+      "Random Graphs",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Every fixed first-order sentence holds on G_{n,1/2} with probability tending to 0 or 1. Quantitatively, letting g(n) = log n - 2 log log n + log log e + c, the convergence rate R(g(n), n) tends to 0 if c < 1, whereas if c > 6 it does not tend to 0 (every gamma in [0,1] is a limit probability along a subsequence of sentences of depth <= g(n_i)).",
+    "originators": [
+      "Y. Glebskii",
+      "D. Kogan",
+      "M. Liogonkii",
+      "V. Talanov",
+      "Ronald Fagin",
+      "Oleg Pikhurko",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 1969,
+    "resolution_details": "Sharpens Naor, Nussboim, and Tromer (2005).",
+    "related_entries": [
+      "First-Order Logical Width and Depth of Random Graphs"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "Y. Glebskii, D. Kogan, M. Liogonkii and V. Talanov. Range and fraction of satisfiability of formulas in the restricted predicate calculus. Kibernetika, Kyiv, 2:17\u201328 (1969).",
+        "authors": "Y. Glebskii, D. Kogan, M. Liogonkii, V. Talanov",
+        "year": 1969,
+        "title": "Range and fraction of satisfiability of formulas in the restricted predicate calculus",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. Fagin. Probabilities on finite models. J. Symb. Logic 41:50\u201358 (1976).",
+        "authors": "R. Fagin",
+        "year": 1976,
+        "title": "Probabilities on finite models",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1775,
+        "y": 0.1672,
+        "width": 0.4444,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1775,
+          "y": 0.1672,
+          "width": 0.3189,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1775,
+          "y": 0.1848,
+          "width": 0.4444,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "1. If c < 1, then R(g(n), n) \u2192 0 as n \u2192 \u221e. 2. If c > 6, then R(g(n), n) does not tend to 0 as n \u2192 \u221e.",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.141,
+            "y": 0.146,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.146,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-random-graph-sparse-evolution-depth",
+    "name": "Logical Depth of Sparse Random Graphs G_{n,c/n} and G_{n,n^{-1/4}}",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Random Graphs",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For p = c/n with bounded c = c(n) >= 0, D(G_{n,p}) = (e^{-c} + o(1))n whp (even past the phase transition c = 1, where the giant component has depth O(ln n / ln ln n)). At p = n^{-1/4}, the logical depth drops to log* n - log* log* n - 1 <= D(G_{n,p}) <= D_3(G_{n,p}) <= log* n + O(1) whp.",
+    "originators": [
+      "Jeong Han Kim",
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky",
+      "Tom Bohman",
+      "Alan Frieze",
+      "Tomasz Luczak",
+      "Clifford Smyth"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Whether D(G_{n,p}) = O(log n) whp for n^{-delta} <= p <= 1/2 remains open.",
+    "related_entries": [
+      "First-Order Logical Width and Depth of Random Graphs"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "J.-H. Kim, O. Pikhurko, J. Spencer, O. Verbitsky. How complex are random graphs in first-order logic? Random Structures and Algorithms 26:119\u2013145 (2005).",
+        "authors": "J.-H. Kim, O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2005,
+        "title": "How complex are random graphs in first-order logic?",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. Bohman, A. Frieze, T. Luczak, O. Pikhurko, C. Smyth, J. Spencer, O. Verbitsky. first-order definability of trees and sparse random graphs. Combinatorics, Probability and Computing 16:375-400 (2007).",
+        "authors": "T. Bohman, A. Frieze, T. Luczak, O. Pikhurko, C. Smyth, J. Spencer, O. Verbitsky",
+        "year": 2007,
+        "title": "First-order definability of trees and sparse random graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.141,
+        "y": 0.8394,
+        "width": 0.6146,
+        "height": 0.0458
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.8394,
+          "width": 0.483,
+          "height": 0.0224
+        },
+        {
+          "x": 0.2279,
+          "y": 0.8621,
+          "width": 0.5277,
+          "height": 0.0231
+        }
+      ],
+      "target_text": "Theorem 6.15 (Kim et al. [50]). If p = n \u22121/4 , then whp log\u2217 n \u2212 log\u2217 log\u2217 n \u2212 1 \u2264 D(Gn,p) \u2264 D3(Gn,p) \u2264 log\u2217 n + O(1).",
+      "fields": {
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.141,
+            "y": 0.8421,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.8421,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-universal-asymmetric-tree-succinctness",
+    "name": "Log-Star Logical Depth and Length of Universal Asymmetric Trees",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Trees",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For every n there exists a tree T on n vertices with D(T) <= log* n + 4, while every n-vertex tree satisfies D(T) >= log* n - log* log* n - 4. For the universal asymmetric tree T_k of radius k, the logical length satisfies L(T_k) = O((log* v(T_k))^4).",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky",
+      "Anuj Dawar",
+      "Martin Grohe",
+      "Stephan Kreutzer",
+      "Nicole Schweikardt"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Depth bounds proved in 2006; length bound follows from Dawar et al. (2007).",
+    "related_entries": [
+      "Smoothed Succinctness Function Log-Star Bounds"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Succinct definitions in first-order graph theory. Annals of Pure and Applied Logic 139:74\u2013109 (2006).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2006,
+        "title": "Succinct definitions in first-order graph theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Dawar, M. Grohe, S. Kreutzer, N. Schweikardt. Model theory makes formulas large. In: Proc. of the 34th Int. Colloquium on Automata, Languages and Programming. Lecture Notes in Computer Science, Vol. 4596, 913\u2013924 (2007).",
+        "authors": "A. Dawar, M. Grohe, S. Kreutzer, N. Schweikardt",
+        "year": 2007,
+        "title": "Model theory makes formulas large",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 44,
+      "box": {
+        "x": 0.141,
+        "y": 0.5192,
+        "width": 0.7013,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.6163,
+          "y": 0.5192,
+          "width": 0.2261,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.5338,
+          "width": 0.7013,
+          "height": 0.0231
+        },
+        {
+          "x": 0.141,
+          "y": 0.5514,
+          "width": 0.4122,
+          "height": 0.0231
+        }
+      ],
+      "target_text": "For every n there is a tree T on n vertices with D(T) \u2264 log\u2217 n + 4. On the other hand, for all trees T on n vertices we have D(T) \u2265 log\u2217 n \u2212 log\u2217 log\u2217 n \u2212 4.",
+      "fields": {
+        "entry_id": {
+          "page_number": 44,
+          "box": {
+            "x": 0.4995,
+            "y": 0.6984,
+            "width": 0.22,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4995,
+              "y": 0.6984,
+              "width": 0.22,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "cs-universal-asymmetric-tree-succinctness"
+        },
+        "entry_type": {
+          "page_number": 44,
+          "box": {
+            "x": 0.141,
+            "y": 0.6992,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.6992,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 44,
+          "box": {
+            "x": 0.4977,
+            "y": 0.6177,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4977,
+              "y": 0.6177,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 44,
+          "box": {
+            "x": 0.141,
+            "y": 0.6984,
+            "width": 0.7012,
+            "height": 0.1226
+          },
+          "rects": [
+            {
+              "x": 0.4334,
+              "y": 0.6984,
+              "width": 0.3806,
+              "height": 0.0202
+            },
+            {
+              "x": 0.185,
+              "y": 0.7132,
+              "width": 0.2042,
+              "height": 0.023
+            },
+            {
+              "x": 0.5297,
+              "y": 0.744,
+              "width": 0.3124,
+              "height": 0.0202
+            },
+            {
+              "x": 0.141,
+              "y": 0.7588,
+              "width": 0.1685,
+              "height": 0.0231
+            },
+            {
+              "x": 0.7826,
+              "y": 0.7793,
+              "width": 0.0597,
+              "height": 0.0202
+            },
+            {
+              "x": 0.141,
+              "y": 0.798,
+              "width": 0.1343,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "For every n there exists a tree T on n vertices with D(T) <= log* n + 4, while every n-vertex tree satisfies D(T) >= log* n - log* log* n - 4. For the universal asymmetric tree T_k of radius k, the logical length satisfies L(T_k) = O((log* v(T_k))^4)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-superrecursive-gap-succinctness-function",
+    "name": "Superrecursive Gap for the Graph Succinctness Function",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computability",
+      "Finite Model Theory",
+      "Descriptive Complexity"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Let q(n) = min{D(G) : v(G) = n} and q^{prenex}_3(n) be its restriction to prenex sentences with at most 3 quantifier alternations. There is no total recursive function f such that f(q^{prenex}_3(n)) >= n for all n. Consequently, q(n) drops below any monotone tending-to-infinity computable function infinitely often.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved by simulating a Turing machine by a prenex first-order sentence over graphs; also yields Lavrov's version of Trakhtenbrot's theorem.",
+    "related_entries": [
+      "Smoothed Succinctness Function Log-Star Bounds",
+      "Superrecursive Gap Between D_0(G) and D_3(G)"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Succinct definitions in first-order graph theory. Annals of Pure and Applied Logic 139:74\u2013109 (2006).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2006,
+        "title": "Succinct definitions in first-order graph theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.1405,
+        "y": 0.541,
+        "width": 0.7021,
+        "height": 0.0403
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.541,
+          "width": 0.7015,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1405,
+          "y": 0.5576,
+          "width": 0.4076,
+          "height": 0.0213
+        },
+        {
+          "x": 0.3446,
+          "y": 0.5661,
+          "width": 0.0135,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 7.4 (Pikhurko, Spencer, and Verbitsky [61]). There is no total recursive function f such that f(q prenex 3 (n)) \u2265 n for all n.",
+      "fields": {
+        "entry_type": {
+          "page_number": 45,
+          "box": {
+            "x": 0.6112,
+            "y": 0.8371,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.6112,
+              "y": 0.8371,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 45,
+          "box": {
+            "x": 0.2885,
+            "y": 0.8371,
+            "width": 0.3972,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2885,
+              "y": 0.8371,
+              "width": 0.1683,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4926,
+              "y": 0.8371,
+              "width": 0.193,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Proved by simulating a Turing machine by a prenex first-order sentence over graphs; also yields Lavrov's version of Trakhtenbrot's theorem."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-smoothed-succinctness-function-log-star",
+    "name": "Smoothed Succinctness Function Log-Star Bounds",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The smoothed succinctness function q*(n) = max_{m <= n} q(m) satisfies log* n - log* log* n - 2 <= q*(n) <= log* n + 4.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Follows from Theorem 7.2 and the tower-function bound on the number of graphs definable with depth k (Theorem 2.3).",
+    "related_entries": [
+      "Superrecursive Gap for the Graph Succinctness Function"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Succinct definitions in first-order graph theory. Annals of Pure and Applied Logic 139:74\u2013109 (2006).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2006,
+        "title": "Succinct definitions in first-order graph theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 46,
+      "box": {
+        "x": 0.141,
+        "y": 0.2728,
+        "width": 0.5379,
+        "height": 0.0482
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.2728,
+          "width": 0.4736,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3044,
+          "y": 0.2979,
+          "width": 0.3746,
+          "height": 0.0231
+        }
+      ],
+      "target_text": "Theorem 7.5 (Pikhurko, Spencer, and Verbitsky [61]). log\u2217 n \u2212 log\u2217 log\u2217 n \u2212 2 \u2264 q \u2217 (n) \u2264 log\u2217 n + 4.",
+      "fields": {
+        "entry_type": {
+          "page_number": 46,
+          "box": {
+            "x": 0.141,
+            "y": 0.2736,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.2736,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 46,
+          "box": {
+            "x": 0.141,
+            "y": 0.1733,
+            "width": 0.7007,
+            "height": 0.0908
+          },
+          "rects": [
+            {
+              "x": 0.4283,
+              "y": 0.1733,
+              "width": 0.1436,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6167,
+              "y": 0.2058,
+              "width": 0.0534,
+              "height": 0.0231
+            },
+            {
+              "x": 0.6997,
+              "y": 0.2263,
+              "width": 0.1421,
+              "height": 0.0202
+            },
+            {
+              "x": 0.141,
+              "y": 0.2439,
+              "width": 0.1222,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "The smoothed succinctness function q*(n) = max_{m <= n} q(m) satisfies log* n - log* log* n - 2 <= q*(n) <= log* n + 4."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-ramsey-theorem-bernays-schonfinkel-spectrum",
+    "name": "Ramsey's Theorem on Spectra of Bernays-Sch\u00f6nfinkel Sentences",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Mathematical Logic",
+      "Finite Model Theory",
+      "Combinatorics"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Any first-order graph sentence Phi in the Bernays-Sch\u00f6nfinkel class (k existential quantifiers followed by l universal quantifiers) has either a finite or cofinite spectrum: either Spectrum(Phi) contains no integer >= 2^k 4^l, or it contains all integers >= k + l.",
+    "originators": [
+      "Frank P. Ramsey"
+    ],
+    "year_formulated": 1930,
+    "resolution_details": "Original application for which Ramsey proved his famous combinatorial theorem, establishing decidability of finite satisfiability for the Bernays-Sch\u00f6nfinkel class.",
+    "related_entries": [
+      "Zero-Alternation Logical Depth Computability and q_0(n)"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "F. Ramsey. On a problem of formal logic. Proc. of the London Math. Soc. 2-nd series, 30:264\u2013286 (1930).",
+        "authors": "F. Ramsey",
+        "year": 1930,
+        "title": "On a problem of formal logic",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 47,
+      "box": {
+        "x": 0.141,
+        "y": 0.4648,
+        "width": 0.6948,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.4648,
+          "width": 0.6948,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.4824,
+          "width": 0.4757,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 7.7 (Ramsey [69]). Any sentence about graphs \u03a6 in the Bernays-Sch\u00f6nfinkel class has either finite or cofinite spectrum.",
+      "fields": {
+        "entry_type": {
+          "page_number": 47,
+          "box": {
+            "x": 0.141,
+            "y": 0.4655,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.4655,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 47,
+          "box": {
+            "x": 0.2656,
+            "y": 0.1452,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2656,
+              "y": 0.1452,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-zero-alternation-depth-computability-and-gap",
+    "name": "Computability, Log-Star Succinctness, and Superrecursive Gap of D_0(G)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Computability",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The 0-alternation logical depth D_0(G) is computable, and its succinctness function q_0(n) satisfies log* n - log* log* n - 2 <= q_0(n) <= log* n + 22. Consequently, there is no total recursive function f such that D_0(G) <= f(D_3(G)) for all graphs G.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Separates D_0 from D_3 by a superrecursive gap. Whether there is a superrecursive gap between D(G) and D_1(G) remains open.",
+    "related_entries": [
+      "Superrecursive Gap for the Graph Succinctness Function",
+      "Ramsey's Theorem on Spectra of Bernays-Sch\u00f6nfinkel Sentences"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Decomposable graphs and definitions with no quantifier alternation. European J. Comb. 28:2264-2283 (2007).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2007,
+        "title": "Decomposable graphs and definitions with no quantifier alternation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 48,
+      "box": {
+        "x": 0.1405,
+        "y": 0.8133,
+        "width": 0.7021,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.8133,
+          "width": 0.7015,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1405,
+          "y": 0.831,
+          "width": 0.4882,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 7.10 (Pikhurko, Spencer, and Verbitsky [61]). There is no total recursive function f such that D0(G) \u2264 f(D3(G)) for all graphs G.",
+      "fields": {
+        "entry_type": {
+          "page_number": 48,
+          "box": {
+            "x": 0.1859,
+            "y": 0.4831,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1859,
+              "y": 0.4831,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 48,
+          "box": {
+            "x": 0.3154,
+            "y": 0.4831,
+            "width": 0.062,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3154,
+              "y": 0.4831,
+              "width": 0.062,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 48,
+          "box": {
+            "x": 0.1405,
+            "y": 0.8133,
+            "width": 0.7021,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.4481,
+              "y": 0.8133,
+              "width": 0.0373,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6199,
+              "y": 0.8133,
+              "width": 0.2227,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1405,
+              "y": 0.831,
+              "width": 0.4882,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "The 0-alternation logical depth D_0(G) is computable, and its succinctness function q_0(n) satisfies log* n - log* log* n - 2 <= q_0(n) <= log* n + 22. Consequently, there is no total recursive function f such that D_0(G) <= f(D_3(G)) for all graphs G."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-tower-function-inevitability-length-and-prenex",
+    "name": "Inevitability of the Tower Function for Logical Length and Prenex Depth",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "There exist infinitely many pairwise non-isomorphic graphs G with L(G) >= Tower(D(G) - 7), and infinitely many with D^{prenex}(G) >= Tower(D(G) - 8). Thus the tower-function upper bound of Theorem 2.2 cannot be substantially improved.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Joel Spencer",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Combines a counting argument for logical length with the log-star depth of succinct trees (Theorem 7.2).",
+    "related_entries": [
+      "Tower-Function Upper Bound on Logical Length in Terms of Logical Depth"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [
+      {
+        "citation_text": "O. Pikhurko, J. Spencer, O. Verbitsky. Succinct definitions in first-order graph theory. Annals of Pure and Applied Logic 139:74\u2013109 (2006).",
+        "authors": "O. Pikhurko, J. Spencer, O. Verbitsky",
+        "year": 2006,
+        "title": "Succinct definitions in first-order graph theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.141,
+        "y": 0.7152,
+        "width": 0.7021,
+        "height": 0.0399
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.7152,
+          "width": 0.7021,
+          "height": 0.0223
+        },
+        {
+          "x": 0.141,
+          "y": 0.7349,
+          "width": 0.5636,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 7.13 (Pikhurko, Spencer, and Verbitsky [61]). There are infinitely many pairwise non-isomorphic graphs G with L(G) \u2265 Tower(D(G) \u2212 7).",
+      "fields": {
+        "entry_type": {
+          "page_number": 49,
+          "box": {
+            "x": 0.141,
+            "y": 0.7181,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.7181,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 49,
+          "box": {
+            "x": 0.7346,
+            "y": 0.912,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7346,
+              "y": 0.912,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-computability-of-logical-depth-and-width",
+    "name": "Computability of Logical Depth D(G) and Width W(G)",
+    "aliases": [
+      "Luczak's question"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Computability",
+      "Descriptive Complexity",
+      "Finite Model Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Asks whether the logical depth D(G) or logical width W(G) of an input finite graph G is a computable function (and even whether D(T) is computable for finite trees T, whereas W(T) is computable in logspace).",
+    "originators": [
+      "Tomasz Luczak"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Open; D_0(G) is known to be computable (Theorem 7.8), and D(G) and W(G) can be efficiently computed whenever D(G) > (n+5)/2.",
+    "related_entries": [
+      "Computability, Log-Star Succinctness, and Superrecursive Gap of D_0(G)"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.141,
+        "y": 0.2245,
+        "width": 0.7012,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1605,
+          "y": 0.2245,
+          "width": 0.6818,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.2421,
+          "width": 0.6656,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Tomasz Luczak (Conference on Random Structures and Algorithms, Pozna\u0144, 2003) asked if D(G), or W(G), is a computable function of the input graph G.",
+      "fields": {
+        "entry_type": {
+          "page_number": 51,
+          "box": {
+            "x": 0.796,
+            "y": 0.5768,
+            "width": 0.0464,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.796,
+              "y": 0.5768,
+              "width": 0.0464,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 51,
+          "box": {
+            "x": 0.796,
+            "y": 0.5768,
+            "width": 0.0464,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.796,
+              "y": 0.5768,
+              "width": 0.0464,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 51,
+          "box": {
+            "x": 0.141,
+            "y": 0.2421,
+            "width": 0.0524,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.141,
+              "y": 0.2421,
+              "width": 0.0524,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "2003"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-counting-width-half-n-minus-epsilon",
+    "name": "Upper Bound on Counting Logical Width Below n/2",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Descriptive Complexity",
+      "Graph Theory"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Asks whether there exists a constant epsilon > 0 such that for every sufficiently large graph G of order n, its counting logical width satisfies W#(G) <= (1/2 - epsilon)n.",
+    "originators": [
+      "Oleg Pikhurko",
+      "Oleg Verbitsky"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Open; the best known upper bound is D#(G) <= (n+3)/2 (from Theorem 5.8 without using counting), and the best known lower bound is W#(G) > 0.00465 n (Theorem 5.7).",
+    "related_entries": [
+      "Cai-F\u00fcrer-Immerman Linear Width Lower Bound",
+      "Half-n Upper Bounds for Graph Identification and Twin-Free Definability"
+    ],
+    "source_paper_id": "1003.4865",
+    "source_paper_url": "https://arxiv.org/abs/1003.4865",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1003.4865",
+      "arxiv": "1003.4865",
+      "file_path": "/home/peter/mathdb/data/downloads/1003.4865/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.141,
+        "y": 0.2949,
+        "width": 0.7013,
+        "height": 0.0418
+      },
+      "rects": [
+        {
+          "x": 0.3083,
+          "y": 0.2949,
+          "width": 0.5341,
+          "height": 0.0202
+        },
+        {
+          "x": 0.141,
+          "y": 0.3104,
+          "width": 0.3105,
+          "height": 0.0223
+        },
+        {
+          "x": 0.3769,
+          "y": 0.3216,
+          "width": 0.0135,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Is there \u01eb > 0 such that for every graph G of sufficiently large order n we have W#(G) \u2264 ( 1 2 \u2212 \u01eb)n?",
+      "fields": {
+        "entry_type": {
+          "page_number": 51,
+          "box": {
+            "x": 0.796,
+            "y": 0.5768,
+            "width": 0.0464,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.796,
+              "y": 0.5768,
+              "width": 0.0464,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 51,
+          "box": {
+            "x": 0.796,
+            "y": 0.5768,
+            "width": 0.0464,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.796,
+              "y": 0.5768,
+              "width": 0.0464,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 51,
+          "box": {
+            "x": 0.2756,
+            "y": 0.6119,
+            "width": 0.0577,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2756,
+              "y": 0.6119,
+              "width": 0.0577,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "2010"
+        }
+      }
+    }
+  }
+]

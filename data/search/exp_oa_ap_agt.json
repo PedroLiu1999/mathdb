@@ -1,0 +1,1566 @@
+{
+  "meta": {
+    "count": 167,
+    "db_response_time_ms": 117,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Nash equilibrium PPAD complexity survey) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "x_new_oql": "get open access works with (Nash equilibrium PPAD complexity survey) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Nash equilibrium PPAD complexity survey",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "17"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Nash equilibrium PPAD complexity survey,open_access.is_oa:true,primary_topic.field.id:17&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2991046523",
+      "doi": "https://doi.org/10.1007/978-3-030-60990-0_12",
+      "display_name": "Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms",
+      "publication_year": 2021,
+      "cited_by_count": 2453,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1911.10635",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/978-3-030-60990-0_12",
+        "doi": "https://doi.org/10.1007/978-3-030-60990-0_12",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-030-60990-0_12",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210187899",
+          "display_name": "Studies in Systems, Decision and Control",
+          "issn_l": "2198-4182",
+          "issn": [
+            "2198-4182",
+            "2198-4190"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319972",
+          "host_organization_name": "Springer International Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319972",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer International Publishing",
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Studies in Systems, Decision and Control",
+        "raw_type": "book-chapter"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2991046523",
+        "doi": "https://doi.org/10.1007/978-3-030-60990-0_12",
+        "mag": "2991046523",
+        "arxiv": "https://arxiv.org/abs/1911.10635"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5047410441",
+            "display_name": "Kaiqing Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7446-7581",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7446-7581"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157725225",
+              "display_name": "University of Illinois Urbana-Champaign",
+              "ror": "https://ror.org/047426m28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157725225"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kaiqing Zhang",
+          "raw_affiliation_strings": [
+            "Coordinated Science Laboratory, Department of Electrical and Computer Engineering, University of Illinois at Urbana-Champaign, 1308 West Main, Urbana, IL, 61801, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Coordinated Science Laboratory, Department of Electrical and Computer Engineering, University of Illinois at Urbana-Champaign, 1308 West Main, Urbana, IL, 61801, USA",
+              "institution_ids": [
+                "https://openalex.org/I157725225"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101727948",
+            "display_name": "Zhuoran Yang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5269-9958",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5269-9958"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhuoran Yang",
+          "raw_affiliation_strings": [
+            "Department of Operations Research and Financial Engineering, Princeton University, 98 Charlton St, Princeton, NJ, 08540, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Operations Research and Financial Engineering, Princeton University, 98 Charlton St, Princeton, NJ, 08540, USA",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019604570",
+            "display_name": "Tamer Ba\u015far",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4406-7875",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4406-7875"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157725225",
+              "display_name": "University of Illinois Urbana-Champaign",
+              "ror": "https://ror.org/047426m28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157725225"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Tamer Ba\u015far",
+          "raw_affiliation_strings": [
+            "Coordinated Science Laboratory, Department of Electrical and Computer Engineering, University of Illinois at Urbana-Champaign, 1308 West Main, Urbana, IL, 61801, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Coordinated Science Laboratory, Department of Electrical and Computer Engineering, University of Illinois at Urbana-Champaign, 1308 West Main, Urbana, IL, 61801, USA",
+              "institution_ids": [
+                "https://openalex.org/I157725225"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2057913812",
+      "doi": "https://doi.org/10.1145/1516512.1516516",
+      "display_name": "Settling the complexity of computing two-player Nash equilibria",
+      "publication_year": 2009,
+      "cited_by_count": 885,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/0704.1678",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/1516512.1516516",
+        "doi": "https://doi.org/10.1145/1516512.1516516",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/1516512.1516516",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2057913812",
+        "doi": "https://doi.org/10.1145/1516512.1516516",
+        "mag": "2057913812",
+        "arxiv": "https://arxiv.org/abs/0704.1678"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5123664705",
+            "display_name": "Xi Chen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5661-515X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5661-515X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xi Chen",
+          "raw_affiliation_strings": [
+            "Tsinghua University, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tsinghua University, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100638710",
+            "display_name": "Xiaotie Deng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5282-6467",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5282-6467"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I168719708",
+              "display_name": "City University of Hong Kong",
+              "ror": "https://ror.org/03q8dnn23",
+              "country_code": "HK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I168719708"
+              ]
+            }
+          ],
+          "countries": [
+            "HK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaotie Deng",
+          "raw_affiliation_strings": [
+            "City University of Hong Kong, Hong Kong, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "City University of Hong Kong, Hong Kong, China",
+              "institution_ids": [
+                "https://openalex.org/I168719708"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5102005063",
+            "display_name": "Shang\u2010Hua Teng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5011-4514",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5011-4514"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I10734018",
+              "display_name": "Akamai (United States)",
+              "ror": "https://ror.org/03tarb191",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I10734018"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I111088046",
+              "display_name": "Boston University",
+              "ror": "https://ror.org/05qwgg493",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shang-Hua Teng",
+          "raw_affiliation_strings": [
+            "Boston University and Akamai Technologies Inc., Boston, Massachusetts"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Boston University and Akamai Technologies Inc., Boston, Massachusetts",
+              "institution_ids": [
+                "https://openalex.org/I10734018",
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3101189765",
+      "doi": "https://doi.org/10.1109/comst.2021.3063822",
+      "display_name": "Single and Multi-Agent Deep Reinforcement Learning for AI-Enabled Wireless Networks: A Tutorial",
+      "publication_year": 2021,
+      "cited_by_count": 525,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2011.03615",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/comst.2021.3063822",
+        "doi": "https://doi.org/10.1109/comst.2021.3063822",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/comst.2021.3063822",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S23688054",
+          "display_name": "IEEE Communications Surveys & Tutorials",
+          "issn_l": "1553-877X",
+          "issn": [
+            "1553-877X",
+            "2373-745X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Communications Surveys &amp; Tutorials",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3101189765",
+        "doi": "https://doi.org/10.1109/comst.2021.3063822",
+        "mag": "3101189765",
+        "arxiv": "https://arxiv.org/abs/2011.03615"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5005809607",
+            "display_name": "Amal Feriani",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7368-2792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7368-2792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I46247651",
+              "display_name": "University of Manitoba",
+              "ror": "https://ror.org/02gfys938",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I46247651"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Amal Feriani",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of Manitoba, Winnipeg, MB, Canada",
+            "Department of Electrical & Computer Engineering, University of Manitoba, Winnipeg, MB, Canada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Manitoba, Winnipeg, MB, Canada",
+              "institution_ids": [
+                "https://openalex.org/I46247651"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical & Computer Engineering, University of Manitoba, Winnipeg, MB, Canada",
+              "institution_ids": [
+                "https://openalex.org/I46247651"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5089270885",
+            "display_name": "Ekram Hossain",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5932-6887",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5932-6887"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I46247651",
+              "display_name": "University of Manitoba",
+              "ror": "https://ror.org/02gfys938",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I46247651"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ekram Hossain",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of Manitoba, Winnipeg, MB, Canada",
+            "University of Manitoba"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5932-6887",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Manitoba, Winnipeg, MB, Canada",
+              "institution_ids": [
+                "https://openalex.org/I46247651"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Manitoba",
+              "institution_ids": [
+                "https://openalex.org/I46247651"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3082860856",
+      "doi": "https://doi.org/10.1145/3406325.3451093",
+      "display_name": "Indistinguishability obfuscation from well-founded assumptions",
+      "publication_year": 2021,
+      "cited_by_count": 339,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3406325.3451093",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1145/3406325.3451093",
+        "doi": "https://doi.org/10.1145/3406325.3451093",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/3406325.3451093",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3406325.3451093",
+        "source": {
+          "id": "https://openalex.org/S7407087723",
+          "display_name": "ACM Symposium on Theory of Computing (STOC)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing",
+        "raw_type": "proceedings-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3082860856",
+        "doi": "https://doi.org/10.1145/3406325.3451093",
+        "mag": "3082860856"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5033799874",
+            "display_name": "Aayush Jain",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6575-380X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6575-380X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aayush Jain",
+          "raw_affiliation_strings": [
+            "University of California at Los Angeles, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California at Los Angeles, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112276639",
+            "display_name": "Huijia Lin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2206-4817",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2206-4817"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I201448701",
+              "display_name": "University of Washington",
+              "ror": "https://ror.org/00cvxb145",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201448701"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Huijia Lin",
+          "raw_affiliation_strings": [
+            "University of Washington, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Washington, USA",
+              "institution_ids": [
+                "https://openalex.org/I201448701"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103835895",
+            "display_name": "Amit Sahai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2216-9600",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2216-9600"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Amit Sahai",
+          "raw_affiliation_strings": [
+            "University of California at Los Angeles, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California at Los Angeles, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2889634868",
+      "doi": "https://doi.org/10.48550/arxiv.1809.04198",
+      "display_name": "Optimization with Non-Differentiable Constraints with Applications to Fairness, Recall, Churn, and Other Goals",
+      "publication_year": 2018,
+      "cited_by_count": 240,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1809.04198",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1809.04198",
+        "doi": "https://doi.org/10.48550/arxiv.1809.04198",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1809.04198",
+        "pdf_url": "https://arxiv.org/pdf/1809.04198",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2889634868",
+        "doi": "https://doi.org/10.48550/arxiv.1809.04198",
+        "mag": "2889634868",
+        "arxiv": "https://arxiv.org/abs/1809.04198"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5113779130",
+            "display_name": "Andrew Cotter",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1933-863X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1933-863X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cotter, Andrew",
+          "raw_affiliation_strings": [
+            "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067496870",
+            "display_name": "Heinrich Jiang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiang, Heinrich",
+          "raw_affiliation_strings": [
+            "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101720297",
+            "display_name": "Serena Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9664-4609",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9664-4609"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Serena",
+          "raw_affiliation_strings": [
+            "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077340906",
+            "display_name": "Taman Narayan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Narayan, Taman",
+          "raw_affiliation_strings": [
+            "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5111921762",
+            "display_name": "Maya R. Gupta",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gupta, Maya",
+          "raw_affiliation_strings": [
+            "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google AI 1600 Amphitheatre Pkwy Mountain View , CA , USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020586433",
+            "display_name": "Seungil You",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1984-9077",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1984-9077"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405259708",
+              "display_name": "Kakao Corporation (South Korea)",
+              "ror": "https://ror.org/02kb2dn85",
+              "country_code": "KR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4405259708"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "You, Seungil",
+          "raw_affiliation_strings": [
+            "Kakao Mobility, Seongnam-si, Gyeonggi-do, South Korea"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kakao Mobility, Seongnam-si, Gyeonggi-do, South Korea",
+              "institution_ids": [
+                "https://openalex.org/I4405259708"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103984097",
+            "display_name": "Karthik Sridharan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I205783295",
+              "display_name": "Cornell University",
+              "ror": "https://ror.org/05bnh6r87",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I205783295"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sridharan, Karthik",
+          "raw_affiliation_strings": [
+            "Cornell University, Ithaca, NY, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Cornell University, Ithaca, NY, USA",
+              "institution_ids": [
+                "https://openalex.org/I205783295"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2430369560",
+      "doi": "https://doi.org/10.1145/3055589.3055596",
+      "display_name": "Settling the Complexity of Computing Approximate Two-Player Nash Equilibria",
+      "publication_year": 2016,
+      "cited_by_count": 205,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1606.04550",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/3055589.3055596",
+        "doi": "https://doi.org/10.1145/3055589.3055596",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/3055589.3055596",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210233839",
+          "display_name": "ACM SIGecom Exchanges",
+          "issn_l": "1551-9031",
+          "issn": [
+            "1551-9031"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "poland-20",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "ACM SIGecom Exchanges",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2430369560",
+        "doi": "https://doi.org/10.1145/3055589.3055596",
+        "mag": "2430369560",
+        "arxiv": "https://arxiv.org/abs/1606.04550"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5035432679",
+            "display_name": "Aviad Rubinstein",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6900-8612",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6900-8612"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Aviad Rubinstein",
+          "raw_affiliation_strings": [
+            "University of California Berkeley, Berkeley, CA, US",
+            "UC Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California Berkeley, Berkeley, CA, US",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            },
+            {
+              "raw_affiliation_string": "UC Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3005199613",
+      "doi": "https://doi.org/10.48550/arxiv.2002.04017",
+      "display_name": "Provable Self-Play Algorithms for Competitive Reinforcement Learning",
+      "publication_year": 2020,
+      "cited_by_count": 180,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "http://proceedings.mlr.press/v119/bai20a/bai20a.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "mag:3035454135",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://proceedings.mlr.press/v119/bai20a/bai20a.pdf",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306419644",
+          "display_name": "International Conference on Machine Learning",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Conference on Machine Learning",
+        "raw_type": null
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3005199613",
+        "doi": "https://doi.org/10.48550/arxiv.2002.04017",
+        "mag": "3005199613",
+        "arxiv": "https://arxiv.org/abs/2002.04017"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5100706077",
+            "display_name": "Yu Bai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4111-4875",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4111-4875"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210155268",
+              "display_name": "Salesforce (United States)",
+              "ror": "https://ror.org/057315g56",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210155268"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bai, Yu",
+          "raw_affiliation_strings": [
+            "Salesforce Research. yu.bai@salesforce.com",
+            "Salesforce"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Salesforce Research. yu.bai@salesforce.com",
+              "institution_ids": [
+                "https://openalex.org/I4210155268"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Salesforce",
+              "institution_ids": [
+                "https://openalex.org/I4210155268"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101961985",
+            "display_name": "Chi Jin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2865-5610",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2865-5610"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jin, Chi",
+          "raw_affiliation_strings": [
+            "Princeton University. chij@princeton.edu",
+            "Princeton University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Princeton University. chij@princeton.edu",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Princeton University",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389982715",
+      "doi": "https://doi.org/10.48550/arxiv.2312.10256",
+      "display_name": "Multi-agent Reinforcement Learning: A Comprehensive Survey",
+      "publication_year": 2023,
+      "cited_by_count": 171,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2312.10256",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:2312.10256",
+        "doi": "https://doi.org/10.48550/arxiv.2312.10256",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/2312.10256",
+        "pdf_url": "https://arxiv.org/pdf/2312.10256",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4389982715",
+        "doi": "https://doi.org/10.48550/arxiv.2312.10256",
+        "arxiv": "https://arxiv.org/abs/2312.10256"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067368117",
+            "display_name": "Dom Huh",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-9513-3285",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-9513-3285"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I84218800",
+              "display_name": "University of California, Davis",
+              "ror": "https://ror.org/05rrcem69",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I84218800"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Huh, Dom",
+          "raw_affiliation_strings": [
+            "University of California , Davis"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California , Davis",
+              "institution_ids": [
+                "https://openalex.org/I84218800"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086439160",
+            "display_name": "Prasant Mohapatra",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2768-5308",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2768-5308"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2613432",
+              "display_name": "University of South Florida",
+              "ror": "https://ror.org/032db5x82",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2613432"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I84218800",
+              "display_name": "University of California, Davis",
+              "ror": "https://ror.org/05rrcem69",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I84218800"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohapatra, Prasant",
+          "raw_affiliation_strings": [
+            "University of California , Davis",
+            "University of South Florida"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California , Davis",
+              "institution_ids": [
+                "https://openalex.org/I84218800"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of South Florida",
+              "institution_ids": [
+                "https://openalex.org/I2613432"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

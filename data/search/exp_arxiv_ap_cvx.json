@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "results_count": 10,
+  "papers": [
+    {
+      "id": "2510.06960v1",
+      "title": "Conic optimization for extremal geometry",
+      "pdf_url": "https://arxiv.org/pdf/2510.06960v1",
+      "summary": "The aim of this paper is to highlight recent progress in using conic optimization methods to study geometric packing problems. We will look at four geometric packing problems of different kinds: two on the unit sphere -- the kissing number problem and measurable $\u03c0/2$-avoiding sets -- and two in Euclidean space -- the sphere packing problem and measurable one-avoiding sets.",
+      "published": "2025-10-08T12:44:49Z",
+      "comment": "25 pages, contribution to the Proceedings of the ICM 2026 (Section: Control Theory and Optimization)",
+      "primary_category": "math.OC",
+      "authors": [
+        "Frank Vallentin"
+      ]
+    },
+    {
+      "id": "2307.07651v2",
+      "title": "An Overview and Comparison of Spectral Bundle Methods for Primal and Dual Semidefinite Programs",
+      "pdf_url": "https://arxiv.org/pdf/2307.07651v2",
+      "summary": "The spectral bundle method developed by Helmberg and Rendl is well-established for solving large-scale semidefinite programs (SDPs) in the dual form, especially when the SDPs admit $\\textit{low-rank primal solutions}$. Under mild regularity conditions, a recent result by Ding and Grimmer has established fast linear convergence rates when the bundle method captures $\\textit{the rank of primal solutions}$. In this paper, we present an overview and comparison of spectral bundle methods for solving both $\\textit{primal}$ and $\\textit{dual}$ SDPs. In particular, we introduce a new family of spectral bundle methods for solving SDPs in the $\\textit{primal}$ form. The algorithm developments are parallel to those by Helmberg and Rendl, mirroring the elegant duality between primal and dual SDPs. The new family of spectral bundle methods also achieves linear convergence rates for primal feasibility, dual feasibility, and duality gap when the algorithm captures $\\textit{the rank of the dual solutions}$. Therefore, the original spectral bundle method by Helmberg and Rendl is well-suited for SDPs with $\\textit{low-rank primal solutions}$, while on the other hand, our new spectral bundle method works well for SDPs with $\\textit{low-rank dual solutions}$. These theoretical findings are supported by a range of large-scale numerical experiments. Finally, we demonstrate that our new spectral bundle method achieves state-of-the-art efficiency and scalability for solving polynomial optimization compared to a set of baseline solvers $\\textsf{SDPT3}$, $\\textsf{MOSEK}$, $\\textsf{CDCS}$, and $\\textsf{SDPNAL+}$.",
+      "published": "2023-07-14T22:57:41Z",
+      "comment": "57 pages, 4 figures, and 4 tables",
+      "primary_category": "math.OC",
+      "authors": [
+        "Feng-Yi Liao",
+        "Lijun Ding",
+        "Yang Zheng"
+      ]
+    },
+    {
+      "id": "1902.10921v1",
+      "title": "A survey of hidden convex optimization",
+      "pdf_url": "https://arxiv.org/pdf/1902.10921v1",
+      "summary": "Motivated by the fact that not all nonconvex optimization problems are difficult to solve, we survey in this paper three widely-used ways to reveal the hidden convex structure for different classes of nonconvex optimization problems. Finally, ten open problems are raised.",
+      "published": "2019-02-28T06:35:23Z",
+      "comment": "25 pages",
+      "primary_category": "math.OC",
+      "authors": [
+        "Yong Xia"
+      ]
+    },
+    {
+      "id": "1811.05439v1",
+      "title": "A survey of semidefinite programming approaches to the generalized problem of moments and their error analysis",
+      "pdf_url": "https://arxiv.org/pdf/1811.05439v1",
+      "summary": "The generalized problem of moments is a conic linear optimization problem over the convex cone of positive Borel measures with given support. It has a large variety of applications, including global optimization of polynomials and rational functions, options pricing in finance, constructing quadrature schemes for numerical integration, and distributionally robust optimization. A usual solution approach, due to J.B. Lasserre, is to approximate the convex cone of positive Borel measures by finite dimensional outer and inner conic approximations. We will review some results on these approximations, with a special focus on the convergence rate of the hierarchies of upper and lower bounds for the general problem of moments that are obtained from these inner and outer approximations.",
+      "published": "2018-11-13T18:12:20Z",
+      "primary_category": "math.OC",
+      "authors": [
+        "Etienne de Klerk",
+        "Monique Laurent"
+      ]
+    },
+    {
+      "id": "2306.16042v2",
+      "title": "Guarantees for data-driven control of nonlinear systems using semidefinite programming: A survey",
+      "pdf_url": "https://arxiv.org/pdf/2306.16042v2",
+      "summary": "This survey presents recent research on determining control-theoretic properties and designing controllers with rigorous guarantees using semidefinite programming and for nonlinear systems for which no mathematical models but measured trajectories are available. Data-driven control techniques have been developed to circumvent a time-consuming modelling by first principles and because of the increasing availability of data. Recently, this research field has gained increased attention by the application of Willems' fundamental lemma, which provides a fertile ground for the development of data-driven control schemes with guarantees for linear time-invariant systems. While the fundamental lemma can be generalized to further system classes, there does not exist a comparable data-based system representation for nonlinear systems. At the same time, nonlinear systems constitute the majority of practical systems. Moreover, they include additional challenges such as data-based surrogate models that prevent system analysis and controller design by convex optimization. Therefore, a variety of data-driven control approaches has been developed with different required prior insights into the system to ensure a guaranteed inference. In this survey, we will discuss developments in the context of data-driven control for nonlinear systems. In particular, we will focus on methods based on system representations providing guarantees from finite data, while the analysis and the controller design boil down to convex optimization problems given as SDP. Thus, these approaches achieve reasonable advances compared to the state-of-the-art system analysis and controller design by models from system identification. Specifically, the paper covers system representations based on extensions of Willems' fundamental lemma, set membership, kernel techniques, the Koopman operator, and feedback linearization.",
+      "published": "2023-06-28T09:21:02Z",
+      "primary_category": "math.OC",
+      "authors": [
+        "Tim Martin",
+        "Thomas B. Sch\u00f6n",
+        "Frank Allg\u00f6wer"
+      ]
+    },
+    {
+      "id": "1908.05209v3",
+      "title": "A Survey of Recent Scalability Improvements for Semidefinite Programming with Applications in Machine Learning, Control, and Robotics",
+      "pdf_url": "https://arxiv.org/pdf/1908.05209v3",
+      "summary": "Historically, scalability has been a major challenge to the successful application of semidefinite programming in fields such as machine learning, control, and robotics. In this paper, we survey recent approaches for addressing this challenge including (i) approaches for exploiting structure (e.g., sparsity and symmetry) in a problem, (ii) approaches that produce low-rank approximate solutions to semidefinite programs, (iii) more scalable algorithms that rely on augmented Lagrangian techniques and the alternating direction method of multipliers, and (iv) approaches that trade off scalability with conservatism (e.g., by approximating semidefinite programs with linear and second-order cone programs). For each class of approaches we provide a high-level exposition, an entry-point to the corresponding literature, and examples drawn from machine learning, control, or robotics. We also present a list of software packages that implement many of the techniques discussed in the paper. Our hope is that this paper will serve as a gateway to the rich and exciting literature on scalable semidefinite programming for both theorists and practitioners.",
+      "published": "2019-08-14T16:37:42Z",
+      "primary_category": "math.OC",
+      "authors": [
+        "Anirudha Majumdar",
+        "Georgina Hall",
+        "Amir Ali Ahmadi"
+      ]
+    },
+    {
+      "id": "2210.09719v2",
+      "title": "Decentralized convex optimization over time-varying graphs: a survey",
+      "pdf_url": "https://arxiv.org/pdf/2210.09719v2",
+      "summary": "Decentralized optimization over time-varying networks has a wide range of applications in distributed learning, signal processing and various distributed control problems. The agents of the distributed system locally hold optimization objectives and can communicate to their immediate neighbors over a network that changes from time to time. In this paper, we survey state-of-the-art results and describe the techniques for optimization over time-varying graphs. We also give an overview of open questions in the field and formulate hypotheses and directions for future work.",
+      "published": "2022-10-18T09:56:26Z",
+      "primary_category": "math.OC",
+      "doi": "10.1007/978-3-030-54621-2_860-1",
+      "authors": [
+        "Alexander Rogozin",
+        "Alexander Gasnikov",
+        "Aleksander Beznosikov",
+        "Dmitry Kovalev"
+      ]
+    },
+    {
+      "id": "2311.05115v1",
+      "title": "A Survey on Convex Optimization for Guidance and Control of Vehicular Systems",
+      "pdf_url": "https://arxiv.org/pdf/2311.05115v1",
+      "summary": "Guidance and control (G&C) technologies play a central role in the development and operation of vehicular systems. The emergence of computational guidance and control (CG&C) and highly efficient numerical algorithms has opened up the great potential for solving complex constrained G&C problems onboard, enabling higher level of autonomous vehicle operations. In particular, convex-optimization-based G&C has matured significantly over the years and many advances continue to be made, allowing the generation of optimal G&C solutions in real-time for many vehicular systems in aerospace, automotive, and other domains. In this paper, we review recent major advances in convex optimization and convexification techniques for G&C of vehicular systems, focusing primarily on three important application fields: 1) Space vehicles for powered descent guidance, small body landing, rendezvous and proximity operations, orbital transfer, spacecraft reorientation, space robotics and manipulation, spacecraft formation flying, and station keeping; 2) Air vehicles including hypersonic/entry vehicles, missiles and projectiles, launch/ascent vehicles, and low-speed air vehicles; and 3) Motion control and powertrain control of ground vehicles. Throughout the paper, we draw figures that illustrate the basic mission concepts and scenarios and present tables that summarize similarities and distinctions among the key problems, ideas, and approaches. Where available, we provide comparative analyses and reveal correlations between different applications. Finally, we identify open challenges and issues, discuss potential opportunities, and make suggestions for future research directions.",
+      "published": "2023-11-09T03:06:54Z",
+      "primary_category": "math.OC",
+      "doi": "10.1016/j.arcontrol.2024.100957",
+      "authors": [
+        "Zhenbo Wang"
+      ]
+    },
+    {
+      "id": "1507.01030v2",
+      "title": "Incremental Gradient, Subgradient, and Proximal Methods for Convex Optimization: A Survey",
+      "pdf_url": "https://arxiv.org/pdf/1507.01030v2",
+      "summary": "We survey incremental methods for minimizing a sum $\\sum_{i=1}^mf_i(x)$ consisting of a large number of convex component functions $f_i$. Our methods consist of iterations applied to single components, and have proved very effective in practice. We introduce a unified algorithmic framework for a variety of such methods, some involving gradient and subgradient iterations, which are known, and some involving combinations of subgradient and proximal methods, which are new and offer greater flexibility in exploiting the special structure of $f_i$. We provide an analysis of the convergence and rate of convergence properties of these methods, including the advantages offered by randomization in the selection of components. We also survey applications in inference/machine learning, signal processing, and large-scale and distributed optimization.",
+      "published": "2015-07-03T21:20:51Z",
+      "primary_category": "eess.SY",
+      "authors": [
+        "Dimitri P. Bertsekas"
+      ]
+    },
+    {
+      "id": "1608.08000v1",
+      "title": "A Survey of Algorithms for Separable Convex Optimization with Linear Ascending Constraints",
+      "pdf_url": "https://arxiv.org/pdf/1608.08000v1",
+      "summary": "The paper considers the minimization of a separable convex function subject to linear ascending constraints. The problem arises as the core optimization in several resource allocation scenarios, and is a special case of an optimization of a separable convex function over the bases of a polymatroid with a certain structure. The paper presents a survey of state-of-the-art algorithms that solve this optimization problem. The algorithms are applicable to the class of separable convex objective functions that need not be smooth or strictly convex. When the objective function is a so-called $d$-separable function, a simpler linear time algorithm solves the problem.",
+      "published": "2016-08-29T11:46:39Z",
+      "primary_category": "math.OC",
+      "authors": [
+        "Akhil P T",
+        "Rajesh Sundaresan"
+      ]
+    }
+  ]
+}

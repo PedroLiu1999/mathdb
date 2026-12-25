@@ -1,0 +1,1425 @@
+[
+  {
+    "entry_id": "nt-pythagorean-theorem",
+    "name": "Pythagorean Theorem",
+    "aliases": [
+      "Pythagoras Theorem",
+      "Euclid's Elements Book I Proposition 47 and 48"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "primary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Euclidean Geometry",
+      "Elementary Number Theory",
+      "math.NT",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "51M04",
+      "11D09"
+    ],
+    "statement_summary": "Given a triangle \u0394ABC with sides of length a, b, and c such that a \u2264 b < c, the triangle is a right triangle if and only if a^2 + b^2 = c^2. Although attributed to Pythagoras, it was known earlier to the Babylonians (c. 1800 BCE); Proclus credited Euclid with the first complete proof of both the theorem and its converse.",
+    "originators": [
+      "Pythagoras",
+      "Euclid"
+    ],
+    "year_formulated": null,
+    "resolution_details": "First complete proof of both directions attributed by Proclus to Euclid (Elements Book I, Propositions 47 and 48). The paper also presents a visual area proof and an SSS congruence proof of the converse.",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "T. Heath, Euclid, The Thirteen Books of the Elements, Vol. 1, Dover, 2nd ed., 1956.",
+        "authors": "T. Heath",
+        "year": 1956,
+        "title": "Euclid, The Thirteen Books of the Elements, Vol. 1",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "D. Joyce, Euclid's Elements, Book I, Proposition 48, see [8], also D.E. Joyce's web page, Clark U.",
+        "authors": "D. Joyce",
+        "year": null,
+        "title": "Euclid's Elements, Book I, Proposition 48",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1307,
+        "y": 0.5917,
+        "width": 0.6918,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.5917,
+          "width": 0.6918,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1307,
+          "y": 0.6094,
+          "width": 0.6486,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "Given a triangle \u2206ABC, with sides of length a, b, and c, such that a \u2264 b < c, the triangle is a right triangle if and only if the equation a2 + b2 = c2 is satisfied.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3205,
+            "y": 0.4844,
+            "width": 0.0839,
+            "height": 0.0227
+          },
+          "rects": [
+            {
+              "x": 0.3205,
+              "y": 0.4844,
+              "width": 0.0839,
+              "height": 0.0227
+            }
+          ],
+          "target_text": "Pythagorean Theorem"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2262,
+            "y": 0.5737,
+            "width": 0.0951,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.2262,
+              "y": 0.5737,
+              "width": 0.0951,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-euclids-formula-pythagorean-triples",
+    "name": "Euclid's Formula for Pythagorean Triples",
+    "aliases": [
+      "Euclid's Formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "Given integers h > k > 0, the triple (a, b, c) with a = h^2 - k^2, b = 2hk, c = h^2 + k^2 is a Pythagorean triple. Although it does not generate all Pythagorean triples (e.g., (9, 12, 15)), it generates all primitive Pythagorean triples when h and k are relatively prime and of opposite parity.",
+    "originators": [
+      "Euclid"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Also discussed in the paper in the equivalent odd-parameter form (hk, (h^2 - k^2)/2, (h^2 + k^2)/2) for relatively prime odd integers h > k.",
+    "related_entries": [
+      "Pythagorean Theorem",
+      "Primitive Pythagorean Triples with d = 1",
+      "Pythagorean Triples with d = 2"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "D. Joyce, Euclid, Elements, Book X, Lemma 1 to Prop. 29, https://mathcs.clarku.edu/~djoyce/java/elements/bookX/bookX.html , Clark U.",
+        "authors": "D. Joyce",
+        "year": null,
+        "title": "Euclid, Elements, Book X, Lemma 1 to Prop. 29",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "T. Heath, Euclid, The Thirteen Books of the Elements, Vol. 1, Dover, 2nd ed., 1956.",
+        "authors": "T. Heath",
+        "year": 1956,
+        "title": "Euclid, The Thirteen Books of the Elements, Vol. 1",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1307,
+        "y": 0.3922,
+        "width": 0.7251,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.3922,
+          "width": 0.7251,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1307,
+          "y": 0.4099,
+          "width": 0.1823,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "Given a pair of integers h, k, where h > k > 0, if a = h2 - k2, b = 2hk, and c = h2 + k2, then (a, b, c) is a PT."
+    }
+  },
+  {
+    "entry_id": "nt-pythagorean-triples-d-1",
+    "name": "Primitive Pythagorean Triples with d = 1",
+    "aliases": [
+      "Pythagoras' Rule for Pythagorean Triples"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "For any positive odd integer a, b = (a^2 - 1)/2 if and only if (a, b, b + 1) is a primitive Pythagorean triple. Attributed by Proclus to Pythagoras (with a = 2n + 1), this corresponds to Euclid's formula with h = k + 1.",
+    "originators": [
+      "Pythagoras",
+      "Pythagoreans"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in the paper directly from a^2 + b^2 = (b + 1)^2 and the coprimality of consecutive integers b and b + 1.",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples",
+      "Pythagorean Triples with d = 2"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "T. Heath, Euclid, The Thirteen Books of the Elements, Vol. 1, Dover, 2nd ed., 1956.",
+        "authors": "T. Heath",
+        "year": 1956,
+        "title": "Euclid, The Thirteen Books of the Elements, Vol. 1",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1307,
+        "y": 0.6195,
+        "width": 0.6624,
+        "height": 0.0228
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.6195,
+          "width": 0.6624,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "For any positive odd integer a, b = (a2 -1)/2 if and only if (a, b, b+1) is a PPT.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6014,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6014,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-pythagorean-triples-d-2",
+    "name": "Pythagorean Triples with d = 2",
+    "aliases": [
+      "Plato's Formula for Pythagorean Triples"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "The triple (a, b, b + 2) is a Pythagorean triple if and only if a is even, a > 2, and b = (a^2 - 4)/4. It is a primitive Pythagorean triple when a \u2261 0 (mod 4), and non-primitive (all even) when a \u2261 2 (mod 4). Attributed by Proclus to Plato as (2n, n^2 - 1, n^2 + 1).",
+    "originators": [
+      "Plato"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in the paper directly and shown to correspond to Euclid's formula with k = 1.",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples",
+      "Primitive Pythagorean Triples with d = 1"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "T. Heath, Euclid, The Thirteen Books of the Elements, Vol. 1, Dover, 2nd ed., 1956.",
+        "authors": "T. Heath",
+        "year": 1956,
+        "title": "Euclid, The Thirteen Books of the Elements, Vol. 1",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1307,
+        "y": 0.108,
+        "width": 0.6564,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.108,
+          "width": 0.6564,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1307,
+          "y": 0.1258,
+          "width": 0.6188,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "The triple (a, b, b+2) is a PT if and only if a is even, a > 2, and b = (a2 - 4)/4. This triple is a PPT when a = 0 mod4, but only a PT, when a = 2 mod4.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5565,
+            "y": 0.1624,
+            "width": 0.3294,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.5565,
+              "y": 0.1625,
+              "width": 0.1019,
+              "height": 0.0227
+            },
+            {
+              "x": 0.8675,
+              "y": 0.1624,
+              "width": 0.0184,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "Pythagorean Triples with d = 2"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4638,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4638,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-pythagorean-triples-d-3",
+    "name": "Pythagorean Triples with d = 3",
+    "aliases": [
+      "Non-primitivity of d = 3 Pythagorean Triples"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "The triple (a, b, b + 3) is a Pythagorean triple (and never a primitive Pythagorean triple) if and only if a is odd, a \u2261 0 (mod 3), and b = (a^2 - 9)/6 = 3(k^2 - 1)/2 for a = 3k with k odd, i.e., a multiple by 3 of a d = 1 PPT.",
+    "originators": [
+      "James M. Parks"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved in Theorem 3 of the source paper.",
+    "related_entries": [
+      "Primitive Pythagorean Triples with d = 1",
+      "General Construction of Pythagorean Triples with Arbitrary Difference d"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1307,
+        "y": 0.4818,
+        "width": 0.7493,
+        "height": 0.0416
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.4818,
+          "width": 0.7493,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1479,
+          "y": 0.5007,
+          "width": 0.3326,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "The triple (a, b, b+3) is a PT, but never a PPT, if and only if a is odd, a = 0mod3, and b = (a2 -9)/6 = 3(k2 -1)/2, for a = 3k, k odd.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5565,
+            "y": 0.1624,
+            "width": 0.3294,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.5565,
+              "y": 0.1625,
+              "width": 0.1019,
+              "height": 0.0227
+            },
+            {
+              "x": 0.7582,
+              "y": 0.1624,
+              "width": 0.0514,
+              "height": 0.0228
+            },
+            {
+              "x": 0.8675,
+              "y": 0.1624,
+              "width": 0.0184,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "Pythagorean Triples with d = 3"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4638,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4638,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1307,
+            "y": 0.4818,
+            "width": 0.6045,
+            "height": 0.0594
+          },
+          "rects": [
+            {
+              "x": 0.1307,
+              "y": 0.4818,
+              "width": 0.6045,
+              "height": 0.0228
+            },
+            {
+              "x": 0.1741,
+              "y": 0.5007,
+              "width": 0.3065,
+              "height": 0.0228
+            },
+            {
+              "x": 0.1892,
+              "y": 0.5185,
+              "width": 0.4256,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "The triple (a, b, b + 3) is a Pythagorean triple (and never a primitive Pythagorean triple) if and only if a is odd, a \u2261 0 (mod 3), and b = (a^2 - 9)/6 = 3(k^2 - 1)/2 for a = 3k with k odd, i.e., a multiple by 3 of a d = 1 PPT."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-pythagorean-triples-arbitrary-d",
+    "name": "General Construction of Pythagorean Triples with Arbitrary Difference d",
+    "aliases": [
+      "Theorem 4: PTs with d an Arbitrary Positive Integer"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "Suppose a and d are both odd or both even positive integers, and d divides a^2. Then the triple (a, b, b + d) is a Pythagorean triple if and only if b = (a^2 - d^2)/(2d).",
+    "originators": [
+      "James M. Parks"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved in Theorem 4 of the source paper, generalizing the d = 1, 2, and 3 cases.",
+    "related_entries": [
+      "Primitive Pythagorean Triples with d = 1",
+      "Pythagorean Triples with d = 2",
+      "Parabolic Curves of Primitive Pythagorean Triples"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "The OEIS Foundation, Inc., Entry A096033. Published electronically at https://oeis.org, author Lekraj Beedassy, 2004.",
+        "authors": "Lekraj Beedassy",
+        "year": 2004,
+        "title": "OEIS Entry A096033",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1307,
+        "y": 0.372,
+        "width": 0.7035,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.372,
+          "width": 0.7035,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1307,
+          "y": 0.3897,
+          "width": 0.4863,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "Suppose a, d are both odd or both even positive integers, and d divides a2, then the triple (a, b, b+d) is a PT if and only if b = (a2 -d2)/2d.",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.354,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.354,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1307,
+            "y": 0.372,
+            "width": 0.7035,
+            "height": 0.0405
+          },
+          "rects": [
+            {
+              "x": 0.1307,
+              "y": 0.372,
+              "width": 0.7035,
+              "height": 0.0228
+            },
+            {
+              "x": 0.1307,
+              "y": 0.3897,
+              "width": 0.3695,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "Suppose a and d are both odd or both even positive integers, and d divides a^2. Then the triple (a, b, b + d) is a Pythagorean triple if and only if b = (a^2 - d^2)/(2d)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-ppt-divisibility-by-3-4-5",
+    "name": "Divisibility Properties of Primitive Pythagorean Triples",
+    "aliases": [
+      "3-4-5 Divisibility Theorem for PPTs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Modular Arithmetic",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "If (a, b, c) is a primitive Pythagorean triple, then one of the legs a, b is divisible by 3, one of the legs is divisible by 4, and one of the sides a, b, c is divisible by 5. Consequently, if a and c are both prime with a > 7, then 60 divides b.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved in the paper using quadratic residues modulo 3 (and analogously modulo 5) and Euclid's parameterization for divisibility by 4.",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples",
+      "Pythagorean Theorem"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "W. Sierpinski, Pythagorean Triangles, Dover, 2003.",
+        "authors": "W. Sierpinski",
+        "year": 2003,
+        "title": "Pythagorean Triangles",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.136,
+        "y": 0.1245,
+        "width": 0.7131,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.136,
+          "y": 0.1245,
+          "width": 0.7131,
+          "height": 0.0228
+        },
+        {
+          "x": 0.173,
+          "y": 0.1422,
+          "width": 0.3027,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "a.) If (a,b,c) is a PPT, then either one of a, b is divisible by 3, and either one by 4, and one of a, b, c is divisible by 5.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2081,
+            "y": 0.1065,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.2081,
+              "y": 0.1065,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-fermats-theorem-sums-of-two-squares",
+    "name": "Fermat's Theorem on the Sums of Two Squares",
+    "aliases": [
+      "Fermat's Two-Square Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11E25"
+    ],
+    "statement_summary": "Every odd prime p is the sum of two integer squares if and only if p is of the form 4n + 1 for some positive integer n. (The paper states 'Every prime p' omitting the exception p = 2.) This connects prime hypotenuses c = h^2 + k^2 of primitive Pythagorean triples to Pythagorean primes c \u2261 1 (mod 4).",
+    "originators": [
+      "Pierre de Fermat"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Cited in the paper without proof as a link between Pythagorean triples and primes of the form 4n + 1.",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples",
+      "Prime Number Theorem"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "I. Niven, An Introduction to Number Theory, John Wiley & Sons, 5th edition, 1991.",
+        "authors": "I. Niven",
+        "year": 1991,
+        "title": "An Introduction to Number Theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1306,
+        "y": 0.7382,
+        "width": 0.6893,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.7382,
+          "width": 0.6892,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1306,
+          "y": 0.7558,
+          "width": 0.2147,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "Every prime p is the sum of two squares if and only if p is of the form 4n+1, for some positive integer n.",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1143,
+            "y": 0.7201,
+            "width": 0.4536,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1143,
+              "y": 0.7201,
+              "width": 0.4536,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "Fermat's Theorem on the Sums of Two Squares"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2008,
+            "y": 0.7201,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.2008,
+              "y": 0.7201,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-prime-number-theorem",
+    "name": "Prime Number Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Analytic Number Theory",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11N05"
+    ],
+    "statement_summary": "The number of prime numbers less than or equal to N is approximately N / ln(N). Consequently, the density of prime numbers approaches 0 as N increases.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Cited in the paper as context for the scarcity of prime primitive Pythagorean triples; proof is noted as beyond the scope of the paper.",
+    "related_entries": [
+      "Fermat's Theorem on the Sums of Two Squares"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "I. Niven, An Introduction to Number Theory, John Wiley & Sons, 5th edition, 1991.",
+        "authors": "I. Niven",
+        "year": 1991,
+        "title": "An Introduction to Number Theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5046,
+        "width": 0.7712,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.3845,
+          "y": 0.5046,
+          "width": 0.5012,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5223,
+          "width": 0.7712,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "This is formally called the Prime Number Theorem and it states that the number of primes less than or equal to N is approximately N/ln(N).",
+      "fields": {
+        "name": {
+          "page_number": 10,
+          "box": {
+            "x": 0.6133,
+            "y": 0.5046,
+            "width": 0.217,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.6133,
+              "y": 0.5046,
+              "width": 0.217,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "Prime Number Theorem"
+        },
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.7464,
+            "y": 0.5046,
+            "width": 0.0839,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.7464,
+              "y": 0.5046,
+              "width": 0.0839,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1144,
+            "y": 0.487,
+            "width": 0.7712,
+            "height": 0.0581
+          },
+          "rects": [
+            {
+              "x": 0.233,
+              "y": 0.487,
+              "width": 0.175,
+              "height": 0.0227
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5046,
+              "width": 0.333,
+              "height": 0.0228
+            },
+            {
+              "x": 0.5798,
+              "y": 0.5046,
+              "width": 0.1681,
+              "height": 0.0228
+            },
+            {
+              "x": 0.4294,
+              "y": 0.5223,
+              "width": 0.4562,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "The number of prime numbers less than or equal to N is approximately N / ln(N). Consequently, the density of prime numbers approaches 0 as N increases."
+        },
+        "resolution_details": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2378,
+            "y": 0.5047,
+            "width": 0.4039,
+            "height": 0.0581
+          },
+          "rects": [
+            {
+              "x": 0.2469,
+              "y": 0.5047,
+              "width": 0.0269,
+              "height": 0.0227
+            },
+            {
+              "x": 0.2378,
+              "y": 0.54,
+              "width": 0.1082,
+              "height": 0.0227
+            },
+            {
+              "x": 0.4351,
+              "y": 0.54,
+              "width": 0.2067,
+              "height": 0.0227
+            }
+          ],
+          "target_text": "Cited in the paper as context for the scarcity of prime primitive Pythagorean triples; proof is noted as beyond the scope of the paper."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-consecutive-leg-pythagorean-triples",
+    "name": "Primitive Pythagorean Triples with Consecutive Legs",
+    "aliases": [
+      "Triples (a, a+1, c)",
+      "Theorem 5: Consecutive-Leg PPTs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "Recurrences",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "A triple (a, a + 1, c) is a primitive Pythagorean triple iff a = (-1 + sqrt(2c^2 - 1))/2. Consecutive Euclid generating pairs satisfy h'' = 2h' + h and k'' = 2k' + k, and consecutive triples satisfy the linear recurrences a'' = 6a' - a + 2 and c'' = 6c' - c.",
+    "originators": [
+      "James M. Parks"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Stated as Theorem 5 in the source paper, starting from (3, 4, 5), (20, 21, 29), (119, 120, 169), (696, 697, 985).",
+    "related_entries": [
+      "Euclid's Formula for Pythagorean Triples"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "The OEIS Foundation, Inc., Entry A001653. Published electronically at https://oeis.org, author N. J. A. Sloane.",
+        "authors": "N. J. A. Sloane",
+        "year": null,
+        "title": "OEIS Entry A001653",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1623,
+        "y": 0.2494,
+        "width": 0.5572,
+        "height": 0.0228
+      },
+      "rects": [
+        {
+          "x": 0.1623,
+          "y": 0.2494,
+          "width": 0.5572,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "If (a, a+1, c) is a PPT, then a = [-1 + \u221a(2c2 -1)]/2, and conversely.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2302,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2302,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-pt-factorization-construction",
+    "name": "Factorization Construction of Pythagorean Triples",
+    "aliases": [
+      "Theorem 6: Given a, Determine u, v"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Diophantine Equations",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "To generate a Pythagorean triple (a, b, c) with side a known, find factors u, v of a^2 of the same parity with v > u such that a^2 = uv, and set b = (v - u)/2 and c = (u + v)/2. Equivalently (Theorem 7), given a and d < a with a^2/d - d even, set b = (a^2/d - d)/2.",
+    "originators": [
+      "James M. Parks"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Follows from factoring a^2 = c^2 - b^2 = (c + b)(c - b).",
+    "related_entries": [
+      "General Construction of Pythagorean Triples with Arbitrary Difference d"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "R. Knott, Pythagorean Right Triangles, http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section3",
+        "authors": "R. Knott",
+        "year": null,
+        "title": "Pythagorean Right Triangles",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1307,
+        "y": 0.108,
+        "width": 0.7395,
+        "height": 0.0417
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.108,
+          "width": 0.722,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1307,
+          "y": 0.127,
+          "width": 0.7395,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "In order to generate a PT (a, b, c), with side \u2018a\u2019 known, determine factors u, v, both even or both odd, and v > u, such that a2 = uv, then let b = (v - u)/2 and c = (u + v)/2.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.0888,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.0888,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1307,
+            "y": 0.108,
+            "width": 0.7549,
+            "height": 0.1125
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.108,
+              "width": 0.4042,
+              "height": 0.0228
+            },
+            {
+              "x": 0.7002,
+              "y": 0.108,
+              "width": 0.1071,
+              "height": 0.0228
+            },
+            {
+              "x": 0.1307,
+              "y": 0.127,
+              "width": 0.0479,
+              "height": 0.0228
+            },
+            {
+              "x": 0.2915,
+              "y": 0.127,
+              "width": 0.2493,
+              "height": 0.0228
+            },
+            {
+              "x": 0.6101,
+              "y": 0.127,
+              "width": 0.2602,
+              "height": 0.0228
+            },
+            {
+              "x": 0.3836,
+              "y": 0.1625,
+              "width": 0.0582,
+              "height": 0.0227
+            },
+            {
+              "x": 0.7462,
+              "y": 0.1801,
+              "width": 0.1394,
+              "height": 0.0228
+            },
+            {
+              "x": 0.4479,
+              "y": 0.1978,
+              "width": 0.1447,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "To generate a Pythagorean triple (a, b, c) with side a known, find factors u, v of a^2 of the same parity with v > u such that a^2 = uv, and set b = (v - u)/2 and c = (u + v)/2. Equivalently (Theorem 7), given a and d < a with a^2/d - d even, set b = (a^2/d - d)/2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "nt-pt-parabolas-allowable-d",
+    "name": "Parabolic Curves of Primitive Pythagorean Triples",
+    "aliases": [
+      "Theorem 9: Parabolas with Allowable d Values"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "secondary",
+    "primary_field": "Number Theory & Arithmetic Geometry",
+    "subfields": [
+      "Elementary Number Theory",
+      "Analytic Geometry",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11D09"
+    ],
+    "statement_summary": "If (a, b, c) is a primitive Pythagorean triple with a < b < c and allowable differences d = c - b and d' = c - a, then (a, b) lies at the intersection of the parabolas y = (x^2 - d^2)/(2d) and x = (y^2 - d'^2)/(2d'), each having its focus at the origin (0, 0). The reflected point (b, a) lies at the intersection of the reflected parabolas.",
+    "originators": [
+      "James M. Parks"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Explains the parabolic curves observed in planar plots of the legs of primitive Pythagorean triples.",
+    "related_entries": [
+      "General Construction of Pythagorean Triples with Arbitrary Difference d"
+    ],
+    "source_paper_id": "2107.06891",
+    "source_paper_url": "https://arxiv.org/abs/2107.06891",
+    "primary_references": [
+      {
+        "citation_text": "J. Parks, On the Curved Patterns Seen in the Graph of PPTs, arXiv, Apr. 19, 2021, https://arxiv.org/pdf/2104.09449.pdf",
+        "authors": "J. Parks",
+        "year": 2021,
+        "title": "On the Curved Patterns Seen in the Graph of PPTs",
+        "doi_or_arxiv": "2104.09449",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2107.06891",
+      "arxiv": "2107.06891",
+      "file_path": "/home/peter/mathdb/data/downloads/2107.06891/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1143,
+        "y": 0.6737,
+        "width": 0.7717,
+        "height": 0.0759
+      },
+      "rects": [
+        {
+          "x": 0.1307,
+          "y": 0.6737,
+          "width": 0.7463,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1298,
+          "y": 0.6914,
+          "width": 0.7257,
+          "height": 0.0228
+        },
+        {
+          "x": 0.127,
+          "y": 0.7091,
+          "width": 0.759,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1143,
+          "y": 0.7268,
+          "width": 0.2091,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "If (a, b, c) is a PPT with a<b<c, and allowable values d, d\u2019, then (a, b) is a point on the parabolas with equations y = (x2 -d2)/2d, and x = (y2 -d\u20192)/2d\u2019, and (b, a) is a point at the intersection of the reflection of those parabolas, which have equations x = (y2 -d2)/ 2d, and y = (x2-d\u20192)/2d\u2019.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6545,
+            "width": 0.0897,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6545,
+              "width": 0.0897,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 16,
+          "box": {
+            "x": 0.127,
+            "y": 0.6737,
+            "width": 0.7501,
+            "height": 0.0582
+          },
+          "rects": [
+            {
+              "x": 0.1307,
+              "y": 0.6737,
+              "width": 0.122,
+              "height": 0.0228
+            },
+            {
+              "x": 0.2938,
+              "y": 0.6737,
+              "width": 0.2349,
+              "height": 0.0228
+            },
+            {
+              "x": 0.5879,
+              "y": 0.6737,
+              "width": 0.2892,
+              "height": 0.0228
+            },
+            {
+              "x": 0.1298,
+              "y": 0.6914,
+              "width": 0.1346,
+              "height": 0.0228
+            },
+            {
+              "x": 0.3529,
+              "y": 0.6914,
+              "width": 0.5026,
+              "height": 0.0228
+            },
+            {
+              "x": 0.127,
+              "y": 0.7091,
+              "width": 0.1985,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "If (a, b, c) is a primitive Pythagorean triple with a < b < c and allowable differences d = c - b and d' = c - a, then (a, b) lies at the intersection of the parabolas y = (x^2 - d^2)/(2d) and x = (y^2 - d'^2)/(2d'), each having its focus at the origin (0, 0). The reflected point (b, a) lies at the intersection of the reflected parabolas."
+        }
+      }
+    }
+  }
+]

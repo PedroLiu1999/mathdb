@@ -1,0 +1,3073 @@
+[
+  {
+    "entry_id": "al-cohomology-of-configuration-spaces-problem",
+    "name": "Cohomology of Configuration Spaces as an Sn-Representation",
+    "aliases": [
+      "Problem 2.1"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Configuration Spaces",
+      "Algebraic Topology",
+      "math.RT",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "55R80"
+    ],
+    "statement_summary": "For a connected oriented manifold M and a coefficient ring R, compute the cohomology H*(Confn(M); R) of the ordered configuration space of n distinct points in M as an Sn-representation (over C, compute all multiplicities di,n(\u03bb) of irreducible representations V(\u03bb)n).",
+    "originators": [
+      "Egbert Brieskorn",
+      "Frederick R. Cohen",
+      "Richard Stanley",
+      "Peter Orlik",
+      "Gustav Lehrer",
+      "Louis Solomon"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Resolved in special cases (e.g., H1(Confn(C); C) by Artin/Arnol'd) and shown to stabilize as n \u2192 \u221e by Church\u2013Farb (2013) and Church (2012), but explicit multiplicities remain unknown for most manifolds and degrees.",
+    "related_entries": [
+      "Representation Stability for Configuration Spaces of Manifolds",
+      "Computing Stable Multiplicities in Hi(Confn(M); C)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "G. Lehrer and L. Solomon, On the action of the symmetric group on the cohomology of the complement of its reflecting hyperplanes, J. Algebra 104 (1986), no. 2, 410\u2013424.",
+        "authors": "G. Lehrer and L. Solomon",
+        "year": 1986,
+        "title": "On the action of the symmetric group on the cohomology of the complement of its reflecting hyperplanes",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2023,
+        "y": 0.7083,
+        "width": 0.593,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.7083,
+          "width": 0.5866,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.7232,
+          "width": 0.593,
+          "height": 0.021
+        },
+        {
+          "x": 0.2023,
+          "y": 0.7425,
+          "width": 0.1482,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Problem 2.1 (Cohomology of configuration spaces). Let M be a connected, oriented manifold. Fix a ring R. Compute H\u2217(Confn(M); R) as an Sn-representation.",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2023,
+            "y": 0.6365,
+            "width": 0.4009,
+            "height": 0.0898
+          },
+          "rects": [
+            {
+              "x": 0.2523,
+              "y": 0.6365,
+              "width": 0.3509,
+              "height": 0.0186
+            },
+            {
+              "x": 0.2023,
+              "y": 0.7091,
+              "width": 0.0828,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "al-cohomology-of-configuration-spaces-problem"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7083,
+            "width": 0.593,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.3169,
+              "y": 0.7083,
+              "width": 0.3462,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7464,
+              "y": 0.7262,
+              "width": 0.0488,
+              "height": 0.0173
+            },
+            {
+              "x": 0.2023,
+              "y": 0.7425,
+              "width": 0.1482,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Cohomology of Configuration Spaces as an Sn-Representation"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7091,
+            "width": 0.0828,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.7091,
+              "width": 0.0828,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-artin-arnold-h1-conf-c",
+    "name": "Artin\u2013Arnol'd Theorem on H1(Confn(C); C)",
+    "aliases": [
+      "Winding Number Basis of H1(Confn(C); C)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Configuration Spaces",
+      "Braid Groups",
+      "Representation Theory",
+      "math.AT",
+      "math.GT"
+    ],
+    "msc2020_codes": [
+      "20F36",
+      "55R80",
+      "20C30"
+    ],
+    "statement_summary": "For any n \u2265 2, the pairwise winding number homomorphisms {\u03c9ij : 1 \u2264 i < j \u2264 n} form a basis of H1(Confn(C); C), so H1(Confn(C); C) \u2245 C^{(n choose 2)}. As an Sn-representation, it decomposes as V(0) \u2295 V(1) \u2295 V(2) for all n \u2265 4.",
+    "originators": [
+      "Emil Artin",
+      "Vladimir I. Arnol'd"
+    ],
+    "year_formulated": 1925,
+    "resolution_details": "Proved by Artin (1925) and Arnol'd (1968/1969).",
+    "related_entries": [
+      "Representation Stability for Confn(C)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "V.I. Arnol\u2019d, The cohomology ring of the colored braid group, Mathematical Notes 5, no. 2 (1969), 138-140.",
+        "authors": "V. I. Arnol'd",
+        "year": 1969,
+        "title": "The cohomology ring of the colored braid group",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2021,
+        "y": 0.767,
+        "width": 0.574,
+        "height": 0.0461
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.767,
+          "width": 0.5737,
+          "height": 0.0289
+        },
+        {
+          "x": 0.2021,
+          "y": 0.7828,
+          "width": 0.4072,
+          "height": 0.0303
+        }
+      ],
+      "target_text": "Theorem 2.2 (Artin(1925), Arnol\u2019d(1968) [1]). The set {\u03c9ij : 1 \u2264 i < j \u2264 n} is a basis for H1(Confn(C); C) for any n \u2265 2.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7995,
+            "width": 0.0263,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.7995,
+              "width": 0.0263,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Artin\u2013Arnol'd Theorem on H1(Confn(C); C)"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7681,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.7681,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3212,
+            "y": 0.7673,
+            "width": 0.125,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3212,
+              "y": 0.7673,
+              "width": 0.125,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1925"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-representation-stability-framework",
+    "name": "Representation Stability Framework",
+    "aliases": [
+      "Church\u2013Farb Representation Stability",
+      "Consistent Sequences of Sn-Representations"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Symmetric Groups",
+      "Homological Stability",
+      "math.RT",
+      "math.GT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "18A25",
+      "55R80"
+    ],
+    "statement_summary": "A consistent sequence {Vn} of Sn-representations with equivariant transition maps \u03c6n : Vn \u2192 Vn+1 is representation stable (with stable range N) if for all n \u2265 N: (1) \u03c6n is injective, (2) the Sn+1-orbit of \u03c6n(Vn) spans Vn+1, and (3) the multiplicity cn(\u03bb) of each padded irreducible representation V(\u03bb)n is independent of n. Analogous definitions exist for GLn(Z), Sp2g(Z), GLn(Fq), Sp2g(Fq), and hyperoctahedral groups.",
+    "originators": [
+      "Thomas Church",
+      "Benson Farb"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Introduced by Church and Farb (2013) (inspired also by unpublished early-1990s notes of Richard Hain on Torelli groups); subsequently reformulated via FI-modules by Church, Ellenberg, and Farb.",
+    "related_entries": [
+      "Theory of FI-Modules",
+      "Finite Generation vs. Representation Stability Theorem"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church and B. Farb, Representation theory and homological stability, Advances in Math., Vol. 245 (2013), pp. 250\u2013314.",
+        "authors": "T. Church and B. Farb",
+        "year": 2013,
+        "title": "Representation theory and homological stability",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2023,
+        "y": 0.7717,
+        "width": 0.5935,
+        "height": 0.0701
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.7717,
+          "width": 0.5926,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.7884,
+          "width": 0.5935,
+          "height": 0.0289
+        },
+        {
+          "x": 0.2023,
+          "y": 0.8059,
+          "width": 0.5923,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.823,
+          "width": 0.0521,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Definition 3.1 (Representation stability for Sn-representations). A consistent sequence {Vn} of Sn\u2013representations is representation stable if there exists N > 0 so that for all n \u2265 N, each of the following conditions holds:"
+    }
+  },
+  {
+    "entry_id": "al-rep-stability-conf-c",
+    "name": "Representation Stability for Confn(C)",
+    "aliases": [
+      "Theorem 3.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Configuration Spaces",
+      "math.RT",
+      "math.GT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "55R80"
+    ],
+    "statement_summary": "For any fixed i \u2265 0, the sequence {Hi(Confn(C); C)} of Sn-representations is representation stable with stable range n \u2265 4i.",
+    "originators": [
+      "Thomas Church",
+      "Benson Farb"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Proved by Church and Farb (2013) using a result of Hemmer (2011) on stable decompositions of induced symmetric group characters.",
+    "related_entries": [
+      "Representation Stability for Configuration Spaces of Manifolds",
+      "Artin\u2013Arnol'd Theorem on H1(Confn(C); C)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church and B. Farb, Representation theory and homological stability, Advances in Math., Vol. 245 (2013), pp. 250\u2013314.",
+        "authors": "T. Church and B. Farb",
+        "year": 2013,
+        "title": "Representation theory and homological stability",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "D. Hemmer, Stable decompositions for some symmetric group characters arising in braid group cohomology, J. Combin. Theory Ser. A 118 (2011), 1136\u20131139.",
+        "authors": "D. Hemmer",
+        "year": 2011,
+        "title": "Stable decompositions for some symmetric group characters arising in braid group cohomology",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2023,
+        "y": 0.1648,
+        "width": 0.5934,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.1648,
+          "width": 0.5934,
+          "height": 0.0194
+        },
+        {
+          "x": 0.2023,
+          "y": 0.1803,
+          "width": 0.5925,
+          "height": 0.0303
+        },
+        {
+          "x": 0.2023,
+          "y": 0.1991,
+          "width": 0.11,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 3.3 (Representation stability for Conf n(C)). For any fixed i \u2265 0, the sequence {Hi(Confn(C); C)} is representation stable with stable range n \u2265 4i.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3216,
+            "y": 0.1648,
+            "width": 0.2594,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.3216,
+              "y": 0.1648,
+              "width": 0.2594,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3922,
+              "y": 0.182,
+              "width": 0.0929,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Representation Stability for Confn(C)"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2023,
+            "y": 0.1656,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.1656,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2023,
+            "y": 0.6169,
+            "width": 0.5927,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.7403,
+              "y": 0.6169,
+              "width": 0.0547,
+              "height": 0.0289
+            },
+            {
+              "x": 0.2023,
+              "y": 0.6344,
+              "width": 0.3216,
+              "height": 0.0188
+            },
+            {
+              "x": 0.72,
+              "y": 0.6344,
+              "width": 0.0572,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any fixed i \u2265 0, the sequence {Hi(Confn(C); C)} of Sn-representations is representation stable with stable range n \u2265 4i."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-rep-stability-configuration-spaces",
+    "name": "Representation Stability for Configuration Spaces of Manifolds",
+    "aliases": [
+      "Church's Theorem",
+      "Rational Homological Stability of Closed Unordered Configuration Spaces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Configuration Spaces",
+      "Algebraic Topology",
+      "math.AT",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "55R80",
+      "20C30"
+    ],
+    "statement_summary": "For any connected oriented manifold M with dim(M) \u2265 2 and finite-dimensional total cohomology dimC H*(M; C) < \u221e, and any fixed i \u2265 0, the sequence {Hi(Confn(M); C)} is representation stable with stable range n \u2265 2i if dim(M) \u2265 3 and n \u2265 4i if dim(M) = 2. By transfer on the trivial representation, this implies rational homological stability for UConfn(M) even when M is closed.",
+    "originators": [
+      "Thomas Church"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved by Church (2012). Subsequent proofs of rational homological stability for UConfn(M) were given by Randal-Williams (2013) and Bendersky\u2013Miller (2012).",
+    "related_entries": [
+      "Representation Stability for Confn(C)",
+      "Computing Stable Multiplicities in Hi(Confn(M); C)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, Homological stability for configuration spaces of manifolds, Invent. Math. 188 (2012) 2, 465\u2013504.",
+        "authors": "T. Church",
+        "year": 2012,
+        "title": "Homological stability for configuration spaces of manifolds",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "O. Randal-Williams, Homological stability for unordered configuration spaces, Quarterly Jour. of Math., Vol. 64, No. 1, pp. 303-326 (2013).",
+        "authors": "O. Randal-Williams",
+        "year": 2013,
+        "title": "Homological stability for unordered configuration spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2023,
+        "y": 0.5831,
+        "width": 0.5952,
+        "height": 0.0873
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.5831,
+          "width": 0.5923,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6002,
+          "width": 0.593,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6151,
+          "width": 0.5927,
+          "height": 0.0308
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6344,
+          "width": 0.5952,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6515,
+          "width": 0.1075,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 3.4 (Representation stability for configuration spaces). Let M be any connected, oriented manifold with dim(M) \u2265 2 and with dimC H\u2217(M; C) < \u221e. Fix i \u2265 0. Then the sequence {Hi(Confn(M); C)} is representation stable with stable range n \u2265 2i if dim(M) \u2265 3 and n \u2265 4i if dim(M) = 2.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2706,
+            "y": 0.5831,
+            "width": 0.5239,
+            "height": 0.1132
+          },
+          "rects": [
+            {
+              "x": 0.3261,
+              "y": 0.5831,
+              "width": 0.4684,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2706,
+              "y": 0.6775,
+              "width": 0.0218,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Representation Stability for Configuration Spaces of Manifolds"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2023,
+            "y": 0.5838,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.5838,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-computing-stable-multiplicities-problem",
+    "name": "Computing Stable Multiplicities in Hi(Confn(M); C)",
+    "aliases": [
+      "Problem 3.5"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Configuration Spaces",
+      "math.RT",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "55R80"
+    ],
+    "statement_summary": "Given a connected, oriented manifold M, compute explicitly the stable multiplicities di,n(\u03bb) in the decomposition of Hi(Confn(M); C) into irreducible Sn-representations and give geometric interpretations of them.",
+    "originators": [
+      "Benson Farb"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Open in almost all cases; Farb notes the answer is unknown even for a closed surface of genus g \u2265 1.",
+    "related_entries": [
+      "Representation Stability for Configuration Spaces of Manifolds",
+      "Cohomology of Configuration Spaces as an Sn-Representation"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2023,
+        "y": 0.7034,
+        "width": 0.5938,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.7034,
+          "width": 0.5925,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.7205,
+          "width": 0.5938,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.736,
+          "width": 0.4412,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Problem 3.5 (Computing stable multiplicities). Given a connected, oriented manifold M, compute explicitly the stable multiplicities di,n(\u03bb) for the decomposition of Hi(Confn(M); C) into irreducibles.",
+      "fields": {
+        "entry_id": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3222,
+            "y": 0.7034,
+            "width": 0.3131,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3222,
+              "y": 0.7034,
+              "width": 0.3131,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "al-computing-stable-multiplicities-problem"
+        },
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3627,
+            "y": 0.2764,
+            "width": 0.0929,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3627,
+              "y": 0.2764,
+              "width": 0.0929,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Computing Stable Multiplicities in Hi(Confn(M); C)"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2672,
+            "y": 0.2592,
+            "width": 0.0699,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2672,
+              "y": 0.2592,
+              "width": 0.0699,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3965,
+            "y": 0.6775,
+            "width": 0.0436,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3965,
+              "y": 0.6775,
+              "width": 0.0436,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-murnaghan-kronecker-theorem",
+    "name": "Murnaghan's Theorem (Stabilization of Kronecker Coefficients)",
+    "aliases": [
+      "Reduced Kronecker Coefficients Stability"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Symmetric Groups",
+      "Algebraic Combinatorics",
+      "Representation Stability",
+      "math.RT",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "05E10"
+    ],
+    "statement_summary": "For any two partitions \u03bb, \u00b5, there is a finite set P of partitions and nonnegative integers d\u03bb,\u00b5(\u03bd) (reduced Kronecker coefficients) such that for all sufficiently large n, V(\u03bb)n \u2297 V(\u00b5)n = \u2a01_{\u03bd\u2208P} d\u03bb,\u00b5(\u03bd) V(\u03bd)n.",
+    "originators": [
+      "Francis D. Murnaghan",
+      "Dudley E. Littlewood"
+    ],
+    "year_formulated": 1938,
+    "resolution_details": "Discovered by Murnaghan (1938) and first proved by Littlewood (1957/1958). Follows directly from finite generation of tensor products of FI-modules (Church\u2013Ellenberg\u2013Farb, 2012).",
+    "related_entries": [
+      "Finite Generation vs. Representation Stability Theorem",
+      "Theory of FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "F.D. Murnaghan, The analysis of the Kronecker product of irreducible representations of the symmetric group, American Jour. of Math., Vol. 60, No. 3 (July 1938), pp. 761-784.",
+        "authors": "F. D. Murnaghan",
+        "year": 1938,
+        "title": "The analysis of the Kronecker product of irreducible representations of the symmetric group",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "D.E. Littlewood, Products and plethysms of characters with orthogonal, symplectic and symmetric groups, Canad. J. Math. 10 1958 17\u201332.",
+        "authors": "D. E. Littlewood",
+        "year": 1958,
+        "title": "Products and plethysms of characters with orthogonal, symplectic and symmetric groups",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2023,
+        "y": 0.458,
+        "width": 0.5545,
+        "height": 0.08
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.458,
+          "width": 0.5545,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4752,
+          "width": 0.5434,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3585,
+          "y": 0.5039,
+          "width": 0.1235,
+          "height": 0.0194
+        },
+        {
+          "x": 0.5306,
+          "y": 0.5039,
+          "width": 0.1072,
+          "height": 0.0194
+        },
+        {
+          "x": 0.5001,
+          "y": 0.524,
+          "width": 0.0337,
+          "height": 0.014
+        }
+      ],
+      "target_text": "Theorem 3.6 (Murnaghan\u2019s Theorem). For any two partitions \u03bb, \u00b5 there is a finite set P of partitions so that for all sufficiently large n: V (\u03bb)n \u2297 V (\u00b5)n = \u2a01\u03bd\u2208P d\u03bb,\u00b5(\u03bd)V (\u03bd)n",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.3291,
+            "y": 0.458,
+            "width": 0.3195,
+            "height": 0.131
+          },
+          "rects": [
+            {
+              "x": 0.3291,
+              "y": 0.458,
+              "width": 0.2348,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3754,
+              "y": 0.4758,
+              "width": 0.0237,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4677,
+              "y": 0.5703,
+              "width": 0.1809,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Murnaghan's Theorem (Stabilization of Kronecker Coefficients)"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4588,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.4588,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2023,
+            "y": 0.2675,
+            "width": 0.069,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.2675,
+              "width": 0.069,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4588,
+            "width": 0.5545,
+            "height": 0.0645
+          },
+          "rects": [
+            {
+              "x": 0.5673,
+              "y": 0.4588,
+              "width": 0.1895,
+              "height": 0.0174
+            },
+            {
+              "x": 0.2023,
+              "y": 0.4752,
+              "width": 0.5434,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5306,
+              "y": 0.5039,
+              "width": 0.1072,
+              "height": 0.0194
+            }
+          ],
+          "target_text": "For any two partitions \u03bb, \u00b5, there is a finite set P of partitions and nonnegative integers d\u03bb,\u00b5(\u03bd) (reduced Kronecker coefficients) such that for all sufficiently large n, V(\u03bb)n \u2297 V(\u00b5)n = \u2a01_{\u03bd\u2208P} d\u03bb,\u00b5(\u03bd) V(\u03bd)n."
+        },
+        "year_formulated": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4154,
+            "width": 0.0422,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.4154,
+              "width": 0.0422,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1938"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-fi-modules-theory",
+    "name": "Theory of FI-Modules",
+    "aliases": [
+      "FI-Modules",
+      "Functors from Finite Sets and Injections"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Category Theory",
+      "Symmetric Groups",
+      "math.RT",
+      "math.CT"
+    ],
+    "msc2020_codes": [
+      "18A25",
+      "20C30",
+      "13E05"
+    ],
+    "statement_summary": "An FI-module over a Noetherian ring k is a functor from the category FI of finite sets and injections to k-Mod. It encodes a sequence of Sn-representations Vn together with all injection-induced transition maps into a single algebraic object, allowing representation stability to be reframed as finite generation.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Developed in Church\u2013Ellenberg\u2013Farb (2012) and extended to arbitrary Noetherian rings in Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014). Further structural analysis by Sam\u2013Snowden (2013) and FI-homology by Church\u2013Ellenberg.",
+    "related_entries": [
+      "Representation Stability Framework",
+      "Noetherian Property for FI-Modules",
+      "Finite Generation vs. Representation Stability Theorem"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, FI-modules: a new approach to stability for Sn-representations, preprint, June 2012. arXiv:1204.4533.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": 2012,
+        "title": "FI-modules: a new approach to stability for Sn-representations",
+        "doi_or_arxiv": "arXiv:1204.4533",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2023,
+        "y": 0.3642,
+        "width": 0.5921,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.3642,
+          "width": 0.5921,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.3813,
+          "width": 0.476,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "An FI-module V is a functor from the category FI of finite sets and injections to the category of modules over a fixed Noetherian ring k.",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.6999,
+            "y": 0.7978,
+            "width": 0.0953,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7193,
+              "y": 0.7978,
+              "width": 0.0759,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6999,
+              "y": 0.8149,
+              "width": 0.0945,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Theory of FI-Modules"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.7193,
+            "y": 0.7978,
+            "width": 0.0565,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7193,
+              "y": 0.7978,
+              "width": 0.0565,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-fi-finite-generation-vs-rep-stability",
+    "name": "Finite Generation vs. Representation Stability Theorem",
+    "aliases": [
+      "Theorem 4.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "FI-Modules",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "18A25"
+    ],
+    "statement_summary": "An FI-module V over a field k of characteristic 0 is finitely generated if and only if the underlying sequence {Vn} is representation stable with dimk Vn < \u221e for all n.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved by Church, Ellenberg, and Farb (2012).",
+    "related_entries": [
+      "Theory of FI-Modules",
+      "Representation Stability Framework",
+      "Murnaghan's Theorem (Stabilization of Kronecker Coefficients)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, FI-modules: a new approach to stability for Sn-representations, preprint, June 2012. arXiv:1204.4533.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": 2012,
+        "title": "FI-modules: a new approach to stability for Sn-representations",
+        "doi_or_arxiv": "arXiv:1204.4533",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2023,
+        "y": 0.8149,
+        "width": 0.5927,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.8149,
+          "width": 0.5927,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.832,
+          "width": 0.3685,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 4.3 (Finite generation vs. representation stable). Let V be an FI-module over a field k of characteristic 0.",
+      "fields": {
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.32,
+            "y": 0.8149,
+            "width": 0.3305,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.32,
+              "y": 0.8149,
+              "width": 0.3305,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Finite Generation vs. Representation Stability Theorem"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2023,
+            "y": 0.8157,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.8157,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2369,
+            "y": 0.7888,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2369,
+              "y": 0.7888,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-polynomiality-of-characters-fi",
+    "name": "Polynomiality of Characters for Finitely Generated FI-Modules",
+    "aliases": [
+      "Eventual Character Polynomiality",
+      "Theorem 4.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Character Theory",
+      "FI-Modules",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "18A25"
+    ],
+    "statement_summary": "For any finitely generated FI-module V over a field k of characteristic 0, there exist N \u2265 0, r > 0, and a character polynomial P \u2208 Q[X1, ..., Xr] (where Xi counts i-cycles) such that \u03c7Vn = P(X1, ..., Xr) for all n \u2265 N. In particular, dimk(Vn) is eventually polynomial in n (which also extends to char(k) > 0).",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved in characteristic 0 by Church\u2013Ellenberg\u2013Farb (2012); eventual polynomiality of dimk(Vn) extended to char(k) > 0 by Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014).",
+    "related_entries": [
+      "Theory of FI-Modules",
+      "Computing Explicit Character Polynomials for FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, FI-modules: a new approach to stability for Sn-representations, preprint, June 2012. arXiv:1204.4533.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": 2012,
+        "title": "FI-modules: a new approach to stability for Sn-representations",
+        "doi_or_arxiv": "arXiv:1204.4533",
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal, FI-modules over Noetherian rings, Geometry & Topology, to appear.",
+        "authors": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal",
+        "year": 2014,
+        "title": "FI-modules over Noetherian rings",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.2023,
+        "y": 0.4836,
+        "width": 0.6045,
+        "height": 0.0545
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.4836,
+          "width": 0.6045,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.5007,
+          "width": 0.5863,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.5178,
+          "width": 0.4977,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 4.4 (Polynomiality of characters). Let V be a finitely-generated FI-module over a field k of characteristic 0. Then the sequence of characters \u03c7Vn of the Sn-representations Vn is eventually polynomial:",
+      "fields": {
+        "entry_id": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4836,
+            "width": 0.3836,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.3178,
+              "y": 0.4836,
+              "width": 0.2681,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.5015,
+              "width": 0.0857,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "al-polynomiality-of-characters-fi"
+        },
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4836,
+            "width": 0.6045,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.3178,
+              "y": 0.4836,
+              "width": 0.2681,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6672,
+              "y": 0.4842,
+              "width": 0.1396,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2023,
+              "y": 0.5015,
+              "width": 0.0857,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Polynomiality of Characters for Finitely Generated FI-Modules"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4844,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.4844,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-ubiquity-of-character-polynomials",
+    "name": "Finite Generation and Ubiquity of Character Polynomials",
+    "aliases": [
+      "Theorems 4.5 and 4.6"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "FI-Modules",
+      "Moduli Spaces",
+      "Algebraic Combinatorics",
+      "math.RT",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "20C30",
+      "14H10",
+      "55R80"
+    ],
+    "statement_summary": "Nine natural FI-modules\u2014including Hi(Confn(M); Q), r-diagonal coinvariant algebras, Hi(Mg,n; Q), tautological rings Ri(Mg,n), coordinate rings of rank varieties, Bhargava\u2013Satriano Galois closures, subalgebras generated by H1(In; Q), Hi(BDiffn(M); Q), and graded pieces of associated graded Lie algebras of In, IAn, Pn\u2014are all finitely generated, and hence their characters are given by single character polynomials for all sufficiently large n.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rita Jim\u00e9nez Rolland"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Items 3 and 8 proved by Jim\u00e9nez Rolland (2011, 2013); remaining items proved by Church, Ellenberg, and Farb (2012).",
+    "related_entries": [
+      "Polynomiality of Characters for Finitely Generated FI-Modules",
+      "Computing Explicit Character Polynomials for FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, FI-modules: a new approach to stability for Sn-representations, preprint, June 2012. arXiv:1204.4533.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": 2012,
+        "title": "FI-modules: a new approach to stability for Sn-representations",
+        "doi_or_arxiv": "arXiv:1204.4533",
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. Jimenez Rolland, Representation stability for the cohomology of the moduli space Mn g , Algebr. Geom. Topol. 11 (2011), no. 5, 3011\u20133041.",
+        "authors": "R. Jim\u00e9nez Rolland",
+        "year": 2011,
+        "title": "Representation stability for the cohomology of the moduli space Mg,n",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.2023,
+        "y": 0.7717,
+        "width": 0.5928,
+        "height": 0.0353
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.7717,
+          "width": 0.5928,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.7894,
+          "width": 0.2481,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.5 (Finite generation). Each of the FI-modules (1)-(9) given in Table 1 is finitely generated.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7724,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.7724,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-computing-character-polynomials-problem",
+    "name": "Computing Explicit Character Polynomials for FI-Modules",
+    "aliases": [
+      "Problem 4.7"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "FI-Modules",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "20C30"
+    ],
+    "statement_summary": "Explicitly compute the character polynomials P(X1, ..., Xr) guaranteed by Theorem 4.6 for the natural finitely generated FI-modules in Table 1 (such as Hi(Mg,n; Q), diagonal coinvariant algebras, and rank varieties).",
+    "originators": [
+      "Benson Farb"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Known in only a few special cases (e.g., H2(Confn(C); Q)). A key barrier is that many finite generation proofs rely on the non-effective Noetherian property.",
+    "related_entries": [
+      "Finite Generation and Ubiquity of Character Polynomials",
+      "Noetherian Property for FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.2023,
+        "y": 0.8149,
+        "width": 0.5861,
+        "height": 0.0352
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.8149,
+          "width": 0.5861,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.8328,
+          "width": 0.0714,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Problem 4.7. Compute the polynomials P(X1, . . . , Xr) produced by Theorem 4.6.",
+      "fields": {
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2023,
+            "y": 0.8157,
+            "width": 0.0828,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.8157,
+              "width": 0.0828,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 17,
+          "box": {
+            "x": 0.6519,
+            "y": 0.7717,
+            "width": 0.0436,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6519,
+              "y": 0.7717,
+              "width": 0.0436,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-fi-module-noetherian-property",
+    "name": "Noetherian Property for FI-Modules",
+    "aliases": [
+      "Theorem 4.8"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "FI-Modules",
+      "Commutative Algebra",
+      "math.RT",
+      "math.AC"
+    ],
+    "msc2020_codes": [
+      "18A25",
+      "20C30",
+      "13E05"
+    ],
+    "statement_summary": "If V is a finitely generated FI-module over a Noetherian ring k, then every sub-FI-module of V is also finitely generated.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal",
+      "Andrew Snowden"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved over fields of characteristic 0 by Church\u2013Ellenberg\u2013Farb (2012) and Snowden (2013, via twisted commutative algebras), and extended to arbitrary Noetherian rings by Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014).",
+    "related_entries": [
+      "Theory of FI-Modules",
+      "Finite Generation of FI-Module Spectral Sequences"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal, FI-modules over Noetherian rings, Geometry & Topology, to appear.",
+        "authors": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal",
+        "year": 2014,
+        "title": "FI-modules over Noetherian rings",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Snowden, Syzygies of Segre embeddings and \u2206-modules, Duke Math J. 162 (2013) 2, 225\u2013277.",
+        "authors": "A. Snowden",
+        "year": 2013,
+        "title": "Syzygies of Segre embeddings and \u2206-modules",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.2023,
+        "y": 0.3401,
+        "width": 0.593,
+        "height": 0.0524
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.3401,
+          "width": 0.5882,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.3572,
+          "width": 0.593,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.3751,
+          "width": 0.0846,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "Theorem 4.8 (Noetherian property). Let V be a finitely-generated FI-module over a Noetherian ring k. Then any sub-FI-module of V is finitely generated.",
+      "fields": {
+        "entry_id": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2023,
+            "y": 0.182,
+            "width": 0.5921,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.5637,
+              "y": 0.182,
+              "width": 0.0874,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7017,
+              "y": 0.182,
+              "width": 0.0927,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.1991,
+              "width": 0.0734,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "al-fi-module-noetherian-property"
+        },
+        "name": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2023,
+            "y": 0.487,
+            "width": 0.2843,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.487,
+              "width": 0.2843,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Noetherian Property for FI-Modules"
+        },
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2023,
+            "y": 0.3409,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.3409,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.466,
+            "y": 0.5212,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.466,
+              "y": 0.5212,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2023,
+            "y": 0.3401,
+            "width": 0.593,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.5672,
+              "y": 0.3401,
+              "width": 0.2233,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.3572,
+              "width": 0.593,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "If V is a finitely generated FI-module over a Noetherian ring k, then every sub-FI-module of V is also finitely generated."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-twisted-grothendieck-lefschetz-zn",
+    "name": "Twisted Grothendieck\u2013Lefschetz Formula for Square-Free Polynomials",
+    "aliases": [
+      "Theorem 5.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "\u00c9tale Cohomology",
+      "Finite Fields",
+      "math.NT",
+      "math.AG",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "11T06",
+      "14F20",
+      "20C30"
+    ],
+    "statement_summary": "For each prime power q, integer n \u2265 1, and character polynomial P, the weighted sum \u2211_{f \u2208 Zn(Fq)} P(f) over monic square-free degree-n polynomials in Fq[T] equals \u2211_{i=0}^n (\u22121)^i q^{n\u2212i} \u27e8P, \u03c7_{Hi(Confn(C); C)}\u27e9_{Sn}.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Gustav I. Lehrer"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved by Church, Ellenberg, and Farb using the twisted Grothendieck\u2013Lefschetz fixed point formula and work of Lehrer (1992).",
+    "related_entries": [
+      "Stability of Polynomial Statistics over Finite Fields",
+      "Polynomiality of Characters for Finitely Generated FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, Representation stability in cohomology and asymptotics for families of varieties over finite fields, to appear in Algebraic Topology: Applications and New Directions, AMS Contemp. Math. Series.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": null,
+        "title": "Representation stability in cohomology and asymptotics for families of varieties over finite fields",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "G.I. Lehrer, The \u2113-adic Cohomology of Hyperplane Complements, Bull. Lond. Math. Soc. 24 (1992) 1, 76\u201382.",
+        "authors": "G. I. Lehrer",
+        "year": 1992,
+        "title": "The \u2113-adic Cohomology of Hyperplane Complements",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.2023,
+        "y": 0.4593,
+        "width": 0.593,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.4593,
+          "width": 0.593,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4765,
+          "width": 0.5926,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4943,
+          "width": 0.0677,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Theorem 5.1 (Twisted Grothendieck\u2013Lefschetz for Zn). For each prime power q, each positive integer n, and each character polynomial P, we have",
+      "fields": {
+        "entry_id": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3272,
+            "y": 0.4593,
+            "width": 0.3895,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3272,
+              "y": 0.4593,
+              "width": 0.3076,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6719,
+              "y": 0.4601,
+              "width": 0.0448,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "al-twisted-grothendieck-lefschetz-zn"
+        },
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4601,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.4601,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2399,
+            "y": 0.3974,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2399,
+              "y": 0.3974,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3662,
+            "y": 0.2948,
+            "width": 0.1093,
+            "height": 0.0194
+          },
+          "rects": [
+            {
+              "x": 0.3662,
+              "y": 0.2948,
+              "width": 0.1093,
+              "height": 0.0194
+            }
+          ],
+          "target_text": "For each prime power q, integer n \u2265 1, and character polynomial P, the weighted sum \u2211_{f \u2208 Zn(Fq)} P(f) over monic square-free degree-n polynomials in Fq[T] equals \u2211_{i=0}^n (\u22121)^i q^{n\u2212i} \u27e8P, \u03c7_{Hi(Confn(C); C)}\u27e9_{Sn}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-stability-polynomial-statistics-fq",
+    "name": "Stability of Polynomial Statistics over Finite Fields",
+    "aliases": [
+      "Theorem 5.2",
+      "Asymptotics for Square-Free Polynomials and Maximal Tori in GLn(Fq)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Finite Fields",
+      "Algebraic Geometry",
+      "math.NT",
+      "math.AG",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "11T06",
+      "20C30",
+      "14G15"
+    ],
+    "statement_summary": "For any polynomial P \u2208 Q[x1, x2, ...], the inner product \u27e8P, \u03c7_{Hi(Confn(C); C)}\u27e9_{Sn} stabilizes for n \u2265 2i + deg P, and for every prime power q, lim_{n\u2192\u221e} q^{-n} \u2211_{f\u2208Zn(Fq)} P(f) = \u2211_{i=0}^\u221e (\u22121)^i \u27e8P, \u03c7_{Hi(Conf\u2022(C); C)}\u27e9 q^{-i} with error O(q^{-n/2}). An analogous theorem gives stable asymptotics for weighted counts of maximal tori in GLn(Fq).",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved by Church, Ellenberg, and Farb by combining representation stability of Confn(C) with the twisted Grothendieck\u2013Lefschetz formula.",
+    "related_entries": [
+      "Twisted Grothendieck\u2013Lefschetz Formula for Square-Free Polynomials",
+      "Representation Stability for Confn(C)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg and B. Farb, Representation stability in cohomology and asymptotics for families of varieties over finite fields, to appear in Algebraic Topology: Applications and New Directions, AMS Contemp. Math. Series.",
+        "authors": "T. Church, J. S. Ellenberg and B. Farb",
+        "year": null,
+        "title": "Representation stability in cohomology and asymptotics for families of varieties over finite fields",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.2023,
+        "y": 0.1648,
+        "width": 0.5934,
+        "height": 0.0961
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.1648,
+          "width": 0.5934,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.182,
+          "width": 0.2166,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2882,
+          "y": 0.2073,
+          "width": 0.2924,
+          "height": 0.0279
+        },
+        {
+          "x": 0.5749,
+          "y": 0.2172,
+          "width": 0.1408,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.2421,
+          "width": 0.48,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 5.2 (Stability of polynomial statistics). For any polynomial P \u2208 Q[x1, x2, . . .], the limit \u27e8P, Hi(Conf\u2022(C); C)\u27e9 := limn\u2192\u221e \u27e8P, \u03c7Hi(Confn(C); C)\u27e9Sn exists; in fact, this sequence is constant for n \u2265 2i + deg P.",
+      "fields": {
+        "entry_id": {
+          "page_number": 23,
+          "box": {
+            "x": 0.3213,
+            "y": 0.1648,
+            "width": 0.3157,
+            "height": 0.1671
+          },
+          "rects": [
+            {
+              "x": 0.3213,
+              "y": 0.1648,
+              "width": 0.3157,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3427,
+              "y": 0.3169,
+              "width": 0.067,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "al-stability-polynomial-statistics-fq"
+        },
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.2023,
+            "y": 0.1656,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.1656,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 23,
+          "box": {
+            "x": 0.7099,
+            "y": 0.7978,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7099,
+              "y": 0.7978,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-mod-p-betti-numbers-congruence-subgroups",
+    "name": "Polynomiality of mod p Betti Numbers of Congruence Subgroups",
+    "aliases": [
+      "Theorem 6.1",
+      "Putman\u2013CEFN Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Congruence Subgroups",
+      "FI-Modules",
+      "Group Homology",
+      "math.GR",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "20J06",
+      "20H05",
+      "18A25"
+    ],
+    "statement_summary": "For any number field K with ring of integers OK, any proper ideal p \u2282 OK, any i \u2265 0, and any field k, there exists a polynomial P(T) = Pp,i,k(T) \u2208 Q[T] such that dimk Hi(\u0393n(p); k) = P(n) for all sufficiently large n, where \u0393n(p) = ker(GLn(OK) \u2192 GLn(OK/p)).",
+    "originators": [
+      "Andrew Putman",
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "First proved for fields of large characteristic by Putman (2012) via central stability; extended to all fields k by Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014). Calegari (2013) determined the leading term for p \u2265 5.",
+    "related_entries": [
+      "Noetherian Property for FI-Modules",
+      "Inductive Presentation for Hm(\u0393n(p); Z)"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "A. Putman, Stability in the homology of congruence subgroups, arXiv1201.48764, revised August 2012.",
+        "authors": "A. Putman",
+        "year": 2012,
+        "title": "Stability in the homology of congruence subgroups",
+        "doi_or_arxiv": "arXiv:1201.4876",
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. Calegari, The stable homology of congruence subgroups, preprint, November 2013. arXiv:1311.5190.",
+        "authors": "F. Calegari",
+        "year": 2013,
+        "title": "The stable homology of congruence subgroups",
+        "doi_or_arxiv": "arXiv:1311.5190",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.2023,
+        "y": 0.1648,
+        "width": 0.5933,
+        "height": 0.1006
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.1648,
+          "width": 0.5933,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.1816,
+          "width": 0.5925,
+          "height": 0.0289
+        },
+        {
+          "x": 0.2023,
+          "y": 0.1991,
+          "width": 0.5757,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.2162,
+          "width": 0.3119,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3936,
+          "y": 0.2459,
+          "width": 0.2099,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "Theorem 6.1 (mod p Betti numbers of congruence subgroups). Let K be a number field, OK its ring of integers, and p \u228a OK any proper ideal. For any i \u2265 0 and any field k, there exists a polynomial P(T) = Pp,i,k(T) \u2208 Q[T] so that for all sufficiently large n, dimk Hi(\u0393n(p); k) = P(n).",
+      "fields": {
+        "entry_id": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3206,
+            "y": 0.1648,
+            "width": 0.4421,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3206,
+              "y": 0.1648,
+              "width": 0.4421,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "al-mod-p-betti-numbers-congruence-subgroups"
+        },
+        "name": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3206,
+            "y": 0.1648,
+            "width": 0.4421,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3206,
+              "y": 0.1648,
+              "width": 0.4421,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Polynomiality of mod p Betti Numbers of Congruence Subgroups"
+        },
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2023,
+            "y": 0.1656,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.1656,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3078,
+            "y": 0.7751,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3078,
+              "y": 0.7751,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-congruence-subgroup-polynomials-brauer-problem",
+    "name": "Explicit Betti Polynomials and Brauer Character Polynomiality in Characteristic p",
+    "aliases": [
+      "Problem 6.2"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Congruence Subgroups",
+      "Modular Representation Theory",
+      "FI-Modules",
+      "math.RT",
+      "math.GR"
+    ],
+    "msc2020_codes": [
+      "20J06",
+      "20C30"
+    ],
+    "statement_summary": "Compute explicitly the polynomials Pp,i,k(T) giving dimk Hi(\u0393n(p); k) for large n, and determine whether the Brauer characters of Hi(\u0393n(p); k) (or of an arbitrary finitely generated FI-module over a finite field of characteristic p > 0) exhibit polynomial behavior in n for n \u226b 1.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Open; exact numbers dimk Hi(\u0393n(p); k) for i > 1 are known in very few cases even for K = Q, p = (p), k = Fp.",
+    "related_entries": [
+      "Polynomiality of mod p Betti Numbers of Congruence Subgroups"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.2019,
+        "y": 0.4801,
+        "width": 0.5937,
+        "height": 0.0701
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.4801,
+          "width": 0.5862,
+          "height": 0.0196
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4973,
+          "width": 0.593,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2019,
+          "y": 0.5144,
+          "width": 0.5937,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.5315,
+          "width": 0.2912,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Problem 6.2 ([10]). Compute the polynomials Pp,i,k \u2208 Q[T] given by Theorem 6.1. Do the Brauer characters of Hi(\u0393n(p); k), or indeed of an arbitrary finitely-generated FI-module over a finite field k with char(k) > 0, exhibit polynomial behavior in n for n \u226b 1?",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4809,
+            "width": 0.0828,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.4809,
+              "width": 0.0828,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2019,
+            "y": 0.4973,
+            "width": 0.5937,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.5724,
+              "y": 0.4973,
+              "width": 0.2229,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2019,
+              "y": 0.5144,
+              "width": 0.3866,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7154,
+              "y": 0.5144,
+              "width": 0.0802,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.5315,
+              "width": 0.2912,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Compute explicitly the polynomials Pp,i,k(T) giving dimk Hi(\u0393n(p); k) for large n, and determine whether the Brauer characters of Hi(\u0393n(p); k) (or of an arbitrary finitely generated FI-module over a finite field of characteristic p > 0) exhibit polynomial behavior in n for n \u226b 1."
+        },
+        "resolution_details": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2023,
+            "y": 0.2755,
+            "width": 0.5924,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.5086,
+              "y": 0.2755,
+              "width": 0.2861,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.2927,
+              "width": 0.118,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4574,
+              "y": 0.2927,
+              "width": 0.1892,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Open; exact numbers dimk Hi(\u0393n(p); k) for i > 1 are known in very few cases even for K = Q, p = (p), k = Fp."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-inductive-description-fg-fi-modules",
+    "name": "Inductive Description of Finitely Generated FI-Modules",
+    "aliases": [
+      "Theorem 6.3",
+      "Central Stability Reformulation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "FI-Modules",
+      "Representation Stability",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "18A25",
+      "20C30"
+    ],
+    "statement_summary": "For any finitely generated FI-module V over a Noetherian ring R, there exists N \u2265 0 such that for all n \u2208 N, Vn is isomorphic as an Sn-representation to the colimit lim\u2192 V(S) taken over the poset of subsets S \u2282 {1, ..., n} with |S| \u2264 N. This gives a reformulation of Putman's central stability condition.",
+    "originators": [
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal",
+      "Andrew Putman"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved by Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014). Applied to give inductive presentations of Hm(\u0393n(p); Z), Hm(Confn(M); Z), and diagonal coinvariant algebras.",
+    "related_entries": [
+      "Inductive Presentation for Hm(\u0393n(p); Z)",
+      "Theory of FI-Modules"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal, FI-modules over Noetherian rings, Geometry & Topology, to appear.",
+        "authors": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal",
+        "year": 2014,
+        "title": "FI-modules over Noetherian rings",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.2023,
+        "y": 0.6033,
+        "width": 0.5927,
+        "height": 0.0694
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.6033,
+          "width": 0.5927,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6205,
+          "width": 0.5871,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6376,
+          "width": 0.5854,
+          "height": 0.0194
+        },
+        {
+          "x": 0.2023,
+          "y": 0.6554,
+          "width": 0.129,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Theorem 6.3 (Inductive description of f.g. FI-modules). Let V be a finitely-generated FI-module over a Noetherian ring R. Then there exists some N \u2265 0 such that for all n \u2208 N, there is an isomorphism of Sn-representations:",
+      "fields": {
+        "name": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3247,
+            "y": 0.576,
+            "width": 0.3924,
+            "height": 0.0462
+          },
+          "rects": [
+            {
+              "x": 0.3365,
+              "y": 0.576,
+              "width": 0.2334,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3247,
+              "y": 0.6033,
+              "width": 0.3924,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Inductive Description of Finitely Generated FI-Modules"
+        },
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2023,
+            "y": 0.6041,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.6041,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3078,
+            "y": 0.7751,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3078,
+              "y": 0.7751,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2023,
+            "y": 0.7135,
+            "width": 0.5931,
+            "height": 0.0633
+          },
+          "rects": [
+            {
+              "x": 0.2479,
+              "y": 0.7135,
+              "width": 0.0283,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6472,
+              "y": 0.7409,
+              "width": 0.1482,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.758,
+              "width": 0.2874,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any finitely generated FI-module V over a Noetherian ring R, there exists N \u2265 0 such that for all n \u2208 N, Vn is isomorphic as an Sn-representation to the colimit lim\u2192 V(S) taken over the poset of subsets S \u2282 {1, ..., n} with |S| \u2264 N. This gives a reformulation of Putman's central stability condition."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-presentation-homology-congruence-subgroups",
+    "name": "Inductive Presentation for Hm(\u0393n(p); Z)",
+    "aliases": [
+      "Theorem 6.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Congruence Subgroups",
+      "Group Homology",
+      "FI-Modules",
+      "math.GR",
+      "math.RT"
+    ],
+    "msc2020_codes": [
+      "20J06",
+      "20H05"
+    ],
+    "statement_summary": "For any number field K, proper ideal p \u2282 OK, and fixed m \u2265 0, for all sufficiently large n the integral homology Hm(\u0393n(p); Z) is the quotient of \u2a01_{i=1}^n Hm(\u0393^{(i)}_{n\u22121}(p); Z) by the image of \u2a01_{i<j} Hm(\u0393^{(i,j)}_{n\u22122}(p); Z), giving a presentation with level-(n\u22121) generators and level-(n\u22122) relations.",
+    "originators": [
+      "Andrew Putman",
+      "Thomas Church",
+      "Jordan S. Ellenberg",
+      "Benson Farb",
+      "Rohit Nagpal"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved for sufficiently large finite-field coefficients by Putman (2012) and integrally by Church\u2013Ellenberg\u2013Farb\u2013Nagpal (2014).",
+    "related_entries": [
+      "Inductive Description of Finitely Generated FI-Modules",
+      "Polynomiality of mod p Betti Numbers of Congruence Subgroups"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal, FI-modules over Noetherian rings, Geometry & Topology, to appear.",
+        "authors": "T. Church, J. S. Ellenberg, B. Farb and R. Nagpal",
+        "year": 2014,
+        "title": "FI-modules over Noetherian rings",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.2019,
+        "y": 0.292,
+        "width": 0.5942,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.292,
+          "width": 0.5937,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2019,
+          "y": 0.3088,
+          "width": 0.5939,
+          "height": 0.0289
+        },
+        {
+          "x": 0.2023,
+          "y": 0.3262,
+          "width": 0.3181,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 6.4 (A presentation for Hm(\u0393n(p); Z)). Let K be a number field, let OK be its ring of integers, and let p be a proper ideal in OK. Fix m \u2265 0. Then for all sufficiently large n,",
+      "fields": {
+        "name": {
+          "page_number": 27,
+          "box": {
+            "x": 0.5942,
+            "y": 0.2928,
+            "width": 0.039,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5942,
+              "y": 0.2928,
+              "width": 0.039,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Inductive Presentation for Hm(\u0393n(p); Z)"
+        },
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.2023,
+            "y": 0.2928,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.2928,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 27,
+          "box": {
+            "x": 0.6069,
+            "y": 0.2636,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6069,
+              "y": 0.2636,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 27,
+          "box": {
+            "x": 0.2023,
+            "y": 0.4139,
+            "width": 0.5926,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.4705,
+              "y": 0.4139,
+              "width": 0.3243,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.431,
+              "width": 0.0412,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3178,
+              "y": 0.431,
+              "width": 0.2737,
+              "height": 0.0188
+            },
+            {
+              "x": 0.666,
+              "y": 0.431,
+              "width": 0.1289,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2243,
+              "y": 0.4481,
+              "width": 0.0779,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any number field K, proper ideal p \u2282 OK, and fixed m \u2265 0, for all sufficiently large n the integral homology Hm(\u0393n(p); Z) is the quotient of \u2a01_{i=1}^n Hm(\u0393^{(i)}_{n\u22121}(p); Z) by the image of \u2a01_{i<j} Hm(\u0393^{(i,j)}_{n\u22122}(p); Z), giving a presentation with level-(n\u22121) generators and level-(n\u22122) relations."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "al-fi-theory-other-groups-problem",
+    "name": "FI-Theory for Other Sequences of Groups (FIA-Modules)",
+    "aliases": [
+      "Problem 7.1"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebra, Representation Theory & Category Theory",
+    "subfields": [
+      "Representation Stability",
+      "Category Theory",
+      "Algebraic Groups",
+      "math.RT",
+      "math.CT"
+    ],
+    "msc2020_codes": [
+      "18A25",
+      "20C30",
+      "20G05"
+    ],
+    "statement_summary": "For each of the sequences An = Sp2n(Z), GLn(Z), SLn(Fp), Sp2n(Fp), construct a theory of FIA-modules such that (1) finite generation corresponds to representation stability, (2) it yields uniform character descriptions for examples such as Torelli groups, IAut(Fn), and congruence subgroups, and (3) FIA-modules satisfy a Noetherian property.",
+    "originators": [
+      "Benson Farb"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Extended from Sn to classical Weyl groups of types B/C and D (FIW-modules) by Jennifer C. H. Wilson (2013), while the general sequences Sp2n(Z), GLn(Z), SLn(Fp), Sp2n(Fp) remain open as posed in Problem 7.1.",
+    "related_entries": [
+      "Theory of FI-Modules",
+      "Representation Stability Framework"
+    ],
+    "source_paper_id": "1404.4065",
+    "source_paper_url": "https://arxiv.org/abs/1404.4065",
+    "primary_references": [
+      {
+        "citation_text": "J.C.H. Wilson, FIW -modules and stability criteria for representations of classical Weyl groups, preprint, Sept. 2013, arXiv:1309.3817.",
+        "authors": "J. C. H. Wilson",
+        "year": 2013,
+        "title": "FIW-modules and stability criteria for representations of classical Weyl groups",
+        "doi_or_arxiv": "arXiv:1309.3817",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1404.4065",
+      "arxiv": "1404.4065",
+      "file_path": "/home/peter/mathdb/data/downloads/1404.4065/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.2023,
+        "y": 0.3935,
+        "width": 0.5951,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.2023,
+          "y": 0.3935,
+          "width": 0.593,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4106,
+          "width": 0.5951,
+          "height": 0.0206
+        },
+        {
+          "x": 0.2023,
+          "y": 0.4285,
+          "width": 0.1653,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Problem 7.1 (FI-theory for other sequences of groups). For each of the sequences An = Sp2n Z, GLn Z, SLn Fp, Sp2n Fp, work out a theory of FIA-modules, where:",
+      "fields": {
+        "entry_id": {
+          "page_number": 29,
+          "box": {
+            "x": 0.3229,
+            "y": 0.3935,
+            "width": 0.3938,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3229,
+              "y": 0.3935,
+              "width": 0.0992,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4586,
+              "y": 0.3943,
+              "width": 0.054,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6367,
+              "y": 0.3943,
+              "width": 0.0799,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "al-fi-theory-other-groups-problem"
+        },
+        "name": {
+          "page_number": 29,
+          "box": {
+            "x": 0.2023,
+            "y": 0.3935,
+            "width": 0.5519,
+            "height": 0.0523
+          },
+          "rects": [
+            {
+              "x": 0.3229,
+              "y": 0.3935,
+              "width": 0.4313,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2023,
+              "y": 0.4285,
+              "width": 0.1095,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "FI-Theory for Other Sequences of Groups (FIA-Modules)"
+        },
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.2023,
+            "y": 0.3943,
+            "width": 0.0828,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2023,
+              "y": 0.3943,
+              "width": 0.0828,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,2506 @@
+[
+  {
+    "entry_id": "cs-kolmogorov-complexity",
+    "name": "Kolmogorov Complexity (Algorithmic Entropy)",
+    "aliases": [
+      "Algorithmic Information Theory",
+      "Descriptive Complexity of Strings",
+      "C(x)"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Algorithmic Information Theory",
+      "Computability Theory",
+      "cs.IT",
+      "cs.CC",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "68Q30",
+      "03D80"
+    ],
+    "statement_summary": "The Kolmogorov complexity (algorithmic entropy) C(x) of a finite binary string x is the length in bits of a shortest binary program that computes x on a fixed reference universal Turing machine U; the conditional complexity C(x | y) allows y as an auxiliary input. By universality and Church's thesis, C(\u00b7) and C(\u00b7 | \u00b7) are machine-independent up to an additive constant.",
+    "originators": [
+      "Andrey N. Kolmogorov"
+    ],
+    "year_formulated": 1965,
+    "resolution_details": "Foundational definition (Definition 1) surveyed from Kolmogorov (1965) and Li and Vit\u00e1nyi (1997). Satisfies C(x) \u2264 l(x) + O(1) and grounds the equivalence between patternless (incompressible) strings and random sequences.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Incompressibility Lemma"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[10] A.N. Kolmogorov, Three approaches to the quantitative definition of information. Problems Inform. Transmission, 1:1(1965), 1\u20137.",
+        "authors": "A. N. Kolmogorov",
+        "year": 1965,
+        "title": "Three approaches to the quantitative definition of information",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[16] M. Li and P.M.B. Vit\u00e1nyi, An Introduction to Kolmogorov Complexity and its Applications, Springer-Verlag, New York, 2nd Edition, 1997.",
+        "authors": "M. Li, P. M. B. Vit\u00e1nyi",
+        "year": 1997,
+        "title": "An Introduction to Kolmogorov Complexity and its Applications",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3158,
+        "width": 0.7712,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.3783,
+          "y": 0.3158,
+          "width": 0.5072,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3329,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.35,
+          "width": 0.6794,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Informally, the Kolmogorov complexity, or algorithmic entropy, C(x) of a string x is the length (number of bits) of a shortest binary program (string) to compute x on a fixed reference universal computer (such as a particular universal Turing machine).",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5017,
+            "y": 0.3158,
+            "width": 0.3838,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5017,
+              "y": 0.3158,
+              "width": 0.3838,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Kolmogorov Complexity (Algorithmic Entropy)"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.0999,
+            "width": 0.0615,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.0999,
+              "width": 0.0615,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theory"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4355,
+            "width": 0.4157,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4355,
+              "width": 0.4157,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "The Kolmogorov complexity (algorithmic entropy) C(x) of a finite binary string x is the length in bits of a shortest binary program that computes x on a fixed reference universal Turing machine U; the conditional complexity C(x | y) allows y as an auxiliary input. By universality and Church's thesis, C(\u00b7) and C(\u00b7 | \u00b7) are machine-independent up to an additive constant."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-incompressibility-method",
+    "name": "Incompressibility Method",
+    "aliases": [
+      "Kolmogorov Complexity Proof Method"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Algorithmic Information Theory",
+      "Analysis of Algorithms",
+      "Combinatorics",
+      "cs.DS",
+      "cs.IT",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68Q30",
+      "68W40",
+      "68Q25"
+    ],
+    "statement_summary": "A proof technique complementing the counting and probabilistic methods: choose a single incompressible (Kolmogorov-random) object from a class, and prove that if a desired property fails then the object can be compressed below its complexity, yielding a contradiction. Because almost all objects are nearly incompressible, the property holds for almost all inputs and hence on average.",
+    "originators": [
+      "Ming Li",
+      "Paul M. B. Vit\u00e1nyi"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Surveyed in Section 1 as particularly effective for average-case analysis of sorting algorithms, combinatorics, and computational complexity; allows reasoning about a single deterministic representative object possessing all simple statistical properties with certainty.",
+    "related_entries": [
+      "Kolmogorov Complexity (Algorithmic Entropy)",
+      "Incompressibility Lemma",
+      "General Average-Case Lower Bound for p-Pass Shellsort",
+      "Average-Case Complexity of Heapsort (Williams and Floyd)"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[16] M. Li and P.M.B. Vit\u00e1nyi, An Introduction to Kolmogorov Complexity and its Applications, Springer-Verlag, New York, 2nd Edition, 1997.",
+        "authors": "M. Li, P. M. B. Vit\u00e1nyi",
+        "year": 1997,
+        "title": "An Introduction to Kolmogorov Complexity and its Applications",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[2] H. Buhrman, T. Jiang, M. Li, and P. Vit\u00e1nyi, New applications of the incompressibility method, pp. 220\u2013229 in the Proceedings of ICALP'99, LNCS 1644, Springer-Verlag, Berlin, 1999.",
+        "authors": "H. Buhrman, T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 1999,
+        "title": "New applications of the incompressibility method",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6608,
+        "width": 0.7715,
+        "height": 0.07
+      },
+      "rects": [
+        {
+          "x": 0.3871,
+          "y": 0.6608,
+          "width": 0.4988,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6779,
+          "width": 0.7711,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6949,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.712,
+          "width": 0.2217,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "In a typical proof using the incompressibility method, one first chooses an incompressible object from the class under discussion. The argument invariably says that if a desired property does not hold, then in contrast with the assumption, the object can be compressed significantly.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.142,
+            "y": 0.6615,
+            "width": 0.2432,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.142,
+              "y": 0.6615,
+              "width": 0.2432,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Incompressibility Method"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-incompressibility-lemma",
+    "name": "Incompressibility Lemma",
+    "aliases": [
+      "Lemma 1 (Counting Bound for Incompressible Strings)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Algorithmic Information Theory",
+      "cs.IT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q30"
+    ],
+    "statement_summary": "Let \u03b4 be a positive integer. For every fixed string y, every finite set S of cardinality m has at least m(1 - 2^{-\u03b4}) + 1 elements x with conditional Kolmogorov complexity C(x | y) \u2265 \u230alog m\u230b - \u03b4. Dually (Lemma 2), for every set A and every y, every x \u2208 A satisfies C(x | A, y) \u2264 log |A| + O(1).",
+    "originators": [
+      "Paul M. B. Vit\u00e1nyi",
+      "Ming Li"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in Section 1 by counting that there are only 2^n - 1 binary programs of length less than n.",
+    "related_entries": [
+      "Kolmogorov Complexity (Algorithmic Entropy)",
+      "Incompressibility Method"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[16] M. Li and P.M.B. Vit\u00e1nyi, An Introduction to Kolmogorov Complexity and its Applications, Springer-Verlag, New York, 2nd Edition, 1997.",
+        "authors": "M. Li, P. M. B. Vit\u00e1nyi",
+        "year": 1997,
+        "title": "An Introduction to Kolmogorov Complexity and its Applications",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3337,
+        "width": 0.7718,
+        "height": 0.0457
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3337,
+          "width": 0.7718,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3504,
+          "width": 0.4031,
+          "height": 0.0289
+        }
+      ],
+      "target_text": "Lemma 1 Let \u03b4 be a positive integer. For every fixed y, every set S of cardinality m has at least m(1 - 2-\u03b4) + 1 elements x with C(x | y) \u2265 \u230alog m\u230b - \u03b4.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3343,
+            "width": 0.0663,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3343,
+              "width": 0.0663,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "Incompressibility Lemma"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4759,
+            "y": 0.6437,
+            "width": 0.0482,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4759,
+              "y": 0.6437,
+              "width": 0.0482,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Let \u03b4 be a positive integer. For every fixed string y, every finite set S of cardinality m has at least m(1 - 2^{-\u03b4}) + 1 elements x with conditional Kolmogorov complexity C(x | y) \u2265 \u230alog m\u230b - \u03b4. Dually (Lemma 2), for every set A and every y, every x \u2208 A satisfies C(x | A, y) \u2264 log |A| + O(1)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-bubblesort-average-case",
+    "name": "Average-Case Complexity of Bubblesort",
+    "aliases": [
+      "Bubblesort \u0398(n^2) Average Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40",
+      "68Q30"
+    ],
+    "statement_summary": "Under the uniform distribution over permutations of n elements, Bubblesort performs \u0398(n^2) comparisons/exchanges on average. For at least a (1 - 1/n)-fraction of all permutations \u03c0 (those with C(\u03c0 | n, B(M), P) \u2265 log n! - log n), encoding the total exchanges M as an ordered partition of M into n - 1 non-negative summands gives an \u03a9(n^2) lower bound.",
+    "originators": [
+      "Donald E. Knuth"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": "Classical analysis in Knuth (1973/1998); Section 2 gives a short incompressibility proof using the binomial partition count B(M) = C(M + n - 2, n - 2).",
+    "related_entries": [
+      "Incompressibility Method",
+      "General Average-Case Lower Bound for p-Pass Shellsort"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[11] D.E. Knuth, The Art of Computer Programming, Vol.3: Sorting and Searching, Addison-Wesley, 1973 (1st Edition), 1998 (2nd Edition).",
+        "authors": "D. E. Knuth",
+        "year": 1973,
+        "title": "The Art of Computer Programming, Vol. 3: Sorting and Searching",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.87,
+        "width": 0.7714,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2218,
+          "y": 0.87,
+          "width": 0.664,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8849,
+          "width": 0.7011,
+          "height": 0.021
+        }
+      ],
+      "target_text": "By the above, this holds for at least an (1 - 1/n)th fraction of all permutations, and hence gives us an \u2126(n2) lower bound on the expected number of comparisons/exchanges.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1797,
+            "y": 0.2424,
+            "width": 0.7052,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7834,
+              "y": 0.2424,
+              "width": 0.1015,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1797,
+              "y": 0.2596,
+              "width": 0.115,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Average-Case Complexity of Bubblesort"
+        },
+        "era_tier": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3303,
+            "y": 0.2596,
+            "width": 0.0687,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3303,
+              "y": 0.2596,
+              "width": 0.0687,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-heapsort-average-case",
+    "name": "Average-Case Complexity of Heapsort (Williams and Floyd)",
+    "aliases": [
+      "Theorem 1 (Heapsort Average-Case Analysis)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "Data Structures",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40",
+      "68Q30"
+    ],
+    "statement_summary": "On average under the uniform distribution over permutations of n keys, Heapsort makes n log n + O(n) data movements. Williams's method makes 2n log n - O(n) comparisons on average, while Floyd's method makes n log n + O(n) comparisons on average.",
+    "originators": [
+      "J. W. J. Williams",
+      "R. W. Floyd",
+      "R. Schaffer",
+      "R. Sedgewick",
+      "Ian Munro"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Precise average-case analysis first obtained by Schaffer and Sedgewick (1993); a remarkably simple incompressibility proof was suggested by Ian Munro (1992) and reported in Li and Vit\u00e1nyi (1997).",
+    "related_entries": [
+      "Incompressibility Method",
+      "Kolmogorov Complexity (Algorithmic Entropy)"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[29] J.W.J. Williams Comm. ACM, 7(1964), 347\u2013348.",
+        "authors": "J. W. J. Williams",
+        "year": 1964,
+        "title": null,
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[4] R.W. Floyd, Algorithm 245: Treesort 3. Communications of the ACM, 7(1964), 701.",
+        "authors": "R. W. Floyd",
+        "year": 1964,
+        "title": "Algorithm 245: Treesort 3",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[23] R. Schaffer and R. Sedgewick, J. Algorithms, 15(1993), 76\u2013100.",
+        "authors": "R. Schaffer, R. Sedgewick",
+        "year": 1993,
+        "title": null,
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[18] I. Munro, Personal communication, 1992.",
+        "authors": "I. Munro",
+        "year": 1992,
+        "title": "Personal communication",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5406,
+        "width": 0.771,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5406,
+          "width": 0.771,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5578,
+          "width": 0.7547,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5749,
+          "width": 0.2414,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 1 On average (uniform distribution), Heapsort makes n log n + O(n) data movements. Williams\u2019s method makes 2n log n - O(n) comparisons on average. Floyd\u2019s method makes n log n + O(n) comparisons on average.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5413,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5413,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5406,
+            "width": 0.771,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.2201,
+              "y": 0.5406,
+              "width": 0.6653,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5578,
+              "width": 0.7547,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "On average under the uniform distribution over permutations of n keys, Heapsort makes n log n + O(n) data movements. Williams's method makes 2n log n - O(n) comparisons on average, while Floyd's method makes n log n + O(n) comparisons on average."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shellsort-average-case-lower-bound",
+    "name": "General Average-Case Lower Bound for p-Pass Shellsort",
+    "aliases": [
+      "Theorem 2 (Jiang-Li-Vit\u00e1nyi Shellsort Bound)",
+      "\u03a9(p n^{1+1/p}) Shellsort Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "Combinatorics",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40",
+      "68Q30"
+    ],
+    "statement_summary": "The average number of comparisons (and also inversions for p = o(log n)) in p-pass Shellsort on lists of n keys under the uniform distribution is at least \u03a9(p n^{1+1/p}) for every increment sequence (1 \u2264 p \u2264 n/2).",
+    "originators": [
+      "Tao Jiang",
+      "Ming Li",
+      "Paul M. B. Vit\u00e1nyi"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "First general nontrivial lower bound on the average-case complexity of Shellsort (open for about four decades). Originally proved via Kolmogorov complexity in Jiang, Li, and Vit\u00e1nyi (1999, 2000), and later translated to a counting argument. Implies that any increment sequence achieving O(n log n) average time must have precisely p = \u0398(log n) passes.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Worst-Case Lower Bound for Shellsort (Plaxton-Poonen-Suel)",
+      "Average-Case \u0398(n log n) Shellsort Open Problem"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[12] T. Jiang, M. Li, and P. Vitanyi, Average complexity of Shellsort (preliminary version), Proc. ICALP99, Lecture Notes in Computer Science, Vol. 1644, Springer-Verlag, Berlin, 1999, 453\u2013462.",
+        "authors": "T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 1999,
+        "title": "Average complexity of Shellsort (preliminary version)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[13] T. Jiang, M. Li, and P. Vitanyi, A lower bound on the average-case complexity of Shellsort, J. Assoc. Comp. Mach., 47:5(2000), 905\u2013911.",
+        "authors": "T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 2000,
+        "title": "A lower bound on the average-case complexity of Shellsort",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[26] D.L. Shell, A high-speed sorting procedure, Commun. ACM, 2:7(1959), 30\u201332.",
+        "authors": "D. L. Shell",
+        "year": 1959,
+        "title": "A high-speed sorting procedure",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7035,
+        "width": 0.7713,
+        "height": 0.0578
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7035,
+          "width": 0.7713,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7185,
+          "width": 0.6448,
+          "height": 0.0428
+        }
+      ],
+      "target_text": "Theorem 2 The average number of comparisons (and also inversions for p = o(log n)) in p-pass Shellsort on lists of n keys is at least \u2126(pn1+1/p) for every increment sequence.",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1622,
+            "y": 0.6199,
+            "width": 0.4037,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.1622,
+              "y": 0.6199,
+              "width": 0.0741,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3593,
+              "y": 0.637,
+              "width": 0.2066,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "cs-shellsort-average-case-lower-bound"
+        },
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1138,
+            "y": 0.5515,
+            "width": 0.6389,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.2205,
+              "y": 0.5515,
+              "width": 0.2604,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6513,
+              "y": 0.5515,
+              "width": 0.1015,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1138,
+              "y": 0.5687,
+              "width": 0.1287,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "General Average-Case Lower Bound for p-Pass Shellsort"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7041,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7041,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2306,
+            "y": 0.2709,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2306,
+              "y": 0.2709,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7035,
+            "width": 0.7715,
+            "height": 0.0578
+          },
+          "rects": [
+            {
+              "x": 0.2201,
+              "y": 0.7035,
+              "width": 0.6656,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7185,
+              "width": 0.7715,
+              "height": 0.0428
+            }
+          ],
+          "target_text": "The average number of comparisons (and also inversions for p = o(log n)) in p-pass Shellsort on lists of n keys under the uniform distribution is at least \u03a9(p n^{1+1/p}) for every increment sequence (1 \u2264 p \u2264 n/2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shellsort-worst-case-lower-bound",
+    "name": "Worst-Case Lower Bound for Shellsort (Plaxton-Poonen-Suel)",
+    "aliases": [
+      "\u03a9(n^{1+\u03b5/\u221ap}) Shellsort Worst-Case Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40"
+    ],
+    "statement_summary": "For any increment sequence, p-pass Shellsort has a worst-case lower bound of \u03a9(n^{1+\u03b5/\u221ap}) for some \u03b5 > 0. Taking p = \u03a9(log n) shows the Incerpi-Sedgewick/Chazelle bounds are optimal for small p, and taking p slightly larger yields an \u03a9(n log^2 n / (log log n)^2) worst-case lower bound.",
+    "originators": [
+      "Bjorn Poonen",
+      "C. Greg Plaxton",
+      "Torsten Suel"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Proved in Plaxton, Poonen, and Suel (1992) and Poonen (1993), where the \u03a9(n^{1+c/\u221ap}) bound also extends to variants such as Dobosiewicz sort and Shakersort.",
+    "related_entries": [
+      "General Average-Case Lower Bound for p-Pass Shellsort",
+      "Incerpi-Sedgewick and Chazelle Shellsort Upper Bound",
+      "Pratt's O(n log^2 n) Shellsort Bound"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[21] C.G. Plaxton, B. Poonen and T. Suel, Improved lower bounds for Shellsort, Proc. 33rd IEEE Symp. Foundat. Comput. Sci., pp. 226\u2013235, 1992.",
+        "authors": "C. G. Plaxton, B. Poonen, T. Suel",
+        "year": 1992,
+        "title": "Improved lower bounds for Shellsort",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[20] B. Poonen, The worst-case of Shellsort and related algorithms, J. Algorithms, 15:1(1993), 101-124.",
+        "authors": "B. Poonen",
+        "year": 1993,
+        "title": "The worst-case of Shellsort and related algorithms",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3976,
+        "width": 0.7713,
+        "height": 0.0529
+      },
+      "rects": [
+        {
+          "x": 0.6746,
+          "y": 0.3976,
+          "width": 0.211,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4125,
+          "width": 0.7713,
+          "height": 0.021
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4317,
+          "width": 0.3252,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Poonen [20], and Plaxton, Poonen and Suel [21], demonstrated an \u2126(n1+\u01eb/\u221ap) lower bound for p passes of Shellsort using any increment sequence, for some \u01eb > 0",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.377,
+            "width": 0.7712,
+            "height": 0.0566
+          },
+          "rects": [
+            {
+              "x": 0.7334,
+              "y": 0.377,
+              "width": 0.0862,
+              "height": 0.0188
+            },
+            {
+              "x": 0.8131,
+              "y": 0.3976,
+              "width": 0.0725,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4147,
+              "width": 0.1415,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5336,
+              "y": 0.4147,
+              "width": 0.1334,
+              "height": 0.0188
+            },
+            {
+              "x": 0.763,
+              "y": 0.4147,
+              "width": 0.0741,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Worst-Case Lower Bound for Shellsort (Plaxton-Poonen-Suel)"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7041,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7041,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2306,
+            "y": 0.2709,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2306,
+              "y": 0.2709,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4125,
+            "width": 0.7635,
+            "height": 0.0551
+          },
+          "rects": [
+            {
+              "x": 0.4121,
+              "y": 0.4125,
+              "width": 0.425,
+              "height": 0.021
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4317,
+              "width": 0.5389,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6928,
+              "y": 0.4317,
+              "width": 0.1769,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.446,
+              "width": 0.7635,
+              "height": 0.0216
+            }
+          ],
+          "target_text": "For any increment sequence, p-pass Shellsort has a worst-case lower bound of \u03a9(n^{1+\u03b5/\u221ap}) for some \u03b5 > 0. Taking p = \u03a9(log n) shows the Incerpi-Sedgewick/Chazelle bounds are optimal for small p, and taking p slightly larger yields an \u03a9(n log^2 n / (log log n)^2) worst-case lower bound."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shellsort-pratt-upper-bound",
+    "name": "Pratt's O(n log^2 n) Shellsort Bound",
+    "aliases": [
+      "2^i 3^j Increment Sequence Shellsort"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40"
+    ],
+    "statement_summary": "Shellsort using all log^2 n increments of the form 2^i 3^j < \u230an/2\u230b runs in O(n log^2 n) worst-case time (and \u0398(n log^2 n) average-case time since every pass takes at least n steps). Pratt also proved that all nearly geometric increment sequences have tight \u0398(n^{3/2}) worst-case time.",
+    "originators": [
+      "Vaughan R. Pratt"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Reported in Section 4 as the best known asymptotic Shellsort method.",
+    "related_entries": [
+      "Worst-Case Lower Bound for Shellsort (Plaxton-Poonen-Suel)",
+      "Incerpi-Sedgewick and Chazelle Shellsort Upper Bound"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[22] V.R. Pratt, Shellsort and Sorting Networks, Ph.D. Thesis, Stanford Univ., 1972.",
+        "authors": "V. R. Pratt",
+        "year": 1972,
+        "title": "Shellsort and Sorting Networks",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[19] A. Papernov and G. Stasevich, A method for information sorting in computer memories, Problems Inform. Transmission, 1:3(1965), 63\u201375.",
+        "authors": "A. Papernov, G. Stasevich",
+        "year": 1965,
+        "title": "A method for information sorting in computer memories",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2852,
+        "width": 0.7713,
+        "height": 0.0559
+      },
+      "rects": [
+        {
+          "x": 0.203,
+          "y": 0.2852,
+          "width": 0.6827,
+          "height": 0.0314
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3052,
+          "width": 0.771,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3195,
+          "width": 0.277,
+          "height": 0.0216
+        }
+      ],
+      "target_text": "It uses all log2 n increments of the form 2i3j < \u230an/2\u230b to obtain time O(n log2 n) in the worst case. Moreover, since every pass takes at least n steps, the average complexity using Pratt\u2019s increment sequence is \u0398(n log2 n).",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7041,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7041,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2306,
+            "y": 0.2709,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2306,
+              "y": 0.2709,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2538,
+            "width": 0.7713,
+            "height": 0.0702
+          },
+          "rects": [
+            {
+              "x": 0.6374,
+              "y": 0.2538,
+              "width": 0.2481,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2709,
+              "width": 0.1747,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4142,
+              "y": 0.2709,
+              "width": 0.0888,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2603,
+              "y": 0.2852,
+              "width": 0.3635,
+              "height": 0.0314
+            },
+            {
+              "x": 0.7009,
+              "y": 0.2852,
+              "width": 0.1848,
+              "height": 0.0216
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3052,
+              "width": 0.0911,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2901,
+              "y": 0.3052,
+              "width": 0.3986,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7787,
+              "y": 0.3052,
+              "width": 0.1067,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Shellsort using all log^2 n increments of the form 2^i 3^j < \u230an/2\u230b runs in O(n log^2 n) worst-case time (and \u0398(n log^2 n) average-case time since every pass takes at least n steps). Pratt also proved that all nearly geometric increment sequences have tight \u0398(n^{3/2}) worst-case time."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shellsort-incerpi-sedgewick-chazelle",
+    "name": "Incerpi-Sedgewick and Chazelle Shellsort Upper Bound",
+    "aliases": [
+      "O(n^{1+\u03b5/\u221alog n}) Shellsort"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40"
+    ],
+    "statement_summary": "For every \u03b5 > 0, there exists a family of increment sequences for which Shellsort runs in O(n^{1+\u03b5/\u221alog n}) worst-case time using (8/\u03b5^2) log n passes. Chazelle obtained the same bound by generalizing Pratt's method with increments generated by a and a + 1.",
+    "originators": [
+      "Janet Incerpi",
+      "Robert Sedgewick",
+      "Bernard Chazelle"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Shown to be optimal for small p by the Plaxton-Poonen-Suel (1992) lower bound.",
+    "related_entries": [
+      "Pratt's O(n log^2 n) Shellsort Bound",
+      "Worst-Case Lower Bound for Shellsort (Plaxton-Poonen-Suel)"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[5] J. Incerpi and R. Sedgewick, Improved upper bounds on Shellsort, Journal of Computer and System Sciences, 31(1985), 210\u2013224.",
+        "authors": "J. Incerpi, R. Sedgewick",
+        "year": 1985,
+        "title": "Improved upper bounds on Shellsort",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[24] R. Sedgewick, Analysis of Shellsort and related algorithms, presented at the Fourth Annual European Symposium on Algorithms, Barcelona, September, 1996.",
+        "authors": "R. Sedgewick",
+        "year": 1996,
+        "title": "Analysis of Shellsort and related algorithms",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3223,
+        "width": 0.7711,
+        "height": 0.0393
+      },
+      "rects": [
+        {
+          "x": 0.3981,
+          "y": 0.3223,
+          "width": 0.4874,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3404,
+          "width": 0.7711,
+          "height": 0.0212
+        }
+      ],
+      "target_text": "Incerpi and Sedgewick [5] constructed a family of increment sequences for which Shellsort runs in O(n1+\u01eb/\u221alog n) time using (8/\u01eb2) log n passes, for every \u01eb > 0.",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4147,
+            "width": 0.7554,
+            "height": 0.0529
+          },
+          "rects": [
+            {
+              "x": 0.763,
+              "y": 0.4147,
+              "width": 0.0741,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7242,
+              "y": 0.4317,
+              "width": 0.1456,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4488,
+              "width": 0.0717,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "cs-shellsort-incerpi-sedgewick-chazelle"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7041,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7041,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2306,
+            "y": 0.2709,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2306,
+              "y": 0.2709,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3223,
+            "width": 0.7711,
+            "height": 0.0735
+          },
+          "rects": [
+            {
+              "x": 0.7076,
+              "y": 0.3223,
+              "width": 0.178,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4369,
+              "y": 0.3277,
+              "width": 0.0519,
+              "height": 0.0289
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3404,
+              "width": 0.7711,
+              "height": 0.0212
+            },
+            {
+              "x": 0.1365,
+              "y": 0.3599,
+              "width": 0.0717,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3621,
+              "y": 0.3599,
+              "width": 0.1464,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5548,
+              "y": 0.3599,
+              "width": 0.2491,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.377,
+              "width": 0.0955,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For every \u03b5 > 0, there exists a family of increment sequences for which Shellsort runs in O(n^{1+\u03b5/\u221alog n}) worst-case time using (8/\u03b5^2) log n passes. Chazelle obtained the same bound by generalizing Pratt's method with increments generated by a and a + 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shellsort-logn-average-open-problem",
+    "name": "Average-Case \u0398(n log n) Shellsort Open Problem",
+    "aliases": [
+      "Optimal Shellsort Increment Sequence Problem",
+      "Tight Average-Case Shellsort Bound"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40"
+    ],
+    "statement_summary": "Does there exist an increment sequence for log n-pass Shellsort such that it runs in average-case \u0398(n log n) time? Relatedly, can the general average-case lower bound \u03a9(p n^{1+1/p}) be tightened (it is known not to be tight for p = 2, where the tight bound is \u0398(n^{5/3}), and for p = 3, where the best upper bound is O(n^{23/15}))?",
+    "originators": [
+      "Robert Sedgewick"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Open for 30 years as noted in Sedgewick (1997). Theorem 2 (Jiang, Li, Vit\u00e1nyi 1999/2000) rules out all pass counts except p = \u0398(log n).",
+    "related_entries": [
+      "General Average-Case Lower Bound for p-Pass Shellsort"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[25] R. Sedgewick, Open problems in the analysis of sorting and searching algorithms, Presented at Workshop on Prob. Analysis of Algorithms, Princeton, 1997.",
+        "authors": "R. Sedgewick",
+        "year": 1997,
+        "title": "Open problems in the analysis of sorting and searching algorithms",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[7] S. Janson and D.E. Knuth, Shellsort with three increments, Random Struct. Alg., 10(1997), 125-142.",
+        "authors": "S. Janson, D. E. Knuth",
+        "year": 1997,
+        "title": "Shellsort with three increments",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[30] A.C.C. Yao, An analysis of (h, k, 1)-Shellsort, J. of Algorithms, 1(1980), 14\u201350.",
+        "authors": "A. C. C. Yao",
+        "year": 1980,
+        "title": "An analysis of (h, k, 1)-Shellsort",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2574,
+        "width": 0.7711,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.3736,
+          "y": 0.2574,
+          "width": 0.5119,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2746,
+          "width": 0.7312,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Is there an increment sequence for log n-pass Shellsort so that it runs in average-case \u0398(n log n)? Can we tighten the average-case lower bound for Shellsort?",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2697,
+            "y": 0.2232,
+            "width": 0.0437,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2697,
+              "y": 0.2232,
+              "width": 0.0437,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2697,
+            "y": 0.2232,
+            "width": 0.0437,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2697,
+              "y": 0.2232,
+              "width": 0.0437,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2574,
+            "width": 0.7713,
+            "height": 0.1272
+          },
+          "rects": [
+            {
+              "x": 0.3934,
+              "y": 0.2574,
+              "width": 0.4921,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2746,
+              "width": 0.2976,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4999,
+              "y": 0.2746,
+              "width": 0.3858,
+              "height": 0.0188
+            },
+            {
+              "x": 0.165,
+              "y": 0.2915,
+              "width": 0.3254,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3327,
+              "width": 0.0197,
+              "height": 0.0214
+            },
+            {
+              "x": 0.3619,
+              "y": 0.3327,
+              "width": 0.0486,
+              "height": 0.0214
+            },
+            {
+              "x": 0.4774,
+              "y": 0.3658,
+              "width": 0.0391,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7454,
+              "y": 0.3658,
+              "width": 0.0253,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Does there exist an increment sequence for log n-pass Shellsort such that it runs in average-case \u0398(n log n) time? Relatedly, can the general average-case lower bound \u03a9(p n^{1+1/p}) be tightened (it is known not to be tight for p = 2, where the tight bound is \u0398(n^{5/3}), and for p = 3, where the best upper bound is O(n^{23/15}))?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shakersort-dobosiewicz-average-case",
+    "name": "Average-Case Lower Bounds for Dobosiewicz Sort and Shakersort",
+    "aliases": [
+      "Theorem 3 (Brejov\u00e1 Lower Bounds)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40",
+      "68Q30"
+    ],
+    "statement_summary": "Under the uniform distribution over permutations of n keys, p-pass Shakersort has an \u03a9(n^2 / 4^p) average-case running time lower bound (non-vacuous for p \u2264 (1/2)(log n - log log n)), and p-pass Dobosiewicz sort has an \u03a9(n^2 / 2^p) average-case running time lower bound (non-vacuous for p \u2264 log n - log log n).",
+    "originators": [
+      "Bro\u0148a Brejov\u00e1"
+    ],
+    "year_formulated": 2001,
+    "resolution_details": "Proved using the incompressibility method by encoding each pass's swaps in n bits (Dobosiewicz) or 2n bits (Shakersort) and reconstructing the final permutation prior to insertion sort via its inversion table. Stronger than Poonen's (1993) \u03a9(n^{1+c/\u221ap}) worst-case bound.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Subquadratic Worst-Case Upper Bound for Shakersort",
+      "General Average-Case Lower Bound for p-Pass Shellsort"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[1] B. Brej\u00f3va, Analyzing variants of Shellsort, Information Processing Letters, 79:5(2001), 223\u2013227.",
+        "authors": "B. Brejov\u00e1",
+        "year": 2001,
+        "title": "Analyzing variants of Shellsort",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[3] W. Dobosiewicz, An efficient variant of bubble sort, Information Processing Letters, 11:1(1980), 5\u20136.",
+        "authors": "W. Dobosiewicz",
+        "year": 1980,
+        "title": "An efficient variant of bubble sort",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[6] J. Incerpi and R. Sedgewick, Practical variations of Shellsort, Information Processing Letters, 26:1(1980), 37\u201343.",
+        "authors": "J. Incerpi, R. Sedgewick",
+        "year": 1980,
+        "title": "Practical variations of Shellsort",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6546,
+        "width": 0.771,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6546,
+          "width": 0.2031,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3954,
+          "y": 0.6546,
+          "width": 0.4901,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6717,
+          "width": 0.0884,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2436,
+          "y": 0.6717,
+          "width": 0.5316,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 3 There is an \u2126(n2/4p) lower bound on the average-case running time of Shaker sort, and a \u2126(n2/2p) lower bound on the average-case running time of Dobosiewicz sort.",
+      "fields": {
+        "entry_id": {
+          "page_number": 11,
+          "box": {
+            "x": 0.4003,
+            "y": 0.6546,
+            "width": 0.4852,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7848,
+              "y": 0.6546,
+              "width": 0.1006,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4003,
+              "y": 0.6717,
+              "width": 0.1023,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "cs-shakersort-dobosiewicz-average-case"
+        },
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.154,
+            "y": 0.2746,
+            "width": 0.6094,
+            "height": 0.0795
+          },
+          "rects": [
+            {
+              "x": 0.5311,
+              "y": 0.2746,
+              "width": 0.1488,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7356,
+              "y": 0.2746,
+              "width": 0.0278,
+              "height": 0.0188
+            },
+            {
+              "x": 0.154,
+              "y": 0.3327,
+              "width": 0.388,
+              "height": 0.0214
+            }
+          ],
+          "target_text": "Average-Case Lower Bounds for Dobosiewicz Sort and Shakersort"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6552,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6552,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1808,
+            "y": 0.6224,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1808,
+              "y": 0.6224,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shakersort-worst-case-upper-bound",
+    "name": "Subquadratic Worst-Case Upper Bound for Shakersort",
+    "aliases": [
+      "Brejov\u00e1 O(n^{3/2} log^3 n) Shakersort Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Sorting Algorithms",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68W40"
+    ],
+    "statement_summary": "Shakersort runs in O(n^{3/2} log^3 n) worst-case time for a certain sequence of increments, providing the first non-quadratic worst-case upper bound for Shakersort.",
+    "originators": [
+      "Bro\u0148a Brejov\u00e1"
+    ],
+    "year_formulated": 2001,
+    "resolution_details": "Reported in Section 5; contrasts with the \u03a9(n^2) worst-case lower bound for almost geometric increment sequences.",
+    "related_entries": [
+      "Average-Case Lower Bounds for Dobosiewicz Sort and Shakersort"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[1] B. Brej\u00f3va, Analyzing variants of Shellsort, Information Processing Letters, 79:5(2001), 223\u2013227.",
+        "authors": "B. Brejov\u00e1",
+        "year": 2001,
+        "title": "Analyzing variants of Shellsort",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[28] M.A. Weiss and R. Sedgewick, Bad cases for Shaker-sort, Information Processing Letters, 28:3(1988), 133\u2013136.",
+        "authors": "M. A. Weiss, R. Sedgewick",
+        "year": 1988,
+        "title": "Bad cases for Shaker-sort",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5711,
+        "width": 0.7721,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.7828,
+          "y": 0.5711,
+          "width": 0.1026,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5854,
+          "width": 0.7721,
+          "height": 0.0216
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6053,
+          "width": 0.4825,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "But recently Brejova [1] proved that Shaker sort runs in O(n3/2 log3 n) worst-case time for a certain sequence of increments (the first non-quadratic worst-case upper bound).",
+      "fields": {
+        "entry_id": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1838,
+            "y": 0.5711,
+            "width": 0.413,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.1838,
+              "y": 0.5711,
+              "width": 0.0943,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3925,
+              "y": 0.6053,
+              "width": 0.2044,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "cs-shakersort-worst-case-upper-bound"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6552,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6552,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.203,
+            "y": 0.5882,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.203,
+              "y": 0.5882,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5711,
+            "width": 0.7721,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.1838,
+              "y": 0.5711,
+              "width": 0.1514,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3923,
+              "y": 0.586,
+              "width": 0.4942,
+              "height": 0.021
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6053,
+              "width": 0.4825,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Shakersort runs in O(n^{3/2} log^3 n) worst-case time for a certain sequence of increments, providing the first non-quadratic worst-case upper bound for Shakersort."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-sequential-stack-sort-average-case",
+    "name": "Average-Case Lower Bound for Sequential Stack Sorting",
+    "aliases": [
+      "Theorem 4 (Sequential Stack Sort)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Data Structures",
+      "Sorting Networks",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68Q30"
+    ],
+    "statement_summary": "Under the uniform distribution over permutations of n elements, at least (1/2) log n stacks are needed on average for sequential stack sort (matching the worst-case lower bound, while log n stacks suffice in the worst case).",
+    "originators": [
+      "Tao Jiang",
+      "Ming Li",
+      "Paul M. B. Vit\u00e1nyi"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Proved via a 2kn-bit encoding of the push/pop sequences across k stacks for an incompressible permutation \u03c0 with C(\u03c0 | n, P) \u2265 log n! - log n.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Average-Case Complexity of Parallel Stack Sorting"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[14] T. Jiang, M. Li, and P. Vitanyi, Average-case analysis of algorithms using Kolmogorov complexity, Journal of Computer Science and Technology, 15:5(2000), 402\u2013408.",
+        "authors": "T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 2000,
+        "title": "Average-case analysis of algorithms using Kolmogorov complexity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[27] R.E. Tarjan, Sorting using networks of queues and stacks, Journal of the ACM, 19(1972), 341\u2013346.",
+        "authors": "R. E. Tarjan",
+        "year": 1972,
+        "title": "Sorting using networks of queues and stacks",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5011,
+        "width": 0.772,
+        "height": 0.0386
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5011,
+          "width": 0.772,
+          "height": 0.0215
+        },
+        {
+          "x": 0.5724,
+          "y": 0.5113,
+          "width": 0.0135,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5209,
+          "width": 0.0867,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 4 On average (uniform distribution), at least 1/2 log n stacks are needed for sequential stack sort.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5044,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5044,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4544,
+            "width": 0.772,
+            "height": 0.0853
+          },
+          "rects": [
+            {
+              "x": 0.4551,
+              "y": 0.4544,
+              "width": 0.1182,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4715,
+              "width": 0.1025,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2201,
+              "y": 0.5011,
+              "width": 0.6663,
+              "height": 0.0215
+            },
+            {
+              "x": 0.5724,
+              "y": 0.5113,
+              "width": 0.0135,
+              "height": 0.0151
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5209,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Under the uniform distribution over permutations of n elements, at least (1/2) log n stacks are needed on average for sequential stack sort (matching the worst-case lower bound, while log n stacks suffice in the worst case)."
+        },
+        "resolution_details": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3269,
+            "y": 0.584,
+            "width": 0.2066,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3269,
+              "y": 0.584,
+              "width": 0.2066,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Proved via a 2kn-bit encoding of the push/pop sequences across k stacks for an incompressible permutation \u03c0 with C(\u03c0 | n, P) \u2265 log n! - log n."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-parallel-stack-sort-average-case",
+    "name": "Average-Case Complexity of Parallel Stack Sorting",
+    "aliases": [
+      "Theorems 5 and 6 (Parallel Stack Sort)",
+      "\u0398(\u221an) Parallel Stacks"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Data Structures",
+      "Combinatorics",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68Q30",
+      "05A05"
+    ],
+    "statement_summary": "Under the uniform distribution over permutations of n elements, \u0398(\u221an) parallel stacks are both necessary and sufficient on average to sort n elements (contrasting with the worst-case bound of n - 1 parallel stacks).",
+    "originators": [
+      "Tao Jiang",
+      "Ming Li",
+      "Paul M. B. Vit\u00e1nyi"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Theorem 5 proves the O(\u221an) upper bound via greedy Parallel-Stack-Sort and an incompressibility upper bound of e\u221an on the longest increasing subsequence of an incompressible permutation. Theorem 6 proves the \u03a9(\u221an) lower bound via a 2n log T-bit push/pop instruction encoding.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Average-Case Complexity of Parallel Queue Sorting",
+      "Longest Increasing Subsequence of a Random Permutation"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[14] T. Jiang, M. Li, and P. Vitanyi, Average-case analysis of algorithms using Kolmogorov complexity, Journal of Computer Science and Technology, 15:5(2000), 402\u2013408.",
+        "authors": "T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 2000,
+        "title": "Average-case analysis of algorithms using Kolmogorov complexity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[27] R.E. Tarjan, Sorting using networks of queues and stacks, Journal of the ACM, 19(1972), 341\u2013346.",
+        "authors": "R. E. Tarjan",
+        "year": 1972,
+        "title": "Sorting using networks of queues and stacks",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1431,
+        "width": 0.7712,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.6979,
+          "y": 0.1431,
+          "width": 0.1877,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1602,
+          "width": 0.5715,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The next two theorems show that on average, \u0398(\u221an) stacks are both necessary and sufficient.",
+      "fields": {
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2785,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2785,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-parallel-queue-sort-average-case",
+    "name": "Average-Case Complexity of Parallel Queue Sorting",
+    "aliases": [
+      "Theorems 7 and 8 (Parallel Queue Sort)",
+      "\u0398(\u221an) Parallel Queues"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Analysis of Algorithms",
+      "Data Structures",
+      "Combinatorics",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68P10",
+      "68Q30",
+      "05A05"
+    ],
+    "statement_summary": "Under the uniform distribution over permutations of n elements, \u0398(\u221an) parallel queues are both necessary and sufficient on average to sort n elements (contrasting with the worst-case bound of n parallel queues).",
+    "originators": [
+      "Tao Jiang",
+      "Ming Li",
+      "Paul M. B. Vit\u00e1nyi"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Theorem 7 proves the O(\u221an) upper bound using greedy Parallel-Queue-Sort and the e\u221an bound on the longest decreasing subsequence of an incompressible permutation. Theorem 8 proves the \u03a9(\u221an) lower bound analogously to Theorem 6 using enqueue/dequeue operations.",
+    "related_entries": [
+      "Incompressibility Method",
+      "Average-Case Complexity of Parallel Stack Sorting",
+      "Longest Increasing Subsequence of a Random Permutation"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[14] T. Jiang, M. Li, and P. Vitanyi, Average-case analysis of algorithms using Kolmogorov complexity, Journal of Computer Science and Technology, 15:5(2000), 402\u2013408.",
+        "authors": "T. Jiang, M. Li, P. Vit\u00e1nyi",
+        "year": 2000,
+        "title": "Average-case analysis of algorithms using Kolmogorov complexity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[27] R.E. Tarjan, Sorting using networks of queues and stacks, Journal of the ACM, 19(1972), 341\u2013346.",
+        "authors": "R. E. Tarjan",
+        "year": 1972,
+        "title": "Sorting using networks of queues and stacks",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.0999,
+        "width": 0.7711,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.5648,
+          "y": 0.0999,
+          "width": 0.3207,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.117,
+          "width": 0.4854,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "We show in the next two theorems that on average, \u0398(\u221an) queues are both necessary and sufficient.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2011,
+            "width": 0.0869,
+            "height": 0.0151
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2011,
+              "width": 0.0869,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-longest-increasing-subsequence-random-perm",
+    "name": "Longest Increasing Subsequence of a Random Permutation",
+    "aliases": [
+      "e\u221an Bound on LIS of Incompressible Permutations"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Combinatorics",
+      "Probability Theory",
+      "Algorithmic Information Theory",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "05A05",
+      "60C05",
+      "68Q30"
+    ],
+    "statement_summary": "A permutation \u03c0 of n elements that is compressible by at most log n bits (C(\u03c0 | n) \u2265 log n! - log n) cannot contain an increasing (or decreasing) subsequence of length longer than e\u221an. More precise asymptotics follow from the probabilistic and Plancherel-measure analyses of random Young tableaux.",
+    "originators": [
+      "J. F. C. Kingman",
+      "B. F. Logan",
+      "L. A. Shepp",
+      "S. V. Kerov",
+      "A. M. Vershik"
+    ],
+    "year_formulated": 1977,
+    "resolution_details": "Cited in Sections 6.2 and 6.3 via Kingman (1973), Logan and Shepp (1977), and Kerov and Versik (1977); a short elementary proof of the e\u221an upper bound is given inside the proof of Theorem 5 using Kolmogorov complexity.",
+    "related_entries": [
+      "Average-Case Complexity of Parallel Stack Sorting",
+      "Average-Case Complexity of Parallel Queue Sorting",
+      "Incompressibility Method"
+    ],
+    "source_paper_id": "0905.4452",
+    "source_paper_url": "https://arxiv.org/abs/0905.4452",
+    "primary_references": [
+      {
+        "citation_text": "[9] J.F.C. Kingman, The ergodic theory of subadditive stochastic processes, Ann. Probab. 1 (1973), 883-909.",
+        "authors": "J. F. C. Kingman",
+        "year": 1973,
+        "title": "The ergodic theory of subadditive stochastic processes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[17] B.F. Logan and L.A. Shepp, A variational problem for random Young tableaux, Advances in Math. 26 (1977), 206-222.",
+        "authors": "B. F. Logan, L. A. Shepp",
+        "year": 1977,
+        "title": "A variational problem for random Young tableaux",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[8] S.V. Kerov and A.M. Versik, Asymptotics of the Plancherel measure on symmetric group and the limiting form of the Young tableaux, Soviet Math. Dokl. 18 (1977), 527-531.",
+        "authors": "S. V. Kerov, A. M. Vershik",
+        "year": 1977,
+        "title": "Asymptotics of the Plancherel measure on symmetric group and the limiting form of the Young tableaux",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "0905.4452",
+      "arxiv": "0905.4452",
+      "file_path": "/home/peter/mathdb/data/downloads/0905.4452/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6376,
+        "width": 0.771,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2583,
+          "y": 0.6376,
+          "width": 0.6271,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6547,
+          "width": 0.6968,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Then we argue that \u03c0 cannot have an increasing subsequence of length longer than e\u221an, where e is the natural constant, since it is compressible by at most log n bits.",
+      "fields": {
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.3832,
+            "y": 0.2285,
+            "width": 0.0768,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3832,
+              "y": 0.2285,
+              "width": 0.0768,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

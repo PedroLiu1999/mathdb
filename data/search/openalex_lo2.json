@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "count": 366,
+    "db_response_time_ms": 540,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Godel incompleteness continuum hypothesis ZFC) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (Godel incompleteness continuum hypothesis ZFC) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Godel incompleteness continuum hypothesis ZFC",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Godel incompleteness continuum hypothesis ZFC,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W1571102086",
+      "doi": "https://doi.org/10.1017/cbo9781107360068",
+      "display_name": "Basic Category Theory",
+      "publication_year": 2014,
+      "cited_by_count": 624,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1612.09375",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1017/cbo9781107360068",
+        "doi": "https://doi.org/10.1017/cbo9781107360068",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1017/cbo9781107360068",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306462995",
+          "display_name": "Cambridge University Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1571102086",
+        "doi": "https://doi.org/10.1017/cbo9781107360068",
+        "mag": "1571102086",
+        "arxiv": "https://arxiv.org/abs/1612.09375",
+        "isbn": [
+          "9781107044241",
+          "9781107360068"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5047971691",
+            "display_name": "Tom Leinster",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Tom Leinster",
+          "raw_affiliation_strings": [
+            "University of Edinburgh"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Edinburgh",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1972672801",
+      "doi": "https://doi.org/10.1017/s1755020311000359",
+      "display_name": "THE SET-THEORETIC MULTIVERSE",
+      "publication_year": 2012,
+      "cited_by_count": 324,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B27885BC5F1D9860585F070B5DE1D53A/S1755020311000359a.pdf/div-class-title-the-set-theoretic-multiverse-div.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1017/s1755020311000359",
+        "doi": "https://doi.org/10.1017/s1755020311000359",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1017/s1755020311000359",
+        "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B27885BC5F1D9860585F070B5DE1D53A/S1755020311000359a.pdf/div-class-title-the-set-theoretic-multiverse-div.pdf",
+        "source": {
+          "id": "https://openalex.org/S24077076",
+          "display_name": "The Review of Symbolic Logic",
+          "issn_l": "1755-0211",
+          "issn": [
+            "1755-0211",
+            "1755-0203"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Review of Symbolic Logic",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1972672801",
+        "doi": "https://doi.org/10.1017/s1755020311000359",
+        "mag": "1972672801",
+        "arxiv": "https://arxiv.org/abs/1108.4223"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5078404862",
+            "display_name": "Joel David Hamkins",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9959-0500",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9959-0500"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I121847817",
+              "display_name": "The Graduate Center, CUNY",
+              "ror": "https://ror.org/00awd9g61",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I121847817"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I142393192",
+              "display_name": "College of Staten Island",
+              "ror": "https://ror.org/02p179j44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142393192"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I174216632",
+              "display_name": "City University of New York",
+              "ror": "https://ror.org/00453a208",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I174216632"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "JOEL DAVID HAMKINS",
+          "raw_affiliation_strings": [
+            "Department of Philosophy, New York University, Mathematics Program, The Graduate Center of The City University of New York, and Department of Mathematics, The College of Staten Island of CUNY"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Philosophy, New York University, Mathematics Program, The Graduate Center of The City University of New York, and Department of Mathematics, The College of Staten Island of CUNY",
+              "institution_ids": [
+                "https://openalex.org/I121847817",
+                "https://openalex.org/I142393192",
+                "https://openalex.org/I174216632",
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2576738953",
+      "doi": "https://doi.org/10.1073/pnas.85.18.6582",
+      "display_name": "Projective determinacy",
+      "publication_year": 1988,
+      "cited_by_count": 127,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.85.18.6582",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1073/pnas.85.18.6582",
+        "doi": "https://doi.org/10.1073/pnas.85.18.6582",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1073/pnas.85.18.6582",
+        "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.85.18.6582",
+        "source": {
+          "id": "https://openalex.org/S125754415",
+          "display_name": "Proceedings of the National Academy of Sciences",
+          "issn_l": "0027-8424",
+          "issn": [
+            "0027-8424",
+            "1091-6490"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320052",
+          "host_organization_name": "National Academy of Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320052"
+          ],
+          "host_organization_lineage_names": [
+            "National Academy of Sciences"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the National Academy of Sciences",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2576738953",
+        "doi": "https://doi.org/10.1073/pnas.85.18.6582",
+        "mag": "2576738953",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/16593978",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/282021"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5103334838",
+            "display_name": "Donald A. Martin",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Donald A. Martin",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of California at Los Angeles, Los Angeles, CA 90024"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of California at Los Angeles, Los Angeles, CA 90024",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5088247102",
+            "display_name": "John R. Steel",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5967-0699",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5967-0699",
+              "https://orcid.org/0000-0003-4908-7365"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John R. Steel",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of California at Los Angeles, Los Angeles, CA 90024"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of California at Los Angeles, Los Angeles, CA 90024",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2007577694",
+      "doi": "https://doi.org/10.2307/121032",
+      "display_name": "Finite Functions and the Necessary Use of Large Cardinals",
+      "publication_year": 1998,
+      "cited_by_count": 87,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/math/9811187",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.2307/121032",
+        "doi": "https://doi.org/10.2307/121032",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2307/121032",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S45918994",
+          "display_name": "Annals of Mathematics",
+          "issn_l": "0003-486X",
+          "issn": [
+            "0003-486X",
+            "1939-8980"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310316273",
+          "host_organization_name": "Princeton University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316273"
+          ],
+          "host_organization_lineage_names": [
+            "Princeton University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Annals of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2007577694",
+        "doi": "https://doi.org/10.2307/121032",
+        "mag": "2007577694",
+        "arxiv": "https://arxiv.org/abs/math/9811187"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5110350210",
+            "display_name": "Harvey M. Friedman",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Harvey M. Friedman",
+          "raw_affiliation_strings": [
+            ", e i+1 , . . . , e i+8r+10 , p, x",
+            ", e i+8r+8 , . "
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": ", e i+1 , . . . , e i+8r+10 , p, x",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": ", e i+8r+8 , . ",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3037201580",
+      "doi": "https://doi.org/10.1090/s0273-0979-03-00981-9",
+      "display_name": "Logical dreams",
+      "publication_year": 2003,
+      "cited_by_count": 64,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/2003-40-02/S0273-0979-03-00981-9/S0273-0979-03-00981-9.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0273-0979-03-00981-9",
+        "doi": "https://doi.org/10.1090/s0273-0979-03-00981-9",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0273-0979-03-00981-9",
+        "pdf_url": "https://www.ams.org/bull/2003-40-02/S0273-0979-03-00981-9/S0273-0979-03-00981-9.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3037201580",
+        "doi": "https://doi.org/10.1090/s0273-0979-03-00981-9",
+        "mag": "3037201580",
+        "arxiv": "https://arxiv.org/abs/math/0211398"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5024923217",
+            "display_name": "Saharon Shelah",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0462-3152",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0462-3152"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I197251160",
+              "display_name": "Hebrew University of Jerusalem",
+              "ror": "https://ror.org/03qxff017",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I197251160"
+              ]
+            }
+          ],
+          "countries": [
+            "IL",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Saharon Shelah",
+          "raw_affiliation_strings": [
+            "Institute of Mathematics, The Hebrew University, Jerusalem, Israel",
+            "Mathematics Department, Rutgers University-New Brunswick, Piscataway, New Jersey 08854-8019"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Mathematics, The Hebrew University, Jerusalem, Israel",
+              "institution_ids": [
+                "https://openalex.org/I197251160"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Mathematics Department, Rutgers University-New Brunswick, Piscataway, New Jersey 08854-8019",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2046051057",
+      "doi": "https://doi.org/10.1090/s0273-0979-1992-00261-6",
+      "display_name": "Cardinal arithmetic for skeptics",
+      "publication_year": 1992,
+      "cited_by_count": 61,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/1992-26-02/S0273-0979-1992-00261-6/S0273-0979-1992-00261-6.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0273-0979-1992-00261-6",
+        "doi": "https://doi.org/10.1090/s0273-0979-1992-00261-6",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0273-0979-1992-00261-6",
+        "pdf_url": "https://www.ams.org/bull/1992-26-02/S0273-0979-1992-00261-6/S0273-0979-1992-00261-6.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2046051057",
+        "doi": "https://doi.org/10.1090/s0273-0979-1992-00261-6",
+        "mag": "2046051057",
+        "arxiv": "https://arxiv.org/abs/math/9201251"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5024923217",
+            "display_name": "Saharon Shelah",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0462-3152",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0462-3152"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I197251160",
+              "display_name": "Hebrew University of Jerusalem",
+              "ror": "https://ror.org/03qxff017",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I197251160"
+              ]
+            }
+          ],
+          "countries": [
+            "IL",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Saharon Shelah",
+          "raw_affiliation_strings": [
+            "Mathematics Department , Hill Center , Busch Campus , Rutgers-The State University , New Brunswick , New Jersey 08903",
+            "Mathematics Department , The Hebrew University , Jerusalem , Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematics Department , Hill Center , Busch Campus , Rutgers-The State University , New Brunswick , New Jersey 08903",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Mathematics Department , The Hebrew University , Jerusalem , Israel",
+              "institution_ids": [
+                "https://openalex.org/I197251160"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7204883831",
+      "doi": "https://doi.org/10.33774/coe-2026-t91qw",
+      "display_name": "\u03c7\u2011Spectral Resolution of the Continuum Problem: A Unified Operator\u2011Spectral Framework Beyond ZFC",
+      "publication_year": 2026,
+      "cited_by_count": 57,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/6a9fe8a2810b9dcc82b7acda/original/spectral-resolution-of-the-continuum-problem-a-unified-operator-spectral-framework-beyond-zfc.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.33774/coe-2026-t91qw",
+        "doi": "https://doi.org/10.33774/coe-2026-t91qw",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.33774/coe-2026-t91qw",
+        "pdf_url": "https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/6a9fe8a2810b9dcc82b7acda/original/spectral-resolution-of-the-continuum-problem-a-unified-operator-spectral-framework-beyond-zfc.pdf",
+        "source": null,
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W7204883831",
+        "doi": "https://doi.org/10.33774/coe-2026-t91qw"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5147190751",
+            "display_name": "Anatolii Mukha",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-4614-6667",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-4614-6667"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Anatolii Mukha",
+          "raw_affiliation_strings": [
+            "Independent Researcher , retired person Kharkiv , Ukraine"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-4614-6667",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Independent Researcher , retired person Kharkiv , Ukraine",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1965300620",
+      "doi": "https://doi.org/10.1215/00294527-2835038",
+      "display_name": "Internal Categoricity in Arithmetic and Set Theory",
+      "publication_year": 2015,
+      "cited_by_count": 57,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://projecteuclid.org/journals/notre-dame-journal-of-formal-logic/volume-56/issue-1/Internal-Categoricity-in-Arithmetic-and-Set-Theory/10.1215/00294527-2835038.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1215/00294527-2835038",
+        "doi": "https://doi.org/10.1215/00294527-2835038",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1215/00294527-2835038",
+        "pdf_url": "https://projecteuclid.org/journals/notre-dame-journal-of-formal-logic/volume-56/issue-1/Internal-Categoricity-in-Arithmetic-and-Set-Theory/10.1215/00294527-2835038.pdf",
+        "source": {
+          "id": "https://openalex.org/S78544662",
+          "display_name": "Notre Dame Journal of Formal Logic",
+          "issn_l": "0029-4527",
+          "issn": [
+            "0029-4527",
+            "1939-0726"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "erih-plus",
+            "jufo-2",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310315698",
+          "host_organization_name": "Duke University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315698",
+            "https://openalex.org/P4310315572"
+          ],
+          "host_organization_lineage_names": [
+            "Duke University Press",
+            "Duke University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Notre Dame Journal of Formal Logic",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1965300620",
+        "doi": "https://doi.org/10.1215/00294527-2835038",
+        "mag": "1965300620"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067128079",
+            "display_name": "Jouko V\u00e4\u00e4n\u00e1nen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4356-7974",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4356-7974"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jouko V\u00e4\u00e4n\u00e4nen",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5100450972",
+            "display_name": "Tong Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8687-4208",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8687-4208",
+              "https://orcid.org/0009-0001-0260-8402"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tong Wang",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

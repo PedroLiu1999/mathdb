@@ -1,0 +1,3108 @@
+[
+  {
+    "entry_id": "an-connes-embedding-problem",
+    "name": "Connes Embedding Problem",
+    "aliases": [
+      "CEP",
+      "Connes' embedding conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Operator Algebras",
+      "Von Neumann Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Given any nonprincipal ultrafilter U on N, every separable tracial von Neumann algebra embeds (in a trace-preserving way) into the tracial ultrapower R^U of the hyperfinite II_1 factor R.",
+    "originators": [
+      "A. Connes"
+    ],
+    "year_formulated": 1976,
+    "resolution_details": "After remaining open for over 40 years, a negative solution was obtained as a corollary of MIP* = RE (Ji, Natarajan, Vidick, Wright, and Yuen [40], 2020), either via Kirchberg's QWEP problem and Tsirelson's problem or via the model-theoretic proof that the universal theory of R is not computable (Goldbring and Hart [33]).",
+    "related_entries": [
+      "Kirchberg's QWEP Problem",
+      "Tsirelson's Problem",
+      "MIP* = RE",
+      "Microstates Conjecture",
+      "Uncomputability of the Universal Theory of R"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "A. Connes. Classification of injective factors. Cases II_1, II_inf, III_lambda, lambda != 1. Ann. of Math. 74 (1976), 73\u2013115.",
+        "authors": "A. Connes",
+        "year": 1976,
+        "title": "Classification of injective factors. Cases II_1, II_inf, III_lambda, lambda != 1",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Z. Ji, A. Natarajan, T. Vidick, J. Wright and H. Yuen, MIP* = RE, preprint, arxiv 2001.04383.",
+        "authors": "Z. Ji, A. Natarajan, T. Vidick, J. Wright, and H. Yuen",
+        "year": 2020,
+        "title": "MIP* = RE",
+        "doi_or_arxiv": "arXiv:2001.04383",
+        "role": "disproof"
+      },
+      {
+        "citation_text": "G. Pisier. Tensor products of C*-algebras and operator spaces: The Connes-Kirchberg Problem. Cambridge University Press (2020).",
+        "authors": "G. Pisier",
+        "year": 2020,
+        "title": "Tensor products of C*-algebras and operator spaces: The Connes-Kirchberg Problem",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1585,
+        "y": 0.3951,
+        "width": 0.6829,
+        "height": 0.0585
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.3951,
+          "width": 0.6829,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4131,
+          "width": 0.6765,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4312,
+          "width": 0.4029,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Connes Embedding Problem: Given any nonprincipal ultrafilter U on N, every separable tracial von Neumann algebra embeds into RU, that is, admits a trace-preserving injective *-homomorphism into RU.",
+      "fields": {
+        "name": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1585,
+            "y": 0.3951,
+            "width": 0.2677,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.3951,
+              "width": 0.2677,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Connes Embedding Problem"
+        },
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.5832,
+            "y": 0.5657,
+            "width": 0.0971,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.5832,
+              "y": 0.5657,
+              "width": 0.0971,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-microstates-conjecture",
+    "name": "Microstates Conjecture",
+    "aliases": [
+      "Free entropy nonnegativity formulation of CEP"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Free Probability",
+      "Operator Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For any tracial von Neumann algebra (M, tau), any finite collection p_1, ..., p_m of *-polynomials in n noncommuting variables, any a_1, ..., a_n in the operator norm unit ball of M, and any epsilon > 0, there exist k in N and b_1, ..., b_n in the unit ball of M_k(C) such that |tau(p_i(a)) - tr(p_i(b))| < epsilon for all i. Equivalently, every tuple of self-adjoint elements in a tracial von Neumann algebra has nonnegative Voiculescu free entropy.",
+    "originators": [
+      "D. Voiculescu"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Equivalent to the Connes Embedding Problem (since CEP is equivalent to every separable tracial von Neumann algebra embedding into a nonprincipal ultraproduct of matrix algebras), and therefore disproved by MIP* = RE.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Moment Approximation Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "D. Voiculescu. Free entropy. Bulletin of the London Mathematical Society 34 (2002), 257-278.",
+        "authors": "D. Voiculescu",
+        "year": 2002,
+        "title": "Free entropy",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1585,
+        "y": 0.3804,
+        "width": 0.6829,
+        "height": 0.04
+      },
+      "rects": [
+        {
+          "x": 0.385,
+          "y": 0.3804,
+          "width": 0.4564,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.398,
+          "width": 0.6567,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Thus, CEP is equivalent to all tuples of self-adjoint elements in tracial von Neumann algebras having nonnegative free entropy."
+    }
+  },
+  {
+    "entry_id": "an-hyperlinear-groups-problem",
+    "name": "Hyperlinear Groups Problem (and Sofic Groups Problem)",
+    "aliases": [
+      "Is every group hyperlinear?",
+      "CEP for group von Neumann algebras"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Operator Algebras",
+      "Geometric Group Theory",
+      "math.OA",
+      "math.GR"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A countable discrete group G is hyperlinear if every finite subset admits approximately injective approximate homomorphisms into unitary groups U_n with the normalized Hilbert-Schmidt metric. Radulescu showed G is hyperlinear if and only if its group von Neumann algebra L(G) embeds into R^U. It remains open whether every group is hyperlinear (or sofic).",
+    "originators": [
+      "F. Radulescu"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Even though the full Connes Embedding Problem is false, there is still no known example of a non-hyperlinear (or non-sofic) group.",
+    "related_entries": [
+      "Connes Embedding Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "F. Radulescu. The von Neumann algebra of the non-residually finite Baumslag group <a, b | ab^3 a^{-1} = b^2> embeds into R^omega. arXiv 0004172.",
+        "authors": "F. Radulescu",
+        "year": 2000,
+        "title": "The von Neumann algebra of the non-residually finite Baumslag group <a, b | ab^3 a^{-1} = b^2> embeds into R^omega",
+        "doi_or_arxiv": "arXiv:0004172",
+        "role": "origin"
+      },
+      {
+        "citation_text": "V. Capraro and M. Lupini. Introduction to Sofic and Hyperlinear groups and Connes' embedding conjecture. Lecture notes in Mathematics 2136 (2015), Springer International Publishing.",
+        "authors": "V. Capraro and M. Lupini",
+        "year": 2015,
+        "title": "Introduction to Sofic and Hyperlinear groups and Connes' embedding conjecture",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1585,
+        "y": 0.1434,
+        "width": 0.6831,
+        "height": 0.0577
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.1434,
+          "width": 0.6831,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.161,
+          "width": 0.683,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.1788,
+          "width": 0.4061,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Interestingly enough, even though we now know that CEP is false, we still do not know if its special case for group von Neumann algebras holds, that is, we still do not know if every group is hyperlinear.",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.3865,
+            "y": 0.8478,
+            "width": 0.0846,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.3865,
+              "y": 0.8478,
+              "width": 0.0846,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-ando-haagerup-winslow-type-iii-cep",
+    "name": "Type III Reformulation of the Connes Embedding Problem",
+    "aliases": [
+      "Ando-Haagerup-Winslow theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The Connes Embedding Problem is equivalent to the assertion that every separably acting von Neumann algebra embeds with expectation into the Ocneanu ultrapower R_inf^U of the unique hyperfinite type III_1 Araki-Woods factor R_inf.",
+    "originators": [
+      "H. Ando",
+      "U. Haagerup",
+      "C. Winslow"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Equivalence proved by Ando, Haagerup, and Winslow [2] (2016); by the failure of CEP, not every separably acting von Neumann algebra embeds with expectation into R_inf^U.",
+    "related_entries": [
+      "Connes Embedding Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "H. Ando, U. Haagerup, C. Winsl\u00f8ow. Ultraproducts, QWEP von Neumann algebras, and the Effros-Mar\u00e9chal topology. J. Reine Angew. Math. 715 (2016), 231\u2013250.",
+        "authors": "H. Ando, U. Haagerup, and C. Winslow",
+        "year": 2016,
+        "title": "Ultraproducts, QWEP von Neumann algebras, and the Effros-Mar\u00e9chal topology",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1585,
+        "y": 0.3841,
+        "width": 0.683,
+        "height": 0.0672
+      },
+      "rects": [
+        {
+          "x": 0.6783,
+          "y": 0.3841,
+          "width": 0.1632,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4016,
+          "width": 0.6828,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4197,
+          "width": 0.6444,
+          "height": 0.0316
+        }
+      ],
+      "target_text": "The main result of [2] states that CEP is equivalent to the assertion that every separably acting von Neumann algebra embeds with expectation into the Ocneanu ultrapower RU 8.",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7951,
+            "width": 0.6763,
+            "height": 0.04
+          },
+          "rects": [
+            {
+              "x": 0.801,
+              "y": 0.7951,
+              "width": 0.0337,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.8127,
+              "width": 0.0514,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-helton-mccullough-positivstellensatz",
+    "name": "Helton-McCullough Noncommutative Positivstellensatz",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Noncommutative Real Algebraic Geometry",
+      "Operator Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a noncommutative polynomial f in R<X_1,...,X_n> satisfies f(A_1,...,A_n) >= 0 for all self-adjoint matrices A_1,...,A_n in M_m(R) of operator norm at most 1 and all m in N, then for every epsilon > 0, f + epsilon belongs to the quadratic module generated by 1 - X_i^2 (i = 1,...,n).",
+    "originators": [
+      "J. Helton",
+      "S. McCullough"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Proved by Helton and McCullough [37] (2004).",
+    "related_entries": [
+      "Tracial Positivstellensatz (Klep-Schweighofer Equivalence)"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "J. Helton and S. McCullough. A positivstellensatz for non-commutative polynomials. Transactions of the American Mathematical Society 356 (2004), 3721-3737.",
+        "authors": "J. Helton and S. McCullough",
+        "year": 2004,
+        "title": "A positivstellensatz for non-commutative polynomials",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "E. Artin. \u00dcber die Zerlegung definiter Funktionen in Quadrate. Abh. Math. Sem. Univ. Hamburg 5 (1927), 100\u2013115.",
+        "authors": "E. Artin",
+        "year": 1927,
+        "title": "\u00dcber die Zerlegung definiter Funktionen in Quadrate",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1585,
+        "y": 0.2744,
+        "width": 0.6831,
+        "height": 0.0778
+      },
+      "rects": [
+        {
+          "x": 0.775,
+          "y": 0.2744,
+          "width": 0.0665,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.2919,
+          "width": 0.6831,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3098,
+          "width": 0.6831,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3278,
+          "width": 0.3579,
+          "height": 0.0224
+        },
+        {
+          "x": 0.3859,
+          "y": 0.3376,
+          "width": 0.0112,
+          "height": 0.0146
+        }
+      ],
+      "target_text": "Then a theorem of Helton and McCullough [37] tells us that there is a good reason for this kind of positivity, namely that, for all \u01eb \u2208 R >0, f + \u01eb belongs to the quadratic module generated by 1 \u2212 X 2 i, i = 1, . . . , n.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.635,
+            "y": 0.2215,
+            "width": 0.0836,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.635,
+              "y": 0.2215,
+              "width": 0.0836,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.7458,
+            "y": 0.2744,
+            "width": 0.0255,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.7458,
+              "y": 0.2744,
+              "width": 0.0255,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "If a noncommutative polynomial f in R<X_1,...,X_n> satisfies f(A_1,...,A_n) >= 0 for all self-adjoint matrices A_1,...,A_n in M_m(R) of operator norm at most 1 and all m in N, then for every epsilon > 0, f + epsilon belongs to the quadratic module generated by 1 - X_i^2 (i = 1,...,n)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-tracial-positivstellensatz",
+    "name": "Tracial Positivstellensatz (Klep-Schweighofer Equivalence)",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Noncommutative Real Algebraic Geometry",
+      "Operator Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a noncommutative polynomial f in R<X_1,...,X_n> is trace positive (tr(f(A_1,...,A_n)) >= 0 for all contractive self-adjoint real matrices A_i), then for every epsilon > 0, f + epsilon differs from an element of the quadratic module generated by 1 - X_i^2 by a finite sum of commutators.",
+    "originators": [
+      "I. Klep",
+      "M. Schweighofer"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Shown to be equivalent to the Connes Embedding Problem by Klep and Schweighofer [46] (2008), and therefore disproved by MIP* = RE.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Helton-McCullough Noncommutative Positivstellensatz"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Klep and M. Schweighofer. Connes' embedding conjecture and sums of Hermitian squares. Adv. Math. 217 (2008), 1816-1837.",
+        "authors": "I. Klep and M. Schweighofer",
+        "year": 2008,
+        "title": "Connes' embedding conjecture and sums of Hermitian squares",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6178,
+        "width": 0.6829,
+        "height": 0.0576
+      },
+      "rects": [
+        {
+          "x": 0.3732,
+          "y": 0.6178,
+          "width": 0.4618,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6354,
+          "width": 0.6829,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.653,
+          "width": 0.3885,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "It turns out that this tracial version of the Positivstellenzats from the previous paragraph is actually equivalent to the CEP, a result proven by Klep and Schweighofer in in [46]."
+    }
+  },
+  {
+    "entry_id": "an-gelfand-naimark-theorem",
+    "name": "Gelfand-Naimark Theorem and Gelfand Duality",
+    "aliases": [
+      "Gelfand-Naimark theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Functional Analysis",
+      "C*-algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Every abstract C*-algebra is isomorphic to a concrete C*-algebra (i.e., admits a faithful representation on a Hilbert space). For unital commutative C*-algebras, Gelfand duality gives a dual equivalence of categories with compact Hausdorff spaces via X |-> C(X).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Foundational theorem of C*-algebra theory.",
+    "related_entries": [
+      "Stinespring Dilation Theorem",
+      "Von Neumann Bicommutant Theorem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1585,
+        "y": 0.2818,
+        "width": 0.6831,
+        "height": 0.0577
+      },
+      "rects": [
+        {
+          "x": 0.6285,
+          "y": 0.2818,
+          "width": 0.2128,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.2994,
+          "width": 0.6831,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3171,
+          "width": 0.4049,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "On the other hand, the Gelfand-Naimark theorem states that every abstract C*-algebra is isomorphic (as abstract C*-algebras) to a concrete C*-algebra.",
+      "fields": {
+        "entry_id": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1585,
+            "y": 0.2818,
+            "width": 0.2834,
+            "height": 0.0401
+          },
+          "rects": [
+            {
+              "x": 0.4142,
+              "y": 0.2818,
+              "width": 0.0277,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.3013,
+              "width": 0.2109,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "an-gelfand-naimark-theorem"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3007,
+            "y": 0.3013,
+            "width": 0.0688,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.3007,
+              "y": 0.3013,
+              "width": 0.0688,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3608,
+            "y": 0.7525,
+            "width": 0.119,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.3608,
+              "y": 0.7525,
+              "width": 0.0283,
+              "height": 0.0224
+            },
+            {
+              "x": 0.463,
+              "y": 0.755,
+              "width": 0.0168,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "Every abstract C*-algebra is isomorphic to a concrete C*-algebra (i.e., admits a faithful representation on a Hilbert space). For unital commutative C*-algebras, Gelfand duality gives a dual equivalence of categories with compact Hausdorff spaces via X |-> C(X)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-stinespring-dilation-theorem",
+    "name": "Stinespring Dilation Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Operator Algebras",
+      "Functional Analysis",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Every unital completely positive (ucp) map phi : A -> B(H) arises as phi(a) = V* pi(a) V for some Hilbert space K, representation pi : A -> B(K), and isometry V : H -> K. In particular, ucp maps are completely contractive.",
+    "originators": [
+      "W. Stinespring"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Classical foundational theorem; Naimark dilation is a special case used to replace POVMs with PVMs.",
+    "related_entries": [
+      "Gelfand-Naimark Theorem and Gelfand Duality",
+      "Kirchberg's QWEP Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1585,
+        "y": 0.8303,
+        "width": 0.6831,
+        "height": 0.0577
+      },
+      "rects": [
+        {
+          "x": 0.2273,
+          "y": 0.8303,
+          "width": 0.5367,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.8478,
+          "width": 0.6831,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.8656,
+          "width": 0.2369,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "The Stinespring dilation theorem says that all ucp maps \u03c6 : A \u2192 B(H) arise in this way. A particular consequence of this theorem is that ucp maps are completely contractive.",
+      "fields": {
+        "name": {
+          "page_number": 14,
+          "box": {
+            "x": 0.265,
+            "y": 0.8303,
+            "width": 0.2538,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.265,
+              "y": 0.8303,
+              "width": 0.2538,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Stinespring Dilation Theorem"
+        },
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.4401,
+            "y": 0.8303,
+            "width": 0.0787,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.4401,
+              "y": 0.8303,
+              "width": 0.0787,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-von-neumann-bicommutant-theorem",
+    "name": "Von Neumann Bicommutant Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "Functional Analysis",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For any unital *-subalgebra A of B(H), its bicommutant A'' coincides with its closure in both the weak operator topology (WOT) and the strong operator topology (SOT). Thus a unital *-subalgebra M of B(H) is a von Neumann algebra iff M = M''.",
+    "originators": [
+      "J. von Neumann"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Foundational theorem of von Neumann algebra theory.",
+    "related_entries": [
+      "Murray-von Neumann Classification of Factors"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1585,
+        "y": 0.7774,
+        "width": 0.683,
+        "height": 0.0753
+      },
+      "rects": [
+        {
+          "x": 0.5742,
+          "y": 0.7774,
+          "width": 0.2672,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.7951,
+          "width": 0.441,
+          "height": 0.0224
+        },
+        {
+          "x": 0.6509,
+          "y": 0.795,
+          "width": 0.1903,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1585,
+          "y": 0.8127,
+          "width": 0.1854,
+          "height": 0.0224
+        },
+        {
+          "x": 0.4011,
+          "y": 0.8127,
+          "width": 0.4404,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.8303,
+          "width": 0.1471,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "von Neumann\u2019s bicommutant theorem states that for any unital *-subalgebra A of B(H), A2 coincides with the WOT-closure of A in B(H); this common algebra is the von Neumann algebra generated by A.",
+      "fields": {
+        "entry_id": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7069,
+            "width": 0.3176,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.7069,
+              "width": 0.3176,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "an-von-neumann-bicommutant-theorem"
+        },
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7069,
+            "width": 0.3176,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.7069,
+              "width": 0.3176,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Von Neumann Bicommutant Theorem"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.4073,
+            "y": 0.7087,
+            "width": 0.0688,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.4073,
+              "y": 0.7087,
+              "width": 0.0688,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7087,
+            "width": 0.6334,
+            "height": 0.0384
+          },
+          "rects": [
+            {
+              "x": 0.4073,
+              "y": 0.7087,
+              "width": 0.0688,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1585,
+              "y": 0.7247,
+              "width": 0.0238,
+              "height": 0.0224
+            },
+            {
+              "x": 0.2446,
+              "y": 0.7247,
+              "width": 0.1961,
+              "height": 0.0224
+            },
+            {
+              "x": 0.7258,
+              "y": 0.7247,
+              "width": 0.0661,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Foundational theorem of von Neumann algebra theory."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-murray-von-neumann-factor-classification",
+    "name": "Murray-von Neumann Classification of Factors and Uniqueness of R",
+    "aliases": [
+      "Type I, II, III factor classification",
+      "Hyperfinite II_1 factor"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Factors (von Neumann algebras with trivial center C\u00b71) divide into types I_n, I_inf, II_1, II_inf, and III_lambda (lambda in [0,1]). Murray and von Neumann showed there is a unique separable hyperfinite II_1 factor R, whose trace takes all values in [0,1] on projections.",
+    "originators": [
+      "F. Murray",
+      "J. von Neumann"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Foundational framework for operator algebras.",
+    "related_entries": [
+      "Connes' Classification of Injective Factors",
+      "Connes Embedding Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1585,
+        "y": 0.3562,
+        "width": 0.6828,
+        "height": 0.0404
+      },
+      "rects": [
+        {
+          "x": 0.6954,
+          "y": 0.3562,
+          "width": 0.1459,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3738,
+          "width": 0.6163,
+          "height": 0.0228
+        }
+      ],
+      "target_text": "Murray and von Neumann showed that there is a unique separable hyperfinite II1 factor.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1585,
+            "y": 0.3386,
+            "width": 0.6828,
+            "height": 0.0576
+          },
+          "rects": [
+            {
+              "x": 0.6669,
+              "y": 0.3386,
+              "width": 0.0277,
+              "height": 0.0224
+            },
+            {
+              "x": 0.6954,
+              "y": 0.3562,
+              "width": 0.1459,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.3738,
+              "width": 0.0934,
+              "height": 0.0224
+            },
+            {
+              "x": 0.7156,
+              "y": 0.3738,
+              "width": 0.0593,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "an-murray-von-neumann-factor-classification"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-connes-injective-hyperfinite-theorem",
+    "name": "Connes' Classification of Injective Factors",
+    "aliases": [
+      "Equivalence of injectivity and hyperfiniteness for II_1 factors"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Any separable injective II_1 factor is hyperfinite and hence isomorphic to the hyperfinite II_1 factor R. In particular, all ICC amenable groups have group von Neumann algebra isomorphic to R.",
+    "originators": [
+      "A. Connes"
+    ],
+    "year_formulated": 1976,
+    "resolution_details": "Proved by Alain Connes in his landmark 1976 paper [16] (which also gave rise to the Connes Embedding Problem).",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Murray-von Neumann Classification of Factors and Uniqueness of R"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "A. Connes. Classification of injective factors. Cases II_1, II_inf, III_lambda, lambda != 1. Ann. of Math. 74 (1976), 73\u2013115.",
+        "authors": "A. Connes",
+        "year": 1976,
+        "title": "Classification of injective factors. Cases II_1, II_inf, III_lambda, lambda != 1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1585,
+        "y": 0.4381,
+        "width": 0.683,
+        "height": 0.0752
+      },
+      "rects": [
+        {
+          "x": 0.6142,
+          "y": 0.4381,
+          "width": 0.2272,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4557,
+          "width": 0.683,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4733,
+          "width": 0.677,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4909,
+          "width": 0.0879,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "The extremely deep work of Connes in [16], where the CEP originally comes from, proved the converse, namely any separable injective II1 factor must be hyperfinite, and thus isomorphic to R.",
+      "fields": {
+        "status": {
+          "page_number": 31,
+          "box": {
+            "x": 0.656,
+            "y": 0.4557,
+            "width": 0.0677,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.656,
+              "y": 0.4557,
+              "width": 0.0677,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-kirchberg-nuclear-pair-theorem",
+    "name": "Kirchberg's Nuclear Pair Theorem",
+    "aliases": [
+      "Theorem 3.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "C*-algebras",
+      "Operator Spaces",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "(C*(F_inf), B(H)) is a nuclear pair, i.e., there is a unique C*-norm on the algebraic tensor product C*(F_inf) \u2299 B(H) even though neither factor is nuclear.",
+    "originators": [
+      "E. Kirchberg"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Proved by Kirchberg [45] (1993); leads to the characterization that A has WEP iff (A, C*(F_inf)) is a nuclear pair (Theorem 3.2).",
+    "related_entries": [
+      "Kirchberg's QWEP Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "E. Kirchberg. On nonsemisplit extensions, tensor products and exactness of group C*-algebras, Invent. Math. 112 (1993), 449\u2013489.",
+        "authors": "E. Kirchberg",
+        "year": 1993,
+        "title": "On nonsemisplit extensions, tensor products and exactness of group C*-algebras",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 28,
+      "box": {
+        "x": 0.1585,
+        "y": 0.271,
+        "width": 0.4108,
+        "height": 0.0582
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.271,
+          "width": 0.1212,
+          "height": 0.0203
+        },
+        {
+          "x": 0.4193,
+          "y": 0.271,
+          "width": 0.1365,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3068,
+          "width": 0.4108,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Theorem 3.1. (C*(F8), B(H)) is a nuclear pair. Note that neither of these algebras are nuclear.",
+      "fields": {
+        "entry_id": {
+          "page_number": 28,
+          "box": {
+            "x": 0.1585,
+            "y": 0.2391,
+            "width": 0.3973,
+            "height": 0.0525
+          },
+          "rects": [
+            {
+              "x": 0.3828,
+              "y": 0.2391,
+              "width": 0.0925,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.271,
+              "width": 0.0868,
+              "height": 0.0203
+            },
+            {
+              "x": 0.4508,
+              "y": 0.271,
+              "width": 0.1049,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "an-kirchberg-nuclear-pair-theorem"
+        },
+        "name": {
+          "page_number": 28,
+          "box": {
+            "x": 0.1585,
+            "y": 0.271,
+            "width": 0.6829,
+            "height": 0.0758
+          },
+          "rects": [
+            {
+              "x": 0.4508,
+              "y": 0.271,
+              "width": 0.1049,
+              "height": 0.0205
+            },
+            {
+              "x": 0.7356,
+              "y": 0.3068,
+              "width": 0.1058,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.3244,
+              "width": 0.0787,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Kirchberg's Nuclear Pair Theorem"
+        },
+        "entry_type": {
+          "page_number": 28,
+          "box": {
+            "x": 0.1585,
+            "y": 0.271,
+            "width": 0.0868,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.271,
+              "width": 0.0868,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-kirchbergs-qwep-problem",
+    "name": "Kirchberg's QWEP Problem",
+    "aliases": [
+      "Theorem 3.3",
+      "QWEP conjecture",
+      "LLP implies WEP"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "C*-algebras",
+      "Operator Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Equivalently: (1) C*(F_inf) has the weak expectation property (WEP); (2) for some (equiv. any) k >= 2 or k = inf, (C*(F_k), C*(F_k)) is a nuclear pair; (3) every separable C*-algebra is a quotient of a C*-algebra with WEP (has the QWEP); (4) LLP implies WEP.",
+    "originators": [
+      "E. Kirchberg"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Shown by Kirchberg [45] to be equivalent to CEP. Refuted via the chain MIP* = RE => negative solution to Tsirelson's problem => negative solution to QWEP => negative solution to CEP.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Tsirelson's Problem",
+      "Kirchberg's Nuclear Pair Theorem",
+      "MIP* = RE"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "E. Kirchberg. On nonsemisplit extensions, tensor products and exactness of group C*-algebras, Invent. Math. 112 (1993), 449\u2013489.",
+        "authors": "E. Kirchberg",
+        "year": 1993,
+        "title": "On nonsemisplit extensions, tensor products and exactness of group C*-algebras",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Ozawa. About the QWEP conjecture. International Journal of Mathematics 15 (2004), 501-530.",
+        "authors": "N. Ozawa",
+        "year": 2004,
+        "title": "About the QWEP conjecture",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "T. Fritz. Tsirelson's problem and Kirchberg's conjecture. Reviews in Mathematical Physics, 24 (2012), 1250012.",
+        "authors": "T. Fritz",
+        "year": 2012,
+        "title": "Tsirelson's problem and Kirchberg's conjecture",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6995,
+        "width": 0.6832,
+        "height": 0.0224
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.6995,
+          "width": 0.6832,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Any of the above equivalent statements is known as Kirchberg\u2019s QWEP problem.",
+      "fields": {
+        "name": {
+          "page_number": 30,
+          "box": {
+            "x": 0.611,
+            "y": 0.6995,
+            "width": 0.2306,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.611,
+              "y": 0.6995,
+              "width": 0.2306,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Kirchberg's QWEP Problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-tsirelsons-problem",
+    "name": "Tsirelson's Problem",
+    "aliases": [
+      "C_{qa}(k,n) = C_{qc}(k,n)"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Quantum Information Theory",
+      "Operator Algebras",
+      "math.OA",
+      "quant-ph"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Asks whether the closure C_{qa}(k,n) of quantum spatial correlations C_{qs}(k,n) equals the set C_{qc}(k,n) of quantum commuting correlations for all numbers of questions k and answers n (equivalently, val*(G) = val_{co}(G) for all nonlocal games G).",
+    "originators": [
+      "B. Tsirelson"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Connected to QWEP/CEP by Fritz [26], Junge et al. [42], and Ozawa [48]. Disproved by MIP* = RE [40] using effective upper bounds on operator norms in universal group C*-algebras (Fritz-Netzer-Thom [27]), or via the continuous-logic Completeness Theorem (Goldbring-Hart [33]), which even shows C_{qa}^s(k,n) != C_{qc}^s(k,n).",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Kirchberg's QWEP Problem",
+      "MIP* = RE",
+      "Slofstra's Nonclosure of Quantum Spatial Correlations"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "B. Tsirelson. Some results and problems on quantum Bell-type inequalities, Hadronic J. Suppl. 8 (1993), 329-345.",
+        "authors": "B. Tsirelson",
+        "year": 1993,
+        "title": "Some results and problems on quantum Bell-type inequalities",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Junge, M. Navascues, C. Palazuelos, D. Perez-Garcia, V. Scholz, and R. Werner. Connes' embedding problem and Tsirelson's problem. Journal of Mathematical Physics, 52 (2011), 012102.",
+        "authors": "M. Junge, M. Navascues, C. Palazuelos, D. Perez-Garcia, V. Scholz, and R. Werner",
+        "year": 2011,
+        "title": "Connes' embedding problem and Tsirelson's problem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "T. Fritz, T. Netzer and A. Thom. Can you compute the operator norm? Proc. of the AMS, 142 (2014), 4265\u20134276.",
+        "authors": "T. Fritz, T. Netzer, and A. Thom",
+        "year": 2014,
+        "title": "Can you compute the operator norm?",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.1585,
+        "y": 0.2939,
+        "width": 0.6827,
+        "height": 0.0402
+      },
+      "rects": [
+        {
+          "x": 0.5501,
+          "y": 0.2939,
+          "width": 0.2911,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.3116,
+          "width": 0.3436,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Boris Tsirelson claimed (without proof) that equality holds for all pk, nq.",
+      "fields": {
+        "name": {
+          "page_number": 51,
+          "box": {
+            "x": 0.1585,
+            "y": 0.6281,
+            "width": 0.1734,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.6281,
+              "width": 0.1734,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "Tsirelson's Problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-slofstra-nonclosure-quantum-correlations",
+    "name": "Slofstra's Nonclosure Theorem for Quantum Spatial Correlations",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Quantum Information Theory",
+      "Operator Algebras",
+      "quant-ph",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "There exists a pair (k, n) for which the set C_{qs}(k,n) of quantum spatial correlations is not closed, i.e., C_{qs}(k,n) is a proper subset of C_{qa}(k,n) (and in particular C_{qs}(k,n) != C_{qc}(k,n)).",
+    "originators": [
+      "W. Slofstra"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Proved by Slofstra [56] (2019), refuting Tsirelson's original unproved claim.",
+    "related_entries": [
+      "Tsirelson's Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "W. Slofstra. The set of quantum correlations is not closed. Forum Math. Pi 7 (2019).",
+        "authors": "W. Slofstra",
+        "year": 2019,
+        "title": "The set of quantum correlations is not closed",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.1585,
+        "y": 0.4018,
+        "width": 0.683,
+        "height": 0.1005
+      },
+      "rects": [
+        {
+          "x": 0.3199,
+          "y": 0.4018,
+          "width": 0.5216,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4194,
+          "width": 0.3262,
+          "height": 0.0224
+        },
+        {
+          "x": 0.535,
+          "y": 0.4194,
+          "width": 0.0856,
+          "height": 0.0224
+        },
+        {
+          "x": 0.8018,
+          "y": 0.4194,
+          "width": 0.0396,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4369,
+          "width": 0.3688,
+          "height": 0.0224
+        },
+        {
+          "x": 0.6069,
+          "y": 0.4369,
+          "width": 0.2346,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4547,
+          "width": 0.0699,
+          "height": 0.0224
+        },
+        {
+          "x": 0.2789,
+          "y": 0.4547,
+          "width": 0.0893,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1895,
+          "y": 0.4798,
+          "width": 0.0163,
+          "height": 0.0224
+        },
+        {
+          "x": 0.3999,
+          "y": 0.4822,
+          "width": 0.0176,
+          "height": 0.0193
+        },
+        {
+          "x": 0.5028,
+          "y": 0.4798,
+          "width": 0.0575,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Incidentally, in [56] Slofstra showed that Tsirelson\u2019s original claim was false, that is, there is a pair (k, n) such that Cqs(k, n) \u2260 Cqc(k, n) and even strengthened this result to show that Cqs(k, n) need not be closed, that is, there is (k, n) for which Cqs(k, n) \u228a Cqa(k, n)."
+    }
+  },
+  {
+    "entry_id": "an-mip-star-equals-re",
+    "name": "MIP* = RE",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Quantum Complexity Theory",
+      "Operator Algebras",
+      "quant-ph",
+      "cs.CC",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The class MIP* of languages verifiable by a polynomial-time classical verifier interacting with two noncommunicating provers sharing quantum entanglement coincides with RE (recursively enumerable languages). Equivalently, there is an effective reduction M |-> G_M from Turing machines to nonlocal games such that if M halts then val*(G_M) = 1 (even sval*(G_M) = 1), and if M does not halt then val*(G_M) <= 1/2.",
+    "originators": [
+      "Z. Ji",
+      "A. Natarajan",
+      "T. Vidick",
+      "J. Wright",
+      "H. Yuen"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved by Ji, Natarajan, Vidick, Wright, and Yuen [40] (2020), resolving Tsirelson's problem, Kirchberg's QWEP problem, and the Connes Embedding Problem negatively.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Kirchberg's QWEP Problem",
+      "Tsirelson's Problem",
+      "Uncomputability of the Universal Theory of R"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "Z. Ji, A. Natarajan, T. Vidick, J. Wright and H. Yuen, MIP* = RE, preprint, arxiv 2001.04383.",
+        "authors": "Z. Ji, A. Natarajan, T. Vidick, J. Wright, and H. Yuen",
+        "year": 2020,
+        "title": "MIP* = RE",
+        "doi_or_arxiv": "arXiv:2001.04383",
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. Ito and T. Vidick. A multi-prover interactive proof for NEXP sound against entangled provers. In 2012 IEEE 53rd Annual Symposium on Foundations of Computer Science, pages 243\u2013252. IEEE, 2012.",
+        "authors": "T. Ito and T. Vidick",
+        "year": 2012,
+        "title": "A multi-prover interactive proof for NEXP sound against entangled provers",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "A. Natarajan and J. Wright. NEEXP subseteq MIP*. arXiv preprint arXiv:1904.05870v3, 2019.",
+        "authors": "A. Natarajan and J. Wright",
+        "year": 2019,
+        "title": "NEEXP subseteq MIP*",
+        "doi_or_arxiv": "arXiv:1904.05870v3",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.1585,
+        "y": 0.3983,
+        "width": 0.6831,
+        "height": 0.0402
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.3983,
+          "width": 0.6831,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4149,
+          "width": 0.1931,
+          "height": 0.0236
+        }
+      ],
+      "target_text": "The amazing fact proven in [40] is that this upper bound is actually tight! That is, MIP* = RE holds!",
+      "fields": {
+        "name": {
+          "page_number": 49,
+          "box": {
+            "x": 0.5746,
+            "y": 0.6203,
+            "width": 0.103,
+            "height": 0.0236
+          },
+          "rects": [
+            {
+              "x": 0.5746,
+              "y": 0.6203,
+              "width": 0.103,
+              "height": 0.0236
+            }
+          ],
+          "target_text": "MIP* = RE"
+        },
+        "era_tier": {
+          "page_number": 49,
+          "box": {
+            "x": 0.7663,
+            "y": 0.1963,
+            "width": 0.075,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.7663,
+              "y": 0.1963,
+              "width": 0.075,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 49,
+          "box": {
+            "x": 0.1585,
+            "y": 0.4336,
+            "width": 0.6831,
+            "height": 0.1075
+          },
+          "rects": [
+            {
+              "x": 0.3512,
+              "y": 0.4336,
+              "width": 0.0822,
+              "height": 0.0231
+            },
+            {
+              "x": 0.532,
+              "y": 0.4336,
+              "width": 0.3095,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.4512,
+              "width": 0.0902,
+              "height": 0.0224
+            },
+            {
+              "x": 0.2236,
+              "y": 0.4969,
+              "width": 0.0903,
+              "height": 0.0224
+            },
+            {
+              "x": 0.4781,
+              "y": 0.4955,
+              "width": 0.0842,
+              "height": 0.0239
+            },
+            {
+              "x": 0.6263,
+              "y": 0.4969,
+              "width": 0.0212,
+              "height": 0.0224
+            },
+            {
+              "x": 0.2236,
+              "y": 0.5154,
+              "width": 0.1602,
+              "height": 0.0224
+            },
+            {
+              "x": 0.6981,
+              "y": 0.5266,
+              "width": 0.013,
+              "height": 0.0146
+            }
+          ],
+          "target_text": "The class MIP* of languages verifiable by a polynomial-time classical verifier interacting with two noncommunicating provers sharing quantum entanglement coincides with RE (recursively enumerable languages). Equivalently, there is an effective reduction M |-> G_M from Turing machines to nonlocal games such that if M halts then val*(G_M) = 1 (even sval*(G_M) = 1), and if M does not halt then val*(G_M) <= 1/2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-continuous-logic-completeness-theorem",
+    "name": "Completeness Theorem for Continuous First-Order Logic",
+    "aliases": [
+      "Ben-Yaacov-Pedersen Completeness Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Model Theory",
+      "Operator Algebras",
+      "math.LO",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For the continuous first-order theory T_{II_1} of II_1 factors and every L_{vNa}-sentence sigma, sup{sigma^M : M a II_1 factor} = inf{r in Q_{>0} : T_{II_1} |- sigma -. r}.",
+    "originators": [
+      "I. Ben Yaacov",
+      "A.P. Pedersen"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Proved by Ben Yaacov and Pedersen [11] (2010); used by Goldbring and Hart to enumerate upper bounds on universal sentences in II_1 factors.",
+    "related_entries": [
+      "Uncomputability of the Universal Theory of R",
+      "G\u00f6delian Refutation of the Connes Embedding Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Ben Yaacov and A.P. Pederson, A proof of completeness for continuous first order logic, J. of Symb. Log. 75 (2010), 168\u2013190.",
+        "authors": "I. Ben Yaacov and A.P. Pedersen",
+        "year": 2010,
+        "title": "A proof of completeness for continuous first order logic",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 58,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6039,
+        "width": 0.6764,
+        "height": 0.04
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.6039,
+          "width": 0.6764,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6215,
+          "width": 0.4118,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "There are corresponding Soundness and Completeness theorems for continuous logic due to Ben-Yaacov and Pedersen [11].",
+      "fields": {
+        "entry_id": {
+          "page_number": 58,
+          "box": {
+            "x": 0.1812,
+            "y": 0.6391,
+            "width": 0.3928,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1812,
+              "y": 0.6391,
+              "width": 0.3928,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "an-continuous-logic-completeness-theorem"
+        },
+        "name": {
+          "page_number": 58,
+          "box": {
+            "x": 0.1585,
+            "y": 0.4321,
+            "width": 0.6832,
+            "height": 0.0381
+          },
+          "rects": [
+            {
+              "x": 0.5514,
+              "y": 0.4321,
+              "width": 0.2902,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1585,
+              "y": 0.4496,
+              "width": 0.0439,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Completeness Theorem for Continuous First-Order Logic"
+        },
+        "entry_type": {
+          "page_number": 58,
+          "box": {
+            "x": 0.1585,
+            "y": 0.1963,
+            "width": 0.0787,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.1963,
+              "width": 0.0787,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 58,
+          "box": {
+            "x": 0.4544,
+            "y": 0.7371,
+            "width": 0.015,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.4544,
+              "y": 0.7371,
+              "width": 0.015,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "For the continuous first-order theory T_{II_1} of II_1 factors and every L_{vNa}-sentence sigma, sup{sigma^M : M a II_1 factor} = inf{r in Q_{>0} : T_{II_1} |- sigma -. r}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-uncomputability-universal-theory-r",
+    "name": "Uncomputability of the Universal Theory of R",
+    "aliases": [
+      "Theorem 7.1",
+      "Theorem 7.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Model Theory of Operator Algebras",
+      "Von Neumann Algebras",
+      "math.OA",
+      "math.LO"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A positive solution to CEP implies that the universal theory Th_forall(R) of the hyperfinite II_1 factor R is computable (Theorem 7.1). However, as a consequence of MIP* = RE and definability of PVMs, Th_forall(R) is not computable (Theorem 7.2), giving a direct model-theoretic refutation of CEP.",
+    "originators": [
+      "I. Goldbring",
+      "B. Hart"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Theorem 7.1 proved by Goldbring and Hart [32] (2016); Theorem 7.2 proved by Goldbring and Hart [33] (2020).",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "MIP* = RE",
+      "Completeness Theorem for Continuous First-Order Logic",
+      "Moment Approximation Problem"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Goldbring and B. Hart. A computability-theoretic reformulation of the Connes Embedding Problem, Bull. of Symbolic Logic, 22 (2016), 238\u2013248.",
+        "authors": "I. Goldbring and B. Hart",
+        "year": 2016,
+        "title": "A computability-theoretic reformulation of the Connes Embedding Problem",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "I. Goldbring and B. Hart. The universal theory of the hyperfinite II_1 factor is not computable, arXiv 2006.05629.",
+        "authors": "I. Goldbring and B. Hart",
+        "year": 2020,
+        "title": "The universal theory of the hyperfinite II_1 factor is not computable",
+        "doi_or_arxiv": "arXiv:2006.05629",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 59,
+      "box": {
+        "x": 0.1585,
+        "y": 0.775,
+        "width": 0.6436,
+        "height": 0.0224
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.775,
+          "width": 0.6436,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Theorem 7.2 (G. and Hart [33]). The universal theory of R is not computable.",
+      "fields": {
+        "name": {
+          "page_number": 59,
+          "box": {
+            "x": 0.4477,
+            "y": 0.7768,
+            "width": 0.2067,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.4477,
+              "y": 0.7768,
+              "width": 0.2067,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Uncomputability of the Universal Theory of R"
+        },
+        "entry_type": {
+          "page_number": 59,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7768,
+            "width": 0.0868,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.7768,
+              "width": 0.0868,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-godelian-refutation-cep",
+    "name": "G\u00f6delian Refutation of the Connes Embedding Problem",
+    "aliases": [
+      "Theorem 7.3",
+      "Corollary 7.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Model Theory of Operator Algebras",
+      "Von Neumann Algebras",
+      "math.OA",
+      "math.LO"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "There does not exist an effectively enumerable list T of axioms extending T_{II_1} such that all models of T embed into R^U. Consequently, there is an infinite sequence M_1, M_2, ... of separable II_1 factors none of which embeds into R^U and such that M_i does not embed into an ultrapower of M_j for all i < j.",
+    "originators": [
+      "I. Goldbring",
+      "B. Hart"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved by Goldbring and Hart [33] (2020).",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Uncomputability of the Universal Theory of R"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Goldbring and B. Hart. The universal theory of the hyperfinite II_1 factor is not computable, arXiv 2006.05629.",
+        "authors": "I. Goldbring and B. Hart",
+        "year": 2020,
+        "title": "The universal theory of the hyperfinite II_1 factor is not computable",
+        "doi_or_arxiv": "arXiv:2006.05629",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 62,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6413,
+        "width": 0.6832,
+        "height": 0.0421
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.6413,
+          "width": 0.6832,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6599,
+          "width": 0.5805,
+          "height": 0.0235
+        }
+      ],
+      "target_text": "Theorem 7.3 (G. and Hart [33]). There does not exist an effectively enumerable list T of axioms extending TII1 such that all models of T are embeddable in RU.",
+      "fields": {
+        "entry_type": {
+          "page_number": 62,
+          "box": {
+            "x": 0.1585,
+            "y": 0.6432,
+            "width": 0.0868,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.6432,
+              "width": 0.0868,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 62,
+          "box": {
+            "x": 0.5436,
+            "y": 0.3007,
+            "width": 0.0677,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.5436,
+              "y": 0.3007,
+              "width": 0.0677,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 62,
+          "box": {
+            "x": 0.4771,
+            "y": 0.3183,
+            "width": 0.075,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.4771,
+              "y": 0.3183,
+              "width": 0.075,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 62,
+          "box": {
+            "x": 0.1585,
+            "y": 0.7642,
+            "width": 0.6832,
+            "height": 0.0386
+          },
+          "rects": [
+            {
+              "x": 0.5458,
+              "y": 0.7642,
+              "width": 0.2959,
+              "height": 0.021
+            },
+            {
+              "x": 0.1585,
+              "y": 0.7818,
+              "width": 0.6829,
+              "height": 0.021
+            }
+          ],
+          "target_text": "There does not exist an effectively enumerable list T of axioms extending T_{II_1} such that all models of T embed into R^U. Consequently, there is an infinite sequence M_1, M_2, ... of separable II_1 factors none of which embeds into R^U and such that M_i does not embed into an ultrapower of M_j for all i < j."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-moment-approximation-problem",
+    "name": "Moment Approximation Problem for R",
+    "aliases": [
+      "Theorem 7.5"
+    ],
+    "entry_type": "theorem",
+    "status": "disproved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "Computability",
+      "math.OA",
+      "math.LO"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Let X(n,d) be the range of traces of all *-monomials of degree <= d on n-tuples in the unit ball of R, and X(n,d,p) the corresponding range for M_p(C). Theorem 7.5 proves Th_forall(R) is computable iff there is a computable F : N^3 -> N such that X(n,d,F(n,d,k)) is 1/k-dense in X(n,d) for all n, d, k.",
+    "originators": [
+      "I. Goldbring",
+      "B. Hart"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Since Th_forall(R) is not computable (Theorem 7.2), no such computable function F exists.",
+    "related_entries": [
+      "Uncomputability of the Universal Theory of R",
+      "Microstates Conjecture"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Goldbring and B. Hart. The universal theory of the hyperfinite II_1 factor is not computable, arXiv 2006.05629.",
+        "authors": "I. Goldbring and B. Hart",
+        "year": 2020,
+        "title": "The universal theory of the hyperfinite II_1 factor is not computable",
+        "doi_or_arxiv": "arXiv:2006.05629",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 63,
+      "box": {
+        "x": 0.1585,
+        "y": 0.5316,
+        "width": 0.683,
+        "height": 0.1506
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.5316,
+          "width": 0.4442,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1877,
+          "y": 0.5622,
+          "width": 0.3595,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1877,
+          "y": 0.5801,
+          "width": 0.3427,
+          "height": 0.0224
+        },
+        {
+          "x": 0.5589,
+          "y": 0.5819,
+          "width": 0.2826,
+          "height": 0.0205
+        },
+        {
+          "x": 0.2658,
+          "y": 0.6009,
+          "width": 0.0237,
+          "height": 0.0193
+        },
+        {
+          "x": 0.3254,
+          "y": 0.5985,
+          "width": 0.1574,
+          "height": 0.0223
+        },
+        {
+          "x": 0.3959,
+          "y": 0.6097,
+          "width": 0.0139,
+          "height": 0.0146
+        },
+        {
+          "x": 0.3342,
+          "y": 0.6415,
+          "width": 0.3944,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6598,
+          "width": 0.3744,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "Theorem 7.5. The following statements are equivalent: (1) The universal theory of R is computable. (2) There is a computable function F : N3 \u2192 N such that, for every n, d, k \u2208 N, X(n, d, F(n, d, k)) is 1/k-dense in X(n, d).",
+      "fields": {
+        "name": {
+          "page_number": 63,
+          "box": {
+            "x": 0.5099,
+            "y": 0.3257,
+            "width": 0.304,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.5099,
+              "y": 0.3257,
+              "width": 0.304,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "Moment Approximation Problem for R"
+        },
+        "entry_type": {
+          "page_number": 63,
+          "box": {
+            "x": 0.1585,
+            "y": 0.5317,
+            "width": 0.0868,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.5317,
+              "width": 0.0868,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 63,
+          "box": {
+            "x": 0.1582,
+            "y": 0.4018,
+            "width": 0.6834,
+            "height": 0.2007
+          },
+          "rects": [
+            {
+              "x": 0.473,
+              "y": 0.4018,
+              "width": 0.0485,
+              "height": 0.0228
+            },
+            {
+              "x": 0.5632,
+              "y": 0.4018,
+              "width": 0.0653,
+              "height": 0.0224
+            },
+            {
+              "x": 0.4426,
+              "y": 0.4195,
+              "width": 0.0285,
+              "height": 0.0224
+            },
+            {
+              "x": 0.3185,
+              "y": 0.4391,
+              "width": 0.1754,
+              "height": 0.0203
+            },
+            {
+              "x": 0.6914,
+              "y": 0.4374,
+              "width": 0.0718,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1918,
+              "y": 0.4801,
+              "width": 0.028,
+              "height": 0.0224
+            },
+            {
+              "x": 0.3509,
+              "y": 0.4801,
+              "width": 0.1889,
+              "height": 0.0228
+            },
+            {
+              "x": 0.581,
+              "y": 0.4801,
+              "width": 0.1049,
+              "height": 0.0224
+            },
+            {
+              "x": 0.7436,
+              "y": 0.4801,
+              "width": 0.098,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1582,
+              "y": 0.4978,
+              "width": 0.0609,
+              "height": 0.0224
+            },
+            {
+              "x": 0.5695,
+              "y": 0.4978,
+              "width": 0.1418,
+              "height": 0.0224
+            },
+            {
+              "x": 0.1585,
+              "y": 0.5316,
+              "width": 0.1586,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1877,
+              "y": 0.5622,
+              "width": 0.0718,
+              "height": 0.0224
+            },
+            {
+              "x": 0.3905,
+              "y": 0.564,
+              "width": 0.1567,
+              "height": 0.0205
+            },
+            {
+              "x": 0.2236,
+              "y": 0.5819,
+              "width": 0.179,
+              "height": 0.0205
+            },
+            {
+              "x": 0.4742,
+              "y": 0.5807,
+              "width": 0.2163,
+              "height": 0.0218
+            },
+            {
+              "x": 0.7377,
+              "y": 0.5825,
+              "width": 0.0599,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "Let X(n,d) be the range of traces of all *-monomials of degree <= d on n-tuples in the unit ball of R, and X(n,d,p) the corresponding range for M_p(C). Theorem 7.5 proves Th_forall(R) is computable iff there is a computable F : N^3 -> N such that X(n,d,F(n,d,k)) is 1/k-dense in X(n,d) for all n, d, k."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synchronous-correlations-trace-characterization",
+    "name": "Trace Characterization of Synchronous Quantum Correlations",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Operator Algebras",
+      "Quantum Information Theory",
+      "math.OA",
+      "quant-ph"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A synchronous correlation p lies in C_{qc}^s(k,n) iff p(a,b|x,y) = tau(e^x_a e^y_b) for a tracial state tau on C*(F(k,n)) (Paulsen et al. [52]), and lies in C_{qa}^s(k,n) iff tau is an amenable tracial state (Kim, Paulsen, and Schafhauser [44]).",
+    "originators": [
+      "V. Paulsen",
+      "S. Severini",
+      "D. Stahlke",
+      "I. Todorov",
+      "A. Winter",
+      "S. Kim",
+      "C. Schafhauser"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved in [52] (2016) and [44] (2018); enables expressing sval*(G) as a universal sentence in continuous logic evaluated in R^U.",
+    "related_entries": [
+      "Tsirelson's Problem",
+      "Uncomputability of the Universal Theory of R"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "V. Paulsen, S. Severini, D. Stahlke, I. Todorov, and A. Winter. Estimating quantum chromatic numbers, Journal of Functional Analysis, 270 (2016), 2180-2222.",
+        "authors": "V. Paulsen, S. Severini, D. Stahlke, I. Todorov, and A. Winter",
+        "year": 2016,
+        "title": "Estimating quantum chromatic numbers",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S. Kim, V. Paulsen and C. Schafhauser, A Synchronous Game For Binary Constraint Systems, Journal of Mathematical Physics 59 (2018), 032201.",
+        "authors": "S. Kim, V. Paulsen, and C. Schafhauser",
+        "year": 2018,
+        "title": "A Synchronous Game For Binary Constraint Systems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 60,
+      "box": {
+        "x": 0.1583,
+        "y": 0.438,
+        "width": 0.6831,
+        "height": 0.061
+      },
+      "rects": [
+        {
+          "x": 0.2156,
+          "y": 0.438,
+          "width": 0.6258,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1583,
+          "y": 0.4561,
+          "width": 0.0672,
+          "height": 0.0216
+        },
+        {
+          "x": 0.284,
+          "y": 0.4557,
+          "width": 0.4746,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.4742,
+          "width": 0.0868,
+          "height": 0.0224
+        },
+        {
+          "x": 0.2848,
+          "y": 0.4766,
+          "width": 0.039,
+          "height": 0.0193
+        },
+        {
+          "x": 0.3977,
+          "y": 0.4732,
+          "width": 0.0327,
+          "height": 0.0227
+        },
+        {
+          "x": 0.3977,
+          "y": 0.484,
+          "width": 0.0326,
+          "height": 0.015
+        }
+      ],
+      "target_text": "Later, Kim, Paulsen, and Schaufhauser [44, Theorem 3.6] showed that p \u2208 C s qa(k, n) if and only if there is an amenable tracial state \u03c4 on C\u2217(F(k, n)) such that p(a, b|x, y) = \u03c4(e x a e y b).",
+      "fields": {
+        "entry_type": {
+          "page_number": 60,
+          "box": {
+            "x": 0.6034,
+            "y": 0.438,
+            "width": 0.0842,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.6034,
+              "y": 0.438,
+              "width": 0.0842,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-existentially-closed-ii1-factors-cep",
+    "name": "Existentially Closed Tracial von Neumann Algebras and CEP Equivalence",
+    "aliases": [
+      "Theorem 8.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Model Theory of Operator Algebras",
+      "Von Neumann Algebras",
+      "math.OA",
+      "math.LO"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The hyperfinite II_1 factor R is an existentially closed (e.c.) tracial von Neumann algebra if and only if the Connes Embedding Problem has a positive solution. Every e.c. tracial von Neumann algebra is locally universal (every tracial von Neumann algebra embeds into its ultrapower).",
+    "originators": [
+      "I. Farah",
+      "I. Goldbring",
+      "B. Hart",
+      "D. Sherman"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved in [21] (2016) using Jung's theorem [41]. Since CEP is false, R is not e.c.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Jung Property for II_1 Factors",
+      "Existence of the Enforceable II_1 Factor"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Farah, I. Goldbring, B. Hart, and D. Sherman. Existentially closed II_1 factors. Fund. Math. 233 (2016), 173\u2013196.",
+        "authors": "I. Farah, I. Goldbring, B. Hart, and D. Sherman",
+        "year": 2016,
+        "title": "Existentially closed II_1 factors",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "I. Goldbring, B. Hart, and T. Sinclair. The theory of tracial von Neumann algebras does not have a model companion. Journal of Symbolic Logic 78 (2013), 1000\u20131004.",
+        "authors": "I. Goldbring, B. Hart, and T. Sinclair",
+        "year": 2013,
+        "title": "The theory of tracial von Neumann algebras does not have a model companion",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 68,
+      "box": {
+        "x": 0.1585,
+        "y": 0.5439,
+        "width": 0.6768,
+        "height": 0.0399
+      },
+      "rects": [
+        {
+          "x": 0.1585,
+          "y": 0.5439,
+          "width": 0.6768,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.5633,
+          "width": 0.443,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Theorem 8.2 (Farah, G., Hart, and Sherman [21]). R is an e.c. tracial von Neumann algebra if and only if CEP has a positive solution.",
+      "fields": {
+        "name": {
+          "page_number": 68,
+          "box": {
+            "x": 0.1975,
+            "y": 0.1453,
+            "width": 0.5065,
+            "height": 0.0379
+          },
+          "rects": [
+            {
+              "x": 0.1975,
+              "y": 0.1453,
+              "width": 0.5065,
+              "height": 0.0203
+            },
+            {
+              "x": 0.2946,
+              "y": 0.1629,
+              "width": 0.0591,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "Existentially Closed Tracial von Neumann Algebras and CEP Equivalence"
+        },
+        "entry_type": {
+          "page_number": 68,
+          "box": {
+            "x": 0.1585,
+            "y": 0.5457,
+            "width": 0.0868,
+            "height": 0.0203
+          },
+          "rects": [
+            {
+              "x": 0.1585,
+              "y": 0.5457,
+              "width": 0.0868,
+              "height": 0.0203
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-jung-property-embeddings-r",
+    "name": "Jung's Theorem on Embeddings of R into R^U",
+    "aliases": [
+      "Jung property"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Von Neumann Algebras",
+      "math.OA"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Every embedding pi : R -> R^U is unitarily conjugate to the diagonal embedding (i.e., R has the Jung property). Atkinson and Kunnawalkam Elayavalli [5] showed R is the only R^U-embeddable factor with the Jung property.",
+    "originators": [
+      "K. Jung"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Proved by Jung [41] (2007).",
+    "related_entries": [
+      "Existentially Closed Tracial von Neumann Algebras and CEP Equivalence",
+      "Existence of the Enforceable II_1 Factor"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "K. Jung. Amenability, tubularity, and embeddings into R^omega. Mathematische Annalen 338 (2007), 241-248.",
+        "authors": "K. Jung",
+        "year": 2007,
+        "title": "Amenability, tubularity, and embeddings into R^omega",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "S. Atkinson and S. Kunnawalkam Elayavalli. On ultraproduct embeddings and amenability for tracial von Neumann algebras. International Mathematics Research Notices 2021 (2021), 2882-2918.",
+        "authors": "S. Atkinson and S. Kunnawalkam Elayavalli",
+        "year": 2021,
+        "title": "On ultraproduct embeddings and amenability for tracial von Neumann algebras",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 68,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6959,
+        "width": 0.683,
+        "height": 0.0943
+      },
+      "rects": [
+        {
+          "x": 0.4128,
+          "y": 0.6959,
+          "width": 0.4286,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.7139,
+          "width": 0.683,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.7319,
+          "width": 0.6158,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.75,
+          "width": 0.683,
+          "height": 0.0225
+        },
+        {
+          "x": 0.1585,
+          "y": 0.7677,
+          "width": 0.1189,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "However, a nontrivial result of Kenley Jung [41] implies that every embedding \u03c0 : R \u21aa\u2192 RU is unitarily conjugate to the diagonal embedding, meaning that there is a unitary element u \u2208 RU such that \u03c0(a) = uau* for all a \u2208 R (viewing R as literally a subalgebra of R U via the diagonal embedding).",
+      "fields": {
+        "entry_type": {
+          "page_number": 68,
+          "box": {
+            "x": 0.7046,
+            "y": 0.8478,
+            "width": 0.0787,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.7046,
+              "y": 0.8478,
+              "width": 0.0787,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-existence-of-enforceable-ii1-factor",
+    "name": "Existence of the Enforceable II_1 Factor",
+    "aliases": [
+      "Enforceable tracial von Neumann algebra"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Model Theory of Operator Algebras",
+      "Von Neumann Algebras",
+      "math.OA",
+      "math.LO"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Does there exist an enforceable tracial von Neumann algebra E (necessarily a unique McDuff e.c. II_1 factor with the Jung property, embedding into every e.c. factor, and satisfying E \u2247 E \u2297\u0304 E)? By Theorem 8.6, R is enforceable iff CEP holds; by Theorem 8.7 (Dichotomy), either E exists or every enforceable property has continuum many nonisomorphic separable models.",
+    "originators": [
+      "I. Goldbring"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Open model-theoretic weakening of the Connes Embedding Problem. Since CEP fails, R is not enforceable, and it is enforceable that the compiled structure does not embed in R^U.",
+    "related_entries": [
+      "Connes Embedding Problem",
+      "Existentially Closed Tracial von Neumann Algebras and CEP Equivalence",
+      "Jung's Theorem on Embeddings of R into R^U"
+    ],
+    "source_paper_id": "2109.12682",
+    "source_paper_url": "https://arxiv.org/abs/2109.12682",
+    "primary_references": [
+      {
+        "citation_text": "I. Goldbring Enforceable operator algebras. Journal of the Institute of Mathematics of Jussieu 20 (2021), 31-63.",
+        "authors": "I. Goldbring",
+        "year": 2021,
+        "title": "Enforceable operator algebras",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "I. Goldbring. Nonembeddable II_1 factors resembling the hyperfinite II_1 factor. To appear in the Journal of Noncommutative Geometry.",
+        "authors": "I. Goldbring",
+        "year": null,
+        "title": "Nonembeddable II_1 factors resembling the hyperfinite II_1 factor",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "2109.12682",
+      "arxiv": "2109.12682",
+      "file_path": "/home/peter/mathdb/data/downloads/2109.12682/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 70,
+      "box": {
+        "x": 0.1585,
+        "y": 0.6244,
+        "width": 0.683,
+        "height": 0.0576
+      },
+      "rects": [
+        {
+          "x": 0.6169,
+          "y": 0.6244,
+          "width": 0.2245,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6419,
+          "width": 0.6766,
+          "height": 0.0228
+        },
+        {
+          "x": 0.1585,
+          "y": 0.6595,
+          "width": 0.5216,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "It is this author\u2019s humble opinion that the existence of the enforceable II1 factor is one of the most interesting open problems in the model theory of operator algebras.",
+      "fields": {
+        "entry_id": {
+          "page_number": 70,
+          "box": {
+            "x": 0.2985,
+            "y": 0.6419,
+            "width": 0.317,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.2985,
+              "y": 0.6419,
+              "width": 0.317,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "an-existence-of-enforceable-ii1-factor"
+        },
+        "name": {
+          "page_number": 70,
+          "box": {
+            "x": 0.2985,
+            "y": 0.6419,
+            "width": 0.317,
+            "height": 0.0228
+          },
+          "rects": [
+            {
+              "x": 0.2985,
+              "y": 0.6419,
+              "width": 0.317,
+              "height": 0.0228
+            }
+          ],
+          "target_text": "Existence of the Enforceable II_1 Factor"
+        },
+        "entry_type": {
+          "page_number": 70,
+          "box": {
+            "x": 0.1907,
+            "y": 0.6595,
+            "width": 0.0497,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1907,
+              "y": 0.6595,
+              "width": 0.0497,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 70,
+          "box": {
+            "x": 0.1907,
+            "y": 0.6595,
+            "width": 0.0497,
+            "height": 0.0224
+          },
+          "rects": [
+            {
+              "x": 0.1907,
+              "y": 0.6595,
+              "width": 0.0497,
+              "height": 0.0224
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  }
+]

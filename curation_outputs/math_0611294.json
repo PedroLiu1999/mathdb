@@ -1,0 +1,3359 @@
+[
+  {
+    "entry_id": "mp-langlands-program",
+    "name": "Langlands Program",
+    "aliases": [],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Representation Theory",
+      "math.QA"
+    ],
+    "msc2020_codes": [
+      "11R39",
+      "22E50",
+      "14D24"
+    ],
+    "statement_summary": "A broad mathematical program conceived as a bridge between Number Theory and Automorphic Representations that has expanded into Geometry and Quantum Field Theory, exposing dualities between Galois/fundamental group representations into the Langlands dual group LG and automorphic representations or Hecke eigensheaves.",
+    "originators": [
+      "R. P. Langlands"
+    ],
+    "year_formulated": 1970,
+    "resolution_details": "Expanded into geometric Langlands for complex curves and connected to S-duality in four-dimensional supersymmetric Yang-Mills theory; global function field case proved for GL_2 by Drinfeld and for GL_n by Lafforgue.",
+    "related_entries": [
+      "Global Geometric Langlands Correspondence",
+      "Classical Local Langlands Correspondence",
+      "Global Langlands Correspondence for GL_n"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[L] R.P. Langlands, Problems in the theory of automorphic forms, in Lect. Notes in Math. 170, pp. 18\u201361, Springer Verlag, 1970.",
+        "authors": "R. P. Langlands",
+        "year": 1970,
+        "title": "Problems in the theory of automorphic forms",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5555,
+        "width": 0.7013,
+        "height": 0.0678
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.5555,
+          "width": 0.6759,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5718,
+          "width": 0.7013,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5881,
+          "width": 0.7012,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6044,
+          "width": 0.3276,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The Langlands Program, conceived as a bridge between Number Theory and Automorphic Representations [L], has recently expanded into such areas as Geometry and Quantum Field Theory and exposed a myriad of unexpected connections and dualities between seemingly unrelated disciplines.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1957,
+            "y": 0.5555,
+            "width": 0.1668,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1957,
+              "y": 0.5555,
+              "width": 0.1668,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Langlands Program"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2834,
+            "y": 0.5555,
+            "width": 0.0792,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2834,
+              "y": 0.5555,
+              "width": 0.0792,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "program"
+        },
+        "status": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1993,
+            "y": 0.719,
+            "width": 0.0883,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1993,
+              "y": 0.719,
+              "width": 0.0883,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1993,
+            "y": 0.719,
+            "width": 0.0883,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1993,
+              "y": 0.719,
+              "width": 0.0883,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "source_paper_id": {
+          "page_number": 1,
+          "box": {
+            "x": 0.0203,
+            "y": 0.4663,
+            "width": 0.0434,
+            "height": 0.2407
+          },
+          "rects": [
+            {
+              "x": 0.0203,
+              "y": 0.4663,
+              "width": 0.0434,
+              "height": 0.2407
+            }
+          ],
+          "target_text": "math/0611294"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-global-geometric-langlands-correspondence",
+    "name": "Global Geometric Langlands Correspondence",
+    "aliases": [
+      "Unramified Geometric Langlands Correspondence"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Algebraic Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "22E67"
+    ],
+    "statement_summary": "For a smooth projective complex curve X and a simple Lie group G over C with Langlands dual group LG, assigns to a flat holomorphic LG-bundle E = (F, \u2207) (equivalently an LG-local system) a Hecke eigensheaf Aut_E (a D-module) on the moduli stack Bun_G of holomorphic G-bundles on X, expected to be unique and irreducible up to isomorphism for generic E.",
+    "originators": [
+      "A. Beilinson",
+      "V. Drinfeld"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved for G = GL_n and arbitrary irreducible GL_n-local systems in [FGV, Ga2], and for arbitrary simple Lie group G and LG-local systems admitting an LG-oper structure in [BD1].",
+    "related_entries": [
+      "Beilinson-Drinfeld Construction of Hecke Eigensheaves for Opers",
+      "Ramified Geometric Langlands Correspondence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FGV] E. Frenkel, D. Gaitsgory and K. Vilonen, On the geometric Langlands conjecture, Journal of AMS 15 (2001) 367\u2013417.",
+        "authors": "E. Frenkel, D. Gaitsgory, K. Vilonen",
+        "year": 2001,
+        "title": "On the geometric Langlands conjecture",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[Ga2] D. Gaitsgory, On a vanishing conjecture appearing in the geometric Langlands correspondence, Ann. Math. 160 (2004) 617\u2013682.",
+        "authors": "D. Gaitsgory",
+        "year": 2004,
+        "title": "On a vanishing conjecture appearing in the geometric Langlands correspondence",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[BD1] A. Beilinson and V. Drinfeld, Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves, Preprint, available at www.math.uchicago.edu/~arinkin",
+        "authors": "A. Beilinson, V. Drinfeld",
+        "year": null,
+        "title": "Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1375,
+        "y": 0.179,
+        "width": 0.7021,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.179,
+          "width": 0.6815,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1953,
+          "width": 0.7021,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2117,
+          "width": 0.2397,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The global Langlands correspondence is supposed to assign to E = (F, \u2207) an object AutE, called Hecke eigensheaf with eigenvalue E, on the moduli stack BunG of holomorphic G-bundles on X",
+      "fields": {
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3649,
+            "width": 0.6013,
+            "height": 0.052
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.3649,
+              "width": 0.6013,
+              "height": 0.02
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3814,
+              "width": 0.3863,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5687,
+              "y": 0.3792,
+              "width": 0.1384,
+              "height": 0.021
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3981,
+              "width": 0.0772,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2491,
+              "y": 0.3958,
+              "width": 0.0708,
+              "height": 0.021
+            }
+          ],
+          "target_text": "Proved for G = GL_n and arbitrary irreducible GL_n-local systems in [FGV, Ga2], and for arbitrary simple Lie group G and LG-local systems admitting an LG-oper structure in [BD1]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-ramified-geometric-langlands-correspondence",
+    "name": "Ramified Geometric Langlands Correspondence",
+    "aliases": [],
+    "entry_type": "program",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Affine Kac-Moody Algebras",
+      "math.QA"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "Generalizes the geometric Langlands correspondence to flat LG-bundles E = (F, \u2207) on a curve X with singularities at finitely many points y_1,...,y_n by replacing Bun_G with enhanced moduli stacks of G-bundles with level or parabolic structures at the ramification points and assigning a category Aut_E of twisted D-module Hecke eigensheaves via localization of critical-level affine Kac-Moody algebra modules.",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Approached in [FG1]\u2013[FG6] via a two-step strategy: describing local categories of critical-level g-hat modules and applying localization functors to obtain global categories of Hecke eigensheaves.",
+    "related_entries": [
+      "Global Geometric Langlands Correspondence",
+      "Frenkel-Gaitsgory Local Equivalence for Nilpotent Opers and Miura Opers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1969,
+        "y": 0.7317,
+        "width": 0.6419,
+        "height": 0.0706
+      },
+      "rects": [
+        {
+          "x": 0.1969,
+          "y": 0.7317,
+          "width": 0.6419,
+          "height": 0.021
+        },
+        {
+          "x": 0.1969,
+          "y": 0.7503,
+          "width": 0.6417,
+          "height": 0.02
+        },
+        {
+          "x": 0.1969,
+          "y": 0.7667,
+          "width": 0.6418,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1969,
+          "y": 0.7835,
+          "width": 0.5941,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The Langlands correspondence will assign to a flat LG-bundle E = (F, \u2207) with ramification at the points y1,... ,yn a category AutE of Hecke eigensheaves on the corresponding enhanced moduli stack with eigenvalue E|X\\{y1,...,yn} , which is a subcategory of the category of (twisted) D-modules on this moduli stack.",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1981,
+            "y": 0.5354,
+            "width": 0.4175,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1981,
+              "y": 0.5354,
+              "width": 0.4175,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "mp-ramified-geometric-langlands-correspondence"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1981,
+            "y": 0.5354,
+            "width": 0.4175,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1981,
+              "y": 0.5354,
+              "width": 0.4175,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Ramified Geometric Langlands Correspondence"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-kapustin-witten-s-duality-langlands",
+    "name": "S-Duality and the Geometric Langlands Correspondence",
+    "aliases": [
+      "Kapustin-Witten Duality",
+      "Electric-Magnetic Duality and Geometric Langlands"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Quantum Field Theory",
+      "Geometric Langlands",
+      "hep-th"
+    ],
+    "msc2020_codes": [
+      "81T13",
+      "14D24"
+    ],
+    "statement_summary": "Relates the geometric Langlands correspondence for complex algebraic curves to the S-duality (electric-magnetic duality) of supersymmetric four-dimensional Yang-Mills theories, including dimensional reduction with tame ramification.",
+    "originators": [
+      "A. Kapustin",
+      "E. Witten"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Extended to tame ramification in the forthcoming work [GW] by S. Gukov and E. Witten.",
+    "related_entries": [
+      "Global Geometric Langlands Correspondence",
+      "Ramified Geometric Langlands Correspondence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[KW] A. Kapustin and E. Witten, Electric-magnetic duality and the geometric Langlands Program, Preprint hep-th/0604151.",
+        "authors": "A. Kapustin, E. Witten",
+        "year": 2006,
+        "title": "Electric-magnetic duality and the geometric Langlands Program",
+        "doi_or_arxiv": "hep-th/0604151",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[GW] S. Gukov and E. Witten, Gauge theory, ramification, and the geometric Langlands Program, to appear.",
+        "authors": "S. Gukov, E. Witten",
+        "year": null,
+        "title": "Gauge theory, ramification, and the geometric Langlands Program",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1375,
+        "y": 0.4144,
+        "width": 0.7014,
+        "height": 0.0678
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.4144,
+          "width": 0.6757,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.4308,
+          "width": 0.7011,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.447,
+          "width": 0.7014,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.4634,
+          "width": 0.1425,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Recently, A. Kapustin and E. Witten [KW] have related the geometric Langlands correspondence to the S-duality of supersymmetric four-dimensional Yang-Mills theories, bringing into the realm of the Langlands correspondence new ideas and insights from quantum physics.",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2587,
+            "y": 0.4144,
+            "width": 0.5444,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.2587,
+              "y": 0.4144,
+              "width": 0.1969,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7169,
+              "y": 0.4144,
+              "width": 0.0861,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2995,
+              "y": 0.4308,
+              "width": 0.0787,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "mp-kapustin-witten-s-duality-langlands"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1375,
+            "y": 0.4144,
+            "width": 0.6953,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.3364,
+              "y": 0.4144,
+              "width": 0.0353,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6047,
+              "y": 0.4144,
+              "width": 0.2281,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.4308,
+              "width": 0.1015,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "S-Duality and the Geometric Langlands Correspondence"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-beilinson-drinfeld-hecke-eigensheaves-theorem",
+    "name": "Beilinson-Drinfeld Construction of Hecke Eigensheaves for Opers",
+    "aliases": [
+      "Theorem 1 (Frenkel 2006)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Affine Kac-Moody Algebras",
+      "D-modules"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "For a critical-level quotient vacuum module V_0(\u03c7_x) associated to an LG-oper \u03c7_x \u2208 Op_LG(D_x), the localized D_\u03bac-module \u0394_{\u03bac,x}(V_0(\u03c7_x)) on Bun_G is non-zero if and only if \u03c7_x extends to a global LG-oper \u03c7 \u2208 Op_LG(X), in which case it is independent of x and is a non-zero Hecke eigensheaf with eigenvalue E_\u03c7 = (F, \u2207).",
+    "originators": [
+      "A. Beilinson",
+      "V. Drinfeld"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved by Beilinson and Drinfeld in [BD1].",
+    "related_entries": [
+      "Global Geometric Langlands Correspondence",
+      "Feigin-Frenkel Center Theorem"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[BD1] A. Beilinson and V. Drinfeld, Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves, Preprint, available at www.math.uchicago.edu/~arinkin",
+        "authors": "A. Beilinson, V. Drinfeld",
+        "year": null,
+        "title": "Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3393,
+        "width": 0.7018,
+        "height": 0.0523
+      },
+      "rects": [
+        {
+          "x": 0.2783,
+          "y": 0.3393,
+          "width": 0.561,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3542,
+          "width": 0.7013,
+          "height": 0.0222
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3728,
+          "width": 0.0353,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The D\u03bac-module \u2206\u03bac,x(V0(\u03c7x)) is non-zero if and only if there exists a global Lg-oper on X, \u03c7 \u2208 OpLG(X) such that \u03c7x \u2208 OpLG(Dx) is the restriction of \u03c7 to Dx.",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1571,
+            "y": 0.7947,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1571,
+              "y": 0.7947,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3542,
+            "width": 0.7013,
+            "height": 0.1204
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.3542,
+              "width": 0.1704,
+              "height": 0.021
+            },
+            {
+              "x": 0.7769,
+              "y": 0.3564,
+              "width": 0.0619,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5067,
+              "y": 0.3891,
+              "width": 0.2792,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.4055,
+              "width": 0.0933,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3183,
+              "y": 0.4055,
+              "width": 0.0302,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5146,
+              "y": 0.4055,
+              "width": 0.0497,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4046,
+              "y": 0.4382,
+              "width": 0.4341,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1375,
+              "y": 0.4546,
+              "width": 0.3674,
+              "height": 0.02
+            }
+          ],
+          "target_text": "For a critical-level quotient vacuum module V_0(\u03c7_x) associated to an LG-oper \u03c7_x \u2208 Op_LG(D_x), the localized D_\u03bac-module \u0394_{\u03bac,x}(V_0(\u03c7_x)) on Bun_G is non-zero if and only if \u03c7_x extends to a global LG-oper \u03c7 \u2208 Op_LG(X), in which case it is independent of x and is a non-zero Hecke eigensheaf with eigenvalue E_\u03c7 = (F, \u2207)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-classical-local-langlands-correspondence",
+    "name": "Classical Local Langlands Correspondence",
+    "aliases": [
+      "Local Langlands Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Number Theory",
+      "Representation Theory"
+    ],
+    "msc2020_codes": [
+      "22E50",
+      "11S37"
+    ],
+    "statement_summary": "For a connected reductive group G over a local non-archimedean field F, parametrizes equivalence classes of irreducible smooth representations of G(F) (grouped into finite L-packets) in terms of equivalence classes of admissible homomorphisms from the Weil-Deligne group W'_F into the Langlands dual group LG.",
+    "originators": [
+      "R. P. Langlands"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved as a bijection for G = GL_n: over F_q((t)) by Laumon-Rapoport-Stuhler [LRS] and over Q_p or its finite extensions by Harris-Taylor [HT] and Henniart [He]. General reductive groups remain conjectural.",
+    "related_entries": [
+      "Deligne-Langlands Conjecture",
+      "Satake Isomorphism"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[LRS] G. Laumon, M. Rapoport and U. Stuhler, D-elliptic sheaves and the Langlands correspondence, Invent. Math. 113 (1993) 217\u2013338.",
+        "authors": "G. Laumon, M. Rapoport, U. Stuhler",
+        "year": 1993,
+        "title": "D-elliptic sheaves and the Langlands correspondence",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[HT] M. Harris and R. Taylor, The geometry and cohomology of some simple Shimura varieties, Annals of Mathematics Studies 151, Princeton University Press, 2001.",
+        "authors": "M. Harris, R. Taylor",
+        "year": 2001,
+        "title": "The geometry and cohomology of some simple Shimura varieties",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[He] G. Henniart, Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique, Invent. Math. 139 (2000) 439\u2013455.",
+        "authors": "G. Henniart",
+        "year": 2000,
+        "title": "Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3476,
+        "width": 0.7014,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.3476,
+          "width": 0.6815,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.364,
+          "width": 0.7014,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3803,
+          "width": 0.0427,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The local Langlands correspondence for GLn is a theorem. In the case when F = Fq((t)) it has been proved in [LRS], and when F = Qp or its finite extension in [HT] and also in [He]."
+    }
+  },
+  {
+    "entry_id": "mp-grothendieck-fonctions-faisceaux-dictionary",
+    "name": "Grothendieck Fonctions-Faisceaux Dictionary",
+    "aliases": [
+      "Functions-Sheaves Correspondence"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Algebraic Geometry",
+      "Sheaf Theory"
+    ],
+    "msc2020_codes": [
+      "14F20",
+      "14D24"
+    ],
+    "statement_summary": "Associates to any complex of \u2113-adic sheaves K on an algebraic variety X over F_q the function f_{q^m}(K) on X(F_{q^m}) given by alternating sums of traces of the geometric Frobenius conjugacy class Fr_x on stalk cohomologies at x, inducing an injective map from the Grothendieck group K_0(Sh_X) into functions on \u220f_{m\u22651} X(F_{q^m}) and intertwining sheaf and function operations.",
+    "originators": [
+      "A. Grothendieck"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Fundamental principle underlying the passage from functions over finite fields to constructible sheaves and D-modules over C.",
+    "related_entries": [
+      "Riemann-Hilbert Correspondence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[La] G. Laumon, Transformation de Fourier, constantes d\u2019\u00e9quations fonctionelles et conjecture de Weil, Publ. IHES 65 (1987) 131\u2013210.",
+        "authors": "G. Laumon",
+        "year": 1987,
+        "title": "Transformation de Fourier, constantes d\u2019\u00e9quations fonctionelles et conjecture de Weil",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1375,
+        "y": 0.8193,
+        "width": 0.7013,
+        "height": 0.0527
+      },
+      "rects": [
+        {
+          "x": 0.3942,
+          "y": 0.8193,
+          "width": 0.4444,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8356,
+          "width": 0.7013,
+          "height": 0.0208
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8498,
+          "width": 0.1238,
+          "height": 0.0222
+        }
+      ],
+      "target_text": "The Grothendieck fonctions-faisceaux dictionary (see, e.g., [La]) is formulated as follows. Let F be an \u2113-adic sheaf and x be an Fq1-point of X, where q1 = qm.",
+      "fields": {
+        "entry_id": {
+          "page_number": 14,
+          "box": {
+            "x": 0.4305,
+            "y": 0.8193,
+            "width": 0.3681,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4305,
+              "y": 0.8193,
+              "width": 0.3681,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "mp-grothendieck-fonctions-faisceaux-dictionary"
+        },
+        "name": {
+          "page_number": 14,
+          "box": {
+            "x": 0.4305,
+            "y": 0.8193,
+            "width": 0.3681,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4305,
+              "y": 0.8193,
+              "width": 0.3681,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Grothendieck Fonctions-Faisceaux Dictionary"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-riemann-hilbert-correspondence",
+    "name": "Riemann-Hilbert Correspondence",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "D-modules",
+      "Complex Geometry",
+      "Sheaf Theory"
+    ],
+    "msc2020_codes": [
+      "32C38",
+      "14F10"
+    ],
+    "statement_summary": "For a smooth complex algebraic variety X, establishes an equivalence between the derived category of constructible sheaves on X and the derived category of holonomic D-modules on X with regular singularities.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Proved theorem used as the bridge from constructible sheaves to D-modules in complex geometric Langlands.",
+    "related_entries": [
+      "Grothendieck Fonctions-Faisceaux Dictionary",
+      "Beilinson-Bernstein Equivalence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[B2] A. Borel, e.a., Algebraic D\u2013modules, Academic Press, 1987.",
+        "authors": "A. Borel et al.",
+        "year": 1987,
+        "title": "Algebraic D\u2013modules",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[GM] S.I. Gelfand, Yu.I. Manin, Homological algebra, Encyclopedia of Mathematical Sciences 38, Springer, 1994.",
+        "authors": "S. I. Gelfand, Yu. I. Manin",
+        "year": 1994,
+        "title": "Homological algebra",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6002,
+        "width": 0.7013,
+        "height": 0.0679
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.6002,
+          "width": 0.6817,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6165,
+          "width": 0.6953,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6329,
+          "width": 0.7012,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6493,
+          "width": 0.6836,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The Riemann-Hilbert correspondence allows us to associate to any holonomic D-module on X a complex of constructible sheaves on X, and this gives us a functor between the corresponding derived categories which turns out to be an equivalence if we restrict ourselves to the holonomic D-modules with regular singularities (see [B2, GM] for more details).",
+      "fields": {
+        "name": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3229,
+            "width": 0.7014,
+            "height": 0.0337
+          },
+          "rects": [
+            {
+              "x": 0.6801,
+              "y": 0.3229,
+              "width": 0.1588,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3391,
+              "width": 0.1442,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Riemann-Hilbert Correspondence"
+        },
+        "status": {
+          "page_number": 16,
+          "box": {
+            "x": 0.7803,
+            "y": 0.7638,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7803,
+              "y": 0.7638,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3223,
+            "width": 0.7013,
+            "height": 0.0678
+          },
+          "rects": [
+            {
+              "x": 0.2544,
+              "y": 0.3223,
+              "width": 0.3381,
+              "height": 0.0188
+            },
+            {
+              "x": 0.353,
+              "y": 0.3385,
+              "width": 0.4858,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3549,
+              "width": 0.4697,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6767,
+              "y": 0.3549,
+              "width": 0.1208,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3712,
+              "width": 0.1652,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For a smooth complex algebraic variety X, establishes an equivalence between the derived category of constructible sheaves on X and the derived category of holonomic D-modules on X with regular singularities."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-beilinson-bernstein-equivalence",
+    "name": "Beilinson-Bernstein Equivalence",
+    "aliases": [
+      "Beilinson-Bernstein Localization Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Representation Theory",
+      "D-modules"
+    ],
+    "msc2020_codes": [
+      "17B10",
+      "14F10"
+    ],
+    "statement_summary": "The global sections functor \u0393 from the category of all algebraic D-modules on the complex flag variety Fl_C = G/B to the category C_0 of Lie algebra g-modules on which the center of U(g) acts through the augmentation character is an equivalence of categories.",
+    "originators": [
+      "A. Beilinson",
+      "J. Bernstein"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved theorem serving as the finite-dimensional prototype for affine critical-level localization functors.",
+    "related_entries": [
+      "Riemann-Hilbert Correspondence",
+      "Frenkel-Gaitsgory Equivalence for Hecke Eigenmodules on the Affine Grassmannian"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[BB] A. Beilinson and J. Bernstein, A proof of Jantzen conjectures, Advances in Soviet Mathematics 16, Part 1, pp. 1\u201350, AMS, 1993.",
+        "authors": "A. Beilinson, J. Bernstein",
+        "year": 1993,
+        "title": "A proof of Jantzen conjectures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7638,
+        "width": 0.7021,
+        "height": 0.0678
+      },
+      "rects": [
+        {
+          "x": 0.5024,
+          "y": 0.7638,
+          "width": 0.3363,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7802,
+          "width": 0.7013,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7964,
+          "width": 0.7021,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8128,
+          "width": 0.6294,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "A. Beilinson and J. Bernstein have proved that this functor is an equivalence between the category of all D-modules on FlC (not necessarily regular holonomic) and the category C0 of g-modules on which the center of the universal enveloping algebra U(g) acts through the augmentation character.",
+      "fields": {
+        "name": {
+          "page_number": 16,
+          "box": {
+            "x": 0.3246,
+            "y": 0.7638,
+            "width": 0.4149,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.5267,
+              "y": 0.7638,
+              "width": 0.2127,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3246,
+              "y": 0.7802,
+              "width": 0.0945,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Beilinson-Bernstein Equivalence"
+        },
+        "status": {
+          "page_number": 16,
+          "box": {
+            "x": 0.7803,
+            "y": 0.7638,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7803,
+              "y": 0.7638,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1375,
+            "y": 0.7311,
+            "width": 0.7021,
+            "height": 0.1005
+          },
+          "rects": [
+            {
+              "x": 0.6712,
+              "y": 0.7311,
+              "width": 0.1673,
+              "height": 0.0188
+            },
+            {
+              "x": 0.565,
+              "y": 0.7474,
+              "width": 0.268,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.7638,
+              "width": 0.3632,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2146,
+              "y": 0.7802,
+              "width": 0.2045,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4913,
+              "y": 0.7802,
+              "width": 0.2725,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4175,
+              "y": 0.7964,
+              "width": 0.4221,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3313,
+              "y": 0.8128,
+              "width": 0.4356,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "The global sections functor \u0393 from the category of all algebraic D-modules on the complex flag variety Fl_C = G/B to the category C_0 of Lie algebra g-modules on which the center of U(g) acts through the augmentation character is an equivalence of categories."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-theory-of-g-opers",
+    "name": "Theory of G-Opers",
+    "aliases": [
+      "Opers"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Algebraic Geometry",
+      "Integrable Systems",
+      "Geometric Langlands"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "37K10"
+    ],
+    "statement_summary": "For a simple algebraic group G of adjoint type with Borel subgroup B, a G-oper on a smooth curve X (or disc D_x, punctured disc D_x^\u00d7) is a triple (F, \u2207, F_B) consisting of a principal G-bundle F, a flat connection \u2207, and a B-reduction F_B that is transversal to \u2207 (meaning \u2207/F_B takes values in the open B-orbit O_{F_B} \u2282 (g/b)_{F_B} \u2297 \u03a9_X).",
+    "originators": [
+      "V. Drinfeld",
+      "V. Sokolov",
+      "A. Beilinson"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Introduced on the punctured disc by Drinfeld and Sokolov [DS] and globally by Beilinson and Drinfeld [BD1, BD3]. Canonical representatives identify Op_G(D^\u00d7) with Proj(D^\u00d7) \u00d7 \u220f_{j=2}^\u2113 \u03a9_K^{\u2297(d_j+1)}.",
+    "related_entries": [
+      "Feigin-Frenkel Center Theorem",
+      "Surjectivity of Opers to Local Systems on the Punctured Disc"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[DS] V. Drinfeld and V. Sokolov, Lie algebras and KdV type equations, J. Sov. Math. 30 (1985) 1975\u20132036.",
+        "authors": "V. Drinfeld, V. Sokolov",
+        "year": 1985,
+        "title": "Lie algebras and KdV type equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[BD3] A. Beilinson and V. Drinfeld, Opers, Preprint math.AG/0501398.",
+        "authors": "A. Beilinson, V. Drinfeld",
+        "year": 2005,
+        "title": "Opers",
+        "doi_or_arxiv": "math.AG/0501398",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7968,
+        "width": 0.7015,
+        "height": 0.0516
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.7968,
+          "width": 0.6819,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8132,
+          "width": 0.7013,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8296,
+          "width": 0.0223,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Now, a G-oper on X is by definition a triple (F, \u2207,FB), where F is a principal G-bundle F on X, \u2207 is a connection on F and FB is a B-reduction of F, such that FB is transversal to \u2207."
+    }
+  },
+  {
+    "entry_id": "mp-feigin-frenkel-center-theorem",
+    "name": "Feigin-Frenkel Center Theorem at the Critical Level",
+    "aliases": [
+      "Theorem 2 (Frenkel 2006)",
+      "Feigin-Frenkel Isomorphism"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Affine Kac-Moody Algebras",
+      "Vertex Algebras",
+      "Geometric Langlands"
+    ],
+    "msc2020_codes": [
+      "17B67",
+      "17B69",
+      "14D24"
+    ],
+    "statement_summary": "The center Z(g-hat) of the completed universal enveloping algebra U~_{\u03ba_c}(g-hat) of an affine Kac-Moody algebra at the critical level \u03ba_c is canonically isomorphic to the algebra Fun Op_LG(D^\u00d7) of functions on the space of LG-opers on the punctured disc D^\u00d7, compatibly with the action of coordinate changes (whereas for \u03ba \u2260 \u03ba_c the center consists only of scalars).",
+    "originators": [
+      "V. Drinfeld",
+      "B. Feigin",
+      "E. Frenkel"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Conjectured by V. Drinfeld and proved by B. Feigin and E. Frenkel in [FF3, F3].",
+    "related_entries": [
+      "Theory of G-Opers",
+      "Beilinson-Drinfeld Construction of Hecke Eigensheaves for Opers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FF3] B. Feigin and E. Frenkel, Affine Kac\u2013Moody algebras at the critical level and Gelfand\u2013Dikii algebras, Int. Jour. Mod. Phys. A7, Supplement 1A (1992) 197\u2013215.",
+        "authors": "B. Feigin, E. Frenkel",
+        "year": 1992,
+        "title": "Affine Kac\u2013Moody algebras at the critical level and Gelfand\u2013Dikii algebras",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[F3] E. Frenkel, Wakimoto modules, opers and the center at the critical level, Advances in Math. 195 (2005) 297\u2013404.",
+        "authors": "E. Frenkel",
+        "year": 2005,
+        "title": "Wakimoto modules, opers and the center at the critical level",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1375,
+        "y": 0.852,
+        "width": 0.6953,
+        "height": 0.0352
+      },
+      "rects": [
+        {
+          "x": 0.2477,
+          "y": 0.852,
+          "width": 0.5851,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8684,
+          "width": 0.4565,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The center Z(bg) is isomorphic to the algebra Fun OpLG(D\u00d7) in a way compatible with the action of the group of coordinate changes.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.6483,
+            "y": 0.8081,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6483,
+              "y": 0.8081,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 22,
+          "box": {
+            "x": 0.7569,
+            "y": 0.8081,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7569,
+              "y": 0.8081,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-surjectivity-opers-to-local-systems",
+    "name": "Surjectivity of Opers to Local Systems on the Punctured Disc",
+    "aliases": [
+      "Conjecture 1 (Frenkel 2006)"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Differential Equations"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "34M15"
+    ],
+    "statement_summary": "The forgetful map \u03b1 : Op_LG(D^\u00d7) \u2192 Loc_LG(D^\u00d7) sending an LB((t))-gauge equivalence class of LG-oper connections on the punctured disc to its LG((t))-gauge equivalence class (flat LG-bundle) is surjective for any simple Lie group LG.",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "For G = SL_n this follows from results of P. Deligne [De1]; general simple Lie group LG remains conjectured.",
+    "related_entries": [
+      "Theory of G-Opers",
+      "Equivalence of Critical-Level Module Categories for Isomorphic Local Systems"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[De1] P. Deligne, Equations diff\u00e9rentielles \u00e1 points singuliers r\u00e9guliers, Lect. Notes in Math. 163, Springer, 1970.",
+        "authors": "P. Deligne",
+        "year": 1970,
+        "title": "Equations diff\u00e9rentielles \u00e1 points singuliers r\u00e9guliers",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7049,
+        "width": 0.5559,
+        "height": 0.021
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.7049,
+          "width": 0.5559,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Conjecture 1. The map \u03b1 is surjective for any simple Lie group LG.",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.1375,
+            "y": 0.7078,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.7078,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-local-system-invariance-critical-level-categories",
+    "name": "Equivalence of Critical-Level Module Categories for Isomorphic Local Systems",
+    "aliases": [
+      "Conjecture 2 (Frenkel 2006)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Affine Kac-Moody Algebras"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "If two LG-opers \u03c7, \u03c7' \u2208 Op_LG(D^\u00d7) have isomorphic underlying flat LG-bundles on D^\u00d7 (i.e., \u03b1(\u03c7) = \u03b1(\u03c7')), then there exists an equivalence between the critical-level module categories g-hat_{\u03ba_c}-mod_\u03c7 and g-hat_{\u03ba_c}-mod_{\u03c7'} that commutes with the actions of the loop group G((t)).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Verified for G[[t]]-equivariant subcategories over regular opers Op_LG(D) by Theorem 3.",
+    "related_entries": [
+      "Surjectivity of Opers to Local Systems on the Punctured Disc",
+      "Groupoid Action on Critical-Level Categories over Regular Opers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6255,
+        "width": 0.7018,
+        "height": 0.0884
+      },
+      "rects": [
+        {
+          "x": 0.2697,
+          "y": 0.6255,
+          "width": 0.373,
+          "height": 0.0188
+        },
+        {
+          "x": 0.764,
+          "y": 0.6255,
+          "width": 0.0754,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6398,
+          "width": 0.7016,
+          "height": 0.021
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6578,
+          "width": 0.7016,
+          "height": 0.0561
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6747,
+          "width": 0.5363,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Suppose that \u03c7,\u03c7\u2032 \u2208 OpLG(D\u00d7) are such that \u03b1(\u03c7) = \u03b1(\u03c7\u2032), i.e., that the flat LG-bundles on D\u00d7 underlying the LG-opers \u03c7 and \u03c7\u2032 are isomorphic to each other. Then there is an equivalence between the categories bg\u03bac-mod\u03c7 and bg\u03bac-mod\u03c7\u2032 which commutes with the actions of the group G((t)) on the two categories.",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1375,
+            "y": 0.6261,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.6261,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1375,
+            "y": 0.6255,
+            "width": 0.7018,
+            "height": 0.0884
+          },
+          "rects": [
+            {
+              "x": 0.4389,
+              "y": 0.6255,
+              "width": 0.0917,
+              "height": 0.0188
+            },
+            {
+              "x": 0.764,
+              "y": 0.6255,
+              "width": 0.0754,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.6398,
+              "width": 0.4847,
+              "height": 0.021
+            },
+            {
+              "x": 0.681,
+              "y": 0.642,
+              "width": 0.0912,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1907,
+              "y": 0.6578,
+              "width": 0.5976,
+              "height": 0.0561
+            },
+            {
+              "x": 0.1375,
+              "y": 0.6747,
+              "width": 0.3609,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "If two LG-opers \u03c7, \u03c7' \u2208 Op_LG(D^\u00d7) have isomorphic underlying flat LG-bundles on D^\u00d7 (i.e., \u03b1(\u03c7) = \u03b1(\u03c7')), then there exists an equivalence between the critical-level module categories g-hat_{\u03ba_c}-mod_\u03c7 and g-hat_{\u03ba_c}-mod_{\u03c7'} that commutes with the actions of the loop group G((t))."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-satake-isomorphism",
+    "name": "Satake Isomorphism",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Representation Theory",
+      "Number Theory"
+    ],
+    "msc2020_codes": [
+      "22E50",
+      "20C08"
+    ],
+    "statement_summary": "The spherical Hecke algebra H(G(F), K_0) of compactly supported K_0 bi-invariant functions on G(F) (for a maximal compact subgroup K_0 = G(O)) is commutative and canonically isomorphic to the representation ring Rep LG of the Langlands dual group LG.",
+    "originators": [
+      "I. Satake",
+      "R. P. Langlands"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "Proved by Satake [Sat] and interpreted in terms of the Langlands dual group by Langlands [L].",
+    "related_entries": [
+      "Geometric Satake Equivalence",
+      "Classical Local Langlands Correspondence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[Sat] I. Satake, Theory of spherical functions on reductive algebraic groups over p\u2013adic fields, IHES Publ. Math. 18 (1963) 5\u201369.",
+        "authors": "I. Satake",
+        "year": 1963,
+        "title": "Theory of spherical functions on reductive algebraic groups over p\u2013adic fields",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[L] R.P. Langlands, Problems in the theory of automorphic forms, in Lect. Notes in Math. 170, pp. 18\u201361, Springer Verlag, 1970.",
+        "authors": "R. P. Langlands",
+        "year": 1970,
+        "title": "Problems in the theory of automorphic forms",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7335,
+        "width": 0.7013,
+        "height": 0.0517
+      },
+      "rects": [
+        {
+          "x": 0.7536,
+          "y": 0.7335,
+          "width": 0.0853,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7499,
+          "width": 0.7013,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7642,
+          "width": 0.6995,
+          "height": 0.021
+        }
+      ],
+      "target_text": "According to the Satake isomorphism [Sat], in the interpretation of Langlands [L], this algebra is commutative and isomorphic to the representation ring of the Langlands dual group LG",
+      "fields": {
+        "name": {
+          "page_number": 30,
+          "box": {
+            "x": 0.1934,
+            "y": 0.7499,
+            "width": 0.1639,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1934,
+              "y": 0.7499,
+              "width": 0.1639,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Satake Isomorphism"
+        },
+        "era_tier": {
+          "page_number": 30,
+          "box": {
+            "x": 0.427,
+            "y": 0.2473,
+            "width": 0.0687,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.427,
+              "y": 0.2473,
+              "width": 0.0687,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-unramified-harish-chandra-equivalence",
+    "name": "Equivalence of Unramified G[[t]]-Equivariant Critical-Level Modules with z-Modules",
+    "aliases": [
+      "Theorem 3 (Frenkel 2006)",
+      "Theorem 4 (Frenkel 2006)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Affine Kac-Moody Algebras",
+      "Geometric Langlands"
+    ],
+    "msc2020_codes": [
+      "17B67",
+      "14D24"
+    ],
+    "statement_summary": "The functors F(M) = Hom_{g-hat_{\u03ba_c}}(V_0, M) and G(F) = V_0 \u2297_z F set up mutually inverse equivalences between the category g-hat_{\u03ba_c}-mod^{G[[t]]}_{reg} of G[[t]]-equivariant critical-level modules over regular opers and the category z-mod (where z = Fun Op_LG(D)). In particular, for each \u03c7 \u2208 Op_LG(D), g-hat_{\u03ba_c}-mod^{G[[t]]}_\u03c7 is equivalent to Vect with unique irreducible object V_0(\u03c7).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Proved in [FG1], Theorem 6.3, building on earlier results of [BD1].",
+    "related_entries": [
+      "Beilinson-Drinfeld Construction of Hecke Eigensheaves for Opers",
+      "Classification of G[[t]]-Equivariant Critical-Level Modules for Dominant Weights"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG1] E. Frenkel and D. Gaitsgory, D-modules on the affine Grassmannian and representations of affine Kac-Moody algebras, Duke Math. J. 125 (2004) 279\u2013327.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2004,
+        "title": "D-modules on the affine Grassmannian and representations of affine Kac-Moody algebras",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 34,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3681,
+        "width": 0.6545,
+        "height": 0.0816
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.3681,
+          "width": 0.6545,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3941,
+          "width": 0.0429,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3939,
+          "y": 0.3911,
+          "width": 0.18,
+          "height": 0.0585
+        },
+        {
+          "x": 0.4616,
+          "y": 0.4002,
+          "width": 0.025,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 4. The functors F and G are mutually inverse equivalences of categories (7.9) bg\u03bac-modG[[t]]reg \u2243 z-mod .",
+      "fields": {
+        "entry_type": {
+          "page_number": 34,
+          "box": {
+            "x": 0.2722,
+            "y": 0.3253,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2722,
+              "y": 0.3253,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 34,
+          "box": {
+            "x": 0.4203,
+            "y": 0.3253,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4203,
+              "y": 0.3253,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 34,
+          "box": {
+            "x": 0.3611,
+            "y": 0.3253,
+            "width": 0.4778,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.4203,
+              "y": 0.3253,
+              "width": 0.2451,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7591,
+              "y": 0.3253,
+              "width": 0.0798,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3611,
+              "y": 0.3415,
+              "width": 0.1388,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Proved in [FG1], Theorem 6.3, building on earlier results of [BD1]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-geometric-satake-equivalence",
+    "name": "Geometric Satake Equivalence",
+    "aliases": [
+      "Categorical Satake Isomorphism"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Representation Theory",
+      "Geometric Langlands"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "20G05",
+      "14F10"
+    ],
+    "statement_summary": "The abelian category H(G((t)), G[[t]]) of G[[t]]-equivariant D-modules on the affine Grassmannian Gr = G((t))/G[[t]], equipped with exact convolution, carries a natural tensor category structure equivalent to the tensor category Rep LG of finite-dimensional representations of the Langlands dual group LG.",
+    "originators": [
+      "I. Mirkovi\u0107",
+      "K. Vilonen"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Proved by Mirkovi\u0107 and Vilonen in [MV].",
+    "related_entries": [
+      "Satake Isomorphism",
+      "Frenkel-Gaitsgory Equivalence for Hecke Eigenmodules on the Affine Grassmannian"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[MV] I. Mirkovi\u0107 and K. Vilonen, Geometric Langlands duality and representations of algebraic groups over commutative rings, Preprint math.RT/0401222.",
+        "authors": "I. Mirkovi\u0107, K. Vilonen",
+        "year": 2004,
+        "title": "Geometric Langlands duality and representations of algebraic groups over commutative rings",
+        "doi_or_arxiv": "math.RT/0401222",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1375,
+        "y": 0.1462,
+        "width": 0.7014,
+        "height": 0.0517
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.1462,
+          "width": 0.6816,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1607,
+          "width": 0.7014,
+          "height": 0.021
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1791,
+          "width": 0.5737,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "According to the results of [MV], this category carries a natural structure of tensor category, which is equivalent to the tensor category Rep LG of representations of LG. This should be viewed as a categorical analogue of the Satake isomorphism.",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.2475,
+            "y": 0.4362,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2475,
+              "y": 0.4362,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-frenkel-gaitsgory-affine-grassmannian-conjecture",
+    "name": "Frenkel-Gaitsgory Equivalence for Hecke Eigenmodules on the Affine Grassmannian",
+    "aliases": [
+      "Conjecture 3 (Frenkel 2006)"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "D-modules",
+      "Affine Kac-Moody Algebras"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "The global sections functor \u0393^Hecke : D^{Hecke}_{\u03ba_c}-mod_{reg} \u2192 g-hat_{\u03ba_c}-mod_{reg} from the category of Hecke eigenmodules on the affine Grassmannian Gr (de-equivariantized twisted D-modules over Op_LG(D)) to critical-level g-hat-modules over regular opers is an equivalence of categories.",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved in [FG2] that \u0393^Hecke extended to derived categories is fully faithful, and proved in [FG4] that it gives an equivalence on the I^0-equivariant subcategories.",
+    "related_entries": [
+      "Beilinson-Bernstein Equivalence",
+      "Geometric Satake Equivalence",
+      "Groupoid Action on Critical-Level Categories over Regular Opers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[FG4] E. Frenkel and D. Gaitsgory, Localization of bg-modules on the affine Grassmannian, Preprint math.RT/0512562.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Localization of bg-modules on the affine Grassmannian",
+        "doi_or_arxiv": "math.RT/0512562",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 38,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3357,
+        "width": 0.6949,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.3357,
+          "width": 0.6949,
+          "height": 0.021
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3524,
+          "width": 0.3053,
+          "height": 0.0577
+        },
+        {
+          "x": 0.2044,
+          "y": 0.3607,
+          "width": 0.02,
+          "height": 0.0157
+        }
+      ],
+      "target_text": "Conjecture 3. The functor \u0393Hecke in formula (7.11) defines an equivalence of the categories DHecke\u03bac-modreg and bg\u03bac-modreg.",
+      "fields": {
+        "entry_type": {
+          "page_number": 38,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3385,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.3385,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "resolution_details": {
+          "page_number": 38,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3812,
+            "width": 0.7013,
+            "height": 0.0516
+          },
+          "rects": [
+            {
+              "x": 0.2085,
+              "y": 0.3812,
+              "width": 0.1943,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4619,
+              "y": 0.3812,
+              "width": 0.0587,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5646,
+              "y": 0.3812,
+              "width": 0.2738,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3976,
+              "width": 0.1261,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4249,
+              "y": 0.3976,
+              "width": 0.1848,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6691,
+              "y": 0.3976,
+              "width": 0.1698,
+              "height": 0.0188
+            },
+            {
+              "x": 0.254,
+              "y": 0.4117,
+              "width": 0.116,
+              "height": 0.021
+            }
+          ],
+          "target_text": "Proved in [FG2] that \u0393^Hecke extended to derived categories is fully faithful, and proved in [FG4] that it gives an equivalence on the I^0-equivariant subcategories."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-regular-oper-groupoid-action",
+    "name": "Groupoid Action on Critical-Level Categories over Regular Opers",
+    "aliases": [
+      "Conjecture 4 (Frenkel 2006)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Affine Kac-Moody Algebras"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "The groupoid Isom over Op_LG(D) of isomorphisms between the trivialized LG-torsors underlying regular opers acts on the fibered category g-hat_{\u03ba_c}-mod_{reg} preserving the G((t))-action along the fibers; in particular, the twisted Langlands dual group (LG)_{F_0} acts on g-hat_{\u03ba_c}-mod_\u03c7 for each \u03c7 \u2208 Op_LG(D).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Follows directly from Conjecture 3 via the canonical groupoid action on D^{Hecke}_{\u03ba_c}-mod_{reg}.",
+    "related_entries": [
+      "Frenkel-Gaitsgory Equivalence for Hecke Eigenmodules on the Affine Grassmannian",
+      "Equivalence of Critical-Level Module Categories for Isomorphic Local Systems"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 40,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5162,
+        "width": 0.702,
+        "height": 0.0561
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.5162,
+          "width": 0.6824,
+          "height": 0.0561
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5332,
+          "width": 0.4926,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "In other words, the groupoid Isom over OpLG(D) acts on the category bg\u03bac-modreg fibered over OpLG(D), preserving the action of G((t)) along the fibers.",
+      "fields": {
+        "entry_type": {
+          "page_number": 40,
+          "box": {
+            "x": 0.696,
+            "y": 0.752,
+            "width": 0.0913,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.696,
+              "y": 0.752,
+              "width": 0.0913,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-weyl-module-unramified-oper-conjecture",
+    "name": "Classification of G[[t]]-Equivariant Critical-Level Modules for Dominant Weights",
+    "aliases": [
+      "Conjecture 5 (Frenkel 2006)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Affine Kac-Moody Algebras",
+      "Geometric Langlands"
+    ],
+    "msc2020_codes": [
+      "17B67",
+      "14D24"
+    ],
+    "statement_summary": "For any dominant integral weight \u03bb \u2208 P^+ and any unramified oper \u03c7 \u2208 Op^\u03bb_LG \u2282 Op_LG(D^\u00d7), the category g-hat_{\u03ba_c}-mod^{G[[t]]}_\u03c7 is equivalent to the category of vector spaces, with unique irreducible object V_\u03bb(\u03c7) (the quotient of the Weyl module V_\u03bb by the kernel of the character \u03c7 of End(V_\u03bb) \u2243 Fun Op^\u03bb_LG).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved for \u03bb = 0 (Theorem 3); the endomorphism algebra isomorphism End(V_\u03bb) \u2243 Fun Op^\u03bb_LG is established in [FG6].",
+    "related_entries": [
+      "Equivalence of Unramified G[[t]]-Equivariant Critical-Level Modules with z-Modules"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG6] E. Frenkel and D. Gaitsgory, Weyl modules and opers without monodromy, to appear.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": null,
+        "title": "Weyl modules and opers without monodromy",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5402,
+        "width": 0.702,
+        "height": 0.06
+      },
+      "rects": [
+        {
+          "x": 0.2638,
+          "y": 0.5402,
+          "width": 0.5758,
+          "height": 0.06
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5454,
+          "width": 0.126,
+          "height": 0.0175
+        },
+        {
+          "x": 0.3499,
+          "y": 0.5514,
+          "width": 0.0265,
+          "height": 0.0161
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5611,
+          "width": 0.7013,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5774,
+          "width": 0.5673,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Conjecture 5. Let \u03c7 \u2208 Op\u03bbLG \u2282 OpLG(D\u00d7). Then the category bg\u03bac-modG[[t]]\u03c7 is equivalent to the category of vector spaces: its unique, up to isomorphism, irreducible object is V\u03bb(\u03c7) and any other object is isomorphic to the direct sum of copies of V\u03bb(\u03c7).",
+      "fields": {
+        "entry_type": {
+          "page_number": 41,
+          "box": {
+            "x": 0.1375,
+            "y": 0.5454,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.5454,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-deligne-langlands-conjecture",
+    "name": "Deligne-Langlands Conjecture",
+    "aliases": [
+      "Kazhdan-Lusztig Classification",
+      "Tame Local Langlands Correspondence"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Representation Theory",
+      "Hecke Algebras",
+      "K-theory"
+    ],
+    "msc2020_codes": [
+      "20C08",
+      "22E50",
+      "19L47"
+    ],
+    "statement_summary": "For a split reductive group G over F with connected center, sets up a bijection between equivalence classes of irreducible smooth representations of G(F) with non-zero Iwahori-invariant vectors and conjugacy classes of triples (\u03b3, u, \u03c1), where \u03b3 \u2208 LG is semisimple, u \u2208 Lg is nilpotent with \u03b3u\u03b3^{-1} = qu, and \u03c1 is an irreducible representation of the component group C(\u03b3, u) appearing in the homology H_\u2022(Sp_u^\u03b3, C) of the \u03b3-fixed Springer fiber. Proved via the isomorphism H(G(F), I) \u2243 K^{LG\u00d7C^\u00d7}(St) with the equivariant K-theory of the Steinberg variety.",
+    "originators": [
+      "P. Deligne",
+      "R. P. Langlands",
+      "G. Lusztig"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved by Kazhdan and Lusztig [KL] (and presented in [CG]).",
+    "related_entries": [
+      "Classical Local Langlands Correspondence",
+      "Bezrukavnikov Equivalence for Affine Flag D-Modules and Thickened Steinberg Variety"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[KL] D. Kazhdan and G. Lusztig, Proof of the Deligne\u2013Langlands conjecture for Hecke algebras, Inv. Math. 87 (1987) 153\u2013215.",
+        "authors": "D. Kazhdan, G. Lusztig",
+        "year": 1987,
+        "title": "Proof of the Deligne\u2013Langlands conjecture for Hecke algebras",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[CG] N. Chriss and V. Ginzburg, Representation theory and complex geometry, Birkh\u00e4user 1997.",
+        "authors": "N. Chriss, V. Ginzburg",
+        "year": 1997,
+        "title": "Representation theory and complex geometry",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6731,
+        "width": 0.7013,
+        "height": 0.0352
+      },
+      "rects": [
+        {
+          "x": 0.3652,
+          "y": 0.6731,
+          "width": 0.4736,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6894,
+          "width": 0.4696,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "This is how the tame local Langlands correspondence (8.6), also known as the Deligne\u2013Langlands conjecture, is proved.",
+      "fields": {
+        "name": {
+          "page_number": 45,
+          "box": {
+            "x": 0.2822,
+            "y": 0.6894,
+            "width": 0.2439,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2822,
+              "y": 0.6894,
+              "width": 0.2439,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Deligne-Langlands Conjecture"
+        },
+        "status": {
+          "page_number": 45,
+          "box": {
+            "x": 0.5436,
+            "y": 0.6894,
+            "width": 0.0635,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5436,
+              "y": 0.6894,
+              "width": 0.0635,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 45,
+          "box": {
+            "x": 0.5224,
+            "y": 0.7538,
+            "width": 0.0883,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5224,
+              "y": 0.7538,
+              "width": 0.0883,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-frenkel-gaitsgory-nilpotent-opers-conjecture",
+    "name": "Frenkel-Gaitsgory Local Equivalence for Nilpotent Opers and Miura Opers",
+    "aliases": [
+      "Conjecture 6 (Frenkel 2006)",
+      "Main Conjecture of FG2"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Affine Kac-Moody Algebras",
+      "Springer Theory"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "States an equivalence of derived categories D^b(g-hat_{\u03ba_c}-mod_{nilp})^{I^0} \u2243 D^b(QCoh(MOp^{nilp}_LG)) compatible with the action of Fun Op^{nilp}_LG, where MOp^{nilp}_LG is the scheme of nilpotent Miura opers (non-reduced family of Springer fibers over Op^{nilp}_LG). Specializing to a single nilpotent oper \u03c7 gives D^b(g-hat_{\u03ba_c}-mod_\u03c7)^{I^0} \u2243 D^b(QCoh(Sp~^{DG}_{Res(\u03c7)})).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Supported by Wakimoto module realization, Bezrukavnikov's theory, equivalence of certain quotient categories [FG2], and proof of the restriction to regular opers [FG4].",
+    "related_entries": [
+      "Deligne-Langlands Conjecture",
+      "Bezrukavnikov Equivalence for Affine Flag D-Modules and Thickened Steinberg Variety",
+      "Tamely Ramified Hecke Eigensheaves via DG Springer Fibers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[FG4] E. Frenkel and D. Gaitsgory, Localization of bg-modules on the affine Grassmannian, Preprint math.RT/0512562.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Localization of bg-modules on the affine Grassmannian",
+        "doi_or_arxiv": "math.RT/0512562",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[FG5] E. Frenkel and D. Gaitsgory, Geometric realizations of Wakimoto modules at the critical level, Preprint math.RT/0603524.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2006,
+        "title": "Geometric realizations of Wakimoto modules at the critical level",
+        "doi_or_arxiv": "math.RT/0603524",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 50,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6762,
+        "width": 0.6271,
+        "height": 0.072
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.6762,
+          "width": 0.4205,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7015,
+          "width": 0.0517,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3226,
+          "y": 0.697,
+          "width": 0.3166,
+          "height": 0.0252
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7294,
+          "width": 0.4263,
+          "height": 0.0188
+        },
+        {
+          "x": 0.6142,
+          "y": 0.7294,
+          "width": 0.1504,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Conjecture 6. There is an equivalence of categories (8.15) Db(bg\u03bac-modnilp)I0 \u2243 Db(QCoh(MOpnilpLG)) which is compatible with the action of the algebra Fun OpnilpLG on both categories.",
+      "fields": {
+        "entry_type": {
+          "page_number": 50,
+          "box": {
+            "x": 0.1375,
+            "y": 0.6769,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.6769,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-bezrukavnikov-affine-flag-equivalence",
+    "name": "Bezrukavnikov Equivalence for Affine Flag D-Modules and Thickened Steinberg Variety",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Representation Theory",
+      "D-modules",
+      "Hecke Algebras"
+    ],
+    "msc2020_codes": [
+      "20C08",
+      "14F10",
+      "14D24"
+    ],
+    "statement_summary": "Establishes a derived equivalence D^b(D^{Fl}_{\u03ba_c}-mod)^{I^0} \u2243 D^b(QCoh(St~)) between I^0-equivariant twisted D-modules on the affine flag variety Fl = G((t))/I and quasicoherent sheaves on the thickened Steinberg variety St~ = N~ \u00d7_{Lg} g~^L, categorifying the Kazhdan-Lusztig isomorphism H(G(F), I) \u2243 K^{LG\u00d7C^\u00d7}(St).",
+    "originators": [
+      "R. Bezrukavnikov"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved by Bezrukavnikov in [Bez2].",
+    "related_entries": [
+      "Deligne-Langlands Conjecture",
+      "Frenkel-Gaitsgory Local Equivalence for Nilpotent Opers and Miura Opers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[Bez2] R. Bezrukavnikov, Noncommutative counterparts of the Springer resolution, Preprint math.RT/0604445.",
+        "authors": "R. Bezrukavnikov",
+        "year": 2006,
+        "title": "Noncommutative counterparts of the Springer resolution",
+        "doi_or_arxiv": "math.RT/0604445",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 57,
+      "box": {
+        "x": 0.1375,
+        "y": 0.1462,
+        "width": 0.7012,
+        "height": 0.1301
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.1462,
+          "width": 0.6816,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1626,
+          "width": 0.3431,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1929,
+          "width": 0.0517,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3528,
+          "y": 0.1894,
+          "width": 0.2658,
+          "height": 0.0561
+        },
+        {
+          "x": 0.3963,
+          "y": 0.199,
+          "width": 0.02,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2202,
+          "width": 0.701,
+          "height": 0.0561
+        },
+        {
+          "x": 0.2056,
+          "y": 0.2298,
+          "width": 0.02,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1375,
+          "y": 0.24,
+          "width": 0.1385,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The answer is given by a theorem of R. Bezrukavnikov [Bez2], which may be viewed as a categorification of the isomorphism (8.8): (8.19) Db(DFl\u03bac-mod)I0 \u2243 Db(QCoh(St)) e , where DFl\u03bac-mod is the category of twisted D-modules on Fl and St is the \u201cthickened\u201d e Steinberg variety",
+      "fields": {
+        "entry_type": {
+          "page_number": 57,
+          "box": {
+            "x": 0.3554,
+            "y": 0.1462,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3554,
+              "y": 0.1462,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 57,
+          "box": {
+            "x": 0.5103,
+            "y": 0.6031,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5103,
+              "y": 0.6031,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-global-langlands-gln-function-fields",
+    "name": "Global Langlands Correspondence for GL_n over Function Fields",
+    "aliases": [
+      "Drinfeld-Lafforgue Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Number Theory",
+      "Automorphic Representations"
+    ],
+    "msc2020_codes": [
+      "11R39",
+      "11F70"
+    ],
+    "statement_summary": "For a global function field F = F_q(X) of a smooth projective curve X over F_q, establishes a bijection between equivalence classes of irreducible n-dimensional \u2113-adic representations of the Weil group W_F and equivalence classes of irreducible automorphic representations of GL_n(A_F) matching Frobenius and Hecke eigenvalues.",
+    "originators": [
+      "V. G. Drinfeld",
+      "L. Lafforgue"
+    ],
+    "year_formulated": 1978,
+    "resolution_details": "Proved for GL_2 by V. G. Drinfeld [Dr1]\u2013[Dr4] in the 1980s and for arbitrary n by L. Lafforgue [Laf] in 2002.",
+    "related_entries": [
+      "Langlands Program",
+      "Global Geometric Langlands Correspondence"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[Dr1] V.G. Drinfeld, Langlands conjecture for GL(2) over function field, Proc. of Int. Congress of Math. (Helsinki, 1978), pp. 565\u2013574.",
+        "authors": "V. G. Drinfeld",
+        "year": 1978,
+        "title": "Langlands conjecture for GL(2) over function field",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[Laf] L. Lafforgue, Chtoucas de Drinfeld et correspondance de Langlands, Invent. Math. 147 (2002) 1\u2013241.",
+        "authors": "L. Lafforgue",
+        "year": 2002,
+        "title": "Chtoucas de Drinfeld et correspondance de Langlands",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 58,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7291,
+        "width": 0.7014,
+        "height": 0.0364
+      },
+      "rects": [
+        {
+          "x": 0.1571,
+          "y": 0.7291,
+          "width": 0.6818,
+          "height": 0.02
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7455,
+          "width": 0.6397,
+          "height": 0.02
+        }
+      ],
+      "target_text": "The global Langlands correspondence has been proved for GL2 in the 80\u2019s by V. Drinfeld [Dr1]\u2013[Dr4] and more recently by L. Lafforgue [Laf] for GLn with an arbitrary n.",
+      "fields": {
+        "status": {
+          "page_number": 58,
+          "box": {
+            "x": 0.5203,
+            "y": 0.7291,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5203,
+              "y": 0.7291,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 58,
+          "box": {
+            "x": 0.1375,
+            "y": 0.7291,
+            "width": 0.7014,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.5203,
+              "y": 0.7291,
+              "width": 0.3186,
+              "height": 0.02
+            },
+            {
+              "x": 0.1375,
+              "y": 0.7455,
+              "width": 0.129,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3779,
+              "y": 0.7455,
+              "width": 0.1949,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6789,
+              "y": 0.7455,
+              "width": 0.0983,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Proved for GL_2 by V. G. Drinfeld [Dr1]\u2013[Dr4] in the 1980s and for arbitrary n by L. Lafforgue [Laf] in 2002."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-ramified-localization-hecke-eigensheaves-theorem",
+    "name": "Localization of Nilpotent Oper Harish-Chandra Modules to Hecke Eigensheaves",
+    "aliases": [
+      "Theorem 5 (Frenkel 2006)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "D-modules",
+      "Affine Kac-Moody Algebras"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "17B67"
+    ],
+    "statement_summary": "For a nilpotent oper \u03c7_y \u2208 Op^{nilp}_LG(D_y) and an object M of g-hat_{\u03ba_c,y}-mod^{I_y}_{\u03c7_y} (resp. g-hat_{\u03ba_c,y}-mod^{I^0_y}_{\u03c7_y}), the localized D-module \u0394_{\u03ba_c,I_y}(M) on Bun_{G,y} (resp. \u0394_{\u03ba_c,I^0_y}(M) on Bun'_{G,y}) vanishes unless \u03c7_y is the restriction of a regular oper \u03c7 = (F, \u2207, F_{LB}) on X\\y, in which case it is a Hecke eigensheaf with eigenvalue E_\u03c7 = (F, \u2207).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved using the same argument as Beilinson-Drinfeld [BD1].",
+    "related_entries": [
+      "Beilinson-Drinfeld Construction of Hecke Eigensheaves for Opers",
+      "Tamely Ramified Hecke Eigensheaves via DG Springer Fibers"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[BD1] A. Beilinson and V. Drinfeld, Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves, Preprint, available at www.math.uchicago.edu/~arinkin",
+        "authors": "A. Beilinson, V. Drinfeld",
+        "year": null,
+        "title": "Quantization of Hitchin\u2019s integrable system and Hecke eigensheaves",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 63,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6914,
+        "width": 0.7023,
+        "height": 0.0825
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.6929,
+          "width": 0.1712,
+          "height": 0.02
+        },
+        {
+          "x": 0.3777,
+          "y": 0.6914,
+          "width": 0.4566,
+          "height": 0.0571
+        },
+        {
+          "x": 0.8156,
+          "y": 0.6975,
+          "width": 0.0213,
+          "height": 0.0157
+        },
+        {
+          "x": 0.2787,
+          "y": 0.7092,
+          "width": 0.0125,
+          "height": 0.0126
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7153,
+          "width": 0.2188,
+          "height": 0.0571
+        },
+        {
+          "x": 0.2716,
+          "y": 0.7214,
+          "width": 0.0213,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1571,
+          "y": 0.7332,
+          "width": 0.6827,
+          "height": 0.0206
+        },
+        {
+          "x": 0.4008,
+          "y": 0.7433,
+          "width": 0.0127,
+          "height": 0.0126
+        },
+        {
+          "x": 0.1724,
+          "y": 0.7502,
+          "width": 0.2159,
+          "height": 0.021
+        },
+        {
+          "x": 0.3705,
+          "y": 0.7587,
+          "width": 0.0134,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 5. Fix \u03c7y \u2208 OpnilpLG(Dy) and let M be an object of the category bg\u03bac,y-modIy\u03c7y (resp., bg\u03bac,y-modI0y\u03c7y). Then (1) \u2206\u03bac,Iy(M) = 0 (resp., \u2206\u03bac,I0y(M) = 0) unless \u03c7y is the restriction of a regular oper \u03c7 = (F, \u2207,FLB) on X\\y to D\u00d7y.",
+      "fields": {
+        "entry_type": {
+          "page_number": 63,
+          "box": {
+            "x": 0.1375,
+            "y": 0.6935,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.6935,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 63,
+          "box": {
+            "x": 0.1375,
+            "y": 0.7332,
+            "width": 0.7023,
+            "height": 0.0749
+          },
+          "rects": [
+            {
+              "x": 0.7244,
+              "y": 0.7332,
+              "width": 0.1155,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1724,
+              "y": 0.7502,
+              "width": 0.2159,
+              "height": 0.021
+            },
+            {
+              "x": 0.1861,
+              "y": 0.7694,
+              "width": 0.0239,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2455,
+              "y": 0.7694,
+              "width": 0.5935,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1375,
+              "y": 0.7881,
+              "width": 0.0766,
+              "height": 0.02
+            }
+          ],
+          "target_text": "For a nilpotent oper \u03c7_y \u2208 Op^{nilp}_LG(D_y) and an object M of g-hat_{\u03ba_c,y}-mod^{I_y}_{\u03c7_y} (resp. g-hat_{\u03ba_c,y}-mod^{I^0_y}_{\u03c7_y}), the localized D-module \u0394_{\u03ba_c,I_y}(M) on Bun_{G,y} (resp. \u0394_{\u03ba_c,I^0_y}(M) on Bun'_{G,y}) vanishes unless \u03c7_y is the restriction of a regular oper \u03c7 = (F, \u2207, F_{LB}) on X\\y, in which case it is a Hecke eigensheaf with eigenvalue E_\u03c7 = (F, \u2207)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "mp-tamely-ramified-dg-springer-fiber-conjecture",
+    "name": "Tamely Ramified Hecke Eigensheaves via DG Springer Fibers",
+    "aliases": [
+      "Global Tamely Ramified Geometric Langlands Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Mathematical Physics & Quantum Mathematics",
+    "subfields": [
+      "Geometric Langlands",
+      "Springer Theory",
+      "Derived Algebraic Geometry"
+    ],
+    "msc2020_codes": [
+      "14D24",
+      "14F10"
+    ],
+    "statement_summary": "For any flat LG-bundle E = (F, \u2207) on X with regular singularity at a point y \u2208 X and monodromy representative M \u2208 LG, the derived category of the category Aut^{I^0_y}_E of Hecke eigensheaves on Bun'_{G,I_y} is conjecturally equivalent to the derived category D^b(QCoh(B^{DG}_M)) of quasicoherent sheaves on a DG enhancement of the variety B_M of Borel subgroups containing M (which reduces to the DG Springer fiber Sp^{DG}_u when M = exp(2\u03c0iu) is unipotent).",
+    "originators": [
+      "E. Frenkel",
+      "D. Gaitsgory"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Conjectural; combines local equivalence Conjecture 6 with conjectural equivalence of the ramified localization functors.",
+    "related_entries": [
+      "Frenkel-Gaitsgory Local Equivalence for Nilpotent Opers and Miura Opers",
+      "Localization of Nilpotent Oper Harish-Chandra Modules to Hecke Eigensheaves"
+    ],
+    "source_paper_id": "math/0611294",
+    "source_paper_url": "https://arxiv.org/abs/math/0611294",
+    "primary_references": [
+      {
+        "citation_text": "[FG2] E. Frenkel and D. Gaitsgory, Local geometric Langlands correspondence and affine Kac-Moody algebras, Preprint math.RT/0508382.",
+        "authors": "E. Frenkel, D. Gaitsgory",
+        "year": 2005,
+        "title": "Local geometric Langlands correspondence and affine Kac-Moody algebras",
+        "doi_or_arxiv": "math.RT/0508382",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "math/0611294",
+      "arxiv": "math/0611294",
+      "file_path": "/home/peter/mathdb/data/downloads/math_0611294/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 66,
+      "box": {
+        "x": 0.1375,
+        "y": 0.8287,
+        "width": 0.7014,
+        "height": 0.0585
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.8287,
+          "width": 0.7014,
+          "height": 0.021
+        },
+        {
+          "x": 0.1375,
+          "y": 0.852,
+          "width": 0.4253,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5991,
+          "y": 0.8505,
+          "width": 0.2396,
+          "height": 0.0204
+        },
+        {
+          "x": 0.593,
+          "y": 0.859,
+          "width": 0.017,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8684,
+          "width": 0.7006,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "One is then led to conjecture, most ambitiously, that for any LG-local system E on X with regular singularity at y \u2208 X the derived category of AutI0yE is equivalent to the derived category of quasicoherent sheaves on a suitable DG version of the scheme BM, where M is a representative of the conjugacy class of the monodromy of E around y",
+      "fields": {
+        "entry_type": {
+          "page_number": 66,
+          "box": {
+            "x": 0.2783,
+            "y": 0.8309,
+            "width": 0.0911,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2783,
+              "y": 0.8309,
+              "width": 0.0911,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  }
+]

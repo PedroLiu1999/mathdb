@@ -1,0 +1,2045 @@
+[
+  {
+    "entry_id": "co-binomial-theorem",
+    "name": "Binomial Theorem",
+    "aliases": [
+      "Theorem 1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Enumerative Combinatorics",
+      "Elementary Algebra",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "05A10",
+      "11B65"
+    ],
+    "statement_summary": "For real numbers x, y and a positive integer n, (x + y)^n = sum_{j=0}^n C(n, j) x^j y^{n-j}.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Stated as Theorem 1 and used as a foundational tool (along with the difference of two nth powers) to derive three-variable polynomial extensions.",
+    "related_entries": [
+      "Difference of Two nth Powers",
+      "Three-Variable Extension of the Binomial Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "P. Flusser and G. A. Francia, Derivation and visualization of the binomial theorem, Int. J. Comput. Math. Learn. 5 (2000), 3\u201324.",
+        "authors": "P. Flusser, G. A. Francia",
+        "year": 2000,
+        "title": "Derivation and visualization of the binomial theorem",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "O. Echi, Binomial coefficients and Nasir al-Din al-Tusi, Scientific Research and Essays 1 (2006), 28\u201332.",
+        "authors": "O. Echi",
+        "year": 2006,
+        "title": "Binomial coefficients and Nasir al-Din al-Tusi",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1157,
+        "y": 0.8519,
+        "width": 0.6769,
+        "height": 0.0573
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.8519,
+          "width": 0.6769,
+          "height": 0.019
+        },
+        {
+          "x": 0.3807,
+          "y": 0.8884,
+          "width": 0.0763,
+          "height": 0.0207
+        }
+      ],
+      "target_text": "Theorem 1 (Binomial theorem). Let x, y \u2208 R and n a positive integer. Then (x + y) n =",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2302,
+            "y": 0.8519,
+            "width": 0.1818,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.2302,
+              "y": 0.8519,
+              "width": 0.1818,
+              "height": 0.019
+            }
+          ],
+          "target_text": "Binomial Theorem"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3215,
+            "y": 0.8528,
+            "width": 0.0904,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3215,
+              "y": 0.8528,
+              "width": 0.0904,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 1,
+          "box": {
+            "x": 0.4475,
+            "y": 0.8527,
+            "width": 0.2914,
+            "height": 0.0713
+          },
+          "rects": [
+            {
+              "x": 0.4475,
+              "y": 0.8527,
+              "width": 0.2914,
+              "height": 0.0175
+            },
+            {
+              "x": 0.5512,
+              "y": 0.8884,
+              "width": 0.061,
+              "height": 0.0201
+            },
+            {
+              "x": 0.4796,
+              "y": 0.9107,
+              "width": 0.0316,
+              "height": 0.0132
+            }
+          ],
+          "target_text": "For real numbers x, y and a positive integer n, (x + y)^n = sum_{j=0}^n C(n, j) x^j y^{n-j}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-difference-of-nth-powers",
+    "name": "Difference of Two nth Powers",
+    "aliases": [
+      "Theorem 2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Elementary Algebra",
+      "Polynomial Identities",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "12D05",
+      "05A10"
+    ],
+    "statement_summary": "For real numbers x, y and a positive integer n, x^n - y^n = (x - y) sum_{j=1}^n x^{n-j} y^{j-1}.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Cited from K. H. Rosen, Elementary Number Theory, 4th Edition, p. 96, and combined with the binomial theorem to prove Basic Theorem 1.",
+    "related_entries": [
+      "Binomial Theorem",
+      "Three-Variable Extension of the Binomial Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "K. H. Rosen, Elementary Number Theory, 4th Edition, Addison-Wesley. ISBN 0-201-06561-4.",
+        "authors": "K. H. Rosen",
+        "year": null,
+        "title": "Elementary Number Theory, 4th Edition",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1157,
+        "y": 0.0853,
+        "width": 0.768,
+        "height": 0.0361
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.0853,
+          "width": 0.768,
+          "height": 0.019
+        },
+        {
+          "x": 0.1157,
+          "y": 0.1025,
+          "width": 0.0989,
+          "height": 0.019
+        }
+      ],
+      "target_text": "Theorem 2 (Difference of two nth powers). Let x, y \u2208 R and n a positive integer (see [1], p. 96).",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2326,
+            "y": 0.0853,
+            "width": 0.2792,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.2326,
+              "y": 0.0853,
+              "width": 0.2792,
+              "height": 0.019
+            }
+          ],
+          "target_text": "co-difference-of-nth-powers"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2326,
+            "y": 0.0853,
+            "width": 0.2792,
+            "height": 0.019
+          },
+          "rects": [
+            {
+              "x": 0.2326,
+              "y": 0.0853,
+              "width": 0.2792,
+              "height": 0.019
+            }
+          ],
+          "target_text": "Difference of Two nth Powers"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1157,
+            "y": 0.0862,
+            "width": 0.0949,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1157,
+              "y": 0.0862,
+              "width": 0.0949,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4766,
+            "y": 0.258,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4766,
+              "y": 0.258,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3626,
+            "y": 0.0861,
+            "width": 0.4812,
+            "height": 0.0633
+          },
+          "rects": [
+            {
+              "x": 0.5487,
+              "y": 0.0861,
+              "width": 0.2951,
+              "height": 0.0175
+            },
+            {
+              "x": 0.3626,
+              "y": 0.1287,
+              "width": 0.2684,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "For real numbers x, y and a positive integer n, x^n - y^n = (x - y) sum_{j=1}^n x^{n-j} y^{j-1}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-three-variable-binomial-extension",
+    "name": "Three-Variable Extension of the Binomial Theorem",
+    "aliases": [
+      "Basic Theorem 1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Polynomial Identities",
+      "Binomial Coefficients",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "05A10",
+      "11B65"
+    ],
+    "statement_summary": "For real numbers a, x, y and constant m, L_n(x, y, a) = (a - x + y)^n - m(1 + y)^n decomposes as V_n^n(x, y, a) + S_n(x, y), where V_n^n vanishes when a = m = 1 and setting m = 0 recovers the ordinary binomial theorem.",
+    "originators": [
+      "Shazali Abdalla Fadul"
+    ],
+    "year_formulated": 2026,
+    "resolution_details": "Derived in Section 2 by substituting the difference of two nth powers identity into the binomial expansion of (a - x + y)^n - m(1 + y)^n.",
+    "related_entries": [
+      "Binomial Theorem",
+      "Difference of Two nth Powers",
+      "Odd-Index Binomial Sum Identity"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1157,
+        "y": 0.3654,
+        "width": 0.6278,
+        "height": 0.0513
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.3654,
+          "width": 0.6278,
+          "height": 0.0175
+        },
+        {
+          "x": 0.345,
+          "y": 0.3942,
+          "width": 0.3099,
+          "height": 0.0207
+        },
+        {
+          "x": 0.4705,
+          "y": 0.4035,
+          "width": 0.0153,
+          "height": 0.0132
+        }
+      ],
+      "target_text": "Basic Theorem 1. Let a, x, y be real numbers and m a constant. Then Ln(x, y, a) = V n n (x, y, a) + Sn(x, y),",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1754,
+            "y": 0.3654,
+            "width": 0.0949,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1754,
+              "y": 0.3654,
+              "width": 0.0949,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1157,
+            "y": 0.3654,
+            "width": 0.5742,
+            "height": 0.1621
+          },
+          "rects": [
+            {
+              "x": 0.3309,
+              "y": 0.3654,
+              "width": 0.359,
+              "height": 0.0175
+            },
+            {
+              "x": 0.345,
+              "y": 0.3942,
+              "width": 0.3099,
+              "height": 0.0207
+            },
+            {
+              "x": 0.1157,
+              "y": 0.4282,
+              "width": 0.0552,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3288,
+              "y": 0.4427,
+              "width": 0.3361,
+              "height": 0.0207
+            },
+            {
+              "x": 0.4096,
+              "y": 0.5142,
+              "width": 0.0316,
+              "height": 0.0132
+            }
+          ],
+          "target_text": "For real numbers a, x, y and constant m, L_n(x, y, a) = (a - x + y)^n - m(1 + y)^n decomposes as V_n^n(x, y, a) + S_n(x, y), where V_n^n vanishes when a = m = 1 and setting m = 0 recovers the ordinary binomial theorem."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-babbages-congruence",
+    "name": "Babbage's Congruence",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Arithmetic Congruences",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11B65",
+      "11A07"
+    ],
+    "statement_summary": "For a prime p (p >= 3), the central binomial coefficient satisfies C(2p - 1, p - 1) \u2261 1 (mod p^2).",
+    "originators": [
+      "Charles Babbage"
+    ],
+    "year_formulated": 1819,
+    "resolution_details": "Proved by Babbage in 1819 as an extension of Wilson's theorem; later strengthened to modulo p^3 for primes p >= 5 by Wolstenholme (1852).",
+    "related_entries": [
+      "Wilson's Theorem",
+      "Wolstenholme's Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1878,
+        "y": 0.3914,
+        "width": 0.3502,
+        "height": 0.0174
+      },
+      "rects": [
+        {
+          "x": 0.1878,
+          "y": 0.3914,
+          "width": 0.3502,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "In 1819 Babbage proved the congruence",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1157,
+            "y": 0.2581,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1157,
+              "y": 0.2581,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3386,
+            "y": 0.3914,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3386,
+              "y": 0.3914,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2123,
+            "y": 0.3915,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2123,
+              "y": 0.3915,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "1819"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-wilsons-theorem",
+    "name": "Wilson's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Elementary Number Theory",
+      "Factorials",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A07",
+      "11B65"
+    ],
+    "statement_summary": "If p is a prime number, then (p - 1)! \u2261 -1 (mod p).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Extended to binomial coefficients by Babbage (1819) and generalized to composite moduli by Gauss.",
+    "related_entries": [
+      "Gauss's Generalization of Wilson's Theorem",
+      "Babbage's Congruence"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1157,
+        "y": 0.4651,
+        "width": 0.7679,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.4651,
+          "width": 0.7679,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1157,
+          "y": 0.4816,
+          "width": 0.2077,
+          "height": 0.019
+        }
+      ],
+      "target_text": "That congruence is essentially an extension of Wilson\u2019s theorem: if p is a prime then (p \u2212 1)! \u2261 \u22121 (mod p).",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5318,
+            "y": 0.4653,
+            "width": 0.1635,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5318,
+              "y": 0.4653,
+              "width": 0.1635,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Wilson's Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6133,
+            "y": 0.4653,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6133,
+              "y": 0.4653,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4766,
+            "y": 0.258,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4766,
+              "y": 0.258,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1157,
+            "y": 0.4651,
+            "width": 0.7679,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.7016,
+              "y": 0.4651,
+              "width": 0.1819,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1157,
+              "y": 0.4816,
+              "width": 0.2077,
+              "height": 0.019
+            }
+          ],
+          "target_text": "If p is a prime number, then (p - 1)! \u2261 -1 (mod p)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-gauss-generalization-of-wilsons-theorem",
+    "name": "Gauss's Generalization of Wilson's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Elementary Number Theory",
+      "Modular Arithmetic",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A07"
+    ],
+    "statement_summary": "The product of all integers 1 <= k <= m with gcd(k, m) = 1 is congruent to -1 (mod m) if m = 4, p^a, or 2p^a (for an odd prime p), and congruent to 1 (mod m) otherwise.",
+    "originators": [
+      "Carl Friedrich Gauss"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Cited from K. H. Rosen, Elementary Number Theory [1].",
+    "related_entries": [
+      "Wilson's Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "K. H. Rosen, Elementary Number Theory, 4th Edition, Addison-Wesley. ISBN 0-201-06561-4.",
+        "authors": "K. H. Rosen",
+        "year": null,
+        "title": "Elementary Number Theory, 4th Edition",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.3254,
+        "y": 0.4816,
+        "width": 0.4978,
+        "height": 0.0189
+      },
+      "rects": [
+        {
+          "x": 0.3254,
+          "y": 0.4816,
+          "width": 0.4978,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "This result was generalized by Gauss [1] to the following:",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5072,
+            "y": 0.4651,
+            "width": 0.188,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.5072,
+              "y": 0.4651,
+              "width": 0.188,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Gauss's Generalization of Wilson's Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4613,
+            "y": 0.2409,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4613,
+              "y": 0.2409,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4766,
+            "y": 0.258,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4766,
+              "y": 0.258,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-wolstenholmes-theorem",
+    "name": "Wolstenholme's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Supercongruences",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11B65",
+      "11A07"
+    ],
+    "statement_summary": "If p >= 5 is a prime, then the harmonic sum sum_{k=1}^{p-1} 1/k \u2261 0 (mod p^2). An equivalent binomial coefficient form is C(2p - 1, p - 1) \u2261 1 (mod p^3).",
+    "originators": [
+      "Joseph Wolstenholme"
+    ],
+    "year_formulated": 1852,
+    "resolution_details": "Stated in Section 4 as proved by Wolstenholme in 1852 (note: historical date is printed as 1852 in the source paper).",
+    "related_entries": [
+      "Babbage's Congruence",
+      "Mao\u2013Sun Supercongruence"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1157,
+        "y": 0.1985,
+        "width": 0.7682,
+        "height": 0.0385
+      },
+      "rects": [
+        {
+          "x": 0.6221,
+          "y": 0.1985,
+          "width": 0.2618,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1157,
+          "y": 0.212,
+          "width": 0.7139,
+          "height": 0.0218
+        },
+        {
+          "x": 0.6664,
+          "y": 0.2231,
+          "width": 0.0463,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "In 1852 Wolstenholme proved his famous theorem which states that if p \u2265 5 is a prime then Pp\u22121 k=1 1 k \u2261 0 (mod p 2 ).",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.233,
+            "y": 0.2329,
+            "width": 0.2209,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.233,
+              "y": 0.2329,
+              "width": 0.2209,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Wolstenholme's Theorem"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2123,
+            "y": 0.2157,
+            "width": 0.0765,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2123,
+              "y": 0.2157,
+              "width": 0.0765,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.8199,
+            "y": 0.1985,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.8199,
+              "y": 0.1985,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 12,
+          "box": {
+            "x": 0.6469,
+            "y": 0.1986,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6469,
+              "y": 0.1986,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "1852"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-fermats-little-theorem",
+    "name": "Fermat's Little Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "education_level": "secondary",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Elementary Number Theory",
+      "Modular Arithmetic",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A07"
+    ],
+    "statement_summary": "Whenever p is prime and a is an integer not divisible by p, p divides a^{p-1} - 1; equivalently, p divides a^p - a for all integers a.",
+    "originators": [
+      "Pierre de Fermat"
+    ],
+    "year_formulated": 1610,
+    "resolution_details": "Stated in the paper as written by Fermat in 1610 in a letter to Frenicle, later proved and generalized by Euler to composite moduli.",
+    "related_entries": [
+      "Euler's Theorem",
+      "Pocklington's Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "K. H. Rosen, Elementary Number Theory, 4th Edition, Addison-Wesley. ISBN 0-201-06561-4.",
+        "authors": "K. H. Rosen",
+        "year": null,
+        "title": "Elementary Number Theory, 4th Edition",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1157,
+        "y": 0.8864,
+        "width": 0.7681,
+        "height": 0.0346
+      },
+      "rects": [
+        {
+          "x": 0.3523,
+          "y": 0.8864,
+          "width": 0.5312,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1157,
+          "y": 0.9017,
+          "width": 0.7681,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "In 1610 Fermat wrote in a letter to Frenicle that whenever p is prime, p divides a p\u22121 \u2212 1 for all integers a not divisible by p, a result now known as",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1384,
+            "y": 0.8864,
+            "width": 0.2107,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1384,
+              "y": 0.8864,
+              "width": 0.2107,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Fermat's Little Theorem"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2672,
+            "y": 0.8865,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2672,
+              "y": 0.8865,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1984,
+            "y": 0.9017,
+            "width": 0.3158,
+            "height": 0.0192
+          },
+          "rects": [
+            {
+              "x": 0.1984,
+              "y": 0.9017,
+              "width": 0.1279,
+              "height": 0.0192
+            },
+            {
+              "x": 0.3639,
+              "y": 0.9034,
+              "width": 0.1503,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Whenever p is prime and a is an integer not divisible by p, p divides a^{p-1} - 1; equivalently, p divides a^p - a for all integers a."
+        },
+        "year_formulated": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3772,
+            "y": 0.8865,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3772,
+              "y": 0.8865,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "1610"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-eulers-theorem",
+    "name": "Euler's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Elementary Number Theory",
+      "Modular Arithmetic",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A07",
+      "11A25"
+    ],
+    "statement_summary": "If n is a positive integer, gcd(a, n) = 1, and phi(n) is Euler's totient function, then a^{phi(n)} \u2261 1 (mod n).",
+    "originators": [
+      "Leonhard Euler"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Generalizes Fermat's little theorem from primes p to arbitrary positive integers n.",
+    "related_entries": [
+      "Fermat's Little Theorem",
+      "Odd-Index Binomial Sum Identity"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "J. J. Tattersall, Elementary Number Theory in Nine Chapters, Cambridge University Press, 2005. DOI: https://doi.org/10.1017/CBO9780511756351",
+        "authors": "J. J. Tattersall",
+        "year": 2005,
+        "title": "Elementary Number Theory in Nine Chapters",
+        "doi_or_arxiv": "10.1017/CBO9780511756351",
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1157,
+        "y": 0.1375,
+        "width": 0.7684,
+        "height": 0.0518
+      },
+      "rects": [
+        {
+          "x": 0.6788,
+          "y": 0.1375,
+          "width": 0.2046,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1157,
+          "y": 0.1524,
+          "width": 0.7684,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1157,
+          "y": 0.1719,
+          "width": 0.3022,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "if n is a positive integer and gcd(a, n) = 1 where \u03d5(n) is the Euler function, then a \u03d5(n) \u2261 1 (mod n) (see [2]); this is now known as Euler\u2019s theorem",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2686,
+            "y": 0.172,
+            "width": 0.1493,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2686,
+              "y": 0.172,
+              "width": 0.1493,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Euler's Theorem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.206,
+            "y": 0.1892,
+            "width": 0.0765,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.206,
+              "y": 0.1892,
+              "width": 0.0765,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.7906,
+            "y": 0.4665,
+            "width": 0.0694,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.7906,
+              "y": 0.4665,
+              "width": 0.0694,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1157,
+            "y": 0.1375,
+            "width": 0.7677,
+            "height": 0.0355
+          },
+          "rects": [
+            {
+              "x": 0.6788,
+              "y": 0.1375,
+              "width": 0.2046,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1157,
+              "y": 0.1524,
+              "width": 0.6515,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "If n is a positive integer, gcd(a, n) = 1, and phi(n) is Euler's totient function, then a^{phi(n)} \u2261 1 (mod n)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-proths-theorem",
+    "name": "Proth's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Primality Testing",
+      "Elementary Number Theory",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A51",
+      "11Y11"
+    ],
+    "statement_summary": "For a Proth number N = k\u00b72^n + 1 where k is odd and k < 2^n, if there exists an integer a such that a^{(N-1)/2} \u2261 -1 (mod N), then N is prime.",
+    "originators": [
+      "Fran\u00e7ois Proth"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Later generalized by H. C. Pocklington (1914) to numbers of the form N = K\u00b7p^n + 1.",
+    "related_entries": [
+      "Pocklington's Theorem",
+      "Fermat's Little Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1157,
+        "y": 0.3616,
+        "width": 0.7683,
+        "height": 0.0365
+      },
+      "rects": [
+        {
+          "x": 0.1452,
+          "y": 0.3616,
+          "width": 0.7388,
+          "height": 0.0192
+        },
+        {
+          "x": 0.1157,
+          "y": 0.3806,
+          "width": 0.4803,
+          "height": 0.0175
+        }
+      ],
+      "target_text": "The prime numbers of the form N = k2 n + 1 are called Proth numbers, and were studied by the French mathematician Fran\u00e7ois Proth.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.14,
+            "y": 0.4665,
+            "width": 0.1476,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.14,
+              "y": 0.4665,
+              "width": 0.1476,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Proth's Theorem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.211,
+            "y": 0.4665,
+            "width": 0.0765,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.211,
+              "y": 0.4665,
+              "width": 0.0765,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.7906,
+            "y": 0.4665,
+            "width": 0.0694,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.7906,
+              "y": 0.4665,
+              "width": 0.0694,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1157,
+            "y": 0.3806,
+            "width": 0.7683,
+            "height": 0.0353
+          },
+          "rects": [
+            {
+              "x": 0.6044,
+              "y": 0.3806,
+              "width": 0.0561,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1157,
+              "y": 0.3935,
+              "width": 0.4885,
+              "height": 0.0225
+            },
+            {
+              "x": 0.7138,
+              "y": 0.3978,
+              "width": 0.1701,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "For a Proth number N = k\u00b72^n + 1 where k is odd and k < 2^n, if there exists an integer a such that a^{(N-1)/2} \u2261 -1 (mod N), then N is prime."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-pocklingtons-theorem",
+    "name": "Pocklington's Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Primality Testing",
+      "Elementary Number Theory",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11A51",
+      "11Y11"
+    ],
+    "statement_summary": "Generalization of Proth's theorem to numbers of the form N = K\u00b7p^n + 1 (generalized Proth numbers) where p is prime and K < p^n, giving a primality criterion based on modular exponentiation and a gcd condition.",
+    "originators": [
+      "H. C. Pocklington"
+    ],
+    "year_formulated": 1914,
+    "resolution_details": "Published by H. C. Pocklington in Proc. Cambridge Philos. Soc. 18 (1914), 29\u201330. The paper seeks to extend results on numbers of the form kam + 1.",
+    "related_entries": [
+      "Proth's Theorem",
+      "Fermat's Little Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "H. C. Pocklington, The determination of the prime or composite nature of large numbers by Fermat's theorem, Proc. Cambridge Philos. Soc. 18 (1914), 29\u201330.",
+        "authors": "H. C. Pocklington",
+        "year": 1914,
+        "title": "The determination of the prime or composite nature of large numbers by Fermat's theorem",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. M. Grau, A. M. Oller-Marc\u00e9n and D. Sadornil, A primality test for Kp^n + 1 numbers, Math. Comp. 84 (2015), no. 291, 505\u2013512.",
+        "authors": "J. M. Grau, A. M. Oller-Marc\u00e9n, D. Sadornil",
+        "year": 2015,
+        "title": "A primality test for Kp^n + 1 numbers",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1157,
+        "y": 0.449,
+        "width": 0.7678,
+        "height": 0.0348
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.449,
+          "width": 0.7678,
+          "height": 0.0178
+        },
+        {
+          "x": 0.1157,
+          "y": 0.4646,
+          "width": 0.5569,
+          "height": 0.0192
+        }
+      ],
+      "target_text": "An important step was made in 1914 by Pocklington; his result is the first generalization of Proth\u2019s theorem suitable for numbers of the form Kpn + 1.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.14,
+            "y": 0.4493,
+            "width": 0.4401,
+            "height": 0.0344
+          },
+          "rects": [
+            {
+              "x": 0.4662,
+              "y": 0.4493,
+              "width": 0.1139,
+              "height": 0.0173
+            },
+            {
+              "x": 0.14,
+              "y": 0.4665,
+              "width": 0.1476,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Pocklington's Theorem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.211,
+            "y": 0.4665,
+            "width": 0.0765,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.211,
+              "y": 0.4665,
+              "width": 0.0765,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.7906,
+            "y": 0.4665,
+            "width": 0.0694,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.7906,
+              "y": 0.4665,
+              "width": 0.0694,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3937,
+            "y": 0.4493,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3937,
+              "y": 0.4493,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "1914"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mao-sun-supercongruence",
+    "name": "Mao\u2013Sun Supercongruence",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Supercongruences",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11B65",
+      "11A07"
+    ],
+    "statement_summary": "If p > 3 is a prime and a is a positive integer with p \u2261 1 (mod 4) or a > 1, then sum_{k=0}^{floor(3 p^a / 4)} C(2k, k)^2 / 16^k \u2261 (-1 / p^a) (mod p^3).",
+    "originators": [
+      "Guo-Shuai Mao",
+      "Zhi-Wei Sun"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by Mao and Sun in 2016 (arXiv:1601.04782v1).",
+    "related_entries": [
+      "Wolstenholme's Theorem",
+      "Rodriguez-Villegas / Mortenson Supercongruences"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "G.-S. Mao and Z.-W. Sun, arXiv:1601.04782v1 [math.NT], 19 Jan 2016.",
+        "authors": "G.-S. Mao, Z.-W. Sun",
+        "year": 2016,
+        "title": null,
+        "doi_or_arxiv": "arXiv:1601.04782v1",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1157,
+        "y": 0.5767,
+        "width": 0.7679,
+        "height": 0.0361
+      },
+      "rects": [
+        {
+          "x": 0.1452,
+          "y": 0.5767,
+          "width": 0.7384,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1157,
+          "y": 0.5939,
+          "width": 0.4362,
+          "height": 0.019
+        }
+      ],
+      "target_text": "In 2016 Guo-Shuai Mao and Zhi-Wei Sun [4] proved that if p > 3 is a prime and a is a positive integer, then if p \u2261 1 (mod 4) or a > 1,",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4613,
+            "y": 0.2409,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4613,
+              "y": 0.2409,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5371,
+            "y": 0.5775,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.5371,
+              "y": 0.5775,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1157,
+            "y": 0.5774,
+            "width": 0.7679,
+            "height": 0.0977
+          },
+          "rects": [
+            {
+              "x": 0.6439,
+              "y": 0.5774,
+              "width": 0.2397,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1157,
+              "y": 0.5939,
+              "width": 0.4362,
+              "height": 0.019
+            },
+            {
+              "x": 0.3658,
+              "y": 0.6227,
+              "width": 0.0817,
+              "height": 0.0282
+            },
+            {
+              "x": 0.3658,
+              "y": 0.6284,
+              "width": 0.1536,
+              "height": 0.0213
+            },
+            {
+              "x": 0.4069,
+              "y": 0.6508,
+              "width": 0.1081,
+              "height": 0.0182
+            },
+            {
+              "x": 0.3633,
+              "y": 0.6619,
+              "width": 0.0327,
+              "height": 0.0132
+            }
+          ],
+          "target_text": "If p > 3 is a prime and a is a positive integer with p \u2261 1 (mod 4) or a > 1, then sum_{k=0}^{floor(3 p^a / 4)} C(2k, k)^2 / 16^k \u2261 (-1 / p^a) (mod p^3)."
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1699,
+            "y": 0.5776,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1699,
+              "y": 0.5776,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "2016"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-rodriguez-villegas-mortenson-supercongruences",
+    "name": "Rodriguez-Villegas / Mortenson Supercongruences",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Supercongruences",
+      "Hypergeometric Functions",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "11B65",
+      "33C20"
+    ],
+    "statement_summary": "Truncated hypergeometric supercongruences modulo p^2: sum_{k=0}^{p-1} C(2k, k) C(3k, k) / 27^k \u2261 (p/3) (mod p^2) and sum_{k=0}^{p-1} C(6k, 3k) C(3k, k) / 432^k \u2261 (-1/p) (mod p^2) (as printed in the source paper).",
+    "originators": [
+      "Fernando Rodriguez-Villegas"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Posed by Rodriguez-Villegas in 2003 and proved by E. Mortenson (2003, 2005).",
+    "related_entries": [
+      "Mao\u2013Sun Supercongruence",
+      "Wolstenholme's Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [
+      {
+        "citation_text": "E. Mortenson, A supercongruence conjecture of Rodriguez-Villegas for a certain truncated hypergeometric function, J. Number Theory 99 (2003), 139\u2013147.",
+        "authors": "E. Mortenson",
+        "year": 2003,
+        "title": "A supercongruence conjecture of Rodriguez-Villegas for a certain truncated hypergeometric function",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "E. Mortenson, Supercongruences for truncated n+1Fn hypergeometric series with applications to certain weight three newforms, Proc. Amer. Math. Soc. 133 (2005), 321\u2013330.",
+        "authors": "E. Mortenson",
+        "year": 2005,
+        "title": "Supercongruences for truncated n+1Fn hypergeometric series with applications to certain weight three newforms",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1157,
+        "y": 0.6831,
+        "width": 0.4639,
+        "height": 0.0177
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.6831,
+          "width": 0.4639,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "And in 2003 Rodriguez-Villegas posed conjectures on",
+      "fields": {
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4766,
+            "y": 0.258,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4766,
+              "y": 0.258,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1817,
+            "y": 0.6835,
+            "width": 0.046,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1817,
+              "y": 0.6835,
+              "width": 0.046,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "2003"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-jacobis-binomial-congruence",
+    "name": "Jacobi's Binomial Coefficient Congruence",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Modular Arithmetic",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "11B65",
+      "11A07"
+    ],
+    "statement_summary": "For a prime p \u2261 1 (mod 6) represented as 4p = r^2 + 27s^2 with r \u2261 1 (mod 3), C(2(p-1)/2, (p-1)/3) \u2261 -r (mod p) (as printed in the source paper).",
+    "originators": [
+      "Carl Gustav Jacob Jacobi"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Cited in Section 4 as a classical congruence illustrating the arithmetic richness of binomial coefficients modulo primes.",
+    "related_entries": [
+      "Wolstenholme's Theorem",
+      "Babbage's Congruence"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1157,
+        "y": 0.1034,
+        "width": 0.7678,
+        "height": 0.0344
+      },
+      "rects": [
+        {
+          "x": 0.8481,
+          "y": 0.1034,
+          "width": 0.0353,
+          "height": 0.0173
+        },
+        {
+          "x": 0.1157,
+          "y": 0.1204,
+          "width": 0.2503,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "For example, Jacobi proved that",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1157,
+            "y": 0.2501,
+            "width": 0.082,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1157,
+              "y": 0.2501,
+              "width": 0.082,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.8199,
+            "y": 0.1985,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.8199,
+              "y": 0.1985,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-odd-index-binomial-sum-identity",
+    "name": "Odd-Index Binomial Sum Identity",
+    "aliases": [
+      "Theorem 11"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Binomial Coefficients",
+      "Combinatorial Identities",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "05A10",
+      "11B65"
+    ],
+    "statement_summary": "For any even integer n > 1, 2^{n-1} (2^n - 1) = sum_{1 <= j <= n-1, j odd} C(n, j) 3^j.",
+    "originators": [
+      "Shazali Abdalla Fadul"
+    ],
+    "year_formulated": 2026,
+    "resolution_details": "Derived in Theorem 11 by setting a = -2 in the binomial extension identity and using the alternating sum sum_{k=1}^j (-1)^{k-1} = 1 for odd j and 0 for even j.",
+    "related_entries": [
+      "Binomial Theorem",
+      "Three-Variable Extension of the Binomial Theorem",
+      "Euler's Theorem"
+    ],
+    "source_paper_id": "2611.38054",
+    "source_paper_url": "https://arxiv.org/abs/2611.38054",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2611.38054",
+      "arxiv": "2611.38054",
+      "file_path": "/home/peter/mathdb/data/downloads/2611.38054/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1157,
+        "y": 0.086,
+        "width": 0.4684,
+        "height": 0.0176
+      },
+      "rects": [
+        {
+          "x": 0.1157,
+          "y": 0.086,
+          "width": 0.4684,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 11. If n > 1, n \u2208 N, where n is even, then",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1157,
+            "y": 0.0862,
+            "width": 0.0949,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1157,
+              "y": 0.0862,
+              "width": 0.0949,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

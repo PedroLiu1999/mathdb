@@ -1,0 +1,4245 @@
+[
+  {
+    "entry_id": "ag-noncommutative-weil-conjecture",
+    "name": "Noncommutative Weil Conjecture",
+    "aliases": [
+      "W_nc(A)",
+      "Noncommutative Riemann Hypothesis"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Categories",
+      "Topological Cyclic Homology",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14G10",
+      "19D55"
+    ],
+    "statement_summary": "For a smooth proper dg category A over a finite field k = F_q with cyclotomic Frobenius automorphisms F_0 on TP_0(A)_{1/p} and F_1 on TP_1(A)_{1/p}, the eigenvalues of F_0 (resp. F_1) are algebraic numbers all of whose complex conjugates have absolute value 1 (resp. q^{1/2}).",
+    "originators": [
+      "Maxim Kontsevich",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Open in general. Equivalent to the classical Weil conjecture for A = perf_{dg}(X). Proved in this paper for twisted schemes, Calabi-Yau dg categories of hypersurfaces, noncommutative gluings, root stacks, (twisted) global orbifolds, connective dg algebras, and finite-dimensional dg algebras.",
+    "related_entries": [
+      "Equivalence of Noncommutative and Classical Weil Conjectures",
+      "Noncommutative l-adic Weil Conjecture",
+      "Topological Periodic Cyclic Homology and Cyclotomic Frobenius"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "M. Kontsevich, Hodge structures in non-commutative geometry. Contemp. Math., 462, 1\u201321, Amer. Math. Soc., 2008.",
+        "authors": "M. Kontsevich",
+        "year": 2008,
+        "title": "Hodge structures in non-commutative geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Kontsevich, Noncommutative motives. Talk at the IAS on the occasion of the 61st birthday of Pierre Deligne (2005).",
+        "authors": "M. Kontsevich",
+        "year": 2005,
+        "title": "Noncommutative motives",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7518,
+        "width": 0.5926,
+        "height": 0.034
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.7518,
+          "width": 0.5732,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7649,
+          "width": 0.5848,
+          "height": 0.0209
+        },
+        {
+          "x": 0.7765,
+          "y": 0.7714,
+          "width": 0.0121,
+          "height": 0.0113
+        }
+      ],
+      "target_text": "Conjecture Wnc(A): The eigenvalues of the automorphism F0, resp. F1, are algebraic numbers and all their complex conjugates have absolute value 1, resp. q 1 2 .",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2585,
+            "y": 0.7868,
+            "width": 0.2434,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.7868,
+              "width": 0.2434,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Noncommutative Weil Conjecture"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2232,
+            "y": 0.7518,
+            "width": 0.0826,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2232,
+              "y": 0.7518,
+              "width": 0.0826,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-equivalence-nc-classical-weil",
+    "name": "Equivalence of Noncommutative and Classical Weil Conjectures",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Crystalline Cohomology",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14F30",
+      "14G10"
+    ],
+    "statement_summary": "For any smooth proper k-scheme X over a finite field k = F_q, W_nc(perf_{dg}(X)) \u21d4 W(X). Moreover, the even and odd Hasse-Weil zeta functions of perf_{dg}(X) factor as weight-normalized products: zeta_{even}(perf_{dg}(X); s) = prod_{w even} zeta_w(X; s + w/2) and zeta_{odd}(perf_{dg}(X); s) = prod_{w odd} zeta_w(X; s + (w-1)/2).",
+    "originators": [
+      "Gon\u00e7alo Tabuada",
+      "Peter Scholze"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved using Scholze's identification TP_0(perf_{dg}(X))_{1/p} \u2245 \u2295_{w even} H^w_{crys}(X) and TP_1 \u2245 \u2295_{w odd} H^w_{crys}(X) together with Hesselholt's description of the cyclotomic Frobenius as q^{-w/2} Fr_w (resp. q^{-(w-1)/2} Fr_w).",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Topological Periodic Cyclic Homology and Cyclotomic Frobenius"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "L. Hesselholt, Topological periodic cyclic homology and the Hasse-Weil zeta function. Contemporary Mathematics 708 (2018), 157-180.",
+        "authors": "L. Hesselholt",
+        "year": 2018,
+        "title": "Topological periodic cyclic homology and the Hasse-Weil zeta function",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "P. Deligne, La conjecture de Weil I. Inst. Hautes \u00c9tudes Sci. Publ. Math. 43 (1974), 273\u2013307.",
+        "authors": "P. Deligne",
+        "year": 1974,
+        "title": "La conjecture de Weil I",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1471,
+        "width": 0.5949,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1471,
+          "width": 0.5949,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1623,
+          "width": 0.279,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 1.5. Given a smooth proper k-scheme X, we have the equivalence of conjectures Wnc(perfdg(X)) \u21d4 W(X).",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1478,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1478,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5054,
+            "y": 0.5213,
+            "width": 0.0624,
+            "height": 0.0231
+          },
+          "rects": [
+            {
+              "x": 0.5054,
+              "y": 0.5213,
+              "width": 0.0624,
+              "height": 0.0198
+            },
+            {
+              "x": 0.5448,
+              "y": 0.5306,
+              "width": 0.013,
+              "height": 0.0139
+            }
+          ],
+          "target_text": "For any smooth proper k-scheme X over a finite field k = F_q, W_nc(perf_{dg}(X)) \u21d4 W(X). Moreover, the even and odd Hasse-Weil zeta functions of perf_{dg}(X) factor as weight-normalized products: zeta_{even}(perf_{dg}(X); s) = prod_{w even} zeta_w(X; s + w/2) and zeta_{odd}(perf_{dg}(X); s) = prod_{w odd} zeta_w(X; s + (w-1)/2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-noncommutative-l-adic-weil-conjecture",
+    "name": "Noncommutative l-adic Weil Conjecture",
+    "aliases": [
+      "W_nc^l(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14G10"
+    ],
+    "statement_summary": "For a smooth proper k-linear dg category A over k = F_q and any prime l != p, the eigenvalues of the cyclotomic Frobenius automorphisms F_0 and F_1 are algebraic numbers all of whose l-adic conjugates have absolute value 1.",
+    "originators": [
+      "Maxim Kontsevich",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Theorem 1.10 proves W_nc^l(A) assuming there exists C >> 0 such that the eigenvalues of F_0 and F_1 become algebraic integers after multiplication by q^C. This holds for smooth proper schemes, twisted schemes, Calabi-Yau dg categories of hypersurfaces, gluings, root stacks, (twisted) global orbifolds, connective dg algebras, and finite-dimensional dg algebras.",
+    "related_entries": [
+      "Noncommutative Weil Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "M. Kontsevich, Hodge structures in non-commutative geometry. Contemp. Math., 462, 1\u201321, Amer. Math. Soc., 2008.",
+        "authors": "M. Kontsevich",
+        "year": 2008,
+        "title": "Hodge structures in non-commutative geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2038,
+        "y": 0.743,
+        "width": 0.5867,
+        "height": 0.0343
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.743,
+          "width": 0.5673,
+          "height": 0.0214
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7597,
+          "width": 0.4852,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Conjecture Wl nc(A): The eigenvalues of the automorphisms F0 and F1 are algebraic numbers and all their l-adic conjugates have absolute value 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4194,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4194,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3387,
+            "y": 0.7785,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3387,
+              "y": 0.7785,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "partially_resolved"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6656,
+            "width": 0.5926,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.6691,
+              "y": 0.6656,
+              "width": 0.1272,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6808,
+              "width": 0.1116,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5642,
+              "y": 0.6808,
+              "width": 0.2268,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6958,
+              "width": 0.1023,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3814,
+              "y": 0.6958,
+              "width": 0.194,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6091,
+              "y": 0.6958,
+              "width": 0.0238,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6703,
+              "y": 0.6958,
+              "width": 0.1261,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.7109,
+              "width": 0.1638,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth proper k-linear dg category A over k = F_q and any prime l != p, the eigenvalues of the cyclotomic Frobenius automorphisms F_0 and F_1 are algebraic numbers all of whose l-adic conjugates have absolute value 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-hasse-weil-functional-equation",
+    "name": "Functional Equations for Noncommutative Hasse-Weil Zeta Functions",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14G10"
+    ],
+    "statement_summary": "For any smooth proper k-linear dg category A with chi_i(A) = dim_K TP_i(A)_{1/p}, zeta_{even}(A; s) = (-1)^{chi_0(A)} q^{chi_0(A) s} det(F_0) zeta_{even}(A; -s) and zeta_{odd}(A; s) = (-1)^{chi_1(A)} q^{-chi_1(A)(1-s)} det(F_1) zeta_{odd}(A; 1 - s), describing symmetry along Re(s) = 0 and Re(s) = 1/2.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved using dualizability of U(A)_Q in NChow(k)_Q (with dual U(A^{op})_Q) and the induced perfect bilinear pairings on TP_0 and TP_1.",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Theory of Noncommutative Motives"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada, Noncommutative motives in positive characteristic and their applications. Advances in Mathematics 349 (2019), 648\u2013681.",
+        "authors": "G. Tabuada",
+        "year": 2019,
+        "title": "Noncommutative motives in positive characteristic and their applications",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3179,
+        "width": 0.5874,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3179,
+          "width": 0.5874,
+          "height": 0.0268
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3333,
+          "width": 0.1996,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 1.12. Given a smooth proper k-linear dg category A, we have the following functional equations",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3742,
+            "y": 0.4209,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3742,
+              "y": 0.4209,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3018,
+            "y": 0.2797,
+            "width": 0.4464,
+            "height": 0.0932
+          },
+          "rects": [
+            {
+              "x": 0.3361,
+              "y": 0.2797,
+              "width": 0.0937,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4854,
+              "y": 0.2797,
+              "width": 0.0651,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6691,
+              "y": 0.2797,
+              "width": 0.046,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7352,
+              "y": 0.2869,
+              "width": 0.013,
+              "height": 0.0139
+            },
+            {
+              "x": 0.3018,
+              "y": 0.353,
+              "width": 0.1344,
+              "height": 0.02
+            }
+          ],
+          "target_text": "For any smooth proper k-linear dg category A with chi_i(A) = dim_K TP_i(A)_{1/p}, zeta_{even}(A; s) = (-1)^{chi_0(A)} q^{chi_0(A) s} det(F_0) zeta_{even}(A; -s) and zeta_{odd}(A; s) = (-1)^{chi_1(A)} q^{-chi_1(A)(1-s)} det(F_1) zeta_{odd}(A; 1 - s), describing symmetry along Re(s) = 0 and Re(s) = 1/2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-strong-tate-conjecture",
+    "name": "Strong Form of the Tate Conjecture",
+    "aliases": [
+      "ST(X)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Arithmetic Geometry",
+      "Algebraic Cycles",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14C25",
+      "14G10"
+    ],
+    "statement_summary": "For a smooth proper scheme X of dimension d over a finite field k = F_q and each 0 <= j <= d, the order ord_{s=j} zeta(X; s) of the Hasse-Weil zeta function at s = j equals -dim_Q Z^j(X)_{Q/~num}, the negative dimension of the Q-vector space of codimension-j algebraic cycles modulo numerical equivalence.",
+    "originators": [
+      "John Tate"
+    ],
+    "year_formulated": 1965,
+    "resolution_details": "Holds for 0-dimensional schemes, curves, abelian varieties of dimension <= 3, and K3-surfaces; open in general. Proved here in new high-dimensional cases including certain intersections of two quadrics and linear sections of determinantal varieties.",
+    "related_entries": [
+      "Noncommutative Strong Form of the Tate Conjecture",
+      "Equivalence of Noncommutative and Classical Strong Tate Conjectures"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "J. Tate, Algebraic cycles and poles of zeta functions. Arithmetical Algebraic Geometry (Proc. Conf. Purdue Univ., 1963) pp. 93\u2013110. Harper & Row, New York 1965.",
+        "authors": "J. Tate",
+        "year": 1965,
+        "title": "Algebraic cycles and poles of zeta functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7411,
+        "width": 0.5927,
+        "height": 0.0419
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.7411,
+          "width": 0.5733,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7547,
+          "width": 0.5358,
+          "height": 0.0283
+        }
+      ],
+      "target_text": "Conjecture ST(X): The order ords=j \u03b6(X; s) of the Hasse-Weil zeta function \u03b6(X; s) at the pole s = j, with 0 \u2264 j \u2264 d, is equal to \u2212dimQZj (X)Q/\u223cnum.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6778,
+            "width": 0.3041,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.6778,
+              "width": 0.3041,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Strong Form of the Tate Conjecture"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4116,
+            "y": 0.6778,
+            "width": 0.0962,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4116,
+              "y": 0.6778,
+              "width": 0.0962,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4291,
+            "y": 0.8203,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4291,
+              "y": 0.8203,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7411,
+            "width": 0.5927,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.5356,
+              "y": 0.7411,
+              "width": 0.261,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.7564,
+              "width": 0.1847,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth proper scheme X of dimension d over a finite field k = F_q and each 0 <= j <= d, the order ord_{s=j} zeta(X; s) of the Hasse-Weil zeta function at s = j equals -dim_Q Z^j(X)_{Q/~num}, the negative dimension of the Q-vector space of codimension-j algebraic cycles modulo numerical equivalence."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-strong-tate-conjecture",
+    "name": "Noncommutative Strong Form of the Tate Conjecture",
+    "aliases": [
+      "ST_nc(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C25",
+      "19D55"
+    ],
+    "statement_summary": "For a smooth proper k-linear dg category A over k = F_q, the order ord_{s=0} zeta_{even}(A; s) at s = 0 (equivalently, minus the algebraic multiplicity of the eigenvalue 1 of F_0) equals -dim_Q K_0(A)_{Q/~num}.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Equivalent to ST(X) when A = perf_{dg}(X), and in general equivalent to T_nc^p(A) + D_nc(A). Proved for connective dg algebras, finite-dimensional dg algebras, and gluings/orbifolds/root stacks of curves.",
+    "related_entries": [
+      "Strong Form of the Tate Conjecture",
+      "Equivalence ST_nc(A) <=> T_nc^p(A) + D_nc(A)"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2034,
+        "y": 0.1471,
+        "width": 0.5933,
+        "height": 0.0417
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.1471,
+          "width": 0.5735,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2034,
+          "y": 0.162,
+          "width": 0.5045,
+          "height": 0.0268
+        }
+      ],
+      "target_text": "Conjecture STnc(A): The order ords=0\u03b6even(A; s) of the even Hasse-Weil zeta function \u03b6even(A; s) at the pole s = 0 is equal to \u2212dimQK0(A)Q/\u223cnum.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2887,
+            "y": 0.6485,
+            "width": 0.5078,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.475,
+              "y": 0.6485,
+              "width": 0.0565,
+              "height": 0.0199
+            },
+            {
+              "x": 0.7454,
+              "y": 0.6485,
+              "width": 0.0511,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2887,
+              "y": 0.6636,
+              "width": 0.1216,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-nc-strong-tate-conjecture"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3208,
+            "width": 0.5871,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7581,
+              "y": 0.3208,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3359,
+              "width": 0.3487,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Noncommutative Strong Form of the Tate Conjecture"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.473,
+            "y": 0.3359,
+            "width": 0.0794,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.473,
+              "y": 0.3359,
+              "width": 0.0794,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2188,
+            "width": 0.5924,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.3275,
+              "y": 0.2188,
+              "width": 0.0693,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5628,
+              "y": 0.2188,
+              "width": 0.2334,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2322,
+              "width": 0.1763,
+              "height": 0.0193
+            },
+            {
+              "x": 0.4869,
+              "y": 0.2337,
+              "width": 0.0606,
+              "height": 0.0268
+            },
+            {
+              "x": 0.5936,
+              "y": 0.2339,
+              "width": 0.1477,
+              "height": 0.0176
+            },
+            {
+              "x": 0.312,
+              "y": 0.2491,
+              "width": 0.0668,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth proper k-linear dg category A over k = F_q, the order ord_{s=0} zeta_{even}(A; s) at s = 0 (equivalently, minus the algebraic multiplicity of the eigenvalue 1 of F_0) equals -dim_Q K_0(A)_{Q/~num}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-equivalence-nc-strong-tate",
+    "name": "Equivalence of Noncommutative and Classical Strong Tate Conjectures",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Algebraic Cycles",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C25"
+    ],
+    "statement_summary": "For any smooth proper k-scheme X over a finite field k = F_q, ST_nc(perf_{dg}(X)) \u21d4 ST(X).",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved by combining Theorem 11.3 (ST_nc \u21d4 T_nc^p + D_nc) with the previously established equivalences D_nc(perf_{dg}(X)) \u21d4 D(X), T_nc^p(perf_{dg}(X)) \u21d4 T^p(X), and ST(X) \u21d4 T^p(X) + D(X).",
+    "related_entries": [
+      "Noncommutative Strong Form of the Tate Conjecture",
+      "Strong Form of the Tate Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "J. Milne, The Tate conjecture over finite fields. AIM talk (2007).",
+        "authors": "J. Milne",
+        "year": 2007,
+        "title": "The Tate conjecture over finite fields",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "G. Tabuada, On Grothendieck\u2019s standard conjectures of type C+ and D in positive characteristic. Proceedings of the AMS 147 (2019), no. 12, 5039\u20135054.",
+        "authors": "G. Tabuada",
+        "year": 2019,
+        "title": "On Grothendieck\u2019s standard conjectures of type C+ and D in positive characteristic",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4793,
+        "width": 0.5949,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4793,
+          "width": 0.5949,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4944,
+          "width": 0.2872,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 1.17. Given a smooth proper k-scheme X, we have the equivalence of conjectures STnc(perfdg(X)) \u21d4 ST(X).",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4799,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4799,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5079,
+            "y": 0.3208,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5079,
+              "y": 0.3208,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-kuznetsov-cubic-fourfold-rationality",
+    "name": "Kuznetsov's Conjecture on Derived Categories of Cubic Fourfolds",
+    "aliases": [
+      "Noncommutative K3-Surfaces Rationality Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Derived Categories",
+      "Rationality Problems",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E08",
+      "14F08",
+      "14J35"
+    ],
+    "statement_summary": "For a smooth cubic fourfold X \u2282 P^5 with Kuznetsov component T(X) appearing in the semi-orthogonal decomposition perf(X) = <T(X), O_X, O_X(1), O_X(2)>, T(X) is (Fourier-Mukai) equivalent to perf(S) for a K3 surface S if and only if X is rational.",
+    "originators": [
+      "Alexander Kuznetsov"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Open.",
+    "related_entries": [
+      "Noncommutative Weil and Strong Tate Conjectures for Calabi-Yau dg Categories of Hypersurfaces"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Kuznetsov, Derived categories of cubic fourfolds. New Perspectives Series: Progress in Mathematics, Vol. 282 (2010).",
+        "authors": "A. Kuznetsov",
+        "year": 2010,
+        "title": "Derived categories of cubic fourfolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3211,
+        "width": 0.5928,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.6395,
+          "y": 0.3211,
+          "width": 0.1571,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3358,
+          "width": 0.587,
+          "height": 0.0268
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3512,
+          "width": 0.4244,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Moreover, Kuznetsov conjectured in [42] that T (X) is (Fourier-Mukai) equivalent to the category of perfect complexes of a K3-surface if and only if X is rational.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6336,
+            "width": 0.5871,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7405,
+              "y": 0.6336,
+              "width": 0.0504,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6488,
+              "width": 0.0355,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-twisted-schemes",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Twisted Schemes",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Azumaya Algebras",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "16H05"
+    ],
+    "statement_summary": "For a smooth proper k-scheme X and a sheaf of Azumaya algebras F over X, W(X) \u21d4 W_nc(perf_{dg}(X; F)), ST(X) \u21d4 ST_nc(perf_{dg}(X; F)), and W_nc^l(perf_{dg}(X; F)) holds.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Follows from the isomorphism of noncommutative Chow motives U(perf_{dg}(X))_Q \u2245 U(perf_{dg}(X; F))_Q (Tabuada-Van den Bergh 2015).",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Theory of Noncommutative Motives"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada and M. Van den Bergh, Noncommutative motives of Azumaya algebras. J. Inst. Math. Jussieu 14 (2015), no. 2, 379\u2013403.",
+        "authors": "G. Tabuada and M. Van den Bergh",
+        "year": 2015,
+        "title": "Noncommutative motives of Azumaya algebras",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7565,
+        "width": 0.5281,
+        "height": 0.0535
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7565,
+          "width": 0.4792,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2681,
+          "y": 0.7832,
+          "width": 0.4638,
+          "height": 0.0268
+        }
+      ],
+      "target_text": "Theorem 2.1. We have the following equivalences of conjectures: W(X) \u21d4 Wnc(perfdg(X; F)) ST(X) \u21d4 STnc(perfdg(X; F)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5787,
+            "y": 0.3208,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5787,
+              "y": 0.3208,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5079,
+            "y": 0.3208,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5079,
+              "y": 0.3208,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4934,
+            "y": 0.8119,
+            "width": 0.0788,
+            "height": 0.0268
+          },
+          "rects": [
+            {
+              "x": 0.4934,
+              "y": 0.8119,
+              "width": 0.0788,
+              "height": 0.0268
+            }
+          ],
+          "target_text": "For a smooth proper k-scheme X and a sheaf of Azumaya algebras F over X, W(X) \u21d4 W_nc(perf_{dg}(X; F)), ST(X) \u21d4 ST_nc(perf_{dg}(X; F)), and W_nc^l(perf_{dg}(X; F)) holds."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-calabi-yau-hypersurfaces",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Calabi-Yau dg Categories",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Derived Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14F08"
+    ],
+    "statement_summary": "For a smooth hypersurface X \u2282 P^n of degree <= n + 1 with associated fractional Calabi-Yau dg category T_{dg}(X) (from Kuznetsov's semi-orthogonal decomposition perf(X) = <T(X), O_X, ..., O_X(n - deg X)>), W(X) \u21d4 W_nc(T_{dg}(X)), ST(X) \u21d4 ST_nc(T_{dg}(X)), and W_nc^l(T_{dg}(X)) holds.",
+    "originators": [
+      "Gon\u00e7alo Tabuada",
+      "Alexander Kuznetsov"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved via additivity of noncommutative Chow motives under semi-orthogonal decompositions.",
+    "related_entries": [
+      "Kuznetsov's Conjecture on Derived Categories of Cubic Fourfolds",
+      "Noncommutative Weil Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Kuznetsov, Calabi-Yau and fractional Calabi-Yau categories. J. Reine Angew. Math. 753 (2019), 239\u2013267.",
+        "authors": "A. Kuznetsov",
+        "year": 2019,
+        "title": "Calabi-Yau and fractional Calabi-Yau categories",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3729,
+        "width": 0.4871,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3729,
+          "width": 0.4792,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3091,
+          "y": 0.3932,
+          "width": 0.3818,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 2.4. We have the following equivalences of conjectures: W(X) \u21d4 Wnc(Tdg(X)) ST(X) \u21d4 STnc(Tdg(X)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3735,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3735,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5861,
+            "y": 0.1623,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5861,
+              "y": 0.1623,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3091,
+            "y": 0.3512,
+            "width": 0.2511,
+            "height": 0.0826
+          },
+          "rects": [
+            {
+              "x": 0.4428,
+              "y": 0.3512,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3091,
+              "y": 0.3932,
+              "width": 0.0507,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5054,
+              "y": 0.3932,
+              "width": 0.0548,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4008,
+              "y": 0.4141,
+              "width": 0.1301,
+              "height": 0.0197
+            }
+          ],
+          "target_text": "For a smooth hypersurface X \u2282 P^n of degree <= n + 1 with associated fractional Calabi-Yau dg category T_{dg}(X) (from Kuznetsov's semi-orthogonal decomposition perf(X) = <T(X), O_X, ..., O_X(n - deg X)>), W(X) \u21d4 W_nc(T_{dg}(X)), ST(X) \u21d4 ST_nc(T_{dg}(X)), and W_nc^l(T_{dg}(X)) holds."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-gluings-schemes",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Gluings of Schemes",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14F08"
+    ],
+    "statement_summary": "For Orlov's gluing X \u2296_B Y of two smooth proper k-schemes X and Y along a perfect bimodule B, W(X) + W(Y) \u21d4 W_nc(X \u2296_B Y), ST(X) + ST(Y) \u21d4 ST_nc(X \u2296_B Y), and W_nc^l(X \u2296_B Y) holds.",
+    "originators": [
+      "Gon\u00e7alo Tabuada",
+      "Dmitri Orlov"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Follows from the semi-orthogonal decomposition of X \u2296_B Y into perf(X) and perf(Y).",
+    "related_entries": [
+      "Noncommutative Weil Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "D. Orlov, Smooth and proper noncommutative schemes and gluing of DG categories. Adv. Math. 302 (2016), 59\u2013105.",
+        "authors": "D. Orlov",
+        "year": 2016,
+        "title": "Smooth and proper noncommutative schemes and gluing of DG categories",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5714,
+        "width": 0.5438,
+        "height": 0.0469
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5714,
+          "width": 0.4792,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2381,
+          "y": 0.5914,
+          "width": 0.5095,
+          "height": 0.0268
+        }
+      ],
+      "target_text": "Theorem 2.5. We have the following equivalences of conjectures: W(X) + W(Y ) \u21d4 Wnc(X \u2296B Y ) ST(X) + ST(Y ) \u21d4 STnc(X \u2296B Y ).",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6639,
+            "width": 0.5924,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.635,
+              "y": 0.6639,
+              "width": 0.1612,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3565,
+              "y": 0.6789,
+              "width": 0.026,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5973,
+              "y": 0.6789,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6926,
+              "y": 0.6789,
+              "width": 0.0984,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6941,
+              "width": 0.0833,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3258,
+              "y": 0.6941,
+              "width": 0.0206,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Noncommutative Weil and Strong Tate Conjectures for Gluings of Schemes"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2038,
+            "y": 0.572,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.572,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5861,
+            "y": 0.1623,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5861,
+              "y": 0.1623,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2381,
+            "y": 0.534,
+            "width": 0.5584,
+            "height": 0.1047
+          },
+          "rects": [
+            {
+              "x": 0.3899,
+              "y": 0.534,
+              "width": 0.4067,
+              "height": 0.0268
+            },
+            {
+              "x": 0.2409,
+              "y": 0.5497,
+              "width": 0.0147,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5716,
+              "y": 0.5497,
+              "width": 0.1471,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2381,
+              "y": 0.5917,
+              "width": 0.1058,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4252,
+              "y": 0.5914,
+              "width": 0.1923,
+              "height": 0.0268
+            },
+            {
+              "x": 0.4008,
+              "y": 0.6119,
+              "width": 0.1368,
+              "height": 0.0268
+            }
+          ],
+          "target_text": "For Orlov's gluing X \u2296_B Y of two smooth proper k-schemes X and Y along a perfect bimodule B, W(X) + W(Y) \u21d4 W_nc(X \u2296_B Y), ST(X) + ST(Y) \u21d4 ST_nc(X \u2296_B Y), and W_nc^l(X \u2296_B Y) holds."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-root-stacks",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Root Stacks",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Algebraic Stacks",
+      "Noncommutative Algebraic Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A20",
+      "14A22"
+    ],
+    "statement_summary": "For a Cadman root stack X_root = sqrt[n]{(L, sigma)/X} over a smooth proper k-scheme X with smooth zero locus D \u0592\u2192 X of sigma, W(X) + W(D) \u21d4 W_nc(perf_{dg}(X_root)), ST(X) + ST(D) \u21d4 ST_nc(perf_{dg}(X_root)), and W_nc^l holds.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved via the Ishii-Ueda (2015) semi-orthogonal decomposition of perf(X_root) into perf(X) and n - 1 copies of perf(D).",
+    "related_entries": [
+      "Noncommutative Weil Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Ishii and K. Ueda, The special McKay correspondence and exceptional collections. Tohoku Math. J. 67 (2015), no. 4, 585\u2013609.",
+        "authors": "A. Ishii and K. Ueda",
+        "year": 2015,
+        "title": "The special McKay correspondence and exceptional collections",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "C. Cadman, Using stacks to impose tangency conditions on curves. Amer. J. Math. 129 (2007), no. 2, 405\u2013427.",
+        "authors": "C. Cadman",
+        "year": 2007,
+        "title": "Using stacks to impose tangency conditions on curves",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1471,
+        "width": 0.5926,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1471,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1623,
+          "width": 0.4476,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 2.6. Assume that the zero locus D \u0592\u2192 X of \u03c2 is smooth. Under this assumption, we have the following equivalences of conjectures:",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1478,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1478,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.7224,
+            "y": 0.623,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7224,
+              "y": 0.623,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3569,
+            "y": 0.1843,
+            "width": 0.3627,
+            "height": 0.0414
+          },
+          "rects": [
+            {
+              "x": 0.3569,
+              "y": 0.1843,
+              "width": 0.0713,
+              "height": 0.0185
+            },
+            {
+              "x": 0.5032,
+              "y": 0.1843,
+              "width": 0.2164,
+              "height": 0.0185
+            },
+            {
+              "x": 0.423,
+              "y": 0.1903,
+              "width": 0.0391,
+              "height": 0.0205
+            },
+            {
+              "x": 0.4146,
+              "y": 0.208,
+              "width": 0.1362,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a Cadman root stack X_root = sqrt[n]{(L, sigma)/X} over a smooth proper k-scheme X with smooth zero locus D \u0592\u2192 X of sigma, W(X) + W(D) \u21d4 W_nc(perf_{dg}(X_root)), ST(X) + ST(D) \u21d4 ST_nc(perf_{dg}(X_root)), and W_nc^l holds."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-global-orbifolds",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Global and Twisted Orbifolds",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Orbifolds",
+      "Algebraic Stacks",
+      "Noncommutative Algebraic Geometry",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A20",
+      "14A22"
+    ],
+    "statement_summary": "For a global orbifold [X/G] with G finite of order n not dividing char(k) = p, the sums of W(X^sigma x Spec(k[sigma])) (resp. ST) over cyclic subgroups sigma \u2286 G imply W_nc(perf_{dg}([X/G])) (resp. ST_nc), and W_nc^l holds. Analogous theorem holds for twisted global orbifolds ([X/G]; F) when n | (q - 1).",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved using Tabuada-Van den Bergh's (2018) decomposition of the noncommutative Chow motive U(perf_{dg}([X/G]))_Q as a direct summand of \u2295 U(perf_{dg}(X^sigma x Spec(k[sigma])))_Q.",
+    "related_entries": [
+      "Reid's McKay Correspondence Conjecture",
+      "Noncommutative Weil Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada and M. Van den Bergh, Additive invariants of orbifolds. Geometry and Topology 22 (2018), 3003\u20133048.",
+        "authors": "G. Tabuada and M. Van den Bergh",
+        "year": 2018,
+        "title": "Additive invariants of orbifolds",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3268,
+        "width": 0.5924,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3268,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.342,
+          "width": 0.5058,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 2.7. Assume that p \u2224 n (\u21d4 1/n \u2208 k). Under this assumption, we have the following implications of conjectures (\u03c3 is a cyclic subgroup of G):",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7472,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.7472,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.7224,
+            "y": 0.623,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7224,
+              "y": 0.623,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.4258,
+            "y": 0.7465,
+            "width": 0.075,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4258,
+              "y": 0.7465,
+              "width": 0.075,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a global orbifold [X/G] with G finite of order n not dividing char(k) = p, the sums of W(X^sigma x Spec(k[sigma])) (resp. ST) over cyclic subgroups sigma \u2286 G imply W_nc(perf_{dg}([X/G])) (resp. ST_nc), and W_nc^l holds. Analogous theorem holds for twisted global orbifolds ([X/G]; F) when n | (q - 1)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-reid-mckay-correspondence-conjecture",
+    "name": "Reid's McKay Correspondence Conjecture",
+    "aliases": [
+      "Derived McKay Correspondence"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Derived Categories",
+      "Quotient Singularities",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14E16",
+      "14F08"
+    ],
+    "statement_summary": "For a global orbifold [X/G] with a crepant resolution Y -> X//G of the singular geometric quotient, perf([X/G]) is (Fourier-Mukai) equivalent to perf(Y).",
+    "originators": [
+      "Miles Reid"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved in several cases by Bridgeland-King-Reid (2001), Kapranov-Vasserot (2000), Kawamata (2002), and Bezrukavnikov-Kaledin (2004).",
+    "related_entries": [
+      "Noncommutative Weil and Strong Tate Conjectures for Global and Twisted Orbifolds"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "T. Bridgeland, A. King and M. Reid, The McKay correspondence as an equivalence of derived categories. J. Amer. Math. Soc. 14 (2001), 535\u2013554.",
+        "authors": "T. Bridgeland, A. King and M. Reid",
+        "year": 2001,
+        "title": "The McKay correspondence as an equivalence of derived categories",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "R. Bezrukavnikov and D. Kaledin, McKay equivalence for symplectic resolutions of quotient singularities. Tr. Mat. Inst. Steklova 246 (2004), 20\u201342.",
+        "authors": "R. Bezrukavnikov and D. Kaledin",
+        "year": 2004,
+        "title": "McKay equivalence for symplectic resolutions of quotient singularities",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5626,
+        "width": 0.5925,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.494,
+          "y": 0.5626,
+          "width": 0.3023,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5777,
+          "width": 0.5872,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5929,
+          "width": 0.2733,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "A famous conjecture of Reid asserts that the category perf(X) is (Fourier-Mukai) equivalent to the category of perfect complexes of a(ny) crepant resolution Y",
+      "fields": {
+        "entry_id": {
+          "page_number": 7,
+          "box": {
+            "x": 0.302,
+            "y": 0.5626,
+            "width": 0.3463,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.302,
+              "y": 0.5626,
+              "width": 0.1901,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5689,
+              "y": 0.5626,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-reid-mckay-correspondence-conjecture"
+        },
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.302,
+            "y": 0.5626,
+            "width": 0.3463,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.302,
+              "y": 0.5626,
+              "width": 0.1901,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5689,
+              "y": 0.5626,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Reid's McKay Correspondence Conjecture"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5689,
+            "y": 0.5626,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5689,
+              "y": 0.5626,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2542,
+            "y": 0.5777,
+            "width": 0.3645,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.2969,
+              "y": 0.5777,
+              "width": 0.3218,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2542,
+              "y": 0.5929,
+              "width": 0.2229,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a global orbifold [X/G] with a crepant resolution Y -> X//G of the singular geometric quotient, perf([X/G]) is (Fourier-Mukai) equivalent to perf(Y)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-weil-connective-fd-dg-algebras",
+    "name": "Noncommutative Weil and Strong Tate Conjectures for Connective and Finite-Dimensional dg Algebras",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "dg Algebras",
+      "math.AG",
+      "math.RA"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "16E45"
+    ],
+    "statement_summary": "For any smooth proper connective dg k-algebra A (H^i(A) = 0 for i > 0) and any smooth finite-dimensional dg k-algebra A (dim_k A^i < \u221e for all i) over a finite field k = F_q, the conjectures W_nc(A), W_nc^l(A), and ST_nc(A) all hold.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Proved using Raedschelders-Stevenson (2019) for connective dg algebras and Orlov's Auslander dg algebra embedding (2019) for finite-dimensional dg algebras, reducing both to finite field extensions \u03ba_i of k.",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Noncommutative Strong Form of the Tate Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "T. Raedschelders and G. Stevenson, The motive of a smooth proper connective DG-algebra is of unit type. arXiv:1903.02849v2.",
+        "authors": "T. Raedschelders and G. Stevenson",
+        "year": 2019,
+        "title": "The motive of a smooth proper connective DG-algebra is of unit type",
+        "doi_or_arxiv": "arXiv:1903.02849v2",
+        "role": "related"
+      },
+      {
+        "citation_text": "D. Orlov, Finite-dimensional differential graded algebras and their geometric realizations. arXiv:1907.08162.",
+        "authors": "D. Orlov",
+        "year": 2019,
+        "title": "Finite-dimensional differential graded algebras and their geometric realizations",
+        "doi_or_arxiv": "arXiv:1907.08162",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2963,
+        "width": 0.5174,
+        "height": 0.0216
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2963,
+          "width": 0.5174,
+          "height": 0.0216
+        }
+      ],
+      "target_text": "Theorem 2.12. The conjectures Wnc(A), Wl nc(A), and STnc(A), hold.",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2603,
+            "width": 0.5925,
+            "height": 0.0775
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2603,
+              "width": 0.0381,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3379,
+              "y": 0.2603,
+              "width": 0.2337,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6548,
+              "y": 0.2603,
+              "width": 0.0387,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7703,
+              "y": 0.2603,
+              "width": 0.026,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3632,
+              "y": 0.298,
+              "width": 0.0843,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3214,
+              "width": 0.2655,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Noncommutative Weil and Strong Tate Conjectures for Connective and Finite-Dimensional dg Algebras"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2987,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2987,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3269,
+            "y": 0.4671,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3269,
+              "y": 0.4671,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.215,
+            "width": 0.563,
+            "height": 0.1029
+          },
+          "rects": [
+            {
+              "x": 0.483,
+              "y": 0.215,
+              "width": 0.2838,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2284,
+              "width": 0.1088,
+              "height": 0.0193
+            },
+            {
+              "x": 0.3299,
+              "y": 0.298,
+              "width": 0.3913,
+              "height": 0.0199
+            }
+          ],
+          "target_text": "For any smooth proper connective dg k-algebra A (H^i(A) = 0 for i > 0) and any smooth finite-dimensional dg k-algebra A (dim_k A^i < \u221e for all i) over a finite field k = F_q, the conjectures W_nc(A), W_nc^l(A), and ST_nc(A) all hold."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-weil-intersections-two-quadrics",
+    "name": "Weil and Strong Tate Conjectures for Intersections of Two Quadrics",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Derived Categories",
+      "Quadric Intersections",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14G10",
+      "14M10",
+      "14F08"
+    ],
+    "statement_summary": "For a smooth complete intersection X \u2282 P^{n-1} (n >= 4) of two quadrics over F_q such that all fibers of the associated quadric fibration f: Q -> P^1 have corank <= 1, both W(X) and ST(X) hold when n is even, or when n is odd and p != 2.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Alternative noncommutative proof avoiding Deligne's Lefschetz pencil machinery: uses Kuznetsov's semi-orthogonal decomposition perf(X) = <perf(P^1; Cl_0(q)), O_X(1), ..., O_X(n-4)> to bootstrap W and ST from the discriminant curve/root stack.",
+    "related_entries": [
+      "Equivalence of Noncommutative and Classical Weil Conjectures",
+      "Noncommutative Weil and Strong Tate Conjectures for Root Stacks"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Kuznetsov, Derived categories of quadric fibrations and intersections of quadrics. Adv. Math. 218 (2008), no. 5, 1340\u20131369.",
+        "authors": "A. Kuznetsov",
+        "year": 2008,
+        "title": "Derived categories of quadric fibrations and intersections of quadrics",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6483,
+        "width": 0.5867,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.6483,
+          "width": 0.5867,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6633,
+          "width": 0.2188,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2128,
+          "y": 0.6785,
+          "width": 0.4343,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.1. Assume that all the fibers of f have corank \u2264 1. Under this assumption, the following holds: (i) When n is even, the conjectures W(X) and ST(X) hold.",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2987,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2987,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3269,
+            "y": 0.4671,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3269,
+              "y": 0.4671,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5803,
+            "width": 0.5928,
+            "height": 0.1308
+          },
+          "rects": [
+            {
+              "x": 0.5722,
+              "y": 0.5803,
+              "width": 0.2242,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.5955,
+              "width": 0.1108,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4595,
+              "y": 0.5955,
+              "width": 0.092,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6987,
+              "y": 0.5955,
+              "width": 0.0979,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4063,
+              "y": 0.6087,
+              "width": 0.1724,
+              "height": 0.0195
+            },
+            {
+              "x": 0.2934,
+              "y": 0.6239,
+              "width": 0.27,
+              "height": 0.0193
+            },
+            {
+              "x": 0.6961,
+              "y": 0.6256,
+              "width": 0.0491,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3844,
+              "y": 0.6483,
+              "width": 0.2974,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2381,
+              "y": 0.6785,
+              "width": 0.1504,
+              "height": 0.0176
+            },
+            {
+              "x": 0.471,
+              "y": 0.6785,
+              "width": 0.176,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2381,
+              "y": 0.6935,
+              "width": 0.1113,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth complete intersection X \u2282 P^{n-1} (n >= 4) of two quadrics over F_q such that all fibers of the associated quadric fibration f: Q -> P^1 have corank <= 1, both W(X) and ST(X) hold when n is even, or when n is odd and p != 2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-weil-linear-sections-determinantal",
+    "name": "Weil and Strong Tate Conjectures for Linear Sections of Determinantal Varieties",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Determinantal Varieties",
+      "Homological Projective Duality",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14G10",
+      "14M12",
+      "14F08"
+    ],
+    "statement_summary": "For canonical resolutions X_L, Y_L of dual linear sections of determinantal varieties Z^r_{d_1, d_2} and W^r_{d_1, d_2} (smooth of expected codimension), W(Y_L) and ST(Y_L) hold when dim(L) = r(d_1 + d_2 - r) - 2, and W(X_L) and ST(X_L) hold when dim(L) = 2 - r(d_1 - d_2 - r), giving infinitely many arbitrarily high-dimensional examples (including Segre sections).",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved via Bernardara-Bolognesi-Faenzi homological projective duality (2016), bootstrapping W and ST from the dual curve.",
+    "related_entries": [
+      "Equivalence of Noncommutative and Classical Weil Conjectures",
+      "Strong Form of the Tate Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "M. Bernardara, M. Bolognesi and D. Faenzi, Homological projective duality for determinantal varieties. Adv. Math. 296 (2016), 181\u2013209.",
+        "authors": "M. Bernardara, M. Bolognesi and D. Faenzi",
+        "year": 2016,
+        "title": "Homological projective duality for determinantal varieties",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2331,
+        "width": 0.5705,
+        "height": 0.0348
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2331,
+          "width": 0.5705,
+          "height": 0.0207
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2503,
+          "width": 0.2443,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.3. Assume that XL and YL are smooth5 , and that codim(XL) = dim(L) and codim(YL) = dim(L \u22a5).",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2359,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2359,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.8226,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.8226,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2361,
+            "y": 0.2805,
+            "width": 0.5598,
+            "height": 0.1175
+          },
+          "rects": [
+            {
+              "x": 0.6065,
+              "y": 0.2805,
+              "width": 0.1848,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2381,
+              "y": 0.2956,
+              "width": 0.256,
+              "height": 0.0185
+            },
+            {
+              "x": 0.6036,
+              "y": 0.2956,
+              "width": 0.1923,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3036,
+              "y": 0.3189,
+              "width": 0.1296,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2658,
+              "y": 0.3493,
+              "width": 0.0464,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3677,
+              "y": 0.3493,
+              "width": 0.0938,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2834,
+              "y": 0.3652,
+              "width": 0.026,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2361,
+              "y": 0.3803,
+              "width": 0.1822,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For canonical resolutions X_L, Y_L of dual linear sections of determinantal varieties Z^r_{d_1, d_2} and W^r_{d_1, d_2} (smooth of expected codimension), W(Y_L) and ST(Y_L) hold when dim(L) = r(d_1 + d_2 - r) - 2, and W(X_L) and ST(X_L) hold when dim(L) = 2 - r(d_1 - d_2 - r), giving infinitely many arbitrarily high-dimensional examples (including Segre sections)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-l-function-convergence",
+    "name": "Convergence of Noncommutative Even and Odd L-Functions",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "L-Functions",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14G10",
+      "11M41"
+    ],
+    "statement_summary": "For a smooth proper Q-linear dg category A with good reduction at p_1, ..., p_m, assuming W_nc(A_p) holds for p != p_i, the Euler product L_{even}(A; s) (resp. L_{odd}(A; s)) converges absolutely and is nonzero in the half-plane Re(s) > 1 (resp. Re(s) > 3/2).",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Proved using uniform Hochschild/periodic cyclic homology dimension bounds (Proposition 15.1) and multiplicative Dirichlet series.",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Serre's Convergence Theorem for L-Functions"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.2038,
+        "y": 0.448,
+        "width": 0.5935,
+        "height": 0.0512
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.448,
+          "width": 0.5935,
+          "height": 0.0191
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4632,
+          "width": 0.5927,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4762,
+          "width": 0.306,
+          "height": 0.0196
+        },
+        {
+          "x": 0.4967,
+          "y": 0.4854,
+          "width": 0.013,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "Theorem 4.4. Assume that the conjectures Wnc(Ap) and Wnc(Api ) hold. Under these assumptions, the infinite product (4.2), resp. (4.3), converges (absolutely) in the half-plane Re(s) > 1, resp. Re(s) > 3 2 .",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4487,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4487,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 10,
+          "box": {
+            "x": 0.2038,
+            "y": 0.448,
+            "width": 0.5927,
+            "height": 0.0512
+          },
+          "rects": [
+            {
+              "x": 0.5967,
+              "y": 0.448,
+              "width": 0.0331,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5295,
+              "y": 0.4632,
+              "width": 0.2671,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4762,
+              "width": 0.306,
+              "height": 0.0196
+            },
+            {
+              "x": 0.4967,
+              "y": 0.4854,
+              "width": 0.013,
+              "height": 0.0139
+            }
+          ],
+          "target_text": "For a smooth proper Q-linear dg category A with good reduction at p_1, ..., p_m, assuming W_nc(A_p) holds for p != p_i, the Euler product L_{even}(A; s) (resp. L_{odd}(A; s)) converges absolutely and is nonzero in the half-plane Re(s) > 1 (resp. Re(s) > 3/2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-meromorphic-continuation-l-functions",
+    "name": "Meromorphic Continuation Conjecture for L-Functions (Classical and Noncommutative)",
+    "aliases": [
+      "M(X)",
+      "M_w(X)",
+      "M_nc(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "L-Functions",
+      "Noncommutative Algebraic Geometry",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14G10",
+      "14A22",
+      "11M41"
+    ],
+    "statement_summary": "Asserts that the Hasse-Weil L-functions L(X; s) and L_w(X; s) of a smooth proper Q-scheme X\u2014and noncommutatively L_{even}(A; s) and L_{odd}(A; s) of a smooth proper Q-linear dg category A\u2014admit a unique meromorphic continuation to the entire complex plane.",
+    "originators": [
+      "Andr\u00e9 Weil",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 1952,
+    "resolution_details": "Known for 0-dimensional schemes, CM abelian varieties, Fermat-type varieties, certain products of modular curves, and certain Shimura varieties; wide open in general.",
+    "related_entries": [
+      "Convergence of Noncommutative Even and Odd L-Functions",
+      "Tate Conjecture on Poles of L-Functions"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Weil, Jacobi sums as \u201cGr\u00f6ssencharaktere\u201d. Transactions of the AMS, 73 (1952), 487\u2013495.",
+        "authors": "A. Weil",
+        "year": 1952,
+        "title": "Jacobi sums as \u201cGr\u00f6ssencharaktere\u201d",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5467,
+        "width": 0.5972,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.5467,
+          "width": 0.5735,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5617,
+          "width": 0.5972,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Conjecture Mnc(A): The even L-function Leven(A; s), resp. the odd L-function Lodd(A; s), admits a (unique) meromorphic continuation to the entire complex plane.",
+      "fields": {
+        "entry_id": {
+          "page_number": 11,
+          "box": {
+            "x": 0.5942,
+            "y": 0.3267,
+            "width": 0.0879,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5942,
+              "y": 0.3267,
+              "width": 0.0879,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-meromorphic-continuation-l-functions"
+        },
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.3014,
+            "y": 0.3267,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3014,
+              "y": 0.3267,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.642,
+            "y": 0.7709,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.642,
+              "y": 0.7709,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2707,
+            "y": 0.5126,
+            "width": 0.5303,
+            "height": 0.0667
+          },
+          "rects": [
+            {
+              "x": 0.2707,
+              "y": 0.5126,
+              "width": 0.3281,
+              "height": 0.0268
+            },
+            {
+              "x": 0.5895,
+              "y": 0.5467,
+              "width": 0.0953,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3379,
+              "y": 0.5617,
+              "width": 0.4631,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Asserts that the Hasse-Weil L-functions L(X; s) and L_w(X; s) of a smooth proper Q-scheme X\u2014and noncommutatively L_{even}(A; s) and L_{odd}(A; s) of a smooth proper Q-linear dg category A\u2014admit a unique meromorphic continuation to the entire complex plane."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-tate-pole-conjecture",
+    "name": "Tate Conjecture on Poles of L-Functions (Classical and Noncommutative)",
+    "aliases": [
+      "T_w(X)",
+      "T_nc(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "L-Functions",
+      "Noncommutative Algebraic Geometry",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14C25",
+      "14G10",
+      "14A22"
+    ],
+    "statement_summary": "Assuming meromorphic continuation, for a smooth proper Q-scheme X and even w, L_w(X; s) has a unique pole at s = w/2 + 1. Noncommutatively, L_{even}(A; s) has a unique pole at s = 1.",
+    "originators": [
+      "John Tate",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 1965,
+    "resolution_details": "Wide open in general; sum of T_w(X) over even w implies T_nc(perf_{dg}(X)).",
+    "related_entries": [
+      "Beilinson's Conjecture on Special Values of L-Functions",
+      "Meromorphic Continuation Conjecture for L-Functions"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "J. Tate, Algebraic cycles and poles of zeta functions. Harper & Row, New York 1965.",
+        "authors": "J. Tate",
+        "year": 1965,
+        "title": "Algebraic cycles and poles of zeta functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2232,
+        "y": 0.8693,
+        "width": 0.5731,
+        "height": 0.0176
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.8693,
+          "width": 0.5731,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Conjecture Tnc(A): The even L-function Leven(A; s) has a unique pole at s = 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2232,
+            "y": 0.8693,
+            "width": 0.0826,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2232,
+              "y": 0.8693,
+              "width": 0.0826,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.642,
+            "y": 0.7709,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.642,
+              "y": 0.7709,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.5314,
+            "y": 0.707,
+            "width": 0.2509,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5314,
+              "y": 0.707,
+              "width": 0.1824,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7626,
+              "y": 0.707,
+              "width": 0.0198,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Assuming meromorphic continuation, for a smooth proper Q-scheme X and even w, L_w(X; s) has a unique pole at s = w/2 + 1. Noncommutatively, L_{even}(A; s) has a unique pole at s = 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-beilinson-conjecture",
+    "name": "Beilinson's Conjecture on Orders of Vanishing of L-Functions",
+    "aliases": [
+      "B_w^j(X)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Motivic Cohomology",
+      "L-Functions",
+      "Arithmetic Geometry",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14G10",
+      "14F42",
+      "11G40"
+    ],
+    "statement_summary": "For a smooth proper Q-scheme X, assuming meromorphic continuation, ord_{s=j} L_w(X; s) equals: -dim Z^{w/2}(X)_{Q/~hom} for w even, j = w/2 + 1 (Tate); dim Z^{(w+1)/2}(X)^0_{Q/~rat} for w odd, j = (w+1)/2 (reducing to BSD for elliptic curves); and dim H^{w+1}_{mot}(X; Q(w+1-j)) for smaller j.",
+    "originators": [
+      "Alexander Beilinson"
+    ],
+    "year_formulated": 1984,
+    "resolution_details": "Wide open in general; known for 0-dimensional schemes, certain elliptic curves, Fermat-type varieties, products of modular curves, and certain Shimura varieties.",
+    "related_entries": [
+      "Noncommutative Beilinson Conjecture",
+      "Beilinson-Soul\u00e9 Vanishing Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "A. Beilinson, Higher regulators and values of L-functions. Current problems in mathematics, Vol. 24, 181\u2013238, 1984.",
+        "authors": "A. Beilinson",
+        "year": 1984,
+        "title": "Higher regulators and values of L-functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2232,
+        "y": 0.3055,
+        "width": 0.4305,
+        "height": 0.0384
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.3055,
+          "width": 0.4305,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2232,
+          "y": 0.3224,
+          "width": 0.3572,
+          "height": 0.0214
+        }
+      ],
+      "target_text": "In the eighties, Beilinson [3, 4, 5] conjectured the following: Conjecture B j w(X): The following equalities hold:",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.261,
+            "y": 0.4314,
+            "width": 0.0794,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.261,
+              "y": 0.4314,
+              "width": 0.0794,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4481,
+            "y": 0.4767,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4481,
+              "y": 0.4767,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4832,
+            "y": 0.4008,
+            "width": 0.1287,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4832,
+              "y": 0.4008,
+              "width": 0.1287,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth proper Q-scheme X, assuming meromorphic continuation, ord_{s=j} L_w(X; s) equals: -dim Z^{w/2}(X)_{Q/~hom} for w even, j = w/2 + 1 (Tate); dim Z^{(w+1)/2}(X)^0_{Q/~rat} for w odd, j = (w+1)/2 (reducing to BSD for elliptic curves); and dim H^{w+1}_{mot}(X; Q(w+1-j)) for smaller j."
+        },
+        "resolution_details": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4314,
+            "width": 0.5925,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.3834,
+              "y": 0.4314,
+              "width": 0.4129,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4465,
+              "width": 0.5593,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4617,
+              "width": 0.2146,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Wide open in general; known for 0-dimensional schemes, certain elliptic curves, Fermat-type varieties, products of modular curves, and certain Shimura varieties."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-beilinson-conjecture",
+    "name": "Noncommutative Beilinson Conjecture",
+    "aliases": [
+      "B_{nc,even}^j(A)",
+      "B_{nc,odd}^j(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "L-Functions",
+      "Algebraic K-Theory",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14G10",
+      "19E08"
+    ],
+    "statement_summary": "For a smooth proper Q-linear dg category A (assuming W_nc and M_nc), ord_{s=j} L_{even}(A; s) equals -dim K_0(A)_{Q/~hom} (j=1), dim K_1(A)_Q (j=0), dim K_3(A)_Q (j=-1); and ord_{s=j} L_{odd}(A; s) equals dim K_0(A)^0_Q (j=1), dim K_2(A)_Q (j=0). Theorem 4.18 proves implications from classical Beilinson (and Beilinson-Soul\u00e9 vanishing for j <= 0).",
+    "originators": [
+      "Maxim Kontsevich",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Open; implied by classical Beilinson conjecture (+ Beilinson-Soul\u00e9 vanishing for j <= 0) when A = perf_{dg}(X).",
+    "related_entries": [
+      "Beilinson's Conjecture on Orders of Vanishing of L-Functions",
+      "Beilinson-Soul\u00e9 Vanishing Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "M. Kontsevich, Hodge structures in non-commutative geometry. Contemp. Math., 462, 1\u201321, Amer. Math. Soc., 2008.",
+        "authors": "M. Kontsevich",
+        "year": 2008,
+        "title": "Hodge structures in non-commutative geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7459,
+        "width": 0.5927,
+        "height": 0.0535
+      },
+      "rects": [
+        {
+          "x": 0.3132,
+          "y": 0.7459,
+          "width": 0.4833,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7611,
+          "width": 0.2365,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2232,
+          "y": 0.778,
+          "width": 0.3878,
+          "height": 0.0214
+        }
+      ],
+      "target_text": "Under these definitions, Beilinson\u2019s conjecture admits the following noncommutative counterpart(s): Conjecture B j nc,even(A): The following equalities hold:",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5675,
+            "y": 0.7459,
+            "width": 0.0794,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5675,
+              "y": 0.7459,
+              "width": 0.0794,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4481,
+            "y": 0.4767,
+            "width": 0.045,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4481,
+              "y": 0.4767,
+              "width": 0.045,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-beilinson-soule-vanishing-conjecture",
+    "name": "Beilinson-Soul\u00e9 Vanishing Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Motivic Cohomology",
+      "Algebraic K-Theory",
+      "math.AG",
+      "math.KT"
+    ],
+    "msc2020_codes": [
+      "14F42",
+      "19E08"
+    ],
+    "statement_summary": "For a smooth proper Q-scheme X, the rational motivic cohomology groups satisfy H^i_{mot}(X; Q(j)) = 0 whenever i < 0, and also when i = 0 and j > 0.",
+    "originators": [
+      "Alexander Beilinson",
+      "Christophe Soul\u00e9"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Open; used in Proposition 17.18 and Theorem 4.18 to relate algebraic K-theory of perf_{dg}(X) to special values of L_{even} and L_{odd}.",
+    "related_entries": [
+      "Noncommutative Beilinson Conjecture",
+      "Beilinson's Conjecture on Orders of Vanishing of L-Functions"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "C. Soul\u00e9, Op\u00e9rations en K-th\u00e9orie alg\u00e9brique. Canad. J. Math. 37 (1985), no. 3, 488\u2013550.",
+        "authors": "C. Soul\u00e9",
+        "year": 1985,
+        "title": "Op\u00e9rations en K-th\u00e9orie alg\u00e9brique",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3241,
+        "width": 0.5927,
+        "height": 0.0343
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3241,
+          "width": 0.5927,
+          "height": 0.0214
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3408,
+          "width": 0.2764,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Assuming the Beilinson-Soul\u00e9 vanishing conjecture (i.e., Hi mot(X; Q(j)) = 0 when i < 0 and also when i = 0 and j > 0)",
+      "fields": {
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2032,
+            "y": 0.5323,
+            "width": 0.5878,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.574,
+              "y": 0.5323,
+              "width": 0.2169,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2032,
+              "y": 0.5474,
+              "width": 0.0556,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Beilinson-Soul\u00e9 Vanishing Conjecture"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.4952,
+            "y": 0.3258,
+            "width": 0.0777,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4952,
+              "y": 0.3258,
+              "width": 0.0777,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3258,
+            "width": 0.5927,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.6777,
+              "y": 0.3258,
+              "width": 0.1188,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3408,
+              "width": 0.2764,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a smooth proper Q-scheme X, the rational motivic cohomology groups satisfy H^i_{mot}(X; Q(j)) = 0 whenever i < 0, and also when i = 0 and j > 0."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-noncommutative-motives-theory",
+    "name": "Theory of Noncommutative Motives",
+    "aliases": [
+      "NChow(k)_Q",
+      "NNum(k)_Q"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Motives",
+      "dg Categories",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C15",
+      "18G80"
+    ],
+    "statement_summary": "A rigid symmetric monoidal, idempotent complete, additive Q-linear category NChow(k)_Q of noncommutative Chow motives (with Hom(U(A)_Q, U(B)_Q) \u2245 K_0(A^{op} \u2297^L_k B)_Q) and its quotient NNum(k)_Q of noncommutative numerical motives, obtained by quotienting out the kernel of the Euler bilinear pairing chi.",
+    "originators": [
+      "Maxim Kontsevich",
+      "Gon\u00e7alo Tabuada",
+      "Matilde Marcolli"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Systematically developed in Tabuada (2015, AMS University Lecture Series 63) and Marcolli-Tabuada (2012, 2016).",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Topological Periodic Cyclic Homology and Cyclotomic Frobenius"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada, Noncommutative Motives. University Lecture Series, 63. American Mathematical Society, Providence, RI, 2015.",
+        "authors": "G. Tabuada",
+        "year": 2015,
+        "title": "Noncommutative Motives",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "M. Marcolli and G. Tabuada, Kontsevich\u2019s noncommutative numerical motives. Compositio Math. 148 (2012), no. 6, 1811\u20131820.",
+        "authors": "M. Marcolli and G. Tabuada",
+        "year": 2012,
+        "title": "Kontsevich\u2019s noncommutative numerical motives",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4329,
+        "width": 0.5924,
+        "height": 0.0329
+      },
+      "rects": [
+        {
+          "x": 0.6093,
+          "y": 0.4329,
+          "width": 0.1869,
+          "height": 0.0268
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4482,
+          "width": 0.551,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Recall from [60, \u00a74.1] the construction of the category of noncommutative Chow motives NChow(k)Q.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 14,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5469,
+            "width": 0.587,
+            "height": 0.0587
+          },
+          "rects": [
+            {
+              "x": 0.4197,
+              "y": 0.5469,
+              "width": 0.2536,
+              "height": 0.0289
+            },
+            {
+              "x": 0.3844,
+              "y": 0.573,
+              "width": 0.0291,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5079,
+              "y": 0.573,
+              "width": 0.2829,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.588,
+              "width": 0.1187,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "A rigid symmetric monoidal, idempotent complete, additive Q-linear category NChow(k)_Q of noncommutative Chow motives (with Hom(U(A)_Q, U(B)_Q) \u2245 K_0(A^{op} \u2297^L_k B)_Q) and its quotient NNum(k)_Q of noncommutative numerical motives, obtained by quotienting out the kernel of the Euler bilinear pairing chi."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-tp-and-cyclotomic-frobenius",
+    "name": "Topological Periodic Cyclic Homology and Cyclotomic Frobenius",
+    "aliases": [
+      "Enriched TP Functor"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Topological Cyclic Homology",
+      "Noncommutative Algebraic Geometry",
+      "math.KT",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "19D55",
+      "14A22"
+    ],
+    "statement_summary": "For a smooth proper dg category A over k = F_q (q = p^r), TP_*(A)_{1/p} = (THH(A)^{tS^1})_* \u2297 Q is a degreewise finite-dimensional Z-graded K[v^{\u00b11}]-module equipped with the K-linear, \u03c4-semilinear (v |-> qv) cyclotomic Frobenius automorphism F_* = (phi_p o can^{-1})^r, descending to a symmetric monoidal functor NChow(k)_Q -> Aut(K[v^{\u00b11}])^\u03c4.",
+    "originators": [
+      "Lars Hesselholt",
+      "Thomas Nikolaus",
+      "Peter Scholze",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Built on the Nikolaus-Scholze (2018) framework for topological cyclic homology and Hesselholt's (2018) relation between TP and Hasse-Weil zeta functions.",
+    "related_entries": [
+      "Noncommutative Weil Conjecture",
+      "Equivalence of Noncommutative and Classical Weil Conjectures"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "T. Nikolaus and P. Scholze, On topological cyclic homology. Acta Math. 221 (2018), no. 2, 203\u2013409.",
+        "authors": "T. Nikolaus and P. Scholze",
+        "year": 2018,
+        "title": "On topological cyclic homology",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Hesselholt, Topological periodic cyclic homology and the Hasse-Weil zeta function. Contemporary Mathematics 708 (2018), 157-180.",
+        "authors": "L. Hesselholt",
+        "year": 2018,
+        "title": "Topological periodic cyclic homology and the Hasse-Weil zeta function",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1867,
+        "width": 0.5832,
+        "height": 0.0185
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1867,
+          "width": 0.5832,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Notation 6.5. The K-linear automorphism F\u2217 is called the cyclotomic Frobenius."
+    }
+  },
+  {
+    "entry_id": "ag-nc-standard-conjecture-d",
+    "name": "Noncommutative Standard Conjecture of Type D",
+    "aliases": [
+      "D_nc(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Algebraic Cycles",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C25"
+    ],
+    "statement_summary": "For a smooth proper k-linear dg category A, homological equivalence (with respect to ch: K_0(A)_Q -> TP_0(A)_{1/p}) and numerical equivalence coincide: K_0(A)_{Q/~hom} = K_0(A)_{Q/~num}. Equivalent to Grothendieck's standard conjecture D(X) for A = perf_{dg}(X).",
+    "originators": [
+      "Alexander Grothendieck",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Open in general; equivalence D_nc(perf_{dg}(X)) \u21d4 D(X) proved in Tabuada (2019).",
+    "related_entries": [
+      "Equivalence ST_nc(A) <=> T_nc^p(A) + D_nc(A)",
+      "Noncommutative p-Version of the Tate Conjecture"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada, On Grothendieck\u2019s standard conjectures of type C+ and D in positive characteristic. Proceedings of the AMS 147 (2019), no. 12, 5039\u20135054.",
+        "authors": "G. Tabuada",
+        "year": 2019,
+        "title": "On Grothendieck\u2019s standard conjectures of type C+ and D in positive characteristic",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2232,
+        "y": 0.3847,
+        "width": 0.5094,
+        "height": 0.0185
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.3847,
+          "width": 0.5094,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Conjecture Dnc(A): The equality K0(A)Q/\u223chom = K0(A)Q/\u223cnum holds.",
+      "fields": {
+        "entry_id": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3059,
+            "y": 0.3894,
+            "width": 0.2537,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.3173,
+              "y": 0.3894,
+              "width": 0.0196,
+              "height": 0.0139
+            },
+            {
+              "x": 0.3059,
+              "y": 0.4094,
+              "width": 0.1593,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5279,
+              "y": 0.4094,
+              "width": 0.0317,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-nc-standard-conjecture-d"
+        },
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2,
+            "width": 0.5926,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.6028,
+              "y": 0.2,
+              "width": 0.1936,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.215,
+              "width": 0.1548,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Noncommutative Standard Conjecture of Type D"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3509,
+            "width": 0.5871,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7405,
+              "y": 0.3509,
+              "width": 0.0504,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3661,
+              "width": 0.0355,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "resolution_details": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2642,
+            "y": 0.4246,
+            "width": 0.4751,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6522,
+              "y": 0.4246,
+              "width": 0.0871,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2642,
+              "y": 0.4397,
+              "width": 0.1875,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Open in general; equivalence D_nc(perf_{dg}(X)) \u21d4 D(X) proved in Tabuada (2019)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-p-version-tate-conjecture",
+    "name": "Noncommutative p-Version of the Tate Conjecture",
+    "aliases": [
+      "T_nc^p(A)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Topological Cyclic Homology",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C25"
+    ],
+    "statement_summary": "For a smooth proper k-linear dg category A over k = F_q, the K-linear Chern character homomorphism ch_K: K_0(A)_K -> TP_0(A)_{1/p}^{F_0} into the cyclotomic Frobenius invariants is surjective. Equivalent to the classical p-version T^p(X) when A = perf_{dg}(X).",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Open in general; equivalence T_nc^p(perf_{dg}(X)) \u21d4 T^p(X) proved in Tabuada (arXiv:1712.05397).",
+    "related_entries": [
+      "Equivalence ST_nc(A) <=> T_nc^p(A) + D_nc(A)",
+      "Noncommutative Standard Conjecture of Type D"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "G. Tabuada, HPD-invariance of the Tate, Beilinson and Parshin conjectures. arXiv:1712.05397.",
+        "authors": "G. Tabuada",
+        "year": 2017,
+        "title": "HPD-invariance of the Tate, Beilinson and Parshin conjectures",
+        "doi_or_arxiv": "arXiv:1712.05397",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-27",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2232,
+        "y": 0.5947,
+        "width": 0.4229,
+        "height": 0.0216
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.5947,
+          "width": 0.4229,
+          "height": 0.0216
+        }
+      ],
+      "target_text": "Conjecture T p nc(A): The homomorphism chK is surjective.",
+      "fields": {
+        "entry_id": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6497,
+            "width": 0.5926,
+            "height": 0.0348
+          },
+          "rects": [
+            {
+              "x": 0.2565,
+              "y": 0.6497,
+              "width": 0.1489,
+              "height": 0.0214
+            },
+            {
+              "x": 0.6409,
+              "y": 0.6514,
+              "width": 0.071,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7577,
+              "y": 0.6514,
+              "width": 0.0387,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6668,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ag-nc-p-version-tate-conjecture"
+        },
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1849,
+            "width": 0.5871,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7581,
+              "y": 0.1849,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.2,
+              "width": 0.3345,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Noncommutative p-Version of the Tate Conjecture"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3509,
+            "width": 0.5871,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7405,
+              "y": 0.3509,
+              "width": 0.0504,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3661,
+              "width": 0.0355,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "resolution_details": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2448,
+            "y": 0.6362,
+            "width": 0.4777,
+            "height": 0.0349
+          },
+          "rects": [
+            {
+              "x": 0.6354,
+              "y": 0.6362,
+              "width": 0.0871,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2448,
+              "y": 0.6497,
+              "width": 0.1934,
+              "height": 0.0214
+            }
+          ],
+          "target_text": "Open in general; equivalence T_nc^p(perf_{dg}(X)) \u21d4 T^p(X) proved in Tabuada (arXiv:1712.05397)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-nc-strong-tate-decomposition",
+    "name": "Equivalence ST_nc(A) <=> T_nc^p(A) + D_nc(A)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "Noncommutative Algebraic Geometry",
+      "Noncommutative Motives",
+      "math.AG"
+    ],
+    "msc2020_codes": [
+      "14A22",
+      "14C25"
+    ],
+    "statement_summary": "For any smooth proper k-linear dg category A, ST_nc(A) \u21d4 T_nc^p(A) + D_nc(A). Moreover (Proposition 11.7), ST_nc(A) holds for all smooth proper dg categories A if and only if the enriched TP functor induces a K-linear symmetric monoidal fully faithful embedding NNum(k)_K -> Aut(K[v^{\u00b11}])^\u03c4.",
+    "originators": [
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved in Section 11 by comparing geometric and algebraic multiplicities of the eigenvalue 1 of F_0 using the dualizability pairing theta_0.",
+    "related_entries": [
+      "Noncommutative Strong Form of the Tate Conjecture",
+      "Noncommutative p-Version of the Tate Conjecture",
+      "Noncommutative Standard Conjecture of Type D"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-28",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7161,
+        "width": 0.5871,
+        "height": 0.0351
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7161,
+          "width": 0.5871,
+          "height": 0.0268
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7298,
+          "width": 0.3715,
+          "height": 0.0214
+        }
+      ],
+      "target_text": "Theorem 11.3. Given a smooth proper k-linear dg category A, we have the equivalence of conjectures STnc(A) \u21d4 T p nc(A) + Dnc(A).",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7164,
+            "width": 0.5871,
+            "height": 0.0597
+          },
+          "rects": [
+            {
+              "x": 0.7485,
+              "y": 0.7164,
+              "width": 0.0424,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.7315,
+              "width": 0.0498,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5205,
+              "y": 0.7545,
+              "width": 0.2226,
+              "height": 0.0216
+            }
+          ],
+          "target_text": "Equivalence ST_nc(A) <=> T_nc^p(A) + D_nc(A)"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.717,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.717,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2912,
+            "y": 0.6362,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2912,
+              "y": 0.6362,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ag-serre-l-function-convergence",
+    "name": "Serre's Convergence Theorem for L-Functions",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Algebraic & Complex Geometry",
+    "subfields": [
+      "L-Functions",
+      "Arithmetic Geometry",
+      "math.AG",
+      "math.NT"
+    ],
+    "msc2020_codes": [
+      "14G10",
+      "11M41"
+    ],
+    "statement_summary": "For a smooth proper Q-scheme X of dimension d and any integer 0 <= w <= 2d, the Euler product L_w(X; s) converges absolutely and is nonzero in the half-plane Re(s) > w/2 + 1. Consequently, L(X; s) converges absolutely and is nonzero for Re(s) > d + 1.",
+    "originators": [
+      "Jean-Pierre Serre",
+      "Gon\u00e7alo Tabuada"
+    ],
+    "year_formulated": 1965,
+    "resolution_details": "Originally proved by Serre (1965, 1969/70) assuming Weil's conjecture (later proved by Deligne). Section 16 gives an alternative noncommutative proof bounding the Betti numbers uniformly via Hochschild homology of perf_{dg}(X).",
+    "related_entries": [
+      "Convergence of Noncommutative Even and Odd L-Functions",
+      "Equivalence of Noncommutative and Classical Weil Conjectures"
+    ],
+    "source_paper_id": "1808.00950",
+    "source_paper_url": "https://arxiv.org/abs/1808.00950",
+    "primary_references": [
+      {
+        "citation_text": "J.-P. Serre, Zeta and L functions. 1965 Arithmetical Algebraic Geometry (Proc. Conf. Purdue Univ., 1963) pp. 82\u201392 Harper & Row, New York.",
+        "authors": "J.-P. Serre",
+        "year": 1965,
+        "title": "Zeta and L functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J.-P. Serre, Facteurs locaux des fonctions z\u00eata des variet\u00e9s alg\u00e9briques (d\u00e9finitions et conjectures). S\u00e9minaire Delange-Pisot-Poitou. 11e ann\u00e9e: 1969/70.",
+        "authors": "J.-P. Serre",
+        "year": 1969,
+        "title": "Facteurs locaux des fonctions z\u00eata des variet\u00e9s alg\u00e9briques",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-29",
+      "paper_id": "1808.00950",
+      "arxiv": "1808.00950",
+      "file_path": "/home/peter/mathdb/data/downloads/1808.00950/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5393,
+        "width": 0.5926,
+        "height": 0.0361
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5393,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5522,
+          "width": 0.1937,
+          "height": 0.0198
+        },
+        {
+          "x": 0.3467,
+          "y": 0.5615,
+          "width": 0.013,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "Theorem 16.2 (Serre). The infinite product (16.1) converges (absolutely) in the half-plane Re(s) > w 2 + 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 32,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5399,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5399,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 32,
+          "box": {
+            "x": 0.4048,
+            "y": 0.5167,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4048,
+              "y": 0.5167,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,755 @@
+[
+  {
+    "entry_id": "an-construction-of-reals-from-hyperrationals",
+    "name": "Construction of Real Numbers as a Quotient of Finite Hyperrationals",
+    "aliases": [
+      "Theorem 1.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Real Analysis",
+      "Nonstandard Analysis",
+      "Metric Spaces"
+    ],
+    "msc2020_codes": [
+      "26E35",
+      "54E50"
+    ],
+    "statement_summary": "Let F be the ring of finite hyperrational numbers (*Q intersect hR) and I subset F the ideal of hyperrational infinitesimals. Then I is a maximal ideal and the quotient field F/I is naturally isomorphic to R via hal(x) |-> st(x), yielding the short exact sequence 0 -> I -> F -> R -> 0.",
+    "originators": [
+      "Abraham Robinson",
+      "Martin Davis"
+    ],
+    "year_formulated": 1966,
+    "resolution_details": "Proved using the standard part map st and Robinson's upward transfer principle applied to the density of Q in R.",
+    "related_entries": [
+      "Robinson's Transfer Principle",
+      "Nonstandard Hull (ihull) Construction and Metric Completion"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[2] Martin Davis, Applied nonstandard analysis, Pure and Applied Mathematics, Wiley-Interscience, New York-London-Sydney, 1977.",
+        "authors": "Martin Davis",
+        "year": 1977,
+        "title": "Applied nonstandard analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[3] Abraham Robinson, Non-standard analysis, North-Holland Publishing, Amsterdam, 1966.",
+        "authors": "Abraham Robinson",
+        "year": 1966,
+        "title": "Non-standard analysis",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1432,
+        "width": 0.5859,
+        "height": 0.0596
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1432,
+          "width": 0.5721,
+          "height": 0.0433
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1651,
+          "width": 0.5859,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1827,
+          "width": 0.2542,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 1.1. The ideal I \u2286 F is maximal, and the quotient field Qb = F/I is naturally isomorphic to R, so that we have a short exact sequence 0 \u2192 I \u2192 F \u2192 R \u2192 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1483,
+            "width": 0.0923,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1483,
+              "width": 0.0923,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3005,
+            "y": 0.6348,
+            "width": 0.0941,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3005,
+              "y": 0.6348,
+              "width": 0.0941,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-robinson-transfer-principle",
+    "name": "Robinson's Transfer Principle",
+    "aliases": [
+      "Transfer principle"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Nonstandard Analysis",
+      "Model Theory"
+    ],
+    "msc2020_codes": [
+      "26E35",
+      "03H05"
+    ],
+    "statement_summary": "Every first-order formula over R has a valid counterpart over the hyperreal field *R obtained by starring the ranges of all bound variables (and similarly for subsets and functions of metric spaces).",
+    "originators": [
+      "Abraham Robinson"
+    ],
+    "year_formulated": 1966,
+    "resolution_details": "Foundational principle of Abraham Robinson's nonstandard analysis, applied in the paper to establish surjectivity of F/I -> R and to characterize Heine-Borel completions.",
+    "related_entries": [
+      "Construction of Real Numbers as a Quotient of Finite Hyperrationals",
+      "Heine-Borel Property and Approachability Characterization"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[3] Abraham Robinson, Non-standard analysis, North-Holland Publishing, Amsterdam, 1966.",
+        "authors": "Abraham Robinson",
+        "year": 1966,
+        "title": "Non-standard analysis",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[1] Robert Goldblatt, Lectures on the hyperreals. An introduction to nonstandard analysis, Graduate Texts in Mathematics 188, Springer-Verlag, New York, 1998.",
+        "authors": "Robert Goldblatt",
+        "year": 1998,
+        "title": "Lectures on the hyperreals. An introduction to nonstandard analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3501,
+        "width": 0.5924,
+        "height": 0.0555
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3501,
+          "width": 0.5921,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3677,
+          "width": 0.5924,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3854,
+          "width": 0.3967,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Recall that Robinson\u2019s transfer principle (see [3]) asserts that every first-order formula, e.g., (1.1), has a hyperreal counterpart obtained by starring the ranges of the bound variables.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3073,
+            "y": 0.3501,
+            "width": 0.2511,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3073,
+              "y": 0.3501,
+              "width": 0.2511,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Robinson's Transfer Principle"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4799,
+            "y": 0.3501,
+            "width": 0.0786,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.4799,
+              "y": 0.3501,
+              "width": 0.0786,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "principle"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2993,
+            "y": 0.6172,
+            "width": 0.0941,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2993,
+              "y": 0.6172,
+              "width": 0.0941,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2993,
+            "y": 0.6172,
+            "width": 0.0941,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2993,
+              "y": 0.6172,
+              "width": 0.0941,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-nonstandard-hull-metric-completion",
+    "name": "Nonstandard Hull (ihull) Construction and Metric Completion",
+    "aliases": [
+      "ihull construction",
+      "Nonstandard hull of a metric space"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Spaces",
+      "Nonstandard Analysis"
+    ],
+    "msc2020_codes": [
+      "54E50",
+      "26E35"
+    ],
+    "statement_summary": "For a metric space (M, d), let F subset *M be the galaxy of points at finite *d-distance from points of M, and \u2248 the relation of infinite proximity. The quotient F/\u2248 equipped with d([x], [y]) = st(*d(x, y)) is the nonstandard hull (ihull) of M. The closure cl(M) of M in the ihull coincides with the approachable part and forms the metric completion of M.",
+    "originators": [
+      "Robert Goldblatt"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Discussed as a general framework for metric completions; the ihull can properly contain the metric completion when inapproachable finite points exist.",
+    "related_entries": [
+      "Heine-Borel Property and Approachability Characterization",
+      "Nonstandard Characterization of Metric Completeness",
+      "Inapproachable Finite Points in the Punctured Plane Universal Cover"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[1] Robert Goldblatt, Lectures on the hyperreals. An introduction to nonstandard analysis, Graduate Texts in Mathematics 188, Springer-Verlag, New York, 1998.",
+        "authors": "Robert Goldblatt",
+        "year": 1998,
+        "title": "Lectures on the hyperreals. An introduction to nonstandard analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[13] John C. Morgan, II, Completion from an abstract perspective, Real Anal. Exchange 41 (2016), no. 2, 233-261.",
+        "authors": "John C. Morgan, II",
+        "year": 2016,
+        "title": "Completion from an abstract perspective",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5693,
+        "width": 0.5923,
+        "height": 0.0764
+      },
+      "rects": [
+        {
+          "x": 0.7567,
+          "y": 0.5693,
+          "width": 0.0393,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5886,
+          "width": 0.5921,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.608,
+          "width": 0.5922,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6255,
+          "width": 0.0946,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "The metric completion M of M is the approachable part of Mc, and coincides with the closure cl(M) of M in Mc; see [1, Chapter 18] for a detailed discussion.",
+      "fields": {
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3648,
+            "y": 0.3292,
+            "width": 0.0941,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3648,
+              "y": 0.3292,
+              "width": 0.0941,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3648,
+            "y": 0.3292,
+            "width": 0.0941,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3648,
+              "y": 0.3292,
+              "width": 0.0941,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-inapproachability-universal-cover-punctured-plane",
+    "name": "Inapproachable Finite Points in the Punctured Plane Universal Cover",
+    "aliases": [
+      "Theorem 3.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Spaces",
+      "Differential Geometry",
+      "Nonstandard Analysis",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C20",
+      "54E50",
+      "26E35"
+    ],
+    "statement_summary": "Let M be the metric universal cover of the punctured Euclidean plane R^2 \\ {0} with polar metric dr^2 + r^2 d(zeta)^2 (r > 0, zeta in R). Then halos of points (r, zeta) with appreciable r and infinite zeta belong to the ihull of M (at finite distance from the restored origin) but are not approachable from M. Thus the ihull strictly contains the metric completion.",
+    "originators": [
+      "Vladimir Kanovei",
+      "Mikhail G. Katz",
+      "Tahl Nowik"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved via the triangle inequality to bound the distance from (1, zeta) to an infinitesimal point (eps, 0) by approximately 1, and constructing a rectangle whose metric dominates dr^2 + (1/4)d(zeta)^2 containing a radius-1/2 ball with no standard points.",
+    "related_entries": [
+      "Nonstandard Hull (ihull) Construction and Metric Completion",
+      "Heine-Borel Property and Approachability Characterization"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[14] Manfredo do Carmo, Riemannian geometry, Translated from the second Portuguese edition by Francis Flaherty, Mathematics: Theory & Applications, Birkh\u00e4user, Boston, MA, 1992.",
+        "authors": "Manfredo do Carmo",
+        "year": 1992,
+        "title": "Riemannian geometry",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3169,
+        "width": 0.5774,
+        "height": 0.0593
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3169,
+          "width": 0.5774,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3329,
+          "width": 0.4506,
+          "height": 0.0433
+        }
+      ],
+      "target_text": "Theorem 3.2. Points of the form (r, \u03b6) for appreciable r and infinite \u03b6 are in the ihull Mc but are not approachable from M.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3177,
+            "width": 0.0923,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3177,
+              "width": 0.0923,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-nonstandard-completeness-criterion",
+    "name": "Nonstandard Characterization of Metric Completeness",
+    "aliases": [
+      "Proposition 4.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Spaces",
+      "Nonstandard Analysis"
+    ],
+    "msc2020_codes": [
+      "54E50",
+      "26E35"
+    ],
+    "statement_summary": "A metric space M is complete if and only if every approachable point in its nonstandard extension *M is nearstandard (i.e., infinitely close to some standard point of M).",
+    "originators": [
+      "Wilhelmus Luxemburg",
+      "Albert Hurd",
+      "Peter Loeb"
+    ],
+    "year_formulated": 1969,
+    "resolution_details": "Appears in Luxemburg (1969, Theorem 3.14.1) and Hurd-Loeb (1985, Proposition 3.14); cf. Davis (1977, Theorems 5.19 and 5.20).",
+    "related_entries": [
+      "Heine-Borel Property and Approachability Characterization",
+      "Nonstandard Hull (ihull) Construction and Metric Completion"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[18] Wilhelmus Luxemburg, A general theory of monads, In Applications of Model Theory to Algebra, Analysis, and Probability (1967), pp. 18-86, Holt, Rinehart and Winston, New York, 1969.",
+        "authors": "Wilhelmus Luxemburg",
+        "year": 1969,
+        "title": "A general theory of monads",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[19] Albert Hurd, Peter Loeb, An introduction to nonstandard real analysis, Pure and Applied Mathematics, 118. Academic Press, Orlando, FL, 1985.",
+        "authors": "Albert Hurd, Peter Loeb",
+        "year": 1985,
+        "title": "An introduction to nonstandard real analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5848,
+        "width": 0.5924,
+        "height": 0.0773
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5848,
+          "width": 0.5924,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6024,
+          "width": 0.2149,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2328,
+          "y": 0.6242,
+          "width": 0.4428,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2328,
+          "y": 0.6419,
+          "width": 0.1647,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Proposition 4.1. Let M be a metric space. Then the following two properties are equivalent: (1) every approachable point in \u2217M is nearstandard; (2) M is complete.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3442,
+            "y": 0.5395,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.3442,
+              "y": 0.5395,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 5,
+          "box": {
+            "x": 0.294,
+            "y": 0.5571,
+            "width": 0.3154,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.294,
+              "y": 0.5571,
+              "width": 0.3154,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Appears in Luxemburg (1969, Theorem 3.14.1) and Hurd-Loeb (1985, Proposition 3.14); cf. Davis (1977, Theorems 5.19 and 5.20)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-heine-borel-approachability-characterization",
+    "name": "Heine-Borel Property and Approachability Characterization",
+    "aliases": [
+      "Theorem 4.3",
+      "Corollary 4.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Spaces",
+      "Nonstandard Analysis",
+      "Compactness"
+    ],
+    "msc2020_codes": [
+      "54E50",
+      "54D30",
+      "26E35"
+    ],
+    "statement_summary": "For any metric space M, the following are equivalent: (1) every finite point in *M is approachable; (2) the metric completion of M has the Heine-Borel property (every closed and bounded subset is compact); (3) the metric completion coincides with the entire nonstandard hull (ihull) of M. In particular, M itself is Heine-Borel if and only if every finite point in *M is nearstandard.",
+    "originators": [
+      "Vladimir Kanovei",
+      "Mikhail G. Katz",
+      "Tahl Nowik"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved using nonstandard compactness characterizations of closed balls B_n, density of M in its completion, Robinson's transfer principle, and Proposition 4.1. Corollary 4.4 also appears in Goldbring (2014, Proposition 9.23).",
+    "related_entries": [
+      "Nonstandard Characterization of Metric Completeness",
+      "Nonstandard Hull (ihull) Construction and Metric Completion",
+      "Inapproachable Finite Points in the Punctured Plane Universal Cover"
+    ],
+    "source_paper_id": "2002.07536",
+    "source_paper_url": "https://arxiv.org/abs/2002.07536",
+    "primary_references": [
+      {
+        "citation_text": "[20] Isaac Goldbring, Lecture notes on Nonstandard Analysis (UCLA Summer School in Logic, 2009 & 2012), Preprint, 2014.",
+        "authors": "Isaac Goldbring",
+        "year": 2014,
+        "title": "Lecture notes on Nonstandard Analysis",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[17] Robert Williamson, Ludvik Janos, Constructing metrics with the Heine-Borel property, Proc. Amer. Math. Soc. 100 (1987), no. 3, 567-573.",
+        "authors": "Robert Williamson, Ludvik Janos",
+        "year": 1987,
+        "title": "Constructing metrics with the Heine-Borel property",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2002.07536",
+      "arxiv": "2002.07536",
+      "file_path": "/home/peter/mathdb/data/downloads/2002.07536/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6695,
+        "width": 0.5922,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.6695,
+          "width": 0.5922,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6872,
+          "width": 0.3236,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Definition 4.2. A metric space M is Heine\u2013Borel (HB) if every closed and bounded subset of M is compact.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.8504,
+            "width": 0.0923,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.8504,
+              "width": 0.0923,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

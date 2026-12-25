@@ -1,0 +1,1259 @@
+[
+  {
+    "entry_id": "an-fundamental-theorem-of-calculus-1d",
+    "name": "Fundamental Theorem of Calculus",
+    "aliases": [
+      "Classical Fundamental Theorem of Calculus"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Calculus",
+      "Real Analysis",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26A06"
+    ],
+    "statement_summary": "For a continuous function f on [a, b] and an antiderivative (primitive) F with F' = f, the definite integral satisfies \u222b_a^b f(x) dx = F(b) - F(a).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Used as the base case n = 1 of the inductive proof of the higher-dimensional Fundamental Theorem of Calculus.",
+    "related_entries": [
+      "Stokes\u2013Cartan Theorem",
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Fubini's Theorem"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[2] S. Axler. Measure, Integration & Real Analysis, volume 282 of Graduate Texts in Mathematics. Springer, 2020. ISBN 9783030331436.",
+        "authors": "S. Axler",
+        "year": 2020,
+        "title": "Measure, Integration & Real Analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1176,
+        "y": 0.2174,
+        "width": 0.7651,
+        "height": 0.1051
+      },
+      "rects": [
+        {
+          "x": 0.4286,
+          "y": 0.2174,
+          "width": 0.4541,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1176,
+          "y": 0.2345,
+          "width": 0.4063,
+          "height": 0.0205
+        },
+        {
+          "x": 0.3863,
+          "y": 0.2575,
+          "width": 0.0328,
+          "height": 0.0413
+        },
+        {
+          "x": 0.4165,
+          "y": 0.2693,
+          "width": 0.1977,
+          "height": 0.019
+        },
+        {
+          "x": 0.3974,
+          "y": 0.286,
+          "width": 0.0143,
+          "height": 0.0134
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3018,
+          "width": 0.5101,
+          "height": 0.0207
+        }
+      ],
+      "target_text": "Indeed, for n = 1 and M = [a, b] this reduces to the well-known Fundamental Theorem of Calculus Z b a f(x)dx = F(b) \u2212 F(a) where F is the antiderivative, or primitive of f, i.e. F \u2032 = f.",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2199,
+            "y": 0.2003,
+            "width": 0.4977,
+            "height": 0.0547
+          },
+          "rects": [
+            {
+              "x": 0.69,
+              "y": 0.2003,
+              "width": 0.0275,
+              "height": 0.0205
+            },
+            {
+              "x": 0.2199,
+              "y": 0.2345,
+              "width": 0.3041,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "an-fundamental-theorem-of-calculus-1d"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4145,
+            "y": 0.1165,
+            "width": 0.3169,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.4145,
+              "y": 0.1165,
+              "width": 0.3169,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Fundamental Theorem of Calculus"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5345,
+            "y": 0.1165,
+            "width": 0.083,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5345,
+              "y": 0.1165,
+              "width": 0.083,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-stokes-cartan-theorem",
+    "name": "Stokes\u2013Cartan Theorem",
+    "aliases": [
+      "Generalized Stokes' Theorem",
+      "Stokes-Cartan Theorem for Differential Forms"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Differential Forms",
+      "Calculus on Manifolds",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "58A10",
+      "58C35"
+    ],
+    "statement_summary": "For a smooth oriented manifold M of dimension n with oriented boundary \u2202M and a differential (n-1)-form \u03c9 (stated as differential n-form in the paper text), \u222b_M d\u03c9 = \u222b_{\u2202M} \u03c9, where d is the exterior derivative.",
+    "originators": [
+      "\u00c9lie Cartan"
+    ],
+    "year_formulated": 1899,
+    "resolution_details": null,
+    "related_entries": [
+      "Fundamental Theorem of Calculus",
+      "Fundamental Theorem of Calculus in Higher Dimensions"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[5] \u00c9. Cartan. Sur certaines expressions diff\u00e9rentielles et le probl\u00e8me de Pfaff. Annales scientifiques de l\u2019\u00c9cole Normale Sup\u00e9rieure, Serie 3, 16:239\u2013332, 1899. doi: 10.24033/asens.467.",
+        "authors": "\u00c9. Cartan",
+        "year": 1899,
+        "title": "Sur certaines expressions diff\u00e9rentielles et le probl\u00e8me de Pfaff",
+        "doi_or_arxiv": "10.24033/asens.467",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[6] H. Cartan. Differential Forms. Dover Publications, Mineola, New York, reprint edition, 2006.",
+        "authors": "H. Cartan",
+        "year": 2006,
+        "title": "Differential Forms",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1176,
+        "y": 0.1165,
+        "width": 0.7651,
+        "height": 0.0819
+      },
+      "rects": [
+        {
+          "x": 0.7374,
+          "y": 0.1165,
+          "width": 0.1454,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.1336,
+          "width": 0.6792,
+          "height": 0.0205
+        },
+        {
+          "x": 0.4311,
+          "y": 0.1589,
+          "width": 0.1057,
+          "height": 0.0388
+        },
+        {
+          "x": 0.4613,
+          "y": 0.1682,
+          "width": 0.0293,
+          "height": 0.0189
+        },
+        {
+          "x": 0.4422,
+          "y": 0.1849,
+          "width": 0.1096,
+          "height": 0.0134
+        }
+      ],
+      "target_text": "This question is typically answered by stating the Stokes-Cartan theorem for differential forms Z M d\u03c9 = Z \u2202M \u03c9",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4097,
+            "y": 0.1336,
+            "width": 0.2044,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.4097,
+              "y": 0.1336,
+              "width": 0.2044,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Stokes\u2013Cartan Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5345,
+            "y": 0.1165,
+            "width": 0.083,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5345,
+              "y": 0.1165,
+              "width": 0.083,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2003,
+            "width": 0.7652,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.2643,
+              "y": 0.2003,
+              "width": 0.6185,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2174,
+              "width": 0.3085,
+              "height": 0.0205
+            },
+            {
+              "x": 0.4982,
+              "y": 0.2174,
+              "width": 0.2003,
+              "height": 0.0206
+            },
+            {
+              "x": 0.8487,
+              "y": 0.2174,
+              "width": 0.034,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "For a smooth oriented manifold M of dimension n with oriented boundary \u2202M and a differential (n-1)-form \u03c9 (stated as differential n-form in the paper text), \u222b_M d\u03c9 = \u222b_{\u2202M} \u03c9, where d is the exterior derivative."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-fubinis-theorem",
+    "name": "Fubini's Theorem",
+    "aliases": [
+      "Fubini Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "Measure and Integration",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B15",
+      "28A35"
+    ],
+    "statement_summary": "Allows representing a multiple integral over a product domain I = \u220f_{j=1}^n [a_j, b_j] (such as a rectangle [a_1, b_1] \u00d7 [a_2, b_2]) as an iterated integral.",
+    "originators": [
+      "Guido Fubini"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Used alongside the classical Fundamental Theorem of Calculus in the induction step of Theorem 2.1.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Theorem of Schwarz"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[1] A. Aksoy and M. Martelli. Mixed partial derivatives and Fubini\u2019s theorem. College Mathematics Journal of MAA, 33:126\u2013130, 2002.",
+        "authors": "A. Aksoy and M. Martelli",
+        "year": 2002,
+        "title": "Mixed partial derivatives and Fubini\u2019s theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[2] S. Axler. Measure, Integration & Real Analysis, volume 282 of Graduate Texts in Mathematics. Springer, 2020. ISBN 9783030331436.",
+        "authors": "S. Axler",
+        "year": 2020,
+        "title": "Measure, Integration & Real Analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6013,
+        "width": 0.7652,
+        "height": 0.0378
+      },
+      "rects": [
+        {
+          "x": 0.3482,
+          "y": 0.6013,
+          "width": 0.5346,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6186,
+          "width": 0.1721,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "instead, we use Fubini\u2019s theorem to represent the integral as an iterated integral",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4875,
+            "y": 0.6013,
+            "width": 0.1522,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.6013,
+              "width": 0.1522,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Fubini's Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5632,
+            "y": 0.6013,
+            "width": 0.0765,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5632,
+              "y": 0.6013,
+              "width": 0.0765,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-theorem-of-schwarz",
+    "name": "Theorem of Schwarz",
+    "aliases": [
+      "Clairaut's Theorem",
+      "Equality of Mixed Partial Derivatives"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "Real Analysis",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B05"
+    ],
+    "statement_summary": "Classical theorem on the symmetry of mixed partial derivatives, whose proof via Fubini's theorem uses the 2D version of the Fundamental Theorem of Calculus as an intermediate step.",
+    "originators": [
+      "Hermann Amandus Schwarz"
+    ],
+    "year_formulated": null,
+    "resolution_details": null,
+    "related_entries": [
+      "Fubini's Theorem",
+      "Fundamental Theorem of Calculus in Higher Dimensions"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[1] A. Aksoy and M. Martelli. Mixed partial derivatives and Fubini\u2019s theorem. College Mathematics Journal of MAA, 33:126\u2013130, 2002.",
+        "authors": "A. Aksoy and M. Martelli",
+        "year": 2002,
+        "title": "Mixed partial derivatives and Fubini\u2019s theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[2] S. Axler. Measure, Integration & Real Analysis, volume 282 of Graduate Texts in Mathematics. Springer, 2020. ISBN 9783030331436.",
+        "authors": "S. Axler",
+        "year": 2020,
+        "title": "Measure, Integration & Real Analysis",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1176,
+        "y": 0.8251,
+        "width": 0.7661,
+        "height": 0.0549
+      },
+      "rects": [
+        {
+          "x": 0.3316,
+          "y": 0.8251,
+          "width": 0.5521,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.8422,
+          "width": 0.7652,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.8594,
+          "width": 0.398,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Only in the context of the theorem of Schwarz and its proof via Fubini does the 2D version of the Fundamental Theorem makes an apperance as an intermediate step (see e.g. [1], [2, p. 143]).",
+      "fields": {
+        "entry_id": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5783,
+            "y": 0.8251,
+            "width": 0.1796,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.8251,
+              "width": 0.1796,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "an-theorem-of-schwarz"
+        },
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5783,
+            "y": 0.8251,
+            "width": 0.1796,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.8251,
+              "width": 0.1796,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Theorem of Schwarz"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5783,
+            "y": 0.8251,
+            "width": 0.0766,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5783,
+              "y": 0.8251,
+              "width": 0.0766,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1993,
+            "y": 0.3752,
+            "width": 0.0706,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.1993,
+              "y": 0.3752,
+              "width": 0.0706,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-fundamental-theorem-of-calculus-higher-dimensions",
+    "name": "Fundamental Theorem of Calculus in Higher Dimensions",
+    "aliases": [
+      "n-Dimensional Fundamental Theorem of Calculus",
+      "Combinatorial FTC for Hypercuboids"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "Real Analysis",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B15"
+    ],
+    "statement_summary": "Let I = \u220f_{j=1}^n [a_j, b_j] and f : I -> R be continuous. Then (1) the iterated integral F(x_1,...,x_n) = \u222b_{a_n}^{x_n} ... \u222b_{a_1}^{x_1} f(u_1,...,u_n) du_1...du_n is continuous on I with continuous mixed partial derivative satisfying \u2202_1...\u2202_n F = f on the interior of I; (2) for any continuous F on I whose mixed partial derivative \u2202_1...\u2202_n F exists on the interior and equals f, \u222b_I f(x_1,...,x_n) dx_1...dx_n = \u2211_{b\u22082^n} (-1)^{#0(b)} F(P_b), summing over the lexicographically ordered vertices P_b of I.",
+    "originators": [
+      "Filip B\u00e1r"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved by induction on n using Fubini's theorem and the classical 1D Fundamental Theorem of Calculus. Any two antiderivatives differ by a sum of functions constant in one or more variables.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus",
+      "Fubini's Theorem",
+      "Combinatorial Integral Formula for Marked Parallelotopes",
+      "Non-Composability of Alternating Vertex Sums on Triangles"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[2] S. Axler. Measure, Integration & Real Analysis, volume 282 of Graduate Texts in Mathematics. Springer, 2020. ISBN 9783030331436.",
+        "authors": "S. Axler",
+        "year": 2020,
+        "title": "Measure, Integration & Real Analysis",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1176,
+        "y": 0.8156,
+        "width": 0.7605,
+        "height": 0.0418
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.8156,
+          "width": 0.7605,
+          "height": 0.0418
+        },
+        {
+          "x": 0.6515,
+          "y": 0.8251,
+          "width": 0.054,
+          "height": 0.0154
+        },
+        {
+          "x": 0.7975,
+          "y": 0.8251,
+          "width": 0.056,
+          "height": 0.0154
+        },
+        {
+          "x": 0.1176,
+          "y": 0.8345,
+          "width": 0.3288,
+          "height": 0.0207
+        }
+      ],
+      "target_text": "Theorem 2.1 (Fundamental Theorem of Calculus). Let I = Qn j=1[aj , bj ], \u02daI = Qn j=1(aj , bj ) and f : I \u2192 R a continuous function.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8199,
+            "width": 0.0949,
+            "height": 0.0147
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.8199,
+              "width": 0.0949,
+              "height": 0.0147
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-change-of-variables-theorem",
+    "name": "Change of Variable Theorem for Multiple Integrals",
+    "aliases": [
+      "Change of Variables Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "Real Analysis",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B15"
+    ],
+    "statement_summary": "For a diffeomorphism \u03c6 : I -> U (homeomorphism on I, diffeomorphism on the interior \u02daI onto \u02daU), \u222b_I f(\u03c6(x)) |det \u2202\u03c6(x)| dx_1...dx_n = \u222b_{\u03c6(I)} f(y) dy_1...dy_n.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Used to generalize the combinatorial FTC formula from axis-parallel hypercuboids to arbitrary parallelotopes and diffeomorphic images of hypercuboids.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Combinatorial Integral Formula for Marked Parallelotopes"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6314,
+        "width": 0.7646,
+        "height": 0.0376
+      },
+      "rects": [
+        {
+          "x": 0.1471,
+          "y": 0.6314,
+          "width": 0.7351,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6485,
+          "width": 0.1885,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Next, we wish to study generalisations of (5) to more general domains. Let \u03c6 : I \u2192 U be a diffeomorphism1 .",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5163,
+            "y": 0.6485,
+            "width": 0.0766,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.5163,
+              "y": 0.6485,
+              "width": 0.0766,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 5,
+          "box": {
+            "x": 0.69,
+            "y": 0.2053,
+            "width": 0.0755,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.69,
+              "y": 0.2053,
+              "width": 0.0755,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.8132,
+            "y": 0.6876,
+            "width": 0.0353,
+            "height": 0.0195
+          },
+          "rects": [
+            {
+              "x": 0.8132,
+              "y": 0.6876,
+              "width": 0.0353,
+              "height": 0.0195
+            }
+          ],
+          "target_text": "For a diffeomorphism \u03c6 : I -> U (homeomorphism on I, diffeomorphism on the interior \u02daI onto \u02daU), \u222b_I f(\u03c6(x)) |det \u2202\u03c6(x)| dx_1...dx_n = \u222b_{\u03c6(I)} f(y) dy_1...dy_n."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-ftc-marked-parallelotopes",
+    "name": "Combinatorial Integral Formula for Marked Parallelotopes",
+    "aliases": [
+      "Higher-Dimensional FTC for Parallelotopes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B15"
+    ],
+    "statement_summary": "For a parallelotope U = \u03c6(I) with marked vertex P_{2^n} = \u03c6(1,...,1), \u222b_U f(x_1,...,x_n) dx_1...dx_n = \u2211_{j=1}^{2^n} (-1)^{d(P_j, P_{2^n})} F(\u03c6^{-1}(P_j)), where d(P_j, P_{2^n}) is the graph distance between vertices on the parallelotope's undirected graph and F is the antiderivative of f \u25e6 \u03c6 (up to Jacobian factor). Also holds for non-linear diffeomorphisms, though compositionality under tiling is lost.",
+    "originators": [
+      "Filip B\u00e1r"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Derived from Theorem 2.1 and the change-of-variable theorem; compositionality is lost for arbitrary parallelotopes and non-linear diffeomorphisms.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Change of Variable Theorem for Multiple Integrals"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1176,
+        "y": 0.2596,
+        "width": 0.7647,
+        "height": 0.0376
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.2596,
+          "width": 0.7647,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.2767,
+          "width": 0.3262,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "The ordering of the vertices is not important, only the graph distance of the vertices from the marked vertex P2n matters.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.7273,
+            "y": 0.2767,
+            "width": 0.0766,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.7273,
+              "y": 0.2767,
+              "width": 0.0766,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1176,
+            "y": 0.2021,
+            "width": 0.7652,
+            "height": 0.1465
+          },
+          "rects": [
+            {
+              "x": 0.5172,
+              "y": 0.2021,
+              "width": 0.0138,
+              "height": 0.0142
+            },
+            {
+              "x": 0.4532,
+              "y": 0.214,
+              "width": 0.2771,
+              "height": 0.0218
+            },
+            {
+              "x": 0.2399,
+              "y": 0.2596,
+              "width": 0.1537,
+              "height": 0.0205
+            },
+            {
+              "x": 0.5787,
+              "y": 0.2596,
+              "width": 0.3037,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2939,
+              "width": 0.2272,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1176,
+              "y": 0.311,
+              "width": 0.0242,
+              "height": 0.0205
+            },
+            {
+              "x": 0.3564,
+              "y": 0.311,
+              "width": 0.0515,
+              "height": 0.0205
+            },
+            {
+              "x": 0.4504,
+              "y": 0.311,
+              "width": 0.2054,
+              "height": 0.0205
+            },
+            {
+              "x": 0.7588,
+              "y": 0.311,
+              "width": 0.1241,
+              "height": 0.0205
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3281,
+              "width": 0.2463,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "For a parallelotope U = \u03c6(I) with marked vertex P_{2^n} = \u03c6(1,...,1), \u222b_U f(x_1,...,x_n) dx_1...dx_n = \u2211_{j=1}^{2^n} (-1)^{d(P_j, P_{2^n})} F(\u03c6^{-1}(P_j)), where d(P_j, P_{2^n}) is the graph distance between vertices on the parallelotope's undirected graph and F is the antiderivative of f \u25e6 \u03c6 (up to Jacobian factor). Also holds for non-linear diffeomorphisms, though compositionality under tiling is lost."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-non-composability-triangles-ftc",
+    "name": "Non-Composability of Alternating Vertex Sums on Triangles",
+    "aliases": [
+      "Obstruction to Composable FTC on Simplices"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Multivariable Calculus",
+      "Discrete Geometry",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "26B15",
+      "05C15"
+    ],
+    "statement_summary": "Any alternating vertex sum formula for integrals over a triangle PQR cannot be composable across triangulations, because a triangle as an undirected graph is not bipartite and cannot be two-colored, preventing adjacent vertices from always having opposite signs when reconstructing a rectangle's alternating sum.",
+    "originators": [
+      "Filip B\u00e1r"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "For a triangle PQR whose integrand is symmetric about the midpoint of side QR, a non-composable formula exists via double reflection into a parallelogram PQSR.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Combinatorial Integral Formula for Marked Parallelotopes"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1176,
+        "y": 0.68,
+        "width": 0.7651,
+        "height": 0.0549
+      },
+      "rects": [
+        {
+          "x": 0.1471,
+          "y": 0.68,
+          "width": 0.7357,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6972,
+          "width": 0.7651,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7143,
+          "width": 0.2897,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Note that any alternating sum over the vertices of the triangle P QR will not be composable. This is because a triangle considered as an undirected graph is not bipartite and thus cannot be two-coloured.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.7273,
+            "y": 0.2767,
+            "width": 0.0766,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.7273,
+              "y": 0.2767,
+              "width": 0.0766,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synthetic-differential-geometry",
+    "name": "Synthetic Differential Geometry",
+    "aliases": [
+      "SDG"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Differential Geometry",
+      "Differential Forms",
+      "math.GM"
+    ],
+    "msc2020_codes": [
+      "58A03"
+    ],
+    "statement_summary": "A framework in which differential n-forms can be modeled directly as integrals over infinitesimal n-parallelotopes, allowing the higher-dimensional combinatorial FTC formula to motivate an extended exterior derivative that does not square to zero.",
+    "originators": [
+      "Anders Kock"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Referenced by B\u00e1r as the natural framework for developing extended differential forms with function primitives for n > 1.",
+    "related_entries": [
+      "Fundamental Theorem of Calculus in Higher Dimensions",
+      "Stokes\u2013Cartan Theorem"
+    ],
+    "source_paper_id": "2402.14564",
+    "source_paper_url": "https://arxiv.org/abs/2402.14564",
+    "primary_references": [
+      {
+        "citation_text": "[7] A. Kock. Synthetic Differential Geometry. Number 333 in London Mathematical Society Lecture Note Series. Cambridge University Press, Cambridge, 2nd edition, 2006.",
+        "authors": "A. Kock",
+        "year": 2006,
+        "title": "Synthetic Differential Geometry",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[8] A. Kock. Synthetic Geometry of Manifolds. Number 180 in Cambridge Tracts in Mathematics. Cambridge University Press, Cambridge, 2009.",
+        "authors": "A. Kock",
+        "year": 2009,
+        "title": "Synthetic Geometry of Manifolds",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2402.14564",
+      "arxiv": "2402.14564",
+      "file_path": "/home/peter/mathdb/data/downloads/2402.14564/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1176,
+        "y": 0.4768,
+        "width": 0.7651,
+        "height": 0.0547
+      },
+      "rects": [
+        {
+          "x": 0.3395,
+          "y": 0.4768,
+          "width": 0.5433,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.4939,
+          "width": 0.7651,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1176,
+          "y": 0.511,
+          "width": 0.7268,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "This new type of differential form is best studied within the framework of Synthetic Differential Geometry [8, 7], where it is possible to model the intuition that differential n-forms are integrals over infinitesimal n-parallelelotopes",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2403,
+            "y": 0.4939,
+            "width": 0.285,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.2403,
+              "y": 0.4939,
+              "width": 0.285,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Synthetic Differential Geometry"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4768,
+            "width": 0.0619,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.4768,
+              "width": 0.0619,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4939,
+            "width": 0.0968,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.4939,
+              "width": 0.0968,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.4939,
+            "width": 0.0968,
+            "height": 0.0205
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.4939,
+              "width": 0.0968,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "education_level": {
+          "page_number": 7,
+          "box": {
+            "x": 0.7172,
+            "y": 0.8244,
+            "width": 0.0855,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.7172,
+              "y": 0.8244,
+              "width": 0.0855,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "graduate"
+        }
+      }
+    }
+  }
+]

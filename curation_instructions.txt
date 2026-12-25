@@ -1,0 +1,113 @@
+# MathDB Shared Curation Instructions
+
+## 1. Strict Zero-Mock & Evidence Grounding Policy
+- Extract ONLY facts, statements, years, originators, resolutions, and citations that appear directly in the decomposed local text/tables of your assigned downloaded papers.
+- NEVER invent, recall from parametric memory, or fabricate theories, conjectures, years, DOIs, arXiv IDs, authors, or citations.
+- If a detail (e.g., `year_formulated`, `resolution_details`, `doi_or_arxiv`) is not stated in the source paper, set it to `null` (or `[]` for arrays).
+- NEVER extract from abstracts alone. Always decompose the full downloaded PDF and read the full extracted text, including the bibliography/References section.
+- Every single record MUST contain a valid `provenance` object pointing to a real workspace-relative file under `data/downloads/`.
+
+## 2. Exact Tool & Path Rules
+- `PROCESS_PAPER` script: `/home/peter/.gemini/config/plugins/scientific-literature/skills/paper_processing/scripts/process_paper.py`
+- Always run `process_paper.py` **synchronously in the foreground** (never backgrounded with `&`, `nohup`, or async polling):
+  ```bash
+  uv run /home/peter/.gemini/config/plugins/scientific-literature/skills/paper_processing/scripts/process_paper.py \
+    --paper_dir /home/peter/mathdb/data/downloads/<dirname> \
+    --output_dir /home/peter/mathdb/data/downloads/<dirname>/processed
+  ```
+- **NEVER open raw `.pdf` files with `read_file`.** Always read the extracted `<pdf_basename>.txt` inside `data/downloads/<dirname>/processed/`.
+- **ALWAYS read the per-paper `data/downloads/<dirname>/logs.json`** (NEVER read `data/downloads/logs.json`, which may describe another paper when downloads run in parallel).
+- First inspect `data/downloads/<dirname>/processed/paper_manifest.json`. If `pdfs[i].error` is set (fake/corrupt PDF) and no usable full text exists, write `[]` to `/home/peter/mathdb/curation_outputs/<dirname>.json` and move on to the next paper.
+
+## 3. Reading Strategy
+- Read `<pdf_basename>.txt` thoroughly in sequential chunks from start to finish using `read_file` with `StartLine`/`EndLine` (do NOT rely solely on grep).
+- Note the `--- PAGE N START ---` ... `--- PAGE N END ---` markers so every `provenance.page_number` is exact (1-indexed integer >= 1).
+- Also read the References/Bibliography section at the end of `<pdf_basename>.txt` so that `primary_references` entries are grounded in actual cited works (use exact authors, titles, years, and DOIs/arXiv IDs when printed in the paper; use `null` if omitted).
+- Extract ALL substantive named mathematical theories, theorems, conjectures, hypotheses, open problems, programs, principles, and axiom systems discussed in the paper. A survey or open-problem paper typically yields **8–30+ high-quality entries** — be thorough and do not stop after only 3–5 entries.
+- For very long papers (>1500 lines), read systematically in chunks covering every section plus the References section.
+
+## 4. Exact Record Schema (matches `/home/peter/mathdb/schema.json`)
+Each output file `/home/peter/mathdb/curation_outputs/<dirname>.json` must be a JSON array `[ ... ]` where every element has ALL 18 keys below:
+
+```json
+{
+  "entry_id": "<2-letter-code>-<kebab-case-name>",
+  "name": "Canonical Name",
+  "aliases": ["Alternate Name"],
+  "entry_type": "theory | theorem | conjecture | hypothesis | open_problem | program | principle | axiom_system",
+  "status": "open | proved | disproved | independent | partially_resolved | foundational_framework | conditional",
+  "era_tier": "foundations | classical | modern_framework | leading_open_question",
+  "primary_field": "<Exact domain string assigned to you>",
+  "subfields": ["Specific Subfield", "math.XX"],
+  "msc2020_codes": ["11M26"],
+  "statement_summary": "Concise, mathematically precise statement as presented in the source paper.",
+  "originators": ["Author Name"],
+  "year_formulated": 1859,
+  "resolution_details": "Major progress, proof/disproof details, or barriers reported in the source paper, or null.",
+  "related_entries": ["Related Theorem or Conjecture Name"],
+  "source_paper_id": "<canonical paper_id from assignment>",
+  "source_paper_url": "<url from assignment>",
+  "primary_references": [
+    {
+      "citation_text": "Verbatim or cleanly formatted citation from the paper's bibliography",
+      "authors": "Author(s) or null",
+      "year": 1859,
+      "title": "Title or null",
+      "doi_or_arxiv": "DOI/arXiv if printed in source, else null",
+      "role": "origin | proof | disproof | major_progress | survey | related"
+    }
+  ],
+  "provenance": {
+    "paper_id": "<canonical paper_id from assignment>",
+    "file_path": "data/downloads/<dirname>/<pdf_filename>",
+    "source_type": "pdf_text",
+    "type": "text",
+    "page_number": 4,
+    "target_text": "Exact verbatim 1-2 sentence quote from page 4 grounding the entry."
+  }
+}
+```
+
+### Valid Enum Values
+- `entry_type`: `"theory"`, `"theorem"`, `"conjecture"`, `"hypothesis"`, `"open_problem"`, `"program"`, `"principle"`, `"axiom_system"`
+- `status`: `"open"`, `"proved"`, `"disproved"`, `"independent"`, `"partially_resolved"`, `"foundational_framework"`, `"conditional"`
+- `era_tier`: `"foundations"`, `"classical"`, `"modern_framework"`, `"leading_open_question"`
+- `education_level`: `"primary"`, `"secondary"`, `"undergraduate"`, `"graduate"`, `"research_frontier"`
+  - `"primary"`: Elementary arithmetic, natural numbers, divisibility/primes/GCD, basic Euclidean shapes, Pythagorean theorem.
+  - `"secondary"`: High school algebra (quadratic formula, binomial theorem, polynomials, FTA), Euclidean geometry & parallel postulate, trigonometry, Euler's polyhedron formula, basic counting/pigeonhole principle.
+  - `"undergraduate"`: Core university math — calculus (FTC, MVT, IVT, Taylor, Green/Stokes/Divergence), real/complex analysis (Heine–Borel, Bolzano–Weierstrass, Cauchy integral/residue), linear algebra (Rank–Nullity, Spectral, SVD, Cayley–Hamilton, Jordan), abstract algebra (Lagrange, Sylow, Isomorphism, Galois, CRT), ODEs (Picard–Lindelöf, Fourier), probability/stats (Kolmogorov axioms, Bayes, LLN, CLT), point-set/algebraic topology basics (compactness, Brouwer), computability/logic (Cantor diagonal, Gödel completeness, Halting), graph theory basics (Euler circuits, Hall's marriage, Kuratowski).
+  - `"graduate"` / `"research_frontier"`: Advanced graduate theory and active research conjectures/open problems.
+- `primary_field` (use EXACTLY the string assigned to your subagent):
+  - `lo`: `"Foundations, Mathematical Logic & Set Theory"`
+  - `nt`: `"Number Theory & Arithmetic Geometry"`
+  - `al`: `"Algebra, Representation Theory & Category Theory"`
+  - `ag`: `"Algebraic & Complex Geometry"`
+  - `tp`: `"Topology & Geometry"`
+  - `an`: `"Real, Complex, Harmonic & Functional Analysis"`
+  - `de`: `"Differential Equations & Dynamical Systems"`
+  - `co`: `"Combinatorics, Graph Theory & Discrete Mathematics"`
+  - `pr`: `"Probability, Stochastic Analysis & Statistics"`
+  - `cs`: `"Theoretical Computer Science, Complexity & Information Theory"`
+  - `mp`: `"Mathematical Physics & Quantum Mathematics"`
+  - `ap`: `"Applied Mathematics, Optimization, Numerical Analysis & Game Theory"`
+- `primary_references[].role`: `"origin"`, `"proof"`, `"disproof"`, `"major_progress"`, `"survey"`, `"related"`
+- `provenance.source_type`: `"pdf_text"` or `"pdf_table"`
+- `provenance.type`: `"text"`
+
+### Provenance Rules
+- `provenance.file_path` MUST be **workspace-relative** starting with `data/downloads/<dirname>/<pdf_filename>` (NO leading `/home/peter/mathdb/`, NO `..`).
+- `provenance.page_number` MUST be an integer >= 1 matching the exact `--- PAGE N START ---` block in `<pdf_basename>.txt`.
+- `provenance.target_text` MUST be a verbatim quote copied from that page in `<pdf_basename>.txt` (at least 15 characters; 1–2 concise sentences).
+- `entry_id` MUST match `^(lo|nt|al|ag|tp|an|de|co|pr|cs|mp|ap)-[a-z0-9-]+$` with your assigned 2-letter prefix. Avoid duplicate `entry_id`s inside the same file.
+
+## 5. Self-Validation Before Finishing Each Paper
+After writing `/home/peter/mathdb/curation_outputs/<dirname>.json`, run a quick Python check confirming:
+1. Valid JSON list
+2. Every record has all 18 required keys and valid enum values
+3. `provenance.file_path` resolves to an existing file on disk under `/home/peter/mathdb/`
+4. `page_number` is an int >= 1 and `target_text` is non-empty
+
+## 6. Subagent Final Reply Format
+- **NEVER return raw JSON records in your chat reply.**
+- Return ONLY a concise multi-line confirmation summary, one line per assigned paper:
+  - `Curated <N> entries for <paper_id> -> curation_outputs/<dirname>.json`

@@ -1,0 +1,1917 @@
+[
+  {
+    "entry_id": "de-type-i-blowup-energy-equality-3d-ns",
+    "name": "Energy Equality for Type-I in Time Blowup of 3D Navier-Stokes Equations",
+    "aliases": [
+      "Theorem 1.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "Energy Equality",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Let (u, p) be a solution to the 3D incompressible Navier-Stokes initial value problem on R^3 with pressure p = R_i R_j(u_i u_j) that is regular on [-1, 0). If u experiences Type-I in time blowup (||u(t)||_{L^infty(R^3)} <= C / sqrt(-t)), then u preserves the energy equality on the closed interval [-1, 0], including the first blowup time t = 0.",
+    "originators": [
+      "Trevor M. Leslie",
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved in this paper by showing Type-I in time implies Type-I in space (u in L^infty M_{2,1} subset L^infty B^{-1}_{infty,infty}), then interpolating with L^2 H^1 to place u in the Onsager-critical class L^3 B^{1/3}_{3,3} subset OR.",
+    "related_entries": [
+      "Type-I in Time Implies Type-I in Space (Morrey Bound)",
+      "Onsager-Regular Class Local Energy Equality Criterion"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Marco Cannone. Ondelettes, paraproduits et Navier-Stokes. Diderot Editeur, Paris, 1995. With a preface by Yves Meyer.",
+        "authors": "Marco Cannone",
+        "year": 1995,
+        "title": "Ondelettes, paraproduits et Navier-Stokes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Roman Shvydkoy. A study of energy concentration and drain in incompressible fluids. Nonlinearity, 26(2):425\u2013436, 2013.",
+        "authors": "Roman Shvydkoy",
+        "year": 2013,
+        "title": "A study of energy concentration and drain in incompressible fluids",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.0908,
+        "y": 0.6268,
+        "width": 0.8187,
+        "height": 0.0554
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.6268,
+          "width": 0.8183,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6444,
+          "width": 0.8187,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.662,
+          "width": 0.8183,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Theorem 1.2. Let (u, p) be a solution to the Navier-Stokes initial value problem (1)\u2013(3) which satisfies (5) and is regular on the time interval [t0, t1) = [\u22121, 0). If u experiences Type-I in time blowup (8) at t = 0, then u still preserves the energy law on the closed interval [\u22121, 0] including the first blowup time.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.254,
+            "y": 0.5786,
+            "width": 0.6054,
+            "height": 0.0853
+          },
+          "rects": [
+            {
+              "x": 0.254,
+              "y": 0.5786,
+              "width": 0.1637,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4718,
+              "y": 0.5786,
+              "width": 0.0238,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4449,
+              "y": 0.628,
+              "width": 0.1159,
+              "height": 0.018
+            },
+            {
+              "x": 0.6794,
+              "y": 0.6454,
+              "width": 0.18,
+              "height": 0.0184
+            }
+          ],
+          "target_text": "Energy Equality for Type-I in Time Blowup of 3D Navier-Stokes Equations"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.0908,
+            "y": 0.6277,
+            "width": 0.0821,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.6277,
+              "width": 0.0821,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-onsager-conjecture-1949",
+    "name": "Onsager's Conjecture",
+    "aliases": [
+      "1/3 Smoothness Threshold for Energy Conservation"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "Turbulence",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Formulated in 1949 by Lars Onsager, the conjecture states that smoothness 1/3 is critical for the incompressible Euler equations: weak solutions of smoothness greater than 1/3 must conserve energy, whereas solutions with smoothness less than 1/3 need not conserve energy.",
+    "originators": [
+      "L. Onsager"
+    ],
+    "year_formulated": 1949,
+    "resolution_details": "Positive (energy conservation) direction proved by Constantin, E, and Titi [6] (1994) and refined by Duchon-Robert [8] (2000), Cheskidov et al. [4] (2008), and Shvydkoy [25] (2009). Negative (energy-dissipating) direction resolved by Isett [11] (2016) following De Lellis and Sz\u00e9kelyhidi [7].",
+    "related_entries": [
+      "Onsager-Regular Class Local Energy Equality Criterion"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "L. Onsager. Statistical hydrodynamics. Nuovo Cimento (9), 6(Supplemento, 2(Convegno Internazionale di Meccanica Statistica)):279\u2013287, 1949.",
+        "authors": "L. Onsager",
+        "year": 1949,
+        "title": "Statistical hydrodynamics",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Peter Constantin, Weinan E, and Edriss S. Titi. Onsager\u2019s conjecture on the energy conservation for solutions of Euler\u2019s equation. Comm. Math. Phys., 165(1):207\u2013209, 1994.",
+        "authors": "Peter Constantin, Weinan E, Edriss S. Titi",
+        "year": 1994,
+        "title": "Onsager\u2019s conjecture on the energy conservation for solutions of Euler\u2019s equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Phil Isett. A proof of onsager\u2019s conjecture. https://arxiv.org/abs/1608.08301.",
+        "authors": "Phil Isett",
+        "year": 2016,
+        "title": "A proof of onsager\u2019s conjecture",
+        "doi_or_arxiv": "1608.08301",
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Cheskidov, P. Constantin, S. Friedlander, and R. Shvydkoy. Energy conservation and Onsager\u2019s conjecture for the Euler equations. Nonlinearity, 21(6):1233\u20131252, 2008.",
+        "authors": "A. Cheskidov, P. Constantin, S. Friedlander, R. Shvydkoy",
+        "year": 2008,
+        "title": "Energy conservation and Onsager\u2019s conjecture for the Euler equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Camillo De Lellis and Laszl\u00f3 Sz\u00e9kelyhidi, Jr. High dimensionality and h-principle in PDE. Bull. Amer. Math. Soc. (N.S.), 54(2):247\u2013282, 2017.",
+        "authors": "Camillo De Lellis, Laszl\u00f3 Sz\u00e9kelyhidi, Jr.",
+        "year": 2017,
+        "title": "High dimensionality and h-principle in PDE",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.0908,
+        "y": 0.5885,
+        "width": 0.8183,
+        "height": 0.0714
+      },
+      "rects": [
+        {
+          "x": 0.7749,
+          "y": 0.5885,
+          "width": 0.1342,
+          "height": 0.0185
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6059,
+          "width": 0.8118,
+          "height": 0.0188
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6235,
+          "width": 0.8183,
+          "height": 0.0188
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6411,
+          "width": 0.335,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "This conjecture, formulated in 1949 by Lars Onsager [17], states that 1/3 is a critical smoothness in the sense that solutions to the Euler equations of smoothness greater than 1/3 must conserve energy, and that solutions with smoothness less than 1/3 might not.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.677,
+            "y": 0.5885,
+            "width": 0.0928,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.677,
+              "y": 0.5885,
+              "width": 0.0928,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5607,
+            "y": 0.835,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.5607,
+              "y": 0.835,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.0908,
+            "y": 0.6059,
+            "width": 0.8118,
+            "height": 0.054
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.606,
+              "width": 0.2969,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4313,
+              "y": 0.6059,
+              "width": 0.3637,
+              "height": 0.0188
+            },
+            {
+              "x": 0.8787,
+              "y": 0.6061,
+              "width": 0.0239,
+              "height": 0.0185
+            },
+            {
+              "x": 0.0908,
+              "y": 0.6235,
+              "width": 0.6727,
+              "height": 0.0188
+            },
+            {
+              "x": 0.0908,
+              "y": 0.6411,
+              "width": 0.2477,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3895,
+              "y": 0.6413,
+              "width": 0.0364,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Formulated in 1949 by Lars Onsager, the conjecture states that smoothness 1/3 is critical for the incompressible Euler equations: weak solutions of smoothness greater than 1/3 must conserve energy, whereas solutions with smoothness less than 1/3 need not conserve energy."
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2042,
+            "y": 0.6061,
+            "width": 0.0456,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.2042,
+              "y": 0.6061,
+              "width": 0.0456,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "1949"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-onsager-regular-class-local-energy-equality",
+    "name": "Onsager-Regular Class Local Energy Equality Criterion",
+    "aliases": [
+      "Lemma 2.1",
+      "OR Space Criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "Energy Equality",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a weak solution u to the incompressible Euler (or Navier-Stokes) equations belongs to the local Onsager-regular space OR(U x [-1, 0])\u2014defined via sigma f in L^3 and lim_{y->0} |y|^{-1} integral |sigma f(x+y,t) - sigma f(x,t)|^3 dx dt = 0\u2014then u satisfies the local energy equality on U, i.e., dE|_U = |u(0)|^2 dx|_U.",
+    "originators": [
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved in [25] (R. Shvydkoy, J. Math. Anal. Appl. 349(2), 2009, 583-595).",
+    "related_entries": [
+      "Onsager's Conjecture",
+      "Energy Measure and Concentration Dimension Framework"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Roman Shvydkoy. On the energy of inviscid singular flows. J. Math. Anal. Appl., 349(2):583\u2013595, 2009.",
+        "authors": "Roman Shvydkoy",
+        "year": 2009,
+        "title": "On the energy of inviscid singular flows",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.0908,
+        "y": 0.7556,
+        "width": 0.7974,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.7556,
+          "width": 0.7974,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7721,
+          "width": 0.1255,
+          "height": 0.0213
+        }
+      ],
+      "target_text": "Lemma 2.1. If u \u2208 OR(U \u00d7 [\u22121, 0]), U \u2282 \u2126, then the local energy equality holds on U, i.e. dE U = |u(0)| 2 dx U.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.0908,
+            "y": 0.367,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.367,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5988,
+            "y": 0.5794,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.5988,
+              "y": 0.5794,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2134,
+            "y": 0.7565,
+            "width": 0.0174,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.2134,
+              "y": 0.7565,
+              "width": 0.0174,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "If a weak solution u to the incompressible Euler (or Navier-Stokes) equations belongs to the local Onsager-regular space OR(U x [-1, 0])\u2014defined via sigma f in L^3 and lim_{y->0} |y|^{-1} integral |sigma f(x+y,t) - sigma f(x,t)|^3 dx dt = 0\u2014then u satisfies the local energy equality on U, i.e., dE|_U = |u(0)|^2 dx|_U."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-lions-ladyzhenskaya-l4-energy-equality",
+    "name": "Lions-Ladyzhenskaya L^4 L^4 Energy Equality Criterion",
+    "aliases": [
+      "L4L4 Criterion for 3D Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Any Leray-Hopf weak solution u to the 3D incompressible Navier-Stokes equations satisfying the additional integrability condition u in L^4(t0, T; L^4) satisfies the global energy equality on [t0, T]. (The paper notes this is also recoverable from the Onsager-regular criterion since L^4 L^4 intersect L^2 H^1 subset OR by interpolation.)",
+    "originators": [
+      "J. L. Lions",
+      "O. A. Ladyzenskaja",
+      "V. A. Solonnikov",
+      "N. N. Ural'ceva"
+    ],
+    "year_formulated": 1960,
+    "resolution_details": "Proved independently by Lions [15] (1960) and Ladyzenskaja et al. [13] (1968), with higher-dimensional improvements by Serrin [22] and Shinbrot [23].",
+    "related_entries": [
+      "Kukavica Pressure Criterion for 3D Navier-Stokes Energy Equality",
+      "Onsager-Regular Class Local Energy Equality Criterion"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "J. L. Lions. Sur la regularit\u00e9 et l\u2019unicit\u00e9 des solutions turbulentes des \u00e9quations de Navier Stokes. Rend. Sem. Mat. Univ. Padova, 30:16\u201323, 1960.",
+        "authors": "J. L. Lions",
+        "year": 1960,
+        "title": "Sur la regularit\u00e9 et l\u2019unicit\u00e9 des solutions turbulentes des \u00e9quations de Navier Stokes",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "O. A. Ladyzenskaja, V. A. Solonnikov, and N. N. Ural\u2019ceva. Linear and quasilinear equations of parabolic type. Translations of Mathematical Monographs, Vol. 23. AMS, 1968.",
+        "authors": "O. A. Ladyzenskaja, V. A. Solonnikov, N. N. Ural\u2019ceva",
+        "year": 1968,
+        "title": "Linear and quasilinear equations of parabolic type",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Marvin Shinbrot. The energy equation for the Navier-Stokes system. SIAM J. Math. Anal., 5:948\u2013954, 1974.",
+        "authors": "Marvin Shinbrot",
+        "year": 1974,
+        "title": "The energy equation for the Navier-Stokes system",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.0908,
+        "y": 0.7645,
+        "width": 0.8183,
+        "height": 0.0715
+      },
+      "rects": [
+        {
+          "x": 0.7826,
+          "y": 0.7645,
+          "width": 0.1265,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7821,
+          "width": 0.8183,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7976,
+          "width": 0.8183,
+          "height": 0.0213
+        },
+        {
+          "x": 0.0908,
+          "y": 0.8174,
+          "width": 0.1069,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Lions [15] and Ladyzhenskaja et al. [13] proved independently that such solutions satisfy the (global) energy equality under the additional assumption u \u2208 L 4 (t0, T; L 4 ) (see also [22], [23] for improvements in higher spatial dimensions).",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3122,
+            "y": 0.7646,
+            "width": 0.597,
+            "height": 0.0714
+          },
+          "rects": [
+            {
+              "x": 0.7826,
+              "y": 0.7646,
+              "width": 0.051,
+              "height": 0.0185
+            },
+            {
+              "x": 0.7812,
+              "y": 0.7822,
+              "width": 0.1279,
+              "height": 0.0186
+            },
+            {
+              "x": 0.3122,
+              "y": 0.8152,
+              "width": 0.1211,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Lions-Ladyzhenskaya L^4 L^4 Energy Equality Criterion"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2991,
+            "y": 0.7821,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2991,
+              "y": 0.7821,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kukavica-l2-pressure-energy-equality",
+    "name": "Kukavica Pressure Criterion for 3D Navier-Stokes Energy Equality",
+    "aliases": [
+      "L^2 L^2 Pressure Criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A Leray-Hopf weak solution of the 3D incompressible Navier-Stokes equations satisfies the energy equality under the weaker, dimensionally equivalent pressure assumption p in L^2(t0, T; L^2).",
+    "originators": [
+      "Igor Kukavica"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved in [12] (J. Dynam. Differential Equations 18(2), 2006, 461-482).",
+    "related_entries": [
+      "Lions-Ladyzhenskaya L^4 L^4 Energy Equality Criterion"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Igor Kukavica. Role of the pressure for validity of the energy equality for solutions of the Navier-Stokes equation. J. Dynam. Differential Equations, 18(2):461\u2013482, 2006.",
+        "authors": "Igor Kukavica",
+        "year": 2006,
+        "title": "Role of the pressure for validity of the energy equality for solutions of the Navier-Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.0908,
+        "y": 0.835,
+        "width": 0.8118,
+        "height": 0.0367
+      },
+      "rects": [
+        {
+          "x": 0.395,
+          "y": 0.835,
+          "width": 0.5076,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.8504,
+          "width": 0.3608,
+          "height": 0.0213
+        }
+      ],
+      "target_text": "Later, Kukavica [12] proved sufficiency of the weaker but dimensionally equivalent criterion p \u2208 L 2 (t0, T; L 2 ).",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6993,
+            "y": 0.4828,
+            "width": 0.0706,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.6993,
+              "y": 0.4828,
+              "width": 0.0706,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5607,
+            "y": 0.835,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.5607,
+              "y": 0.835,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4252,
+            "y": 0.8504,
+            "width": 0.0265,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.4252,
+              "y": 0.8504,
+              "width": 0.0265,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "A Leray-Hopf weak solution of the 3D incompressible Navier-Stokes equations satisfies the energy equality under the weaker, dimensionally equivalent pressure assumption p in L^2(t0, T; L^2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-caffarelli-kohn-nirenberg-partial-regularity",
+    "name": "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem",
+    "aliases": [
+      "CKN Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "Geometric Measure Theory",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For any suitable weak solution (u, p) of the 3D incompressible Navier-Stokes equations, the parabolic 1-dimensional Hausdorff measure of its singular set S_tilde is zero. In particular, on a single time slice t = 0, the Hausdorff dimensions of both the Onsager-singular set Sigma_ons and the concentration set Sigma are at most 1, implying concentration dimension D >= 1.",
+    "originators": [
+      "L. Caffarelli",
+      "R. Kohn",
+      "L. Nirenberg"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Proved in [1] (Comm. Pure Appl. Math. 35(6), 1982, 771-831).",
+    "related_entries": [
+      "Prodi-Serrin Regularity Criterion",
+      "Concentration Dimension Lower Bounds for 3D Navier-Stokes"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "L. Caffarelli, R. Kohn, and L. Nirenberg. Partial regularity of suitable weak solutions of the Navier-Stokes equations. Comm. Pure Appl. Math., 35(6):771\u2013831, 1982.",
+        "authors": "L. Caffarelli, R. Kohn, L. Nirenberg",
+        "year": 1982,
+        "title": "Partial regularity of suitable weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "G. Seregin and V. \u0160ver\u00e1k. Navier-Stokes equations with lower bounds on the pressure. Arch. Ration. Mech. Anal., 163(1):65\u201386, 2002.",
+        "authors": "G. Seregin, V. \u0160ver\u00e1k",
+        "year": 2002,
+        "title": "Navier-Stokes equations with lower bounds on the pressure",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.0908,
+        "y": 0.5295,
+        "width": 0.8193,
+        "height": 0.058
+      },
+      "rects": [
+        {
+          "x": 0.7541,
+          "y": 0.5295,
+          "width": 0.1551,
+          "height": 0.025
+        },
+        {
+          "x": 0.0908,
+          "y": 0.5477,
+          "width": 0.8193,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.5625,
+          "width": 0.3879,
+          "height": 0.025
+        }
+      ],
+      "target_text": "Since ue is suitable, the Caffarelli-Kohn-Nirenberg Theorem implies that the parabolic 1-dimensional Hausdorff measure of Se is 0, where Se is the set of singular points of ue.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3342,
+            "y": 0.5478,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3342,
+              "y": 0.5478,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-seregin-sverak-axi-symmetric-type-i",
+    "name": "Regularity of Axially Symmetric 3D Navier-Stokes Solutions with Type-I in Time Blowup",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Axially symmetric solutions of the 3D incompressible Navier-Stokes equations experiencing Type-I in time blowup (||u(t)||_{L^infty(R^3)} <= C / sqrt(t1 - t)) and satisfying natural technical assumptions are regular, and therefore satisfy the energy equality.",
+    "originators": [
+      "G. Seregin",
+      "V. \u0160ver\u00e1k"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved in [21] (Comm. Partial Differential Equations 34(1-3), 2009, 171-201).",
+    "related_entries": [
+      "Energy Equality for Type-I in Time Blowup of 3D Navier-Stokes Equations"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "G. Seregin and V. \u0160ver\u00e1k. On type I singularities of the local axi-symmetric solutions of the Navier-Stokes equations. Comm. Partial Differential Equations, 34(1-3):171\u2013201, 2009.",
+        "authors": "G. Seregin, V. \u0160ver\u00e1k",
+        "year": 2009,
+        "title": "On type I singularities of the local axi-symmetric solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.0908,
+        "y": 0.3308,
+        "width": 0.8183,
+        "height": 0.0539
+      },
+      "rects": [
+        {
+          "x": 0.1847,
+          "y": 0.3308,
+          "width": 0.7244,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.3484,
+          "width": 0.8183,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.3661,
+          "width": 0.3239,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "In fact, it is proved in [21] that axially symmetric solutions of the Navier-Stokes equations which experience Type-I in time blowup (and satisfy some natural technical assumptions) are regular, and therefore satisfy the energy equality.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3066,
+            "y": 0.0725,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3066,
+              "y": 0.0725,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2822,
+            "y": 0.3308,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2822,
+              "y": 0.3308,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-energy-measure-concentration-dimension",
+    "name": "Energy Measure and Concentration Dimension Framework",
+    "aliases": [
+      "Energy Measure",
+      "Concentration Dimension"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Geometric Measure Theory",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Quantifies potential failure of energy equality at the first blowup time t = 0 via the energy measure E, defined as the weak-* limit of |u(t)|^2 dx|_Omega as t -> 0^-. The nonnegative defect measure d theta = dE - |u(0)|^2 dx|_Omega separates failure into concentration (singular part d mu > 0) and oscillation (f > |u(0)|^2). Severity is measured by the lower local dimension d(x, E) = lim inf_{r->0} ln E(B_r(x)) / ln r and the concentration dimension D = inf{dim_H(S) : S compact, E(S) > 0}.",
+    "originators": [
+      "Roman Shvydkoy",
+      "Trevor M. Leslie"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Introduced in [26] (2013) and systematically developed in this paper (2017).",
+    "related_entries": [
+      "Onsager-Regular Class Local Energy Equality Criterion",
+      "Concentration Dimension Lower Bounds for Euler Equations"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Roman Shvydkoy. A study of energy concentration and drain in incompressible fluids. Nonlinearity, 26(2):425\u2013436, 2013.",
+        "authors": "Roman Shvydkoy",
+        "year": 2013,
+        "title": "A study of energy concentration and drain in incompressible fluids",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Pertti Mattila. Geometry of sets and measures in Euclidean spaces, volume 44 of Cambridge Studies in Advanced Mathematics. Cambridge University Press, Cambridge, 1995.",
+        "authors": "Pertti Mattila",
+        "year": 1995,
+        "title": "Geometry of sets and measures in Euclidean spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.0908,
+        "y": 0.8707,
+        "width": 0.8183,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.2602,
+          "y": 0.8707,
+          "width": 0.649,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.8883,
+          "width": 0.8183,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "The local dimension is a standard geometric measure theoretic quantity, see [16], while the concentration dimension was first introduced in [26], together with the energy measure itself.",
+      "fields": {
+        "entry_id": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1689,
+            "y": 0.8532,
+            "width": 0.6242,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.6224,
+              "y": 0.8532,
+              "width": 0.1707,
+              "height": 0.0186
+            },
+            {
+              "x": 0.616,
+              "y": 0.8708,
+              "width": 0.0716,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1689,
+              "y": 0.8883,
+              "width": 0.1996,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "de-energy-measure-concentration-dimension"
+        },
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1689,
+            "y": 0.8531,
+            "width": 0.6575,
+            "height": 0.0538
+          },
+          "rects": [
+            {
+              "x": 0.6224,
+              "y": 0.8531,
+              "width": 0.204,
+              "height": 0.0186
+            },
+            {
+              "x": 0.616,
+              "y": 0.8708,
+              "width": 0.0716,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1689,
+              "y": 0.8883,
+              "width": 0.1996,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "Energy Measure and Concentration Dimension Framework"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.0908,
+            "y": 0.7159,
+            "width": 0.71,
+            "height": 0.1126
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.7159,
+              "width": 0.71,
+              "height": 0.0201
+            },
+            {
+              "x": 0.1893,
+              "y": 0.7345,
+              "width": 0.0261,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5163,
+              "y": 0.7579,
+              "width": 0.1004,
+              "height": 0.0201
+            },
+            {
+              "x": 0.3761,
+              "y": 0.7681,
+              "width": 0.141,
+              "height": 0.0201
+            },
+            {
+              "x": 0.2865,
+              "y": 0.8083,
+              "width": 0.4269,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "Quantifies potential failure of energy equality at the first blowup time t = 0 via the energy measure E, defined as the weak-* limit of |u(t)|^2 dx|_Omega as t -> 0^-. The nonnegative defect measure d theta = dE - |u(0)|^2 dx|_Omega separates failure into concentration (singular part d mu > 0) and oscillation (f > |u(0)|^2). Severity is measured by the lower local dimension d(x, E) = lim inf_{r->0} ln E(B_r(x)) / ln r and the concentration dimension D = inf{dim_H(S) : S compact, E(S) > 0}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-chae-wolf-euler-no-atoms",
+    "name": "Chae-Wolf Non-Atomicity of Energy Measure for Type-I 3D Euler Blowup",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For Type-I blowup of the 3D Euler equations satisfying sup_{-1<t<0} (-t) ||grad u(t)||_{L^infty} < infinity, the energy measure has no atoms.",
+    "originators": [
+      "D. Chae",
+      "J. Wolf"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved in [3] (D. Chae and J. Wolf, 2017).",
+    "related_entries": [
+      "Energy Measure and Concentration Dimension Framework"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "D. Chae and J. Wolf. Energy concentrations and Type I blow-up for the 3D Euler equations. ArXiv e-prints, June 2017.",
+        "authors": "D. Chae, J. Wolf",
+        "year": 2017,
+        "title": "Energy concentrations and Type I blow-up for the 3D Euler equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.0908,
+        "y": 0.5619,
+        "width": 0.8183,
+        "height": 0.0934
+      },
+      "rects": [
+        {
+          "x": 0.7708,
+          "y": 0.5619,
+          "width": 0.1383,
+          "height": 0.0185
+        },
+        {
+          "x": 0.0908,
+          "y": 0.5794,
+          "width": 0.7743,
+          "height": 0.0186
+        },
+        {
+          "x": 0.3928,
+          "y": 0.6027,
+          "width": 0.1733,
+          "height": 0.0201
+        },
+        {
+          "x": 0.3817,
+          "y": 0.6185,
+          "width": 0.0577,
+          "height": 0.0146
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6366,
+          "width": 0.2755,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "In that paper, the authors consider Type-I blowup for the Euler equations, and it is proved that under the assumption sup \u22121<t<0 (\u2212t)k\u2207u(t)kL\u221e < \u221e, the energy measure has no atoms.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.0908,
+            "y": 0.5618,
+            "width": 0.3582,
+            "height": 0.0934
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.5618,
+              "width": 0.1243,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4002,
+              "y": 0.5795,
+              "width": 0.0489,
+              "height": 0.0185
+            },
+            {
+              "x": 0.2827,
+              "y": 0.6367,
+              "width": 0.0836,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "de-chae-wolf-euler-no-atoms"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.0908,
+            "y": 0.367,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.367,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5988,
+            "y": 0.5794,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.5988,
+              "y": 0.5794,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-uniform-local-energy-bound-euler-lp-lq",
+    "name": "Uniform Scale-Invariant Local Energy Bounds for Euler and 3D Navier-Stokes in L^{q,*} L^p",
+    "aliases": [
+      "Proposition 3.1",
+      "Proposition 4.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "Geometric Measure Theory",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a solution u to the n-dimensional Euler equations (or 3D Navier-Stokes equations) lies in L^{q,*}(-1,0; L^p(Omega)) for 3 <= p < infinity, or L^q(-1,0; L^infty(Omega)), with 2n/p + (2+n)/q <= n, then on any compact K subset Omega there exist R, C0 > 0 such that sup_{-r^alpha < t < 0, x0 in K} integral_{B_r(x0)} |u(x,t)|^2 dx <= C0 r^beta for all r in (0, R), where alpha = q/(q-1)*(1+n/p) and beta = q/(q-1)*(n - 2n/p - (2+n)/q). This implies d(x, E) >= beta and uniform boundedness of the upper beta-density of E.",
+    "originators": [
+      "Trevor M. Leslie",
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved by induction on scales in Section 3 (Proposition 3.1) for Euler and extended to 3D Navier-Stokes in Section 4 (Proposition 4.2).",
+    "related_entries": [
+      "Type-I in Time Implies Type-I in Space (Morrey Bound)",
+      "Energy Measure and Concentration Dimension Framework"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Vladimir Scheffer. The Navier-Stokes equations on a bounded domain. Comm. Math. Phys., 73(1):1\u201342, 1980.",
+        "authors": "Vladimir Scheffer",
+        "year": 1980,
+        "title": "The Navier-Stokes equations on a bounded domain",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.0908,
+        "y": 0.338,
+        "width": 0.8183,
+        "height": 0.0978
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.338,
+          "width": 0.8183,
+          "height": 0.0207
+        },
+        {
+          "x": 0.0908,
+          "y": 0.3551,
+          "width": 0.7976,
+          "height": 0.0218
+        },
+        {
+          "x": 0.0908,
+          "y": 0.3733,
+          "width": 0.2957,
+          "height": 0.0213
+        },
+        {
+          "x": 0.4288,
+          "y": 0.3968,
+          "width": 0.0995,
+          "height": 0.0185
+        },
+        {
+          "x": 0.0908,
+          "y": 0.4072,
+          "width": 0.0391,
+          "height": 0.0185
+        },
+        {
+          "x": 0.5498,
+          "y": 0.407,
+          "width": 0.0233,
+          "height": 0.0185
+        },
+        {
+          "x": 0.434,
+          "y": 0.4173,
+          "width": 0.0762,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Proposition 3.1. Let \u2126 \u2282 R n be an open domain and K \u2282 \u2126 a compact subset. Suppose u is a solution to the Euler equations satisfying u \u2208 L q,\u2217 (\u22121, 0; L p (\u2126)) with 3 \u2264 p < \u221e, or satisfying u \u2208 L q (\u22121, 0; L \u221e(\u2126)), and in both cases (17) 2n p + 2 + n q \u2264 n.",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.8321,
+            "y": 0.906,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.8321,
+              "y": 0.906,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.4562,
+            "y": 0.1077,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.4562,
+              "y": 0.1077,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-type-i-in-time-implies-type-i-in-space",
+    "name": "Type-I in Time Implies Type-I in Space (Uniform Morrey Bound)",
+    "aliases": [
+      "Proposition 3.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a solution u to the n-dimensional Euler equations (or 3D Navier-Stokes equations for 5/3 <= q <= 2) is regular on [-1, 0) and satisfies the power-law bound ||u(t)||_{L^infty} <= c0 |t|^{-1/q} with q >= (n+2)/n, then u belongs to the uniform Morrey space L^infty M_{2, n - 2/(q-1)}. For n = 3 and q = 2, this gives the sharp implication that Type-I in time blowup implies Type-I in space (u in L^infty M_{2,1}).",
+    "originators": [
+      "Trevor M. Leslie",
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved in Section 3.4 (Proposition 3.2) for Euler and Section 4 (Proposition 4.2) for 3D Navier-Stokes, removing the delta loss present in [26].",
+    "related_entries": [
+      "Energy Equality for Type-I in Time Blowup of 3D Navier-Stokes Equations"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Roman Shvydkoy. A study of energy concentration and drain in incompressible fluids. Nonlinearity, 26(2):425\u2013436, 2013.",
+        "authors": "Roman Shvydkoy",
+        "year": 2013,
+        "title": "A study of energy concentration and drain in incompressible fluids",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.0908,
+        "y": 0.6053,
+        "width": 0.8183,
+        "height": 0.0843
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.6053,
+          "width": 0.8183,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6217,
+          "width": 0.7733,
+          "height": 0.0219
+        },
+        {
+          "x": 0.3749,
+          "y": 0.6329,
+          "width": 0.0149,
+          "height": 0.014
+        },
+        {
+          "x": 0.4151,
+          "y": 0.6473,
+          "width": 0.025,
+          "height": 0.0392
+        },
+        {
+          "x": 0.6619,
+          "y": 0.6521,
+          "width": 0.0125,
+          "height": 0.0118
+        },
+        {
+          "x": 0.0908,
+          "y": 0.6582,
+          "width": 0.0391,
+          "height": 0.0185
+        },
+        {
+          "x": 0.3481,
+          "y": 0.658,
+          "width": 0.0353,
+          "height": 0.0185
+        },
+        {
+          "x": 0.4883,
+          "y": 0.6539,
+          "width": 0.1706,
+          "height": 0.0234
+        },
+        {
+          "x": 0.6543,
+          "y": 0.6601,
+          "width": 0.0278,
+          "height": 0.0118
+        },
+        {
+          "x": 0.3131,
+          "y": 0.6728,
+          "width": 0.1773,
+          "height": 0.0169
+        }
+      ],
+      "target_text": "Proposition 3.2. Suppose u is a solution to the Euler equation which is regular on [\u22121, 0) and satisfies the bound ku(t, \u00b7)kL\u221e \u2264 c0|t| \u22121/q , n+2 n \u2264 q. Then there exists a constant C = C(u, n, q) such that (19) sup \u22121<t<0, x0\u2208Rn Z |x\u2212x0|<r |u(x, t)| 2 dx \u2264 Crn\u2212 2 q\u22121 .",
+      "fields": {
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.4562,
+            "y": 0.1077,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.4562,
+              "y": 0.1077,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-prodi-serrin-criterion-ns",
+    "name": "Prodi-Serrin Regularity Criterion",
+    "aliases": [
+      "Prodi-Serrin Condition"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The scaling-invariant condition 3/p + 2/q <= 1 (corresponding to beta <= 2 in the local energy scaling of 3D Navier-Stokes) guarantees smoothness in spatial variables on the complement of the singular set and renders local energy blowup bounds superfluous.",
+    "originators": [
+      "James Serrin"
+    ],
+    "year_formulated": 1963,
+    "resolution_details": "Referenced in the paper as the classical criterion ensuring spatial C^infty regularity away from the Caffarelli-Kohn-Nirenberg singular set.",
+    "related_entries": [
+      "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem",
+      "Uniform Scale-Invariant Local Energy Bounds for Euler and 3D Navier-Stokes in L^{q,*} L^p"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "James Serrin. The initial value problem for the Navier-Stokes equations. In Nonlinear Problems (Proc. Sympos., Madison, Wis., 1962), pages 69\u201398. Univ. of Wisconsin Press, Madison, Wis., 1963.",
+        "authors": "James Serrin",
+        "year": 1963,
+        "title": "The initial value problem for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.0908,
+        "y": 0.2373,
+        "width": 0.8183,
+        "height": 0.0815
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.2373,
+          "width": 0.8183,
+          "height": 0.0186
+        },
+        {
+          "x": 0.0908,
+          "y": 0.2547,
+          "width": 0.2887,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3442,
+          "y": 0.2761,
+          "width": 0.0462,
+          "height": 0.0392
+        },
+        {
+          "x": 0.5105,
+          "y": 0.2761,
+          "width": 0.0469,
+          "height": 0.0392
+        },
+        {
+          "x": 0.404,
+          "y": 0.284,
+          "width": 0.0827,
+          "height": 0.022
+        },
+        {
+          "x": 0.571,
+          "y": 0.284,
+          "width": 0.0877,
+          "height": 0.022
+        },
+        {
+          "x": 0.3433,
+          "y": 0.2962,
+          "width": 0.0226,
+          "height": 0.0193
+        },
+        {
+          "x": 0.5088,
+          "y": 0.2971,
+          "width": 0.0152,
+          "height": 0.0185
+        },
+        {
+          "x": 0.3762,
+          "y": 0.3038,
+          "width": 0.029,
+          "height": 0.015
+        },
+        {
+          "x": 0.5433,
+          "y": 0.3038,
+          "width": 0.029,
+          "height": 0.015
+        }
+      ],
+      "target_text": "The negation of this inequality is precisely the Prodi-Serrin condition. Therefore we may assume without loss of generality that \u03b2 > 2, so that C r 2 Z Q2r |u| 2 dx d\u03c4 \u2264 C r \u03b2 Z Q2r |u| 2 dx d\u03c4."
+    }
+  },
+  {
+    "entry_id": "de-concentration-dimension-bound-euler",
+    "name": "Concentration Dimension Lower Bounds for Euler Equations",
+    "aliases": [
+      "Theorem 5.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Geometric Measure Theory",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "If a solution u to the n-dimensional Euler equations belongs to L^q L^p(Omega) with 2n/p + (2+n)/q <= n, then E(S) = 0 for every set S subset Omega of finite d-dimensional Hausdorff measure whenever d <= n - (2/q)/(1 - 2/p - 1/q) (for q <= p <= infinity, q < infinity), or with strict inequality for 3 <= p < q < infinity, or d < n for q = infinity, p > 2. This strictly improves upon the covering bound D >= beta whenever p < infinity and beta > 0.",
+    "originators": [
+      "Trevor M. Leslie",
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved in Section 5.1 (Theorem 5.1) by optimizing time scaling in the local energy inequality over an entire cover of S, adapting methods of [14].",
+    "related_entries": [
+      "Concentration Dimension Lower Bounds for 3D Navier-Stokes",
+      "Energy Measure and Concentration Dimension Framework"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Trevor M. Leslie and Roman Shvydkoy. Conditions implying energy equality for weak solutions of the Navier-Stokes equations. SIAM J. Math. Anal., 50(1):870\u2013890, 2018.",
+        "authors": "Trevor M. Leslie, Roman Shvydkoy",
+        "year": 2018,
+        "title": "Conditions implying energy equality for weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.0908,
+        "y": 0.7473,
+        "width": 0.8212,
+        "height": 0.0378
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.7473,
+          "width": 0.8212,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7649,
+          "width": 0.6348,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Then E(S) = 0 for every S \u2282 \u2126 with finite d-dimensional Hausdorff measure. In particular, if dimH(\u03a3ons) satisfies (49), then u satisfies the local energy equality on [\u22121, 0].",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.0908,
+            "y": 0.6032,
+            "width": 0.0821,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.6032,
+              "width": 0.0821,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-concentration-dimension-bound-3d-ns",
+    "name": "Concentration Dimension Lower Bounds for 3D Navier-Stokes Equations",
+    "aliases": [
+      "Theorem 5.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Geometric Measure Theory",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For a Leray-Hopf solution u to the 3D Navier-Stokes equations in L^q L^p(Omega), defines a piecewise threshold dimension f(p, q) over five regions I\u2013V of (p, q)-space such that E(S) = 0 for every S with finite d-dimensional Hausdorff measure whenever d <= f(p, q) in region I (or d < f(p, q) in regions II\u2013V). In regions IV and V, f(p, q) = 3, yielding D = 3 and (in region V, via the Caffarelli-Kohn-Nirenberg bound dim_H(Sigma_ons) <= 1) automatic local energy equality.",
+    "originators": [
+      "Trevor M. Leslie",
+      "Roman Shvydkoy"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Proved in Section 5.2 (Theorem 5.4) of this paper.",
+    "related_entries": [
+      "Concentration Dimension Lower Bounds for Euler Equations",
+      "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem"
+    ],
+    "source_paper_id": "1705.04420",
+    "source_paper_url": "https://arxiv.org/abs/1705.04420",
+    "primary_references": [
+      {
+        "citation_text": "Trevor M. Leslie and Roman Shvydkoy. Conditions implying energy equality for weak solutions of the Navier-Stokes equations. SIAM J. Math. Anal., 50(1):870\u2013890, 2018.",
+        "authors": "Trevor M. Leslie, Roman Shvydkoy",
+        "year": 2018,
+        "title": "Conditions implying energy equality for weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "L. Caffarelli, R. Kohn, and L. Nirenberg. Partial regularity of suitable weak solutions of the Navier-Stokes equations. Comm. Pure Appl. Math., 35(6):771\u2013831, 1982.",
+        "authors": "L. Caffarelli, R. Kohn, L. Nirenberg",
+        "year": 1982,
+        "title": "Partial regularity of suitable weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1705.04420",
+      "arxiv": "1705.04420",
+      "file_path": "/home/peter/mathdb/data/downloads/1705.04420/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.0908,
+        "y": 0.6938,
+        "width": 0.7603,
+        "height": 0.0979
+      },
+      "rects": [
+        {
+          "x": 0.0908,
+          "y": 0.6938,
+          "width": 0.7603,
+          "height": 0.0213
+        },
+        {
+          "x": 0.3376,
+          "y": 0.7207,
+          "width": 0.1937,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7343,
+          "width": 0.0391,
+          "height": 0.0185
+        },
+        {
+          "x": 0.3379,
+          "y": 0.7436,
+          "width": 0.3246,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7715,
+          "width": 0.6746,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Theorem 5.4. Suppose u \u2208 L qL p (\u2126) for some (p, q) satisfying (17), and suppose d \u2265 0 satisfies d \u2264 f(p, q), (p, q) \u2208 I d < f(p, q), (p, q) \u2208 II \u222a III \u222a IV \u222a V. (59) Then E(S) = 0 for every S \u2282 \u2126 with finite d-dimensional Hausdorff measure.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.0908,
+            "y": 0.6958,
+            "width": 0.0821,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.0908,
+              "y": 0.6958,
+              "width": 0.0821,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

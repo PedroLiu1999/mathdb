@@ -1,0 +1,2106 @@
+[
+  {
+    "entry_id": "ap-compressive-sensing-theory",
+    "name": "Compressive Sensing (l_0-Minimization Framework)",
+    "aliases": [
+      "Compressed sensing",
+      "Sparse sampling"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Signal Processing",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20",
+      "90C90"
+    ],
+    "statement_summary": "A signal acquisition and recovery framework that reconstructs a sparse or compressible signal x in R^N from far fewer linear measurements y = Ax (A in R^{m x N}, m << N) than required by the Nyquist-Shannon sampling theorem, formulated canonically as min ||x||_0 subject to Ax = y. Although l_0-minimization is NP-hard, convex/nonconvex relaxations and greedy algorithms enable tractable exact or stable recovery under structural assumptions on A.",
+    "originators": [
+      "Emmanuel J. Cand\u00e8s",
+      "Terence Tao",
+      "David L. Donoho",
+      "Justin Romberg"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Surveyed extensively in Foucart and Rauhut (2013) and Eldar and Kutyniok (2012), with extensions to noisy, 1-bit/quantized, matrix-uncertainty, nonlinear, and binary/discrete compressive sensing.",
+    "related_entries": [
+      "Exact Recovery of Basis Pursuit via Mutual Coherence (Theorem 3.1)",
+      "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)",
+      "Null Space Property (NSP) Characterization of Basis Pursuit (Theorem 3.3)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Emmanuel J Candes and Terence Tao. Decoding by linear programming. arXiv preprint math/0502327, 2005.",
+        "authors": "Emmanuel J. Cand\u00e8s, Terence Tao",
+        "year": 2005,
+        "title": "Decoding by linear programming",
+        "doi_or_arxiv": "math/0502327",
+        "role": "origin"
+      },
+      {
+        "citation_text": "Emmanuel J Candes et al. Compressive sampling. In Proceedings of the international congress of mathematicians, volume 3, pages 1433\u20131452. Madrid, Spain, 2006.",
+        "authors": "Emmanuel J. Cand\u00e8s",
+        "year": 2006,
+        "title": "Compressive sampling",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Simon Foucart and Holger Rauhut. A Mathematical Introduction to Compressive Sensing. Springer, 2013.",
+        "authors": "Simon Foucart, Holger Rauhut",
+        "year": 2013,
+        "title": "A Mathematical Introduction to Compressive Sensing",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Yonina C Eldar and Gitta Kutyniok. Compressed sensing: theory and applications. Cambridge University Press, 2012.",
+        "authors": "Yonina C. Eldar, Gitta Kutyniok",
+        "year": 2012,
+        "title": "Compressed sensing: theory and applications",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.0912,
+        "y": 0.8224,
+        "width": 0.8168,
+        "height": 0.0526
+      },
+      "rects": [
+        {
+          "x": 0.1189,
+          "y": 0.8224,
+          "width": 0.7833,
+          "height": 0.0176
+        },
+        {
+          "x": 0.0912,
+          "y": 0.8377,
+          "width": 0.8168,
+          "height": 0.0205
+        },
+        {
+          "x": 0.0912,
+          "y": 0.8578,
+          "width": 0.0635,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "The original problem of compressive sensing aims to recover a sparse signal x from a linear measurement vector y = Ax, where A \u2208 R^{m\u00d7N} (with m \u226a N) is the so called measurement, coding or design matrix."
+    }
+  },
+  {
+    "entry_id": "ap-basis-pursuit-equivalence-coherence",
+    "name": "Exact Recovery of Basis Pursuit via Mutual Coherence (Theorem 3.1)",
+    "aliases": [
+      "Mutual coherence recovery bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C05",
+      "94A20"
+    ],
+    "statement_summary": "For a measurement matrix A in R^{m x N} with mutual coherence mu(A) = max_{i != j} |<A_i, A_j>| / (||A_i||_2 ||A_j||_2), if ||x||_0 < 0.5(1 + mu(A)^{-1}), then Basis Pursuit (min ||x||_1 subject to Ax = y) and l_0-minimization uniquely recover the same signal x.",
+    "originators": [
+      "Michael Elad",
+      "Alfred M. Bruckstein",
+      "David L. Donoho"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "Later improved via the restricted isometry property (RIP), since delta_2 = mu(A) and RIP bounds permit less sparse signals.",
+    "related_entries": [
+      "Compressive Sensing (l_0-Minimization Framework)",
+      "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Michael Elad and Alfred M Bruckstein. A generalized uncertainty principle and sparse representation in pairs of bases. IEEE Transactions on Information Theory, 48(9):2558\u20132567, Sep. 2002.",
+        "authors": "Michael Elad, Alfred M. Bruckstein",
+        "year": 2002,
+        "title": "A generalized uncertainty principle and sparse representation in pairs of bases",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "David Leigh Donoho and Michael Elad. Optimally sparse representation in general (nonorthogonal) dictionaries via l1 minimization. Proceedings of the National Academy of Sciences, 100(5):2197\u20132202, 2003.",
+        "authors": "David L. Donoho, Michael Elad",
+        "year": 2003,
+        "title": "Optimally sparse representation in general (nonorthogonal) dictionaries via l1 minimization",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.0912,
+        "y": 0.6942,
+        "width": 0.8173,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.6942,
+          "width": 0.8173,
+          "height": 0.0216
+        },
+        {
+          "x": 0.0912,
+          "y": 0.7148,
+          "width": 0.1028,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Theorem 3.1. [52] Assume that kxk0 < 0.5(1 + \u00b5(A)\u22121). Then, problems CS and BP uniquely obtain the signal x.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.0912,
+            "y": 0.6972,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.6972,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-restricted-isometry-property-bp",
+    "name": "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)",
+    "aliases": [
+      "RIP",
+      "Sharp RIP bound for Basis Pursuit"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20",
+      "90C05"
+    ],
+    "statement_summary": "A matrix A satisfies the restricted isometry property (RIP) of order s with constant delta_s in (0,1) if (1 - delta_s)||x||_2^2 <= ||Ax||_2^2 <= (1 + delta_s)||x||_2^2 for all s-sparse x. Basis Pursuit uniquely recovers every s-sparse solution of CS if delta_{2s} < 0.4931 (Mo-Li 2011), and also if delta_s < 1/3, which is sharp (Cai-Zhang 2013).",
+    "originators": [
+      "Qun Mo",
+      "Song Li",
+      "Tianwen Tony Cai",
+      "Anru Zhang"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Checking RIP constants is computationally intractable (Tillmann-Pfetsch 2013), motivating random measurement matrices that satisfy RIP with high probability.",
+    "related_entries": [
+      "High-Probability RIP for Random Gaussian and Bernoulli Matrices",
+      "Null Space Property (NSP) Characterization of Basis Pursuit (Theorem 3.3)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Qun Mo and Song Li. New bounds on the restricted isometry constant \u03b42k. Applied and Computational Harmonic Analysis, 31(3):460\u2013468, 2011.",
+        "authors": "Qun Mo, Song Li",
+        "year": 2011,
+        "title": "New bounds on the restricted isometry constant \u03b42k",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Tianwen Tony Cai and Anru Zhang. Sharp rip bound for sparse signal and low-rank matrix recovery. Applied and Computational Harmonic Analysis, 35(1):74\u201393, 2013.",
+        "authors": "Tianwen Tony Cai, Anru Zhang",
+        "year": 2013,
+        "title": "Sharp rip bound for sparse signal and low-rank matrix recovery",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Andreas M Tillmann and Marc E Pfetsch. The computational complexity of the restricted isometry property, the nullspace property, and related concepts in compressed sensing. IEEE Transactions on Information Theory, 60(2):1248\u20131259, 2013.",
+        "authors": "Andreas M. Tillmann, Marc E. Pfetsch",
+        "year": 2013,
+        "title": "The computational complexity of the restricted isometry property, the nullspace property, and related concepts in compressed sensing",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.0912,
+        "y": 0.1944,
+        "width": 0.7951,
+        "height": 0.0194
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.1944,
+          "width": 0.7951,
+          "height": 0.0194
+        }
+      ],
+      "target_text": "Theorem 3.2. [81] Problems CS and BP uniquely obtain the same s-sparse solution if \u03b42s < 0.4931.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.0912,
+            "y": 0.1952,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.1952,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-rip-random-matrices-concentration",
+    "name": "High-Probability RIP for Random Gaussian and Bernoulli Matrices",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Random Matrix Theory",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "60B20",
+      "94A20"
+    ],
+    "statement_summary": "An m x N random matrix with independent Gaussian or Bernoulli entries satisfies the restricted isometry property delta_s <= delta with high probability whenever m >= C delta^{-2} s ln(eN/s) for a universal constant C > 0, scaling linearly in sparsity s (compared to m >= c s^2 for coherence-based deterministic constructions).",
+    "originators": [
+      "Richard Baraniuk",
+      "Mark Davenport",
+      "Ronald DeVore",
+      "Michael Wakin"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved via a simple covering argument combined with Johnson-Lindenstrauss concentration in Baraniuk-Davenport-DeVore-Wakin (2008).",
+    "related_entries": [
+      "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Richard Baraniuk, Mark Davenport, Ronald DeVore, and Michael Wakin. A simple proof of the restricted isometry property for random matrices. Constructive Approximation, 28(3):253\u2013263, 2008.",
+        "authors": "Richard Baraniuk, Mark Davenport, Ronald DeVore, Michael Wakin",
+        "year": 2008,
+        "title": "A simple proof of the restricted isometry property for random matrices",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.0912,
+        "y": 0.3117,
+        "width": 0.8165,
+        "height": 0.0565
+      },
+      "rects": [
+        {
+          "x": 0.8845,
+          "y": 0.3117,
+          "width": 0.0229,
+          "height": 0.0173
+        },
+        {
+          "x": 0.0912,
+          "y": 0.3291,
+          "width": 0.8165,
+          "height": 0.0176
+        },
+        {
+          "x": 0.0912,
+          "y": 0.344,
+          "width": 0.4106,
+          "height": 0.0215
+        },
+        {
+          "x": 0.4832,
+          "y": 0.3542,
+          "width": 0.0129,
+          "height": 0.014
+        }
+      ],
+      "target_text": "In fact, for an m \u00d7 N random matrix, where each entry is independently drawn from Gaussian or Bernoulli distributions, we have \u03b4s \u2264 \u03b4 for m \u2265 C\u03b4\u22122 s ln(eN/s)",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.0912,
+            "y": 0.2939,
+            "width": 0.8164,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.5943,
+              "y": 0.2941,
+              "width": 0.1418,
+              "height": 0.0173
+            },
+            {
+              "x": 0.7963,
+              "y": 0.2939,
+              "width": 0.1113,
+              "height": 0.0174
+            },
+            {
+              "x": 0.0912,
+              "y": 0.3117,
+              "width": 0.0825,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "High-Probability RIP for Random Gaussian and Bernoulli Matrices"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.0912,
+            "y": 0.1952,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.1952,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-null-space-property-theorem",
+    "name": "Null Space Property (NSP) Characterization of Basis Pursuit (Theorem 3.3)",
+    "aliases": [
+      "NSP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C05",
+      "94A20"
+    ],
+    "statement_summary": "A matrix A in R^{m x N} has the null space property (NSP) of order s if ||v_S||_1 < ||v_{S^c}||_1 for all v in Ker(A) \\ {0} and all S subset [N] with |S| <= s. Every s-sparse vector x is the unique solution to Basis Pursuit with y = Ax if and only if A satisfies the NSP of order s. Moreover, NSP is invariant under left-multiplication by any nonsingular preconditioning matrix P.",
+    "originators": [
+      "Simon Foucart",
+      "Holger Rauhut"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Provides a necessary and sufficient uniform recovery condition for Basis Pursuit.",
+    "related_entries": [
+      "Range Space Property (RSP) Characterization of Basis Pursuit (Theorem 3.4)",
+      "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Simon Foucart and Holger Rauhut. A Mathematical Introduction to Compressive Sensing. Springer, 2013.",
+        "authors": "Simon Foucart, Holger Rauhut",
+        "year": 2013,
+        "title": "A Mathematical Introduction to Compressive Sensing",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Alexandre d'Aspremont and Laurent El Ghaoui. Testing the nullspace property using semidefinite programming. Mathematical programming, 127(1):123\u2013144, 2011.",
+        "authors": "Alexandre d'Aspremont, Laurent El Ghaoui",
+        "year": 2011,
+        "title": "Testing the nullspace property using semidefinite programming",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.0912,
+        "y": 0.7289,
+        "width": 0.8172,
+        "height": 0.0358
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.7289,
+          "width": 0.8172,
+          "height": 0.0188
+        },
+        {
+          "x": 0.0912,
+          "y": 0.747,
+          "width": 0.3898,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 3.3. [61] Every s-sparse vector x is the unique solution to BP with y = Ax if and only the measurement matrix A holds the NSP of order s.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.0912,
+            "y": 0.7297,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.7297,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-range-space-property-theorem",
+    "name": "Range Space Property (RSP) Characterization of Basis Pursuit (Theorem 3.4)",
+    "aliases": [
+      "RSP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C05",
+      "94A20"
+    ],
+    "statement_summary": "A^T has the range space property (RSP) of order s if for any disjoint S_1, S_2 subset [N] with |S_1| + |S_2| <= s, there exists eta in R(A^T) with eta_i = 1 on S_1, eta_i = -1 on S_2, and ||eta_{(S_1 U S_2)^c}||_infty < 1. Every s-sparse vector x is exactly recovered by Basis Pursuit if and only if A^T has the RSP of order s.",
+    "originators": [
+      "Yun-Bin Zhao"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Implied by s < 0.5(1 + mu(A)^{-1}), delta_{2s}(A) < sqrt(2) - 1, or NSP of order 2s.",
+    "related_entries": [
+      "Null Space Property (NSP) Characterization of Basis Pursuit (Theorem 3.3)",
+      "Nonnegative Basis Pursuit Exact Recovery Characterization (Theorem 3.10)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Yun-Bin Zhao. Rsp-based analysis for sparsest and least l1-norm solutions to underdetermined linear systems. IEEE Transactions on Signal Processing, 61(22):5777\u20135788, 2013.",
+        "authors": "Yun-Bin Zhao",
+        "year": 2013,
+        "title": "Rsp-based analysis for sparsest and least l1-norm solutions to underdetermined linear systems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.0912,
+        "y": 0.0955,
+        "width": 0.8179,
+        "height": 0.0358
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.0955,
+          "width": 0.8179,
+          "height": 0.0188
+        },
+        {
+          "x": 0.0912,
+          "y": 0.1114,
+          "width": 0.2766,
+          "height": 0.0198
+        }
+      ],
+      "target_text": "Theorem 3.4. [152] Every s-sparse vector x is exactly recovered by the problem BP with y = Ax if and only if AT has the RSP of order s.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.0912,
+            "y": 0.0963,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.0963,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-qcbp-robust-recovery-rip",
+    "name": "Robust Sparse Recovery via Quadratically Constrained Basis Pursuit (Theorem 3.5)",
+    "aliases": [
+      "QCBP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C25",
+      "94A20"
+    ],
+    "statement_summary": "For any x in R^N and matrix A in R^{m x N} with delta_{2s} < 4/sqrt(41) \u2248 0.6246, every minimizer x^* of QCBP (min ||x||_1 subject to ||Ax - y||_2 <= eta) satisfies ||x^* - x||_2 <= C s^{-1/2} sigma_s(x)_1 + D eta for constants C, D > 0.",
+    "originators": [
+      "Simon Foucart",
+      "Holger Rauhut"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Guarantees both stability with respect to compressibility sigma_s(x)_1 and robustness with respect to measurement noise eta.",
+    "related_entries": [
+      "Restricted Isometry Property (RIP) and Basis Pursuit Exact Recovery (Theorem 3.2)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Simon Foucart and Holger Rauhut. A Mathematical Introduction to Compressive Sensing. Springer, 2013.",
+        "authors": "Simon Foucart, Holger Rauhut",
+        "year": 2013,
+        "title": "A Mathematical Introduction to Compressive Sensing",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.0912,
+        "y": 0.2904,
+        "width": 0.8176,
+        "height": 0.0407
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.2904,
+          "width": 0.8176,
+          "height": 0.0211
+        },
+        {
+          "x": 0.0912,
+          "y": 0.3097,
+          "width": 0.5101,
+          "height": 0.0194
+        },
+        {
+          "x": 0.5412,
+          "y": 0.3171,
+          "width": 0.0135,
+          "height": 0.014
+        }
+      ],
+      "target_text": "Theorem 3.5. [61] Given x \u2208 R^N and a matrix A \u2208 R^{m\u00d7N} such that \u03b42s < 4/\u221a41 \u2248 0.6246, every minimizer x\u2217 of QCBP satisfies kx\u2217 \u2212 xk2 \u2264 Cs\u22121/2\u03c3s(x)1 + D\u03b7",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.0912,
+            "y": 0.2929,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.2929,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lasso-support-recovery",
+    "name": "LASSO Support Recovery under Irrepresentable Condition (Theorem 3.6)",
+    "aliases": [
+      "LASSO",
+      "Least Absolute Shrinkage and Selection Operator"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "High-Dimensional Statistics",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "62J07",
+      "90C25"
+    ],
+    "statement_summary": "For y = Ax + e with support S (|S| <= s) and zero-mean additive noise e, if A satisfies ||A_{S^c}^T A_S (A_S^T A_S)^{-1}||_infty < 1, lambda_min(A_S^T A_S) > m, and max_{j in S^c} ||A_j||_2 <= sqrt(m) under scaling conditions on N, s, and min_{i in S} x_i, then LASSO (min (1/2)||y - Ax||_2^2 + lambda ||x||_1) with lambda = m^{(1-delta)/2} recovers the exact sparsity pattern S with probability 1 - exp(-c m^delta).",
+    "originators": [
+      "Robert Tibshirani",
+      "Martin J. Wainwright"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "LASSO was introduced by Tibshirani (1996); sharp support recovery thresholds for deterministic and random matrices (m > 2 s ln(N - s)) were proved by Wainwright (2009).",
+    "related_entries": [
+      "Dantzig Selector Error Bound via Restricted Orthogonality and RSP (Theorem 3.7)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Robert Tibshirani. Regression shrinkage and selection via the lasso. Journal of the Royal Statistical Society: Series B (Methodological), 58(1):267\u2013288, 1996.",
+        "authors": "Robert Tibshirani",
+        "year": 1996,
+        "title": "Regression shrinkage and selection via the lasso",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Martin J. Wainwright. Sharp thresholds for high-dimensional and noisy sparsity recovery using l1-constrained quadratic programming (lasso). IEEE transactions on information theory, 55(5):2183\u20132202, 2009.",
+        "authors": "Martin J. Wainwright",
+        "year": 2009,
+        "title": "Sharp thresholds for high-dimensional and noisy sparsity recovery using l1-constrained quadratic programming (lasso)",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.0912,
+        "y": 0.5374,
+        "width": 0.8175,
+        "height": 0.0405
+      },
+      "rects": [
+        {
+          "x": 0.5295,
+          "y": 0.5374,
+          "width": 0.0274,
+          "height": 0.0119
+        },
+        {
+          "x": 0.4452,
+          "y": 0.5429,
+          "width": 0.1909,
+          "height": 0.0173
+        },
+        {
+          "x": 0.7489,
+          "y": 0.5427,
+          "width": 0.1598,
+          "height": 0.0174
+        },
+        {
+          "x": 0.0912,
+          "y": 0.5579,
+          "width": 0.6577,
+          "height": 0.02
+        }
+      ],
+      "target_text": "For \u03bb = m^{(1\u2212\u03b4)/2} such that \u03b4 \u2208 (\u03b3, \u03b2 \u2212\u03b1), the LASSO problem recovers the sparsity pattern S with probability 1 \u2212 exp(\u2212cm^\u03b4) for a constant c > 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.544,
+            "y": 0.1753,
+            "width": 0.0699,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.544,
+              "y": 0.1753,
+              "width": 0.0699,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.0912,
+            "y": 0.5429,
+            "width": 0.4823,
+            "height": 0.035
+          },
+          "rects": [
+            {
+              "x": 0.2311,
+              "y": 0.5429,
+              "width": 0.062,
+              "height": 0.0173
+            },
+            {
+              "x": 0.0912,
+              "y": 0.5579,
+              "width": 0.4823,
+              "height": 0.02
+            }
+          ],
+          "target_text": "For y = Ax + e with support S (|S| <= s) and zero-mean additive noise e, if A satisfies ||A_{S^c}^T A_S (A_S^T A_S)^{-1}||_infty < 1, lambda_min(A_S^T A_S) > m, and max_{j in S^c} ||A_j||_2 <= sqrt(m) under scaling conditions on N, s, and min_{i in S} x_i, then LASSO (min (1/2)||y - Ax||_2^2 + lambda ||x||_1) with lambda = m^{(1-delta)/2} recovers the exact sparsity pattern S with probability 1 - exp(-c m^delta)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-dantzig-selector-recovery",
+    "name": "Dantzig Selector Error Bound via Restricted Orthogonality and RSP (Theorem 3.7)",
+    "aliases": [
+      "Dantzig Selector",
+      "DS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "High-Dimensional Statistics",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "62J05",
+      "90C05"
+    ],
+    "statement_summary": "The Dantzig Selector (min ||x||_1 subject to ||A^T(Ax - y)||_infty <= sigma) reduces to linear programming. Under delta_{1.5s} + theta_{s, 1.5s} < 1 (Cai-Xu-Zhang 2009) or when A^T satisfies RSP of order k (Zhao 2018), any optimal solution x^* satisfies explicit l_2 error bounds in terms of sigma_k(x)_1, sigma, and ||A^T(Ax - y)||_infty.",
+    "originators": [
+      "Emmanuel J. Cand\u00e8s",
+      "Terence Tao",
+      "Yun-Bin Zhao"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Introduced by Cand\u00e8s and Tao (2007); restricted orthogonality bound by Cai-Xu-Zhang (2009); RSP-based bound in Zhao (2018, Corollary 5.6.1).",
+    "related_entries": [
+      "LASSO Support Recovery under Irrepresentable Condition (Theorem 3.6)",
+      "Range Space Property (RSP) Characterization of Basis Pursuit (Theorem 3.4)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Emmanuel J Candes and Terence Tao. The dantzig selector: Statistical estimation when p is much larger than n. Ann. Statist., 35(6):2313\u20132351, 12 2007.",
+        "authors": "Emmanuel J. Cand\u00e8s, Terence Tao",
+        "year": 2007,
+        "title": "The dantzig selector: Statistical estimation when p is much larger than n",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Yun-Bin Zhao. Sparse Optimization Theory and Methods. CRC Press, 2018.",
+        "authors": "Yun-Bin Zhao",
+        "year": 2018,
+        "title": "Sparse Optimization Theory and Methods",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.0912,
+        "y": 0.1962,
+        "width": 0.8175,
+        "height": 0.0549
+      },
+      "rects": [
+        {
+          "x": 0.8581,
+          "y": 0.1962,
+          "width": 0.0491,
+          "height": 0.0198
+        },
+        {
+          "x": 0.0912,
+          "y": 0.2138,
+          "width": 0.8175,
+          "height": 0.0198
+        },
+        {
+          "x": 0.0912,
+          "y": 0.2339,
+          "width": 0.0467,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "If AT satisfies the RSP of order k, then for any x \u2208 R^n, there is a solution x\u2217 of the DS approximating x with error",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.0912,
+            "y": 0.1987,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.1987,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-nonconvex-lp-recovery-theorem",
+    "name": "Nonconvex l_p-Minimization (0 < p < 1) Recovery Guarantee (Theorem 3.8)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Nonconvex Optimization",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C26",
+      "94A20"
+    ],
+    "statement_summary": "For 0 < p < 1, if A satisfies delta_{ks}(A) + k^{2/p - 1} delta_{(k+1)s}(A) < k^{2/p - 1} - 1 for some k > 1, then a global minimizer x^* of min ||x||_p^p subject to ||Ax - y||_2 <= epsilon satisfies ||x^* - x||_2^p <= C epsilon^p + D s^{p/2 - 1} [sigma_s(x)_p]^p, giving strictly weaker RIP requirements than l_1-minimization.",
+    "originators": [
+      "Rayan Saab",
+      "Rick Chartrand",
+      "\u00d6zg\u00fcr Y\u0131lmaz"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Theoretical guarantees require a global minimizer of a nonconvex problem, which is computationally intractable in general; in practice, local methods like iteratively reweighted least squares or l_{1/2} thresholding are used.",
+    "related_entries": [
+      "Full-Support Solution Property for l_p-Minimization with p > 1 (Theorem 3.9)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Rayan Saab, Rick Chartrand, and Ozgur Yilmaz. Stable sparse approximations via nonconvex optimization. In 2008 IEEE International Conference on Acoustics, Speech and Signal Processing, pages 3885\u20133888. IEEE, 2008.",
+        "authors": "Rayan Saab, Rick Chartrand, \u00d6zg\u00fcr Y\u0131lmaz",
+        "year": 2008,
+        "title": "Stable sparse approximations via nonconvex optimization",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Rick Chartrand. Exact reconstruction of sparse signals via nonconvex minimization. IEEE Signal Processing Letters, 14(10):707\u2013710, 2007.",
+        "authors": "Rick Chartrand",
+        "year": 2007,
+        "title": "Exact reconstruction of sparse signals via nonconvex minimization",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.0908,
+        "y": 0.652,
+        "width": 0.5555,
+        "height": 0.0826
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.652,
+          "width": 0.4325,
+          "height": 0.0205
+        },
+        {
+          "x": 0.4369,
+          "y": 0.6807,
+          "width": 0.0323,
+          "height": 0.0164
+        },
+        {
+          "x": 0.5775,
+          "y": 0.6807,
+          "width": 0.0323,
+          "height": 0.0164
+        },
+        {
+          "x": 0.3532,
+          "y": 0.6866,
+          "width": 0.293,
+          "height": 0.0201
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7171,
+          "width": 0.3551,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.8. [105] Assume that A \u2208 R^{m\u00d7N} satisfies \u03b4ks(A) + k^{2/p\u22121}\u03b4(k+1)s(A) < k^{2/p\u22121} \u2212 1, for k > 1 such that ks is a natural number.",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.0912,
+            "y": 0.6545,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.6545,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lp-full-support-p-gt-1",
+    "name": "Full-Support Solution Property for l_p-Minimization with p > 1 (Theorem 3.9)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Convex Optimization",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C25"
+    ],
+    "statement_summary": "For any p > 1, N >= m, lambda > 0, and tau > 0, for almost all (A, y), the unique optimal solution x^*(A, y) to BP, QCBP, LASSO, or BPD with ||.||_1 replaced by ||.||_p^p has full support |supp(x^*(A, y))| = N, showing that p > 1 almost never produces sparse solutions.",
+    "originators": [
+      "Jinglai Shen",
+      "Seyedahmad Mousavi"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved in Shen and Mousavi (2018).",
+    "related_entries": [
+      "Nonconvex l_p-Minimization (0 < p < 1) Recovery Guarantee (Theorem 3.8)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Jinglai Shen and Seyedahmad Mousavi. Least sparsity of p-norm based optimization problems with p > 1. SIAM Journal on Optimization, 28(3):2721\u20132751, 2018.",
+        "authors": "Jinglai Shen, Seyedahmad Mousavi",
+        "year": 2018,
+        "title": "Least sparsity of p-norm based optimization problems with p > 1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.0912,
+        "y": 0.4619,
+        "width": 0.8179,
+        "height": 0.0615
+      },
+      "rects": [
+        {
+          "x": 0.5795,
+          "y": 0.4619,
+          "width": 0.3289,
+          "height": 0.0205
+        },
+        {
+          "x": 0.0912,
+          "y": 0.4811,
+          "width": 0.8179,
+          "height": 0.0194
+        },
+        {
+          "x": 0.234,
+          "y": 0.4887,
+          "width": 0.0388,
+          "height": 0.0151
+        },
+        {
+          "x": 0.0912,
+          "y": 0.4973,
+          "width": 0.2884,
+          "height": 0.0225
+        },
+        {
+          "x": 0.2826,
+          "y": 0.5082,
+          "width": 0.0388,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "For almost all (A, y) \u2208 R^{m\u00d7N}, a unique optimal solution x\u2217(A,y) to the any of the problems BP, QCBP, LASSO and BPD, when k.k1 is replaced by k.k^p_p, satisfies |supp(x\u2217(A,y))| = N.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.0912,
+            "y": 0.4643,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.4643,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-nonnegative-basis-pursuit-rsp",
+    "name": "Nonnegative Basis Pursuit Exact Recovery Characterization (Theorem 3.10)",
+    "aliases": [
+      "NBP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Convex Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "90C05",
+      "94A20"
+    ],
+    "statement_summary": "Every nonnegative s-sparse vector x >= 0 is exactly recovered by Nonnegative Basis Pursuit (min ||x||_1 subject to Ax = y, x >= 0) if and only if for every subset S subset [N] with |S| <= s, there exists eta in R(A^T) with eta_i = 1 for i in S and ||eta_{S^c}||_infty < 1.",
+    "originators": [
+      "Yun-Bin Zhao"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved in Zhao (2014), building on Donoho-Tanner (2005) and Khajehnejad-Dimakis-Xu-Hassibi (2010).",
+    "related_entries": [
+      "Range Space Property (RSP) Characterization of Basis Pursuit (Theorem 3.4)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Yun-Bin Zhao. Equivalence and strong equivalence between the sparsest and least l1-norm nonnegative solutions of linear systems and their applications. Journal of the Operations Research Society of China, 2(2):171\u2013193, 2014.",
+        "authors": "Yun-Bin Zhao",
+        "year": 2014,
+        "title": "Equivalence and strong equivalence between the sparsest and least l1-norm nonnegative solutions of linear systems and their applications",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "David Leigh Donoho and Jared Tanner. Sparse nonnegative solution of underdetermined linear equations by linear programming. Proceedings of the National Academy of Sciences, 102(27):9446\u20139451, 2005.",
+        "authors": "David L. Donoho, Jared Tanner",
+        "year": 2005,
+        "title": "Sparse nonnegative solution of underdetermined linear equations by linear programming",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.0908,
+        "y": 0.7208,
+        "width": 0.82,
+        "height": 0.0364
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.7208,
+          "width": 0.8196,
+          "height": 0.0194
+        },
+        {
+          "x": 0.0908,
+          "y": 0.7368,
+          "width": 0.5602,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Theorem 3.10. [153] Any x \u2265 0 such that kxk0 \u2264 s is recovered by NBP with y = Ax if and only if for any index subset S \u2286 [N] such that |S| \u2264 s there exists \u03b7 \u2208 R(AT)",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.0912,
+            "y": 0.7216,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.7216,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3372,
+            "y": 0.4643,
+            "width": 0.0204,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3372,
+              "y": 0.4643,
+              "width": 0.0204,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Every nonnegative s-sparse vector x >= 0 is exactly recovered by Nonnegative Basis Pursuit (min ||x||_1 subject to Ax = y, x >= 0) if and only if for every subset S subset [N] with |S| <= s, there exists eta in R(A^T) with eta_i = 1 for i in S and ||eta_{S^c}||_infty < 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-omp-rip-recovery",
+    "name": "Orthogonal Matching Pursuit Exact Recovery under RIP (Theorem 4.1)",
+    "aliases": [
+      "OMP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Greedy Algorithms",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20",
+      "65F20"
+    ],
+    "statement_summary": "If A in R^{m x N} satisfies the restricted isometry property of order s + 1 with delta_{s+1} < 1/sqrt(s + 1), then Orthogonal Matching Pursuit (OMP) recovers any s-sparse vector x from y = Ax in at most s iterations. Conversely, for s >= 2 and any delta in [1/sqrt(s), 1), there exist matrices with delta_{s+1} = delta for which OMP fails.",
+    "originators": [
+      "Qun Mo",
+      "Yi Shen",
+      "Jinming Wen",
+      "Xiaomei Zhu",
+      "Dongfang Li"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Sufficient bound improved from 1/(sqrt(s)+1) (Mo-Shen 2012) to 1/sqrt(s+1) (Wen-Zhu-Li 2013); sharpness for delta >= 1/sqrt(s) shown by Dan (2013) and Mo (2015).",
+    "related_entries": [
+      "Exact RIP Threshold Gap for Orthogonal Matching Pursuit",
+      "Stability of Multi-Step Orthogonal Matching Pursuit (Theorem 4.2)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Qun Mo and Yi Shen. A remark on the restricted isometry property in orthogonal matching pursuit. IEEE Transactions on Information Theory, 58(6):3654\u20133656, 2012.",
+        "authors": "Qun Mo, Yi Shen",
+        "year": 2012,
+        "title": "A remark on the restricted isometry property in orthogonal matching pursuit",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jinming Wen, Xiaomei Zhu, and Dongfang Li. Improved bounds on restricted isometry constant for orthogonal matching pursuit. Electronics Letters, 49(23):1487\u20131489, 2013.",
+        "authors": "Jinming Wen, Xiaomei Zhu, Dongfang Li",
+        "year": 2013,
+        "title": "Improved bounds on restricted isometry constant for orthogonal matching pursuit",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Qun Mo. A sharp restricted isometry constant bound of orthogonal matching pursuit. arXiv preprint arXiv:1501.01708, 2015.",
+        "authors": "Qun Mo",
+        "year": 2015,
+        "title": "A sharp restricted isometry constant bound of orthogonal matching pursuit",
+        "doi_or_arxiv": "arXiv:1501.01708",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.0912,
+        "y": 0.4046,
+        "width": 0.8097,
+        "height": 0.0413
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.4046,
+          "width": 0.7953,
+          "height": 0.0215
+        },
+        {
+          "x": 0.8703,
+          "y": 0.4156,
+          "width": 0.0306,
+          "height": 0.014
+        },
+        {
+          "x": 0.0912,
+          "y": 0.4261,
+          "width": 0.7138,
+          "height": 0.0198
+        }
+      ],
+      "target_text": "Theorem 4.1. [82, 135] Assume that A \u2208 R^{m\u00d7N} satisfies the RIP of order s+1 such that \u03b4s+1 \u2264 1/\u221a(s+1). Then, the OMP recovers any s-sparse vector x \u2208 R^N using y = Ax in at most s iterations.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.0912,
+            "y": 0.4075,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.4075,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2303,
+            "y": 0.4574,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2303,
+              "y": 0.4574,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-omp-rip-gap-open-problem",
+    "name": "Exact RIP Threshold Gap for Orthogonal Matching Pursuit",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Greedy Algorithms",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20"
+    ],
+    "statement_summary": "Determine the exact behavior of Orthogonal Matching Pursuit (OMP) for recovering all s-sparse vectors when the restricted isometry constant delta_{s+1} lies in the gap between the sufficient bound 1/sqrt(s+1) and the failure threshold 1/sqrt(s).",
+    "originators": [
+      "Ahmad Mousavi",
+      "Mehdi Rezaee",
+      "Ramin Ayanzadeh"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Note: in the survey text on page 11, both endpoints of the printed interval appear as 1/sqrt(s+1) due to a typo, though the text on page 2 and page 11 discusses the gap around 1/sqrt(s+1).",
+    "related_entries": [
+      "Orthogonal Matching Pursuit Exact Recovery under RIP (Theorem 4.1)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Qun Mo. A sharp restricted isometry constant bound of orthogonal matching pursuit. arXiv preprint arXiv:1501.01708, 2015.",
+        "authors": "Qun Mo",
+        "year": 2015,
+        "title": "A sharp restricted isometry constant bound of orthogonal matching pursuit",
+        "doi_or_arxiv": "arXiv:1501.01708",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.0912,
+        "y": 0.4749,
+        "width": 0.8165,
+        "height": 0.0404
+      },
+      "rects": [
+        {
+          "x": 0.5363,
+          "y": 0.4749,
+          "width": 0.3715,
+          "height": 0.0174
+        },
+        {
+          "x": 0.0912,
+          "y": 0.4898,
+          "width": 0.4247,
+          "height": 0.0215
+        },
+        {
+          "x": 0.4522,
+          "y": 0.5008,
+          "width": 0.078,
+          "height": 0.0145
+        }
+      ],
+      "target_text": "It is still an open question that in terms of the OMP performance what happens if \u03b4s+1 \u2208 (1/\u221a(s+1), 1/\u221a(s+1)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.6331,
+            "y": 0.475,
+            "width": 0.0436,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6331,
+              "y": 0.475,
+              "width": 0.0436,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.6331,
+            "y": 0.475,
+            "width": 0.0436,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6331,
+              "y": 0.475,
+              "width": 0.0436,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-omp-stability-noisy",
+    "name": "Stability of Multi-Step Orthogonal Matching Pursuit (Theorem 4.2)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Greedy Algorithms",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20"
+    ],
+    "statement_summary": "If A in R^{m x N} satisfies delta_s + 2 delta_{31s} <= 1 (implied by delta_{31s} <= 1/3, requiring m = O(s ln N) random measurements), then for any s-sparse vector x, running OMP for 30s steps obeys ||x^{(30s)} - x||_2 <= (2 sqrt(6) (1 + delta_{31s})^{1/2} / (1 - delta_{31s})) ||Ax - y||_2.",
+    "originators": [
+      "Tong Zhang"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved in Zhang (2011), establishing noise stability of OMP without requiring a lower bound on the smallest nonzero entry when extra iterations are allowed.",
+    "related_entries": [
+      "Orthogonal Matching Pursuit Exact Recovery under RIP (Theorem 4.1)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Tong Zhang. Sparse recovery with orthogonal matching pursuit under rip. IEEE Transactions on Information Theory, 57(9):6215\u20136221, 2011.",
+        "authors": "Tong Zhang",
+        "year": 2011,
+        "title": "Sparse recovery with orthogonal matching pursuit under rip",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.0912,
+        "y": 0.6072,
+        "width": 0.8182,
+        "height": 0.0758
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.6072,
+          "width": 0.8182,
+          "height": 0.0211
+        },
+        {
+          "x": 0.0912,
+          "y": 0.6248,
+          "width": 0.1948,
+          "height": 0.0197
+        },
+        {
+          "x": 0.5284,
+          "y": 0.6403,
+          "width": 0.0504,
+          "height": 0.0233
+        },
+        {
+          "x": 0.4581,
+          "y": 0.6455,
+          "width": 0.1207,
+          "height": 0.0173
+        },
+        {
+          "x": 0.3407,
+          "y": 0.6512,
+          "width": 0.0805,
+          "height": 0.021
+        },
+        {
+          "x": 0.5769,
+          "y": 0.6541,
+          "width": 0.0918,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4246,
+          "y": 0.6629,
+          "width": 0.1275,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Theorem 4.2. [145] Assume that A \u2208 R^{m\u00d7N} satisfies \u03b4s + 2\u03b431s \u2264 1. Then, given an s-sparse vector x \u2208 R^N, the OMP obeys kx(30s) \u2212 xk2 \u2264 2\u221a6(1 + \u03b431s)^{1/2}/(1 \u2212 \u03b431s) kAx \u2212 yk2.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.0912,
+            "y": 0.6096,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.6096,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2303,
+            "y": 0.4574,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2303,
+              "y": 0.4574,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.57,
+            "y": 0.6096,
+            "width": 0.0436,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.57,
+              "y": 0.6096,
+              "width": 0.0436,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "If A in R^{m x N} satisfies delta_s + 2 delta_{31s} <= 1 (implied by delta_{31s} <= 1/3, requiring m = O(s ln N) random measurements), then for any s-sparse vector x, running OMP for 30s steps obeys ||x^{(30s)} - x||_2 <= (2 sqrt(6) (1 + delta_{31s})^{1/2} / (1 - delta_{31s})) ||Ax - y||_2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-bomp-recovery-condition",
+    "name": "Block Orthogonal Matching Pursuit Recovery Condition (Theorem 4.3)",
+    "aliases": [
+      "BOMP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Greedy Algorithms",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20"
+    ],
+    "statement_summary": "For a block s-sparse vector x with block size d and support Omega, under noisy measurements y = Ax + e (||e||_2 <= eta), if (2s - 1) d mu_B(A) + (d - 1) nu_B(A) < 1 and min_{i in Omega} ||x[i]||_2 exceeds a noise-dependent threshold, then Block Orthogonal Matching Pursuit (BOMP) recovers x in |Omega| iterations.",
+    "originators": [
+      "Yonina C. Eldar",
+      "Patrick Kuppinger",
+      "Helmut Bolcskei",
+      "Jinming Wen",
+      "Huangke Chen",
+      "Zhengchun Zhou"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Block coherence tools introduced by Eldar-Kuppinger-Bolcskei (2010); optimal noisy recovery condition proved by Wen-Chen-Zhou (2018).",
+    "related_entries": [
+      "Orthogonal Matching Pursuit Exact Recovery under RIP (Theorem 4.1)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Yonina C Eldar, Patrick Kuppinger, and Helmut Bolcskei. Block-sparse signals: Uncertainty relations and efficient recovery. IEEE Transactions on Signal Processing, 58(6):3042\u20133054, 2010.",
+        "authors": "Yonina C. Eldar, Patrick Kuppinger, Helmut Bolcskei",
+        "year": 2010,
+        "title": "Block-sparse signals: Uncertainty relations and efficient recovery",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jinming Wen, Huangke Chen, and Zhengchun Zhou. An optimal condition for the block orthogonal matching pursuit algorithm. IEEE Access, 6:38179\u201338185, 2018.",
+        "authors": "Jinming Wen, Huangke Chen, Zhengchun Zhou",
+        "year": 2018,
+        "title": "An optimal condition for the block orthogonal matching pursuit algorithm",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.0912,
+        "y": 0.5561,
+        "width": 0.593,
+        "height": 0.0173
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.5561,
+          "width": 0.593,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Then, the BOMP algorithm recovers block sparse vector x in |\u2126| iterations.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.0912,
+            "y": 0.4592,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.4592,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5992,
+            "y": 0.5561,
+            "width": 0.085,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5992,
+              "y": 0.5561,
+              "width": 0.085,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "For a block s-sparse vector x with block size d and support Omega, under noisy measurements y = Ax + e (||e||_2 <= eta), if (2s - 1) d mu_B(A) + (d - 1) nu_B(A) < 1 and min_{i in Omega} ||x[i]||_2 exceeds a noise-dependent threshold, then Block Orthogonal Matching Pursuit (BOMP) recovers x in |Omega| iterations."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-cosamp-recovery-theorem",
+    "name": "Compressive Sampling Matching Pursuit (CoSaMP) Recovery Guarantee (Theorem 4.4)",
+    "aliases": [
+      "CoSaMP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Greedy Algorithms",
+      "Sparse Optimization",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20",
+      "65F20"
+    ],
+    "statement_summary": "If A in R^{m x N} satisfies delta_{8s} < 0.4782, then for any x in R^N and noisy measurement y = Ax + e, the CoSaMP iterates x_n satisfy ||x - x_n||_2 <= C s^{-1/2} sigma_s(x)_1 + D ||e||_2 + 2 rho^n ||x||_2 with constants C, D and rho in (0,1) depending only on delta_{8s}, yielding exact recovery of s-sparse signals in the noiseless limit.",
+    "originators": [
+      "Deanna Needell",
+      "Joel A. Tropp"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Introduced by Needell and Tropp (2009) to overcome OMP's inability to expel erroneously selected indices; refined RIP bound stated from Foucart and Rauhut (2013).",
+    "related_entries": [
+      "Orthogonal Matching Pursuit Exact Recovery under RIP (Theorem 4.1)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Deanna Needell and Joel A Tropp. Cosamp: Iterative signal recovery from incomplete and inaccurate samples. Applied and computational harmonic analysis, 26(3):301\u2013321, 2009.",
+        "authors": "Deanna Needell, Joel A. Tropp",
+        "year": 2009,
+        "title": "Cosamp: Iterative signal recovery from incomplete and inaccurate samples",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Simon Foucart and Holger Rauhut. A Mathematical Introduction to Compressive Sensing. Springer, 2013.",
+        "authors": "Simon Foucart, Holger Rauhut",
+        "year": 2013,
+        "title": "A Mathematical Introduction to Compressive Sensing",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.0912,
+        "y": 0.0938,
+        "width": 0.5315,
+        "height": 0.0211
+      },
+      "rects": [
+        {
+          "x": 0.0912,
+          "y": 0.0938,
+          "width": 0.5315,
+          "height": 0.0211
+        }
+      ],
+      "target_text": "Theorem 4.4. [61] Assume that A \u2208 R^{m\u00d7N} satisfies \u03b48s < 0.4782.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.0912,
+            "y": 0.0963,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.0912,
+              "y": 0.0963,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-model-based-compressive-sensing",
+    "name": "Model-Based Compressive Sensing",
+    "aliases": [],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Sparse Optimization",
+      "Signal Processing",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "94A20"
+    ],
+    "statement_summary": "A generalization of compressive sensing that exploits structural dependencies between the values and locations of signal coefficients to reduce the required number of linear measurements from O(s log(N/s)) to O(s) without sacrificing recovery robustness.",
+    "originators": [
+      "Richard G. Baraniuk",
+      "Volkan Cevher",
+      "Marco F. Duarte",
+      "Chinmay Hegde"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Established in Baraniuk-Cevher-Duarte-Hegde (2008).",
+    "related_entries": [
+      "Compressive Sensing (l_0-Minimization Framework)"
+    ],
+    "source_paper_id": "1908.01014",
+    "source_paper_url": "https://arxiv.org/abs/1908.01014",
+    "primary_references": [
+      {
+        "citation_text": "Richard G Baraniuk, Volkan Cevher, Marco F Duarte, and Chinmay Hegde. Model-based compressive sensing. arXiv preprint arXiv:0808.3572, 2008.",
+        "authors": "Richard G. Baraniuk, Volkan Cevher, Marco F. Duarte, Chinmay Hegde",
+        "year": 2008,
+        "title": "Model-based compressive sensing",
+        "doi_or_arxiv": "arXiv:0808.3572",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1908.01014",
+      "arxiv": "1908.01014",
+      "file_path": "/home/peter/mathdb/data/downloads/1908.01014/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.0912,
+        "y": 0.6618,
+        "width": 0.8173,
+        "height": 0.0358
+      },
+      "rects": [
+        {
+          "x": 0.2478,
+          "y": 0.6618,
+          "width": 0.6607,
+          "height": 0.0176
+        },
+        {
+          "x": 0.0912,
+          "y": 0.6788,
+          "width": 0.6959,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Model-based compressive sensing enables us to substantially reduce the number of measurements to m = O(s) without loosing the robustness of the recovery process [16].",
+      "fields": {
+        "entry_id": {
+          "page_number": 14,
+          "box": {
+            "x": 0.2478,
+            "y": 0.6619,
+            "width": 0.2665,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2478,
+              "y": 0.6619,
+              "width": 0.2665,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "ap-model-based-compressive-sensing"
+        },
+        "name": {
+          "page_number": 14,
+          "box": {
+            "x": 0.2478,
+            "y": 0.6619,
+            "width": 0.2665,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2478,
+              "y": 0.6619,
+              "width": 0.2665,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Model-Based Compressive Sensing"
+        },
+        "statement_summary": {
+          "page_number": 14,
+          "box": {
+            "x": 0.0912,
+            "y": 0.6618,
+            "width": 0.8173,
+            "height": 0.0702
+          },
+          "rects": [
+            {
+              "x": 0.3529,
+              "y": 0.6619,
+              "width": 0.1614,
+              "height": 0.0174
+            },
+            {
+              "x": 0.7314,
+              "y": 0.6618,
+              "width": 0.1771,
+              "height": 0.0174
+            },
+            {
+              "x": 0.0912,
+              "y": 0.6795,
+              "width": 0.1385,
+              "height": 0.0173
+            },
+            {
+              "x": 0.2715,
+              "y": 0.6788,
+              "width": 0.1104,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4425,
+              "y": 0.6794,
+              "width": 0.2426,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3704,
+              "y": 0.697,
+              "width": 0.5371,
+              "height": 0.0174
+            },
+            {
+              "x": 0.0912,
+              "y": 0.7148,
+              "width": 0.1472,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "A generalization of compressive sensing that exploits structural dependencies between the values and locations of signal coefficients to reduce the required number of linear measurements from O(s log(N/s)) to O(s) without sacrificing recovery robustness."
+        }
+      }
+    }
+  }
+]

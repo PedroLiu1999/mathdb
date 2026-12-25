@@ -1,0 +1,2262 @@
+[
+  {
+    "entry_id": "co-erdos-szekeres-monotone-subsequence-theorem",
+    "name": "Erd\u0151s\u2013Szekeres Monotone Subsequence Theorem",
+    "aliases": [
+      "Erd\u0151s\u2013Szekeres Theorem",
+      "Ordered Path Ramsey Number"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Ramsey Theory",
+      "Extremal Combinatorics",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C55"
+    ],
+    "statement_summary": "Every sequence of (s - 1)(n - 1) + 1 distinct real numbers contains an increasing subsequence of length s or a decreasing subsequence of length n, and this bound is exact. Equivalently, the ordered Ramsey number of two ordered paths satisfies r(P_s, P_n) = (s - 1)(n - 1) + 1.",
+    "originators": [
+      "P. Erd\u0151s",
+      "G. Szekeres"
+    ],
+    "year_formulated": 1935,
+    "resolution_details": "Proved by Erd\u0151s and Szekeres in 1935.",
+    "related_entries": [
+      "Erd\u0151s\u2013Szekeres Cups\u2013Caps Theorem",
+      "Polynomial Upper Bound on Ordered Ramsey Numbers of Path Powers"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s and G. Szekeres, A combinatorial problem in geometry, Compos. Math. 2 (1935), 463\u2013470.",
+        "authors": "P. Erd\u0151s and G. Szekeres",
+        "year": 1935,
+        "title": "A combinatorial problem in geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "G. Moshkovitz and A. Shapira, Ramsey-theory, integer partitions and a new proof of the Erd\u0151s-Szekeres theorem, Advances in Mathematics 262 (2014), 1107\u20131129.",
+        "authors": "G. Moshkovitz and A. Shapira",
+        "year": 2014,
+        "title": "Ramsey-theory, integer partitions and a new proof of the Erd\u0151s-Szekeres theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7878,
+        "width": 0.7653,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.7279,
+          "y": 0.7878,
+          "width": 0.1518,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8049,
+          "width": 0.6595,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The famous Erd\u0151s\u2013Szekeres monotone subsequence theorem [10] states that f(s, n) = (s \u2212 1)(n \u2212 1) + 1.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7878,
+            "width": 0.7653,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.8281,
+              "y": 0.7878,
+              "width": 0.0516,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8049,
+              "width": 0.3214,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Erd\u0151s\u2013Szekeres Monotone Subsequence Theorem"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.3659,
+            "y": 0.8049,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3659,
+              "y": 0.8049,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7708,
+            "width": 0.7711,
+            "height": 0.0529
+          },
+          "rects": [
+            {
+              "x": 0.4475,
+              "y": 0.7708,
+              "width": 0.438,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7878,
+              "width": 0.6509,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5558,
+              "y": 0.8049,
+              "width": 0.2181,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Every sequence of (s - 1)(n - 1) + 1 distinct real numbers contains an increasing subsequence of length s or a decreasing subsequence of length n, and this bound is exact. Equivalently, the ordered Ramsey number of two ordered paths satisfies r(P_s, P_n) = (s - 1)(n - 1) + 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-ordered-ramsey-number-path-powers",
+    "name": "Polynomial Upper Bound on Ordered Ramsey Numbers of Path Powers",
+    "aliases": [
+      "Balko\u2013Cibulka\u2013Kr\u00e1l\u2013Kyn\u010dl Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Ordered Ramsey Theory",
+      "Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C55",
+      "05D10"
+    ],
+    "statement_summary": "For every fixed integer l >= 1, the ordered Ramsey number r(P_n^l, P_n^l) of the l-th power of an ordered path on n vertices is polynomial in n, specifically r(P_n^l, P_n^l) < c_l n^{128l}. This also bounds the ordered Ramsey numbers of all ordered graphs with bandwidth at most l.",
+    "originators": [
+      "M. Balko",
+      "J. Cibulka",
+      "K. Kr\u00e1l",
+      "J. Kyn\u010dl"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "Conlon\u2013Fox\u2013Lee\u2013Sudakov asked whether r(P_n^l, P_n^l) is polynomial for fixed l. Balko\u2013Cibulka\u2013Kr\u00e1l\u2013Kyn\u010dl proved the upper bound c_l n^{128l} (giving c n^{256} for l = 2) and asked for the exact growth rate for fixed l.",
+    "related_entries": [
+      "Mubayi's Bound on the Ordered Ramsey Number of the Square of a Path",
+      "Erd\u0151s\u2013Szekeres Monotone Subsequence Theorem"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "M. Balko, J. Cibulka, K. Kr\u00e1l, J. Kyn\u010dl, Ramsey numbers of ordered graphs, submitted. arXiv:1310.7208.",
+        "authors": "M. Balko, J. Cibulka, K. Kr\u00e1l, J. Kyn\u010dl",
+        "year": 2015,
+        "title": "Ramsey numbers of ordered graphs",
+        "doi_or_arxiv": "arXiv:1310.7208",
+        "role": "proof"
+      },
+      {
+        "citation_text": "D. Conlon, J. Fox, C. Lee, B. Sudakov, Ordered Ramsey numbers, to appear in J. Combin. Theory Ser. B.",
+        "authors": "D. Conlon, J. Fox, C. Lee, B. Sudakov",
+        "year": null,
+        "title": "Ordered Ramsey numbers",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3105,
+        "width": 0.7713,
+        "height": 0.0385
+      },
+      "rects": [
+        {
+          "x": 0.3989,
+          "y": 0.3105,
+          "width": 0.4868,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3254,
+          "width": 0.7632,
+          "height": 0.021
+        },
+        {
+          "x": 0.8344,
+          "y": 0.3339,
+          "width": 0.0434,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "This question was answered by Balko-Cibulka-Kr\u00e1l-Kyn\u010dl [1] who proved an upper bound c\u2113n128\u2113 and asked (Problem 2 of [1]) for the growth rate of r(P\u2113n, P\u2113n)",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4129,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4129,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1522,
+            "y": 0.3276,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2762,
+            "width": 0.7711,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2762,
+              "width": 0.1405,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4305,
+              "y": 0.2762,
+              "width": 0.0628,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5426,
+              "y": 0.2762,
+              "width": 0.3429,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2934,
+              "width": 0.155,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4108,
+              "y": 0.2934,
+              "width": 0.0252,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4756,
+              "y": 0.2934,
+              "width": 0.1045,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6854,
+              "y": 0.2934,
+              "width": 0.047,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3259,
+              "y": 0.2996,
+              "width": 0.0149,
+              "height": 0.0151
+            },
+            {
+              "x": 0.1703,
+              "y": 0.3105,
+              "width": 0.1496,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3989,
+              "y": 0.3105,
+              "width": 0.0414,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6507,
+              "y": 0.3105,
+              "width": 0.2087,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For every fixed integer l >= 1, the ordered Ramsey number r(P_n^l, P_n^l) of the l-th power of an ordered path on n vertices is polynomial in n, specifically r(P_n^l, P_n^l) < c_l n^{128l}. This also bounds the ordered Ramsey numbers of all ordered graphs with bandwidth at most l."
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2569,
+            "width": 0.7712,
+            "height": 0.0895
+          },
+          "rects": [
+            {
+              "x": 0.2818,
+              "y": 0.2569,
+              "width": 0.6037,
+              "height": 0.021
+            },
+            {
+              "x": 0.1608,
+              "y": 0.2762,
+              "width": 0.0437,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3105,
+              "width": 0.1152,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6507,
+              "y": 0.3105,
+              "width": 0.2087,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.2213,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Conlon\u2013Fox\u2013Lee\u2013Sudakov asked whether r(P_n^l, P_n^l) is polynomial for fixed l. Balko\u2013Cibulka\u2013Kr\u00e1l\u2013Kyn\u010dl proved the upper bound c_l n^{128l} (giving c n^{256} for l = 2) and asked for the exact growth rate for fixed l."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-ramsey-number-square-of-path",
+    "name": "Mubayi's Bound on the Ordered Ramsey Number of the Square of a Path",
+    "aliases": [
+      "Theorem 2 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Ordered Ramsey Theory",
+      "Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C55",
+      "05D10"
+    ],
+    "statement_summary": "There exists an absolute constant c > 0 such that the ordered Ramsey number of the square of the path P_n^2 satisfies r(P_n^2, P_n^2) < c n^{19.487} for all n > 1.",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved inductively using the flag-algebra lower bound alpha(4) > 0.0287 / 4! on the Ramsey multiplicity of K_4 (Nie\u00df; Sperfeld), improving dramatically over the previous bound c n^{256}.",
+    "related_entries": [
+      "Polynomial Upper Bound on Ordered Ramsey Numbers of Path Powers",
+      "Erd\u0151s Ramsey Multiplicity Problem for Complete Graphs",
+      "Reduction of r_3(4, P_n) to r(P_n^2, P_n^2)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "S. Nie\u00df, Counting monochromatic copies of K4: a new lower bound for the Ramsey multiplicity problem, http://arxiv.org/pdf/1207.4714v1.pdf.",
+        "authors": "S. Nie\u00df",
+        "year": null,
+        "title": "Counting monochromatic copies of K4: a new lower bound for the Ramsey multiplicity problem",
+        "doi_or_arxiv": "arXiv:1207.4714",
+        "role": "related"
+      },
+      {
+        "citation_text": "K. Sperfeld, On the minimal monochromatic K4-density, https://arxiv.org/pdf/1106.1030.pdf.",
+        "authors": "K. Sperfeld",
+        "year": null,
+        "title": "On the minimal monochromatic K4-density",
+        "doi_or_arxiv": "arXiv:1106.1030",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4107,
+        "width": 0.7438,
+        "height": 0.0236
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.4107,
+          "width": 0.5131,
+          "height": 0.021
+        },
+        {
+          "x": 0.682,
+          "y": 0.4107,
+          "width": 0.1761,
+          "height": 0.021
+        },
+        {
+          "x": 0.6114,
+          "y": 0.4192,
+          "width": 0.0443,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 2. There is an absolute constant c > 0 such that r(P2n, P2n) < c n19.487 for all n > 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4129,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4129,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1522,
+            "y": 0.3276,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2256,
+            "y": 0.4107,
+            "width": 0.6326,
+            "height": 0.021
+          },
+          "rects": [
+            {
+              "x": 0.2256,
+              "y": 0.4107,
+              "width": 0.4019,
+              "height": 0.021
+            },
+            {
+              "x": 0.682,
+              "y": 0.4107,
+              "width": 0.1761,
+              "height": 0.021
+            }
+          ],
+          "target_text": "There exists an absolute constant c > 0 such that the ordered Ramsey number of the square of the path P_n^2 satisfies r(P_n^2, P_n^2) < c n^{19.487} for all n > 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-erdos-szekeres-cups-caps-theorem",
+    "name": "Erd\u0151s\u2013Szekeres Cups\u2013Caps Theorem",
+    "aliases": [
+      "3-Uniform Tight Path Ramsey Number"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Combinatorial Geometry",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "The 3-uniform ordered tight path Ramsey number satisfies r_3(P_s, P_n) = C(n + s - 4, s - 2) + 1.",
+    "originators": [
+      "P. Erd\u0151s",
+      "G. Szekeres"
+    ],
+    "year_formulated": 1935,
+    "resolution_details": "Follows from the cups\u2013caps theorem of Erd\u0151s and Szekeres (1935).",
+    "related_entries": [
+      "Erd\u0151s\u2013Szekeres Monotone Subsequence Theorem",
+      "Tower Growth Rate of r_k(k+1, P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s and G. Szekeres, A combinatorial problem in geometry, Compos. Math. 2 (1935), 463\u2013470.",
+        "authors": "P. Erd\u0151s and G. Szekeres",
+        "year": 1935,
+        "title": "A combinatorial problem in geometry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6108,
+        "width": 0.7332,
+        "height": 0.026
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6108,
+          "width": 0.7332,
+          "height": 0.0223
+        },
+        {
+          "x": 0.7705,
+          "y": 0.6217,
+          "width": 0.0307,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "The famous cups-caps theorem of Erd\u0151s and Szekeres [10] implies that r3(Ps, Pn) = n+s\u22124 s\u22122 +1.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2085,
+            "y": 0.6143,
+            "width": 0.1486,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2085,
+              "y": 0.6143,
+              "width": 0.1486,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Erd\u0151s\u2013Szekeres Cups\u2013Caps Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7629,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7629,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1522,
+            "y": 0.3276,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-suk-off-diagonal-hypergraph-ramsey",
+    "name": "Mubayi\u2013Suk Equivalence for r_4(P_5, n) and Classical Hypergraph Ramsey Numbers",
+    "aliases": [
+      "Tight Path vs Clique Hypergraph Ramsey Equivalence"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "Determining the tower height of the off-diagonal 4-uniform hypergraph Ramsey number r_4(P_5, n) (ordered tight path of 5 vertices vs clique K_n^4) is equivalent to the Erd\u0151s\u2013Hajnal\u2013Rado conjecture on the tower height of r_3(n, n).",
+    "originators": [
+      "D. Mubayi",
+      "A. Suk"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by Mubayi and Suk (Off-diagonal hypergraph Ramsey numbers, J. Combin. Theory Ser. B, accepted as of 2016).",
+    "related_entries": [
+      "Tower Growth Rate of r_k(k+1, P_n)",
+      "Erd\u0151s\u2013Hajnal Hypergraph Ramsey Conjecture"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "D. Mubayi, A. Suk, Off-diagonal hypergraph Ramsey numbers, J. Combin. theory Ser. B, accepted.",
+        "authors": "D. Mubayi and A. Suk",
+        "year": null,
+        "title": "Off-diagonal hypergraph Ramsey numbers",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6143,
+        "width": 0.7713,
+        "height": 0.072
+      },
+      "rects": [
+        {
+          "x": 0.8483,
+          "y": 0.6143,
+          "width": 0.0374,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6332,
+          "width": 0.7366,
+          "height": 0.0188
+        },
+        {
+          "x": 0.8624,
+          "y": 0.6395,
+          "width": 0.0149,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6503,
+          "width": 0.7711,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6674,
+          "width": 0.4501,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The author and Suk [14] considered the closely related problem of determining rk(Ps, n) := rk(Ps, Kkn) and showed that determining the tower height of r4(P5, n) is equivalent to the notorious conjecture of Erd\u0151s-Hajnal and Rado on the tower height of r3(n, n).",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7629,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7629,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1522,
+            "y": 0.3276,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-clique-vs-tight-path-ramsey",
+    "name": "Tower Growth Rate of r_k(k+1, P_n)",
+    "aliases": [
+      "Theorem 4 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "For large n, r_3(4, P_n) < n^{21}, and more generally for each uniformity k >= 3 there exists c > 0 such that for large n, twr_{k-2}(n^c) < r_k(k+1, P_n) < twr_{k-2}(n^{62}).",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved using Mubayi's bound on r(P_n^2, P_n^2), the ordered broom construction B_{a,m}^k, and the Erd\u0151s\u2013Rado stepping-up/pigeonhole argument. The lower bound uses Duffus\u2013Lefmann\u2013R\u00f6dl / Milans\u2013Stolee\u2013West / Moshkovitz\u2013Shapira bounds on r_k(P_{k+1}, P_n).",
+    "related_entries": [
+      "Mubayi's Bound on the Ordered Ramsey Number of the Square of a Path",
+      "Reduction of r_3(4, P_n) to r(P_n^2, P_n^2)",
+      "Polynomial Growth Rate of r_3(s, P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s, R. Rado, Combinatorial theorems on classifications of subsets of a given set, Proc. London Math. Soc. (3) 2 (1952), 417\u2013439.",
+        "authors": "P. Erd\u0151s and R. Rado",
+        "year": 1952,
+        "title": "Combinatorial theorems on classifications of subsets of a given set",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "D. Duffus, H. Lefmann, V. R\u00f6dl, Shift graphs and lower bounds on Ramsey numbers rk(l; r), Discrete Mathematics 137 (1995), 177\u2013187.",
+        "authors": "D. Duffus, H. Lefmann, and V. R\u00f6dl",
+        "year": 1995,
+        "title": "Shift graphs and lower bounds on Ramsey numbers rk(l; r)",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7607,
+        "width": 0.7713,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7607,
+          "width": 0.7713,
+          "height": 0.021
+        },
+        {
+          "x": 0.1144,
+          "y": 0.78,
+          "width": 0.171,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3332,
+          "y": 0.7942,
+          "width": 0.307,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "Theorem 4. For n large, r3(4, Pn) < n21 and more generally for each k \u2265 3, there exists c > 0 such that for n large, twrk\u22122(nc) < rk(k + 1, Pn) < twrk\u22122(n62).",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7629,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7629,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1522,
+            "y": 0.3276,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1522,
+              "y": 0.3276,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7607,
+            "width": 0.7713,
+            "height": 0.0553
+          },
+          "rects": [
+            {
+              "x": 0.2269,
+              "y": 0.7607,
+              "width": 0.6588,
+              "height": 0.021
+            },
+            {
+              "x": 0.1144,
+              "y": 0.78,
+              "width": 0.171,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3332,
+              "y": 0.7942,
+              "width": 0.3336,
+              "height": 0.0218
+            }
+          ],
+          "target_text": "For large n, r_3(4, P_n) < n^{21}, and more generally for each uniformity k >= 3 there exists c > 0 such that for large n, twr_{k-2}(n^c) < r_k(k+1, P_n) < twr_{k-2}(n^{62})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-polynomial-growth-r3-s-tight-path-problem",
+    "name": "Polynomial Growth Rate of r_3(s, P_n)",
+    "aliases": [
+      "Clique vs Ordered Tight Path Problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "Prove that r_3(5, P_n) has polynomial growth rate in n, and more generally that r_3(s, P_n) has polynomial growth rate in n for every fixed s >= 4 (where P_n is a 3-uniform ordered tight path).",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Open for s >= 5. The case s = 4 is settled by Theorem 4 (r_3(4, P_n) < n^{21}), and the corresponding bounds for higher uniformity follow easily from the case k = 3.",
+    "related_entries": [
+      "Tower Growth Rate of r_k(k+1, P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8329,
+        "width": 0.7713,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.8329,
+          "width": 0.7713,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.85,
+          "width": 0.5595,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The main open problem here is to prove that r3(5, Pn) has polynomial growth rate and more generally that r3(s, Pn) has polynomial growth rate for all fixed s \u2265 4.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2295,
+            "y": 0.8329,
+            "width": 0.5715,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.6065,
+              "y": 0.8329,
+              "width": 0.1945,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2295,
+              "y": 0.85,
+              "width": 0.0731,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Polynomial Growth Rate of r_3(s, P_n)"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2008,
+            "y": 0.8329,
+            "width": 0.1157,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2008,
+              "y": 0.8329,
+              "width": 0.1157,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2008,
+            "y": 0.8329,
+            "width": 0.0437,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2008,
+              "y": 0.8329,
+              "width": 0.0437,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open"
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7607,
+            "width": 0.7145,
+            "height": 0.1253
+          },
+          "rects": [
+            {
+              "x": 0.4224,
+              "y": 0.7607,
+              "width": 0.0681,
+              "height": 0.021
+            },
+            {
+              "x": 0.6824,
+              "y": 0.7629,
+              "width": 0.0575,
+              "height": 0.0188
+            },
+            {
+              "x": 0.191,
+              "y": 0.78,
+              "width": 0.0461,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3332,
+              "y": 0.7971,
+              "width": 0.307,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8329,
+              "width": 0.1302,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3597,
+              "y": 0.8329,
+              "width": 0.0185,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6205,
+              "y": 0.85,
+              "width": 0.2084,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8671,
+              "width": 0.3964,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Open for s >= 5. The case s = 4 is settled by Theorem 4 (r_3(4, P_n) < n^{21}), and the corresponding bounds for higher uniformity follow easily from the case k = 3."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-erdos-hajnal-hypergraph-ramsey-conjecture",
+    "name": "Erd\u0151s\u2013Hajnal Hypergraph Ramsey Conjecture",
+    "aliases": [
+      "r_k(s, t; n) Tower-Transition Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "Let r_k(s, t; n) be the minimum N such that every 2-coloring of K_N^k yields a blue K_n^k or an s-set with at least t red edges. Erd\u0151s and Hajnal conjectured the existence of sharp transition thresholds h_i^{(k)}(s) where the growth rate jumps from twr_i to twr_{i+1} in a power of n, and specifically that h_i^{(k)}(k+1) = i + 2.",
+    "originators": [
+      "P. Erd\u0151s",
+      "A. Hajnal"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "For s = k + 1, solved for all but three values of i by Mubayi and Suk (Theorem 6). General s > k + 1 remains open (including Erd\u0151s's $500 problem for h_1^{(k)}(s)).",
+    "related_entries": [
+      "Mubayi\u2013Suk Resolution of the Erd\u0151s\u2013Hajnal Problem for s = k+1",
+      "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s and A. Hajnal, On Ramsey like theorems, problems and results, Combinatorics (Proc. Conf. Combinatorial Math., Math. Inst., Oxford, 1972), pp. 123\u2013140, Inst. Math. Appl., Southhend-on-Sea, 1972.",
+        "authors": "P. Erd\u0151s and A. Hajnal",
+        "year": 1972,
+        "title": "On Ramsey like theorems, problems and results",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "D. Mubayi, A. Suk, The Erd\u0151s-Hajnal hypergraph Ramsey problem, submitted.",
+        "authors": "D. Mubayi and A. Suk",
+        "year": null,
+        "title": "The Erd\u0151s-Hajnal hypergraph Ramsey problem",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3599,
+        "width": 0.771,
+        "height": 0.0403
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3599,
+          "width": 0.771,
+          "height": 0.0233
+        },
+        {
+          "x": 0.411,
+          "y": 0.3713,
+          "width": 0.0112,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3814,
+          "width": 0.4068,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "For the latter, they conjectured that h(k)i(k + 1) = i+ 2. This was solved for all but three i recently by the author and Suk [15] via the following result.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1597,
+            "y": 0.2297,
+            "width": 0.6116,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.492,
+              "y": 0.2297,
+              "width": 0.0432,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7036,
+              "y": 0.2297,
+              "width": 0.0677,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1597,
+              "y": 0.2468,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Erd\u0151s\u2013Hajnal Hypergraph Ramsey Conjecture"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1558,
+            "y": 0.7385,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1558,
+              "y": 0.7385,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.6361,
+            "y": 0.2297,
+            "width": 0.0687,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6361,
+              "y": 0.2297,
+              "width": 0.0687,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "classical"
+        },
+        "year_formulated": {
+          "page_number": 3,
+          "box": {
+            "x": 0.304,
+            "y": 0.1261,
+            "width": 0.0419,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.304,
+              "y": 0.1261,
+              "width": 0.0419,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1972"
+        },
+        "resolution_details": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3441,
+            "width": 0.7711,
+            "height": 0.0831
+          },
+          "rects": [
+            {
+              "x": 0.5687,
+              "y": 0.3441,
+              "width": 0.0516,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6763,
+              "y": 0.3441,
+              "width": 0.0831,
+              "height": 0.0188
+            },
+            {
+              "x": 0.8042,
+              "y": 0.3441,
+              "width": 0.0813,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4008,
+              "y": 0.3599,
+              "width": 0.1337,
+              "height": 0.0233
+            },
+            {
+              "x": 0.6259,
+              "y": 0.3644,
+              "width": 0.1931,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3814,
+              "width": 0.0253,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4084,
+              "width": 0.233,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For s = k + 1, solved for all but three values of i by Mubayi and Suk (Theorem 6). General s > k + 1 remains open (including Erd\u0151s's $500 problem for h_1^{(k)}(s))."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-suk-erdos-hajnal-theorem",
+    "name": "Mubayi\u2013Suk Theorem on the Erd\u0151s\u2013Hajnal Problem for s = k+1",
+    "aliases": [
+      "Theorem 6 (Mubayi\u2013Suk)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "For integers 4 <= t <= k - 2, there exist positive constants c(k, t) and c'(k, t) such that twr_{t-1}(c n^{k-t+1}) <= r_k(k+1, t; n) <= twr_{t-1}(c' n^{k-t+1} log n) when k - t is even, and twr_{t-1}(c n^{(k-t+1)/2}) <= r_k(k+1, t; n) <= twr_{t-1}(c' n^{k-t+1} log n) when k - t is odd.",
+    "originators": [
+      "D. Mubayi",
+      "A. Suk"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by Mubayi and Suk, closing the 40-year gap between exponential and tower-function bounds for all but three values of t.",
+    "related_entries": [
+      "Erd\u0151s\u2013Hajnal Hypergraph Ramsey Conjecture",
+      "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "D. Mubayi, A. Suk, The Erd\u0151s-Hajnal hypergraph Ramsey problem, submitted.",
+        "authors": "D. Mubayi and A. Suk",
+        "year": null,
+        "title": "The Erd\u0151s-Hajnal hypergraph Ramsey problem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4084,
+        "width": 0.7711,
+        "height": 0.0841
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.4084,
+          "width": 0.7711,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4258,
+          "width": 0.0777,
+          "height": 0.0177
+        },
+        {
+          "x": 0.5183,
+          "y": 0.4531,
+          "width": 0.2923,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1697,
+          "y": 0.4598,
+          "width": 0.3113,
+          "height": 0.0216
+        },
+        {
+          "x": 0.5183,
+          "y": 0.4714,
+          "width": 0.2898,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Theorem 6. (Mubayi-Suk [15]) For 4 \u2264 t \u2264 k \u2212 2, there are positive c = c(k, t) and c\u2032 = c\u2032(k, t) such that twrt\u22121(c\u2032nk\u2212t+1 log n) \u2265 rk(k + 1, t; n) \u2265 twrt\u22121(c nk\u2212t+1) if k \u2212 t is even, twrt\u22121(c n(k\u2212t+1)/2) if k \u2212 t is odd.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4084,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4084,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.234,
+            "y": 0.4084,
+            "width": 0.6515,
+            "height": 0.0841
+          },
+          "rects": [
+            {
+              "x": 0.7391,
+              "y": 0.4084,
+              "width": 0.1464,
+              "height": 0.0188
+            },
+            {
+              "x": 0.234,
+              "y": 0.4598,
+              "width": 0.247,
+              "height": 0.0216
+            },
+            {
+              "x": 0.7065,
+              "y": 0.4737,
+              "width": 0.1016,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For integers 4 <= t <= k - 2, there exist positive constants c(k, t) and c'(k, t) such that twr_{t-1}(c n^{k-t+1}) <= r_k(k+1, t; n) <= twr_{t-1}(c' n^{k-t+1} log n) when k - t is even, and twr_{t-1}(c n^{(k-t+1)/2}) <= r_k(k+1, t; n) <= twr_{t-1}(c' n^{k-t+1} log n) when k - t is odd."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-ordered-erdos-hajnal-tight-path-conjecture",
+    "name": "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths",
+    "aliases": [
+      "Conjecture 8 (Mubayi)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "For integers 3 <= t <= k, there exist positive constants c = c(k, t) and c' = c'(k, t) such that twr_{t-2}(n^c) < r_k(k+1, t; P_n) < twr_{t-2}(n^{c'}), where r_k(s, t; P_n) is the minimum N such that every 2-coloring of [N]^k contains a blue ordered tight path P_n or an s-set with at least t red edges.",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "The upper bound twr_{t-2}(c n^{2k}) is proved in Theorem 9, improving on the trivial twr_{t-1}(n^c) bound. The matching tower lower bound remains open.",
+    "related_entries": [
+      "Erd\u0151s\u2013Hajnal Hypergraph Ramsey Conjecture",
+      "Upper Bound on r_k(k+1, t; P_n)",
+      "Sharp Bounds for r_k(k+1, 3; P_n), r_3(4, 3; P_n), and r_4(5, 4; P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6715,
+        "width": 0.6748,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6715,
+          "width": 0.6748,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3303,
+          "y": 0.6977,
+          "width": 0.3163,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "Conjecture 8. For 3 \u2264 t \u2264 k, there are positive c = c(k, t) and c\u2032 = c\u2032(k, t) such that twrt\u22122(nc) < rk(k + 1, t; Pn) < twrt\u22122(nc\u2032).",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1558,
+            "y": 0.7385,
+            "width": 0.0862,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1558,
+              "y": 0.7385,
+              "width": 0.0862,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-ordered-erdos-hajnal-upper-bound",
+    "name": "Upper Bound on r_k(k+1, t; P_n)",
+    "aliases": [
+      "Theorem 9 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "For all integers 3 <= t <= k, there exists c = c(k) such that r_k(k+1, t; P_n) < twr_{t-2}(c n^{2k}).",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by iterating the Erd\u0151s\u2013Rado pigeonhole recurrence t - 3 times down to Theorem 13 (f_k(n) <= 2n^2), matching the tower height conjectured in Conjecture 8.",
+    "related_entries": [
+      "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths",
+      "Quadratic Bound on f_k(n) Avoiding H_k(3) or Blue Tight Path"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s, R. Rado, Combinatorial theorems on classifications of subsets of a given set, Proc. London Math. Soc. (3) 2 (1952), 417\u2013439.",
+        "authors": "P. Erd\u0151s and R. Rado",
+        "year": 1952,
+        "title": "Combinatorial theorems on classifications of subsets of a given set",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.0896,
+        "width": 0.7218,
+        "height": 0.021
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.0896,
+          "width": 0.7218,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Theorem 9. For all 3 \u2264 t \u2264 k there exists c = c(k) such that rk(k + 1, t; Pn) < twrt\u22122(cn2k).",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6889,
+            "y": 0.0918,
+            "width": 0.0342,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6889,
+              "y": 0.0918,
+              "width": 0.0342,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Upper Bound on r_k(k+1, t; P_n)"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.0918,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.0918,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6679,
+            "y": 0.5585,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6679,
+              "y": 0.5585,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6889,
+            "y": 0.0896,
+            "width": 0.1473,
+            "height": 0.021
+          },
+          "rects": [
+            {
+              "x": 0.6889,
+              "y": 0.0896,
+              "width": 0.1473,
+              "height": 0.021
+            }
+          ],
+          "target_text": "For all integers 3 <= t <= k, there exists c = c(k) such that r_k(k+1, t; P_n) < twr_{t-2}(c n^{2k})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-sharp-bounds-ordered-erdos-hajnal-t3-t4",
+    "name": "Sharp Bounds for r_k(k+1, 3; P_n), r_3(4, 3; P_n), and r_4(5, 4; P_n)",
+    "aliases": [
+      "Theorem 10 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "(a) r_k(k+1, 3; P_n) <= 16n for n >= k >= 3; (b) 2n - 2 <= r_3(4, 3; P_n) <= 3n - 4 for n >= 3; (c) r_4(5, 4; P_n) >= 2^{n-2} + 1 for n >= 2.",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved using ordered brooms B_{a,m}^k and inductive constructions.",
+    "related_entries": [
+      "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths",
+      "Upper Bound on r_k(k+1, t; P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.19,
+        "width": 0.347,
+        "height": 0.0966
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.19,
+          "width": 0.3357,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2159,
+          "width": 0.316,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2418,
+          "width": 0.347,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2655,
+          "width": 0.2926,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Theorem 10. The following bounds hold: (a) rk(k + 1, 3; Pn) \u2264 16n for n \u2265 k \u2265 3 (b) 2n \u2212 2 \u2264 r3(4, 3; Pn) \u2264 3n \u2212 4 for n \u2265 3 (c) r4(5, 4; Pn) \u2265 2n\u22122 + 1 for n \u2265 2.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2318,
+            "y": 0.2159,
+            "width": 0.0344,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2318,
+              "y": 0.2159,
+              "width": 0.0344,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Sharp Bounds for r_k(k+1, 3; P_n), r_3(4, 3; P_n), and r_4(5, 4; P_n)"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.0918,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.0918,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6679,
+            "y": 0.5585,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6679,
+              "y": 0.5585,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1985,
+            "y": 0.2655,
+            "width": 0.2085,
+            "height": 0.021
+          },
+          "rects": [
+            {
+              "x": 0.1985,
+              "y": 0.2655,
+              "width": 0.2085,
+              "height": 0.021
+            }
+          ],
+          "target_text": "(a) r_k(k+1, 3; P_n) <= 16n for n >= k >= 3; (b) 2n - 2 <= r_3(4, 3; P_n) <= 3n - 4 for n >= 3; (c) r_4(5, 4; P_n) >= 2^{n-2} + 1 for n >= 2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-ramsey-multiplicity-problem-erdos",
+    "name": "Erd\u0151s Ramsey Multiplicity Problem for Complete Graphs",
+    "aliases": [
+      "Ramsey Multiplicity Constant alpha(l)"
+    ],
+    "entry_type": "open_problem",
+    "status": "partially_resolved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Extremal Graph Theory",
+      "Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C35",
+      "05D10"
+    ],
+    "statement_summary": "Determine the largest constant alpha = alpha(l) such that every 2-edge coloring of K_N contains at least (alpha - o(1)) N^l monochromatic copies of K_l.",
+    "originators": [
+      "P. Erd\u0151s"
+    ],
+    "year_formulated": 1962,
+    "resolution_details": "Erd\u0151s (1962) showed alpha(l) > 0 for all l >= 4. Thomason (1989) disproved Erd\u0151s's conjecture that random colorings are optimal. For l = 4, flag algebras give alpha(4) > 0.0287 / 4! (Nie\u00df; Sperfeld). Best bounds for large l remain far apart (Conlon, 2012).",
+    "related_entries": [
+      "Mubayi's Bound on the Ordered Ramsey Number of the Square of a Path"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [
+      {
+        "citation_text": "P. Erd\u0151s, On the number of complete subgraphs contained in certain graphs. Magyar tud. Akad. Mat. Kutat\u00f3 Int. K\u00f6zl., 7: 459464, 1962.",
+        "authors": "P. Erd\u0151s",
+        "year": 1962,
+        "title": "On the number of complete subgraphs contained in certain graphs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "A. Thomason, A disproof of a conjecture of Erd\u0151s in Ramsey theory. J. London Math. Soc. (2), 39(2):246255, 1989.",
+        "authors": "A. Thomason",
+        "year": 1989,
+        "title": "A disproof of a conjecture of Erd\u0151s in Ramsey theory",
+        "doi_or_arxiv": null,
+        "role": "disproof"
+      },
+      {
+        "citation_text": "D. Conlon, On the Ramsey multiplicity of complete graphs, Combinatorica 32 (2012), 171-186.",
+        "authors": "D. Conlon",
+        "year": 2012,
+        "title": "On the Ramsey multiplicity of complete graphs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Nie\u00df, Counting monochromatic copies of K4: a new lower bound for the Ramsey multiplicity problem, http://arxiv.org/pdf/1207.4714v1.pdf.",
+        "authors": "S. Nie\u00df",
+        "year": null,
+        "title": "Counting monochromatic copies of K4: a new lower bound for the Ramsey multiplicity problem",
+        "doi_or_arxiv": "arXiv:1207.4714",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "K. Sperfeld, On the minimal monochromatic K4-density, https://arxiv.org/pdf/1106.1030.pdf.",
+        "authors": "K. Sperfeld",
+        "year": null,
+        "title": "On the minimal monochromatic K4-density",
+        "doi_or_arxiv": "arXiv:1106.1030",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5071,
+        "width": 0.7712,
+        "height": 0.0373
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.5071,
+          "width": 0.2633,
+          "height": 0.0188
+        },
+        {
+          "x": 0.533,
+          "y": 0.5071,
+          "width": 0.3526,
+          "height": 0.02
+        },
+        {
+          "x": 0.1144,
+          "y": 0.522,
+          "width": 0.3981,
+          "height": 0.0224
+        }
+      ],
+      "target_text": "This problem asks for the largest \u03b1 = \u03b1(\u2113) such that every 2-edge coloring of KN yields at least (\u03b1 \u2212 o(1))N\u2113 monochromatic copies of K\u2113.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2371,
+            "y": 0.5071,
+            "width": 0.07,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2371,
+              "y": 0.5071,
+              "width": 0.07,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-r3-4-pn-via-square-path",
+    "name": "Reduction of r_3(4, P_n) to r(P_n^2, P_n^2)",
+    "aliases": [
+      "Theorem 12 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "The 3-uniform ordered Ramsey number of a 4-clique versus a tight path satisfies r_3(4, P_n) < 6nm, where m = r(P_n^2, P_n^2).",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by inductively growing a blue ordered broom B_{a,m} inside [6am]. Combined with Theorem 2, yields r_3(4, P_n) < n^{21} for large n.",
+    "related_entries": [
+      "Mubayi's Bound on the Ordered Ramsey Number of the Square of a Path",
+      "Tower Growth Rate of r_k(k+1, P_n)"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5531,
+        "width": 0.3792,
+        "height": 0.0188
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5531,
+          "width": 0.3792,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 12. r3(4, Pn) < 6nm where m = r(P2n, P2n).",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2358,
+            "y": 0.5508,
+            "width": 0.2652,
+            "height": 0.021
+          },
+          "rects": [
+            {
+              "x": 0.2358,
+              "y": 0.5531,
+              "width": 0.0736,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4581,
+              "y": 0.5508,
+              "width": 0.0429,
+              "height": 0.021
+            }
+          ],
+          "target_text": "Reduction of r_3(4, P_n) to r(P_n^2, P_n^2)"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5531,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5531,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2358,
+            "y": 0.5508,
+            "width": 0.4715,
+            "height": 0.0594
+          },
+          "rects": [
+            {
+              "x": 0.2358,
+              "y": 0.5508,
+              "width": 0.2652,
+              "height": 0.021
+            },
+            {
+              "x": 0.3671,
+              "y": 0.5902,
+              "width": 0.0313,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4699,
+              "y": 0.5902,
+              "width": 0.2374,
+              "height": 0.02
+            }
+          ],
+          "target_text": "The 3-uniform ordered Ramsey number of a 4-clique versus a tight path satisfies r_3(4, P_n) < 6nm, where m = r(P_n^2, P_n^2)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-mubayi-ordered-broom-hk3-bound",
+    "name": "Quadratic Bound on f_k(n) Avoiding H_k(3) or Blue Tight Path",
+    "aliases": [
+      "Theorem 13 (Mubayi)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Hypergraph Ramsey Theory",
+      "Ordered Ramsey Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05D10",
+      "05C65"
+    ],
+    "statement_summary": "Let f_k(n) be the minimum N such that every 2-coloring of [N]^k yields a blue tight path P_n or a (k+1)-set with at least 3 red edges including the smallest k vertices. Then f_k(n) <= 2n^2 for all n > k >= 3.",
+    "originators": [
+      "D. Mubayi"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved by inductively embedding a blue ordered broom B_{a,n} inside [2an], serving as the base case for Theorem 9.",
+    "related_entries": [
+      "Upper Bound on r_k(k+1, t; P_n)",
+      "Ordered Erd\u0151s\u2013Hajnal Conjecture for Tight Paths"
+    ],
+    "source_paper_id": "1609.07670",
+    "source_paper_url": "https://arxiv.org/abs/1609.07670",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1609.07670",
+      "arxiv": "1609.07670",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.07670/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6233,
+        "width": 0.3634,
+        "height": 0.021
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6233,
+          "width": 0.3634,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Theorem 13. fk(n) \u2264 2n2 for all n > k \u2265 3.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6255,
+            "width": 0.0867,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6255,
+              "width": 0.0867,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.5392,
+            "width": 0.7713,
+            "height": 0.0394
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.5392,
+              "width": 0.5645,
+              "height": 0.0223
+            },
+            {
+              "x": 0.7658,
+              "y": 0.5426,
+              "width": 0.12,
+              "height": 0.02
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5597,
+              "width": 0.4345,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6642,
+              "y": 0.5597,
+              "width": 0.2002,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Let f_k(n) be the minimum N such that every 2-coloring of [N]^k yields a blue tight path P_n or a (k+1)-set with at least 3 red edges including the smallest k vertices. Then f_k(n) <= 2n^2 for all n > k >= 3."
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,1167 @@
+{
+  "meta": {
+    "count": 12,
+    "db_response_time_ms": 79,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (fundamental theorem algebra Euler polyhedron pigeonhole) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (fundamental theorem algebra Euler polyhedron pigeonhole) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "fundamental theorem algebra Euler polyhedron pigeonhole",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:fundamental theorem algebra Euler polyhedron pigeonhole,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2019505723",
+      "doi": "https://doi.org/10.3934/jmd.2011.5.711",
+      "display_name": "Ziggurats and rotation numbers",
+      "publication_year": 2011,
+      "cited_by_count": 33,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.aimsciences.org/data/article/export-pdf?id=79637f1c-6cf1-43fc-947e-ea5a6d1780a0",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3934/jmd.2011.5.711",
+        "doi": "https://doi.org/10.3934/jmd.2011.5.711",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3934/jmd.2011.5.711",
+        "pdf_url": "https://www.aimsciences.org/data/article/export-pdf?id=79637f1c-6cf1-43fc-947e-ea5a6d1780a0",
+        "source": {
+          "id": "https://openalex.org/S7388327",
+          "display_name": "Journal of Modern Dynamics",
+          "issn_l": "1930-5311",
+          "issn": [
+            "1930-5311",
+            "1930-532X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310315844",
+          "host_organization_name": "American Institute of Mathematical Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315844"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Mathematical Sciences"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Modern Dynamics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2019505723",
+        "doi": "https://doi.org/10.3934/jmd.2011.5.711",
+        "mag": "2019505723",
+        "arxiv": "https://arxiv.org/abs/1110.0080"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5043899186",
+            "display_name": "Danny Calegari",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I241749",
+              "display_name": "University of Cambridge",
+              "ror": "https://ror.org/013meh722",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Danny Calegari",
+          "raw_affiliation_strings": [
+            "DPMMS, University of Cambridge, Cambridge CB3 0WA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "DPMMS, University of Cambridge, Cambridge CB3 0WA",
+              "institution_ids": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5017355369",
+            "display_name": "Alden Walker",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I122411786",
+              "display_name": "California Institute of Technology",
+              "ror": "https://ror.org/05dxps055",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alden Walker",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, California Institute of Technology, Pasadena, CA 91125"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, California Institute of Technology, Pasadena, CA 91125",
+              "institution_ids": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1788002494",
+      "doi": "https://doi.org/10.48550/arxiv.1109.0346",
+      "display_name": "Infinite-dimensional uniform polyhedra",
+      "publication_year": 2011,
+      "cited_by_count": 9,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1109.0346",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1109.0346",
+        "doi": "https://doi.org/10.48550/arxiv.1109.0346",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1109.0346",
+        "pdf_url": "https://arxiv.org/pdf/1109.0346",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1788002494",
+        "doi": "https://doi.org/10.48550/arxiv.1109.0346",
+        "mag": "1788002494",
+        "arxiv": "https://arxiv.org/abs/1109.0346"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5036474311",
+            "display_name": "Sergey Aleksandrovich Melikhov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6833-8292",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6833-8292"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Melikhov, Sergey A.",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4399856233",
+      "doi": "https://doi.org/10.1007/s00208-024-02920-x",
+      "display_name": "Recognition of Seifert fibered spaces with boundary is in NP",
+      "publication_year": 2024,
+      "cited_by_count": 7,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s00208-024-02920-x.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s00208-024-02920-x",
+        "doi": "https://doi.org/10.1007/s00208-024-02920-x",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s00208-024-02920-x",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00208-024-02920-x.pdf",
+        "source": {
+          "id": "https://openalex.org/S192217950",
+          "display_name": "Mathematische Annalen",
+          "issn_l": "0025-5831",
+          "issn": [
+            "0025-5831",
+            "1432-1807"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematische Annalen",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4399856233",
+        "doi": "https://doi.org/10.1007/s00208-024-02920-x",
+        "arxiv": "https://arxiv.org/abs/2306.04612"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": null,
+            "display_name": "Adele Jackson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8666-2827",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8666-2827"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I129604602",
+              "display_name": "The University of Sydney",
+              "ror": "https://ror.org/0384j8v12",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Adele Jackson",
+          "raw_affiliation_strings": [
+            "School of Mathematics and Statistics, The University of Sydney, Camperdown, NSW, 2006, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8666-2827",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics and Statistics, The University of Sydney, Camperdown, NSW, 2006, Australia",
+              "institution_ids": [
+                "https://openalex.org/I129604602"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2943980215",
+      "doi": null,
+      "display_name": "Tightening curves and graphs on surfaces",
+      "publication_year": 2018,
+      "cited_by_count": 5,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://www.ideals.illinois.edu/items/107616/bitstreams/351204/data.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:www.ideals.illinois.edu:2142/101519",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://hdl.handle.net/2142/101519",
+        "pdf_url": "https://www.ideals.illinois.edu/items/107616/bitstreams/351204/data.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306401358",
+          "display_name": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I157725225",
+          "host_organization_name": "University of Illinois Urbana-Champaign",
+          "host_organization_lineage": [
+            "https://openalex.org/I157725225"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2943980215",
+        "mag": "2943980215"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5003923315",
+            "display_name": "Hsien-Chih Chang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6714-7988",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6714-7988"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hsien-Chih Chang",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2506377850",
+      "doi": "https://doi.org/10.14279/depositonce-4545",
+      "display_name": "Combinatorial restrictions on cell complexes",
+      "publication_year": 2015,
+      "cited_by_count": 4,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://depositonce.tu-berlin.de/bitstreams/90961972-2e0b-4b4e-bc23-17bd46322906/download",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:depositonce.tu-berlin.de:11303/4842",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://depositonce.tu-berlin.de/handle/11303/4842",
+        "pdf_url": "https://depositonce.tu-berlin.de/bitstreams/90961972-2e0b-4b4e-bc23-17bd46322906/download",
+        "source": {
+          "id": "https://openalex.org/S4406922277",
+          "display_name": "DepositOnce",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "Doctoral Thesis"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2506377850",
+        "doi": "https://doi.org/10.14279/depositonce-4545",
+        "mag": "2506377850"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070597025",
+            "display_name": "Florian Frick",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7635-744X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7635-744X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4577782",
+              "display_name": "Technische Universit\u00e4t Berlin",
+              "ror": "https://ror.org/03v4gjf40",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4577782"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Frick, Florian",
+          "raw_affiliation_strings": [
+            "Fakult\u00e4t II \u2013 Mathematik und Naturwissenschaften, Technische Universit\u00e4t Berlin"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Fakult\u00e4t II \u2013 Mathematik und Naturwissenschaften, Technische Universit\u00e4t Berlin",
+              "institution_ids": [
+                "https://openalex.org/I4577782"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3149345337",
+      "doi": "https://doi.org/10.1093/imrn/rnac212",
+      "display_name": "Stable Torsion Length",
+      "publication_year": 2022,
+      "cited_by_count": 3,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2103.14116",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1093/imrn/rnac212",
+        "doi": "https://doi.org/10.1093/imrn/rnac212",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1093/imrn/rnac212",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S111381568",
+          "display_name": "International Mathematics Research Notices",
+          "issn_l": "1073-7928",
+          "issn": [
+            "1073-7928",
+            "1687-0247"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Mathematics Research Notices",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3149345337",
+        "doi": "https://doi.org/10.1093/imrn/rnac212",
+        "mag": "3149345337",
+        "arxiv": "https://arxiv.org/abs/2103.14116"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5041242071",
+            "display_name": "Chloe I. Avery",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chloe I Avery",
+          "raw_affiliation_strings": [
+            "Department of Mathematics , University of Chicago, Chicago, IL 60637, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics , University of Chicago, Chicago, IL 60637, USA",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5037525865",
+            "display_name": "Lvzhou Chen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9039-9745",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9039-9745"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Lvzhou Chen",
+          "raw_affiliation_strings": [
+            "Department of Mathematics , University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics , University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7211882603",
+      "doi": "https://doi.org/10.5281/zenodo.22644130",
+      "display_name": "Information Discrete Mathematics: the readout-first mathematical foundation (treatise, v1.6.0)",
+      "publication_year": 2026,
+      "cited_by_count": 2,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://zenodo.org/records/22644131/files/Information_Discrete_Mathematics_v1_6_0.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.22644130",
+        "doi": "https://doi.org/10.5281/zenodo.22644130",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.22644130",
+        "pdf_url": "https://zenodo.org/records/22644131/files/Information_Discrete_Mathematics_v1_6_0.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Book"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W7211882603",
+        "doi": "https://doi.org/10.5281/zenodo.22644130"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5133170052",
+            "display_name": "Yaoharee Lahtee",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-3861-0626",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-3861-0626"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Lahtee, Yaoharee",
+          "raw_affiliation_strings": [
+            "Open Civil Science Initiative"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-3861-0626",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Open Civil Science Initiative",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416456982",
+      "doi": "https://doi.org/10.1142/s0218216526500021",
+      "display_name": "A robot that unknots knots",
+      "publication_year": 2025,
+      "cited_by_count": 1,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2504.01254",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1142/s0218216526500021",
+        "doi": "https://doi.org/10.1142/s0218216526500021",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/s0218216526500021",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S55337115",
+          "display_name": "Journal of Knot Theory and Its Ramifications",
+          "issn_l": "0218-2165",
+          "issn": [
+            "0218-2165",
+            "1793-6527"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310319815",
+          "host_organization_name": "World Scientific",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319815"
+          ],
+          "host_organization_lineage_names": [
+            "World Scientific"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Knot Theory and Its Ramifications",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4416456982",
+        "doi": "https://doi.org/10.1142/s0218216526500021",
+        "arxiv": "https://arxiv.org/abs/2504.01254"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031559435",
+            "display_name": "Connie On Yu Hui",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6932-444X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6932-444X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I56590836",
+              "display_name": "Monash University",
+              "ror": "https://ror.org/02bfwt286",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Connie On Yu Hui",
+          "raw_affiliation_strings": [
+            "School of Mathematics, Monash University, Melbourne, Victoria, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6932-444X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics, Monash University, Melbourne, Victoria, Australia",
+              "institution_ids": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080547540",
+            "display_name": "Dionne Ibarra",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2472-2089",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2472-2089"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I56590836",
+              "display_name": "Monash University",
+              "ror": "https://ror.org/02bfwt286",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dionne Ibarra",
+          "raw_affiliation_strings": [
+            "School of Mathematics, Monash University, Melbourne, Victoria, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2472-2089",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics, Monash University, Melbourne, Victoria, Australia",
+              "institution_ids": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5057018104",
+            "display_name": "Louis Hirsch Kauffman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4135-8685",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4135-8685"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I113306721",
+              "display_name": "Hiroshima University",
+              "ror": "https://ror.org/03t78wx29",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I113306721"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I39422238",
+              "display_name": "University of Illinois Chicago",
+              "ror": "https://ror.org/02mpq6x41",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39422238"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405286890",
+              "display_name": "International Institute for Sustainability with Knotted Chiral Meta Matter",
+              "ror": "https://ror.org/03fnczv53",
+              "country_code": "JP",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I113306721",
+                "https://openalex.org/I4405286890"
+              ]
+            }
+          ],
+          "countries": [
+            "JP",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Louis H. Kauffman",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Illinois at Chicago, 851 South Morgan Street, Chicago, IL 60607-7045, USA",
+            "International Institute for Sustainability with Knotted Chiral Meta Matter (WPI-SKCM2), Hiroshima University, 1-3-1 Kagamiyama, Higashi-Hiroshima, Hiroshima 739-8526, Japan"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-4135-8685",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Illinois at Chicago, 851 South Morgan Street, Chicago, IL 60607-7045, USA",
+              "institution_ids": [
+                "https://openalex.org/I39422238"
+              ]
+            },
+            {
+              "raw_affiliation_string": "International Institute for Sustainability with Knotted Chiral Meta Matter (WPI-SKCM2), Hiroshima University, 1-3-1 Kagamiyama, Higashi-Hiroshima, Hiroshima 739-8526, Japan",
+              "institution_ids": [
+                "https://openalex.org/I113306721",
+                "https://openalex.org/I4405286890"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5127147128",
+            "display_name": "Emma N. McQuire",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-7432-2735",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-7432-2735"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I56590836",
+              "display_name": "Monash University",
+              "ror": "https://ror.org/02bfwt286",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Emma N. McQuire",
+          "raw_affiliation_strings": [
+            "School of Mathematics, Monash University, Melbourne, Victoria, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-7432-2735",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics, Monash University, Melbourne, Victoria, Australia",
+              "institution_ids": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021689851",
+            "display_name": "Gabriel Montoya-Vega",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5191-4820",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5191-4820"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1662191",
+              "display_name": "University of Puerto Rico at R\u00edo Piedras",
+              "ror": "https://ror.org/0453v4r20",
+              "country_code": "PR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1662191",
+                "https://openalex.org/I200399037"
+              ]
+            }
+          ],
+          "countries": [
+            "PR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gabriel Montoya-Vega",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Puerto Rico, R\u00edo Piedras, San Juan, PR, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5191-4820",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Puerto Rico, R\u00edo Piedras, San Juan, PR, USA",
+              "institution_ids": [
+                "https://openalex.org/I1662191"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055636402",
+            "display_name": "Sujoy Mukherjee",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3319-6703",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3319-6703"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I131651094",
+              "display_name": "University of Denver",
+              "ror": "https://ror.org/04w7skc03",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I131651094"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sujoy Mukherjee",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Denver, Denver, Colorado, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3319-6703",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Denver, Denver, Colorado, USA",
+              "institution_ids": [
+                "https://openalex.org/I131651094"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5132609808",
+            "display_name": "Corbin Reid",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-5048-5090",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-5048-5090"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I56590836",
+              "display_name": "Monash University",
+              "ror": "https://ror.org/02bfwt286",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Corbin Reid",
+          "raw_affiliation_strings": [
+            "School of Mathematics, Monash University, Melbourne, Victoria, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0004-5048-5090",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics, Monash University, Melbourne, Victoria, Australia",
+              "institution_ids": [
+                "https://openalex.org/I56590836"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

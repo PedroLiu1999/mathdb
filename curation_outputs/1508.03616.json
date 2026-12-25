@@ -1,0 +1,2894 @@
+[
+  {
+    "entry_id": "pr-regularity-structures-theory",
+    "name": "Theory of Regularity Structures",
+    "aliases": [
+      "Hairer's Regularity Structures"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Stochastic Analysis",
+      "math.PR",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60L30"
+    ],
+    "statement_summary": "A mathematical framework defined by a triple T = (A, T, G) consisting of an indexing set A bounded below with no accumulation points, a graded vector space T = direct-sum T_alpha of abstract symbols representing objects of homogeneity/order alpha, and a structure group G of linear transformations acting lower-triangularly (Gamma tau - tau in T_alpha^-). Together with models (Pi, Gamma) and modelled distributions D^gamma, it generalizes Taylor expansions to solve singular subcritical stochastic PDEs by truncating formal perturbative expansions and solving a fixed-point problem for the remainder.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Established in Hairer (2014, Invent. Math.) and successfully applied to solve local well-posedness for the KPZ equation, the dynamic Phi^4_3 model, and the multiplicative stochastic heat equation approximation.",
+    "related_entries": [
+      "Reconstruction Theorem",
+      "Hairer's Local Well-Posedness Meta-Theorem for Subcritical SPDEs",
+      "Method of Paracontrolled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[28] M. Hairer. Introduction to regularity structures. Brazilian Journal of Probability and Statistics, 29(2):175\u2013210, 2015.",
+        "authors": "M. Hairer",
+        "year": 2015,
+        "title": "Introduction to regularity structures",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1955,
+        "y": 0.1306,
+        "width": 0.6095,
+        "height": 0.049
+      },
+      "rects": [
+        {
+          "x": 0.6327,
+          "y": 0.1306,
+          "width": 0.0206,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1955,
+          "y": 0.1398,
+          "width": 0.6095,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.1447,
+          "width": 0.0313,
+          "height": 0.0349
+        },
+        {
+          "x": 0.2225,
+          "y": 0.1539,
+          "width": 0.0508,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Definition 3.2 ([27, Def. 2.1]). A regularity structure T consists of a triple (A, T, G).",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.54,
+            "y": 0.6254,
+            "width": 0.2324,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.54,
+              "y": 0.6254,
+              "width": 0.2324,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Theory of Regularity Structures"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.54,
+            "y": 0.6254,
+            "width": 0.0539,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.54,
+              "y": 0.6254,
+              "width": 0.0539,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-hairer-subcritical-spde-metatheorem",
+    "name": "Hairer's Local Well-Posedness Meta-Theorem for Subcritical Singular SPDEs",
+    "aliases": [
+      "Meta-Theorem 1.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60L30"
+    ],
+    "statement_summary": "For a subcritical stochastic PDE partial_t u = Delta u + F(u, grad u) + xi in d spatial dimensions on a compact domain with boundary conditions and suitable initial data, there is a natural notion of renormalized solution (obtained as limits of regularized and renormalized equations, parameterized by a finite-dimensional space) that exists and is unique on a random time interval [0, T) with T > 0.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Established in Hairer (2014) for subcritical equations (where under parabolic rescaling u_hat(t,x) = lambda^{d/2-1} u(lambda^2 t, lambda x) the nonlinearity vanishes as lambda -> 0), requiring d < 4 for dynamic Phi^4_d and d < 2 for KPZ.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Local Well-Posedness of Dynamic Phi^4_3"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1943,
+        "y": 0.832,
+        "width": 0.6109,
+        "height": 0.0318
+      },
+      "rects": [
+        {
+          "x": 0.1955,
+          "y": 0.832,
+          "width": 0.6097,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1943,
+          "y": 0.8449,
+          "width": 0.5729,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "Meta-Theorem 1.4 ([27]). Assume that SPDE (1.7) is subcritical. We assume that x takes values in a compact subset of Rd with some boundary conditions.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1955,
+            "y": 0.8326,
+            "width": 0.1325,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1955,
+              "y": 0.8326,
+              "width": 0.1325,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-phi4-triviality-high-dimensions",
+    "name": "Triviality of Phi^4_d Quantum Field Theory for d >= 4",
+    "aliases": [
+      "Aizenman-Fr\u00f6hlich triviality theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Constructive Quantum Field Theory",
+      "Statistical Mechanics",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "81T08",
+      "82B20"
+    ],
+    "statement_summary": "A non-trivial continuum Phi^4_d quantum field theory cannot exist in spatial dimensions d >= 5 (and extends to the critical dimension d = 4 with some caveats), showing that the subcriticality restriction d < 4 is not merely technical.",
+    "originators": [
+      "Michael Aizenman",
+      "J\u00fcrg Fr\u00f6hlich"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Proved independently by Aizenman (1982) and Fr\u00f6hlich (1982).",
+    "related_entries": [
+      "Phase Transition for Phi^4_2 Quantum Fields",
+      "Local Well-Posedness of Dynamic Phi^4_3"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[1] M. Aizenman. Geometric analysis of \u03d54 fields and Ising models. I, II. Comm. Math. Phys., 86(1):1\u201348, 1982.",
+        "authors": "M. Aizenman",
+        "year": 1982,
+        "title": "Geometric analysis of phi^4 fields and Ising models. I, II",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[16] J. Fr\u00f6hlich. On the triviality of \u03bb\u03d54 theories and the approach to the critical-point in d-greater-than-or-equal to 4 dimensions. Nuclear Physics B, 200(2):281\u2013296, 1982.",
+        "authors": "J. Fr\u00f6hlich",
+        "year": 1982,
+        "title": "On the triviality of lambda phi^4 theories and the approach to the critical-point in d >= 4 dimensions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1955,
+        "y": 0.1754,
+        "width": 0.61,
+        "height": 0.0449
+      },
+      "rects": [
+        {
+          "x": 0.7741,
+          "y": 0.1754,
+          "width": 0.0312,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.1881,
+          "width": 0.61,
+          "height": 0.0182
+        },
+        {
+          "x": 0.5456,
+          "y": 0.1959,
+          "width": 0.0137,
+          "height": 0.0124
+        },
+        {
+          "x": 0.1955,
+          "y": 0.2038,
+          "width": 0.3262,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "For example it has been proven that a non-trivial \u03a64d cannot exist for d \u2265 5 (this result extends to d \u2265 4 with some caveats) [1],[16]."
+    }
+  },
+  {
+    "entry_id": "pr-kpz-fixed-point-conjecture",
+    "name": "KPZ Fixed Point Scaling Limit Conjecture",
+    "aliases": [
+      "1-2-3 scaling limit of KPZ"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "KPZ Universality",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60K35"
+    ],
+    "statement_summary": "Under the 1-2-3 rescaling h_hat(t, x) = lambda^{-1/2} h(lambda^{3/2} t, lambda x) of the one-dimensional KPZ equation (modulo subtraction of a drift term), as lambda -> infinity the solution converges to a non-Gaussian scale-invariant Markov process called the KPZ fixed point, which does not coincide with the entropy solution of the inviscid Hamilton-Jacobi equation partial_t h = (1/2)(partial_x h)^2.",
+    "originators": [
+      "Ivan Corwin",
+      "Jeremy Quastel"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Open; noted as not yet very well understood in the lecture notes. Corwin and Quastel (2011) showed the limiting object does not coincide with the Hamilton-Jacobi entropy solution.",
+    "related_entries": [
+      "KPZ Equation",
+      "Convergence of WASEP to KPZ"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[9] I. Corwin and J. Quastel. Renormalization fixed point of the KPZ universality class. arXiv preprint arXiv:1103.3422, 2011.",
+        "authors": "I. Corwin, J. Quastel",
+        "year": 2011,
+        "title": "Renormalization fixed point of the KPZ universality class",
+        "doi_or_arxiv": "arXiv:1103.3422",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1955,
+        "y": 0.5578,
+        "width": 0.61,
+        "height": 0.0451
+      },
+      "rects": [
+        {
+          "x": 0.1955,
+          "y": 0.5578,
+          "width": 0.6096,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.5721,
+          "width": 0.61,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.5863,
+          "width": 0.1465,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Modulo the subtraction of a drift term, as \u03bb \u2192 \u221e the solution of (1.8) is conjectured to converge to an object called the KPZ fixed point (see [9]). This limiting object is not yet very well understood"
+    }
+  },
+  {
+    "entry_id": "pr-paracontrolled-distributions",
+    "name": "Method of Paracontrolled Distributions",
+    "aliases": [
+      "Paracontrolled calculus"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Harmonic Analysis",
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60"
+    ],
+    "statement_summary": "An alternative framework to regularity structures for constructing solutions to singular subcritical stochastic PDEs using Bony's paraproducts and commutator estimates, avoiding the abstract structure group and polynomial terms involving X.",
+    "originators": [
+      "Massimiliano Gubinelli",
+      "Peter Imkeller",
+      "Nicolas Perkowski"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Introduced by Gubinelli, Imkeller, and Perkowski (2012) and applied by Catellier and Chouk (2013) to construct local-in-time solutions to the 3D stochastic quantization (Phi^4_3) equation. Yields results essentially equivalent to regularity structures for Phi^4_3, though more complicated approximation results (like Hairer-Pardoux 2014 Wong-Zakai theorem) were noted as out of reach at the time.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Local Well-Posedness of Dynamic Phi^4_3"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[23] M. Gubinelli, P. Imkeller, and N. Perkowski. Paracontrolled distributions and singular pdes. arXiv preprint arXiv:1210.2684, 2012.",
+        "authors": "M. Gubinelli, P. Imkeller, N. Perkowski",
+        "year": 2012,
+        "title": "Paracontrolled distributions and singular pdes",
+        "doi_or_arxiv": "arXiv:1210.2684",
+        "role": "origin"
+      },
+      {
+        "citation_text": "[8] R. Catellier and K. Chouk. Paracontrolled distributions and the 3-dimensional stochastic quantization equation. arXiv preprint arXiv:1310.6869, 2013.",
+        "authors": "R. Catellier, K. Chouk",
+        "year": 2013,
+        "title": "Paracontrolled distributions and the 3-dimensional stochastic quantization equation",
+        "doi_or_arxiv": "arXiv:1310.6869",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1955,
+        "y": 0.6788,
+        "width": 0.6102,
+        "height": 0.0591
+      },
+      "rects": [
+        {
+          "x": 0.6124,
+          "y": 0.6788,
+          "width": 0.193,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.6929,
+          "width": 0.6102,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7072,
+          "width": 0.6102,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7213,
+          "width": 0.1829,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "In [23] Gubinelli, Imkeller and Perkowski developed the method of \u201cparacontrolled distributions\u201d to construct solutions to singular stochastic PDEs and this method was used in [8] to construct local in time solutions to \u03a643.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4042,
+            "y": 0.7498,
+            "width": 0.3051,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.4042,
+              "y": 0.7498,
+              "width": 0.3051,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Method of Paracontrolled Distributions"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6579,
+            "y": 0.6362,
+            "width": 0.0539,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6579,
+              "y": 0.6362,
+              "width": 0.0539,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5053,
+            "y": 0.7639,
+            "width": 0.0839,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5053,
+              "y": 0.7639,
+              "width": 0.0839,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5053,
+            "y": 0.7639,
+            "width": 0.0839,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5053,
+              "y": 0.7639,
+              "width": 0.0839,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-wilsonian-rg-spde",
+    "name": "Wilsonian Renormalization Group Approach to Singular SPDEs",
+    "aliases": [
+      "Kupiainen renormalization group method"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Renormalization Group",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "81T17"
+    ],
+    "statement_summary": "A Wilsonian renormalization group method for constructing solutions to singular subcritical stochastic PDEs independently of regularity structures and paracontrolled distributions.",
+    "originators": [
+      "Antti Kupiainen"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "Proposed by Kupiainen (2015) as a third independent approach to singular SPDEs such as dynamic Phi^4_3.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Method of Paracontrolled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[35] A. Kupiainen. Renormalization group and stochastic pdes. Annales Henri Poincare, pages 1\u201339, 2015.",
+        "authors": "A. Kupiainen",
+        "year": 2015,
+        "title": "Renormalization group and stochastic pdes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1955,
+        "y": 0.7213,
+        "width": 0.6098,
+        "height": 0.0308
+      },
+      "rects": [
+        {
+          "x": 0.4069,
+          "y": 0.7213,
+          "width": 0.3985,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7355,
+          "width": 0.4611,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Independently, in [35] Kupiainen proposed yet another method based on Wilsonian renormalization group analysis.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6579,
+            "y": 0.6362,
+            "width": 0.0539,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6579,
+              "y": 0.6362,
+              "width": 0.0539,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5053,
+            "y": 0.7639,
+            "width": 0.0839,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5053,
+              "y": 0.7639,
+              "width": 0.0839,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5053,
+            "y": 0.7639,
+            "width": 0.0839,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5053,
+              "y": 0.7639,
+              "width": 0.0839,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-phi4-2-triviality-unrenormalized",
+    "name": "Triviality of the Unrenormalized 2D Stochastic Allen-Cahn Equation",
+    "aliases": [
+      "Hairer-Ryser-Weber triviality theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15"
+    ],
+    "statement_summary": "For the unrenormalized regularized 2D stochastic Allen-Cahn (Phi^4_2) equation partial_t phi_delta = Delta phi_delta - phi_delta^3 + xi_delta on the two-dimensional torus, the solutions phi_delta converge to the trivial limit 0 as the regularization parameter delta -> 0 for any initial condition.",
+    "originators": [
+      "Martin Hairer",
+      "Marc D. Ryser",
+      "Hendrik Weber"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved by Hairer, Ryser, and Weber (2012), demonstrating the necessity of diverging Wick renormalization constants c_delta ~ C_1 log(delta^{-1}) in d = 2.",
+    "related_entries": [
+      "Da Prato-Debussche Argument for Dynamic Phi^4_2"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[31] M. Hairer, M. D. Ryser, and H. Weber. Triviality of the 2d stochastic Allen-Cahn equation. Electron. J. Probab, 17(39):1\u201314, 2012.",
+        "authors": "M. Hairer, M. D. Ryser, H. Weber",
+        "year": 2012,
+        "title": "Triviality of the 2d stochastic Allen-Cahn equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1955,
+        "y": 0.701,
+        "width": 0.61,
+        "height": 0.0449
+      },
+      "rects": [
+        {
+          "x": 0.7366,
+          "y": 0.701,
+          "width": 0.0689,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7135,
+          "width": 0.6098,
+          "height": 0.0183
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7294,
+          "width": 0.6099,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "However in [31] this example was studied4 on the two dimensional torus and it was shown that as \u03b4 \u2193 0 the solutions \u03d5\u03b4 converge to the trivial limit 0 for any initial condition!"
+    }
+  },
+  {
+    "entry_id": "pr-wasep-to-kpz-convergence",
+    "name": "Convergence of Weakly Asymmetric Simple Exclusion Process to KPZ",
+    "aliases": [
+      "Bertini-Giacomin Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15"
+    ],
+    "statement_summary": "The renormalized solutions of the one-dimensional Kardar-Parisi-Zhang (KPZ) equation and stochastic Burgers equation arise rigorously as continuum scaling limits of the weakly asymmetric simple exclusion process (WASEP), providing physical justification that renormalized solutions are the physically relevant ones.",
+    "originators": [
+      "Lorenzo Bertini",
+      "Giambattista Giacomin"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Proved by Bertini and Giacomin (1997).",
+    "related_entries": [
+      "KPZ Fixed Point Scaling Limit Conjecture"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[4] L. Bertini and G. Giacomin. Stochastic Burgers and KPZ equations from particle systems. Comm. Math. Phys., 183(3):571\u2013607, 1997.",
+        "authors": "L. Bertini, G. Giacomin",
+        "year": 1997,
+        "title": "Stochastic Burgers and KPZ equations from particle systems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1955,
+        "y": 0.771,
+        "width": 0.6098,
+        "height": 0.0449
+      },
+      "rects": [
+        {
+          "x": 0.7402,
+          "y": 0.771,
+          "width": 0.0619,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7853,
+          "width": 0.6098,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7994,
+          "width": 0.6023,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Furthermore, it was shown in [4] that the solutions to KPZ arise as continuum limits for the weakly asymmetric simple exclusion process, a natural surface growth model.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2243,
+            "y": 0.771,
+            "width": 0.3894,
+            "height": 0.0449
+          },
+          "rects": [
+            {
+              "x": 0.5926,
+              "y": 0.771,
+              "width": 0.0212,
+              "height": 0.0166
+            },
+            {
+              "x": 0.525,
+              "y": 0.7853,
+              "width": 0.0627,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2243,
+              "y": 0.7994,
+              "width": 0.334,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Convergence of Weakly Asymmetric Simple Exclusion Process to KPZ"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-phi4-2-dynamic-ising-kac-convergence",
+    "name": "Convergence of the 2D Dynamic Ising-Kac Model to Dynamic Phi^4_2",
+    "aliases": [
+      "Mourrat-Weber scaling limit theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "Statistical Mechanics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15",
+      "82C20"
+    ],
+    "statement_summary": "For the two-dimensional Glauber-dynamic Ising model with long-range Kac interaction range gamma^{-1}, under the scaling epsilon ~ gamma^{4/(4-d)}, alpha ~ gamma^{2d/(4-d)}, delta ~ gamma^{d/(4-d)} (for d=2) and near-critical inverse temperature shifted logarithmically as beta - 1 = alpha(c_gamma - m^2), the rescaled averaged spin field X_gamma converges in law as gamma -> 0 to the renormalized solution of dynamic Phi^4_2.",
+    "originators": [
+      "Jean-Christophe Mourrat",
+      "Hendrik Weber"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved in d = 2 by Mourrat and Weber (2014). The 1D case (requiring no renormalization) was proved earlier by Bertini-Presutti-R\u00fcdiger-Saada (1993) and Fritz-R\u00fcdiger (1995), following the scaling relations conjectured by Giacomin-Lebowitz-Presutti (1999).",
+    "related_entries": [
+      "Da Prato-Debussche Argument for Dynamic Phi^4_2",
+      "Conjectured 3D Dynamic Ising-Kac Convergence to Phi^4_3"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[37] J.-C. Mourrat and H. Weber. Convergence of the two-dimensional dynamic Ising-Kac model to \u03a642. ArXiv e-prints, Oct. 2014.",
+        "authors": "J.-C. Mourrat, H. Weber",
+        "year": 2014,
+        "title": "Convergence of the two-dimensional dynamic Ising-Kac model to Phi^4_2",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[5] L. Bertini, E. Presutti, B. R\u00fcdiger, and E. Saada. Dynamical fluctuations at the critical point: convergence to a nonlinear stochastic PDE. Teor. Veroyatnost. i Primenen., 38(4):689\u2013741, 1993.",
+        "authors": "L. Bertini, E. Presutti, B. R\u00fcdiger, E. Saada",
+        "year": 1993,
+        "title": "Dynamical fluctuations at the critical point: convergence to a nonlinear stochastic PDE",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[18] G. Giacomin, J. L. Lebowitz, and E. Presutti. Deterministic and stochastic hydrodynamic equations arising from simple microscopic model systems. In Stochastic partial differential equations: six perspectives, volume 64 of Math. Surveys Monogr., pages 107\u2013152. Amer. Math. Soc., Providence, RI, 1999.",
+        "authors": "G. Giacomin, J. L. Lebowitz, E. Presutti",
+        "year": 1999,
+        "title": "Deterministic and stochastic hydrodynamic equations arising from simple microscopic model systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1935,
+        "y": 0.6034,
+        "width": 0.6123,
+        "height": 0.1056
+      },
+      "rects": [
+        {
+          "x": 0.5327,
+          "y": 0.6034,
+          "width": 0.2723,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.6177,
+          "width": 0.1693,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4532,
+          "y": 0.6314,
+          "width": 0.0227,
+          "height": 0.0349
+        },
+        {
+          "x": 0.4865,
+          "y": 0.6384,
+          "width": 0.0781,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1949,
+          "y": 0.6634,
+          "width": 0.6109,
+          "height": 0.0171
+        },
+        {
+          "x": 0.1935,
+          "y": 0.6777,
+          "width": 0.6113,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.6919,
+          "width": 0.4828,
+          "height": 0.0171
+        }
+      ],
+      "target_text": "Indeed, the main result of [37] states that for d = 2 if we set (\u03b2 \u2212 1) = \u03b1(c\u03b3 \u2212 m2), where the \u201cmass\u201d m \u2208 R is fixed and the extra term c\u03b3 chosen in a suitable way (diverging logarithmically) as \u03b3 goes to 0, then (under suitable assumptions on the initial data) X\u03b3 does indeed converge in law to the solution of (\u03a64d)."
+    }
+  },
+  {
+    "entry_id": "pr-phi4-3-dynamic-ising-kac-conjecture",
+    "name": "Conjectured Convergence of the 3D Dynamic Ising-Kac Model to Dynamic Phi^4_3",
+    "aliases": [
+      "3D Ising-Kac scaling limit conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Interacting Particle Systems",
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "60H15",
+      "82C20"
+    ],
+    "statement_summary": "Under the scaling relations epsilon ~ gamma^4, alpha ~ gamma^6, delta ~ gamma^3 for the three-dimensional dynamic Ising model with long-range Kac interaction near criticality (with suitably diverging shift of the critical temperature), the rescaled local averaged spin field converges in law to the renormalized solution of dynamic Phi^4_3.",
+    "originators": [
+      "Giambattista Giacomin",
+      "Joel L. Lebowitz",
+      "Errico Presutti"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "Open in d = 3 as of the lecture notes (2015/2017); proved in d = 1 and d = 2.",
+    "related_entries": [
+      "Convergence of the 2D Dynamic Ising-Kac Model to Dynamic Phi^4_2",
+      "Local Well-Posedness of Dynamic Phi^4_3"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[18] G. Giacomin, J. L. Lebowitz, and E. Presutti. Deterministic and stochastic hydrodynamic equations arising from simple microscopic model systems. In Stochastic partial differential equations: six perspectives, volume 64 of Math. Surveys Monogr., pages 107\u2013152. Amer. Math. Soc., Providence, RI, 1999.",
+        "authors": "G. Giacomin, J. L. Lebowitz, E. Presutti",
+        "year": 1999,
+        "title": "Deterministic and stochastic hydrodynamic equations arising from simple microscopic model systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1955,
+        "y": 0.6919,
+        "width": 0.6098,
+        "height": 0.0307
+      },
+      "rects": [
+        {
+          "x": 0.7293,
+          "y": 0.6919,
+          "width": 0.076,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.706,
+          "width": 0.3449,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "A similar result is expected to hold in three dimensions.",
+      "fields": {
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2574,
+            "y": 0.6177,
+            "width": 0.0411,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.2574,
+              "y": 0.6177,
+              "width": 0.0411,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Open in d = 3 as of the lecture notes (2015/2017); proved in d = 1 and d = 2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-phi4-2-phase-transition-glimm-jaffe-spencer",
+    "name": "Phase Transition for Phi^4_2 Quantum Fields",
+    "aliases": [
+      "Glimm-Jaffe-Spencer Peierls argument"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Constructive Quantum Field Theory",
+      "Statistical Mechanics",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "81T08",
+      "82B26"
+    ],
+    "statement_summary": "The Euclidean Phi^4_2 quantum field theory measure (the formal invariant measure of the dynamic Phi^4_2 equation) exhibits a phase transition in two dimensions, proved via a sophisticated continuum version of the classical Peierls argument for the ferromagnetic Ising model.",
+    "originators": [
+      "James Glimm",
+      "Arthur Jaffe",
+      "Thomas Spencer"
+    ],
+    "year_formulated": 1975,
+    "resolution_details": "Proved by Glimm, Jaffe, and Spencer (1975) extending Peierls' (1936) argument for the Ising model.",
+    "related_entries": [
+      "Triviality of Phi^4_d Quantum Field Theory for d >= 4"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[21] J. Glimm, A. Jaffe, and T. Spencer. Phase transitions for \u03d542 quantum fields. Communications in Mathematical Physics, 45(3):203\u2013216, 1975.",
+        "authors": "J. Glimm, A. Jaffe, T. Spencer",
+        "year": 1975,
+        "title": "Phase transitions for phi^4_2 quantum fields",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[41] R. Peierls. On Ising\u2019s model of ferromagnetism. In Mathematical Proceedings of the Cambridge Philosophical Society, volume 32, pages 477\u2013481. Cambridge Univ Press, 1936.",
+        "authors": "R. Peierls",
+        "year": 1936,
+        "title": "On Ising's model of ferromagnetism",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1955,
+        "y": 0.431,
+        "width": 0.6097,
+        "height": 0.0592
+      },
+      "rects": [
+        {
+          "x": 0.6491,
+          "y": 0.431,
+          "width": 0.156,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.4452,
+          "width": 0.6095,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.4593,
+          "width": 0.6097,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.4736,
+          "width": 0.2552,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "For example, in [21] the authors showed that the concrete measure corresponding to (1.1) in d = 2 has a phase transition; their proof is a sophisticated version of the classical Peierls argument [41] for the Ising model.",
+      "fields": {
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6834,
+            "y": 0.4593,
+            "width": 0.0658,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6834,
+              "y": 0.4593,
+              "width": 0.0658,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kolmogorov-criterion-besov-distributions",
+    "name": "Kolmogorov-Type Criterion for Random Distributions in Scaled Besov Spaces",
+    "aliases": [
+      "Theorem 2.7"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic Analysis",
+      "Function Spaces",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60G20",
+      "46E35"
+    ],
+    "statement_summary": "If a linear Schwartz-indexed stochastic process xi satisfies E|xi(S^lambda_z eta)|^p <= C lambda^{alpha p} for some alpha < 0, p >= 1, and all scaled test functions S^lambda_z eta with lambda in (0, 1], then xi has a modification xi_tilde such that E ||xi_tilde||^p_{C^{alpha'}_s(K)} < infinity for every compact K and every alpha' < alpha - (d+2)/p. In particular, space-time white noise lies in C^{-d/2 - 1 - kappa}_s for every kappa > 0.",
+    "originators": [
+      "Jean-Christophe Mourrat",
+      "Hendrik Weber"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "Proved via a wavelet or Littlewood-Paley characterization of Besov norms reducing to a discrete dyadic sum, a small variation of Mourrat-Weber (2015, Thm. 5.2).",
+    "related_entries": [
+      "Nelson's Hypercontractivity Estimate"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[38] J.-C. Mourrat and H. Weber. Global well-posedness of the dynamic \u03d54 model in the plane. arXiv preprint arXiv:1501.06191, 2015.",
+        "authors": "J.-C. Mourrat, H. Weber",
+        "year": 2015,
+        "title": "Global well-posedness of the dynamic phi^4 model in the plane",
+        "doi_or_arxiv": "arXiv:1501.06191",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1955,
+        "y": 0.3935,
+        "width": 0.6147,
+        "height": 0.0308
+      },
+      "rects": [
+        {
+          "x": 0.5583,
+          "y": 0.3935,
+          "width": 0.2519,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.4077,
+          "width": 0.5964,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "The following \u201cKolmogorov like\u201d theorem which is small variation of [38, Thm 5.2] shows that this is almost true.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.1955,
+            "y": 0.4077,
+            "width": 0.0665,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.1955,
+              "y": 0.4077,
+              "width": 0.0665,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-parabolic-schauder-estimate",
+    "name": "Parabolic Schauder Estimate in Scaled H\u00f6lder-Besov Spaces",
+    "aliases": [
+      "Theorem 2.8 (Schauder Estimate)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Partial Differential Equations",
+      "Stochastic PDEs",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35K05",
+      "60H15"
+    ],
+    "statement_summary": "For f in C^alpha_s(Lambda) with alpha not an integer, the Duhamel heat-kernel convolution u(s, x) = integral_{Lambda_s} K(s - r, x - y) f(r, y) dy dr satisfies ||u||_{C^{alpha+2}_s(Lambda_t)} <= C ||f||_{C^alpha_s(Lambda_t)}, gaining two degrees of parabolic regularity.",
+    "originators": [
+      "Nicolai V. Krylov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Classical result in parabolic H\u00f6lder-Besov spaces (see e.g. Krylov 1998 and Hairer 2014, Sec. 5).",
+    "related_entries": [
+      "Abstract Schauder Integration Theorem for Modelled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[34] N. Krylov. Lectures on Elliptic and Parabolic problems in H\u00f6lder spaces. Graduate Studies in Mathematics, 12, 1998.",
+        "authors": "N. V. Krylov",
+        "year": 1998,
+        "title": "Lectures on Elliptic and Parabolic problems in H\u00f6lder spaces",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1945,
+        "y": 0.2801,
+        "width": 0.6106,
+        "height": 0.1112
+      },
+      "rects": [
+        {
+          "x": 0.5398,
+          "y": 0.2801,
+          "width": 0.0156,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.2893,
+          "width": 0.4464,
+          "height": 0.0166
+        },
+        {
+          "x": 0.5486,
+          "y": 0.2952,
+          "width": 0.013,
+          "height": 0.0108
+        },
+        {
+          "x": 0.3772,
+          "y": 0.3064,
+          "width": 0.0237,
+          "height": 0.0349
+        },
+        {
+          "x": 0.5353,
+          "y": 0.3064,
+          "width": 0.0751,
+          "height": 0.0349
+        },
+        {
+          "x": 0.3451,
+          "y": 0.3161,
+          "width": 0.3055,
+          "height": 0.0158
+        },
+        {
+          "x": 0.7638,
+          "y": 0.3157,
+          "width": 0.0413,
+          "height": 0.0166
+        },
+        {
+          "x": 0.426,
+          "y": 0.3272,
+          "width": 0.0214,
+          "height": 0.0131
+        },
+        {
+          "x": 0.1945,
+          "y": 0.343,
+          "width": 0.505,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4105,
+          "y": 0.3563,
+          "width": 0.1445,
+          "height": 0.0349
+        },
+        {
+          "x": 0.4633,
+          "y": 0.3705,
+          "width": 0.1186,
+          "height": 0.0136
+        },
+        {
+          "x": 0.4424,
+          "y": 0.3761,
+          "width": 0.0128,
+          "height": 0.0078
+        },
+        {
+          "x": 0.54,
+          "y": 0.3761,
+          "width": 0.0128,
+          "height": 0.0078
+        }
+      ],
+      "target_text": "Theorem 2.8 (Schauder Estimate). For f in C\u03b1s (\u039b) define u(s, x) := \u222b\u039bs K(s \u2212 r, x \u2212 y) f(r, y) dy dr (2.7) interpreted in a distributional sense if \u03b1 < 0. Then if \u03b1 \u2209 Z, we have \u2225u\u2225C\u03b1+2s (\u039bt) \u2272 \u2225f\u2225C\u03b1s (\u039bt).",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1949,
+            "y": 0.2899,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.2899,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 13,
+          "box": {
+            "x": 0.5033,
+            "y": 0.2225,
+            "width": 0.0658,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5033,
+              "y": 0.2225,
+              "width": 0.0658,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-young-multiplication-theorem",
+    "name": "Multiplication Theorem for Scaled H\u00f6lder-Besov Distributions",
+    "aliases": [
+      "Theorem 2.13",
+      "Bony/Young product criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Harmonic Analysis",
+      "Stochastic PDEs",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "46E35",
+      "60H15"
+    ],
+    "statement_summary": "If alpha + beta > 0, there exists a continuous bilinear map B: C^alpha_s x C^beta_s -> C^{alpha wedge beta}_s extending the pointwise product of smooth functions. Conversely, if alpha + beta <= 0, no such continuous bilinear extension exists.",
+    "originators": [
+      "Martin Hairer",
+      "Hajer Bahouri",
+      "Jean-Yves Chemin",
+      "Rapha\u00ebl Danchin"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Standard result in Besov space paradifferential calculus (e.g., Bahouri-Chemin-Danchin 2011, Sec. 2.6; Hairer 2014, Prop. 4.11).",
+    "related_entries": [
+      "Multiplication Theorem for Modelled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[3] H. Bahouri, J.-Y. Chemin, and R. Danchin. Fourier analysis and nonlinear partial differential equations, volume 343. Springer, 2011.",
+        "authors": "H. Bahouri, J.-Y. Chemin, R. Danchin",
+        "year": 2011,
+        "title": "Fourier analysis and nonlinear partial differential equations",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1943,
+        "y": 0.829,
+        "width": 0.6111,
+        "height": 0.0412
+      },
+      "rects": [
+        {
+          "x": 0.1949,
+          "y": 0.829,
+          "width": 0.6105,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4518,
+          "y": 0.8353,
+          "width": 0.0927,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1943,
+          "y": 0.8445,
+          "width": 0.2385,
+          "height": 0.0166
+        },
+        {
+          "x": 0.57,
+          "y": 0.8445,
+          "width": 0.0737,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4607,
+          "y": 0.8496,
+          "width": 0.0901,
+          "height": 0.0117
+        }
+      ],
+      "target_text": "Theorem 2.13 ([27, Prop 4.11], see also [3, Sec 2.6]). Suppose that \u03b1+ \u03b2 > 0, then there exists a bilinear form B(\u22c5, \u22c5) : C\u03b1s \u00d7 C\u03b2s \u2192 C\u03b1\u2227\u03b2s such that",
+      "fields": {
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1949,
+            "y": 0.8296,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.8296,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-da-prato-debussche-argument",
+    "name": "Da Prato-Debussche Argument for Dynamic Phi^4_2",
+    "aliases": [
+      "Strong solutions to 2D stochastic quantization"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15"
+    ],
+    "statement_summary": "Decomposing the solution of the renormalized 2D dynamic Phi^4_2 equation as phi = Z + v (where Z is the stochastic convolution solving the additive stochastic heat equation), one constructs the Wick powers :Z^2: and :Z^3: in C^{-kappa}_s probabilistically and then solves a deterministic fixed-point equation for the smoother remainder v in C^{2-kappa}_s. Global existence in time follows from the sign of -v^3 (Mourrat-Weber 2015).",
+    "originators": [
+      "Giuseppe Da Prato",
+      "Arnaud Debussche"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Proved by Da Prato and Debussche (2003); global well-posedness in the plane established by Mourrat and Weber (2015). Fails in d = 3 because the product :Z^2: v remains ill-defined regardless of how far the additive expansion is pushed.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Bourgain's 2D Defocusing NLS Invariant Measure Theorem"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[11] G. Da Prato and A. Debussche. Strong solutions to the stochastic quantization equations. Ann. Probab., 31(4):1900\u20131916, 2003.",
+        "authors": "G. Da Prato, A. Debussche",
+        "year": 2003,
+        "title": "Strong solutions to the stochastic quantization equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[38] J.-C. Mourrat and H. Weber. Global well-posedness of the dynamic \u03d54 model in the plane. arXiv preprint arXiv:1501.06191, 2015.",
+        "authors": "J.-C. Mourrat, H. Weber",
+        "year": 2015,
+        "title": "Global well-posedness of the dynamic phi^4 model in the plane",
+        "doi_or_arxiv": "arXiv:1501.06191",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1955,
+        "y": 0.161,
+        "width": 0.6103,
+        "height": 0.0308
+      },
+      "rects": [
+        {
+          "x": 0.2157,
+          "y": 0.161,
+          "width": 0.5901,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.1753,
+          "width": 0.5777,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "The renormalization and the Picard iteration for \u03a642 were performed in a very elegant way in [11] by a method we call the Da Prato - Debussche argument.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.5244,
+            "y": 0.1753,
+            "width": 0.2487,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5244,
+              "y": 0.1753,
+              "width": 0.2487,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "pr-da-prato-debussche-argument"
+        },
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.255,
+            "y": 0.5825,
+            "width": 0.0721,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.255,
+              "y": 0.5825,
+              "width": 0.0721,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-bourgain-2d-nls-gibbs-measure",
+    "name": "Bourgain's Invariant Measure and Wick Renormalization Theorem for 2D Defocusing NLS",
+    "aliases": [
+      "Wick-ordered 2D cubic NLS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dispersive PDEs",
+      "Stochastic Analysis",
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q55",
+      "60H15"
+    ],
+    "statement_summary": "For the 2D defocusing cubic nonlinear Schr\u00f6dinger equation i partial_t phi = Delta phi - phi^3 with complex Gaussian free field initial data on the torus, decomposing phi = z + v with z(t) = e^{-i Delta t} phi(0) and Wick-renormalizing the square and cube of z(t) allows solving for the remainder v in a space of positive differentiability, establishing invariance of the Gibbs measure.",
+    "originators": [
+      "Jean Bourgain"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Proved by Bourgain (1996), predating the Da Prato-Debussche argument for parabolic SPDEs despite the Schr\u00f6dinger semigroup lacking parabolic smoothing.",
+    "related_entries": [
+      "Da Prato-Debussche Argument for Dynamic Phi^4_2"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[6] J. Bourgain. Invariant measures for the 2d-defocusing nonlinear Schr\u00f6dinger equation. Comm. Math. Phys., 176(2):421\u2013445, 1996.",
+        "authors": "J. Bourgain",
+        "year": 1996,
+        "title": "Invariant measures for the 2d-defocusing nonlinear Schr\u00f6dinger equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[39] A. R. Nahmod and G. Staffilani. Almost sure well-posedness for the periodic 3D quintic nonlinear Schr\u00f6dinger equation below the energy space. J. Eur. Math. Soc. (JEMS), 17(7):1687\u20131759, 2015.",
+        "authors": "A. R. Nahmod, G. Staffilani",
+        "year": 2015,
+        "title": "Almost sure well-posedness for the periodic 3D quintic nonlinear Schr\u00f6dinger equation below the energy space",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1955,
+        "y": 0.8331,
+        "width": 0.61,
+        "height": 0.0592
+      },
+      "rects": [
+        {
+          "x": 0.4248,
+          "y": 0.8331,
+          "width": 0.3807,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4175,
+          "y": 0.838,
+          "width": 0.0364,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1955,
+          "y": 0.8473,
+          "width": 0.61,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.8615,
+          "width": 0.6095,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.8758,
+          "width": 0.1217,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "He then performed the same Wick renormalisation for the square and the cube of z(t) and showed that the equation for the remainder v = \u03d5 \u2212 z can be solved as a fixed point problem in a space of function of positive differentiability.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.255,
+            "y": 0.5825,
+            "width": 0.0721,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.255,
+              "y": 0.5825,
+              "width": 0.0721,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-abstract-polynomial-characterization-holder",
+    "name": "Characterization of C^alpha_s Spaces via Abstract Polynomial Regularity Structure",
+    "aliases": [
+      "Theorem 3.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic Analysis",
+      "Function Spaces",
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60L30",
+      "46E35"
+    ],
+    "statement_summary": "For alpha > 0, a function f: R^{d+1} -> R belongs to the scaled H\u00f6lder space C^alpha_s if and only if it lifts to a modelled distribution F: R^{d+1} -> T_alpha^- in the abstract polynomial regularity structure with <F(z), 1> = f(z) and ||F(x) - Gamma_{xy} F(y)||_beta <= C ||x - y||_s^{alpha - beta} uniformly on compact sets.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Fundamental motivating characterization in the theory of regularity structures.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Controlled Rough Paths Embedding"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1935,
+        "y": 0.2551,
+        "width": 0.6119,
+        "height": 0.0847
+      },
+      "rects": [
+        {
+          "x": 0.3409,
+          "y": 0.2551,
+          "width": 0.1033,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.2644,
+          "width": 0.6099,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1935,
+          "y": 0.2772,
+          "width": 0.6115,
+          "height": 0.019
+        },
+        {
+          "x": 0.2959,
+          "y": 0.2845,
+          "width": 0.0156,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1943,
+          "y": 0.2937,
+          "width": 0.5997,
+          "height": 0.0166
+        },
+        {
+          "x": 0.3048,
+          "y": 0.2997,
+          "width": 0.1866,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1955,
+          "y": 0.3067,
+          "width": 0.1669,
+          "height": 0.0189
+        },
+        {
+          "x": 0.492,
+          "y": 0.3067,
+          "width": 0.3134,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1941,
+          "y": 0.3232,
+          "width": 0.232,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Theorem 3.3. Let T\u00af = (A, T, G) be the regularity structure of abstract polynomials (in d + 1 components). Suppose that \u03b1 > 0. Then a function f : Rd+1 \u2192 R is a member of C\u03b1s (as in Definition 2.4) if and only if there exists a function F : Rd+1 \u2192 T\u2212\u03b1 such that \u27e8F(z), 1\u27e9 = f(z) and for every compact set K \u2286 Rd+1 and every \u03b2 \u2208 A with \u03b2 < \u03b1 one has",
+      "fields": {
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1949,
+            "y": 0.2649,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.2649,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-rough-paths-theory",
+    "name": "Theory of Rough Paths",
+    "aliases": [
+      "Lyons rough paths"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic Analysis",
+      "Rough Paths",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60L20",
+      "60H10"
+    ],
+    "statement_summary": "A deterministic pathwise theory for solving differential equations driven by irregular signals of low H\u00f6lder regularity by enhancing the driving signal with finitely many iterated integrals constructed probabilistically.",
+    "originators": [
+      "Terry J. Lyons"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Founded by Lyons (1998); for fractional Brownian motion, iterated integrals fail to be constructible for Hurst index H < 1/4 (Coutin-Qian 2002). Directly inspired Gubinelli's controlled rough paths and Hairer's regularity structures.",
+    "related_entries": [
+      "Controlled Rough Paths",
+      "Theory of Regularity Structures"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[36] T. J. Lyons. Differential equations driven by rough signals. Rev. Mat. Iberoamericana, 14(2):215\u2013310, 1998.",
+        "authors": "T. J. Lyons",
+        "year": 1998,
+        "title": "Differential equations driven by rough signals",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[10] L. Coutin and Z. Qian. Stochastic analysis, rough path analysis and fractional brownian motions. Probability theory and related fields, 122(1):108\u2013140, 2002.",
+        "authors": "L. Coutin, Z. Qian",
+        "year": 2002,
+        "title": "Stochastic analysis, rough path analysis and fractional brownian motions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "[15] P. K. Friz and M. Hairer. A course on rough paths. Universitext, 2014.",
+        "authors": "P. K. Friz, M. Hairer",
+        "year": 2014,
+        "title": "A course on rough paths",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1941,
+        "y": 0.2351,
+        "width": 0.6119,
+        "height": 0.0602
+      },
+      "rects": [
+        {
+          "x": 0.443,
+          "y": 0.2351,
+          "width": 0.3593,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.2492,
+          "width": 0.6105,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.2635,
+          "width": 0.6096,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1941,
+          "y": 0.2788,
+          "width": 0.1753,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "The theory of rough paths was originally developed by Lyons in [36], in this section we will see how the theory of regularity structures is related to a variant of Lyons\u2019 rough paths due to Gubinelli [22] called controlled rough paths.",
+      "fields": {
+        "name": {
+          "page_number": 25,
+          "box": {
+            "x": 0.4789,
+            "y": 0.2351,
+            "width": 0.1702,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.4789,
+              "y": 0.2351,
+              "width": 0.1702,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Theory of Rough Paths"
+        },
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.6515,
+            "y": 0.2492,
+            "width": 0.0539,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.6515,
+              "y": 0.2492,
+              "width": 0.0539,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-controlled-rough-paths",
+    "name": "Controlled Rough Paths and Embedding into Regularity Structures",
+    "aliases": [
+      "Gubinelli controlled rough paths",
+      "Theorem 3.10"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Rough Paths",
+      "Stochastic Analysis",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60L20",
+      "60L30"
+    ],
+    "statement_summary": "A function f in C^gamma([0,1], R^d) with gamma in (1/3, 1/2) is controlled by g in C^gamma if there exists a Gubinelli derivative D_g f in C^gamma such that |f(t) - f(s) - D_g f(s)(g(t) - g(s))| <= C|t - s|^{2 gamma}. Theorem 3.10 proves this is equivalent to the existence of a modelled distribution F in D^{2 gamma} over the regularity structure built from g.",
+    "originators": [
+      "Massimiliano Gubinelli"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Introduced by Gubinelli (2004) to define rough integrals integral f dg for gamma in (1/3, 1/2); embedded directly as a special case of regularity structures (Hairer 2014, 2015).",
+    "related_entries": [
+      "Theory of Rough Paths",
+      "Theory of Regularity Structures"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[22] M. Gubinelli. Controlling rough paths. J. Funct. Anal., 216(1):86\u2013140, 2004.",
+        "authors": "M. Gubinelli",
+        "year": 2004,
+        "title": "Controlling rough paths",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1941,
+        "y": 0.5028,
+        "width": 0.6112,
+        "height": 0.0788
+      },
+      "rects": [
+        {
+          "x": 0.3554,
+          "y": 0.5028,
+          "width": 0.0206,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.5121,
+          "width": 0.6103,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4169,
+          "y": 0.5179,
+          "width": 0.0521,
+          "height": 0.0349
+        },
+        {
+          "x": 0.6914,
+          "y": 0.5179,
+          "width": 0.0437,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1943,
+          "y": 0.5248,
+          "width": 0.4855,
+          "height": 0.0189
+        },
+        {
+          "x": 0.7564,
+          "y": 0.5248,
+          "width": 0.0486,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1941,
+          "y": 0.5414,
+          "width": 0.5203,
+          "height": 0.0166
+        },
+        {
+          "x": 0.7679,
+          "y": 0.5414,
+          "width": 0.0375,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.5467,
+          "width": 0.062,
+          "height": 0.0349
+        },
+        {
+          "x": 0.3034,
+          "y": 0.5559,
+          "width": 0.0643,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2816,
+          "y": 0.5619,
+          "width": 0.0251,
+          "height": 0.0124
+        }
+      ],
+      "target_text": "Theorem 3.10. Let T be the regularity structure defined above and let (\u03a0, \u0393) be a model built out a fixed g \u2208 C\u03b3([0, 1], Rd). Then a function f : [0, 1] \u2192 Rd is controlled by g if and only if there exists a modelled distribution F \u2208 D2\u03b3 with Q0F(t) = \u2211di=1 fi(t)Ei."
+    }
+  },
+  {
+    "entry_id": "pr-reconstruction-theorem",
+    "name": "Hairer's Reconstruction Theorem",
+    "aliases": [
+      "Theorem 4.1",
+      "Theorem 4.2 (continuity of reconstruction)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Stochastic Analysis",
+      "math.PR",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "60L30",
+      "60H15"
+    ],
+    "statement_summary": "Given a regularity structure T = (A, T, G) with alpha = min A, a model (Pi, Gamma), and any gamma > 0, there exists a unique continuous linear reconstruction map R: D^gamma -> C^alpha_s satisfying |(RF)(S^lambda_z eta) - (Pi_z F(z))(S^lambda_z eta)| <= C lambda^gamma uniformly over compacts in z, lambda in (0,1], and test functions eta in B_r. Moreover, the map R_tilde(Pi, Gamma, F) = RF is jointly continuous on M x_semi D^gamma -> C^alpha_s.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved in Hairer (2014, Thm. 3.10) using wavelet analysis to stitch local descriptions {(Pi_z F(z))} on dyadic grids.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Multiplication Theorem for Modelled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 33,
+      "box": {
+        "x": 0.1943,
+        "y": 0.4299,
+        "width": 0.6112,
+        "height": 0.0542
+      },
+      "rects": [
+        {
+          "x": 0.4847,
+          "y": 0.4299,
+          "width": 0.1066,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.4391,
+          "width": 0.6105,
+          "height": 0.0166
+        },
+        {
+          "x": 0.592,
+          "y": 0.4441,
+          "width": 0.0206,
+          "height": 0.0349
+        },
+        {
+          "x": 0.7763,
+          "y": 0.4441,
+          "width": 0.0196,
+          "height": 0.0349
+        },
+        {
+          "x": 0.2336,
+          "y": 0.4533,
+          "width": 0.5438,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1943,
+          "y": 0.4674,
+          "width": 0.5471,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Theorem 4.1 ([27, Thm. 3.10]). Let T = (A, T, G) be a regularity structure, let \u03b1 := min A, and r := \u2308\u2212\u03b1\u2309. Let (\u03a0, \u0393) be a model for T . For any \u03b3 > 0 we set D\u03b3 to be the corresponding space of modelled distributions based on the model (\u03a0, \u0393).",
+      "fields": {
+        "entry_type": {
+          "page_number": 33,
+          "box": {
+            "x": 0.1949,
+            "y": 0.4397,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.4397,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-multiplication-modelled-distributions",
+    "name": "Multiplication Theorem for Modelled Distributions",
+    "aliases": [
+      "Theorem 4.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Stochastic Analysis",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60L30",
+      "60H15"
+    ],
+    "statement_summary": "For a regularity structure endowed with a product compatible with the structure group G, if F in D^{gamma_1}_{alpha_1} and G in D^{gamma_2}_{alpha_2}, then the pointwise abstract product FG belongs to D^gamma_{alpha_1 + alpha_2} where gamma = (gamma_1 + alpha_2) wedge (gamma_2 + alpha_1), with ||FG||_{gamma, K} <= C ||F||_{gamma_1, K} ||G||_{gamma_2, K}. Unlike the classical Young product theorem, no sign restriction on alpha_1 + alpha_2 is required; positive gamma is needed only to apply the Reconstruction Theorem.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved in Hairer (2014, Thm. 4.7).",
+    "related_entries": [
+      "Multiplication Theorem for Scaled H\u00f6lder-Besov Distributions",
+      "Hairer's Reconstruction Theorem"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1947,
+        "y": 0.1398,
+        "width": 0.6105,
+        "height": 0.0543
+      },
+      "rects": [
+        {
+          "x": 0.1949,
+          "y": 0.1398,
+          "width": 0.6103,
+          "height": 0.0166
+        },
+        {
+          "x": 0.6442,
+          "y": 0.1447,
+          "width": 0.1324,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1947,
+          "y": 0.1539,
+          "width": 0.6103,
+          "height": 0.0166
+        },
+        {
+          "x": 0.279,
+          "y": 0.1592,
+          "width": 0.0196,
+          "height": 0.0349
+        },
+        {
+          "x": 0.3958,
+          "y": 0.1592,
+          "width": 0.1146,
+          "height": 0.0349
+        },
+        {
+          "x": 0.6571,
+          "y": 0.1599,
+          "width": 0.0211,
+          "height": 0.0124
+        },
+        {
+          "x": 0.7568,
+          "y": 0.1599,
+          "width": 0.0211,
+          "height": 0.0124
+        },
+        {
+          "x": 0.1947,
+          "y": 0.1684,
+          "width": 0.0723,
+          "height": 0.0166
+        },
+        {
+          "x": 0.3375,
+          "y": 0.1684,
+          "width": 0.0288,
+          "height": 0.0166
+        },
+        {
+          "x": 0.5224,
+          "y": 0.1684,
+          "width": 0.0375,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2919,
+          "y": 0.1738,
+          "width": 0.0441,
+          "height": 0.0124
+        }
+      ],
+      "target_text": "Theorem 4.4 ([27, Thm. 4.7]). Let F, G be modelled distributions over a regularity structure endowed with a product as explained above. If F \u2208 D\u03b31\u03b11 and G \u2208 D\u03b32\u03b12 we have F G \u2208 D\u03b3\u03b11+\u03b12 for \u03b3 = (\u03b31 + \u03b12) \u2227 (\u03b32 + \u03b11).",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.1949,
+            "y": 0.1404,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.1404,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-abstract-schauder-integration-theorem",
+    "name": "Abstract Schauder Integration Theorem for Modelled Distributions",
+    "aliases": [
+      "Theorem 4.10"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Stochastic Analysis",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60L30",
+      "60H15"
+    ],
+    "statement_summary": "For a regularity structure endowed with an admissible model and gamma not in A, the abstract integration operator K_gamma = I + J_gamma + N_gamma maps D^gamma_alpha continuously into D^{gamma+2}_{(alpha+2) wedge 0} and intertwines with convolution against the singular kernel K via the reconstruction operator: R(K_gamma F) = K * RF.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved in Hairer (2014).",
+    "related_entries": [
+      "Parabolic Schauder Estimate in Scaled H\u00f6lder-Besov Spaces",
+      "Hairer's Reconstruction Theorem"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 37,
+      "box": {
+        "x": 0.1943,
+        "y": 0.7038,
+        "width": 0.6112,
+        "height": 0.0854
+      },
+      "rects": [
+        {
+          "x": 0.3522,
+          "y": 0.7038,
+          "width": 0.0206,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.713,
+          "width": 0.6102,
+          "height": 0.0166
+        },
+        {
+          "x": 0.5027,
+          "y": 0.718,
+          "width": 0.0266,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1943,
+          "y": 0.7273,
+          "width": 0.6112,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1943,
+          "y": 0.7415,
+          "width": 0.2274,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4303,
+          "y": 0.7542,
+          "width": 0.1306,
+          "height": 0.0349
+        },
+        {
+          "x": 0.4962,
+          "y": 0.7639,
+          "width": 0.0216,
+          "height": 0.0158
+        }
+      ],
+      "target_text": "Theorem 4.10. Let T be a regularity structure endowed with an admissible model and assume that \u03b3 \u2209 A. Then the operator K\u03b3 is compatible with integration against the kernel K in the sense that RK\u03b3F = K \u2217 RF .",
+      "fields": {
+        "entry_type": {
+          "page_number": 37,
+          "box": {
+            "x": 0.1949,
+            "y": 0.7136,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.7136,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-phi4-3-local-well-posedness-regularity-structures",
+    "name": "Local Well-Posedness of the Dynamic Phi^4_3 Equation via Regularity Structures",
+    "aliases": [
+      "Theorem 4.12"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic PDEs",
+      "Constructive Quantum Field Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "60L30"
+    ],
+    "statement_summary": "For the regularity structure of dynamic Phi^4_3 with truncation gamma > 1 + 3 kappa and any admissible periodic model (Pi, Gamma), there exists T > 0 (lower semicontinuous in the model) and a unique modelled distribution Phi in D^gamma solving Phi = -K_gamma Phi^3 + K_gamma Xi on [0, T], depending continuously on the model. Passing to the limit along renormalized smoothed models yields a unique local-in-time limit in C^alpha_s of the renormalized PDEs partial_t phi_delta = Delta phi_delta - phi_delta^3 + (3 C_delta + 9 C_tilde_delta) phi_delta + xi_delta.",
+    "originators": [
+      "Martin Hairer"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Proved by Hairer (2014) using the contraction mapping theorem in D^gamma, model renormalization with constants C_delta ~ 1/delta and C_tilde_delta ~ -log(delta), and continuity of the reconstruction operator.",
+    "related_entries": [
+      "Theory of Regularity Structures",
+      "Hairer's Reconstruction Theorem",
+      "Method of Paracontrolled Distributions"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[27] M. Hairer. A theory of regularity structures. Inventiones mathematicae, 198(2):269\u2013504, 2014.",
+        "authors": "M. Hairer",
+        "year": 2014,
+        "title": "A theory of regularity structures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.1943,
+        "y": 0.1666,
+        "width": 0.6109,
+        "height": 0.098
+      },
+      "rects": [
+        {
+          "x": 0.3564,
+          "y": 0.1666,
+          "width": 0.0206,
+          "height": 0.0349
+        },
+        {
+          "x": 0.1949,
+          "y": 0.1759,
+          "width": 0.6102,
+          "height": 0.0166
+        },
+        {
+          "x": 0.6013,
+          "y": 0.1818,
+          "width": 0.0134,
+          "height": 0.0123
+        },
+        {
+          "x": 0.1945,
+          "y": 0.19,
+          "width": 0.6103,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1943,
+          "y": 0.2042,
+          "width": 0.6109,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2225,
+          "y": 0.2092,
+          "width": 0.0942,
+          "height": 0.0349
+        },
+        {
+          "x": 0.3248,
+          "y": 0.2185,
+          "width": 0.2588,
+          "height": 0.0166
+        },
+        {
+          "x": 0.4571,
+          "y": 0.2298,
+          "width": 0.107,
+          "height": 0.0349
+        },
+        {
+          "x": 0.5006,
+          "y": 0.2368,
+          "width": 0.0134,
+          "height": 0.0123
+        }
+      ],
+      "target_text": "Theorem 4.12. Let T be a regularity structure for \u03a643, where the corresponding list of symbols T was defined with a choice of \u03b3 > 1 + 3\u03ba. Then for any admissible model (\u03a0, \u0393) there exists a strictly positive T > 0 and a unique modelled distribution \u03a6 \u2208 D\u03b3(\u03a0, \u0393, \u039bT ) that solves the fixed point equation \u03a6 = \u2212K\u03b3\u03a63 + K\u03b3\u039e.",
+      "fields": {
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1949,
+            "y": 0.1764,
+            "width": 0.0821,
+            "height": 0.0154
+          },
+          "rects": [
+            {
+              "x": 0.1949,
+              "y": 0.1764,
+              "width": 0.0821,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-nelson-hypercontractivity-estimate",
+    "name": "Nelson's Hypercontractivity Estimate for Iterated Stochastic Integrals",
+    "aliases": [
+      "Gaussian Wiener chaos equivalence of L^p norms"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Malliavin Calculus",
+      "Stochastic Analysis",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H07",
+      "60G15"
+    ],
+    "statement_summary": "For any n-fold iterated Wiener-It\u00f4 stochastic integral against white noise xi, all L^p moments (p >= 1) are controlled by the L^2 moment: E|I_n(f)|^p <= C_{n,p} (integral f^2 d mu^{tensor n})^{p/2}, as an immediate consequence of hypercontractivity of the Ornstein-Uhlenbeck semigroup.",
+    "originators": [
+      "Edward Nelson"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Classical theorem (e.g., Nualart 2006, Thm. 1.4.1). Crucially simplifies stochastic model convergence bounds in regularity structures by reducing arbitrary L^p bounds to L^2 bounds.",
+    "related_entries": [
+      "Kolmogorov-Type Criterion for Random Distributions in Scaled Besov Spaces"
+    ],
+    "source_paper_id": "1508.03616",
+    "source_paper_url": "https://arxiv.org/abs/1508.03616",
+    "primary_references": [
+      {
+        "citation_text": "[40] D. Nualart. The Malliavin calculus and related topics. Springer, 2006.",
+        "authors": "D. Nualart",
+        "year": 2006,
+        "title": "The Malliavin calculus and related topics",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1508.03616",
+      "arxiv": "1508.03616",
+      "file_path": "/home/peter/mathdb/data/downloads/1508.03616/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.1945,
+        "y": 0.6815,
+        "width": 0.6105,
+        "height": 0.1189
+      },
+      "rects": [
+        {
+          "x": 0.5466,
+          "y": 0.6815,
+          "width": 0.2584,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1945,
+          "y": 0.6958,
+          "width": 0.3647,
+          "height": 0.0166
+        },
+        {
+          "x": 0.303,
+          "y": 0.7076,
+          "width": 0.2788,
+          "height": 0.0349
+        },
+        {
+          "x": 0.348,
+          "y": 0.7173,
+          "width": 0.044,
+          "height": 0.0158
+        },
+        {
+          "x": 0.3734,
+          "y": 0.7368,
+          "width": 0.3124,
+          "height": 0.0358
+        },
+        {
+          "x": 0.4389,
+          "y": 0.7473,
+          "width": 0.044,
+          "height": 0.0158
+        },
+        {
+          "x": 0.6731,
+          "y": 0.7438,
+          "width": 0.0124,
+          "height": 0.0089
+        },
+        {
+          "x": 0.7596,
+          "y": 0.7469,
+          "width": 0.0453,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1949,
+          "y": 0.7697,
+          "width": 0.6075,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1955,
+          "y": 0.7838,
+          "width": 0.3165,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "This is the content of the famous Nelson estimate which states in our context that E(\u222b f(z1, . . . , zn)\u03be(dz1) . . . \u03be(dzn))p \u2264 Cn,p(\u222b f(z1, . . . , zn)2\u00b5(dz1) . . . \u00b5(dzn))p2 . (A.6) This estimate is an immediate consequence of the hypercontractivity of the Ornstein-Uhlenbeck semigroup, see [40, Thm 1.4.1].",
+      "fields": {
+        "entry_type": {
+          "page_number": 43,
+          "box": {
+            "x": 0.3207,
+            "y": 0.6248,
+            "width": 0.0721,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.3207,
+              "y": 0.6248,
+              "width": 0.0721,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

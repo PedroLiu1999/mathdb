@@ -1,0 +1,1192 @@
+{
+  "meta": {
+    "count": 1808,
+    "db_response_time_ms": 830,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Poincare conjecture geometrization) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (Poincare conjecture geometrization) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Poincare conjecture geometrization",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Poincare conjecture geometrization,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4248500611",
+      "doi": "https://doi.org/10.1007/s11511-006-0002-8",
+      "display_name": "On the geometry of metric measure spaces",
+      "publication_year": 2006,
+      "cited_by_count": 1429,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://projecteuclid.org/journals/acta-mathematica/volume-196/issue-1/On-the-geometry-of-metric-measure-spaces/10.1007/s11511-006-0002-8.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s11511-006-0002-8",
+        "doi": "https://doi.org/10.1007/s11511-006-0002-8",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s11511-006-0002-8",
+        "pdf_url": "https://projecteuclid.org/journals/acta-mathematica/volume-196/issue-1/On-the-geometry-of-metric-measure-spaces/10.1007/s11511-006-0002-8.pdf",
+        "source": {
+          "id": "https://openalex.org/S113542759",
+          "display_name": "Acta Mathematica",
+          "issn_l": "0001-5962",
+          "issn": [
+            "0001-5962",
+            "1871-2509"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310321325",
+          "host_organization_name": "Mittag-Leffler Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321325"
+          ],
+          "host_organization_lineage_names": [
+            "Mittag-Leffler Institute"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Acta Mathematica",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4248500611",
+        "doi": "https://doi.org/10.1007/s11511-006-0002-8"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5051991253",
+            "display_name": "Karl\u2010Theodor Sturm",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5374-583X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5374-583X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I135140700",
+              "display_name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Karl-Theodor Sturm",
+          "raw_affiliation_strings": [
+            "Institut f\u00fcr Angewandte Mathematik, Universit\u00e4t Bonn"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut f\u00fcr Angewandte Mathematik, Universit\u00e4t Bonn",
+              "institution_ids": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1572772830",
+      "doi": "https://doi.org/10.1017/cbo9780511542749",
+      "display_name": "Kazhdan's Property (T)",
+      "publication_year": 2008,
+      "cited_by_count": 764,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://access.archive-ouverte.unige.ch/access/metadata/19c0d173-9917-4a95-b246-5f2eda3727b9/download",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1017/cbo9780511542749",
+        "doi": "https://doi.org/10.1017/cbo9780511542749",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1017/cbo9780511542749",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306462995",
+          "display_name": "Cambridge University Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1572772830",
+        "doi": "https://doi.org/10.1017/cbo9780511542749",
+        "mag": "1572772830",
+        "isbn": [
+          "9780511542749",
+          "9780521887205",
+          "9781107471504"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5003113893",
+            "display_name": "Bachir Bekka",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-7987-7958",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-7987-7958"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210161663",
+              "display_name": "Institut de recherche math\u00e9matique de Rennes",
+              "ror": "https://ror.org/05y76vp22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2800285241",
+                "https://openalex.org/I28221208",
+                "https://openalex.org/I3124938446",
+                "https://openalex.org/I4210117091",
+                "https://openalex.org/I4210141950",
+                "https://openalex.org/I4210146044",
+                "https://openalex.org/I4210161663",
+                "https://openalex.org/I4399657933",
+                "https://openalex.org/I56067802"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405258264",
+              "display_name": "Universit\u00e9 Rennes 1",
+              "ror": "https://ror.org/00crteh33",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405258264",
+                "https://openalex.org/I56067802"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bachir Bekka",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 de Rennes I, France",
+            "Institut de Recherche Math\u00e9matique de Rennes"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 de Rennes I, France",
+              "institution_ids": [
+                "https://openalex.org/I4405258264"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institut de Recherche Math\u00e9matique de Rennes",
+              "institution_ids": [
+                "https://openalex.org/I4210161663"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113521921",
+            "display_name": "Pierre de la Harpe",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-7129-1868",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-7129-1868"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114457229",
+              "display_name": "University of Geneva",
+              "ror": "https://ror.org/01swzsf04",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114457229"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pierre de la Harpe",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 de Gen\u00e8ve",
+            "Section de math\u00e9matiques [Gen\u00e8ve]"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 de Gen\u00e8ve",
+              "institution_ids": [
+                "https://openalex.org/I114457229"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Section de math\u00e9matiques [Gen\u00e8ve]",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5106441763",
+            "display_name": "Alain J. Valette",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2237-8384",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2237-8384"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57825437",
+              "display_name": "University of Neuch\u00e2tel",
+              "ror": "https://ror.org/00vasag41",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57825437"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alain Valette",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 de Neuch\u00e2tel, Switzerland",
+            "Universit\u00e9 de Neuchatel, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 de Neuch\u00e2tel, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I57825437"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Universit\u00e9 de Neuchatel, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I57825437"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2166554539",
+      "doi": "https://doi.org/10.2140/gt.2008.12.2587",
+      "display_name": "Notes on Perelman\u2019s papers",
+      "publication_year": 2008,
+      "cited_by_count": 697,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://msp.org/gt/2008/12-5/gt-v12-n5-p03-s.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.2140/gt.2008.12.2587",
+        "doi": "https://doi.org/10.2140/gt.2008.12.2587",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2140/gt.2008.12.2587",
+        "pdf_url": "https://msp.org/gt/2008/12-5/gt-v12-n5-p03-s.pdf",
+        "source": {
+          "id": "https://openalex.org/S50220091",
+          "display_name": "Geometry & Topology",
+          "issn_l": "1364-0380",
+          "issn": [
+            "1364-0380",
+            "1465-3060"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320446",
+          "host_organization_name": "Mathematical Sciences Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320446"
+          ],
+          "host_organization_lineage_names": [
+            "Mathematical Sciences Publishers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geometry &amp; Topology",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2166554539",
+        "doi": "https://doi.org/10.2140/gt.2008.12.2587",
+        "mag": "2166554539",
+        "arxiv": "https://arxiv.org/abs/math/0605667"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081969698",
+            "display_name": "Bruce Kleiner",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I32971472",
+              "display_name": "Yale University",
+              "ror": "https://ror.org/03v76x132",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bruce Kleiner",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Yale University, New Haven, CT 06520-8283, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Yale University, New Haven, CT 06520-8283, USA",
+              "institution_ids": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5070192707",
+            "display_name": "John A. Lott",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5107-8719",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5107-8719"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27837315",
+              "display_name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Lott",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Michigan, Ann Arbor, MI 48109-1109, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Michigan, Ann Arbor, MI 48109-1109, USA",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4232854744",
+      "doi": "https://doi.org/10.2140/pjm.1973.46.45",
+      "display_name": "Visibility manifolds",
+      "publication_year": 1973,
+      "cited_by_count": 534,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://msp.org/pjm/1973/46-1/pjm-v46-n1-p06-s.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.2140/pjm.1973.46.45",
+        "doi": "https://doi.org/10.2140/pjm.1973.46.45",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2140/pjm.1973.46.45",
+        "pdf_url": "https://msp.org/pjm/1973/46-1/pjm-v46-n1-p06-s.pdf",
+        "source": {
+          "id": "https://openalex.org/S130774151",
+          "display_name": "Pacific Journal of Mathematics",
+          "issn_l": "0030-8730",
+          "issn": [
+            "0030-8730",
+            "1945-5844"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310320446",
+          "host_organization_name": "Mathematical Sciences Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320446"
+          ],
+          "host_organization_lineage_names": [
+            "Mathematical Sciences Publishers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Pacific Journal of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4232854744",
+        "doi": "https://doi.org/10.2140/pjm.1973.46.45"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5023742713",
+            "display_name": "Patrick Eberlein",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Patrick Eberlein",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5071282072",
+            "display_name": "Barrett O\u2019Neill",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Barrett O\u2019Neill",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2086888155",
+      "doi": "https://doi.org/10.4007/annals.2006.163.517",
+      "display_name": "Gromov\u2013Witten theory, Hurwitz theory, and completed cycles",
+      "publication_year": 2006,
+      "cited_by_count": 468,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n2-p05.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.4007/annals.2006.163.517",
+        "doi": "https://doi.org/10.4007/annals.2006.163.517",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.4007/annals.2006.163.517",
+        "pdf_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n2-p05.pdf",
+        "source": {
+          "id": "https://openalex.org/S45918994",
+          "display_name": "Annals of Mathematics",
+          "issn_l": "0003-486X",
+          "issn": [
+            "0003-486X",
+            "1939-8980"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310316273",
+          "host_organization_name": "Princeton University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316273"
+          ],
+          "host_organization_lineage_names": [
+            "Princeton University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annals of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2086888155",
+        "doi": "https://doi.org/10.4007/annals.2006.163.517",
+        "mag": "2086888155",
+        "arxiv": "https://arxiv.org/abs/math/0204305"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070321880",
+            "display_name": "Andrei Yur'evich Okounkov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8956-1792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8956-1792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrei Okounkov",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Princeton University, Princeton, NJ 08544, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Princeton University, Princeton, NJ 08544, United States",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061805366",
+            "display_name": "Rahul Pandharipande",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-7258-5570",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-7258-5570"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rahul Pandharipande",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Princeton University, Princeton, NJ 08544, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Princeton University, Princeton, NJ 08544, United States",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1984988864",
+      "doi": "https://doi.org/10.4310/ajm.2006.v10.n2.a2",
+      "display_name": "A Complete Proof of the Poincar\u00e9 and Geometrization Conjectures - application of the Hamilton-Perelman theory of the Ricci flow",
+      "publication_year": 2006,
+      "cited_by_count": 458,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.intlpress.com/site/pub/files/_fulltext/journals/ajm/2006/0010/0002/AJM-2006-0010-0002-a002.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.4310/ajm.2006.v10.n2.a2",
+        "doi": "https://doi.org/10.4310/ajm.2006.v10.n2.a2",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.4310/ajm.2006.v10.n2.a2",
+        "pdf_url": "https://www.intlpress.com/site/pub/files/_fulltext/journals/ajm/2006/0010/0002/AJM-2006-0010-0002-a002.pdf",
+        "source": {
+          "id": "https://openalex.org/S45079764",
+          "display_name": "Asian Journal of Mathematics",
+          "issn_l": "1093-6106",
+          "issn": [
+            "1093-6106",
+            "1945-0036"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4327904645",
+          "host_organization_name": "International Press of Boston",
+          "host_organization_lineage": [
+            "https://openalex.org/P4327904645"
+          ],
+          "host_organization_lineage_names": [
+            "International Press of Boston"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Asian Journal of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1984988864",
+        "doi": "https://doi.org/10.4310/ajm.2006.v10.n2.a2",
+        "mag": "1984988864"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5090602195",
+            "display_name": "Huai-Dong Cao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4956-4849",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4956-4849"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I186143895",
+              "display_name": "Lehigh University",
+              "ror": "https://ror.org/012afjb06",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I186143895"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Huai-Dong Cao",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Lehigh University, Bethlehem, PA 18015, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Lehigh University, Bethlehem, PA 18015, USA",
+              "institution_ids": [
+                "https://openalex.org/I186143895"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5109274109",
+            "display_name": "Xi-Ping Zhu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157773358",
+              "display_name": "Sun Yat-sen University",
+              "ror": "https://ror.org/0064kty71",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157773358"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xi-Ping Zhu",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Zhongshan University, Guangzhou 510275, P. R. China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Zhongshan University, Guangzhou 510275, P. R. China",
+              "institution_ids": [
+                "https://openalex.org/I157773358"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2963319380",
+      "doi": "https://doi.org/10.4310/jdg/1246888488",
+      "display_name": "Strong uniqueness of the Ricci flow",
+      "publication_year": 2009,
+      "cited_by_count": 457,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://projecteuclid.org/journals/journal-of-differential-geometry/volume-82/issue-2/Strong-uniqueness-of-the-Ricci-flow/10.4310/jdg/1246888488.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.4310/jdg/1246888488",
+        "doi": "https://doi.org/10.4310/jdg/1246888488",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.4310/jdg/1246888488",
+        "pdf_url": "https://projecteuclid.org/journals/journal-of-differential-geometry/volume-82/issue-2/Strong-uniqueness-of-the-Ricci-flow/10.4310/jdg/1246888488.pdf",
+        "source": {
+          "id": "https://openalex.org/S23326474",
+          "display_name": "Journal of Differential Geometry",
+          "issn_l": "0022-040X",
+          "issn": [
+            "0022-040X",
+            "1945-743X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310316281",
+          "host_organization_name": "Lehigh University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316281"
+          ],
+          "host_organization_lineage_names": [
+            "Lehigh University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Differential Geometry",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2963319380",
+        "doi": "https://doi.org/10.4310/jdg/1246888488",
+        "mag": "2963319380",
+        "arxiv": "https://arxiv.org/abs/0706.3081"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065298790",
+            "display_name": "Bing-Long Chen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2986-668X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2986-668X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I157773358",
+              "display_name": "Sun Yat-sen University",
+              "ror": "https://ror.org/0064kty71",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I157773358"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bing-Long Chen",
+          "raw_affiliation_strings": [
+            ", N0. 34000 -3171404 & 34000-1131040 , 973",
+            "Department of Mathematics Sun Yat-Sen University 510275 Guang Zhou P.R. China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": ", N0. 34000 -3171404 & 34000-1131040 , 973",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Department of Mathematics Sun Yat-Sen University 510275 Guang Zhou P.R. China",
+              "institution_ids": [
+                "https://openalex.org/I157773358"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3134337821",
+      "doi": "https://doi.org/10.48550/arxiv.2102.13459",
+      "display_name": "Geometrization of the local Langlands correspondence",
+      "publication_year": 2021,
+      "cited_by_count": 399,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2102.13459",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:2102.13459",
+        "doi": "https://doi.org/10.48550/arxiv.2102.13459",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/2102.13459",
+        "pdf_url": "https://arxiv.org/pdf/2102.13459",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "acceptedVersion",
+        "is_accepted": true,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3134337821",
+        "doi": "https://doi.org/10.48550/arxiv.2102.13459",
+        "mag": "3134337821",
+        "arxiv": "https://arxiv.org/abs/2102.13459"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086066568",
+            "display_name": "Laurent Fargues",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0375-118X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0375-118X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I3017942884",
+              "display_name": "Institut de Math\u00e9matiques de Jussieu-Paris Rive Gauche",
+              "ror": "https://ror.org/03fk87k11",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I3017942884",
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4210141950"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fargues, Laurent",
+          "raw_affiliation_strings": [
+            "Institut de Math\u00e9matiques de Jussieu - Paris Rive Gauche"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut de Math\u00e9matiques de Jussieu - Paris Rive Gauche",
+              "institution_ids": [
+                "https://openalex.org/I3017942884"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5068026536",
+            "display_name": "Peter Scholze",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I135140700",
+              "display_name": "University of Bonn",
+              "ror": "https://ror.org/041nas322",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Scholze, Peter",
+          "raw_affiliation_strings": [
+            "Rheinische Friedrich-Wilhelms-Universit\u00e4t Bonn"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Rheinische Friedrich-Wilhelms-Universit\u00e4t Bonn",
+              "institution_ids": [
+                "https://openalex.org/I135140700"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

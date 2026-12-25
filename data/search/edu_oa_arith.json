@@ -1,0 +1,1237 @@
+{
+  "meta": {
+    "count": 255,
+    "db_response_time_ms": 101,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Euclidean algorithm fundamental theorem arithmetic Pythagorean) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (Euclidean algorithm fundamental theorem arithmetic Pythagorean) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Euclidean algorithm fundamental theorem arithmetic Pythagorean",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Euclidean algorithm fundamental theorem arithmetic Pythagorean,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2005644627",
+      "doi": "https://doi.org/10.1090/s0273-0979-2011-01359-3",
+      "display_name": "Expander graphs in pure and applied mathematics",
+      "publication_year": 2011,
+      "cited_by_count": 274,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/2012-49-01/S0273-0979-2011-01359-3/S0273-0979-2011-01359-3.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0273-0979-2011-01359-3",
+        "doi": "https://doi.org/10.1090/s0273-0979-2011-01359-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0273-0979-2011-01359-3",
+        "pdf_url": "https://www.ams.org/bull/2012-49-01/S0273-0979-2011-01359-3/S0273-0979-2011-01359-3.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2005644627",
+        "doi": "https://doi.org/10.1090/s0273-0979-2011-01359-3",
+        "mag": "2005644627",
+        "arxiv": "https://arxiv.org/abs/1105.2389"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5038391030",
+            "display_name": "Alexander Lubotzky",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7281-1142",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7281-1142"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I197251160",
+              "display_name": "Hebrew University of Jerusalem",
+              "ror": "https://ror.org/03qxff017",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I197251160"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Lubotzky",
+          "raw_affiliation_strings": [
+            "Einstein Institute of Mathematics, Hebrew University, Jerusalem 91904, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Einstein Institute of Mathematics, Hebrew University, Jerusalem 91904, Israel",
+              "institution_ids": [
+                "https://openalex.org/I197251160"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2103193999",
+      "doi": "https://doi.org/10.1109/tsp.2013.2279355",
+      "display_name": "Covariance Estimation in High Dimensions Via Kronecker Product Expansions",
+      "publication_year": 2013,
+      "cited_by_count": 152,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1302.2686",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/tsp.2013.2279355",
+        "doi": "https://doi.org/10.1109/tsp.2013.2279355",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tsp.2013.2279355",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S168680287",
+          "display_name": "IEEE Transactions on Signal Processing",
+          "issn_l": "1053-587X",
+          "issn": [
+            "1053-587X",
+            "1941-0476"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-1",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Signal Processing",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2103193999",
+        "doi": "https://doi.org/10.1109/tsp.2013.2279355",
+        "mag": "2103193999",
+        "arxiv": "https://arxiv.org/abs/1302.2686"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5031789494",
+            "display_name": "Theodoros Tsiligkaridis",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0903-2861",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0903-2861"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27837315",
+              "display_name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Theodoros Tsiligkaridis",
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+            "Dept. of Electr. Eng. & Comput. Sci., Univ. of Michigan, Ann Arbor, MI, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Electr. Eng. & Comput. Sci., Univ. of Michigan, Ann Arbor, MI, USA",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5077692655",
+            "display_name": "Alfred O. Hero",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2531-9670",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2531-9670"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27837315",
+              "display_name": "University of Michigan",
+              "ror": "https://ror.org/00jmfr291",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alfred O. Hero",
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+            "Dept. of Electr. Eng. & Comput. Sci., Univ. of Michigan, Ann Arbor, MI, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Electr. Eng. & Comput. Sci., Univ. of Michigan, Ann Arbor, MI, USA",
+              "institution_ids": [
+                "https://openalex.org/I27837315"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2119267533",
+      "doi": "https://doi.org/10.4007/annals.2012.175.1.5",
+      "display_name": "Rational points near manifolds and metric Diophantine approximation",
+      "publication_year": 2012,
+      "cited_by_count": 137,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v175-n1-p05-p.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.4007/annals.2012.175.1.5",
+        "doi": "https://doi.org/10.4007/annals.2012.175.1.5",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.4007/annals.2012.175.1.5",
+        "pdf_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v175-n1-p05-p.pdf",
+        "source": {
+          "id": "https://openalex.org/S45918994",
+          "display_name": "Annals of Mathematics",
+          "issn_l": "0003-486X",
+          "issn": [
+            "0003-486X",
+            "1939-8980"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310316273",
+          "host_organization_name": "Princeton University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316273"
+          ],
+          "host_organization_lineage_names": [
+            "Princeton University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annals of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2119267533",
+        "doi": "https://doi.org/10.4007/annals.2012.175.1.5",
+        "mag": "2119267533",
+        "arxiv": "https://arxiv.org/abs/0904.0474"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081783143",
+            "display_name": "Victor V. Beresnevich",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1811-9697",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1811-9697"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I52099693",
+              "display_name": "University of York",
+              "ror": "https://ror.org/04m01e293",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I52099693"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Victor Beresnevich",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of York, Heslington, York YO10 5DD, England"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of York, Heslington, York YO10 5DD, England",
+              "institution_ids": [
+                "https://openalex.org/I52099693"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2033354749",
+      "doi": "https://doi.org/10.1090/s0273-0979-1986-15430-3",
+      "display_name": "Arithmetic on curves",
+      "publication_year": 1986,
+      "cited_by_count": 121,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/1986-14-02/S0273-0979-1986-15430-3/S0273-0979-1986-15430-3.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0273-0979-1986-15430-3",
+        "doi": "https://doi.org/10.1090/s0273-0979-1986-15430-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0273-0979-1986-15430-3",
+        "pdf_url": "https://www.ams.org/bull/1986-14-02/S0273-0979-1986-15430-3/S0273-0979-1986-15430-3.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2033354749",
+        "doi": "https://doi.org/10.1090/s0273-0979-1986-15430-3",
+        "mag": "2033354749"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108245950",
+            "display_name": "Barry Mazur",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Barry Mazur",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2074989707",
+      "doi": "https://doi.org/10.1090/s0025-5718-03-01622-3",
+      "display_name": "Convexity results and sharp error estimates in approximate multivariate integration",
+      "publication_year": 2003,
+      "cited_by_count": 69,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.ams.org/mcom/2004-73-247/S0025-5718-03-01622-3/S0025-5718-03-01622-3.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0025-5718-03-01622-3",
+        "doi": "https://doi.org/10.1090/s0025-5718-03-01622-3",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0025-5718-03-01622-3",
+        "pdf_url": "https://www.ams.org/mcom/2004-73-247/S0025-5718-03-01622-3/S0025-5718-03-01622-3.pdf",
+        "source": {
+          "id": "https://openalex.org/S102439543",
+          "display_name": "Mathematics of Computation",
+          "issn_l": "0025-5718",
+          "issn": [
+            "0025-5718",
+            "1088-6842"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematics of Computation",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2074989707",
+        "doi": "https://doi.org/10.1090/s0025-5718-03-01622-3",
+        "mag": "2074989707"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5033248657",
+            "display_name": "Allal Guessab",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8394-9155",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8394-9155"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I144889574",
+              "display_name": "Universit\u00e9 de Pau et des Pays de l'Adour",
+              "ror": "https://ror.org/01frn9647",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I144889574"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Allal Guessab",
+          "raw_affiliation_strings": [
+            "Department of Applied Mathematics, University of Pau, 64000 Pau, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Applied Mathematics, University of Pau, 64000 Pau, France",
+              "institution_ids": [
+                "https://openalex.org/I144889574"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5018292435",
+            "display_name": "Gerhard Schmei\u00dfer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9209-0888",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9209-0888"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I181369854",
+              "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+              "ror": "https://ror.org/00f7hpc57",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gerhard Schmeisser",
+          "raw_affiliation_strings": [
+            "Mathematical Institute, University of Erlangen-Nuremberg, 91054 Erlangen, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematical Institute, University of Erlangen-Nuremberg, 91054 Erlangen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I181369854"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2121308557",
+      "doi": "https://doi.org/10.1016/j.patrec.2014.01.002",
+      "display_name": "Generalized Bhattacharyya and Chernoff upper bounds on Bayes error using quasi-arithmetic means",
+      "publication_year": 2014,
+      "cited_by_count": 67,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1401.4788",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/j.patrec.2014.01.002",
+        "doi": "https://doi.org/10.1016/j.patrec.2014.01.002",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.patrec.2014.01.002",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S151820558",
+          "display_name": "Pattern Recognition Letters",
+          "issn_l": "0167-8655",
+          "issn": [
+            "0167-8655",
+            "1872-7344"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-c",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Pattern Recognition Letters",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2121308557",
+        "doi": "https://doi.org/10.1016/j.patrec.2014.01.002",
+        "mag": "2121308557",
+        "arxiv": "https://arxiv.org/abs/1401.4788"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5061293973",
+            "display_name": "Frank Nielsen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5728-0726",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5728-0726"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210113427",
+              "display_name": "Lagrange Laboratory",
+              "ror": "https://ror.org/02fdv8735",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I201841394",
+                "https://openalex.org/I4210113427",
+                "https://openalex.org/I4210126779",
+                "https://openalex.org/I4210148025"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210122684",
+              "display_name": "Sony Computer Science Laboratories",
+              "ror": "https://ror.org/02nc46417",
+              "country_code": "JP",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210122684"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210126779",
+              "display_name": "Observatoire de la C\u00f4te d\u2019Azur",
+              "ror": "https://ror.org/039fj2469",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I201841394",
+                "https://openalex.org/I4210126779"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154757",
+              "display_name": "Universit\u00e9 Nice Sophia Antipolis",
+              "ror": "https://ror.org/02k9vew78",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I201841394",
+                "https://openalex.org/I4387154757"
+              ]
+            }
+          ],
+          "countries": [
+            "FR",
+            "JP"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Frank Nielsen",
+          "raw_affiliation_strings": [
+            "Joseph-Louis Lagrange laboratory (CNRS, OCA), Univ. Nice Sophia-Antipolis, UFR Sciences, Parc Valrose, Building H. Fizeau, 06108 NICE Cedex 2, France",
+            "Sony Computer Science Laboratories, Inc., 3-14-13 Higashi Gotanda, Shinagawa-Ku, Tokyo 141-0022, Japan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Joseph-Louis Lagrange laboratory (CNRS, OCA), Univ. Nice Sophia-Antipolis, UFR Sciences, Parc Valrose, Building H. Fizeau, 06108 NICE Cedex 2, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210113427",
+                "https://openalex.org/I4210126779",
+                "https://openalex.org/I4387154757"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Sony Computer Science Laboratories, Inc., 3-14-13 Higashi Gotanda, Shinagawa-Ku, Tokyo 141-0022, Japan",
+              "institution_ids": [
+                "https://openalex.org/I4210122684"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2048166320",
+      "doi": "https://doi.org/10.3390/sym1010064",
+      "display_name": "Nuclei, Primes and the Random Matrix Connection",
+      "publication_year": 2009,
+      "cited_by_count": 66,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://www.mdpi.com/2073-8994/1/1/64/pdf?version=1253518125",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3390/sym1010064",
+        "doi": "https://doi.org/10.3390/sym1010064",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/sym1010064",
+        "pdf_url": "https://www.mdpi.com/2073-8994/1/1/64/pdf?version=1253518125",
+        "source": {
+          "id": "https://openalex.org/S190787756",
+          "display_name": "Symmetry",
+          "issn_l": "2073-8994",
+          "issn": [
+            "2073-8994"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Symmetry",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2048166320",
+        "doi": "https://doi.org/10.3390/sym1010064",
+        "mag": "2048166320",
+        "arxiv": "https://arxiv.org/abs/0909.4914"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5035944699",
+            "display_name": "Frank W. K. Firk",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I32971472",
+              "display_name": "Yale University",
+              "ror": "https://ror.org/03v76x132",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Frank W. K. Firk",
+          "raw_affiliation_strings": [
+            "The Henry Koerner Center for Emeritus Faculty, Yale University, New Haven, CT 06520, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The Henry Koerner Center for Emeritus Faculty, Yale University, New Haven, CT 06520, USA",
+              "institution_ids": [
+                "https://openalex.org/I32971472"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5049983178",
+            "display_name": "Steven J. Miller",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4904-4605",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4904-4605"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I22675022",
+              "display_name": "Williams College",
+              "ror": "https://ror.org/04avkmd49",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I22675022"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Steven J. Miller",
+          "raw_affiliation_strings": [
+            "Department of Mathematics and Statistics, Williams College, Williamstown, MA 01267, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics and Statistics, Williams College, Williamstown, MA 01267, USA",
+              "institution_ids": [
+                "https://openalex.org/I22675022"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2930665329",
+      "doi": "https://doi.org/10.1109/tsp.2020.3042940",
+      "display_name": "Online Topology Identification From Vector Autoregressive Time Series",
+      "publication_year": 2020,
+      "cited_by_count": 65,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://hdl.handle.net/10115/178377",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/tsp.2020.3042940",
+        "doi": "https://doi.org/10.1109/tsp.2020.3042940",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tsp.2020.3042940",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S168680287",
+          "display_name": "IEEE Transactions on Signal Processing",
+          "issn_l": "1053-587X",
+          "issn": [
+            "1053-587X",
+            "1941-0476"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-1",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Signal Processing",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2930665329",
+        "doi": "https://doi.org/10.1109/tsp.2020.3042940",
+        "mag": "2930665329",
+        "arxiv": "https://arxiv.org/abs/1904.01864"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5069520836",
+            "display_name": "Bakht Zaman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0191-4907",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0191-4907"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200650556",
+              "display_name": "University of Agder",
+              "ror": "https://ror.org/03x297z98",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bakht Zaman",
+          "raw_affiliation_strings": [
+            "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0191-4907",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway",
+              "institution_ids": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5075672443",
+            "display_name": "Luis Miguel Lopez-Ramos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8072-3994",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8072-3994"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200650556",
+              "display_name": "University of Agder",
+              "ror": "https://ror.org/03x297z98",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luis Miguel Lopez Ramos",
+          "raw_affiliation_strings": [
+            "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8072-3994",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway",
+              "institution_ids": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5078157470",
+            "display_name": "Daniel Romero",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8498-0207",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8498-0207"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200650556",
+              "display_name": "University of Agder",
+              "ror": "https://ror.org/03x297z98",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel Romero",
+          "raw_affiliation_strings": [
+            "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-8498-0207",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway",
+              "institution_ids": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5047173758",
+            "display_name": "Baltasar Beferull\u2010Lozano",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0902-6245",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0902-6245"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200650556",
+              "display_name": "University of Agder",
+              "ror": "https://ror.org/03x297z98",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Baltasar Beferull-Lozano",
+          "raw_affiliation_strings": [
+            "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway",
+            "University of Agder"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0902-6245",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "WISENET Lab, Department of ICT, University of Agder, Grimstad, Norway",
+              "institution_ids": [
+                "https://openalex.org/I200650556"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Agder",
+              "institution_ids": [
+                "https://openalex.org/I200650556"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

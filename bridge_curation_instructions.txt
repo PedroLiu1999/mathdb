@@ -1,0 +1,61 @@
+# MathDB Cross-Field Bridge Curation Instructions
+
+## 1. Strict Grounding Rules
+- Every bridge connects two **existing** entries in `/home/peter/mathdb/data/search/entries_catalog.tsv` that live in **DIFFERENT** `primary_field` domains (`source_field != target_field`).
+- NEVER invent `entry_id`s, `name`s, `primary_field`s, quotes, or page numbers. Always copy `entry_id`, `name`, and `primary_field` verbatim from `entries_catalog.tsv`.
+- Every bridge MUST be grounded in a **downloaded local paper** under `/home/peter/mathdb/data/downloads/<dirname>/processed/*.txt` with:
+  - exact `page_number` matching the `--- PAGE N START ---` block in that `.txt` file
+  - exact verbatim `target_text` quote (1–2 sentences) copied from that page
+  - workspace-relative `file_path`: `data/downloads/<dirname>/<pdf_filename>`
+- Never open raw `.pdf` files with `read_file`. Always read `processed/<pdf_basename>.txt`.
+
+## 2. Exact Output Schema (matches `/home/peter/mathdb/bridges_schema.json`)
+Write a JSON array `[ ... ]` to your assigned `/home/peter/mathdb/curation_outputs/bridges_<cluster>.json`:
+
+```json
+{
+  "bridge_id": "br-<cluster>-001",
+  "source_entry_id": "<exact entry_id from entries_catalog.tsv>",
+  "source_name": "<exact name from entries_catalog.tsv>",
+  "source_field": "<exact primary_field from entries_catalog.tsv>",
+  "target_entry_id": "<exact entry_id from entries_catalog.tsv>",
+  "target_name": "<exact name from entries_catalog.tsv>",
+  "target_field": "<exact primary_field from entries_catalog.tsv>",
+  "relation_type": "proves | disproves | implies | equivalent_to | generalizes | dual_to | uses_machinery_from | structural_analogy | shared_foundation",
+  "mechanism": "1-3 precise mathematical sentences explaining how the bridge works, grounded in the cited paper.",
+  "source_paper_id": "<canonical paper_id>",
+  "source_paper_url": "<url from paper_registry.json>",
+  "provenance": {
+    "paper_id": "<canonical paper_id>",
+    "file_path": "data/downloads/<dirname>/main.pdf",
+    "source_type": "pdf_text",
+    "type": "text",
+    "page_number": 5,
+    "target_text": "Exact verbatim quote from page 5 of processed/main.txt grounding the bridge."
+  }
+}
+```
+
+### Valid `relation_type` Values
+- `"proves"` — source proves target
+- `"disproves"` — source disproves/refutes target
+- `"implies"` — source implies target (or resolves it conditionally)
+- `"equivalent_to"` — source and target are equivalent formulations
+- `"generalizes"` — source generalizes/extends target
+- `"dual_to"` — source and target are linked by a duality/correspondence
+- `"uses_machinery_from"` — source uses key concepts/methods/tools from target
+- `"structural_analogy"` — deep analogy/parallel between frameworks across fields
+- `"shared_foundation"` — both rest on the same foundational framework/axiom system
+
+## 3. Self-Validation Before Finishing
+Run a Python check confirming:
+1. Valid JSON list with 25–45 unique `(source_entry_id, target_entry_id)` pairs
+2. Every `source_entry_id` and `target_entry_id` exists in `entries_catalog.tsv`
+3. `source_field != target_field` for every bridge
+4. Every `relation_type` is in the valid enum
+5. Every `provenance.file_path` exists on disk under `/home/peter/mathdb/`
+6. Every `page_number` is an int >= 1 and `target_text` has length >= 15
+
+## 4. Final Reply Format
+- NEVER paste raw JSON records into chat.
+- Reply ONLY with a 1-line summary: `Curated <N> cross-field bridges -> curation_outputs/bridges_<cluster>.json`

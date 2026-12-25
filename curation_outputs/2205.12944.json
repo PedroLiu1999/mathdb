@@ -1,0 +1,2544 @@
+[
+  {
+    "entry_id": "ap-mean-field-games-theory",
+    "name": "Mean Field Games (MFG) Theory",
+    "aliases": [
+      "MFG",
+      "Mean field game"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Optimal Control",
+      "Stochastic Analysis",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "49N80"
+    ],
+    "statement_summary": "A paradigm for analyzing non-cooperative games with a very large population of homogeneous, anonymous, symmetrically interacting agents by passing to the infinite-population limit. Individual interactions are replaced by the interaction between a representative player and the population distribution (mean field), yielding a coupled forward-backward system characterizing a Mean Field Nash Equilibrium (MFNE) as a fixed point of the best-response map composed with the population-behavior map.",
+    "originators": [
+      "Jean-Michel Lasry",
+      "Pierre-Louis Lions",
+      "Minyi Huang",
+      "Roland P. Malham\u00e9",
+      "Peter E. Caines"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Independently introduced by Huang, Malham\u00e9, and Caines (2006) via the Nash certainty equivalence principle and by Lasry and Lions (2007) via coupled HJB-Fokker-Planck PDEs; discrete-time finite-state MFGs were introduced by Gomes, Mohr, and Souza (2010).",
+    "related_entries": [
+      "Mean Field Control (MFC / Optimal Control of McKean\u2013Vlasov Dynamics)",
+      "Mean Field Games Master Equation",
+      "Propagation of Chaos and Convergence of N-Player Games to Mean Field Equilibria"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Lasry, J.-M. and Lions, P.-L. (2007). Mean field games. Japanese Journal of Mathematics, 2(1).",
+        "authors": "Jean-Michel Lasry, Pierre-Louis Lions",
+        "year": 2007,
+        "title": "Mean field games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Huang, M., Malham\u00e9, R. P., and Caines, P. E. (2006). Large population stochastic dynamic games: closed-loop McKean-Vlasov systems and the Nash certainty equivalence principle. Communications in Information & Systems, 6(3):221\u2013252.",
+        "authors": "Minyi Huang, Roland P. Malham\u00e9, Peter E. Caines",
+        "year": 2006,
+        "title": "Large population stochastic dynamic games: closed-loop McKean-Vlasov systems and the Nash certainty equivalence principle",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Gomes, D. A., Mohr, J., and Souza, R. R. (2010). Discrete time, finite state space mean field games. Journal de math\u00e9matiques pures et appliqu\u00e9es, 93(3):308\u2013328.",
+        "authors": "D. A. Gomes, J. Mohr, R. R. Souza",
+        "year": 2010,
+        "title": "Discrete time, finite state space mean field games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Carmona, R. and Delarue, F. (2018a). Probabilistic Theory of Mean Field Games with Applications I. Springer.",
+        "authors": "Ren\u00e9 Carmona, Fran\u00e7ois Delarue",
+        "year": 2018,
+        "title": "Probabilistic Theory of Mean Field Games with Applications I",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1085,
+        "y": 0.78,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.78,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.7951,
+          "width": 0.5964,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Since their introduction by Lasry and Lions (2007) and Huang et al. (2006), mean field games (MFGs for short) have gained momentum as a powerful paradigm to study large populations of strategic agents.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5564,
+            "y": 0.7801,
+            "width": 0.054,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5564,
+              "y": 0.7801,
+              "width": 0.054,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2006"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-propagation-of-chaos-mfg",
+    "name": "Propagation of Chaos and Convergence of N-Player Games to MFGs",
+    "aliases": [
+      "\u03b5-Nash equilibrium approximation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Interacting Particle Systems",
+      "Probability Theory",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "60K35"
+    ],
+    "statement_summary": "The solution of a Mean Field Game provides an epsilon(N)-Nash equilibrium for the corresponding symmetric homogeneous N-player game with epsilon(N) -> 0 as N -> infinity. Conversely, under suitable assumptions, N-player Nash equilibria or social optima converge to the corresponding mean field equilibrium or social optimum, building on Sznitman's propagation of chaos for interacting particle systems.",
+    "originators": [
+      "Alain-Sol Sznitman",
+      "Daniel Lacker",
+      "Pierre Cardaliaguet",
+      "Fran\u00e7ois Delarue",
+      "Jean-Michel Lasry",
+      "Pierre-Louis Lions"
+    ],
+    "year_formulated": 1991,
+    "resolution_details": "Sznitman (1991) developed propagation of chaos for passive particles; extensions to strategic rational agents were proved by Lacker (2017, 2020), Cecchin and Pelino (2019), and Cardaliaguet, Delarue, Lasry, and Lions (2019).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Mean Field Games Master Equation"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Sznitman, A.-S. (1991). Topics in propagation of chaos. In Ecole d'\u00e9t\u00e9 de probabilit\u00e9s de Saint-Flour XIX\u20141989, pages 165\u2013251. Springer.",
+        "authors": "Alain-Sol Sznitman",
+        "year": 1991,
+        "title": "Topics in propagation of chaos",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Cardaliaguet, P., Delarue, F., Lasry, J.-M., and Lions, P. L. (2019). The master equation and the convergence problem in mean field games. Princeton University Press.",
+        "authors": "P. Cardaliaguet, F. Delarue, J.-M. Lasry, P.-L. Lions",
+        "year": 2019,
+        "title": "The master equation and the convergence problem in mean field games",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Lacker, D. (2020). On the convergence of closed-loop Nash equilibria to the mean field game limit. The Annals of Applied Probability, 30(4):1693\u20131761.",
+        "authors": "Daniel Lacker",
+        "year": 2020,
+        "title": "On the convergence of closed-loop Nash equilibria to the mean field game limit",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1085,
+        "y": 0.1359,
+        "width": 0.7712,
+        "height": 0.0616
+      },
+      "rects": [
+        {
+          "x": 0.7469,
+          "y": 0.1359,
+          "width": 0.1328,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1508,
+          "width": 0.7712,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1659,
+          "width": 0.7712,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1811,
+          "width": 0.2795,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "The solution to the MFG provides an \u03f5-Nash equilibrium for the corresponding N-player game, with \u03f5 going to 0 as N goes to infinity. Furthermore, under suitable assumptions, N-player Nash equilibria or social optima converge to the corresponding mean field equilibrium or social optimum.",
+      "fields": {
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1862,
+            "y": 0.8277,
+            "width": 0.083,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.1862,
+              "y": 0.8277,
+              "width": 0.083,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1085,
+            "y": 0.1359,
+            "width": 0.7712,
+            "height": 0.0616
+          },
+          "rects": [
+            {
+              "x": 0.7469,
+              "y": 0.1359,
+              "width": 0.1328,
+              "height": 0.0163
+            },
+            {
+              "x": 0.1485,
+              "y": 0.1508,
+              "width": 0.5031,
+              "height": 0.0165
+            },
+            {
+              "x": 0.703,
+              "y": 0.1508,
+              "width": 0.0695,
+              "height": 0.0165
+            },
+            {
+              "x": 0.8057,
+              "y": 0.1509,
+              "width": 0.074,
+              "height": 0.0164
+            },
+            {
+              "x": 0.1995,
+              "y": 0.1659,
+              "width": 0.6802,
+              "height": 0.0165
+            },
+            {
+              "x": 0.1085,
+              "y": 0.1811,
+              "width": 0.2795,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5056,
+              "y": 0.1811,
+              "width": 0.2337,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "The solution of a Mean Field Game provides an epsilon(N)-Nash equilibrium for the corresponding symmetric homogeneous N-player game with epsilon(N) -> 0 as N -> infinity. Conversely, under suitable assumptions, N-player Nash equilibria or social optima converge to the corresponding mean field equilibrium or social optimum, building on Sznitman's propagation of chaos for interacting particle systems."
+        },
+        "year_formulated": {
+          "page_number": 3,
+          "box": {
+            "x": 0.8111,
+            "y": 0.1812,
+            "width": 0.0445,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.8111,
+              "y": 0.1812,
+              "width": 0.0445,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "1991"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-non-atomic-anonymous-games",
+    "name": "Non-Atomic Anonymous Games",
+    "aliases": [],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Mathematical Economics"
+    ],
+    "msc2020_codes": [
+      "91A13"
+    ],
+    "statement_summary": "A framework modeling infinite populations of agents indexed by a continuum such as I = [0, 1] equipped with a non-atomic measure, where each player perceives other players only through an aggregate quantity. In contrast to MFGs, non-atomic anonymous games explicitly represent the continuum of players, which introduces measurability subtleties in stochastic settings (addressed via Fubini extensions and exact laws of large numbers).",
+    "originators": [
+      "Robert J. Aumann",
+      "David Schmeidler",
+      "Lloyd S. Shapley"
+    ],
+    "year_formulated": 1964,
+    "resolution_details": "Foundational economic game-theoretic framework; exact law of large numbers via rich Fubini extensions developed by Sun (2006) and Duffie and Sun (2012).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Aumann, R. J. (1964). Markets with a continuum of traders. Econometrica: Journal of the Econometric Society, pages 39\u201350.",
+        "authors": "Robert J. Aumann",
+        "year": 1964,
+        "title": "Markets with a continuum of traders",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Schmeidler, D. (1973). Equilibrium points of nonatomic games. Journal of statistical Physics, 7(4):295\u2013300.",
+        "authors": "David Schmeidler",
+        "year": 1973,
+        "title": "Equilibrium points of nonatomic games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Sun, Y. (2006). The exact law of large numbers via Fubini extension and characterization of insurable risks. Journal of Economic Theory, 126(1):31\u201369.",
+        "authors": "Y. Sun",
+        "year": 2006,
+        "title": "The exact law of large numbers via Fubini extension and characterization of insurable risks",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1085,
+        "y": 0.7522,
+        "width": 0.7712,
+        "height": 0.0464
+      },
+      "rects": [
+        {
+          "x": 0.5024,
+          "y": 0.7522,
+          "width": 0.3773,
+          "height": 0.0162
+        },
+        {
+          "x": 0.1085,
+          "y": 0.7673,
+          "width": 0.7658,
+          "height": 0.0162
+        },
+        {
+          "x": 0.1085,
+          "y": 0.7824,
+          "width": 0.5439,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Games modeling infinite populations of agents have also been studied in the framework of non-atomic anonymous games, which have founds applications particularly in economics, see e.g. Aumann (1964); Schmeidler (1973); Aumann and Shapley (2015).",
+      "fields": {
+        "entry_id": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3279,
+            "y": 0.7675,
+            "width": 0.2093,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.3279,
+              "y": 0.7675,
+              "width": 0.2093,
+              "height": 0.016
+            }
+          ],
+          "target_text": "ap-non-atomic-anonymous-games"
+        },
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3279,
+            "y": 0.7675,
+            "width": 0.2093,
+            "height": 0.016
+          },
+          "rects": [
+            {
+              "x": 0.3279,
+              "y": 0.7675,
+              "width": 0.2093,
+              "height": 0.016
+            }
+          ],
+          "target_text": "Non-Atomic Anonymous Games"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.234,
+            "y": 0.7673,
+            "width": 0.0792,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.234,
+              "y": 0.7673,
+              "width": 0.0792,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "year_formulated": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2732,
+            "y": 0.7826,
+            "width": 0.0554,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.2732,
+              "y": 0.7826,
+              "width": 0.0554,
+              "height": 0.0159
+            }
+          ],
+          "target_text": "1964"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mean-field-control-theory",
+    "name": "Mean Field Control (MFC)",
+    "aliases": [
+      "Optimal control of McKean-Vlasov dynamics",
+      "Mean field social optimum"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Optimal Control",
+      "Game Theory",
+      "Stochastic Analysis",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "49N80",
+      "93E20"
+    ],
+    "statement_summary": "The cooperative counterpart of Mean Field Games in which a central planner or cooperating infinite population chooses a policy pi to maximize a social welfare functional J^{social}(pi) = J(pi; mu^pi), taking into account how perturbing pi directly changes the population distribution mu^pi.",
+    "originators": [
+      "Alain Bensoussan",
+      "Jens Frehse",
+      "Sheung Chi Phillip Yam",
+      "Ren\u00e9 Carmona",
+      "Fran\u00e7ois Delarue"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Can be reformulated in discrete time as a Mean Field Markov Decision Process (MFMDP) on the probability simplex (Carmona-Lauri\u00e8re-Tan 2023; Motte-Pham 2022; B\u00e4uerle 2023).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Mean Field Markov Decision Process (MFMDP)",
+      "Price of Anarchy in Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Bensoussan, A., Frehse, J., Yam, P., et al. (2013). Mean field games and mean field type control theory, volume 101. Springer.",
+        "authors": "Alain Bensoussan, Jens Frehse, Phillip Yam",
+        "year": 2013,
+        "title": "Mean field games and mean field type control theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Carmona, R. and Delarue, F. (2018a). Probabilistic Theory of Mean Field Games with Applications I. Springer.",
+        "authors": "Ren\u00e9 Carmona, Fran\u00e7ois Delarue",
+        "year": 2018,
+        "title": "Probabilistic Theory of Mean Field Games with Applications I",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1085,
+        "y": 0.621,
+        "width": 0.7715,
+        "height": 0.0313
+      },
+      "rects": [
+        {
+          "x": 0.2972,
+          "y": 0.621,
+          "width": 0.5828,
+          "height": 0.0162
+        },
+        {
+          "x": 0.1085,
+          "y": 0.6361,
+          "width": 0.6622,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "The literature refers to this type of problems mean field social optimum or MFC, since it is an optimal control problem of mean-field type, in the sense that it involves mean field interactions.",
+      "fields": {
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1085,
+            "y": 0.2893,
+            "width": 0.7712,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.8352,
+              "y": 0.2893,
+              "width": 0.0445,
+              "height": 0.0164
+            },
+            {
+              "x": 0.1085,
+              "y": 0.3043,
+              "width": 0.1459,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Mean Field Control (MFC)"
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1476,
+            "y": 0.6514,
+            "width": 0.054,
+            "height": 0.0159
+          },
+          "rects": [
+            {
+              "x": 0.1476,
+              "y": 0.6514,
+              "width": 0.054,
+              "height": 0.0159
+            }
+          ],
+          "target_text": "2013"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mfg-master-equation",
+    "name": "Mean Field Games Master Equation",
+    "aliases": [
+      "Master equation"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Partial Differential Equations",
+      "Game Theory",
+      "Optimal Control"
+    ],
+    "msc2020_codes": [
+      "35Q89",
+      "91A16"
+    ],
+    "statement_summary": "A partial differential equation on the product of state space and the space of probability measures, introduced by P.-L. Lions, corresponding to the infinite-population limit of the system of Hamilton-Jacobi-Bellman PDEs characterizing Nash equilibria in symmetric N-player games. It yields population-dependent (master) value functions and policies.",
+    "originators": [
+      "Pierre-Louis Lions"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Studied analytically by Bensoussan-Frehse-Yam (2015) and Cardaliaguet-Delarue-Lasry-Lions (2019); discrete-time RL approximations of master policies were developed by Perrin et al. (2022) and Wu et al. (2024).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Propagation of Chaos and Convergence of N-Player Games to MFGs"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Lions, P.-L. (2006-2012). Lecture at the Coll\u00e8ge de France.",
+        "authors": "Pierre-Louis Lions",
+        "year": 2012,
+        "title": "Lecture at the Coll\u00e8ge de France",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Bensoussan, A., Frehse, J., and Yam, S. C. P. (2015). The master equation in mean field theory. Journal de Math\u00e9matiques Pures et Appliqu\u00e9es, 103(6):1441\u20131474.",
+        "authors": "A. Bensoussan, J. Frehse, S. C. P. Yam",
+        "year": 2015,
+        "title": "The master equation in mean field theory",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Cardaliaguet, P., Delarue, F., Lasry, J.-M., and Lions, P. L. (2019). The master equation and the convergence problem in mean field games. Princeton University Press.",
+        "authors": "P. Cardaliaguet, F. Delarue, J.-M. Lasry, P.-L. Lions",
+        "year": 2019,
+        "title": "The master equation and the convergence problem in mean field games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1085,
+        "y": 0.5382,
+        "width": 0.7712,
+        "height": 0.0465
+      },
+      "rects": [
+        {
+          "x": 0.1329,
+          "y": 0.5382,
+          "width": 0.7468,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.5532,
+          "width": 0.7712,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.5684,
+          "width": 0.2492,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Population-dependent policies are tightly connected with population-dependent value functions, and the so-called Master equation in MFGs. This equation has been introduced by P.-L. Lions in the continuous setting (continuous time, state and action) (Lions, 2012).",
+      "fields": {
+        "statement_summary": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1461,
+            "y": 0.5533,
+            "width": 0.7337,
+            "height": 0.0767
+          },
+          "rects": [
+            {
+              "x": 0.3331,
+              "y": 0.5533,
+              "width": 0.3403,
+              "height": 0.0164
+            },
+            {
+              "x": 0.1461,
+              "y": 0.5684,
+              "width": 0.0643,
+              "height": 0.0164
+            },
+            {
+              "x": 0.404,
+              "y": 0.5684,
+              "width": 0.2256,
+              "height": 0.0164
+            },
+            {
+              "x": 0.8009,
+              "y": 0.5684,
+              "width": 0.0788,
+              "height": 0.0164
+            },
+            {
+              "x": 0.1808,
+              "y": 0.5833,
+              "width": 0.6346,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2372,
+              "y": 0.6137,
+              "width": 0.0701,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3561,
+              "y": 0.6137,
+              "width": 0.3338,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "A partial differential equation on the product of state space and the space of probability measures, introduced by P.-L. Lions, corresponding to the infinite-population limit of the system of Hamilton-Jacobi-Bellman PDEs characterizing Nash equilibria in symmetric N-player games. It yields population-dependent (master) value functions and policies."
+        },
+        "year_formulated": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3091,
+            "y": 0.5685,
+            "width": 0.0486,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3091,
+              "y": 0.5685,
+              "width": 0.0486,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2012"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-price-of-anarchy-mfg",
+    "name": "Price of Anarchy in Mean Field Games",
+    "aliases": [
+      "PoA"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Mean Field Games"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A68"
+    ],
+    "statement_summary": "Measures the inefficiency of decentralized Nash equilibria relative to a cooperative social optimum as the ratio PoA = sup_pi J^{social}(pi) / inf_{pi_hat in NE} J^{social}(pi_hat). In MFGs, the price of anarchy compares Mean Field Control welfare to the worst Mean Field Nash Equilibrium welfare.",
+    "originators": [
+      "Elias Koutsoupias",
+      "Christos Papadimitriou"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "Studied in static MFGs by Lacker and Ramanan (2019) and in dynamic MFGs by Carmona, Graves, and Tan (2019).",
+    "related_entries": [
+      "Mean Field Control (MFC)",
+      "Mean Field Games (MFG) Theory"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Koutsoupias, E. and Papadimitriou, C. (1999). Worst-case equilibria. In Annual symposium on theoretical aspects of computer science, pages 404\u2013413. Springer.",
+        "authors": "Elias Koutsoupias, Christos Papadimitriou",
+        "year": 1999,
+        "title": "Worst-case equilibria",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Carmona, R., Graves, C. V., and Tan, Z. (2019a). Price of anarchy for mean field games. ESAIM: Proceedings and Surveys, 65:349\u2013383.",
+        "authors": "Ren\u00e9 Carmona, C. V. Graves, Zongjun Tan",
+        "year": 2019,
+        "title": "Price of anarchy for mean field games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1085,
+        "y": 0.2635,
+        "width": 0.7712,
+        "height": 0.0465
+      },
+      "rects": [
+        {
+          "x": 0.1329,
+          "y": 0.2635,
+          "width": 0.7468,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.2786,
+          "width": 0.7658,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.2937,
+          "width": 0.2465,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "The term \u201cPrice of Anarchy\u201d has been coined by Koutsoupias and Papadimitriou (1999). Since then, this notion has been widely studied in game theory and can be viewed as a way to measure the inefficiency of Nash equilibria (Roughgarden and Tardos, 2007).",
+      "fields": {
+        "year_formulated": {
+          "page_number": 20,
+          "box": {
+            "x": 0.6709,
+            "y": 0.2635,
+            "width": 0.054,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6709,
+              "y": 0.2635,
+              "width": 0.054,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "1999"
+        },
+        "resolution_details": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1085,
+            "y": 0.2786,
+            "width": 0.7712,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.2225,
+              "y": 0.2786,
+              "width": 0.072,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4644,
+              "y": 0.2937,
+              "width": 0.0522,
+              "height": 0.0163
+            },
+            {
+              "x": 0.5877,
+              "y": 0.2937,
+              "width": 0.292,
+              "height": 0.0164
+            },
+            {
+              "x": 0.1085,
+              "y": 0.3088,
+              "width": 0.0706,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2301,
+              "y": 0.3088,
+              "width": 0.1158,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Studied in static MFGs by Lacker and Ramanan (2019) and in dynamic MFGs by Carmona, Graves, and Tan (2019)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mean-field-correlated-equilibria",
+    "name": "Mean Field (Coarse) Correlated Equilibria",
+    "aliases": [
+      "MFCE",
+      "MFCCE"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Learning in Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A06"
+    ],
+    "statement_summary": "Solution concepts lying between decentralized Nash equilibria and centralized Mean Field Control, in which a mediator draws a population policy distribution nu from rho in P(Delta_Pi) and recommends a policy pi ~ nu to each player. In a correlated equilibrium (CE), no player gains by deviating conditional on pi; in a coarse correlated equilibrium (CCE), no player gains by deviating unconditionally to a fixed policy. Using an MFCE/MFCCE in an N-player game yields an O(1/sqrt(N))-equilibrium.",
+    "originators": [
+      "Luciano Campi",
+      "Markus Fischer",
+      "Paul Muller",
+      "Romuald Elie",
+      "Mark Rowland"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Learning algorithms such as Joint Fictitious Play and OMD converge to MFCCEs even when Nash equilibria are non-unique (Muller et al. 2022a, 2022b).",
+    "related_entries": [
+      "Joint Fictitious Play Convergence to Mean Field Coarse Correlated Equilibria",
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Campi, L. and Fischer, M. (2022). Correlated equilibria and mean field games: a simple model. Mathematics of Operations Research, 47(3):2240\u20132259.",
+        "authors": "Luciano Campi, Markus Fischer",
+        "year": 2022,
+        "title": "Correlated equilibria and mean field games: a simple model",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Muller, P., Elie, R., Rowland, M., Lauri\u00e8re, M., Perolat, J., Perrin, S., Geist, M., Piliouras, G., Pietquin, O., and Tuyls, K. (2022a). Learning correlated equilibria in mean-field games. arXiv preprint arXiv:2208.10138.",
+        "authors": "Paul Muller, Romuald Elie, Mark Rowland, Mathieu Lauri\u00e8re, et al.",
+        "year": 2022,
+        "title": "Learning correlated equilibria in mean-field games",
+        "doi_or_arxiv": "arXiv:2208.10138",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Aumann, R. J. (1987). Correlated equilibrium as an expression of bayesian rationality. Econometrica: Journal of the Econometric Society, pages 1\u201318.",
+        "authors": "Robert J. Aumann",
+        "year": 1987,
+        "title": "Correlated equilibrium as an expression of bayesian rationality",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1085,
+        "y": 0.1756,
+        "width": 0.7658,
+        "height": 0.0397
+      },
+      "rects": [
+        {
+          "x": 0.1329,
+          "y": 0.1756,
+          "width": 0.7414,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1916,
+          "width": 0.647,
+          "height": 0.0192
+        },
+        {
+          "x": 0.7453,
+          "y": 0.2025,
+          "width": 0.0175,
+          "height": 0.0129
+        }
+      ],
+      "target_text": "As detailed in (Muller et al., 2022a), similarly to Nash equilibria, using a mean-field (coarse) correlated equilibrium in an N-player game yields an \u03f5(N)\u2212(coarse) correlated equilibrium, with \u03f5(N) = O(1/\u221aN).",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3085,
+            "y": 0.1205,
+            "width": 0.2622,
+            "height": 0.0715
+          },
+          "rects": [
+            {
+              "x": 0.3085,
+              "y": 0.1205,
+              "width": 0.1978,
+              "height": 0.0165
+            },
+            {
+              "x": 0.4977,
+              "y": 0.1757,
+              "width": 0.073,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Mean Field (Coarse) Correlated Equilibria"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3518,
+            "y": 0.7933,
+            "width": 0.0481,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3518,
+              "y": 0.7933,
+              "width": 0.0481,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        },
+        "year_formulated": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2792,
+            "y": 0.6844,
+            "width": 0.054,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.2792,
+              "y": 0.6844,
+              "width": 0.054,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2022"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-extended-mfg-of-controls",
+    "name": "Extended Mean Field Games (MFGs of Controls)",
+    "aliases": [
+      "MFG of controls",
+      "Extended MFG"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Optimal Control"
+    ],
+    "msc2020_codes": [
+      "91A16"
+    ],
+    "statement_summary": "An extension of MFGs in which each agent's dynamics and reward depend not only on the population's state distribution mu in Delta_X, but on the joint state-action distribution xi in Delta_{X x A} (which in general is not a product distribution).",
+    "originators": [
+      "Diogo A. Gomes",
+      "Stefania Patrizi",
+      "Vardan Voskanyan"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Applied to trade crowding and financial price formation by Cardaliaguet and Lehalle (2018) and studied analytically by Kobeissi (2022).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Gomes, D. A., Patrizi, S., and Voskanyan, V. (2014b). On the existence of classical solutions for stationary extended mean field games. Nonlinear Analysis: Theory, Methods & Applications, 99:49\u201379.",
+        "authors": "D. A. Gomes, S. Patrizi, V. Voskanyan",
+        "year": 2014,
+        "title": "On the existence of classical solutions for stationary extended mean field games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Cardaliaguet, P. and Lehalle, C.-A. (2018). Mean field game of controls and an application to trade crowding. Mathematics and Financial Economics, 12(3):335\u2013363.",
+        "authors": "Pierre Cardaliaguet, Charles-Albert Lehalle",
+        "year": 2018,
+        "title": "Mean field game of controls and an application to trade crowding",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1085,
+        "y": 0.6541,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.6541,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.6691,
+          "width": 0.6257,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "MFG with interactions through state-action distributions have first been studied by Gomes et al. (2014b); Gomes and Voskanyan (2016) and are sometimes referred to as extended MFGs or MFGs of controls",
+      "fields": {
+        "entry_id": {
+          "page_number": 21,
+          "box": {
+            "x": 0.1085,
+            "y": 0.6542,
+            "width": 0.6257,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.1085,
+              "y": 0.6542,
+              "width": 0.0418,
+              "height": 0.0163
+            },
+            {
+              "x": 0.4604,
+              "y": 0.6691,
+              "width": 0.0689,
+              "height": 0.0164
+            },
+            {
+              "x": 0.6484,
+              "y": 0.6691,
+              "width": 0.0858,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "ap-extended-mfg-of-controls"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3518,
+            "y": 0.7933,
+            "width": 0.0481,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3518,
+              "y": 0.7933,
+              "width": 0.0481,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-graphon-mean-field-games",
+    "name": "Graphon Mean Field Games",
+    "aliases": [
+      "Graphon games",
+      "GMFG"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Network Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A43"
+    ],
+    "statement_summary": "A generalization of multi-population MFGs to heterogeneous non-uniform interaction structures modeled by a graphon (the limit of dense graphs), allowing players to interact asymmetrically according to their position in the underlying network.",
+    "originators": [
+      "Peter E. Caines",
+      "Minyi Huang",
+      "Francesca Parise",
+      "Asuman Ozdaglar"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Extended to static stochastic graphon games (Carmona et al. 2022), dynamic linear-quadratic graphon games (Aurell et al. 2022b), and RL for graphon MFGs (Cui-Koeppl 2021b, Fabian-Cui-Koeppl 2023, Zhang et al. 2024).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Caines, P. E. and Huang, M. (2019). Graphon mean field games and the GMFG equations: \u03b5-Nash equilibria. In 2019 IEEE 58th conference on decision and control (CDC), pages 286\u2013292. IEEE.",
+        "authors": "Peter E. Caines, Minyi Huang",
+        "year": 2019,
+        "title": "Graphon mean field games and the GMFG equations: \u03b5-Nash equilibria",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Parise, F. and Ozdaglar, A. (2023). Graphon games: A statistical framework for network games and interventions. Econometrica, 91(1):191\u2013225.",
+        "authors": "Francesca Parise, Asuman Ozdaglar",
+        "year": 2023,
+        "title": "Graphon games: A statistical framework for network games and interventions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1085,
+        "y": 0.1509,
+        "width": 0.7712,
+        "height": 0.0465
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.1509,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.166,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1811,
+          "width": 0.1951,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "A further extension, which converse multi-population MFGs as a special case, is called graphon games; see Parise and Ozdaglar (2023); Carmona et al. (2022) in the static case and e.g. Caines and Huang (2019, 2021); Aurell et al. (2022b) in the dynamic case.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 22,
+          "box": {
+            "x": 0.7003,
+            "y": 0.1661,
+            "width": 0.0486,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.7003,
+              "y": 0.1661,
+              "width": 0.0486,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2019"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lasry-lions-monotonicity",
+    "name": "Lasry\u2013Lions Monotonicity Condition",
+    "aliases": [
+      "Monotonicity condition"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Partial Differential Equations",
+      "Optimal Control"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "35Q89"
+    ],
+    "statement_summary": "A structural qualitative assumption in MFGs capturing crowd aversion (players prefer less crowded regions). Unlike small-coefficient contractivity conditions, Lasry-Lions monotonicity enables uniqueness and global convergence proofs for learning algorithms such as Fictitious Play and Online Mirror Descent via exploitability decay.",
+    "originators": [
+      "Jean-Michel Lasry",
+      "Pierre-Louis Lions"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Used by Cardaliaguet and Hadikhanloo (2017), Perrin et al. (2020), and P\u00e9rolat et al. (2022) to prove convergence of Fictitious Play and Online Mirror Descent without smallness assumptions.",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Fictitious Play for Mean Field Games",
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Lasry, J.-M. and Lions, P.-L. (2007). Mean field games. Japanese Journal of Mathematics, 2(1).",
+        "authors": "Jean-Michel Lasry, Pierre-Louis Lions",
+        "year": 2007,
+        "title": "Mean field games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1085,
+        "y": 0.4679,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.4679,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.483,
+          "width": 0.5433,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "For example, potential structure and MFG satisfying Lasry-Lions monotonicity (Lasry and Lions, 2007) can be used to prove convergence of best-response based and policy evaluation based algorithms",
+      "fields": {
+        "name": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1325,
+            "y": 0.5133,
+            "width": 0.2468,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1325,
+              "y": 0.5133,
+              "width": 0.2468,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Lasry\u2013Lions Monotonicity Condition"
+        },
+        "year_formulated": {
+          "page_number": 29,
+          "box": {
+            "x": 0.741,
+            "y": 0.468,
+            "width": 0.0445,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.741,
+              "y": 0.468,
+              "width": 0.0445,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2007"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-non-contractivity-fixed-point-mfg",
+    "name": "Generic Non-Contractivity of Banach\u2013Picard Iterations in MFGs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Reinforcement Learning",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "68T05"
+    ],
+    "statement_summary": "In finite Mean Field Games, strict contractivity of the pure Banach-Picard best-response fixed-point iteration operator is generally very restrictive, and non-contractivity is the rule rather than the exception, causing pure fixed-point iterations to oscillate and motivating smoothing methods (damping, Fictitious Play, regularization, OMD).",
+    "originators": [
+      "Kai Cui",
+      "Heinz Koeppl"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Established in Cui and Koeppl (2021a, Theorem 2).",
+    "related_entries": [
+      "Fictitious Play for Mean Field Games",
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Cui, K. and Koeppl, H. (2021a). Approximately solving mean field games via entropy-regularized deep reinforcement learning. In International Conference on Artificial Intelligence and Statistics, pages 1909\u20131917. PMLR.",
+        "authors": "Kai Cui, Heinz Koeppl",
+        "year": 2021,
+        "title": "Approximately solving mean field games via entropy-regularized deep reinforcement learning",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1085,
+        "y": 0.3321,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.1991,
+          "y": 0.3321,
+          "width": 0.6807,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.3472,
+          "width": 0.0737,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "For example, Cui and Koeppl (2021a, Theorem 2) show that non-contractivity is the rule rather than the exception.",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.4484,
+            "y": 0.3321,
+            "width": 0.0653,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4484,
+              "y": 0.3321,
+              "width": 0.0653,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 29,
+          "box": {
+            "x": 0.4484,
+            "y": 0.2868,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4484,
+              "y": 0.2868,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 29,
+          "box": {
+            "x": 0.3294,
+            "y": 0.2566,
+            "width": 0.0486,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3294,
+              "y": 0.2566,
+              "width": 0.0486,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2021"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-fictitious-play-mfg",
+    "name": "Fictitious Play for Mean Field Games",
+    "aliases": [
+      "FP for MFG"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Learning in Games",
+      "Mean Field Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A26"
+    ],
+    "statement_summary": "An iterative learning algorithm extending Brown (1951) and Robinson (1951) to MFGs by computing a best response pi^{l+1} against the empirical average mu_tilde^l of past mean fields and updating mu_tilde^{l+1} = (l/(l+1)) mu_tilde^l + (1/(l+1)) mu^{l+1}. For finite-state MFGs, continuous-time Fictitious Play converges at rate O(1/t) under monotonicity, and discrete-time FP converges in potential MFGs.",
+    "originators": [
+      "George W. Brown",
+      "Julia Robinson",
+      "Pierre Cardaliaguet",
+      "Saeed Hadikhanloo"
+    ],
+    "year_formulated": 1951,
+    "resolution_details": "Extended to MFGs by Cardaliaguet and Hadikhanloo (2017) and Hadikhanloo and Silva (2019); O(1/t) rate for finite-state continuous-time FP proved by Perrin et al. (2020); discrete-time potential MFG convergence proved by Geist et al. (2022) and Lavigne and Pfeiffer (2023).",
+    "related_entries": [
+      "Lasry\u2013Lions Monotonicity Condition",
+      "Joint Fictitious Play Convergence to Mean Field Coarse Correlated Equilibria",
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Brown, G. W. (1951). Iterative solution of games by fictitious play. Activity analysis of production and allocation, 13(1):374\u2013376.",
+        "authors": "George W. Brown",
+        "year": 1951,
+        "title": "Iterative solution of games by fictitious play",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Cardaliaguet, P. and Hadikhanloo, S. (2017). Learning in mean field games: the fictitious play. ESAIM Cont. Optim. Calc. Var.",
+        "authors": "Pierre Cardaliaguet, Saeed Hadikhanloo",
+        "year": 2017,
+        "title": "Learning in mean field games: the fictitious play",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Perrin, S., Perolat, J., Lauri\u00e8re, M., Geist, M., Elie, R., and Pietquin, O. (2020). Fictitious play for mean field games: continuous time analysis and applications. In Proceedings of the 34th International Conference on Neural Information Processing Systems, pages 13199\u201313213.",
+        "authors": "Sarah Perrin, Julien Perolat, Mathieu Lauri\u00e8re, Matthieu Geist, Romuald Elie, Olivier Pietquin",
+        "year": 2020,
+        "title": "Fictitious play for mean field games: continuous time analysis and applications",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1085,
+        "y": 0.1803,
+        "width": 0.7658,
+        "height": 0.0474
+      },
+      "rects": [
+        {
+          "x": 0.1329,
+          "y": 0.1803,
+          "width": 0.7414,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1085,
+          "y": 0.1962,
+          "width": 0.7658,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.2113,
+          "width": 0.225,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "For finite-state MFGs, a rate of convergence of O(1/t) has been obtained by Perrin et al. (2020) for continuous-time FP under monotonicity condition and by Geist et al. (2022); Lavigne and Pfeiffer (2023) respectively for discrete-time FP in some potential MFGs.",
+      "fields": {
+        "status": {
+          "page_number": 30,
+          "box": {
+            "x": 0.271,
+            "y": 0.4571,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.271,
+              "y": 0.4571,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 30,
+          "box": {
+            "x": 0.1085,
+            "y": 0.1962,
+            "width": 0.6076,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1085,
+              "y": 0.1963,
+              "width": 0.0355,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3587,
+              "y": 0.1962,
+              "width": 0.3574,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Extended to MFGs by Cardaliaguet and Hadikhanloo (2017) and Hadikhanloo and Silva (2019); O(1/t) rate for finite-state continuous-time FP proved by Perrin et al. (2020); discrete-time potential MFG convergence proved by Geist et al. (2022) and Lavigne and Pfeiffer (2023)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-joint-fictitious-play-cce",
+    "name": "Joint Fictitious Play Convergence to Mean Field Coarse Correlated Equilibria",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Learning in Games",
+      "Mean Field Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A26"
+    ],
+    "statement_summary": "A continuous-time modification of Fictitious Play whose uniformly sampled best-response policy distribution over [0, T] converges to a mean field coarse correlated equilibrium (MFCCE) at rate O(1/T), even when Nash equilibria are non-unique.",
+    "originators": [
+      "Paul Muller",
+      "Romuald Elie",
+      "Mark Rowland",
+      "Mathieu Lauri\u00e8re"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Muller et al. (2022a).",
+    "related_entries": [
+      "Mean Field (Coarse) Correlated Equilibria",
+      "Fictitious Play for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Muller, P., Elie, R., Rowland, M., Lauri\u00e8re, M., Perolat, J., Perrin, S., Geist, M., Piliouras, G., Pietquin, O., and Tuyls, K. (2022a). Learning correlated equilibria in mean-field games. arXiv preprint arXiv:2208.10138.",
+        "authors": "Paul Muller, Romuald Elie, Mark Rowland, Mathieu Lauri\u00e8re, et al.",
+        "year": 2022,
+        "title": "Learning correlated equilibria in mean-field games",
+        "doi_or_arxiv": "arXiv:2208.10138",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1085,
+        "y": 0.4571,
+        "width": 0.7712,
+        "height": 0.0499
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.4571,
+          "width": 0.7658,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.4701,
+          "width": 0.7712,
+          "height": 0.0189
+        },
+        {
+          "x": 0.332,
+          "y": 0.4778,
+          "width": 0.0114,
+          "height": 0.0129
+        },
+        {
+          "x": 0.1085,
+          "y": 0.4849,
+          "width": 0.4468,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5408,
+          "y": 0.4941,
+          "width": 0.0155,
+          "height": 0.0129
+        }
+      ],
+      "target_text": "This algorithm has been proved to converge to a mean field coarse correlated equilibrium. More precisely, the distribution which uniformly samples \u03c0^{BR}_t with t \u2208 [0, T], and recommends this policy to the whole population, converges towards a mean field coarse correlated equilibrium at a rate of O(1/T).",
+      "fields": {
+        "status": {
+          "page_number": 30,
+          "box": {
+            "x": 0.271,
+            "y": 0.4571,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.271,
+              "y": 0.4571,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 30,
+          "box": {
+            "x": 0.2103,
+            "y": 0.8537,
+            "width": 0.0545,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.2103,
+              "y": 0.8537,
+              "width": 0.0545,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2022"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-online-mirror-descent-mfg",
+    "name": "Online Mirror Descent (OMD) for Mean Field Games",
+    "aliases": [
+      "OMD for MFG"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Online Optimization",
+      "Learning in Games",
+      "Mean Field Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "90C25"
+    ],
+    "statement_summary": "A policy-evaluation based iterative algorithm for MFGs that accumulates state-action value functions Q_tilde^{l+1} = Q_tilde^l + alpha Q^{pi^l, mu^l} and updates the policy via softmax (or more generally the gradient of the convex conjugate of a strongly convex regularizer), allowing smooth iterates that concentrate on optimal actions without asymptotic regularization bias.",
+    "originators": [
+      "Saeed Hadikhanloo",
+      "Julien P\u00e9rolat",
+      "Sarah Perrin",
+      "Romuald Elie",
+      "Mathieu Lauri\u00e8re"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Convergence under monotonicity proved by P\u00e9rolat et al. (2022); when Nash equilibria are non-unique, uniformly sampled OMD policies yield a mean field coarse correlated equilibrium (Muller et al. 2022a).",
+    "related_entries": [
+      "Lasry\u2013Lions Monotonicity Condition",
+      "Mean Field (Coarse) Correlated Equilibria"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Hadikhanloo, S. (2017). Learning in anonymous nonatomic games with applications to first-order mean field games. arXiv preprint arXiv:1704.00378.",
+        "authors": "Saeed Hadikhanloo",
+        "year": 2017,
+        "title": "Learning in anonymous nonatomic games with applications to first-order mean field games",
+        "doi_or_arxiv": "arXiv:1704.00378",
+        "role": "origin"
+      },
+      {
+        "citation_text": "P\u00e9rolat, J., Perrin, S., Elie, R., Lauri\u00e8re, M., Piliouras, G., Geist, M., Tuyls, K., and Pietquin, O. (2022). Scaling mean field games by online mirror descent. In Proceedings of the 21st International Conference on Autonomous Agents and Multiagent Systems, pages 1028\u20131037.",
+        "authors": "Julien P\u00e9rolat, Sarah Perrin, Romuald Elie, Mathieu Lauri\u00e8re, et al.",
+        "year": 2022,
+        "title": "Scaling mean field games by online mirror descent",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1085,
+        "y": 0.166,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.4725,
+          "y": 0.166,
+          "width": 0.4072,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.181,
+          "width": 0.6849,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "This can be achieved by considering a cumulative Q-function, which leads to the Online Mirror Descent (OMD) algorithm (Hadikhanloo, 2017; P\u00e9rolat et al., 2022)",
+      "fields": {
+        "status": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1826,
+            "y": 0.4208,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1826,
+              "y": 0.4208,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 31,
+          "box": {
+            "x": 0.6132,
+            "y": 0.1812,
+            "width": 0.0436,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6132,
+              "y": 0.1812,
+              "width": 0.0436,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2017"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-policy-iteration-mfg",
+    "name": "Policy Iteration for Mean Field Games",
+    "aliases": [
+      "PI for MFGs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Mean Field Games",
+      "Dynamic Programming",
+      "Numerical Analysis"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "49L20"
+    ],
+    "statement_summary": "Alternates policy evaluation of the current policy pi^l against the current mean field mu^l, a greedy policy improvement step pi^{l+1} in G Q^{l+1}, and a mean field update mu^{l+1} = M(pi^{l+1}).",
+    "originators": [
+      "Simone Cacace",
+      "Fabio Camilli",
+      "Alessandro Goffi"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Introduced by Cacace, Camilli, and Goffi (2021); quadratic convergence rate proved under suitable assumptions by Camilli and Tang (2022); extended to non-separable Hamiltonians by Lauri\u00e8re, Song, and Tang (2023).",
+    "related_entries": [
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Cacace, Simone, Camilli, Fabio, and Goffi, Alessandro (2021). A policy iteration method for mean field games. ESAIM: COCV, 27:85.",
+        "authors": "Simone Cacace, Fabio Camilli, Alessandro Goffi",
+        "year": 2021,
+        "title": "A policy iteration method for mean field games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Camilli, F. and Tang, Q. (2022). Rates of convergence for the policy iteration method for mean field games systems. Journal of Mathematical Analysis and Applications, 512(1):126138.",
+        "authors": "Fabio Camilli, Q. Tang",
+        "year": 2022,
+        "title": "Rates of convergence for the policy iteration method for mean field games systems",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 28,
+      "box": {
+        "x": 0.1085,
+        "y": 0.3265,
+        "width": 0.7712,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.3265,
+          "width": 0.7712,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.3417,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.3569,
+          "width": 0.1888,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "This method is referred to as the Policy Iteration (PI) algorithm for MFGs and was introduced by Cacace, Simone et al. (2021) for continuous time, continuous space MFGs. Camilli and Tang (2022) proved a quadratic rate of convergence under suitable assumptions.",
+      "fields": {
+        "status": {
+          "page_number": 28,
+          "box": {
+            "x": 0.6216,
+            "y": 0.3417,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6216,
+              "y": 0.3417,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 28,
+          "box": {
+            "x": 0.1085,
+            "y": 0.3418,
+            "width": 0.0499,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1085,
+              "y": 0.3418,
+              "width": 0.0499,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2021"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mean-field-mdp",
+    "name": "Mean Field Markov Decision Process (MFMDP)",
+    "aliases": [
+      "MFMDP"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Markov Decision Processes",
+      "Optimal Control",
+      "Reinforcement Learning",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "90C40",
+      "49N80"
+    ],
+    "statement_summary": "A reformulation of the evolutive Mean Field Control (social optimum) problem as a Markov Decision Process whose state space is the distribution simplex Delta_X and whose action space is the set of population policies Pi = (Delta_A)^X, with lifted transition kernel p_bar(mu, pi) = (P^n_{mu,pi})^T mu and lifted reward r_bar_n(mu, pi) = sum_{x,a} r_n(x,a,mu) mu(x) pi(a|x).",
+    "originators": [
+      "Ren\u00e9 Carmona",
+      "Mathieu Lauri\u00e8re",
+      "Zongjun Tan",
+      "M\u00e9d\u00e9ric Motte",
+      "Huy\u00ean Pham"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Dynamic programming principles and Q-learning convergence for MFMDPs analyzed in Carmona-Lauri\u00e8re-Tan (2023b), Gu et al. (2021, 2023), Motte-Pham (2022), and B\u00e4uerle (2023).",
+    "related_entries": [
+      "Mean Field Control (MFC)"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Carmona, R., Lauri\u00e8re, M., and Tan, Z. (2023b). Model-free mean-field reinforcement learning: mean-field MDP and mean-field Q-learning. The Annals of Applied Probability, 33(6B):5334\u20135381.",
+        "authors": "Ren\u00e9 Carmona, Mathieu Lauri\u00e8re, Zongjun Tan",
+        "year": 2023,
+        "title": "Model-free mean-field reinforcement learning: mean-field MDP and mean-field Q-learning",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Motte, M. and Pham, H. (2022). Mean-field Markov decision processes with common noise and open-loop controls. The Annals of Applied Probability, 32(2):1421\u20131458.",
+        "authors": "M\u00e9d\u00e9ric Motte, Huy\u00ean Pham",
+        "year": 2022,
+        "title": "Mean-field Markov decision processes with common noise and open-loop controls",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "B\u00e4uerle, N. (2023). Mean field markov decision processes. Applied Mathematics & Optimization, 88(1):12.",
+        "authors": "N. B\u00e4uerle",
+        "year": 2023,
+        "title": "Mean field markov decision processes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1085,
+        "y": 0.7327,
+        "width": 0.7712,
+        "height": 0.0316
+      },
+      "rects": [
+        {
+          "x": 0.1329,
+          "y": 0.7327,
+          "width": 0.7468,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.748,
+          "width": 0.0975,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "We will refer to this MDP as the mean field MDP (MFMDP), following the terminology introduced by Carmona et al. (2023b).",
+      "fields": {
+        "statement_summary": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1826,
+            "y": 0.7773,
+            "width": 0.0197,
+            "height": 0.0169
+          },
+          "rects": [
+            {
+              "x": 0.1826,
+              "y": 0.7773,
+              "width": 0.0197,
+              "height": 0.0169
+            }
+          ],
+          "target_text": "A reformulation of the evolutive Mean Field Control (social optimum) problem as a Markov Decision Process whose state space is the distribution simplex Delta_X and whose action space is the set of population policies Pi = (Delta_A)^X, with lifted transition kernel p_bar(mu, pi) = (P^n_{mu,pi})^T mu and lifted reward r_bar_n(mu, pi) = sum_{x,a} r_n(x,a,mu) mu(x) pi(a|x)."
+        },
+        "year_formulated": {
+          "page_number": 31,
+          "box": {
+            "x": 0.316,
+            "y": 0.8084,
+            "width": 0.0545,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.316,
+              "y": 0.8084,
+              "width": 0.0545,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2022"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-q-learning-convergence-theorem",
+    "name": "Q-Learning Algorithm and Convergence Theorem",
+    "aliases": [
+      "Watkins Q-learning"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Reinforcement Learning",
+      "Stochastic Approximation",
+      "Dynamic Programming",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "90C40",
+      "68T05",
+      "62L20"
+    ],
+    "statement_summary": "A model-free stochastic approximation algorithm updating Q_tilde^*(x_n, a_n) <- Q_tilde^*(x_n, a_n) + alpha [r(x_n, a_n) + gamma max_{a'} Q_tilde^*(x_{n+1}, a') - Q_tilde^*(x_n, a_n)] along sampled trajectories, which converges to the optimal state-action value function Q^* under suitable step-size conditions provided every state-action pair (x, a) is visited infinitely often.",
+    "originators": [
+      "Christopher J. C. H. Watkins",
+      "Peter Dayan"
+    ],
+    "year_formulated": 1989,
+    "resolution_details": "Introduced by Watkins (1989); convergence proved by Watkins and Dayan (1992). Adapted to stationary MFGs by Guo et al. (2019) and Anahtarci et al. (2023), and to MFMDPs by Carmona-Lauri\u00e8re-Tan (2023b).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Mean Field Markov Decision Process (MFMDP)"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Watkins, C. (1989). Learning form delayed rewards. Ph. D. thesis, King's College, University of Cambridge.",
+        "authors": "Christopher Watkins",
+        "year": 1989,
+        "title": "Learning from delayed rewards",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Watkins, C. J. and Dayan, P. (1992). Q-learning. Machine learning, 8(3-4):279\u2013292.",
+        "authors": "Christopher J. C. H. Watkins, Peter Dayan",
+        "year": 1992,
+        "title": "Q-learning",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 34,
+      "box": {
+        "x": 0.1085,
+        "y": 0.7096,
+        "width": 0.7712,
+        "height": 0.0316
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.7096,
+          "width": 0.7712,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1085,
+          "y": 0.7248,
+          "width": 0.3846,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "This leads to the celebrated Q-learning algorithm introduced by Watkins (1989) and whose convergence under suitable conditions has been proved by Watkins and Dayan (1992).",
+      "fields": {
+        "name": {
+          "page_number": 34,
+          "box": {
+            "x": 0.2862,
+            "y": 0.7096,
+            "width": 0.4994,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2862,
+              "y": 0.7096,
+              "width": 0.1488,
+              "height": 0.0165
+            },
+            {
+              "x": 0.6266,
+              "y": 0.7097,
+              "width": 0.1591,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Q-Learning Algorithm and Convergence Theorem"
+        },
+        "status": {
+          "page_number": 34,
+          "box": {
+            "x": 0.2402,
+            "y": 0.7248,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2402,
+              "y": 0.7248,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 34,
+          "box": {
+            "x": 0.58,
+            "y": 0.7097,
+            "width": 0.0499,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.58,
+              "y": 0.7097,
+              "width": 0.0499,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "1989"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-exploitability-metric-mfg",
+    "name": "Exploitability Characterization of Mean Field Nash Equilibria",
+    "aliases": [
+      "MFG exploitability"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Mean Field Games",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "91A68"
+    ],
+    "statement_summary": "The exploitability of a policy pi is E(pi) = sup_{pi'} J(pi'; mu^pi) - J(pi; mu^pi) >= 0, measuring the maximum reward gain a representative player can obtain by unilaterally deviating from pi while the rest of the population follows pi. A policy pi_hat is a Mean Field Nash Equilibrium if and only if E(pi_hat) = 0, and E(pi) <= epsilon characterizes an epsilon-Nash equilibrium.",
+    "originators": [
+      "Martin Zinkevich",
+      "Marc Lanctot"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Used both as a numerical convergence metric and as a Lyapunov-like quantity to prove convergence of Fictitious Play and Online Mirror Descent (Perrin et al. 2020, 2022; Geist et al. 2022; Cui-Koeppl 2021a).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Fictitious Play for Mean Field Games",
+      "Online Mirror Descent (OMD) for Mean Field Games"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Zinkevich, M., Johanson, M., Bowling, M., and Piccione, C. (2007). Regret minimization in games with incomplete information. Advances in neural information processing systems, 20.",
+        "authors": "Martin Zinkevich, M. Johanson, M. Bowling, C. Piccione",
+        "year": 2007,
+        "title": "Regret minimization in games with incomplete information",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Lanctot, M., Waugh, K., Zinkevich, M., and Bowling, M. (2009). Monte Carlo sampling for regret minimization in extensive games. In Proceedings of the 22nd International Conference on Neural Information Processing Systems, pages 1078\u20131086.",
+        "authors": "Marc Lanctot, K. Waugh, M. Zinkevich, M. Bowling",
+        "year": 2009,
+        "title": "Monte Carlo sampling for regret minimization in extensive games",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1085,
+        "y": 0.736,
+        "width": 0.6907,
+        "height": 0.0176
+      },
+      "rects": [
+        {
+          "x": 0.1085,
+          "y": 0.736,
+          "width": 0.6907,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Definition 15. The exploitability of policy \u03c0 is defined as: E(\u03c0) = sup_{\u03c0\u2032} Jevol(\u03c0\u2032; \u00b5^\u03c0) \u2212 Jevol(\u03c0; \u00b5^\u03c0)",
+      "fields": {
+        "year_formulated": {
+          "page_number": 41,
+          "box": {
+            "x": 0.4747,
+            "y": 0.6822,
+            "width": 0.0436,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4747,
+              "y": 0.6822,
+              "width": 0.0436,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2007"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mfg-distribution-approximation-open",
+    "name": "Efficient Representation and Learning of Mean Field Distributions",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Mean Field Games",
+      "Reinforcement Learning",
+      "cs.LG"
+    ],
+    "msc2020_codes": [
+      "91A16",
+      "68T05"
+    ],
+    "statement_summary": "Develop general, scalable methods to represent, approximate, and learn the mean field population distribution in large or continuous state spaces where exact tabular representations are infeasible, addressing a relatively under-explored bottleneck compared to policy and value-function approximation.",
+    "originators": [
+      "Mathieu Lauri\u00e8re",
+      "Sarah Perrin",
+      "Julien P\u00e9rolat",
+      "Matthieu Geist",
+      "Olivier Pietquin"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Identified as an open research direction in Section 6; partial approaches include empirical particle distributions and normalizing flows (Perrin et al. 2021).",
+    "related_entries": [
+      "Mean Field Games (MFG) Theory",
+      "Mean Field Markov Decision Process (MFMDP)"
+    ],
+    "source_paper_id": "2205.12944",
+    "source_paper_url": "https://arxiv.org/abs/2205.12944",
+    "primary_references": [
+      {
+        "citation_text": "Perrin, S., Lauri\u00e8re, M., P\u00e9rolat, J., Geist, M., \u00c9lie, R., and Pietquin, O. (2021). Mean Field Games Flock! The Reinforcement Learning Way. In Zhou, Z.-H., editor, Proceedings of the Thirtieth International Joint Conference on Artificial Intelligence, IJCAI-21, pages 356\u2013362.",
+        "authors": "Sarah Perrin, Mathieu Lauri\u00e8re, Julien P\u00e9rolat, Matthieu Geist, Romuald \u00c9lie, Olivier Pietquin",
+        "year": 2021,
+        "title": "Mean Field Games Flock! The Reinforcement Learning Way",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2205.12944",
+      "arxiv": "2205.12944",
+      "file_path": "/home/peter/mathdb/data/downloads/2205.12944/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.1085,
+        "y": 0.7669,
+        "width": 0.7712,
+        "height": 0.0465
+      },
+      "rects": [
+        {
+          "x": 0.7051,
+          "y": 0.7669,
+          "width": 0.1746,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1085,
+          "y": 0.7819,
+          "width": 0.7712,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1085,
+          "y": 0.797,
+          "width": 0.1595,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "For example, the question of approximation of the distribution has received relatively less interest than the question of approximating the policy and the value function."
+    }
+  }
+]

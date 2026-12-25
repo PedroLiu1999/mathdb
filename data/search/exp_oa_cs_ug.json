@@ -1,0 +1,1672 @@
+{
+  "meta": {
+    "count": 226,
+    "db_response_time_ms": 128,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (unique games conjecture PCP theorem survey) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "x_new_oql": "get open access works with (unique games conjecture PCP theorem survey) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "unique games conjecture PCP theorem survey",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "17"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:unique games conjecture PCP theorem survey,open_access.is_oa:true,primary_topic.field.id:17&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2148352980",
+      "doi": "https://doi.org/10.1145/278298.278306",
+      "display_name": "Proof verification and the hardness of approximation problems",
+      "publication_year": 1998,
+      "cited_by_count": 1946,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://dl.acm.org/doi/pdf/10.1145/278298.278306",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1145/278298.278306",
+        "doi": "https://doi.org/10.1145/278298.278306",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/278298.278306",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/278298.278306",
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2148352980",
+        "doi": "https://doi.org/10.1145/278298.278306",
+        "mag": "2148352980"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5103209777",
+            "display_name": "Sanjeev Arora",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8636-9970",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8636-9970"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sanjeev Arora",
+          "raw_affiliation_strings": [
+            "Princeton Univ., Princeton, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Princeton Univ., Princeton, NJ",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022565251",
+            "display_name": "Carsten Lund",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1283103587",
+              "display_name": "AT&T (United States)",
+              "ror": "https://ror.org/02bbd5539",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Carsten Lund",
+          "raw_affiliation_strings": [
+            "AT&T Bell Labs, Murray Hill, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AT&T Bell Labs, Murray Hill, NJ",
+              "institution_ids": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112649653",
+            "display_name": "Rajeev Motwani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rajeev Motwani",
+          "raw_affiliation_strings": [
+            "Stanford Univ., Stanford, CA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford Univ., Stanford, CA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101519422",
+            "display_name": "Madhu Sudan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3718-6489",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3718-6489"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Madhu Sudan",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5113860564",
+            "display_name": "M\u00e1ri\u00f3 Szegedy",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1283103587",
+              "display_name": "AT&T (United States)",
+              "ror": "https://ror.org/02bbd5539",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mario Szegedy",
+          "raw_affiliation_strings": [
+            "AT&T Bell Labs, Murray Hill, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AT&T Bell Labs, Murray Hill, NJ",
+              "institution_ids": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2073614038",
+      "doi": "https://doi.org/10.1145/1970398.1970403",
+      "display_name": "Two-variable logic on data words",
+      "publication_year": 2011,
+      "cited_by_count": 238,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://hal.science/hal-00645452v1/file/data-words.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/1970398.1970403",
+        "doi": "https://doi.org/10.1145/1970398.1970403",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/1970398.1970403",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S117153874",
+          "display_name": "ACM Transactions on Computational Logic",
+          "issn_l": "1529-3785",
+          "issn": [
+            "1529-3785",
+            "1557-945X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-b",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-2",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "ACM Transactions on Computational Logic",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2073614038",
+        "doi": "https://doi.org/10.1145/1970398.1970403",
+        "mag": "2073614038"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5050056333",
+            "display_name": "Miko\u0142aj Boja\u0144czyk",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7758-1072",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7758-1072"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4654613",
+              "display_name": "University of Warsaw",
+              "ror": "https://ror.org/039bjqg32",
+              "country_code": "PL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4654613"
+              ]
+            }
+          ],
+          "countries": [
+            "PL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Miko\u0142aj Boja\u0144czyk",
+          "raw_affiliation_strings": [
+            "Warsaw University, Warsaw, Poland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Warsaw University, Warsaw, Poland",
+              "institution_ids": [
+                "https://openalex.org/I4654613"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Claire David",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210094115",
+              "display_name": "Laboratoire d'Informatique Algorithmique: Fondements et Applications",
+              "ror": "https://ror.org/00pbqgm18",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I204730241",
+                "https://openalex.org/I4210094115",
+                "https://openalex.org/I4210159245"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Claire David",
+          "raw_affiliation_strings": [
+            "LIAFA, Paris VII, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "LIAFA, Paris VII, France",
+              "institution_ids": [
+                "https://openalex.org/I4210094115"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044780614",
+            "display_name": "Anca Muscholl",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8214-204X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8214-204X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I15057530",
+              "display_name": "Universit\u00e9 de Bordeaux",
+              "ror": "https://ror.org/057qpr032",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I15057530"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anca Muscholl",
+          "raw_affiliation_strings": [
+            "Bordeaux University, Talence Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bordeaux University, Talence Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I15057530"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5031710345",
+            "display_name": "Thomas Schwentick",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1062-922X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1062-922X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I200332995",
+              "display_name": "TU Dortmund University",
+              "ror": "https://ror.org/01k97gp34",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I200332995"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Thomas Schwentick",
+          "raw_affiliation_strings": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "TU Dortmund, Dortmund, Germany",
+              "institution_ids": [
+                "https://openalex.org/I200332995"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5042411667",
+            "display_name": "Luc Segoufin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9564-7581",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9564-7581"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luc Segoufin",
+          "raw_affiliation_strings": [
+            "INRIA, Cachan Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "INRIA, Cachan Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I1326498283"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4214952174",
+      "doi": "https://doi.org/10.1201/b10581",
+      "display_name": "Games, Puzzles, and Computation",
+      "publication_year": 2009,
+      "cited_by_count": 225,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://dspace.mit.edu/bitstreams/d71cd60c-05bd-4d52-8ef8-863c615b54a1/download",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1201/b10581",
+        "doi": "https://doi.org/10.1201/b10581",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1201/b10581",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306462788",
+          "display_name": "A K Peters/CRC Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320449",
+          "host_organization_name": "Informa",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320449"
+          ],
+          "host_organization_lineage_names": [
+            "Informa"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "reference-book"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4214952174",
+        "doi": "https://doi.org/10.1201/b10581"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5066969615",
+            "display_name": "Robert A. Hearn",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4499-9525",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4499-9525"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Robert A. Hearn",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083684609",
+            "display_name": "Erik D. Demaine",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3803-5703",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3803-5703"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Erik D. Demaine",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2552383377",
+      "doi": "https://doi.org/10.1145/3055399.3055412",
+      "display_name": "Almost-polynomial ratio ETH-hardness of approximating densest k-subgraph",
+      "publication_year": 2017,
+      "cited_by_count": 220,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://dl.acm.org/ft_gateway.cfm?id=3055412&type=pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1145/3055399.3055412",
+        "doi": "https://doi.org/10.1145/3055399.3055412",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/3055399.3055412",
+        "pdf_url": "https://dl.acm.org/ft_gateway.cfm?id=3055412&type=pdf",
+        "source": {
+          "id": "https://openalex.org/S7407087723",
+          "display_name": "ACM Symposium on Theory of Computing (STOC)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 49th Annual ACM SIGACT Symposium on Theory of Computing",
+        "raw_type": "proceedings-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2552383377",
+        "doi": "https://doi.org/10.1145/3055399.3055412",
+        "mag": "2552383377"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5001520779",
+            "display_name": "Pasin Manurangsi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1052-2801",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1052-2801"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Pasin Manurangsi",
+          "raw_affiliation_strings": [
+            "University of California at Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California at Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1941247290",
+      "doi": "https://doi.org/10.7551/mitpress/8009.003.0011",
+      "display_name": "Why Philosophers Should Care about Computational Complexity",
+      "publication_year": 2013,
+      "cited_by_count": 211,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1108.1791",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.7551/mitpress/8009.003.0011",
+        "doi": "https://doi.org/10.7551/mitpress/8009.003.0011",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.7551/mitpress/8009.003.0011",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463997",
+          "display_name": "The MIT Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310315718",
+          "host_organization_name": "The MIT Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315718",
+            "https://openalex.org/P4310316440"
+          ],
+          "host_organization_lineage_names": [
+            "The MIT Press",
+            "Massachusetts Institute of Technology"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computability",
+        "raw_type": "book-chapter"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1941247290",
+        "doi": "https://doi.org/10.7551/mitpress/8009.003.0011",
+        "mag": "1941247290",
+        "arxiv": "https://arxiv.org/abs/1108.1791"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5020769134",
+            "display_name": "Scott Aaronson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1333-4045",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1333-4045"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Scott Aaronson",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2898776142",
+      "doi": "https://doi.org/10.1145/3457606",
+      "display_name": "Algebraic Approach to Promise Constraint Satisfaction",
+      "publication_year": 2021,
+      "cited_by_count": 192,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3457606",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/3457606",
+        "doi": "https://doi.org/10.1145/3457606",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/3457606",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3457606",
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2898776142",
+        "doi": "https://doi.org/10.1145/3457606",
+        "mag": "2898776142",
+        "arxiv": "https://arxiv.org/abs/1811.00970"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5071004419",
+            "display_name": "Libor Barto",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8481-6458",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8481-6458"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I21250087",
+              "display_name": "Charles University",
+              "ror": "https://ror.org/024d6js02",
+              "country_code": "CZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I21250087"
+              ]
+            }
+          ],
+          "countries": [
+            "CZ"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Libor Barto",
+          "raw_affiliation_strings": [
+            "Charles University, Prague, Czechia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Charles University, Prague, Czechia",
+              "institution_ids": [
+                "https://openalex.org/I21250087"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065699864",
+            "display_name": "Jakub Bul\u00edn",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5235-8715",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5235-8715"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I21250087",
+              "display_name": "Charles University",
+              "ror": "https://ror.org/024d6js02",
+              "country_code": "CZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I21250087"
+              ]
+            }
+          ],
+          "countries": [
+            "CZ"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jakub Bul\u00edn",
+          "raw_affiliation_strings": [
+            "Charles University, Prague, Czechia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Charles University, Prague, Czechia",
+              "institution_ids": [
+                "https://openalex.org/I21250087"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003558662",
+            "display_name": "Andrei Krokhin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4373-8227",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4373-8227"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I190082696",
+              "display_name": "Durham University",
+              "ror": "https://ror.org/01v29qb04",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I190082696"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrei Krokhin",
+          "raw_affiliation_strings": [
+            "Durham University, Durham, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Durham University, Durham, UK",
+              "institution_ids": [
+                "https://openalex.org/I190082696"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5056419307",
+            "display_name": "Jakub Opr\u0161al",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1245-3456",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1245-3456"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I190082696",
+              "display_name": "Durham University",
+              "ror": "https://ror.org/01v29qb04",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I190082696"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jakub Opr\u0161al",
+          "raw_affiliation_strings": [
+            "Durham University, Durham, UK"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1245-3456",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Durham University, Durham, UK",
+              "institution_ids": [
+                "https://openalex.org/I190082696"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2963055664",
+      "doi": "https://doi.org/10.1145/3178123",
+      "display_name": "Spectral Properties of Hypergraph Laplacian and Approximation Algorithms",
+      "publication_year": 2018,
+      "cited_by_count": 151,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1605.01483",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/3178123",
+        "doi": "https://doi.org/10.1145/3178123",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/3178123",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2963055664",
+        "doi": "https://doi.org/10.1145/3178123",
+        "mag": "2963055664",
+        "arxiv": "https://arxiv.org/abs/1605.01483"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5018708584",
+            "display_name": "T-H. Hubert Chan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8340-235X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8340-235X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I889458895",
+              "display_name": "University of Hong Kong",
+              "ror": "https://ror.org/02zhqgq86",
+              "country_code": "HK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ],
+          "countries": [
+            "HK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T.-H. Hubert Chan",
+          "raw_affiliation_strings": [
+            "The University of Hong Kong, Hong Kong"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Hong Kong, Hong Kong",
+              "institution_ids": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059653613",
+            "display_name": "Anand Louis",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4727-9219",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4727-9219"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I59270414",
+              "display_name": "Indian Institute of Science Bangalore",
+              "ror": "https://ror.org/04dese585",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I59270414"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anand Louis",
+          "raw_affiliation_strings": [
+            "Indian Institute of Science, Bangalore, INDIA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Indian Institute of Science, Bangalore, INDIA",
+              "institution_ids": [
+                "https://openalex.org/I59270414"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032128738",
+            "display_name": "Zhihao Gavin Tang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5094-1971",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5094-1971"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I889458895",
+              "display_name": "University of Hong Kong",
+              "ror": "https://ror.org/02zhqgq86",
+              "country_code": "HK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ],
+          "countries": [
+            "HK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhihao Gavin Tang",
+          "raw_affiliation_strings": [
+            "The University of Hong Kong, Hong Kong"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Hong Kong, Hong Kong",
+              "institution_ids": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5048212796",
+            "display_name": "Chenzi Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-3260-7167",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-3260-7167",
+              "https://orcid.org/0000-0002-1911-6439"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I889458895",
+              "display_name": "University of Hong Kong",
+              "ror": "https://ror.org/02zhqgq86",
+              "country_code": "HK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ],
+          "countries": [
+            "HK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chenzi Zhang",
+          "raw_affiliation_strings": [
+            "The University of Hong Kong, Hong Kong"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Hong Kong, Hong Kong",
+              "institution_ids": [
+                "https://openalex.org/I889458895"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2204508432",
+      "doi": "https://doi.org/10.1007/s10472-015-9475-5",
+      "display_name": "Preferences in artificial intelligence",
+      "publication_year": 2015,
+      "cited_by_count": 150,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://hal.archives-ouvertes.fr/hal-01222363/file/Preferences%20in%20AI.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s10472-015-9475-5",
+        "doi": "https://doi.org/10.1007/s10472-015-9475-5",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s10472-015-9475-5",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S90199469",
+          "display_name": "Annals of Mathematics and Artificial Intelligence",
+          "issn_l": "1012-2443",
+          "issn": [
+            "1012-2443",
+            "1573-7470"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-40",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annals of Mathematics and Artificial Intelligence",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2204508432",
+        "doi": "https://doi.org/10.1007/s10472-015-9475-5",
+        "mag": "2204508432"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5035875354",
+            "display_name": "Gabriella Pigozzi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8738-6086",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8738-6086"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2746051580",
+              "display_name": "Universit\u00e9 Paris Sciences et Lettres",
+              "ror": "https://ror.org/013cjyk83",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2746051580"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210137929",
+              "display_name": "Lamsade",
+              "ror": "https://ror.org/03pnp1a74",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210137929",
+                "https://openalex.org/I4210159245",
+                "https://openalex.org/I56435720"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I56435720",
+              "display_name": "Universit\u00e9 Paris Dauphine-PSL",
+              "ror": "https://ror.org/052bz7812",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I56435720"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gabriella Pigozzi",
+          "raw_affiliation_strings": [
+            "PSL, University Paris Dauphine, CNRS, UMR 7243, LAMSADE, Paris, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "PSL, University Paris Dauphine, CNRS, UMR 7243, LAMSADE, Paris, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210137929",
+                "https://openalex.org/I56435720"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5090525334",
+            "display_name": "Alexis Tsouki\u00e0s",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5772-3988",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5772-3988"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2746051580",
+              "display_name": "Universit\u00e9 Paris Sciences et Lettres",
+              "ror": "https://ror.org/013cjyk83",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2746051580"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210137929",
+              "display_name": "Lamsade",
+              "ror": "https://ror.org/03pnp1a74",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210137929",
+                "https://openalex.org/I4210159245",
+                "https://openalex.org/I56435720"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I56435720",
+              "display_name": "Universit\u00e9 Paris Dauphine-PSL",
+              "ror": "https://ror.org/052bz7812",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I56435720"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alexis Tsouki\u00e0s",
+          "raw_affiliation_strings": [
+            "PSL, University Paris Dauphine, CNRS, UMR 7243, LAMSADE, Paris, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "PSL, University Paris Dauphine, CNRS, UMR 7243, LAMSADE, Paris, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210137929",
+                "https://openalex.org/I56435720"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5024106454",
+            "display_name": "Paolo Viappiani",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7922-3877",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7922-3877"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I39804081",
+              "display_name": "Sorbonne Universit\u00e9",
+              "ror": "https://ror.org/02en5vm52",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39804081"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210159731",
+              "display_name": "LIP6",
+              "ror": "https://ror.org/05krcen59",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4210159245",
+                "https://openalex.org/I4210159731"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405264447",
+              "display_name": "Universit\u00e9 Pierre-et-Marie-Curie",
+              "ror": "https://ror.org/01yvrd251",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4405264447"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Paolo Viappiani",
+          "raw_affiliation_strings": [
+            "CNRS, UMR 7606, LIP6, 75005, Paris, France",
+            "Sorbonne Universit\u00e9s, UPMC University of Paris 06, UMR 7606, LIP6, 4 Place Jussieu, 75005, Paris, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CNRS, UMR 7606, LIP6, 75005, Paris, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I4210159731"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Sorbonne Universit\u00e9s, UPMC University of Paris 06, UMR 7606, LIP6, 4 Place Jussieu, 75005, Paris, France",
+              "institution_ids": [
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4210159731",
+                "https://openalex.org/I4405264447"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

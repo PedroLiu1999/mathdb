@@ -1,0 +1,2570 @@
+{
+  "meta": {
+    "count": 4662,
+    "db_response_time_ms": 737,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (P versus NP complexity conjecture) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "x_new_oql": "get open access works with (P versus NP complexity conjecture) in the title, abstract, or full text in the field [Computer Science](17), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "P versus NP complexity conjecture",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "17"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:P versus NP complexity conjecture,open_access.is_oa:true,primary_topic.field.id:17&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4396821501",
+      "doi": "https://doi.org/10.48550/arxiv.2404.19756",
+      "display_name": "KAN: Kolmogorov-Arnold Networks",
+      "publication_year": 2025,
+      "cited_by_count": 5261,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/afaed89642ea100935e39d39a4da602c-Paper-Conference.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:proceedings.iclr.cc:2025/afaed89642ea100935e39d39a4da602c",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/afaed89642ea100935e39d39a4da602c-Paper-Conference.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306419637",
+          "display_name": "International Conference on Learning Representations",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Conference on Learning Representations 2025",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4396821501",
+        "doi": "https://doi.org/10.48550/arxiv.2404.19756",
+        "arxiv": "https://arxiv.org/abs/2404.19756"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101924541",
+            "display_name": "Ziming Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3581-7494",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3581-7494"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210160315",
+              "display_name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+              "ror": "https://ror.org/04pvzz946",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I12912129",
+                "https://openalex.org/I136199984",
+                "https://openalex.org/I4210160315",
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Liu, Ziming",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology",
+            "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The NSF Institute for Artificial Intelligence and Fundamental Interactions",
+              "institution_ids": [
+                "https://openalex.org/I4210160315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5104298497",
+            "display_name": "Yixuan Wang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I122411786",
+              "display_name": "California Institute of Technology",
+              "ror": "https://ror.org/05dxps055",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Yixuan",
+          "raw_affiliation_strings": [
+            "California Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "California Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026701949",
+            "display_name": "Sachin Vaidya",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3569-6568",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3569-6568"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vaidya, Sachin",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5033999253",
+            "display_name": "Fabian Ruehle",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8409-9823",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8409-9823"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I12912129",
+              "display_name": "Northeastern University",
+              "ror": "https://ror.org/04t5xt781",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I12912129"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210160315",
+              "display_name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+              "ror": "https://ror.org/04pvzz946",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I12912129",
+                "https://openalex.org/I136199984",
+                "https://openalex.org/I4210160315",
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ruehle, Fabian",
+          "raw_affiliation_strings": [
+            "Northeastern University",
+            "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Northeastern University",
+              "institution_ids": [
+                "https://openalex.org/I12912129"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The NSF Institute for Artificial Intelligence and Fundamental Interactions",
+              "institution_ids": [
+                "https://openalex.org/I4210160315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5078867761",
+            "display_name": "James Halverson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0535-2622",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0535-2622"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I12912129",
+              "display_name": "Northeastern University",
+              "ror": "https://ror.org/04t5xt781",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I12912129"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210160315",
+              "display_name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+              "ror": "https://ror.org/04pvzz946",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I12912129",
+                "https://openalex.org/I136199984",
+                "https://openalex.org/I4210160315",
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Halverson, James",
+          "raw_affiliation_strings": [
+            "Northeastern University",
+            "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Northeastern University",
+              "institution_ids": [
+                "https://openalex.org/I12912129"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The NSF Institute for Artificial Intelligence and Fundamental Interactions",
+              "institution_ids": [
+                "https://openalex.org/I4210160315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060426875",
+            "display_name": "Marin Soljacic",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7184-5831",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7184-5831",
+              "https://orcid.org/0000-0001-8466-0193"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210160315",
+              "display_name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+              "ror": "https://ror.org/04pvzz946",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I12912129",
+                "https://openalex.org/I136199984",
+                "https://openalex.org/I4210160315",
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Solja\u010di\u0107, Marin",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology",
+            "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The NSF Institute for Artificial Intelligence and Fundamental Interactions",
+              "institution_ids": [
+                "https://openalex.org/I4210160315"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5113999511",
+            "display_name": "Thomas Y. Hou",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6287-1133",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6287-1133"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I122411786",
+              "display_name": "California Institute of Technology",
+              "ror": "https://ror.org/05dxps055",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hou, Thomas Y.",
+          "raw_affiliation_strings": [
+            "California Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "California Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I122411786"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5091601455",
+            "display_name": "Max Tegmark",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7670-7190",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7670-7190"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210160315",
+              "display_name": "The NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+              "ror": "https://ror.org/04pvzz946",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I121934306",
+                "https://openalex.org/I12912129",
+                "https://openalex.org/I136199984",
+                "https://openalex.org/I4210160315",
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tegmark, Max",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology",
+            "The NSF Institute for Artificial Intelligence and Fundamental Interactions"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The NSF Institute for Artificial Intelligence and Fundamental Interactions",
+              "institution_ids": [
+                "https://openalex.org/I4210160315"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2125283600",
+      "doi": "https://doi.org/10.1109/21.97458",
+      "display_name": "A survey of decision tree classifier methodology",
+      "publication_year": 1991,
+      "cited_by_count": 4613,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://ntrs.nasa.gov/api/citations/19910014493/downloads/19910014493.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/21.97458",
+        "doi": "https://doi.org/10.1109/21.97458",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/21.97458",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S76152103",
+          "display_name": "IEEE Transactions on Systems, Man, and Cybernetics",
+          "issn_l": "0018-9472",
+          "issn": [
+            "0018-9472",
+            "2168-2909"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Systems, Man, and Cybernetics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2125283600",
+        "doi": "https://doi.org/10.1109/21.97458",
+        "mag": "2125283600"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5073953490",
+            "display_name": "S. Rasoul Safavian",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I219193219",
+              "display_name": "Purdue University West Lafayette",
+              "ror": "https://ror.org/02dqehb95",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S.R. Safavian",
+          "raw_affiliation_strings": [
+            "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA",
+              "institution_ids": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5112671848",
+            "display_name": "David A. Landgrebe",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I219193219",
+              "display_name": "Purdue University West Lafayette",
+              "ror": "https://ror.org/02dqehb95",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D. Landgrebe",
+          "raw_affiliation_strings": [
+            "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sch. of Electr. Eng., Purdue Univ., West Lafayette, IN, USA",
+              "institution_ids": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1944672",
+      "doi": "https://doi.org/10.7551/mitpress/10290.001.0001",
+      "display_name": "Foundations of Machine Learning",
+      "publication_year": 2018,
+      "cited_by_count": 3180,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://direct.mit.edu/books/oa-monograph-pdf/2628247/book_9780262364126.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.7551/mitpress/10290.001.0001",
+        "doi": "https://doi.org/10.7551/mitpress/10290.001.0001",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.7551/mitpress/10290.001.0001",
+        "pdf_url": "https://direct.mit.edu/books/oa-monograph-pdf/2628247/book_9780262364126.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306463997",
+          "display_name": "The MIT Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310315718",
+          "host_organization_name": "The MIT Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315718",
+            "https://openalex.org/P4310316440"
+          ],
+          "host_organization_lineage_names": [
+            "The MIT Press",
+            "Massachusetts Institute of Technology"
+          ],
+          "type": "ebook platform"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1944672",
+        "doi": "https://doi.org/10.7551/mitpress/10290.001.0001",
+        "mag": "1944672",
+        "isbn": [
+          "9780262018258",
+          "9780262039406",
+          "9780262364126"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5058849006",
+            "display_name": "Mehryar Mohri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3987-9847",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3987-9847"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mehryar Mohri",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5089765894",
+            "display_name": "Afshin Rostamizadeh",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Afshin Rostamizadeh",
+          "raw_affiliation_strings": [
+            "New York University",
+            "University of California at Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "New York University",
+              "institution_ids": [
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of California at Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5029768722",
+            "display_name": "Ameet Talwalkar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6650-1893",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6650-1893"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ameet Talwalkar",
+          "raw_affiliation_strings": [
+            "New York University",
+            "University of California at Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "New York University",
+              "institution_ids": [
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of California at Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1524326598",
+      "doi": "https://doi.org/10.1007/978-1-4612-2748-9",
+      "display_name": "Causation, Prediction, and Search",
+      "publication_year": 1993,
+      "cited_by_count": 2615,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://philpapers.org/archive/SPICPA-2.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/978-1-4612-2748-9",
+        "doi": "https://doi.org/10.1007/978-1-4612-2748-9",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-1-4612-2748-9",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210230340",
+          "display_name": "Lecture Notes in Statistics",
+          "issn_l": "0930-0325",
+          "issn": [
+            "0930-0325",
+            "2197-7186"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core"
+          ],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "book series"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Lecture Notes in Statistics",
+        "raw_type": "book"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1524326598",
+        "doi": "https://doi.org/10.1007/978-1-4612-2748-9",
+        "mag": "1524326598",
+        "isbn": [
+          "9780262194402",
+          "9781461227489",
+          "9781461276500"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5047533473",
+            "display_name": "Peter L. Spirtes",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1385-190X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1385-190X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peter Spirtes",
+          "raw_affiliation_strings": [
+            "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5047903148",
+            "display_name": "Clark N. Glymour",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Clark Glymour",
+          "raw_affiliation_strings": [
+            "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5073733316",
+            "display_name": "Richard Scheines",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Richard Scheines",
+          "raw_affiliation_strings": [
+            "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Philosophy, Carnegie Mellon University, Pittsburgh, USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2148352980",
+      "doi": "https://doi.org/10.1145/278298.278306",
+      "display_name": "Proof verification and the hardness of approximation problems",
+      "publication_year": 1998,
+      "cited_by_count": 1946,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://dl.acm.org/doi/pdf/10.1145/278298.278306",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1145/278298.278306",
+        "doi": "https://doi.org/10.1145/278298.278306",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/278298.278306",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/278298.278306",
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2148352980",
+        "doi": "https://doi.org/10.1145/278298.278306",
+        "mag": "2148352980"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5103209777",
+            "display_name": "Sanjeev Arora",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8636-9970",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8636-9970"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sanjeev Arora",
+          "raw_affiliation_strings": [
+            "Princeton Univ., Princeton, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Princeton Univ., Princeton, NJ",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022565251",
+            "display_name": "Carsten Lund",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1283103587",
+              "display_name": "AT&T (United States)",
+              "ror": "https://ror.org/02bbd5539",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Carsten Lund",
+          "raw_affiliation_strings": [
+            "AT&T Bell Labs, Murray Hill, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AT&T Bell Labs, Murray Hill, NJ",
+              "institution_ids": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112649653",
+            "display_name": "Rajeev Motwani",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rajeev Motwani",
+          "raw_affiliation_strings": [
+            "Stanford Univ., Stanford, CA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford Univ., Stanford, CA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101519422",
+            "display_name": "Madhu Sudan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3718-6489",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3718-6489"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Madhu Sudan",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5113860564",
+            "display_name": "M\u00e1ri\u00f3 Szegedy",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1283103587",
+              "display_name": "AT&T (United States)",
+              "ror": "https://ror.org/02bbd5539",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mario Szegedy",
+          "raw_affiliation_strings": [
+            "AT&T Bell Labs, Murray Hill, NJ"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AT&T Bell Labs, Murray Hill, NJ",
+              "institution_ids": [
+                "https://openalex.org/I1283103587"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2140940105",
+      "doi": "https://doi.org/10.1109/tit.2002.800499",
+      "display_name": "Closest point search in lattices",
+      "publication_year": 2002,
+      "cited_by_count": 1578,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://publications.lib.chalmers.se/records/fulltext/14990/local_14990.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/tit.2002.800499",
+        "doi": "https://doi.org/10.1109/tit.2002.800499",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tit.2002.800499",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4502562",
+          "display_name": "IEEE Transactions on Information Theory",
+          "issn_l": "0018-9448",
+          "issn": [
+            "0018-9448",
+            "1557-9654"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Information Theory",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2140940105",
+        "doi": "https://doi.org/10.1109/tit.2002.800499",
+        "mag": "2140940105"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5017330036",
+            "display_name": "Erik Agrell",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0685-451X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0685-451X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66862912",
+              "display_name": "Chalmers University of Technology",
+              "ror": "https://ror.org/040wg7k59",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "E. Agrell",
+          "raw_affiliation_strings": [
+            "Department of Signals and Systems, Chalmers University of Technology, Goteborg, Sweden",
+            "Dept. of Signals and Systems, Chalmers Univ. of Technology, G\u00f6teborg, Sweden"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Signals and Systems, Chalmers University of Technology, Goteborg, Sweden",
+              "institution_ids": [
+                "https://openalex.org/I66862912"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Signals and Systems, Chalmers Univ. of Technology, G\u00f6teborg, Sweden",
+              "institution_ids": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5011869976",
+            "display_name": "Thomas Eriksson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2087-7227",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2087-7227"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66862912",
+              "display_name": "Chalmers University of Technology",
+              "ror": "https://ror.org/040wg7k59",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "T. Eriksson",
+          "raw_affiliation_strings": [
+            "Department of Signals and Systems, Chalmers University of Technology, Goteborg, Sweden",
+            "Dept. of Signals and Systems, Chalmers Univ. of Technology, G\u00f6teborg, Sweden"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Signals and Systems, Chalmers University of Technology, Goteborg, Sweden",
+              "institution_ids": [
+                "https://openalex.org/I66862912"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dept. of Signals and Systems, Chalmers Univ. of Technology, G\u00f6teborg, Sweden",
+              "institution_ids": [
+                "https://openalex.org/I66862912"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004102644",
+            "display_name": "Alexander Vardy",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3303-9078",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3303-9078"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Vardy",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of California, San Diego, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of California, San Diego, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5072111370",
+            "display_name": "Kenneth Zeger",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6415-1447",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6415-1447",
+              "https://orcid.org/0009-0002-9826-4321"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "K. Zeger",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of California, San Diego, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of California, San Diego, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4381586770",
+      "doi": "https://doi.org/10.48550/arxiv.2306.11644",
+      "display_name": "Textbooks Are All You Need",
+      "publication_year": 2023,
+      "cited_by_count": 1569,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2306.11644",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:2306.11644",
+        "doi": "https://doi.org/10.48550/arxiv.2306.11644",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/2306.11644",
+        "pdf_url": "https://arxiv.org/pdf/2306.11644",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4381586770",
+        "doi": "https://doi.org/10.48550/arxiv.2306.11644",
+        "arxiv": "https://arxiv.org/abs/2306.11644"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5015603055",
+            "display_name": "Suriya Gunasekar",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gunasekar, Suriya",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Zhang, Yi",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhang, Yi",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5083743598",
+            "display_name": "Jyoti Aneja",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aneja, Jyoti",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101597983",
+            "display_name": "Caio C\u00e9sar Teodoro Mendes",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3426-5969",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3426-5969"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mendes, Caio C\u00e9sar Teodoro",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5056183117",
+            "display_name": "Allie Del Giorno",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Del Giorno, Allie",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5038687630",
+            "display_name": "Sivakanth Gopi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9706-4171",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9706-4171"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gopi, Sivakanth",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052706169",
+            "display_name": "Mojan Javaheripi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4062-8807",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4062-8807"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Javaheripi, Mojan",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5092231018",
+            "display_name": "Piero Kauffmann",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kauffmann, Piero",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5108301210",
+            "display_name": "Gustavo de Rosa",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "de Rosa, Gustavo",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001454502",
+            "display_name": "Olli Saarikivi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7596-4734",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7596-4734"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saarikivi, Olli",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044733184",
+            "display_name": "Adil Salim",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3829-8864",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3829-8864"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Salim, Adil",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101671828",
+            "display_name": "Shital Shah",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8995-1704",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8995-1704"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shah, Shital",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5081255348",
+            "display_name": "Harkirat Singh Behl",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Behl, Harkirat Singh",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5092231017",
+            "display_name": "Xin Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-5454-859X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-5454-859X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Xin",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021842384",
+            "display_name": "S\u00e9bastien Bubeck",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9122-4410",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9122-4410"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bubeck, S\u00e9bastien",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5011758954",
+            "display_name": "Ronen Eldan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0678-741X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0678-741X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Eldan, Ronen",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5086904495",
+            "display_name": "Adam Tauman Kalai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4559-8574",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4559-8574"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kalai, Adam Tauman",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5024980585",
+            "display_name": "Yin Tat Lee",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4692-5442",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4692-5442"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lee, Yin Tat",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101879892",
+            "display_name": "Yuanzhi Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4604-0468",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4604-0468"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Li, Yuanzhi",
+          "raw_affiliation_strings": [
+            "Microsoft Research"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2157988812",
+      "doi": "https://doi.org/10.1561/0400000060",
+      "display_name": "Sketching as a Tool for Numerical Linear Algebra",
+      "publication_year": 2014,
+      "cited_by_count": 1529,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1411.4357",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1561/0400000060",
+        "doi": "https://doi.org/10.1561/0400000060",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1561/0400000060",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S110848248",
+          "display_name": "Foundations and Trends\u00ae in Theoretical Computer Science",
+          "issn_l": "1551-305X",
+          "issn": [
+            "1551-305X",
+            "1551-3068"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "poland-100",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310318575",
+          "host_organization_name": "Now Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310318575",
+            "https://openalex.org/P4310319811"
+          ],
+          "host_organization_lineage_names": [
+            "Now Publishers",
+            "Emerald Publishing Limited"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Foundations and Trends\u00ae in Theoretical Computer Science",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2157988812",
+        "doi": "https://doi.org/10.1561/0400000060",
+        "mag": "2157988812",
+        "arxiv": "https://arxiv.org/abs/1411.4357"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5102861589",
+            "display_name": "David Paul Woodruff",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2158-1380",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2158-1380",
+              "https://orcid.org/0009-0000-3395-7210"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210085935",
+              "display_name": "IBM Research - Almaden",
+              "ror": "https://ror.org/005w8dd04",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1341412227",
+                "https://openalex.org/I4210085935",
+                "https://openalex.org/I4210114115"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "David P. Woodruff",
+          "raw_affiliation_strings": [
+            "IBM Research Almaden"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "IBM Research Almaden",
+              "institution_ids": [
+                "https://openalex.org/I4210085935"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,1611 @@
+[
+  {
+    "entry_id": "de-kolmogorov-theory-of-turbulence",
+    "name": "Kolmogorov Theory of Turbulence",
+    "aliases": [
+      "K41 Theory",
+      "Kolmogorov Hypotheses"
+    ],
+    "entry_type": "theory",
+    "status": "open",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Turbulence",
+      "Partial Differential Equations",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "60H15"
+    ],
+    "statement_summary": "A set of theoretical hypotheses describing the local statistical structure and energy dissipation of locally isotropic hydrodynamic turbulence at very large Reynolds numbers. Although largely confirmed by experiments, their rigorous mathematical verification from the incompressible Navier-Stokes equations remains an outstanding open problem.",
+    "originators": [
+      "A. N. Kolmogorov"
+    ],
+    "year_formulated": 1941,
+    "resolution_details": "Open for rigorous derivation from the 3D incompressible Navier-Stokes equations; the paper notes that weaker versions sufficient for the vanishing viscosity limit were established in [CG12] and [CV18].",
+    "related_entries": [
+      "Ergodic Hypothesis in Turbulence Theory",
+      "Vanishing Viscosity Limit of Stationary 3D Navier-Stokes Solutions"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "A. N. Kolmogorov. The local structure of turbulence in incompressible viscous fluid for very large Reynold's numbers. C. R. (Doklady) Acad. Sci. URSS (N.S.), 30:301\u2013305, 1941.",
+        "authors": "A. N. Kolmogorov",
+        "year": 1941,
+        "title": "The local structure of turbulence in incompressible viscous fluid for very large Reynold's numbers",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "A. N. Kolmogorov. Dissipation of energy in the locally isotropic turbulence. C. R. (Doklady) Acad. Sci. URSS (N.S.), 32:16\u201318, 1941.",
+        "authors": "A. N. Kolmogorov",
+        "year": 1941,
+        "title": "Dissipation of energy in the locally isotropic turbulence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "U. Frisch. Turbulence. Cambridge University Press, Cambridge, 1995. The legacy of A. N. Kolmogorov.",
+        "authors": "U. Frisch",
+        "year": 1995,
+        "title": "Turbulence",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.145,
+        "y": 0.343,
+        "width": 0.7104,
+        "height": 0.0781
+      },
+      "rects": [
+        {
+          "x": 0.3287,
+          "y": 0.343,
+          "width": 0.5266,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.3582,
+          "width": 0.7101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.3732,
+          "width": 0.71,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.3883,
+          "width": 0.7104,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.4035,
+          "width": 0.414,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "On the physical side, the understanding has been driven by well-accepted theoretical hypotheses, such as those of the celebrated Kolmogorov theory [Kol41a, Kol41b, Kol41c], see also [Fri95]. These hypotheses have been largely confirmed by experiments. However, their rigorous verification from basic physical principles, particularly from the incompressible Navier\u2013Stokes equations, remains an outstanding open problem.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6181,
+            "y": 0.3582,
+            "width": 0.0524,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6181,
+              "y": 0.3582,
+              "width": 0.0524,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4499,
+            "y": 0.4035,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4499,
+              "y": 0.4035,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-ergodic-hypothesis-turbulence",
+    "name": "Ergodic Hypothesis in Turbulence Theory",
+    "aliases": [],
+    "entry_type": "hypothesis",
+    "status": "partially_resolved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Ergodic Theory",
+      "Turbulence",
+      "Fluid Dynamics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "60H15"
+    ],
+    "statement_summary": "Asserts that time averages along turbulent fluid trajectories coincide with ensemble averages taken with respect to a flow-invariant probability measure. In the trajectory-shift framework of this paper, the existence of an ergodic stationary solution implies validity of this ergodic hypothesis along trajectories of that solution.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Established in the sense of non-unique ergodic stationary analytically weak solutions for deterministic and stochastic 3D Navier-Stokes and Euler equations in this paper.",
+    "related_entries": [
+      "Kolmogorov Theory of Turbulence",
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "G. Da Prato, J. Zabczyk. Ergodicity for infinite dimensional systems. Vol. 229. Cambridge University Press, 1996.",
+        "authors": "G. Da Prato, J. Zabczyk",
+        "year": 1996,
+        "title": "Ergodicity for infinite dimensional systems",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.145,
+        "y": 0.7996,
+        "width": 0.7102,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1646,
+          "y": 0.7996,
+          "width": 0.6906,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.8147,
+          "width": 0.71,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.8297,
+          "width": 0.7102,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.8449,
+          "width": 0.0693,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Furthermore, one of the fundamental assumptions in turbulence theory is the so-called ergodic hypothesis, which is taken for granted by physicists and engineers. This hypothesis asserts that time averages along trajectories coincide with ensemble averages taken with respect to some probability measure.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5314,
+            "y": 0.7996,
+            "width": 0.1535,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5314,
+              "y": 0.7996,
+              "width": 0.1535,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Ergodic Hypothesis in Turbulence Theory"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6518,
+            "y": 0.8147,
+            "width": 0.0814,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6518,
+              "y": 0.8147,
+              "width": 0.0814,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "hypothesis"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-unique-ergodicity-markov-selection-3d-ns",
+    "name": "Unique Ergodicity of Markov Selections for 3D Stochastic Navier-Stokes Equations",
+    "aliases": [
+      "Strong Feller Property for 3D Stochastic Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Ergodic Theory",
+      "Fluid Dynamics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "For sufficiently non-degenerate additive Gaussian noise driving the 3D stochastic Navier-Stokes equations, the strong Feller property holds for a constructed Markov selection semigroup, yielding uniqueness of the invariant measure associated with that specific Markov selection. However, uniqueness holds only relative to that selected Markov process, as other Markov processes associated to the same equation exist.",
+    "originators": [
+      "G. Da Prato",
+      "A. Debussche",
+      "F. Flandoli",
+      "M. Romito"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Proved in [DPD03] (2003) and [FR08] (2008); non-uniqueness of Markov selections for the same equation was subsequently shown in [HZZ23].",
+    "related_entries": [
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "G. Da Prato and A. Debussche. Ergodicity for the 3D stochastic Navier\u2013Stokes equations. J. Math. Pures Appl., 82:877\u2013947, 2003.",
+        "authors": "G. Da Prato, A. Debussche",
+        "year": 2003,
+        "title": "Ergodicity for the 3D stochastic Navier\u2013Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "F. Flandoli and M. Romito. Markov selections for the 3D stochastic Navier-Stokes equations. Probab. Theory Related Fields, 140(3-4):407\u2013458, 2008.",
+        "authors": "F. Flandoli, M. Romito",
+        "year": 2008,
+        "title": "Markov selections for the 3D stochastic Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "M. Hofmanov\u00e1, R. Zhu, X. Zhu. Global-in-time probabilistically strong and Markov solutions to stochastic 3D Navier\u2013Stokes equations: existence and non-uniqueness. The Annals of Probability, Vol. 51, No. 2, 524\u2013579, 2023.",
+        "authors": "M. Hofmanov\u00e1, R. Zhu, X. Zhu",
+        "year": 2023,
+        "title": "Global-in-time probabilistically strong and Markov solutions to stochastic 3D Navier\u2013Stokes equations: existence and non-uniqueness",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2016,
+        "y": 0.7371,
+        "width": 0.6537,
+        "height": 0.0779
+      },
+      "rects": [
+        {
+          "x": 0.8205,
+          "y": 0.7371,
+          "width": 0.0346,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2016,
+          "y": 0.7521,
+          "width": 0.6536,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2016,
+          "y": 0.7673,
+          "width": 0.6533,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2016,
+          "y": 0.7823,
+          "width": 0.6537,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2016,
+          "y": 0.7974,
+          "width": 0.6263,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The only available result in this direction is the unique ergodicity for every Markov selection, as shown in [DPD03] and [FR08]. However, the uniqueness in these works only relates to the Markov process constructed therein, but as shown in [HZZ23], there are other Markov processes associated to the same equation possibly having different invariant measures.",
+      "fields": {
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.6146,
+            "y": 0.6918,
+            "width": 0.0816,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6146,
+              "y": 0.6918,
+              "width": 0.0816,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-non-unique-ergodicity-stochastic-3d-ns-euler",
+    "name": "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations",
+    "aliases": [
+      "Theorem 1.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Fluid Dynamics",
+      "Ergodic Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "On the 3D torus T^3 driven by additive trace-class Wiener noise (with additional regularity Tr((-Delta)^sigma G G*) < infinity for some sigma > 0 in the Euler case), there exist both infinitely many stationary analytically weak solutions and infinitely many ergodic stationary analytically weak solutions to the stochastic 3D Navier-Stokes and Euler equations, belonging almost surely to C(R; H^theta) intersect C^theta(R; L^2) for some theta > 0.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Theorems 4.1, 4.2, and 5.1 of this paper via stochastic convex integration without stopping times, Krylov-Bogoliubov averaging on trajectory space, and Krein-Milman.",
+    "related_entries": [
+      "Vanishing Viscosity Limit of Stationary 3D Navier-Stokes Solutions",
+      "Stochastic Convex Integration Without Stopping Times"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "F. Flandoli and D. Gatarek, Martingale and stationary solutions for stochastic Navier-Stokes equations Probab. Theory Related Fields, 102:367\u2013391, 1995.",
+        "authors": "F. Flandoli, D. Gatarek",
+        "year": 1995,
+        "title": "Martingale and stationary solutions for stochastic Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.145,
+        "y": 0.6279,
+        "width": 0.7101,
+        "height": 0.0923
+      },
+      "rects": [
+        {
+          "x": 0.145,
+          "y": 0.6279,
+          "width": 0.2028,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1718,
+          "y": 0.6502,
+          "width": 0.2935,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1718,
+          "y": 0.6652,
+          "width": 0.3486,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.6874,
+          "width": 0.7101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.7009,
+          "width": 0.3145,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "Theorem 1.4. There exist (1) infinitely many stationary solutions; (2) infinitely many ergodic stationary solutions; to the stochastic Navier\u2013Stokes (1.3) and Euler (1.4) equations. Moreover, the solutions belong to C(R, H\u03d1) \u2229 C \u03d1(R, L2 ) a.s. for some \u03d1 > 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.145,
+            "y": 0.7706,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.145,
+              "y": 0.7706,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2867,
+            "y": 0.7452,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2867,
+              "y": 0.7452,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2777,
+            "y": 0.7009,
+            "width": 0.1817,
+            "height": 0.0193
+          },
+          "rects": [
+            {
+              "x": 0.2777,
+              "y": 0.7009,
+              "width": 0.0242,
+              "height": 0.0193
+            },
+            {
+              "x": 0.3405,
+              "y": 0.7026,
+              "width": 0.119,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "On the 3D torus T^3 driven by additive trace-class Wiener noise (with additional regularity Tr((-Delta)^sigma G G*) < infinity for some sigma > 0 in the Euler case), there exist both infinitely many stationary analytically weak solutions and infinitely many ergodic stationary analytically weak solutions to the stochastic 3D Navier-Stokes and Euler equations, belonging almost surely to C(R; H^theta) intersect C^theta(R; L^2) for some theta > 0."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-vanishing-viscosity-limit-stationary-3d-ns-euler",
+    "name": "Vanishing Viscosity Limit of Stationary 3D Stochastic Navier-Stokes Solutions",
+    "aliases": [
+      "Theorem 1.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Fluid Dynamics",
+      "Vanishing Viscosity",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "Assuming Tr((-Delta)^sigma G G*) < infinity for some sigma > 0, there exists K0 > 0 such that for every K > K0 and any sequence of vanishing viscosities nu_n -> 0, there exists a sequence of stationary analytically weak solutions u_n to the stochastic 3D Navier-Stokes equations whose laws are tight in C(R; L^2_sigma) and every accumulation point is a stationary solution to the stochastic 3D Euler equations with E ||u||^2_{L^2} = K. Moreover, every stationary solution to stochastic 3D Euler with a finite local moment in C(R; H^theta) intersect C^theta(R; L^2) is a limit in law of vanishing-viscosity stationary Navier-Stokes solutions.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Theorems 5.1 and 5.3 of this paper.",
+    "related_entries": [
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations",
+      "Approximation of Stochastic 3D Euler Solutions by Navier-Stokes Solutions"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "G. Q. Chen, J. Glimm. Kolmogorov\u2019s Theory of Turbulence and Inviscid Limit of the Navier-Stokes Equations in R3. Commun. Math. Phys. 310, 267\u2013283, 2012.",
+        "authors": "G. Q. Chen, J. Glimm",
+        "year": 2012,
+        "title": "Kolmogorov\u2019s Theory of Turbulence and Inviscid Limit of the Navier-Stokes Equations in R3",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "P. Constantin, V. Vicol. Remarks on High Reynolds Numbers Hydrodynamics and the Inviscid Limit. J. Nonlinear Sci. 28, 711\u2013724, 2018.",
+        "authors": "P. Constantin, V. Vicol",
+        "year": 2018,
+        "title": "Remarks on High Reynolds Numbers Hydrodynamics and the Inviscid Limit",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1446,
+        "y": 0.2015,
+        "width": 0.7108,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.145,
+          "y": 0.2015,
+          "width": 0.7102,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1446,
+          "y": 0.2148,
+          "width": 0.7108,
+          "height": 0.0193
+        },
+        {
+          "x": 0.145,
+          "y": 0.2317,
+          "width": 0.5962,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Furthermore, the law of every stationary solution to the stochastic Euler equations (1.4) with some finite moment locally in C(R, H\u03d1) \u2229 C \u03d1(R, L2 ) for some \u03d1 > 0 is a limit of the law of stationary solutions to the stochastic Navier\u2013Stokes equations (1.3) with vanishing viscosities.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.145,
+            "y": 0.3688,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.145,
+              "y": 0.3688,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.145,
+            "y": 0.1859,
+            "width": 0.7104,
+            "height": 0.0634
+          },
+          "rects": [
+            {
+              "x": 0.4879,
+              "y": 0.1859,
+              "width": 0.0211,
+              "height": 0.0144
+            },
+            {
+              "x": 0.3018,
+              "y": 0.2165,
+              "width": 0.021,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6065,
+              "y": 0.2165,
+              "width": 0.2489,
+              "height": 0.0176
+            },
+            {
+              "x": 0.145,
+              "y": 0.2317,
+              "width": 0.069,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3338,
+              "y": 0.2317,
+              "width": 0.1065,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Assuming Tr((-Delta)^sigma G G*) < infinity for some sigma > 0, there exists K0 > 0 such that for every K > K0 and any sequence of vanishing viscosities nu_n -> 0, there exists a sequence of stationary analytically weak solutions u_n to the stochastic 3D Navier-Stokes equations whose laws are tight in C(R; L^2_sigma) and every accumulation point is a stationary solution to the stochastic 3D Euler equations with E ||u||^2_{L^2} = K. Moreover, every stationary solution to stochastic 3D Euler with a finite local moment in C(R; H^theta) intersect C^theta(R; L^2) is a limit in law of vanishing-viscosity stationary Navier-Stokes solutions."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-deterministic-3d-ns-euler-random-stationary-solutions",
+    "name": "Random Time-Dependent Stationary Solutions to Deterministic 3D Navier-Stokes and Euler Equations",
+    "aliases": [
+      "Theorem 1.6",
+      "Theorem 6.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Convex Integration",
+      "Ergodic Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35R60",
+      "60H15"
+    ],
+    "statement_summary": "For the unforced deterministic 3D Navier-Stokes and Euler equations (G = 0), given any smooth, mean-zero, divergence-free stationary stochastic process Z with Gaussian-type moment growth (E||Z||^m_{L^2} + E||Z||^m_{C^2_{t,x}})^{1/m} <= m^{1/2} L, any r > 1, and any epsilon > 0, there exist genuinely random, time-dependent stationary and ergodic stationary analytically weak solutions u satisfying E ||u - Z||^r_{C_t W^{1,1}} <= epsilon (up to a change of probability space), showing their statistics can be arbitrarily close to Gaussian or non-Gaussian processes.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Section 6 (Theorems 6.1 and 6.3) of this paper.",
+    "related_entries": [
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations",
+      "Simultaneous Vanishing Viscosity and Noise Limit for 3D Navier-Stokes/Euler"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "X. Luo. Stationary Solutions and Nonuniqueness of Weak Solutions for the Navier-Stokes Equations in High Dimensions. Arch. Rational Mech. Anal. 233, 701\u2013747, 2019.",
+        "authors": "X. Luo",
+        "year": 2019,
+        "title": "Stationary Solutions and Nonuniqueness of Weak Solutions for the Navier-Stokes Equations in High Dimensions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.145,
+        "y": 0.5358,
+        "width": 0.7104,
+        "height": 0.0349
+      },
+      "rects": [
+        {
+          "x": 0.145,
+          "y": 0.5358,
+          "width": 0.7104,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5492,
+          "width": 0.3968,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1565,
+          "y": 0.5568,
+          "width": 0.0227,
+          "height": 0.0139
+        }
+      ],
+      "target_text": "In particular, the solutions can be random and time dependent. If Z is uniformly bounded in \u03c9 in C 2 t,x then (1.5) holds pathwise, not only in expectation.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.7152,
+            "y": 0.5152,
+            "width": 0.0685,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7152,
+              "y": 0.5152,
+              "width": 0.0685,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-stochastic-convex-integration-framework",
+    "name": "Stochastic Convex Integration Without Stopping Times",
+    "aliases": [
+      "Expectation-Based Stochastic Convex Integration"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Convex Integration",
+      "Fluid Dynamics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "A stochastic variant of the convex integration iteration that eliminates stopping times by incorporating expectations directly into the iterative estimates and tracking exact m-th moment growth across iteration steps q. Combined with intermittent jets and one-sided temporal mollification to preserve adaptedness, it constructs entire solutions on t in R with global-in-time uniform H^theta moment bounds.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Inspired by [CDZ24] and built upon intermittent jets from [BV19a, BCV22]; established in Proposition 3.3 of this paper.",
+    "related_entries": [
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations",
+      "Global Analytically Weak Solutions to Stochastic 3D Navier-Stokes with Prescribed Energy"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "W. Chen, Z. Dong, X. Zhu, Ill-posedness of d-dimensional incompressible stochastic Navier-Stokes equations, SIAM J. Math. Anal. 56, no. 2, 2248\u20132285, 2024.",
+        "authors": "W. Chen, Z. Dong, X. Zhu",
+        "year": 2024,
+        "title": "Ill-posedness of d-dimensional incompressible stochastic Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "T. Buckmaster and V. Vicol. Convex integration and phenomenologies in turbulence. EMS Surv. Math. Sci., 6(1-2):173\u2013263, 2019.",
+        "authors": "T. Buckmaster, V. Vicol",
+        "year": 2019,
+        "title": "Convex integration and phenomenologies in turbulence",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "T. Buckmaster, M. Colombo, V. Vicol. Wild solutions of the navier-stokes equations whose singular sets in time have hausdorff dimension strictly less than 1. J. Eur. Math. Soc. (JEMS), 24, no.9, 3333\u20133378, 2022.",
+        "authors": "T. Buckmaster, M. Colombo, V. Vicol",
+        "year": 2022,
+        "title": "Wild solutions of the navier-stokes equations whose singular sets in time have hausdorff dimension strictly less than 1",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.145,
+        "y": 0.4589,
+        "width": 0.7104,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.7144,
+          "y": 0.4589,
+          "width": 0.1406,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.4741,
+          "width": 0.71,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.4893,
+          "width": 0.7104,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5043,
+          "width": 0.0887,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Hence, inspired by [CDZ24] we present an honest stochastic convex integration, constructing directly solutions on the whole time line R. This is achieved by introducing expectations to the iterative estimates in convex integration."
+    }
+  },
+  {
+    "entry_id": "de-stochastic-ns-global-weak-solution-prescribed-energy",
+    "name": "Global Analytically Weak Solutions to Stochastic 3D Navier-Stokes with Prescribed Energy",
+    "aliases": [
+      "Theorem 3.4"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Convex Integration",
+      "Fluid Dynamics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "Given r > 1 and a smooth bounded energy profile e(t) > 8*48 r L^2, there exists an (F_t)-adapted analytically weak solution u to the stochastic 3D Navier-Stokes equations on R x T^3 in C(R; H^theta) intersect C^theta(R; L^2) P-a.s. with finite uniform local 2r-th moments in those spaces, satisfying E ||u(t)||^2_{L^2} = e(t) for all t in R, and allowing |||u - z|||_{C_t W^{1,1}, r} <= epsilon for any prescribed epsilon > 0.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Section 3 (Theorem 3.4) from Proposition 3.3.",
+    "related_entries": [
+      "Stochastic Convex Integration Without Stopping Times",
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.145,
+        "y": 0.5642,
+        "width": 0.711,
+        "height": 0.0345
+      },
+      "rects": [
+        {
+          "x": 0.194,
+          "y": 0.5642,
+          "width": 0.6619,
+          "height": 0.0193
+        },
+        {
+          "x": 0.145,
+          "y": 0.5811,
+          "width": 0.6309,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "There exists an (Ft)t\u2208R-adapted process u which belongs to C(R, H\u03d1) \u2229 C \u03d1(R, L2 ) P-a.s. for some \u03d1 > 0 and is an analytically weak solution to (1.3) in the sense of Definition 1.1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.145,
+            "y": 0.5514,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.145,
+              "y": 0.5514,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-stochastic-euler-approximation-by-ns",
+    "name": "Approximation of Stochastic 3D Euler Solutions by Navier-Stokes Solutions",
+    "aliases": [
+      "Theorem 5.2",
+      "Theorem 5.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Fluid Dynamics",
+      "Vanishing Viscosity",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "Assuming Tr((-Delta)^sigma G G*) < infinity for some sigma > 0, every analytically weak (and respectively, stationary) solution u to the stochastic 3D Euler equations satisfying a finite local moment bound in H^{beta_bar'} and C^{beta_bar'}_t L^2 can be approximated arbitrarily closely in |||\u00b7|||_{L^2, r} by an analytically weak (respectively, stationary) solution u_nu to the stochastic 3D Navier-Stokes equations for some small viscosity nu > 0, via truncation of u and initialization of stochastic convex integration at the truncated state.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Section 5 (Theorems 5.2 and 5.3), extending [BV19b, Theorem 1.3] to the stochastic setting.",
+    "related_entries": [
+      "Vanishing Viscosity Limit of Stationary 3D Stochastic Navier-Stokes Solutions"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "T. Buckmaster and V. Vicol. Nonuniqueness of weak solutions to the Navier\u2013Stokes equation. Ann. of Math. (2), 189(1):101\u2013144, 2019.",
+        "authors": "T. Buckmaster, V. Vicol",
+        "year": 2019,
+        "title": "Nonuniqueness of weak solutions to the Navier\u2013Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.145,
+        "y": 0.4912,
+        "width": 0.7102,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.1646,
+          "y": 0.4912,
+          "width": 0.6906,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5062,
+          "width": 0.7101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5214,
+          "width": 0.5865,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In the following, we show that for every solution to the stochastic Euler equation satisfying suitable moment bounds we can find a solution to stochastic Navier\u2013Stokes equations close to it. The proof follows from essentially the same argument as [BV19b, Theorem 1.3].",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.145,
+            "y": 0.6064,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.145,
+              "y": 0.6064,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-simultaneous-vanishing-viscosity-noise-limit",
+    "name": "Simultaneous Vanishing Viscosity and Noise Limit for 3D Navier-Stokes and Euler Equations",
+    "aliases": [
+      "Theorem 6.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Stochastic PDEs",
+      "Fluid Dynamics",
+      "Vanishing Viscosity",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60H15",
+      "35R60",
+      "35Q30"
+    ],
+    "statement_summary": "Assuming Tr((-Delta)^{3/2+sigma} G G*) < infinity, for any vanishing sequences gamma_{1,n}, gamma_{2,n} -> 0, there exist stationary solutions u_n to the stochastic 3D Navier-Stokes/Euler equations with viscosity nu + gamma_{1,n} and noise strength gamma_{2,n} whose laws are tight in C(R; L^2_sigma) and converge along subsequences to stationary solutions u of the deterministic 3D Navier-Stokes (nu=1) or Euler (nu=0) equations with prescribed E||u||^2_{L^2} = K and E||u - Z||^r_{C_t W^{1,1}} <= epsilon.",
+    "originators": [
+      "Martina Hofmanov\u00e1",
+      "Rongchan Zhu",
+      "Xiangchan Zhu"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved in Section 6 (Theorem 6.5) of this paper.",
+    "related_entries": [
+      "Kuksin Measures for 2D Deterministic Euler Equations",
+      "Random Time-Dependent Stationary Solutions to Deterministic 3D Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "S. B. Kuksin, The Eulerian limit for 2D statistical hydrodynamics. Journal of Statistical Physics 115(1), 469\u2013492, 2004.",
+        "authors": "S. B. Kuksin",
+        "year": 2004,
+        "title": "The Eulerian limit for 2D statistical hydrodynamics",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.145,
+        "y": 0.2048,
+        "width": 0.7047,
+        "height": 0.0343
+      },
+      "rects": [
+        {
+          "x": 0.145,
+          "y": 0.2048,
+          "width": 0.7047,
+          "height": 0.0283
+        },
+        {
+          "x": 0.145,
+          "y": 0.2198,
+          "width": 0.7042,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "so that the corresponding family of laws L[un], n \u2208 N, is tight in C(R;L 2 \u03c3 ) and every accumulation point is a stationary solution to the deterministic Navier\u2013Stokes/Euler equations on R \u00d7 T 3 .",
+      "fields": {
+        "entry_id": {
+          "page_number": 35,
+          "box": {
+            "x": 0.1652,
+            "y": 0.33,
+            "width": 0.6897,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.7161,
+              "y": 0.33,
+              "width": 0.1387,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1652,
+              "y": 0.345,
+              "width": 0.1406,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3393,
+              "y": 0.345,
+              "width": 0.1201,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-simultaneous-vanishing-viscosity-noise-limit"
+        },
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.4779,
+            "y": 0.33,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4779,
+              "y": 0.33,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kuksin-measures-2d-3d",
+    "name": "Kuksin Measures for 2D Deterministic Euler Equations",
+    "aliases": [
+      "Eulerian Limit for 2D Statistical Hydrodynamics"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Statistical Hydrodynamics",
+      "Fluid Dynamics",
+      "Ergodic Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "60H15"
+    ],
+    "statement_summary": "Genuinely random statistically stationary solutions to the 2D deterministic Euler equations on T^2 obtained as the simultaneous vanishing viscosity and vanishing noise limit (with noise scaling gamma_{2,n} = sqrt(gamma_{1,n})) of 2D stochastic Navier-Stokes stationary solutions. In 3D, Kuksin argued the appropriate scaling is gamma_{2,n} = 1 to match Kolmogorov's prediction of anomalous dissipation.",
+    "originators": [
+      "S. B. Kuksin"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Constructed in 2D in [Kuk04] (see also [GHSV15]); extended to general simultaneous limits in 3D in Theorem 6.5 of this paper.",
+    "related_entries": [
+      "Simultaneous Vanishing Viscosity and Noise Limit for 3D Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "S. B. Kuksin, The Eulerian limit for 2D statistical hydrodynamics. Journal of Statistical Physics 115(1), 469\u2013492, 2004.",
+        "authors": "S. B. Kuksin",
+        "year": 2004,
+        "title": "The Eulerian limit for 2D statistical hydrodynamics",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Glatt-Holtz, V. Sver\u00e1k, V. Vicol. On inviscid limits for the stochastic Navier\u2013Stokes equations and related models. Arch. Rational Mech. Anal. 217(2) 619\u2013649, 2015.",
+        "authors": "N. Glatt-Holtz, V. Sver\u00e1k, V. Vicol",
+        "year": 2015,
+        "title": "On inviscid limits for the stochastic Navier\u2013Stokes equations and related models",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.145,
+        "y": 0.3606,
+        "width": 0.7105,
+        "height": 0.0779
+      },
+      "rects": [
+        {
+          "x": 0.655,
+          "y": 0.3606,
+          "width": 0.2005,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.3756,
+          "width": 0.7102,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.3891,
+          "width": 0.7102,
+          "height": 0.0193
+        },
+        {
+          "x": 0.145,
+          "y": 0.4059,
+          "width": 0.7102,
+          "height": 0.0185
+        },
+        {
+          "x": 0.145,
+          "y": 0.4209,
+          "width": 0.2936,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "It gave rise to the so-called Kuksin measures, a genuinely random statistically stationary solutions to the deterministic Euler equations on T 2 . It was argued on page 472 in [Kuk04] that in three dimensions, the correct scaling is \u03b32,n = 1 in order to be consistent with Kolmogorov\u2019s prediction of anomalous dissipation, as suggested by the formal energy equality."
+    }
+  },
+  {
+    "entry_id": "de-onsager-conjecture-3d-euler",
+    "name": "Onsager's Conjecture for Admissible Weak Euler Flows",
+    "aliases": [
+      "Onsager Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Convex Integration",
+      "Partial Differential Equations",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35R60"
+    ],
+    "statement_summary": "Predicts anomalous dissipation for H\u00f6lder continuous weak solutions of the incompressible Euler equations below the critical regularity threshold 1/3. The paper cites the convex integration breakthroughs proving Onsager's conjecture for 3D Euler flows (Isett 2018; Buckmaster\u2013De Lellis\u2013Sz\u00e9kelyhidi\u2013Vicol 2019), as well as the intermittent and L^3-based strong Onsager theorems and the 2D Onsager conjecture.",
+    "originators": [
+      "L. Onsager"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved via convex integration in [Ise18] and for admissible weak solutions in [BDLSV19], with subsequent extensions in [NV23], [GKN23], and [GR23].",
+    "related_entries": [
+      "Non-Uniqueness of Weak Solutions to 3D Navier-Stokes and Euler Equations",
+      "Stochastic Convex Integration Without Stopping Times"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "P. Isett. A proof of Onsager's conjecture. Ann. of Math. (2), 188(3):871\u2013963, 2018.",
+        "authors": "P. Isett",
+        "year": 2018,
+        "title": "A proof of Onsager's conjecture",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. Buckmaster, C. De Lellis, L. Sz\u00e9kelyhidi, Jr., and V. Vicol. Onsager's conjecture for admissible weak solutions. Comm. Pure Appl. Math., 72(2):229\u2013274, 2019.",
+        "authors": "T. Buckmaster, C. De Lellis, L. Sz\u00e9kelyhidi, Jr., V. Vicol",
+        "year": 2019,
+        "title": "Onsager's conjecture for admissible weak solutions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "C. De Lellis and L. Sz\u00e9kelyhidi, Jr. The Euler equations as a differential inclusion. Ann. of Math. (2), 170(3):1417\u20131436, 2009.",
+        "authors": "C. De Lellis, L. Sz\u00e9kelyhidi, Jr.",
+        "year": 2009,
+        "title": "The Euler equations as a differential inclusion",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "V. Giri, R.-O. Radu, The 2D Onsager conjecture: a Newton-Nash iteration. arXiv:2305.18105, 2023.",
+        "authors": "V. Giri, R.-O. Radu",
+        "year": 2023,
+        "title": "The 2D Onsager conjecture: a Newton-Nash iteration",
+        "doi_or_arxiv": "arXiv:2305.18105",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.145,
+        "y": 0.488,
+        "width": 0.7103,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1646,
+          "y": 0.488,
+          "width": 0.6904,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.503,
+          "width": 0.7103,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5182,
+          "width": 0.7101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.5333,
+          "width": 0.1769,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In the past, convex integration has yielded numerous breakthroughs in the deterministic setting concerning the Navier\u2013Stokes and Euler equations, as evidenced by several notable works (see e.g. [BDLSV19, BCV22, BDLIS15, BMS21, BV19b, CL20, DLS09, DLS10, DLS13, DS17, Ise18, Luo19, NV23, GKN23, GR23]).",
+      "fields": {
+        "era_tier": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2536,
+            "y": 0.5483,
+            "width": 0.0816,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2536,
+              "y": 0.5483,
+              "width": 0.0816,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-nonuniqueness-weak-solutions-ns-euler",
+    "name": "Non-Uniqueness of Weak Solutions to 3D Navier-Stokes and Euler Equations",
+    "aliases": [
+      "Wild Solutions of Navier-Stokes and Euler"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Convex Integration",
+      "Partial Differential Equations",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35R60",
+      "60H15"
+    ],
+    "statement_summary": "Establishes lack of uniqueness for analytically weak solutions to both the incompressible Euler and Navier-Stokes equations in deterministic and stochastic settings via convex integration techniques (note: these solutions are generally not Leray solutions satisfying the energy inequality).",
+    "originators": [
+      "C. De Lellis",
+      "L. Sz\u00e9kelyhidi, Jr.",
+      "T. Buckmaster",
+      "V. Vicol",
+      "A. Cheskidov",
+      "X. Luo"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved in deterministic Euler [DLS09, DLS10, DLS13], deterministic Navier-Stokes [BV19b, BCV22, CL20, Luo19], and stochastic settings [HZZ22, HZZ23, HZZ23b, HZZ24].",
+    "related_entries": [
+      "Onsager's Conjecture for Admissible Weak Euler Flows",
+      "Non-Unique Ergodicity for 3D Stochastic Navier-Stokes and Euler Equations"
+    ],
+    "source_paper_id": "2208.08290",
+    "source_paper_url": "https://arxiv.org/abs/2208.08290",
+    "primary_references": [
+      {
+        "citation_text": "T. Buckmaster and V. Vicol. Nonuniqueness of weak solutions to the Navier\u2013Stokes equation. Ann. of Math. (2), 189(1):101\u2013144, 2019.",
+        "authors": "T. Buckmaster, V. Vicol",
+        "year": 2019,
+        "title": "Nonuniqueness of weak solutions to the Navier\u2013Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Cheskidov, X. Luo. Sharp nonuniqueness for the Navier-Stokes equations. Invent. Math. 229, no. 3, 987\u20131054, 2022.",
+        "authors": "A. Cheskidov, X. Luo",
+        "year": 2022,
+        "title": "Sharp nonuniqueness for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "M. Hofmanov\u00e1, R. Zhu, X. Zhu. Non-uniqueness in law of stochastic 3D Navier\u2013Stokes equations. J. Eur. Math. Soc. (JEMS), 26, no. 1, 163\u2013260, 2024.",
+        "authors": "M. Hofmanov\u00e1, R. Zhu, X. Zhu",
+        "year": 2024,
+        "title": "Non-uniqueness in law of stochastic 3D Navier\u2013Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2208.08290",
+      "arxiv": "2208.08290",
+      "file_path": "/home/peter/mathdb/data/downloads/2208.08290/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.145,
+        "y": 0.7367,
+        "width": 0.7101,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.5644,
+          "y": 0.7367,
+          "width": 0.2906,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.7518,
+          "width": 0.71,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.7668,
+          "width": 0.7101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.145,
+          "y": 0.782,
+          "width": 0.4173,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "This necessity is further underlined by the lack of uniqueness, recently established for both the Euler and Navier\u2013Stokes equations in the deterministic and stochastic settings, see e.g. [BCV22, BMS21, BV19b, CL20, DLK22, DLS09, DLS10, DLS13, Luo19, HZZ24, HZZ22, HZZ23b, HZZ23].",
+      "fields": {
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.145,
+            "y": 0.7518,
+            "width": 0.7101,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.8065,
+              "y": 0.7518,
+              "width": 0.0201,
+              "height": 0.0176
+            },
+            {
+              "x": 0.145,
+              "y": 0.7668,
+              "width": 0.2765,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4891,
+              "y": 0.7668,
+              "width": 0.0673,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6212,
+              "y": 0.7668,
+              "width": 0.1103,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7961,
+              "y": 0.7668,
+              "width": 0.0589,
+              "height": 0.0176
+            },
+            {
+              "x": 0.145,
+              "y": 0.782,
+              "width": 0.2287,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Proved in deterministic Euler [DLS09, DLS10, DLS13], deterministic Navier-Stokes [BV19b, BCV22, CL20, Luo19], and stochastic settings [HZZ22, HZZ23, HZZ23b, HZZ24]."
+        }
+      }
+    }
+  }
+]

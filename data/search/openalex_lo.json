@@ -1,0 +1,1336 @@
+{
+  "meta": {
+    "count": 5208,
+    "db_response_time_ms": 231,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (large cardinals continuum hypothesis) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (large cardinals continuum hypothesis) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "large cardinals continuum hypothesis",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:large cardinals continuum hypothesis,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W1990420052",
+      "doi": "https://doi.org/10.1214/ss/1038425655",
+      "display_name": "Flexible smoothing with B-splines and penalties",
+      "publication_year": 1996,
+      "cited_by_count": 4711,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://projecteuclid.org/journals/statistical-science/volume-11/issue-2/Flexible-smoothing-with-B-splines-and-penalties/10.1214/ss/1038425655.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1214/ss/1038425655",
+        "doi": "https://doi.org/10.1214/ss/1038425655",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1214/ss/1038425655",
+        "pdf_url": "https://projecteuclid.org/journals/statistical-science/volume-11/issue-2/Flexible-smoothing-with-B-splines-and-penalties/10.1214/ss/1038425655.pdf",
+        "source": {
+          "id": "https://openalex.org/S12967704",
+          "display_name": "Statistical Science",
+          "issn_l": "0883-4237",
+          "issn": [
+            "0883-4237",
+            "2168-8745"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319881",
+          "host_organization_name": "Institute of Mathematical Statistics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319881"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Mathematical Statistics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Statistical Science",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1990420052",
+        "doi": "https://doi.org/10.1214/ss/1038425655",
+        "mag": "1990420052"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5081914769",
+            "display_name": "Paul H.C. Eilers",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3480-5918",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3480-5918"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul H. C. Eilers",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5111589664",
+            "display_name": "Brian D. Marx",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I121820613",
+              "display_name": "Louisiana State University",
+              "ror": "https://ror.org/05ect4e57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I121820613"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Brian D. Marx",
+          "raw_affiliation_strings": [
+            "Louisiana State University**"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Louisiana State University**",
+              "institution_ids": [
+                "https://openalex.org/I121820613"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4249355983",
+      "doi": "https://doi.org/10.2307/2369948",
+      "display_name": "Mathematical Logic as Based on the Theory of Types",
+      "publication_year": 1908,
+      "cited_by_count": 1371,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://archive.org/download/jstor-2369948/2369948.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.2307/2369948",
+        "doi": "https://doi.org/10.2307/2369948",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.2307/2369948",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S114406506",
+          "display_name": "American Journal of Mathematics",
+          "issn_l": "0002-9327",
+          "issn": [
+            "0002-9327",
+            "1080-6377"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315678",
+          "host_organization_name": "Johns Hopkins University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315678",
+            "https://openalex.org/P4310316510"
+          ],
+          "host_organization_lineage_names": [
+            "Johns Hopkins University Press",
+            "Johns Hopkins University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "American Journal of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4249355983",
+        "doi": "https://doi.org/10.2307/2369948"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5042564856",
+            "display_name": "Bertrand A. W. Russell",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bertrand Russell",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2123735241",
+      "doi": "https://doi.org/10.3982/ecta12749",
+      "display_name": "Power Enhancement in High-Dimensional Cross-Sectional Tests",
+      "publication_year": 2015,
+      "cited_by_count": 563,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4714420/pdf/nihms749711.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3982/ecta12749",
+        "doi": "https://doi.org/10.3982/ecta12749",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3982/ecta12749",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S95464858",
+          "display_name": "Econometrica",
+          "issn_l": "0012-9682",
+          "issn": [
+            "0012-9682",
+            "1468-0262"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "fnege-1-star",
+            "ft50",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Econometrica",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2123735241",
+        "doi": "https://doi.org/10.3982/ecta12749",
+        "mag": "2123735241",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/26778846",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4714420",
+        "arxiv": "https://arxiv.org/abs/1310.3899"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5100664286",
+            "display_name": "Jianqing Fan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3250-7677",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3250-7677"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jianqing Fan",
+          "raw_affiliation_strings": [
+            "Department of Operations Research and Financial Engineering, Princeton University; Bendheim Center for Finance, Princeton University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Operations Research and Financial Engineering, Princeton University; Bendheim Center for Finance, Princeton University",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101983278",
+            "display_name": "Yuan Liao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3567-6997",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3567-6997"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66946132",
+              "display_name": "University of Maryland, College Park",
+              "ror": "https://ror.org/047s2c258",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66946132"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Yuan Liao",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of Maryland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of Maryland",
+              "institution_ids": [
+                "https://openalex.org/I66946132"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5100570833",
+            "display_name": "Jiawei Yao",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-1090-922X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-1090-922X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiawei Yao",
+          "raw_affiliation_strings": [
+            "Department of Operations Research and Financial Engineering, Princeton University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Operations Research and Financial Engineering, Princeton University",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1879145692",
+      "doi": "https://doi.org/10.1090/s0894-0347-06-00546-7",
+      "display_name": "Universally optimal distribution of points on spheres",
+      "publication_year": 2006,
+      "cited_by_count": 563,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://www.ams.org/jams/2007-20-01/S0894-0347-06-00546-7/S0894-0347-06-00546-7.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0894-0347-06-00546-7",
+        "doi": "https://doi.org/10.1090/s0894-0347-06-00546-7",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0894-0347-06-00546-7",
+        "pdf_url": "https://www.ams.org/jams/2007-20-01/S0894-0347-06-00546-7/S0894-0347-06-00546-7.pdf",
+        "source": {
+          "id": "https://openalex.org/S130224168",
+          "display_name": "Journal of the American Mathematical Society",
+          "issn_l": "0894-0347",
+          "issn": [
+            "0894-0347",
+            "1088-6834"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1879145692",
+        "doi": "https://doi.org/10.1090/s0894-0347-06-00546-7",
+        "mag": "1879145692",
+        "arxiv": "https://arxiv.org/abs/math/0607446"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5003897795",
+            "display_name": "Henry Cohn",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9261-4656",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9261-4656"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Henry Cohn",
+          "raw_affiliation_strings": [
+            "Microsoft Research, One Microsoft Way, Redmond, Washington 98052-6399"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research, One Microsoft Way, Redmond, Washington 98052-6399",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101672963",
+            "display_name": "Abhinav Kumar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3037-368X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3037-368X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abhinav Kumar",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Harvard University, Cambridge, Massachusetts 02138",
+            "Microsoft Research, One Microsoft Way, Redmond, Washington 98052-6399"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Harvard University, Cambridge, Massachusetts 02138",
+              "institution_ids": [
+                "https://openalex.org/I136199984"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Microsoft Research, One Microsoft Way, Redmond, Washington 98052-6399",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2790548233",
+      "doi": "https://doi.org/10.3758/s13423-018-1451-8",
+      "display_name": "Small is beautiful: In defense of the small-N design",
+      "publication_year": 2018,
+      "cited_by_count": 550,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://link.springer.com/content/pdf/10.3758/s13423-018-1451-8.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3758/s13423-018-1451-8",
+        "doi": "https://doi.org/10.3758/s13423-018-1451-8",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3758/s13423-018-1451-8",
+        "pdf_url": "https://link.springer.com/content/pdf/10.3758/s13423-018-1451-8.pdf",
+        "source": {
+          "id": "https://openalex.org/S138679565",
+          "display_name": "Psychonomic Bulletin & Review",
+          "issn_l": "1069-9384",
+          "issn": [
+            "1069-9384",
+            "1531-5320"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Psychonomic Bulletin &amp; Review",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2790548233",
+        "doi": "https://doi.org/10.3758/s13423-018-1451-8",
+        "mag": "2790548233",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/29557067",
+        "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/6267527"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065318875",
+            "display_name": "Philip Leigh Smith",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2381-9372",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2381-9372"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Philip L. Smith",
+          "raw_affiliation_strings": [
+            "The University of Melbourne, Melbourne, Australia. philipls@unimelb.edu.au",
+            "The University of Melbourne, Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Melbourne, Melbourne, Australia. philipls@unimelb.edu.au",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The University of Melbourne, Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5087861219",
+            "display_name": "Daniel R. Little",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3607-5525",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3607-5525"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel R. Little",
+          "raw_affiliation_strings": [
+            "The University of Melbourne, Melbourne, Australia. daniel.little@unimelb.edu.au",
+            "The University of Melbourne, Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The University of Melbourne, Melbourne, Australia. daniel.little@unimelb.edu.au",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The University of Melbourne, Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2952150717",
+      "doi": "https://doi.org/10.3982/ecta12723",
+      "display_name": "Program Evaluation and Causal Inference With High-Dimensional Data",
+      "publication_year": 2017,
+      "cited_by_count": 539,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://open.bu.edu/server/api/core/bitstreams/a03a71e2-78d7-479e-b425-303d03e94a50/content",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.3982/ecta12723",
+        "doi": "https://doi.org/10.3982/ecta12723",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.3982/ecta12723",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S95464858",
+          "display_name": "Econometrica",
+          "issn_l": "0012-9682",
+          "issn": [
+            "0012-9682",
+            "1468-0262"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "fnege-1-star",
+            "ft50",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Econometrica",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2952150717",
+        "doi": "https://doi.org/10.3982/ecta12723",
+        "mag": "2952150717",
+        "arxiv": "https://arxiv.org/abs/1311.2645"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5025994940",
+            "display_name": "Alexandre Belloni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9368-8833",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9368-8833"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "A. Belloni",
+          "raw_affiliation_strings": [
+            "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068383641",
+            "display_name": "Victor Chernozhukov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3250-6714",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3250-6714"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "V. Chernozhukov",
+          "raw_affiliation_strings": [
+            "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019780693",
+            "display_name": "Iv\u00e1n Fern\u00e1ndez\u2010Val",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3892-2428",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3892-2428"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "I. Fern\ufffdndez-Val",
+          "raw_affiliation_strings": [
+            "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086970490",
+            "display_name": "Christian B. Hansen",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-8123-1039",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-8123-1039"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "C. Hansen",
+          "raw_affiliation_strings": [
+            "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "participants at the Bristol Econometric Study Group, Cambridge, CEMFI, Cornell-Princeton Conference",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2096613063",
+      "doi": "https://doi.org/10.1109/18.720544",
+      "display_name": "Data compression and harmonic analysis",
+      "publication_year": 1998,
+      "cited_by_count": 488,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://infoscience.epfl.ch/server/api/core/bitstreams/c1260027-3bfc-49f5-b914-1074b7c17e65/content",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1109/18.720544",
+        "doi": "https://doi.org/10.1109/18.720544",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/18.720544",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4502562",
+          "display_name": "IEEE Transactions on Information Theory",
+          "issn_l": "0018-9448",
+          "issn": [
+            "0018-9448",
+            "1557-9654"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Information Theory",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2096613063",
+        "doi": "https://doi.org/10.1109/18.720544",
+        "mag": "2096613063"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065355421",
+            "display_name": "David L. Donoho",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1830-710X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1830-710X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I155781252",
+              "display_name": "University of South Carolina",
+              "ror": "https://ror.org/02b6qw903",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I155781252"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "D.L. Donoho",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of South Carolina, Columbia, SC, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of South Carolina, Columbia, SC, USA",
+              "institution_ids": [
+                "https://openalex.org/I155781252"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5049415924",
+            "display_name": "Martin Vetterli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6122-1216",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6122-1216"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I5124864",
+              "display_name": "\u00c9cole Polytechnique F\u00e9d\u00e9rale de Lausanne",
+              "ror": "https://ror.org/02s376052",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2799323385",
+                "https://openalex.org/I5124864"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "CH",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "M. Vetterli",
+          "raw_affiliation_strings": [
+            "Communication Systems Division, Swiss Federal Institute of Technology, Lausanne, Switzerland",
+            "Department of Electrical Engineering and Computer Science, University of California, Berkeley, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Communication Systems Division, Swiss Federal Institute of Technology, Lausanne, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I5124864"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of California, Berkeley, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5110385534",
+            "display_name": "Ronald A. DeVore",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-1105-5925",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-1105-5925"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R.A. DeVore",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Princeton University, Princeton, NJ, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Princeton University, Princeton, NJ, USA",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5107519484",
+            "display_name": "Ingrid C. Daubechies",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6472-1056",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6472-1056"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "I. Daubechies",
+          "raw_affiliation_strings": [
+            "University of Stanford, Stanford, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Stanford, Stanford, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2022051090",
+      "doi": "https://doi.org/10.1090/s0002-9904-1970-12502-2",
+      "display_name": "Ten problems in Hilbert space",
+      "publication_year": 1970,
+      "cited_by_count": 484,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/1970-76-05/S0002-9904-1970-12502-2/S0002-9904-1970-12502-2.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0002-9904-1970-12502-2",
+        "doi": "https://doi.org/10.1090/s0002-9904-1970-12502-2",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0002-9904-1970-12502-2",
+        "pdf_url": "https://www.ams.org/bull/1970-76-05/S0002-9904-1970-12502-2/S0002-9904-1970-12502-2.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2022051090",
+        "doi": "https://doi.org/10.1090/s0002-9904-1970-12502-2",
+        "mag": "2022051090"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5021635963",
+            "display_name": "Paul Richard Halmos",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "P. R. Halmos",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,2747 @@
+[
+  {
+    "entry_id": "pr-bernoulli-percolation",
+    "name": "Bernoulli Percolation",
+    "aliases": [
+      "Bond Percolation",
+      "Site Percolation"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Probability Theory",
+      "Statistical Mechanics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43"
+    ],
+    "statement_summary": "A probabilistic model for a porous medium in which each edge (bond percolation) or vertex (site percolation) of a countable graph G is independently declared open with probability p in [0, 1] and closed with probability 1 - p. On infinite transitive graphs, there exists a critical probability p_c(G) such that an infinite connected component exists with probability 0 for p < p_c(G) and probability 1 for p > p_c(G).",
+    "originators": [
+      "S. R. Broadbent",
+      "J. M. Hammersley"
+    ],
+    "year_formulated": 1957,
+    "resolution_details": "Introduced in 1957. On Z^d, p_c(Z^2) = 1/2 (Kesten 1980), subcritical phase is sharp (Menshikov 1986; Aizenman-Barsky 1987), supercritical infinite cluster is unique (Aizenman-Kesten-Newman 1987; Burton-Keane 1989), and continuity at p_c remains open for 3 <= d <= 10.",
+    "related_entries": [
+      "Kesten's Theorem",
+      "Sharpness of the Phase Transition in Percolation",
+      "Fortuin-Kasteleyn Percolation",
+      "Theta(p_c) = 0 Conjecture"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "S. R. Broadbent and J. M. Hammersley, Percolation processes. I. Crystals and mazes, Proc. Cambridge Philos. Soc., 53 (1957), pp. 629-641.",
+        "authors": "S. R. Broadbent and J. M. Hammersley",
+        "year": 1957,
+        "title": "Percolation processes. I. Crystals and mazes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "G. R. Grimmett, Percolation, Grundlehren der Mathematischen Wissenschaften, vol. 321 (1999).",
+        "authors": "G. R. Grimmett",
+        "year": 1999,
+        "title": "Percolation",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6802,
+        "width": 0.7587,
+        "height": 0.0333
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.6802,
+          "width": 0.7302,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6959,
+          "width": 0.3483,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The simplest and oldest model of bond percolation, called Bernoulli percolation, was introduced by Broadbent and Hammersley [20].",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2162,
+            "y": 0.3371,
+            "width": 0.1638,
+            "height": 0.0152
+          },
+          "rects": [
+            {
+              "x": 0.2162,
+              "y": 0.3371,
+              "width": 0.1638,
+              "height": 0.0152
+            }
+          ],
+          "target_text": "Bernoulli Percolation"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1634,
+            "y": 0.3513,
+            "width": 0.0536,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.1634,
+              "y": 0.3513,
+              "width": 0.0536,
+              "height": 0.0153
+            }
+          ],
+          "target_text": "theory"
+        },
+        "era_tier": {
+          "page_number": 1,
+          "box": {
+            "x": 0.6497,
+            "y": 0.3229,
+            "width": 0.0654,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.6497,
+              "y": 0.3229,
+              "width": 0.0654,
+              "height": 0.0153
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-kesten-theorem-pc-half",
+    "name": "Kesten's Theorem",
+    "aliases": [
+      "Harris-Kesten Theorem",
+      "Critical Probability of Square-Lattice Bond Percolation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Planar Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43"
+    ],
+    "statement_summary": "The critical probability of Bernoulli bond percolation on the two-dimensional square lattice Z^2 equals 1/2, and theta(1/2) = 0.",
+    "originators": [
+      "Harry Kesten",
+      "T. E. Harris"
+    ],
+    "year_formulated": 1980,
+    "resolution_details": "Harris (1960) proved theta(1/2) = 0. Kesten (1980) proved p_c(Z^2) = 1/2 using the Russo-Seymour-Welsh theorem and a differential inequality for rectangle crossing probabilities. Alternative proofs were later given by Bollobas and Riordan (2006) using sharp thresholds.",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Russo-Seymour-Welsh Theory for Planar FK Percolation",
+      "Sharp Threshold Inequalities (KKL and BKKKL)"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "H. Kesten, The critical probability of bond percolation on the square lattice equals 1/2, Comm. Math. Phys., 74 (1980), pp. 41-59.",
+        "authors": "H. Kesten",
+        "year": 1980,
+        "title": "The critical probability of bond percolation on the square lattice equals 1/2",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "T. E. Harris, A lower bound for the critical probability in a certain percolation process, Proc. Cambridge Philos. Soc., 56 (1960), pp. 13-20.",
+        "authors": "T. E. Harris",
+        "year": 1960,
+        "title": "A lower bound for the critical probability in a certain percolation process",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "B. Bollobas and O. Riordan, A short proof of the Harris-Kesten theorem, Bull. London Math. Soc., 38 (2006), pp. 470-484.",
+        "authors": "B. Bollobas and O. Riordan",
+        "year": 2006,
+        "title": "A short proof of the Harris-Kesten theorem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1176,
+        "y": 0.798,
+        "width": 0.7643,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.798,
+          "width": 0.7359,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.8123,
+          "width": 0.5579,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "The decade started in a firework with Kesten's Theorem [60] showing that the critical point of Bernoulli bond percolation on the square lattice Z2 is equal to 1/2.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4506,
+            "y": 0.7985,
+            "width": 0.1503,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.4506,
+              "y": 0.7985,
+              "width": 0.1503,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Kesten's Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5233,
+            "y": 0.7985,
+            "width": 0.0775,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.5233,
+              "y": 0.7985,
+              "width": 0.0775,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-sharpness-phase-transition-percolation",
+    "name": "Sharpness of the Phase Transition in Percolation",
+    "aliases": [
+      "Menshikov-Aizenman-Barsky Theorem",
+      "Exponential Decay in Subcritical Percolation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Phase Transitions",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43"
+    ],
+    "statement_summary": "For Bernoulli percolation on Z^d and any p < p_c(Z^d), there exists c > 0 depending on p and d such that the probability theta_n(p) that the origin is connected to distance n decays exponentially: theta_n(p) <= exp(-c n) for all n >= 1.",
+    "originators": [
+      "M. V. Menshikov",
+      "M. Aizenman",
+      "D. J. Barsky"
+    ],
+    "year_formulated": 1986,
+    "resolution_details": "Proved independently by Menshikov (1986) and by Aizenman and Barsky (1987). Later reproved by Duminil-Copin and Tassion (2016) and generalized to FK percolation via the OSSS inequality (arXiv:1705.03104).",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "OSSS Inequality and Sharpness for FK Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "M. V. Menshikov, Coincidence of critical points in percolation problems, Dokl. Akad. Nauk SSSR, 288 (1986), pp. 1308-1311.",
+        "authors": "M. V. Menshikov",
+        "year": 1986,
+        "title": "Coincidence of critical points in percolation problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "M. Aizenman and D. J. Barsky, Sharpness of the phase transition in percolation models, Comm. Math. Phys., 108 (1987), pp. 489-526.",
+        "authors": "M. Aizenman and D. J. Barsky",
+        "year": 1987,
+        "title": "Sharpness of the phase transition in percolation models",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "H. Duminil-Copin and V. Tassion, A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model, Communications in Mathematical Physics, 343 (2016), pp. 725-745.",
+        "authors": "H. Duminil-Copin and V. Tassion",
+        "year": 2016,
+        "title": "A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1176,
+        "y": 0.2129,
+        "width": 0.7648,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2432,
+          "y": 0.2129,
+          "width": 0.6392,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.2289,
+          "width": 0.4589,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "This result, known under the name of sharpness of the phase transition, provides a very strong control of the size of connected components.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5427,
+            "y": 0.2129,
+            "width": 0.2686,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.5427,
+              "y": 0.2129,
+              "width": 0.2686,
+              "height": 0.0167
+            },
+            {
+              "x": 0.5774,
+              "y": 0.2289,
+              "width": 0.0234,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Sharpness of the Phase Transition in Percolation"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2716,
+            "y": 0.406,
+            "width": 0.0714,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2716,
+              "y": 0.406,
+              "width": 0.0714,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.583,
+            "width": 0.0649,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.583,
+              "width": 0.0649,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.117,
+            "y": 0.1191,
+            "width": 0.7648,
+            "height": 0.1104
+          },
+          "rects": [
+            {
+              "x": 0.3241,
+              "y": 0.1191,
+              "width": 0.1264,
+              "height": 0.0167
+            },
+            {
+              "x": 0.117,
+              "y": 0.1329,
+              "width": 0.0798,
+              "height": 0.0188
+            },
+            {
+              "x": 0.5428,
+              "y": 0.1352,
+              "width": 0.1129,
+              "height": 0.0167
+            },
+            {
+              "x": 0.7951,
+              "y": 0.1352,
+              "width": 0.0867,
+              "height": 0.0167
+            },
+            {
+              "x": 0.1176,
+              "y": 0.1508,
+              "width": 0.3671,
+              "height": 0.0177
+            },
+            {
+              "x": 0.2857,
+              "y": 0.1801,
+              "width": 0.4285,
+              "height": 0.0235
+            },
+            {
+              "x": 0.1176,
+              "y": 0.2129,
+              "width": 0.0285,
+              "height": 0.0167
+            },
+            {
+              "x": 0.1912,
+              "y": 0.2129,
+              "width": 0.051,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "For Bernoulli percolation on Z^d and any p < p_c(Z^d), there exists c > 0 depending on p and d such that the probability theta_n(p) that the origin is connected to distance n decays exponentially: theta_n(p) <= exp(-c n) for all n >= 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-uniqueness-infinite-cluster",
+    "name": "Uniqueness of the Infinite Connected Component",
+    "aliases": [
+      "Burton-Keane Theorem",
+      "Aizenman-Kesten-Newman Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Ergodic Theory",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43",
+      "37A50"
+    ],
+    "statement_summary": "In the supercritical regime p > p_c(Z^d) (and more generally for a large class of translation-invariant percolation models on amenable graphs), the infinite connected component is almost surely unique. As a consequence, p -> theta(p) is continuous on (p_c(Z^d), 1].",
+    "originators": [
+      "M. Aizenman",
+      "H. Kesten",
+      "C. M. Newman",
+      "R. M. Burton",
+      "M. Keane"
+    ],
+    "year_formulated": 1987,
+    "resolution_details": "First proved for Bernoulli percolation by Aizenman, Kesten, and Newman (1987), and given a general ergodic proof by Burton and Keane (1989).",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Benjamini-Schramm p_c < p_u Conjecture"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "M. Aizenman, H. Kesten, and C. M. Newman, Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation, Comm. Math. Phys., 111 (1987), pp. 505-531.",
+        "authors": "M. Aizenman, H. Kesten, and C. M. Newman",
+        "year": 1987,
+        "title": "Uniqueness of the infinite cluster and continuity of connectivity functions for short and long range percolation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. M. Burton and M. Keane, Density and uniqueness in percolation, Comm. Math. Phys., 121 (1989), pp. 501-505.",
+        "authors": "R. M. Burton and M. Keane",
+        "year": 1989,
+        "title": "Density and uniqueness in percolation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1176,
+        "y": 0.3572,
+        "width": 0.7652,
+        "height": 0.0493
+      },
+      "rects": [
+        {
+          "x": 0.3132,
+          "y": 0.3572,
+          "width": 0.5687,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3738,
+          "width": 0.7652,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3899,
+          "width": 0.7385,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "Two years later, Burton and Keane proposed a beautiful argument [21], which probably deserves its place in The Book, showing by ergodic means that a large class of percolation models has a unique infinite connected component in the supercritical regime.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3872,
+            "y": 0.3416,
+            "width": 0.2432,
+            "height": 0.0649
+          },
+          "rects": [
+            {
+              "x": 0.4787,
+              "y": 0.3416,
+              "width": 0.0222,
+              "height": 0.0167
+            },
+            {
+              "x": 0.4121,
+              "y": 0.3738,
+              "width": 0.0381,
+              "height": 0.0167
+            },
+            {
+              "x": 0.3872,
+              "y": 0.3899,
+              "width": 0.2432,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Uniqueness of the Infinite Connected Component"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2716,
+            "y": 0.406,
+            "width": 0.0714,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2716,
+              "y": 0.406,
+              "width": 0.0714,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.516,
+            "y": 0.8509,
+            "width": 0.0598,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.516,
+              "y": 0.8509,
+              "width": 0.0598,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2975,
+            "y": 0.3255,
+            "width": 0.0482,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2975,
+              "y": 0.3255,
+              "width": 0.0482,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "1987"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-mean-field-behavior-lace-expansion",
+    "name": "Mean-Field Behavior of High-Dimensional Critical Percolation",
+    "aliases": [
+      "Lace Expansion for Percolation",
+      "Hara-Slade Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Critical Phenomena",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43",
+      "82B27"
+    ],
+    "statement_summary": "In sufficiently high dimensions, critical Bernoulli percolation on Z^d exhibits mean-field behavior (its critical exponents match the mean-field approximation), which in particular implies theta(p_c) = 0. Mean-field behavior is expected to hold for all d >= 6.",
+    "originators": [
+      "T. Hara",
+      "G. Slade"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "Proved via the lace expansion for d >= 19 by Hara and Slade (1990), and improved to d >= 11 by Fitzner and van der Hofstad (arXiv:1506.07977).",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Theta(p_c) = 0 Conjecture"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "T. Hara and G. Slade, Mean-field critical behaviour for percolation in high dimensions, Comm. Math. Phys., 128 (1990), pp. 333-391.",
+        "authors": "T. Hara and G. Slade",
+        "year": 1990,
+        "title": "Mean-field critical behaviour for percolation in high dimensions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "F. R. and van der Hofstad R., Mean-field behavior for nearest-neighbor percolation in d>10. arXiv:1506.07977.",
+        "authors": "R. Fitzner and R. van der Hofstad",
+        "year": 2015,
+        "title": "Mean-field behavior for nearest-neighbor percolation in d>10",
+        "doi_or_arxiv": "arXiv:1506.07977",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1176,
+        "y": 0.486,
+        "width": 0.7647,
+        "height": 0.0654
+      },
+      "rects": [
+        {
+          "x": 0.5169,
+          "y": 0.486,
+          "width": 0.3654,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5025,
+          "width": 0.7645,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5186,
+          "width": 0.7644,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5347,
+          "width": 0.5589,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "In dimension d >= 19, Hara and Slade [54] used a technique known under the name of lace expansion to show that critical percolation exhibits a mean-field behavior, meaning that the critical exponents describing the phase transition are matching those predicted by the so-called mean-field approximation.",
+      "fields": {
+        "entry_id": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.5347,
+            "width": 0.7585,
+            "height": 0.0488
+          },
+          "rects": [
+            {
+              "x": 0.8266,
+              "y": 0.5347,
+              "width": 0.0492,
+              "height": 0.0167
+            },
+            {
+              "x": 0.1176,
+              "y": 0.5508,
+              "width": 0.1152,
+              "height": 0.0167
+            },
+            {
+              "x": 0.839,
+              "y": 0.5508,
+              "width": 0.0371,
+              "height": 0.0167
+            },
+            {
+              "x": 0.1176,
+              "y": 0.5669,
+              "width": 0.0852,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "pr-mean-field-behavior-lace-expansion"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2716,
+            "y": 0.406,
+            "width": 0.0714,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2716,
+              "y": 0.406,
+              "width": 0.0714,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1176,
+            "y": 0.583,
+            "width": 0.0649,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.583,
+              "width": 0.0649,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-theta-pc-zero-conjecture",
+    "name": "Theta(p_c) = 0 Conjecture",
+    "aliases": [
+      "Continuity of Critical Percolation in Z^d",
+      "Conjecture 1 (Duminil-Copin 2017)"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Critical Phenomena",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43"
+    ],
+    "statement_summary": "Show that theta(p_c) = 0 for Bernoulli bond percolation on Z^d for every d >= 3, i.e., there is almost surely no infinite connected component at criticality.",
+    "originators": [
+      "Harry Kesten"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Proved for d = 2 (Harris 1960; Kesten 1980) and for d >= 11 via the lace expansion (Hara-Slade 1990; Fitzner-van der Hofstad 2015). Barsky, Grimmett, and Newman (1991) proved no infinite cluster at p_c in the half-space N x Z^{d-1}. The conjecture remains open for 3 <= d <= 10.",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Kesten's Theorem",
+      "Mean-Field Behavior of High-Dimensional Critical Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "H. Kesten, Percolation theory for mathematicians, Birkhauser Boston, Progress in Probability and Statistics, vol. 2 (1982).",
+        "authors": "H. Kesten",
+        "year": 1982,
+        "title": "Percolation theory for mathematicians",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "D. J. Barsky, G. R. Grimmett, and C. M. Newman, Percolation in half-spaces: equality of critical densities and continuity of the percolation probability, Probab. Theory Related Fields, 90 (1991), pp. 111-148.",
+        "authors": "D. J. Barsky, G. R. Grimmett, and C. M. Newman",
+        "year": 1991,
+        "title": "Percolation in half-spaces: equality of critical densities and continuity of the percolation probability",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6902,
+        "width": 0.468,
+        "height": 0.0235
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.6902,
+          "width": 0.468,
+          "height": 0.0235
+        }
+      ],
+      "target_text": "Conjecture 1 Show that theta(pc) = 0 on Zd for every d >= 3.",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4337,
+            "y": 0.7205,
+            "width": 0.1819,
+            "height": 0.0235
+          },
+          "rects": [
+            {
+              "x": 0.4337,
+              "y": 0.7205,
+              "width": 0.1819,
+              "height": 0.0235
+            }
+          ],
+          "target_text": "Theta(p_c) = 0 Conjecture"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1581,
+            "y": 0.7241,
+            "width": 0.0932,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.1581,
+              "y": 0.7241,
+              "width": 0.0932,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-pc-less-than-pu-conjecture",
+    "name": "Benjamini-Schramm p_c < p_u Conjecture",
+    "aliases": [
+      "Uniqueness Phase Conjecture",
+      "Conjecture 2 (Benjamini-Schramm)"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation on Groups",
+      "Geometric Group Theory",
+      "math.PR",
+      "math.GR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "20F65",
+      "43A07"
+    ],
+    "statement_summary": "For a Cayley graph G of a finitely generated infinite group Gamma, let p_u(G) be the smallest p such that there is almost surely a unique infinite connected component. The conjecture states that p_c(G) < p_u(G) if and only if Gamma is non-amenable.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Open in general. Pak and Smirnova-Nagnibeda (2000) proved that every non-amenable group admits a multi-system of generators whose Cayley graph satisfies p_c < p_u.",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Uniqueness of the Infinite Connected Component"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "I. Benjamini and O. Schramm, Percolation beyond Zd, many questions and a few answers, Electron. Comm. Probab., 1 (1996), pp. no. 8, 71-82.",
+        "authors": "I. Benjamini and O. Schramm",
+        "year": 1996,
+        "title": "Percolation beyond Zd, many questions and a few answers",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "I. Pak and T. Smirnova-Nagnibeda, On non-uniqueness of percolation on nonamenable Cayley graphs, C. R. Acad. Sci. Paris, 330 (2000), pp. 495-500.",
+        "authors": "I. Pak and T. Smirnova-Nagnibeda",
+        "year": 2000,
+        "title": "On non-uniqueness of percolation on nonamenable Cayley graphs",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1171,
+        "y": 0.569,
+        "width": 0.759,
+        "height": 0.0526
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.569,
+          "width": 0.7586,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1171,
+          "y": 0.5851,
+          "width": 0.1811,
+          "height": 0.0177
+        },
+        {
+          "x": 0.3338,
+          "y": 0.598,
+          "width": 0.3318,
+          "height": 0.0235
+        }
+      ],
+      "target_text": "Conjecture 2 (Benjamini-Schramm) Consider a Cayley graph G of a finitely generated (infinite) group G. Then pc(G) < pu(G) <=> G is non-amenable.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2424,
+            "y": 0.569,
+            "width": 0.2134,
+            "height": 0.0526
+          },
+          "rects": [
+            {
+              "x": 0.2424,
+              "y": 0.569,
+              "width": 0.2088,
+              "height": 0.0177
+            },
+            {
+              "x": 0.3338,
+              "y": 0.598,
+              "width": 0.1219,
+              "height": 0.0235
+            }
+          ],
+          "target_text": "Benjamini-Schramm p_c < p_u Conjecture"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1176,
+            "y": 0.5696,
+            "width": 0.1071,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.5696,
+              "width": 0.1071,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-cardys-formula-smirnov-theorem",
+    "name": "Cardy's Formula and Smirnov's Theorem",
+    "aliases": [
+      "Conformal Invariance of Critical Planar Site Percolation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Conformal Invariance",
+      "Discrete Complex Analysis",
+      "Percolation Theory",
+      "math.PR",
+      "math.CV"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43",
+      "30C35"
+    ],
+    "statement_summary": "The scaling limit of crossing probabilities in rectangles (and conformal domains) for critical site percolation on the triangular lattice is conformally invariant and given explicitly by Cardy's formula.",
+    "originators": [
+      "John Cardy",
+      "Stanislav Smirnov"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Conjectured numerically by Langlands, Pouliot, and Saint-Aubin (1994, citing Aizenman) and formulated explicitly by Cardy (1992). Rigorously proved for critical site percolation on the triangular lattice by Smirnov (2001) using discrete complex analysis.",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Schramm-Loewner Evolution and Conformal Loop Ensemble",
+      "Conformal Invariance of the Critical 2D Ising Model"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "J. L. Cardy, Critical percolation in finite geometries, J. Phys. A, 25 (1992), pp. L201-L206.",
+        "authors": "J. L. Cardy",
+        "year": 1992,
+        "title": "Critical percolation in finite geometries",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. Smirnov, Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits, C. R. Acad. Sci. Paris Ser. I Math., 333 (2001), pp. 239-244.",
+        "authors": "S. Smirnov",
+        "year": 2001,
+        "title": "Critical percolation in the plane: conformal invariance, Cardy's formula, scaling limits",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. Langlands, P. Pouliot, and Y. Saint-Aubin, Conformal invariance in two-dimensional percolation, Bull. Amer. Math. Soc. (N.S.), 30 (1994), pp. 1-61.",
+        "authors": "R. Langlands, P. Pouliot, and Y. Saint-Aubin",
+        "year": 1994,
+        "title": "Conformal invariance in two-dimensional percolation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6968,
+        "width": 0.7651,
+        "height": 0.0493
+      },
+      "rects": [
+        {
+          "x": 0.4945,
+          "y": 0.6968,
+          "width": 0.3873,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7133,
+          "width": 0.7651,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7294,
+          "width": 0.372,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "In 2001, Smirnov [78] proved Cardy's formula for critical site percolation on the triangular lattice, hence rigorously providing a concrete example of a conformally invariant property of the model.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.7224,
+            "y": 0.6972,
+            "width": 0.1332,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.7224,
+              "y": 0.6972,
+              "width": 0.1332,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Cardy's Formula and Smirnov's Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.367,
+            "y": 0.4293,
+            "width": 0.0765,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.367,
+              "y": 0.4293,
+              "width": 0.0765,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6649,
+            "y": 0.6972,
+            "width": 0.0598,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.6649,
+              "y": 0.6972,
+              "width": 0.0598,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.7271,
+            "y": 0.5846,
+            "width": 0.0482,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.7271,
+              "y": 0.5846,
+              "width": 0.0482,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "1992"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-schramm-loewner-evolution",
+    "name": "Schramm-Loewner Evolution and Conformal Loop Ensemble",
+    "aliases": [
+      "SLE",
+      "CLE",
+      "Full Scaling Limit of Critical Site Percolation"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Stochastic Loewner Evolution",
+      "Conformal Invariance",
+      "Complex Analysis",
+      "math.PR",
+      "math.CV"
+    ],
+    "msc2020_codes": [
+      "60J67",
+      "60K35",
+      "30C35"
+    ],
+    "statement_summary": "A family of conformally invariant random planar curves (SLE) constructed via Loewner's differential equation to describe the scaling limits of interfaces in two-dimensional critical lattice models. Together with Smirnov's theorem, Camia and Newman obtained the full loop ensemble scaling limit of critical site percolation on the triangular lattice, and Benoist-Hongler identified the scaling limit of critical Ising interfaces as CLE(3).",
+    "originators": [
+      "Oded Schramm"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Introduced by Oded Schramm (2000). Full scaling limit of site percolation obtained by Camia and Newman (2006); Ising interfaces proved to converge to SLE (Chelkak et al. 2014) and CLE(3) (Benoist-Hongler, arXiv:1604.06975).",
+    "related_entries": [
+      "Cardy's Formula and Smirnov's Theorem",
+      "Conformal Invariance of the Critical 2D Ising Model",
+      "Bernoulli Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "O. Schramm, Scaling limits of loop-erased random walks and uniform spanning trees, Israel J. Math., 118 (2000), pp. 221-288.",
+        "authors": "O. Schramm",
+        "year": 2000,
+        "title": "Scaling limits of loop-erased random walks and uniform spanning trees",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. Camia and C. Newman, Two-dimensional critical percolation: the full scaling limit, Comm. Math. Phys., 268(1) (2006), pp. 1-38.",
+        "authors": "F. Camia and C. Newman",
+        "year": 2006,
+        "title": "Two-dimensional critical percolation: the full scaling limit",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "S. Benoist and C. Hongler, The scaling limit of critical ising interfaces is CLE(3), arXiv:1604.06975.",
+        "authors": "S. Benoist and C. Hongler",
+        "year": 2016,
+        "title": "The scaling limit of critical ising interfaces is CLE(3)",
+        "doi_or_arxiv": "arXiv:1604.06975",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1176,
+        "y": 0.7451,
+        "width": 0.7587,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.2397,
+          "y": 0.7451,
+          "width": 0.6366,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7616,
+          "width": 0.7158,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "In 2000, Schramm [76] introduced a random process, now called the Schramm-Loewner Evolution, describing the behavior of interfaces between open and closed sites.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1808,
+            "y": 0.4454,
+            "width": 0.0578,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.1808,
+              "y": 0.4454,
+              "width": 0.0578,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theory"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2631,
+            "y": 0.7455,
+            "width": 0.0482,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2631,
+              "y": 0.7455,
+              "width": 0.0482,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "2000"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-dynamical-percolation-noise-sensitivity",
+    "name": "Dynamical Percolation and Noise Sensitivity",
+    "aliases": [
+      "Exceptional Times of Dynamical Percolation"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Discrete Fourier Analysis",
+      "Noise Sensitivity",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "42C10",
+      "82B43"
+    ],
+    "statement_summary": "A time-evolving version of Bernoulli percolation in which each edge is independently resampled at exponential rate 1. Studying its Fourier spectrum led to the theory of noise sensitivity of planar percolation and the proof that the set of exceptional times at which an infinite cluster exists at criticality in 2D has Hausdorff dimension 31/36.",
+    "originators": [
+      "O. Haggstrom",
+      "Y. Peres",
+      "J. Steif",
+      "I. Benjamini",
+      "G. Kalai",
+      "O. Schramm"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Dynamical percolation introduced by Haggstrom, Peres, and Steif (1997); Fourier spectrum and noise sensitivity initiated by Benjamini, Kalai, and Schramm (1999); scaling limits and Hausdorff dimension 31/36 proved by Garban, Pete, and Schramm (2011, 2013, 2017).",
+    "related_entries": [
+      "Bernoulli Percolation",
+      "Sharp Threshold Inequalities (KKL and BKKKL)"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "O. Haggstrom, Y. Peres, and J. Steif, Dynamical percolation, Ann. Inst. H. Poincare Probab. Statist., 33 (1997), pp. 497-528.",
+        "authors": "O. Haggstrom, Y. Peres, and J. Steif",
+        "year": 1997,
+        "title": "Dynamical percolation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "I. Benjamini, G. Kalai, and O. Schramm, Noise sensitivity of Boolean functions and applications to percolation, Inst. Hautes Etudes Sci. Publ. Math., (1999), pp. 5-43.",
+        "authors": "I. Benjamini, G. Kalai, and O. Schramm",
+        "year": 1999,
+        "title": "Noise sensitivity of Boolean functions and applications to percolation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Garban, G. Pete, and O. Schramm, The scaling limits of near-critical and dynamical percolation, Journal of European Math Society, (2017).",
+        "authors": "C. Garban, G. Pete, and O. Schramm",
+        "year": 2017,
+        "title": "The scaling limits of near-critical and dynamical percolation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1176,
+        "y": 0.5157,
+        "width": 0.7643,
+        "height": 0.0649
+      },
+      "rects": [
+        {
+          "x": 0.3023,
+          "y": 0.5157,
+          "width": 0.5796,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5318,
+          "width": 0.7643,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5479,
+          "width": 0.7643,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.564,
+          "width": 0.1448,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "These works combine the finest results on planar Bernoulli percolation and provide a precise description of the behavior of the model, in particular proving that the Hausdorff dimension of the set of times at which there exists an infinite connected component is equal to 31/36.",
+      "fields": {
+        "entry_id": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5452,
+            "y": 0.4996,
+            "width": 0.1318,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.5452,
+              "y": 0.4996,
+              "width": 0.1318,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "pr-dynamical-percolation-noise-sensitivity"
+        },
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1398,
+            "y": 0.387,
+            "width": 0.4535,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.1398,
+              "y": 0.387,
+              "width": 0.1321,
+              "height": 0.0167
+            },
+            {
+              "x": 0.4589,
+              "y": 0.387,
+              "width": 0.1344,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Dynamical Percolation and Noise Sensitivity"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.6044,
+            "y": 0.1191,
+            "width": 0.0613,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.6044,
+              "y": 0.1191,
+              "width": 0.0613,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-fortuin-kasteleyn-percolation",
+    "name": "Fortuin-Kasteleyn Percolation",
+    "aliases": [
+      "Random-Cluster Model",
+      "FK Percolation",
+      "Edwards-Sokal Coupling"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Statistical Mechanics",
+      "Lattice Models",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B20",
+      "82B43"
+    ],
+    "statement_summary": "A dependent bond percolation model on a finite graph G with edge-weight p in [0, 1] and cluster-weight q > 0 assigning probability proportional to p^{|omega|}(1-p)^{|E|-|omega|} q^{k(omega)}, where k(omega) is the number of connected components. For q = 1 it reduces to Bernoulli percolation; for integer q >= 2 it couples to the q-state Potts model via the Edwards-Sokal coupling.",
+    "originators": [
+      "C. M. Fortuin",
+      "P. W. Kasteleyn"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Introduced by Fortuin and Kasteleyn (1972) as a unification of statistical physics models satisfying series/parallel laws.",
+    "related_entries": [
+      "Potts Model",
+      "Ising Model",
+      "Bernoulli Percolation",
+      "Critical Point of Planar FK Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "C. M. Fortuin and P. W. Kasteleyn, On the random-cluster model. I. Introduction and relation to other models, Physica, 57 (1972), pp. 536-564.",
+        "authors": "C. M. Fortuin and P. W. Kasteleyn",
+        "year": 1972,
+        "title": "On the random-cluster model. I. Introduction and relation to other models",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "G. R. Grimmett, The random-cluster model, Grundlehren der Mathematischen Wissenschaften, vol. 333 (2006).",
+        "authors": "G. R. Grimmett",
+        "year": 2006,
+        "title": "The random-cluster model",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1176,
+        "y": 0.3523,
+        "width": 0.7643,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.3523,
+          "width": 0.7358,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3689,
+          "width": 0.7643,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "FK percolation was introduced by Fortuin and Kasteleyn in [44] as a unification of different models of statistical physics satisfying series/parallel laws when modifying the underlying graph.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1648,
+            "y": 0.3206,
+            "width": 0.7179,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.733,
+              "y": 0.3206,
+              "width": 0.1497,
+              "height": 0.0166
+            },
+            {
+              "x": 0.1648,
+              "y": 0.3367,
+              "width": 0.0971,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Fortuin-Kasteleyn Percolation"
+        },
+        "resolution_details": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3528,
+            "width": 0.6935,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.307,
+              "y": 0.3528,
+              "width": 0.5042,
+              "height": 0.0167
+            },
+            {
+              "x": 0.1176,
+              "y": 0.3689,
+              "width": 0.459,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Introduced by Fortuin and Kasteleyn (1972) as a unification of statistical physics models satisfying series/parallel laws."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-loop-on-model",
+    "name": "Loop O(n) Model",
+    "aliases": [
+      "O(n) Loop Model"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Loop Models",
+      "Discrete Complex Analysis",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "82B20",
+      "82B41",
+      "60K35"
+    ],
+    "statement_summary": "A probability measure on even subgraphs (collections of disjoint loops) of a finite hexagonal lattice with edge-weight x > 0 and loop-weight n >= 0, assigning weight proportional to x^{|eta|} n^{l(eta)}. Nienhuis (1982) predicted a phase transition at x_c(n) = 1 / sqrt(2 + sqrt(2 - n)) for n in [0, 2].",
+    "originators": [
+      "E. Domany",
+      "D. Mukamel",
+      "B. Nienhuis",
+      "A. Schwimmer"
+    ],
+    "year_formulated": 1981,
+    "resolution_details": "For n = 0 (self-avoiding walks), Duminil-Copin and Smirnov (2012) proved the connective constant equals sqrt(2 + sqrt(2)). For n in [1, 2], Duminil-Copin, Glazman, Peled, and Spinka (arXiv:1707.09335) proved macroscopic loops at x_c(n).",
+    "related_entries": [
+      "Connective Constant of the Hexagonal Lattice",
+      "Ising Model",
+      "Fortuin-Kasteleyn Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "E. Domany, D. Mukamel, B. Nienhuis, and A. Schwimmer, Duality relations and equivalences for models with O(n) and cubic symmetry, Nuclear Physics B, 190 (1981), pp. 279-287.",
+        "authors": "E. Domany, D. Mukamel, B. Nienhuis, and A. Schwimmer",
+        "year": 1981,
+        "title": "Duality relations and equivalences for models with O(n) and cubic symmetry",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "B. Nienhuis, Exact Critical Point and Critical Exponents of O(n) Models in Two Dimensions, Physical Review Letters, 49 (1982), pp. 1062-1065.",
+        "authors": "B. Nienhuis",
+        "year": 1982,
+        "title": "Exact Critical Point and Critical Exponents of O(n) Models in Two Dimensions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "H. Duminil-Copin, A. Glazman, R. Peled, and Y. Spinka, Macroscopic loops in the loop O(n) model at Nienhuis' critical point. arXiv:1707.09335.",
+        "authors": "H. Duminil-Copin, A. Glazman, R. Peled, and Y. Spinka",
+        "year": 2017,
+        "title": "Macroscopic loops in the loop O(n) model at Nienhuis' critical point",
+        "doi_or_arxiv": "arXiv:1707.09335",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1176,
+        "y": 0.5593,
+        "width": 0.7648,
+        "height": 0.0488
+      },
+      "rects": [
+        {
+          "x": 0.5233,
+          "y": 0.5593,
+          "width": 0.3589,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5718,
+          "width": 0.7648,
+          "height": 0.0235
+        },
+        {
+          "x": 0.1176,
+          "y": 0.5915,
+          "width": 0.1445,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "This loop model was generalized by Nienhuis et al [28] to give the loop O(n) model depending on two parameters, an edge-weight x > 0 and a loop-weight n >= 0.",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2832,
+            "y": 0.5718,
+            "width": 0.1391,
+            "height": 0.0235
+          },
+          "rects": [
+            {
+              "x": 0.2832,
+              "y": 0.5718,
+              "width": 0.1391,
+              "height": 0.0235
+            }
+          ],
+          "target_text": "Loop O(n) Model"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.176,
+            "y": 0.8688,
+            "width": 0.0578,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.176,
+              "y": 0.8688,
+              "width": 0.0578,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-sharp-thresholds-bkkkl",
+    "name": "Sharp Threshold Inequalities (KKL and BKKKL)",
+    "aliases": [
+      "KKL Theorem",
+      "BKKKL Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Discrete Fourier Analysis",
+      "Concentration Inequalities",
+      "Combinatorics",
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "06E30",
+      "60E15",
+      "05C80"
+    ],
+    "statement_summary": "For any increasing boolean function f on a product space {0, 1}^E with parameter p, its variance is bounded by c(p) times the sum over e of Cov_p[f, omega(e)] / log(1 / Cov_p[f, omega(e)]). Combined with Russo's differential formula, this yields sharp threshold behavior for crossing probabilities and generalizes to monotonic measures such as FK percolation.",
+    "originators": [
+      "J. Kahn",
+      "G. Kalai",
+      "N. Linial",
+      "J. Bourgain",
+      "Y. Katznelson"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "KKL (1988) proved the uniform p=1/2 case using the Bonami-Beckner inequality; BKKKL (1992) extended to product spaces [0,1]^n (see also Talagrand 1994); Graham and Grimmett (2006) generalized to monotonic measures including FK percolation.",
+    "related_entries": [
+      "Kesten's Theorem",
+      "OSSS Inequality and Sharpness for FK Percolation",
+      "Dynamical Percolation and Noise Sensitivity"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "J. Kahn, G. Kalai, and N. Linial, The influence of variables on boolean functions, in 29th Annual Symposium on Foundations of Computer Science, (1988), pp. 68-80.",
+        "authors": "J. Kahn, G. Kalai, and N. Linial",
+        "year": 1988,
+        "title": "The influence of variables on boolean functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. Bourgain, J. Kahn, G. Kalai, Y. Katznelson, and N. Linial, The influence of variables in product spaces, Israel J. Math., 77 (1992), pp. 55-64.",
+        "authors": "J. Bourgain, J. Kahn, G. Kalai, Y. Katznelson, and N. Linial",
+        "year": 1992,
+        "title": "The influence of variables in product spaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "B. T. Graham and G. R. Grimmett, Influence and sharp-threshold theorems for monotonic measures, Ann. Probab., 34 (2006), pp. 1726-1745.",
+        "authors": "B. T. Graham and G. R. Grimmett",
+        "year": 2006,
+        "title": "Influence and sharp-threshold theorems for monotonic measures",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1176,
+        "y": 0.3192,
+        "width": 0.7656,
+        "height": 0.05
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.3192,
+          "width": 0.7358,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3317,
+          "width": 0.7656,
+          "height": 0.0235
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3509,
+          "width": 0.5398,
+          "height": 0.0183
+        }
+      ],
+      "target_text": "Historically, the general theory of sharp thresholds for discrete product spaces was developed by Kahn, Kalai and Linial in [58] in the case of the uniform measure on {0, 1}n, i.e. in the case of Pp with p = 1/2 (see also an earlier non-quantitative version by [75]).",
+      "fields": {
+        "status": {
+          "page_number": 10,
+          "box": {
+            "x": 0.4873,
+            "y": 0.0869,
+            "width": 0.0598,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.4873,
+              "y": 0.0869,
+              "width": 0.0598,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-rsw-theory-fk-percolation",
+    "name": "Russo-Seymour-Welsh Theory for Planar FK Percolation",
+    "aliases": [
+      "RSW Theory",
+      "Theorem 3.1 (Duminil-Copin 2017)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Percolation Theory",
+      "Dependent Percolation",
+      "Planar Probability",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43"
+    ],
+    "statement_summary": "For planar FK percolation with cluster-weight q >= 1, rectangle crossing probabilities of different aspect ratios are bounded in terms of square crossing probabilities uniformly in scale n: for any rho > 0 and epsilon > 0, there exists C = C(rho, epsilon, q) > 0 such that H_{n,n}^C <= H_{rho n, n} <= 1 - (1 - H_{n,n})^C for all p in [epsilon, 1 - epsilon].",
+    "originators": [
+      "L. Russo",
+      "P. D. Seymour",
+      "D. J. A. Welsh"
+    ],
+    "year_formulated": 1978,
+    "resolution_details": "Originally proved for Bernoulli percolation by Russo (1978) and Seymour-Welsh (1978). Extended to planar FK percolation with q >= 1 by Beffara and Duminil-Copin (2012), yielding exponential decay for p < p_c (Theorem 3.2).",
+    "related_entries": [
+      "Fortuin-Kasteleyn Percolation",
+      "Kesten's Theorem",
+      "Critical Point of Planar FK Percolation"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "L. Russo, A note on percolation, Z. Wahrscheinlichkeitstheorie und Verw. Gebiete, 43 (1978), pp. 39-48.",
+        "authors": "L. Russo",
+        "year": 1978,
+        "title": "A note on percolation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. D. Seymour and D. J. A. Welsh, Percolation probabilities on the square lattice, Ann. Discrete Math., 3 (1978), pp. 227-245.",
+        "authors": "P. D. Seymour and D. J. A. Welsh",
+        "year": 1978,
+        "title": "Percolation probabilities on the square lattice",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "V. Beffara and H. Duminil-Copin, The self-dual point of the two-dimensional random-cluster model is critical for q >= 1, Probab. Theory Related Fields, 153 (2012), pp. 511-542.",
+        "authors": "V. Beffara and H. Duminil-Copin",
+        "year": 2012,
+        "title": "The self-dual point of the two-dimensional random-cluster model is critical for q >= 1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1176,
+        "y": 0.6835,
+        "width": 0.7643,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.6835,
+          "width": 0.7359,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7,
+          "width": 0.0613,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "The first one is a result due to Russo [74] and Seymour-Welsh [77], today known as the RSW theory.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2182,
+            "y": 0.7,
+            "width": 0.0715,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.2182,
+              "y": 0.7,
+              "width": 0.0715,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.5122,
+            "y": 0.2043,
+            "width": 0.0598,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.5122,
+              "y": 0.2043,
+              "width": 0.0598,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-osss-inequality-fk-sharpness",
+    "name": "OSSS Inequality and Sharpness for FK Percolation",
+    "aliases": [
+      "Theorem 3.3 (Duminil-Copin-Raoufi-Tassion)",
+      "Sharp Phase Transition via Decision Trees"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Randomized Algorithms",
+      "Concentration Inequalities",
+      "math.PR",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B43",
+      "68W20"
+    ],
+    "statement_summary": "The OSSS inequality bounds the variance of an increasing boolean function by twice the sum of revealment probabilities times covariances for any randomized decision tree algorithm. Extending OSSS beyond product spaces proves sharpness of the phase transition for FK percolation on Z^d for all q >= 1 and d >= 2: for every p < p_c, theta_n(p, q) <= exp(-c n).",
+    "originators": [
+      "R. O'Donnell",
+      "M. Saks",
+      "O. Schramm",
+      "R. Servedio",
+      "H. Duminil-Copin",
+      "A. Raoufi",
+      "V. Tassion"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "OSSS inequality introduced in FOCS 2005. Extended to FK percolation and used to prove Theorem 3.3 by Duminil-Copin, Raoufi, and Tassion (arXiv:1705.03104).",
+    "related_entries": [
+      "Fortuin-Kasteleyn Percolation",
+      "Sharpness of the Phase Transition in Percolation",
+      "Sharp Threshold Inequalities (KKL and BKKKL)"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "R. O'Donnell, M. Saks, O. Schramm, and R. Servedio, Every decision tree has an influential variable, FOCS, (2005).",
+        "authors": "R. O'Donnell, M. Saks, O. Schramm, and R. Servedio",
+        "year": 2005,
+        "title": "Every decision tree has an influential variable",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. Duminil-Copin, A. Raoufi, and V. Tassion, Sharp phase transition for the random-cluster and Potts models via decision trees. arXiv:1705.03104.",
+        "authors": "H. Duminil-Copin, A. Raoufi, and V. Tassion",
+        "year": 2017,
+        "title": "Sharp phase transition for the random-cluster and Potts models via decision trees",
+        "doi_or_arxiv": "arXiv:1705.03104",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1176,
+        "y": 0.2967,
+        "width": 0.7644,
+        "height": 0.0488
+      },
+      "rects": [
+        {
+          "x": 0.146,
+          "y": 0.2967,
+          "width": 0.7358,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3123,
+          "width": 0.7644,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3289,
+          "width": 0.7147,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "The OSSS inequality, originally introduced by O'Donnell, Saks, Schramm and Servedio in [67] as a step toward a conjecture of Yao [86], relates the variance of a boolean function to the influence and the computational complexity of a randomized algorithm for this function.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1176,
+            "y": 0.8626,
+            "width": 0.0885,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.8626,
+              "width": 0.0885,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-self-dual-critical-point-planar-fk",
+    "name": "Critical Point of Planar FK Percolation",
+    "aliases": [
+      "Theorem 4.1 (Beffara-Duminil-Copin)",
+      "Self-Dual Point of 2D Random-Cluster Model"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Planar Probability",
+      "Statistical Mechanics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B20",
+      "82B43"
+    ],
+    "statement_summary": "The critical point of Fortuin-Kasteleyn percolation on the square lattice Z^2 with cluster-weight q >= 1 equals the self-dual point p_sd(q) = sqrt(q) / (1 + sqrt(q)).",
+    "originators": [
+      "Vincent Beffara",
+      "Hugo Duminil-Copin"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved using duality together with RSW bounds and sharp thresholds in Beffara and Duminil-Copin (2012). An alternative proof using parafermionic observables was also given for q >= 4 and extended to q in [1, 4] by Mukoseeva and Smirnova.",
+    "related_entries": [
+      "Fortuin-Kasteleyn Percolation",
+      "Russo-Seymour-Welsh Theory for Planar FK Percolation",
+      "Critical Temperature of the 2D Square-Lattice Potts Model"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "V. Beffara and H. Duminil-Copin, The self-dual point of the two-dimensional random-cluster model is critical for q >= 1, Probab. Theory Related Fields, 153 (2012), pp. 511-542.",
+        "authors": "V. Beffara and H. Duminil-Copin",
+        "year": 2012,
+        "title": "The self-dual point of the two-dimensional random-cluster model is critical for q >= 1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1176,
+        "y": 0.337,
+        "width": 0.7651,
+        "height": 0.0349
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.337,
+          "width": 0.7651,
+          "height": 0.0177
+        },
+        {
+          "x": 0.3967,
+          "y": 0.3419,
+          "width": 0.1129,
+          "height": 0.03
+        },
+        {
+          "x": 0.1176,
+          "y": 0.3536,
+          "width": 0.2799,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Theorem 4.1 ([8]) The critical point of FK percolation on the square lattice with cluster-weight q >= 1 is equal to the self-dual point sqrt(q)/(1 + sqrt(q)).",
+      "fields": {
+        "name": {
+          "page_number": 14,
+          "box": {
+            "x": 0.3233,
+            "y": 0.3375,
+            "width": 0.2471,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.3233,
+              "y": 0.3375,
+              "width": 0.2471,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Critical Point of Planar FK Percolation"
+        },
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.1176,
+            "y": 0.3378,
+            "width": 0.0885,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.3378,
+              "width": 0.0885,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-connective-constant-hexagonal-lattice",
+    "name": "Connective Constant of the Hexagonal Lattice",
+    "aliases": [
+      "Duminil-Copin-Smirnov Theorem on Self-Avoiding Walks"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Self-Avoiding Walks",
+      "Combinatorics",
+      "Discrete Complex Analysis",
+      "math.PR",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "82B41",
+      "05C38",
+      "60K35"
+    ],
+    "statement_summary": "The connective constant mu_c = lim_{n -> infinity} (#{self-avoiding walks of length n from the origin})^{1/n} of the hexagonal (honeycomb) lattice equals sqrt(2 + sqrt(2)).",
+    "originators": [
+      "Hugo Duminil-Copin",
+      "Stanislav Smirnov"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved using the parafermionic observable for the loop O(n) model at n = 0 in Annals of Mathematics (2012).",
+    "related_entries": [
+      "Loop O(n) Model"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "H. Duminil-Copin and S. Smirnov, The connective constant of the honeycomb lattice equals sqrt(2 + sqrt(2)), Ann. of Math. (2), 175 (2012), pp. 1653-1665.",
+        "authors": "H. Duminil-Copin and S. Smirnov",
+        "year": 2012,
+        "title": "The connective constant of the honeycomb lattice equals sqrt(2 + sqrt(2))",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.117,
+        "y": 0.694,
+        "width": 0.7655,
+        "height": 0.0499
+      },
+      "rects": [
+        {
+          "x": 0.4261,
+          "y": 0.694,
+          "width": 0.456,
+          "height": 0.0177
+        },
+        {
+          "x": 0.117,
+          "y": 0.7105,
+          "width": 0.7655,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1176,
+          "y": 0.7262,
+          "width": 0.3054,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "For n = 0 (in this case there is no loop configuration and just one self-avoiding path), the parafermionic observable was used to show that the connective constant of the hexagonal lattice [41]",
+      "fields": {
+        "entry_id": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1176,
+            "y": 0.7105,
+            "width": 0.7648,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7944,
+              "y": 0.7105,
+              "width": 0.0881,
+              "height": 0.0166
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7266,
+              "width": 0.266,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "pr-connective-constant-hexagonal-lattice"
+        },
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1176,
+            "y": 0.7105,
+            "width": 0.7648,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7944,
+              "y": 0.7105,
+              "width": 0.0881,
+              "height": 0.0166
+            },
+            {
+              "x": 0.1176,
+              "y": 0.7266,
+              "width": 0.266,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "Connective Constant of the Hexagonal Lattice"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.5894,
+            "y": 0.1513,
+            "width": 0.0765,
+            "height": 0.0167
+          },
+          "rects": [
+            {
+              "x": 0.5894,
+              "y": 0.1513,
+              "width": 0.0765,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-continuous-discontinuous-dichotomy-planar-fk",
+    "name": "Continuous/Discontinuous Dichotomy for Planar FK Percolation",
+    "aliases": [
+      "Theorem 5.1 (Duminil-Copin-Sidoravicius-Tassion)",
+      "Baxter's Conjecture on Planar FK Percolation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Phase Transitions",
+      "Six-Vertex Model",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B20",
+      "82B23"
+    ],
+    "statement_summary": "For planar FK percolation with any q >= 1, either the weak mixing property (wMix) holds\u2014in which case the phase transition is continuous, theta_n(p_c, q) decays polynomially, and crossing probabilities stay bounded away from 0 and 1 uniformly in boundary conditions\u2014or (wMix) fails\u2014in which case the phase transition is discontinuous and theta_n(p_c, q) decays exponentially. This dichotomy is resolved at q_c(2) = 4: continuous for 1 <= q <= 4 and discontinuous for q > 4.",
+    "originators": [
+      "R. J. Baxter",
+      "H. Duminil-Copin",
+      "V. Sidoravicius",
+      "V. Tassion",
+      "M. Gagnebin",
+      "M. Harel",
+      "I. Manolescu"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": "Conjectured by Baxter (1973). Dichotomy and continuity for 1 <= q <= 4 proved via renormalization of crossing probabilities and parafermionic observables in Duminil-Copin, Sidoravicius, and Tassion (2017); discontinuity for q > 4 proved via the six-vertex model transfer matrix in Duminil-Copin, Gagnebin, Harel, Manolescu, and Tassion (arXiv:1611.09877).",
+    "related_entries": [
+      "Fortuin-Kasteleyn Percolation",
+      "Continuity Dichotomy for the 2D Potts Model",
+      "Conjecture that q_c(d) = 2 for d >= 3"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "R. J. Baxter, Potts model at the critical temperature, Journal of Physics C: Solid State Physics, 6 (1973), p. L445.",
+        "authors": "R. J. Baxter",
+        "year": 1973,
+        "title": "Potts model at the critical temperature",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. Duminil-Copin, V. Sidoravicius, and V. Tassion, Continuity of the phase transition for planar random-cluster and Potts models with 1 <= q <= 4, Communications in Mathematical Physics, 349 (2017), pp. 47-107.",
+        "authors": "H. Duminil-Copin, V. Sidoravicius, and V. Tassion",
+        "year": 2017,
+        "title": "Continuity of the phase transition for planar random-cluster and Potts models with 1 <= q <= 4",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, and V. Tassion, Discontinuity of the phase transition for the planar random-cluster and Potts models with q > 4, arXiv:1611.09877.",
+        "authors": "H. Duminil-Copin, M. Gagnebin, M. Harel, I. Manolescu, and V. Tassion",
+        "year": 2016,
+        "title": "Discontinuity of the phase transition for the planar random-cluster and Potts models with q > 4",
+        "doi_or_arxiv": "arXiv:1611.09877",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1176,
+        "y": 0.791,
+        "width": 0.6424,
+        "height": 0.0435
+      },
+      "rects": [
+        {
+          "x": 0.1176,
+          "y": 0.791,
+          "width": 0.6424,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1634,
+          "y": 0.8168,
+          "width": 0.2099,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 5.1 (The continuous/discontinuous dichotomy) For any q >= 1, either (wMix) is satisfied.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.1176,
+            "y": 0.7918,
+            "width": 0.0885,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.1176,
+              "y": 0.7918,
+              "width": 0.0885,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-qc-d-equals-2-conjecture",
+    "name": "Conjecture that q_c(d) = 2 for d >= 3",
+    "aliases": [
+      "Critical Cluster Weight in Higher Dimensions"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Dependent Percolation",
+      "Phase Transitions",
+      "Statistical Mechanics",
+      "math.PR",
+      "math-ph"
+    ],
+    "msc2020_codes": [
+      "60K35",
+      "82B20",
+      "82B43"
+    ],
+    "statement_summary": "For FK percolation (random-cluster model) on Z^d with d >= 3, the critical cluster weight q_c(d) separating continuous from discontinuous phase transitions is conjectured to equal 2.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Continuity at q = 2 (Ising model) is proved for d = 3 (Aizenman-Duminil-Copin-Sidoravicius 2015). Discontinuity is proved for fixed d and q >= q_c(d) >> 1 (Kotecky-Shlosman 1982) and for fixed q >= 3 and d >= d_c(q) >> 1 (Biskup-Chayes 2003).",
+    "related_entries": [
+      "Fortuin-Kasteleyn Percolation",
+      "Continuity of the Phase Transition in the 3D Ising Model",
+      "Discontinuity of the Phase Transition in the 3D Potts Model for q >= 3"
+    ],
+    "source_paper_id": "1712.04651",
+    "source_paper_url": "https://arxiv.org/abs/1712.04651",
+    "primary_references": [
+      {
+        "citation_text": "R. Kotecky and S. B. Shlosman, First-order phase transitions in large entropy lattice models, Comm. Math. Phys., 83 (1982), pp. 493-515.",
+        "authors": "R. Kotecky and S. B. Shlosman",
+        "year": 1982,
+        "title": "First-order phase transitions in large entropy lattice models",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Biskup and L. Chayes, Rigorous analysis of discontinuous phase transitions via mean-field bounds, Comm. Math. Phys, (2003), pp. 53-93.",
+        "authors": "M. Biskup and L. Chayes",
+        "year": 2003,
+        "title": "Rigorous analysis of discontinuous phase transitions via mean-field bounds",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1712.04651",
+      "arxiv": "1712.04651",
+      "file_path": "/home/peter/mathdb/data/downloads/1712.04651/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1176,
+        "y": 0.5803,
+        "width": 0.7648,
+        "height": 0.0524
+      },
+      "rects": [
+        {
+          "x": 0.6764,
+          "y": 0.5803,
+          "width": 0.206,
+          "height": 0.0235
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6,
+          "width": 0.7645,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1176,
+          "y": 0.6161,
+          "width": 0.1989,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "The conjecture that qc(d) is equal to 2 for any d >= 3 remains widely open and represents a beautiful challenge for future mathematical physicists.",
+      "fields": {
+        "name": {
+          "page_number": 18,
+          "box": {
+            "x": 0.2075,
+            "y": 0.5803,
+            "width": 0.6286,
+            "height": 0.0363
+          },
+          "rects": [
+            {
+              "x": 0.2214,
+              "y": 0.5803,
+              "width": 0.0477,
+              "height": 0.0235
+            },
+            {
+              "x": 0.7129,
+              "y": 0.5839,
+              "width": 0.1232,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2075,
+              "y": 0.6,
+              "width": 0.1297,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Conjecture that q_c(d) = 2 for d >= 3"
+        },
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.7129,
+            "y": 0.5839,
+            "width": 0.086,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.7129,
+              "y": 0.5839,
+              "width": 0.086,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.4638,
+            "y": 0.6,
+            "width": 0.0434,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.4638,
+              "y": 0.6,
+              "width": 0.0434,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  }
+]

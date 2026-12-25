@@ -1,0 +1,3731 @@
+[
+  {
+    "entry_id": "lo-homotopy-type-theory",
+    "name": "Homotopy Type Theory",
+    "aliases": [
+      "HoTT"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03-02",
+      "03B15",
+      "55P99",
+      "68N18"
+    ],
+    "statement_summary": "A field connecting intensional Martin-L\u00f6f dependent type theory with abstract homotopy theory, in which types are interpreted as spaces (or homotopy types / Kan complexes), terms as points, dependent types as fibrations, and identity types as path spaces.",
+    "originators": [
+      "Per Martin-L\u00f6f",
+      "Steve Awodey",
+      "Michael A. Warren",
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Between 2005 and 2006 Awodey and Warren (via Quillen model categories and weak factorization systems) and Voevodsky (via simplicial sets) independently understood how to interpret type theory using homotopy theory.",
+    "related_entries": [
+      "Martin-L\u00f6f Type Theory",
+      "Univalent Foundations",
+      "Univalence Axiom",
+      "Quillen Model Category",
+      "Kan Complex",
+      "Simplicial Set"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "S. Awodey and M. A. Warren, Homotopy theoretic models of identity types, Mathematical Proceedings of the Cambridge Philosophical Society 146 (2009), no. 1, 45\u201355.",
+        "authors": "S. Awodey and M. A. Warren",
+        "year": 2009,
+        "title": "Homotopy theoretic models of identity types",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "V. Voevodsky, Notes on type systems, Unpublished notes, 2009.",
+        "authors": "V. Voevodsky",
+        "year": 2009,
+        "title": "Notes on type systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2623,
+        "y": 0.2795,
+        "width": 0.4752,
+        "height": 0.0517
+      },
+      "rects": [
+        {
+          "x": 0.3374,
+          "y": 0.2795,
+          "width": 0.4001,
+          "height": 0.0141
+        },
+        {
+          "x": 0.2623,
+          "y": 0.292,
+          "width": 0.4751,
+          "height": 0.0142
+        },
+        {
+          "x": 0.2623,
+          "y": 0.3046,
+          "width": 0.4752,
+          "height": 0.0142
+        },
+        {
+          "x": 0.2623,
+          "y": 0.3173,
+          "width": 0.0561,
+          "height": 0.014
+        }
+      ],
+      "target_text": "Recent discoveries have been made connecting abstract homotopy theory and the field of type theory from logic and theoretical computer science. This has given rise to a new field, which has been christened \u201chomotopy type theory\u201d.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2059,
+            "y": 0.1881,
+            "width": 0.2702,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2059,
+              "y": 0.1881,
+              "width": 0.2702,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Homotopy Type Theory"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2639,
+            "y": 0.5879,
+            "width": 0.0522,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.2639,
+              "y": 0.5879,
+              "width": 0.0522,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-univalent-foundations",
+    "name": "Univalent Foundations",
+    "aliases": [
+      "Voevodsky's Univalent Foundations",
+      "Univalent Perspective"
+    ],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Foundations of Mathematics",
+      "Formalized Mathematics",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03-02",
+      "03B15",
+      "68N18",
+      "55P99"
+    ],
+    "statement_summary": "A foundational program advocating the development and computer-assisted formalization of mathematics in intensional dependent type theory augmented with the Univalence Axiom and possibly other axioms motivated by the simplicial set model, taking homotopy types (spaces) as primitive and extracting sets as types of h-level 2.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Ongoing program; Voevodsky began writing his Coq library based on the univalent model in February 2010, and a Special Year devoted to the program took place at the Institute for Advanced Study in 2012-2013.",
+    "related_entries": [
+      "Univalence Axiom",
+      "Homotopy Type Theory",
+      "Coq Proof Assistant",
+      "Agda",
+      "Simplicial Set Model of Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Univalent foundations project, Modified version of an NSF grant application, 2010.",
+        "authors": "V. Voevodsky",
+        "year": 2010,
+        "title": "Univalent foundations project",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.2623,
+        "y": 0.355,
+        "width": 0.4752,
+        "height": 0.0643
+      },
+      "rects": [
+        {
+          "x": 0.3517,
+          "y": 0.355,
+          "width": 0.3813,
+          "height": 0.0141
+        },
+        {
+          "x": 0.2623,
+          "y": 0.3675,
+          "width": 0.4752,
+          "height": 0.0142
+        },
+        {
+          "x": 0.2623,
+          "y": 0.38,
+          "width": 0.4751,
+          "height": 0.0143
+        },
+        {
+          "x": 0.2623,
+          "y": 0.3928,
+          "width": 0.4752,
+          "height": 0.0141
+        },
+        {
+          "x": 0.2623,
+          "y": 0.4052,
+          "width": 0.4558,
+          "height": 0.0141
+        }
+      ],
+      "target_text": "He has subsequently advocated a program, which he calls univalent foundations, of developing mathematics in the setting of type theory with the Univalence Axiom and possibly other additional axioms motivated by the simplicial set model. Because type theory possesses good computational properties, this program can be carried out in a computer proof assistant.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.2623,
+            "y": 0.355,
+            "width": 0.4707,
+            "height": 0.0266
+          },
+          "rects": [
+            {
+              "x": 0.7065,
+              "y": 0.355,
+              "width": 0.0265,
+              "height": 0.014
+            },
+            {
+              "x": 0.2623,
+              "y": 0.3676,
+              "width": 0.043,
+              "height": 0.014
+            }
+          ],
+          "target_text": "Univalent Foundations"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.5575,
+            "y": 0.355,
+            "width": 0.0611,
+            "height": 0.014
+          },
+          "rects": [
+            {
+              "x": 0.5575,
+              "y": 0.355,
+              "width": 0.0611,
+              "height": 0.014
+            }
+          ],
+          "target_text": "program"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-univalence-axiom",
+    "name": "Univalence Axiom",
+    "aliases": [
+      "Voevodsky's Univalence Axiom"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "For a universe U of small types and small types A, B : U, the canonical map \u03b9 : Id_U(A, B) \u2192 WEq(A, B) sending the identity path to the identity weak equivalence is itself a weak equivalence; equivalently, identity types in U coincide with types of weak equivalences.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Satisfied in Voevodsky's simplicial set model of type theory (distinguishing it from the standard set-theoretic model, where it does not hold). Implies Function Extensionality and automatic transfer of type-theoretically definable structures along weak equivalences.",
+    "related_entries": [
+      "Simplicial Set Model of Type Theory",
+      "Function Extensionality",
+      "Induction on Weak Equivalences",
+      "Object Classifier",
+      "Topos Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Notes on type systems, Unpublished notes, 2009.",
+        "authors": "V. Voevodsky",
+        "year": 2009,
+        "title": "Notes on type systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Kapulkin, P. L. Lumsdaine, and V. Voevodsky, Univalence in simplicial sets, in preparation. On the arXiv as arXiv:1203.2553., 2012.",
+        "authors": "C. Kapulkin, P. L. Lumsdaine, and V. Voevodsky",
+        "year": 2012,
+        "title": "Univalence in simplicial sets",
+        "doi_or_arxiv": "arXiv:1203.2553",
+        "role": "proof"
+      },
+      {
+        "citation_text": "Ieke Moerdijk, Fiber bundles and univalence, Unpublished preprint, available at www.pitt.edu/~krk56/fiber_bundles_univalence.pdf, 2012.",
+        "authors": "Ieke Moerdijk",
+        "year": 2012,
+        "title": "Fiber bundles and univalence",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7246,
+        "width": 0.5925,
+        "height": 0.081
+      },
+      "rects": [
+        {
+          "x": 0.2408,
+          "y": 0.7246,
+          "width": 0.5555,
+          "height": 0.0181
+        },
+        {
+          "x": 0.2603,
+          "y": 0.7404,
+          "width": 0.1321,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7589,
+          "width": 0.592,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7742,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7894,
+          "width": 0.0912,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Univalence Axiom (Voevodsky): The map \u03b9 : IdU (A, B) \u2192 WEq(A, B) is a weak equivalence. That is, the Univalence Axiom imposes the condition that the identity type between two types is naturally weakly equivalent to the type of weak equivalences between these types.",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2893,
+            "y": 0.7589,
+            "width": 0.1343,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.2893,
+              "y": 0.7589,
+              "width": 0.1343,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Univalence Axiom"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3701,
+            "y": 0.7589,
+            "width": 0.0535,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.3701,
+              "y": 0.7589,
+              "width": 0.0535,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-martin-lof-type-theory",
+    "name": "Martin-L\u00f6f Type Theory",
+    "aliases": [
+      "Dependent Type Theory",
+      "Intensional Dependent Type Theory",
+      "Intuitionistic Type Theory"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Constructive Mathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "03F50"
+    ],
+    "statement_summary": "A constructive formal system generalizing Church's simple theory of types to include dependent types (types parameterized by terms of another type), inductive types, and identity types, with decidable type checking in its intensional form.",
+    "originators": [
+      "Per Martin-L\u00f6f"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Forms the theoretical foundation of computer proof assistants such as Coq and Agda, and in its intensional form admits homotopical models in Quillen model categories and simplicial sets.",
+    "related_entries": [
+      "Simple Theory of Types",
+      "Curry-Howard Correspondence",
+      "Calculus of Inductive Constructions",
+      "Identity Type",
+      "Inductive Type"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "P. Martin-L\u00f6f, An intuitionistic theory of types, Twenty-five years of constructive type theory (Venice, 1995), Oxford Univ. Press, New York, 1998, originally a 1972 preprint from the Department of Mathematics at the University of Stockholm, pp. 127\u2013172.",
+        "authors": "P. Martin-L\u00f6f",
+        "year": 1998,
+        "title": "An intuitionistic theory of types",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Martin-L\u00f6f, An intuitionistic theory of types: predicative part, Logic Colloquium '73 (Bristol, 1973), North-Holland, Amsterdam, 1975, pp. 73\u2013118.",
+        "authors": "P. Martin-L\u00f6f",
+        "year": 1975,
+        "title": "An intuitionistic theory of types: predicative part",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Martin-L\u00f6f, Intuitionistic type theory, Studies in Proof Theory. Lecture Notes, vol. 1, Bibliopolis, Naples, 1984.",
+        "authors": "P. Martin-L\u00f6f",
+        "year": 1984,
+        "title": "Intuitionistic type theory",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3103,
+        "width": 0.5926,
+        "height": 0.0622
+      },
+      "rects": [
+        {
+          "x": 0.3805,
+          "y": 0.3103,
+          "width": 0.4153,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3254,
+          "width": 0.5921,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3411,
+          "width": 0.5926,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3563,
+          "width": 0.0545,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Later, building on work by Curry [15], Howard [25], Tait [63], Lawvere [32], Scott [53] and others, Martin-L\u00f6f [46, 43, 44, 45] developed a generalization of Church\u2019s system which is now called dependent or Martin-L\u00f6f type theory.",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3411,
+            "width": 0.5926,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.6779,
+              "y": 0.3411,
+              "width": 0.1184,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.3563,
+              "width": 0.0545,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Martin-L\u00f6f Type Theory"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3909,
+            "y": 0.3412,
+            "width": 0.055,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3909,
+              "y": 0.3412,
+              "width": 0.055,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "axiom_system"
+        },
+        "era_tier": {
+          "page_number": 4,
+          "box": {
+            "x": 0.7066,
+            "y": 0.2807,
+            "width": 0.0893,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.7066,
+              "y": 0.2807,
+              "width": 0.0893,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "foundations"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-curry-howard-correspondence",
+    "name": "Curry-Howard Correspondence",
+    "aliases": [
+      "Formulae-as-Types",
+      "Propositions-as-Types"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Proof Theory",
+      "Theoretical Computer Science",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "68N18"
+    ],
+    "statement_summary": "The interpretation of the basic type-theoretic judgment a : A as asserting that A is a proposition and a is a proof of A, paralleling Russell's element-of-set view, Kolmogorov's solution-of-problem view, and the homotopy-theoretic point-of-space view.",
+    "originators": [
+      "Haskell B. Curry",
+      "William A. Howard"
+    ],
+    "year_formulated": 1969,
+    "resolution_details": null,
+    "related_entries": [
+      "Martin-L\u00f6f Type Theory",
+      "Lambda Calculus",
+      "Homotopy Type Theory",
+      "Brouwer-Heyting-Kolmogorov Interpretation"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "W. A. Howard, The formulae-as-types notion of construction, To H. B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism (J. P. Seldin and J. R. Hindley, eds.), Academic Press, London, 1980, original manuscript from 1969, pp. 479\u2013490.",
+        "authors": "W. A. Howard",
+        "year": 1980,
+        "title": "The formulae-as-types notion of construction",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "H. B. Curry, Functionality in combinatory logic, Proceedings of the National Academy of Sciences 20 (1934), no. 11, 584\u2013590.",
+        "authors": "H. B. Curry",
+        "year": 1934,
+        "title": "Functionality in combinatory logic",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2037,
+        "y": 0.5294,
+        "width": 0.5933,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.5294,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5445,
+          "width": 0.5933,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.5596,
+          "width": 0.373,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Roughly, of the perspectives enumerated here, the first is due to Russell [52], the second is due to Kolmogorov [31], and the third \u2014usually called the Curry-Howard correspondence\u2014 is due to Curry and Howard [25].",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2037,
+            "y": 0.5451,
+            "width": 0.5933,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.688,
+              "y": 0.5451,
+              "width": 0.109,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.5603,
+              "width": 0.1301,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Curry-Howard Correspondence"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-path-space-inductive-type-theorem",
+    "name": "Path Space Fibration as an Inductive Type",
+    "aliases": [
+      "Theorem 2.1 (Awodey and Warren)",
+      "Homotopy Theoretic Models of Identity Types"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Category Theory",
+      "Algebraic Topology",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99",
+      "18N40"
+    ],
+    "statement_summary": "The path space fibration A^I \u2192 A \u00d7 A is an inductive type (specifically, it interprets the Martin-L\u00f6f identity type Id_A(x, y) freely generated by reflexivity terms r(a) : Id_A(a, a)). More generally, type theory can be modeled in weak factorization systems or Quillen model categories satisfying certain coherence conditions.",
+    "originators": [
+      "Steve Awodey",
+      "Michael A. Warren"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved in Awodey and Warren (2009) and further detailed in Warren's 2008 Ph.D. thesis.",
+    "related_entries": [
+      "Quillen Model Category",
+      "Weak Factorization System",
+      "Identity Type",
+      "Identity Type Weak Factorization System"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "S. Awodey and M. A. Warren, Homotopy theoretic models of identity types, Mathematical Proceedings of the Cambridge Philosophical Society 146 (2009), no. 1, 45\u201355.",
+        "authors": "S. Awodey and M. A. Warren",
+        "year": 2009,
+        "title": "Homotopy theoretic models of identity types",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "M. A. Warren, Homotopy Theoretic Aspects of Constructive Type Theory, Ph.D. thesis, Carnegie Mellon University, 2008.",
+        "authors": "M. A. Warren",
+        "year": 2008,
+        "title": "Homotopy Theoretic Aspects of Constructive Type Theory",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2037,
+        "y": 0.29,
+        "width": 0.5927,
+        "height": 0.0333
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.29,
+          "width": 0.5927,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2037,
+          "y": 0.307,
+          "width": 0.1329,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Theorem 2.1 (Awodey and Warren [3]). The path space fibration AI \u2192 A \u00d7 A is an inductive type.",
+      "fields": {
+        "entry_id": {
+          "page_number": 6,
+          "box": {
+            "x": 0.227,
+            "y": 0.2919,
+            "width": 0.3927,
+            "height": 0.0546
+          },
+          "rects": [
+            {
+              "x": 0.5412,
+              "y": 0.2919,
+              "width": 0.0785,
+              "height": 0.0162
+            },
+            {
+              "x": 0.227,
+              "y": 0.307,
+              "width": 0.1096,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2944,
+              "y": 0.3304,
+              "width": 0.0699,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "lo-path-space-inductive-type-theorem"
+        },
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2918,
+            "width": 0.4808,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.5412,
+              "y": 0.2918,
+              "width": 0.1433,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.307,
+              "width": 0.1329,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Path Space Fibration as an Inductive Type"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2919,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.2919,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-identity-type-weak-factorization-system",
+    "name": "Identity Type Weak Factorization System",
+    "aliases": [
+      "Syntactic Weak Factorization System of Type Theory"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Category Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "18N40"
+    ],
+    "statement_summary": "It is possible to construct a weak factorization system directly from the syntax of intensional Martin-L\u00f6f type theory using its identity types, providing a converse direction to modeling type theory in weak factorization systems.",
+    "originators": [
+      "Nicola Gambino",
+      "Richard Garner"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved by Gambino and Garner (2008).",
+    "related_entries": [
+      "Path Space Fibration as an Inductive Type",
+      "Weak Factorization System",
+      "Quillen Model Category",
+      "Martin-L\u00f6f Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "N. Gambino and R. Garner, The identity type weak factorisation system, Theoretical Computer Science 409 (2008), no. 1, 94\u2013109.",
+        "authors": "N. Gambino and R. Garner",
+        "year": 2008,
+        "title": "The identity type weak factorisation system",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3749,
+        "width": 0.5866,
+        "height": 0.032
+      },
+      "rects": [
+        {
+          "x": 0.2889,
+          "y": 0.3749,
+          "width": 0.5014,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3906,
+          "width": 0.5601,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Going the other way, Gambino and Garner [19] showed that it is possible to construct a weak factorization system from the syntax of type theory.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3453,
+            "width": 0.5866,
+            "height": 0.0616
+          },
+          "rects": [
+            {
+              "x": 0.6134,
+              "y": 0.3455,
+              "width": 0.0377,
+              "height": 0.0162
+            },
+            {
+              "x": 0.7634,
+              "y": 0.3453,
+              "width": 0.0269,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.3606,
+              "width": 0.0752,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3458,
+              "y": 0.3906,
+              "width": 0.1902,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Identity Type Weak Factorization System"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2944,
+            "y": 0.3304,
+            "width": 0.0699,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2944,
+              "y": 0.3304,
+              "width": 0.0699,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-zero-truncation-rule",
+    "name": "0-Truncation Rule",
+    "aliases": [
+      "Identity Reflection Rule",
+      "Extensionality Rule"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Category Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15"
+    ],
+    "statement_summary": "The rule stipulating that if there is a term f : Id_A(a, b) in the identity type between a and b, then a = b judgmentally. Adding this rule yields extensional type theory, which admits models in locally cartesian closed categories but destroys decidability of type checking.",
+    "originators": [
+      "Per Martin-L\u00f6f"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Models in locally cartesian closed categories were obtained by Seely (1984) with a coherence result due to Hofmann (1995). However, adding the 0-truncation rule destroys the good computational properties of type theory.",
+    "related_entries": [
+      "Martin-L\u00f6f Type Theory",
+      "Locally Cartesian Closed Category",
+      "Uniqueness of Identity Proofs"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "R. A. G. Seely, Locally Cartesian closed categories and type theory, Mathematical Proceedings of the Cambridge Philosophical Society 95 (1984), no. 1, 33\u201348.",
+        "authors": "R. A. G. Seely",
+        "year": 1984,
+        "title": "Locally Cartesian closed categories and type theory",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Hofmann, On the interpretation of type theory in locally Cartesian closed categories, Computer science logic (Kazimierz, 1994), Springer, Berlin, 1995, pp. 427\u2013441.",
+        "authors": "M. Hofmann",
+        "year": 1995,
+        "title": "On the interpretation of type theory in locally Cartesian closed categories",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7037,
+        "width": 0.5923,
+        "height": 0.0774
+      },
+      "rects": [
+        {
+          "x": 0.4446,
+          "y": 0.7037,
+          "width": 0.3511,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7188,
+          "width": 0.5923,
+          "height": 0.0167
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7339,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7484,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7635,
+          "width": 0.502,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Under this interpretation it follows that if there is a term f : IdA(a, b), then in fact a = b. This was originally seen by many, no doubt based on intuitions gleaned from the set theoretic model, as a desirable property and this property was added by many type theorists (including, for a time, Martin-L\u00f6f himself) as an axiom, which we call the 0-truncation rule.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5744,
+            "y": 0.7642,
+            "width": 0.1313,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5744,
+              "y": 0.7642,
+              "width": 0.1313,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "0-Truncation Rule"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3929,
+            "y": 0.7642,
+            "width": 0.054,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3929,
+              "y": 0.7642,
+              "width": 0.054,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-uniqueness-of-identity-proofs",
+    "name": "Uniqueness of Identity Proofs",
+    "aliases": [
+      "UIP"
+    ],
+    "entry_type": "principle",
+    "status": "independent",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Homotopy Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15"
+    ],
+    "statement_summary": "The question/principle asking whether, if f and g are both terms of the identity type Id_A(a, b), it necessarily follows that f = g (or that there exists a higher identity term \u03b7 : Id_{Id_A(a,b)}(f, g)).",
+    "originators": [
+      "Thomas Streicher"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Resolved negatively for intensional Martin-L\u00f6f type theory (without 0-truncation) by Hofmann and Streicher (1998), who constructed the groupoid model in which identity proofs can be non-unique.",
+    "related_entries": [
+      "Groupoid Interpretation of Type Theory",
+      "0-Truncation Rule",
+      "Martin-L\u00f6f Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "M. Hofmann and T. Streicher, The groupoid interpretation of type theory, Twenty-five years of constructive type theory (Venice, 1995), Oxford Univ. Press, New York, 1998, pp. 83\u2013111.",
+        "authors": "M. Hofmann and T. Streicher",
+        "year": 1998,
+        "title": "The groupoid interpretation of type theory",
+        "doi_or_arxiv": null,
+        "role": "disproof"
+      },
+      {
+        "citation_text": "T. Streicher, Investigations into intensional type theory, Ph.D. thesis, Habilitation thesis, Ludwig-Maximilians-University Munich, Munich.",
+        "authors": "T. Streicher",
+        "year": null,
+        "title": "Investigations into intensional type theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2232,
+        "width": 0.5924,
+        "height": 0.062
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.2232,
+          "width": 0.5724,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2383,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2528,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2685,
+          "width": 0.254,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "One important example of the kind of questions about identity types that type theorists were trying to answer is the problem of \u201cuniqueness of identity proofs\u201d: if f and g are both of type IdA(a, b), does it follow that f = g (or even that there exists a term \u03b7 : IdIdA(a,b)(f, g))?",
+      "fields": {
+        "entry_id": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5622,
+            "y": 0.2383,
+            "width": 0.2335,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.5622,
+              "y": 0.2383,
+              "width": 0.2335,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "lo-uniqueness-of-identity-proofs"
+        },
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5622,
+            "y": 0.2383,
+            "width": 0.2335,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.5622,
+              "y": 0.2383,
+              "width": 0.2335,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Uniqueness of Identity Proofs"
+        },
+        "era_tier": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5278,
+            "y": 0.7366,
+            "width": 0.0604,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5278,
+              "y": 0.7366,
+              "width": 0.0604,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2037,
+            "y": 0.2383,
+            "width": 0.5924,
+            "height": 0.0469
+          },
+          "rects": [
+            {
+              "x": 0.4502,
+              "y": 0.2384,
+              "width": 0.0291,
+              "height": 0.0162
+            },
+            {
+              "x": 0.653,
+              "y": 0.2383,
+              "width": 0.0804,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2534,
+              "width": 0.271,
+              "height": 0.0167
+            },
+            {
+              "x": 0.5104,
+              "y": 0.2535,
+              "width": 0.0174,
+              "height": 0.0162
+            },
+            {
+              "x": 0.5738,
+              "y": 0.2528,
+              "width": 0.1083,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7181,
+              "y": 0.2535,
+              "width": 0.078,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.2685,
+              "width": 0.254,
+              "height": 0.0167
+            }
+          ],
+          "target_text": "The question/principle asking whether, if f and g are both terms of the identity type Id_A(a, b), it necessarily follows that f = g (or that there exists a higher identity term \u03b7 : Id_{Id_A(a,b)}(f, g))."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-groupoid-model-of-type-theory",
+    "name": "Groupoid Interpretation of Type Theory",
+    "aliases": [
+      "Groupoid Model"
+    ],
+    "entry_type": "theory",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Category Theory",
+      "Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "18B40"
+    ],
+    "statement_summary": "A model of intensional Martin-L\u00f6f type theory in the category of groupoids, in which types are interpreted as groupoids, dependent types as fibrations of groupoids, and terms as sections, revealing that identity types induce a fundamental groupoid \u03a0_1(A) and fundamental group \u03c0_1(A, a) structure on every type.",
+    "originators": [
+      "Martin Hofmann",
+      "Thomas Streicher"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Constructed in 1998, refuting uniqueness of identity proofs in intensional type theory without 0-truncation. The authors also observed that types appear to carry an \u221e-groupoid structure.",
+    "related_entries": [
+      "Uniqueness of Identity Proofs",
+      "Fundamental Groupoid",
+      "Fundamental \u221e-Groupoid of a Type",
+      "Martin-L\u00f6f Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "M. Hofmann and T. Streicher, The groupoid interpretation of type theory, Twenty-five years of constructive type theory (Venice, 1995), Oxford Univ. Press, New York, 1998, pp. 83\u2013111.",
+        "authors": "M. Hofmann and T. Streicher",
+        "year": 1998,
+        "title": "The groupoid interpretation of type theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2037,
+        "y": 0.1471,
+        "width": 0.5923,
+        "height": 0.0623
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.1471,
+          "width": 0.5726,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.1628,
+          "width": 0.5921,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.1773,
+          "width": 0.5923,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.1924,
+          "width": 0.4495,
+          "height": 0.0171
+        }
+      ],
+      "target_text": "In 1998, Hofmann and Streicher [24] constructed a model of Martin-L\u00f6f type theory in the category of groupoids. They also observed that the data of type theory itself naturally gives rise to a kind of \u221e-groupoid structure (although they did not prove this for any precise definition of \u221e-groupoid).",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2346,
+            "y": 0.1924,
+            "width": 0.4865,
+            "height": 0.0471
+          },
+          "rects": [
+            {
+              "x": 0.5307,
+              "y": 0.1924,
+              "width": 0.1224,
+              "height": 0.0169
+            },
+            {
+              "x": 0.6716,
+              "y": 0.2082,
+              "width": 0.0495,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2346,
+              "y": 0.2233,
+              "width": 0.0912,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "lo-groupoid-model-of-type-theory"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2346,
+            "y": 0.1924,
+            "width": 0.4185,
+            "height": 0.0471
+          },
+          "rects": [
+            {
+              "x": 0.5307,
+              "y": 0.1924,
+              "width": 0.1224,
+              "height": 0.0169
+            },
+            {
+              "x": 0.2346,
+              "y": 0.2233,
+              "width": 0.0912,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Groupoid Interpretation of Type Theory"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2037,
+            "y": 0.1629,
+            "width": 0.0522,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.1629,
+              "width": 0.0522,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5644,
+            "y": 0.4949,
+            "width": 0.0812,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.5644,
+              "y": 0.4949,
+              "width": 0.0812,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2453,
+            "y": 0.1479,
+            "width": 0.0436,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2453,
+              "y": 0.1479,
+              "width": 0.0436,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-types-are-weak-omega-groupoids",
+    "name": "Fundamental \u221e-Groupoid of a Type",
+    "aliases": [
+      "Theorem 2.2 (van den Berg and Garner; Lumsdaine)",
+      "Types are Weak \u03c9-Groupoids"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Higher Category Theory",
+      "math.LO",
+      "math.CT"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "18N65",
+      "55P99"
+    ],
+    "statement_summary": "With respect to the Batanin-Leinster notion of weak \u221e-groupoid (weak \u03c9-groupoid), every type A in intensional Martin-L\u00f6f type theory has an associated fundamental \u221e-groupoid \u03a0_\u221e(A).",
+    "originators": [
+      "Benno van den Berg",
+      "Richard Garner",
+      "Peter LeFanu Lumsdaine"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Independently proved by Lumsdaine (2010) and van den Berg and Garner (2011).",
+    "related_entries": [
+      "Groupoid Interpretation of Type Theory",
+      "Weak \u03c9-Groupoid",
+      "Homotopy Hypothesis",
+      "Grothendieck's Pursuing Stacks"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "B. van den Berg and R. Garner, Types are weak \u03c9-groupoids, Proceedings of the London Mathematical Society. Third Series 102 (2011), no. 2, 370\u2013394.",
+        "authors": "B. van den Berg and R. Garner",
+        "year": 2011,
+        "title": "Types are weak \u03c9-groupoids",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "P. L. Lumsdaine, Weak \u03c9-categories from intensional type theory, Logical Methods in Computer Science 6 (2010), no. 3, 3:24\u201319.",
+        "authors": "P. L. Lumsdaine",
+        "year": 2010,
+        "title": "Weak \u03c9-categories from intensional type theory",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2037,
+        "y": 0.8541,
+        "width": 0.5926,
+        "height": 0.0321
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.8541,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8692,
+          "width": 0.3717,
+          "height": 0.0171
+        }
+      ],
+      "target_text": "Theorem 2.2 (van den Berg and Garner [66], and Lumsdaine [37]). Every type A has an associated fundamental \u221e-groupoid \u03a0\u221e(A).",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2037,
+            "y": 0.6152,
+            "width": 0.2506,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.6152,
+              "width": 0.2506,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Fundamental \u221e-Groupoid of a Type"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2037,
+            "y": 0.8548,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.8548,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5278,
+            "y": 0.7366,
+            "width": 0.0604,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5278,
+              "y": 0.7366,
+              "width": 0.0604,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-univalent-simplicial-set-model",
+    "name": "Simplicial Set Model of Type Theory",
+    "aliases": [
+      "Univalent Model of Type Theory",
+      "Theorem 2.3 (Voevodsky)"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Simplicial Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55U10",
+      "55P99"
+    ],
+    "statement_summary": "Assuming the existence of Grothendieck universes (sufficiently large cardinals), there is a model of intensional dependent type theory in the category of simplicial sets (equipped with well-orderings) in which types are interpreted as Kan complexes and dependent types as Kan fibrations; moreover, this model satisfies the Univalence Axiom.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Conditional on the existence of Grothendieck universes (sufficiently large cardinals). Detailed proof written up in Kapulkin, Lumsdaine, and Voevodsky (arXiv:1203.2553, 2012).",
+    "related_entries": [
+      "Univalence Axiom",
+      "Kan Complex",
+      "Grothendieck Universe",
+      "Simplicial Set",
+      "\u221e-Topos"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Notes on type systems, Unpublished notes, 2009.",
+        "authors": "V. Voevodsky",
+        "year": 2009,
+        "title": "Notes on type systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Kapulkin, P. L. Lumsdaine, and V. Voevodsky, Univalence in simplicial sets, in preparation. On the arXiv as arXiv:1203.2553., 2012.",
+        "authors": "C. Kapulkin, P. L. Lumsdaine, and V. Voevodsky",
+        "year": 2012,
+        "title": "Univalence in simplicial sets",
+        "doi_or_arxiv": "arXiv:1203.2553",
+        "role": "proof"
+      },
+      {
+        "citation_text": "D. M. Kan, On c. s. s. complexes, American Journal of Mathematics 79 (1957), 449\u2013476.",
+        "authors": "D. M. Kan",
+        "year": 1957,
+        "title": "On c. s. s. complexes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2037,
+        "y": 0.3336,
+        "width": 0.5946,
+        "height": 0.0623
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.3336,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3487,
+          "width": 0.5946,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3638,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3795,
+          "width": 0.2201,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "Theorem 2.3 (Voevodsky [68]). Assuming the existence of Grothendieck universes (sufficiently large cardinals), there is a model of type theory in the category of simplicial sets (equipped with well-orderings) in which types are interpreted as Kan complexes and Kan fibrations.",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3645,
+            "width": 0.5925,
+            "height": 0.0702
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3645,
+              "width": 0.0747,
+              "height": 0.0162
+            },
+            {
+              "x": 0.6899,
+              "y": 0.4033,
+              "width": 0.1063,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4186,
+              "width": 0.0554,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Simplicial Set Model of Type Theory"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3344,
+            "width": 0.0798,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3344,
+              "width": 0.0798,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-h-levels",
+    "name": "Homotopy Levels (h-levels)",
+    "aliases": [
+      "h-levels",
+      "hProp",
+      "hSet"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "A cumulative filtration of types extending homotopy n-types: a type A has h-level 0 if it is contractible, and h-level (n+1) if for all a, b : A the identity type Id_A(a, b) has h-level n. Thus h-level 1 types are propositions (hProp), h-level 2 types are sets (hSet), and for n > 1 h-level n corresponds to homotopy (n-2)-types.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Weak equivalences preserve h-levels, h-levels are cumulative, and if A or B has h-level (n+1) then so does WEq(A, B).",
+    "related_entries": [
+      "Homotopy n-Type",
+      "Univalence Axiom",
+      "Impredicativity of h-Levels",
+      "h-Level of h-Universes",
+      "Subobject Classifier"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2603,
+        "y": 0.48,
+        "width": 0.5359,
+        "height": 0.0474
+      },
+      "rects": [
+        {
+          "x": 0.2603,
+          "y": 0.48,
+          "width": 0.314,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2603,
+          "y": 0.4947,
+          "width": 0.5359,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2603,
+          "y": 0.5098,
+          "width": 0.1759,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "A type A is of h-level 0 if it is contractible. \u2022 A type A is of h-level (n + 1) if, for all terms a and b of type A, the type IdA(a, b) is of h-level n.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4475,
+            "width": 0.5868,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.7451,
+              "y": 0.4475,
+              "width": 0.0454,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4626,
+              "width": 0.0381,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3387,
+              "y": 0.4626,
+              "width": 0.059,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Homotopy Levels (h-levels)"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.5322,
+            "y": 0.1203,
+            "width": 0.0622,
+            "height": 0.0129
+          },
+          "rects": [
+            {
+              "x": 0.5322,
+              "y": 0.1203,
+              "width": 0.0622,
+              "height": 0.0129
+            }
+          ],
+          "target_text": "theory"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2408,
+            "y": 0.4323,
+            "width": 0.5561,
+            "height": 0.1129
+          },
+          "rects": [
+            {
+              "x": 0.6941,
+              "y": 0.4323,
+              "width": 0.1027,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3832,
+              "y": 0.4475,
+              "width": 0.1619,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2408,
+              "y": 0.4626,
+              "width": 0.1841,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2603,
+              "y": 0.48,
+              "width": 0.314,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2603,
+              "y": 0.4947,
+              "width": 0.5359,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5059,
+              "y": 0.5275,
+              "width": 0.2455,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "A cumulative filtration of types extending homotopy n-types: a type A has h-level 0 if it is contractible, and h-level (n+1) if for all a, b : A the identity type Id_A(a, b) has h-level n. Thus h-level 1 types are propositions (hProp), h-level 2 types are sets (hSet), and for n > 1 h-level n corresponds to homotopy (n-2)-types."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-higher-inductive-types",
+    "name": "Higher-Inductive Types",
+    "aliases": [
+      "HITs"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Algebraic Topology",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "A generalization of inductive types allowing not only point constructors but also path (and higher path) constructors, analogous to free algebraic structures subject to relations, enabling the direct type-theoretic construction of the circle S^1, CW-complexes, and relative CW-complexes.",
+    "originators": [
+      "Peter LeFanu Lumsdaine",
+      "Michael Shulman"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Using higher-inductive types, Shulman (2011) gave a type-theoretic proof that \u03c0_1(S^1, b) \u2245 Z, and Lumsdaine (2011) showed that the syntax of type theory with higher-inductive types gives rise to all structure of a model category except finite limits and colimits.",
+    "related_entries": [
+      "Inductive Type",
+      "CW-Complex",
+      "Quillen Model Category",
+      "Homotopy Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "P. L. Lumsdaine, Higher inductive types: a tour of the menagerie, Blog post available at http://homotopytypetheory.org/2011/04/24/higher-inductive-types-a-tour-of-the-menagerie/, 2011.",
+        "authors": "P. L. Lumsdaine",
+        "year": 2011,
+        "title": "Higher inductive types: a tour of the menagerie",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. L. Lumsdaine, Model structures from higher inductive types, Unpublished preprint, 2011.",
+        "authors": "P. L. Lumsdaine",
+        "year": 2011,
+        "title": "Model structures from higher inductive types",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M. Shulman, A formal proof that \u03c01(s1) = z, Blog post available at http://homotopytypetheory.org/2011/04/29/a-formal-proof-that-pi1s1-is-z/, 2011.",
+        "authors": "M. Shulman",
+        "year": 2011,
+        "title": "A formal proof that \u03c01(s1) = z",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2578,
+        "width": 0.592,
+        "height": 0.0773
+      },
+      "rects": [
+        {
+          "x": 0.7132,
+          "y": 0.2578,
+          "width": 0.077,
+          "height": 0.0163
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2727,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2878,
+          "width": 0.5919,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3029,
+          "width": 0.5868,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.3175,
+          "width": 0.4984,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "By considering a type theoretic analogue of free algebraic structures on a signature subject to relations, it is possible to describe many familiar spaces type theoretically. This notion is that of higher-inductive type which is currently being developed by a number of researchers (cf., the work by Lumsdaine and Shulman [38, 57]).",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4902,
+            "y": 0.8397,
+            "width": 0.1663,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4902,
+              "y": 0.8397,
+              "width": 0.1663,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Higher-Inductive Types"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.6899,
+            "y": 0.8246,
+            "width": 0.0522,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6899,
+              "y": 0.8246,
+              "width": 0.0522,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theory"
+        },
+        "era_tier": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5529,
+            "y": 0.8246,
+            "width": 0.0604,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.5529,
+              "y": 0.8246,
+              "width": 0.0604,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "resolution_details": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2037,
+            "y": 0.552,
+            "width": 0.5928,
+            "height": 0.0936
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.552,
+              "width": 0.3075,
+              "height": 0.0189
+            },
+            {
+              "x": 0.2613,
+              "y": 0.5993,
+              "width": 0.0837,
+              "height": 0.0162
+            },
+            {
+              "x": 0.4542,
+              "y": 0.5991,
+              "width": 0.3424,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2037,
+              "y": 0.6142,
+              "width": 0.592,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.6294,
+              "width": 0.1431,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Using higher-inductive types, Shulman (2011) gave a type-theoretic proof that \u03c0_1(S^1, b) \u2245 Z, and Lumsdaine (2011) showed that the syntax of type theory with higher-inductive types gives rise to all structure of a model category except finite limits and colimits."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-voevodsky-constructivity-conjecture",
+    "name": "Voevodsky's Constructivity Conjecture for Univalence",
+    "aliases": [
+      "Canonicity for Univalence",
+      "Constructivity of the Univalence Axiom"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Constructive Mathematics",
+      "Proof Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "03F50"
+    ],
+    "statement_summary": "In the presence of the Univalence Axiom, for every closed term t : N of the natural numbers type, there exists a numeral n : N and a term of type Id_N(t, n); moreover, there exists an algorithm returning such data given t : N.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Open as of the 2012 survey, described by the authors as the most pressing open theoretical question surrounding the Univalence Axiom.",
+    "related_entries": [
+      "Univalence Axiom",
+      "Martin-L\u00f6f Type Theory",
+      "Univalent Foundations"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Univalent foundations project, Modified version of an NSF grant application, 2010.",
+        "authors": "V. Voevodsky",
+        "year": 2010,
+        "title": "Univalent foundations project",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7489,
+        "width": 0.5925,
+        "height": 0.0621
+      },
+      "rects": [
+        {
+          "x": 0.2458,
+          "y": 0.7489,
+          "width": 0.5499,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7641,
+          "width": 0.5925,
+          "height": 0.0167
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7793,
+          "width": 0.592,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7943,
+          "width": 0.1384,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "Voevodsky conjectured that, in the presence of the Univalence Axiom, for every t : N, there exists a numeral n : N and a term of type IdN(t, n). Moreover, it is expected that there exists an algorithm which will return such data when given a term t of type N.",
+      "fields": {
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4386,
+            "y": 0.7189,
+            "width": 0.0449,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4386,
+              "y": 0.7189,
+              "width": 0.0449,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2562,
+            "y": 0.7642,
+            "width": 0.5395,
+            "height": 0.0468
+          },
+          "rects": [
+            {
+              "x": 0.7024,
+              "y": 0.7642,
+              "width": 0.0771,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3237,
+              "y": 0.7793,
+              "width": 0.1849,
+              "height": 0.0162
+            },
+            {
+              "x": 0.6353,
+              "y": 0.7793,
+              "width": 0.1604,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2562,
+              "y": 0.7944,
+              "width": 0.0124,
+              "height": 0.0162
+            },
+            {
+              "x": 0.3226,
+              "y": 0.7944,
+              "width": 0.0196,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "In the presence of the Univalence Axiom, for every closed term t : N of the natural numbers type, there exists a numeral n : N and a term of type Id_N(t, n); moreover, there exists an algorithm returning such data given t : N."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-characterizing-models-of-univalence",
+    "name": "Characterization and Construction of Models of the Univalence Axiom",
+    "aliases": [
+      "Models of Univalence Problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Category Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "18N40"
+    ],
+    "statement_summary": "The problem of finding additional semantic models of the Univalence Axiom beyond simplicial sets and characterizing which categorical or homotopical models satisfy it.",
+    "originators": [
+      "Michael Shulman"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Open; inverse diagram models were studied by Shulman (arXiv:1203.3253, 2012).",
+    "related_entries": [
+      "Univalence Axiom",
+      "Simplicial Set Model of Type Theory",
+      "Homotopy Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "M. Shulman, The univalence axiom for inverse diagrams, Unpublished preprint. On the arXiv as arXiv:1203.3253, 2012.",
+        "authors": "M. Shulman",
+        "year": 2012,
+        "title": "The univalence axiom for inverse diagrams",
+        "doi_or_arxiv": "arXiv:1203.3253",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7941,
+        "width": 0.5921,
+        "height": 0.0323
+      },
+      "rects": [
+        {
+          "x": 0.3428,
+          "y": 0.7941,
+          "width": 0.4529,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8088,
+          "width": 0.5228,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Additionally, there is the question of finding additional models of the Univalence Axiom and characterizing such models (see, e.g., [58]).",
+      "fields": {
+        "entry_id": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2037,
+            "y": 0.7944,
+            "width": 0.5921,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.7399,
+              "y": 0.7944,
+              "width": 0.0559,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.8094,
+              "width": 0.1299,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "lo-characterizing-models-of-univalence"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4386,
+            "y": 0.7189,
+            "width": 0.0449,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4386,
+              "y": 0.7189,
+              "width": 0.0449,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4386,
+            "y": 0.7189,
+            "width": 0.0449,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4386,
+              "y": 0.7189,
+              "width": 0.0449,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-law-of-excluded-middle",
+    "name": "Law of Excluded Middle",
+    "aliases": [
+      "LEM"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "foundations",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Constructive Mathematics",
+      "Classical Logic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B05",
+      "03F50"
+    ],
+    "statement_summary": "The logical principle of classical logic stipulating that for any statement \u03c6, either \u03c6 or not \u03c6. Omitting it yields constructive logic, which carries algorithmic content and holds in Grothendieck toposes.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Omitted in Martin-L\u00f6f type theory so that proofs carry algorithmic content and type checking remains decidable.",
+    "related_entries": [
+      "Martin-L\u00f6f Type Theory",
+      "Grothendieck Topos",
+      "Constructive Mathematics"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4138,
+        "width": 0.5926,
+        "height": 0.0465
+      },
+      "rects": [
+        {
+          "x": 0.4936,
+          "y": 0.4138,
+          "width": 0.297,
+          "height": 0.0162
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4287,
+          "width": 0.5926,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4438,
+          "width": 0.4306,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "The logic employed in constructive mathematics is obtained from classical logic by omitting the law of excluded middle, which stipulates that, for any statement \u03d5, either \u03d5 or not \u03d5.",
+      "fields": {
+        "entry_id": {
+          "page_number": 11,
+          "box": {
+            "x": 0.6195,
+            "y": 0.4287,
+            "width": 0.1768,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.6195,
+              "y": 0.4287,
+              "width": 0.1768,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "lo-law-of-excluded-middle"
+        },
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.6195,
+            "y": 0.4287,
+            "width": 0.1768,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.6195,
+              "y": 0.4287,
+              "width": 0.1768,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Law of Excluded Middle"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2037,
+            "y": 0.3985,
+            "width": 0.0812,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.3985,
+              "width": 0.0812,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "foundational_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-eckmann-hilton-argument",
+    "name": "Eckmann-Hilton Argument",
+    "aliases": [
+      "Commutativity of Higher Homotopy Groups"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Algebraic Topology",
+      "math.AT",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "55Q05",
+      "03B15"
+    ],
+    "statement_summary": "For any pointed type (X, x) and all n > 1, the higher homotopy group \u03c0_n(X, x) := \u03c0_0(\u03a9^n(X, x)) is abelian.",
+    "originators": [
+      "Beno Eckmann",
+      "Peter J. Hilton"
+    ],
+    "year_formulated": 1961,
+    "resolution_details": "Formalized in the proof assistant Agda by Dan Licata (2011).",
+    "related_entries": [
+      "Homotopy Type Theory",
+      "Higher Homotopy Groups",
+      "Loop Space"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "B. Eckmann and P. J. Hilton, Group-like structures in general categories. I. Multiplications and comultiplications, Mathematische Annalen 145 (1961), 227\u2013255.",
+        "authors": "B. Eckmann and P. J. Hilton",
+        "year": 1961,
+        "title": "Group-like structures in general categories. I. Multiplications and comultiplications",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "D. Licata, A formal proof that the higher fundamental groups are abelian, Blog post available at http://homotopytypetheory.org/2011/03/26/higher-fundamental-groups-are-abelian/, 2011.",
+        "authors": "D. Licata",
+        "year": 2011,
+        "title": "A formal proof that the higher fundamental groups are abelian",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2603,
+        "y": 0.1471,
+        "width": 0.5359,
+        "height": 0.0327
+      },
+      "rects": [
+        {
+          "x": 0.2603,
+          "y": 0.1471,
+          "width": 0.5359,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2603,
+          "y": 0.1622,
+          "width": 0.5209,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "the usual Eckmann-Hilton [17] argument shows that \u03c0n(X, x) is abelian for n > 1 (Licata [34] has given a proof of this in the proof assistant Agda).",
+      "fields": {
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3293,
+            "y": 0.1479,
+            "width": 0.2248,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3293,
+              "y": 0.1479,
+              "width": 0.2248,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Eckmann-Hilton Argument"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-calculus-of-inductive-constructions",
+    "name": "Calculus of Inductive Constructions",
+    "aliases": [
+      "CIC"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Type Theory",
+      "Interactive Theorem Proving",
+      "Theoretical Computer Science",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "68N18",
+      "68V15"
+    ],
+    "statement_summary": "A flavor of Martin-L\u00f6f dependent type theory, based in part on Coquand and Huet's calculus of constructions, that serves as the formal foundation of the Coq interactive proof assistant.",
+    "originators": [
+      "Thierry Coquand",
+      "G\u00e9rard Huet"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Implemented in the Coq proof assistant (version 8.4 referenced in the 2012 paper).",
+    "related_entries": [
+      "Martin-L\u00f6f Type Theory",
+      "Coq Proof Assistant",
+      "Homotopy Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "T. Coquand and G. Huet, The calculus of constructions, Information and Computation 76 (1988), no. 2-3, 95\u2013120.",
+        "authors": "T. Coquand and G. Huet",
+        "year": 1988,
+        "title": "The calculus of constructions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "The Coq Development Team, The coq proof assistant reference manual, 2012, Version 8.4.",
+        "authors": "The Coq Development Team",
+        "year": 2012,
+        "title": "The coq proof assistant reference manual",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4383,
+        "width": 0.5949,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.4479,
+          "y": 0.4383,
+          "width": 0.3481,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.454,
+          "width": 0.5949,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4691,
+          "width": 0.5926,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4836,
+          "width": 0.2284,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The Coq proof assistant [65, 6, 8] is a computer system which is based one flavor of Martin-L\u00f6f type theory called the calculus of inductive constructions and based in part on the earlier calculus of constructions [14] due to Coquand and Huet.",
+      "fields": {
+        "entry_id": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.454,
+            "width": 0.5949,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.7149,
+              "y": 0.454,
+              "width": 0.0837,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4692,
+              "width": 0.1712,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "lo-calculus-of-inductive-constructions"
+        },
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.454,
+            "width": 0.5949,
+            "height": 0.0315
+          },
+          "rects": [
+            {
+              "x": 0.7149,
+              "y": 0.454,
+              "width": 0.0837,
+              "height": 0.0165
+            },
+            {
+              "x": 0.2037,
+              "y": 0.4692,
+              "width": 0.1712,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Calculus of Inductive Constructions"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2037,
+            "y": 0.4541,
+            "width": 0.055,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2037,
+              "y": 0.4541,
+              "width": 0.055,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "axiom_system"
+        },
+        "era_tier": {
+          "page_number": 13,
+          "box": {
+            "x": 0.4265,
+            "y": 0.2384,
+            "width": 0.0604,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.4265,
+              "y": 0.2384,
+              "width": 0.0604,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-grad-theorem",
+    "name": "Grad Theorem",
+    "aliases": [
+      "gradth",
+      "Homotopy Equivalences are Weak Equivalences"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "In homotopy type theory, every homotopy equivalence f : A \u2192 B (a map with a homotopy inverse f' : B \u2192 A and homotopies f' \u25e6 f ~ 1_A and f \u25e6 f' ~ 1_B) is a weak equivalence in Voevodsky's sense (all homotopy fibers hfiber f b are contractible), giving the converse to weqtoheq.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved formally in Coq using contractibility preservation under homotopy retracts (iscontrhfiberandhretract) and invariance of homotopy fibers under homotopy (iscontrhfiberandhomot).",
+    "related_entries": [
+      "Homotopy Equivalence",
+      "Weak Equivalence",
+      "Homotopy Fiber",
+      "Adjoint Equivalence"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.2037,
+        "y": 0.2081,
+        "width": 0.5925,
+        "height": 0.0696
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.2081,
+          "width": 0.5729,
+          "height": 0.0167
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2232,
+          "width": 0.3013,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2051,
+          "y": 0.2492,
+          "width": 0.5305,
+          "height": 0.0147
+        },
+        {
+          "x": 0.2376,
+          "y": 0.2632,
+          "width": 0.0691,
+          "height": 0.0145
+        }
+      ],
+      "target_text": "Using these two lemmas we obtain the converse of weqtoheq, called following Voevodsky the Grad Theorem, as follows: Theorem gradth { A B : UU } { f : A -> B } ( is : isheq f ) : isweq f .",
+      "fields": {
+        "name": {
+          "page_number": 39,
+          "box": {
+            "x": 0.3132,
+            "y": 0.2232,
+            "width": 0.1139,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3132,
+              "y": 0.2232,
+              "width": 0.1139,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Grad Theorem"
+        },
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.3543,
+            "y": 0.2233,
+            "width": 0.0728,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.3543,
+              "y": 0.2233,
+              "width": 0.0728,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-induction-on-weak-equivalences",
+    "name": "Induction on Weak Equivalences",
+    "aliases": [
+      "weqindelim",
+      "Equivalent Characterization of Univalence"
+    ],
+    "entry_type": "principle",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "The induction principle asserting that weak equivalences are inductively generated by identity weak equivalences idweq A, together with its corresponding computation principle weqindcomp. In the paper's Theorems weqcomp and univfromind, this principle (with computation) is shown to be logically equivalent to the Univalence Axiom.",
+    "originators": [
+      "Alvaro Pelayo",
+      "Michael A. Warren"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Equivalence proved in Section 8.1 of the paper via weqind, Theorem weqcomp, and Theorem univfromind (using the Grad Theorem).",
+    "related_entries": [
+      "Univalence Axiom",
+      "Grad Theorem",
+      "Identity Type",
+      "Weak Equivalence"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 40,
+      "box": {
+        "x": 0.2037,
+        "y": 0.7611,
+        "width": 0.5929,
+        "height": 0.0767
+      },
+      "rects": [
+        {
+          "x": 0.6575,
+          "y": 0.7611,
+          "width": 0.1388,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7762,
+          "width": 0.592,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.7907,
+          "width": 0.592,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8064,
+          "width": 0.5929,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.8216,
+          "width": 0.1354,
+          "height": 0.0162
+        }
+      ],
+      "target_text": "Thinking of E as a \u201cproperty\u201d of weak equivalences, this states that in order to prove that a property (definable type theoretically) of weak equivalences holds it suffices to prove that the property holds of identity weak equivalences. We refer to this as induction on weak equivalences.",
+      "fields": {
+        "entry_id": {
+          "page_number": 40,
+          "box": {
+            "x": 0.2037,
+            "y": 0.8065,
+            "width": 0.5929,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.6997,
+              "y": 0.8065,
+              "width": 0.097,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.8216,
+              "width": 0.1354,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "lo-induction-on-weak-equivalences"
+        },
+        "name": {
+          "page_number": 40,
+          "box": {
+            "x": 0.2037,
+            "y": 0.8065,
+            "width": 0.5929,
+            "height": 0.0313
+          },
+          "rects": [
+            {
+              "x": 0.6997,
+              "y": 0.8065,
+              "width": 0.097,
+              "height": 0.0162
+            },
+            {
+              "x": 0.2037,
+              "y": 0.8216,
+              "width": 0.1354,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Induction on Weak Equivalences"
+        },
+        "entry_type": {
+          "page_number": 40,
+          "box": {
+            "x": 0.6467,
+            "y": 0.4685,
+            "width": 0.0725,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.6467,
+              "y": 0.4685,
+              "width": 0.0725,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "principle"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-function-extensionality",
+    "name": "Function Extensionality",
+    "aliases": [
+      "funextsec",
+      "funextfun"
+    ],
+    "entry_type": "principle",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15"
+    ],
+    "statement_summary": "For continuous maps (or dependent sections) f, g, the canonical map sending paths from f to g in the function space to homotopies from f to g is a weak equivalence; in particular, homotopic functions are equal (connected by a path in the function space).",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Not derivable in intensional Martin-L\u00f6f type theory without the Univalence Axiom, but proved by Voevodsky (2011) to be a consequence of the Univalence Axiom.",
+    "related_entries": [
+      "Univalence Axiom",
+      "Impredicativity of h-Levels",
+      "Martin-L\u00f6f Type Theory"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "N. Gambino, The Univalence Axiom and Function Extensionality, Oberwolfach Reports 8 (2011), no. 1, p. 625.",
+        "authors": "N. Gambino",
+        "year": 2011,
+        "title": "The Univalence Axiom and Function Extensionality",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 42,
+      "box": {
+        "x": 0.2037,
+        "y": 0.5759,
+        "width": 0.5928,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.5759,
+          "width": 0.5725,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.591,
+          "width": 0.5928,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2037,
+          "y": 0.6061,
+          "width": 0.5038,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Voevodsky [70] showed that Function Extensionality (and a number of closely related principles) is a consequence of the Univalence Axiom. A sketch of the proof written in the usual mathematical style can be found in Gambino [18].",
+      "fields": {
+        "name": {
+          "page_number": 42,
+          "box": {
+            "x": 0.2372,
+            "y": 0.3516,
+            "width": 0.2005,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2372,
+              "y": 0.3516,
+              "width": 0.2005,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "Function Extensionality"
+        },
+        "entry_type": {
+          "page_number": 42,
+          "box": {
+            "x": 0.2678,
+            "y": 0.5163,
+            "width": 0.068,
+            "height": 0.0162
+          },
+          "rects": [
+            {
+              "x": 0.2678,
+              "y": 0.5163,
+              "width": 0.068,
+              "height": 0.0162
+            }
+          ],
+          "target_text": "principle"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-impredicativity-of-h-levels",
+    "name": "Impredicativity of h-Levels",
+    "aliases": [
+      "Lemma impred"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "For any natural number n, base type B : UU, and fibration E : B \u2192 UU, if every fiber E(x) is of h-level n, then the space of sections (\u2200 x : B, E(x)) is also of h-level n.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved by induction on n from the base case impredbase, which is an immediate consequence of Function Extensionality (funextsec) and hence of the Univalence Axiom.",
+    "related_entries": [
+      "Homotopy Levels (h-levels)",
+      "Function Extensionality",
+      "Univalence Axiom",
+      "h-Level of h-Universes"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.2037,
+        "y": 0.4441,
+        "width": 0.592,
+        "height": 0.0838
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.4441,
+          "width": 0.5725,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2037,
+          "y": 0.4594,
+          "width": 0.0779,
+          "height": 0.0162
+        },
+        {
+          "x": 0.205,
+          "y": 0.4857,
+          "width": 0.5575,
+          "height": 0.0145
+        },
+        {
+          "x": 0.2235,
+          "y": 0.4995,
+          "width": 0.2998,
+          "height": 0.0145
+        },
+        {
+          "x": 0.2697,
+          "y": 0.5134,
+          "width": 0.2997,
+          "height": 0.0145
+        }
+      ],
+      "target_text": "The following general principle of impredicativity of h-levels then follows by induction: Lemma impred ( n : nat ) : forall B : UU , forall E : B -> UU , ( forall x : B , isofhlevel n ( E x ) ) -> isofhlevel n ( forall x : B , E x ) .",
+      "fields": {
+        "entry_id": {
+          "page_number": 43,
+          "box": {
+            "x": 0.4793,
+            "y": 0.4441,
+            "width": 0.1959,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.4793,
+              "y": 0.4441,
+              "width": 0.1959,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "lo-impredicativity-of-h-levels"
+        },
+        "name": {
+          "page_number": 43,
+          "box": {
+            "x": 0.4793,
+            "y": 0.4441,
+            "width": 0.1959,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.4793,
+              "y": 0.4441,
+              "width": 0.1959,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Impredicativity of h-Levels"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-univalence-axiom-is-a-proposition",
+    "name": "Univalence Axiom is a Proposition",
+    "aliases": [
+      "Theorem isaxiomunivalence"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "The type isweqeqweqmap expressing the Univalence Axiom is of h-level 1 (a proposition, i.e., proof-irrelevant); consequently, if there exists a proof univ of the Univalence Axiom, the space of all such proofs is contractible.",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved using the impredicativity of h-levels (which relies on Function Extensionality / Univalence) and the fact that isweq f is a proposition (isapropisweq).",
+    "related_entries": [
+      "Univalence Axiom",
+      "Impredicativity of h-Levels",
+      "Homotopy Levels (h-levels)"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.2037,
+        "y": 0.1881,
+        "width": 0.592,
+        "height": 0.0573
+      },
+      "rects": [
+        {
+          "x": 0.2051,
+          "y": 0.1881,
+          "width": 0.4745,
+          "height": 0.0145
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2135,
+          "width": 0.592,
+          "height": 0.0166
+        },
+        {
+          "x": 0.2037,
+          "y": 0.2287,
+          "width": 0.5883,
+          "height": 0.0167
+        }
+      ],
+      "target_text": "Theorem isaxiomunivalence : isaprop ( isweqeqweqmap ) . That is, the type of the Univalence Axiom is a proposition and therefore, assuming that there exists a term univ of this type, the space of such terms is contractible.",
+      "fields": {
+        "entry_id": {
+          "page_number": 45,
+          "box": {
+            "x": 0.3732,
+            "y": 0.2135,
+            "width": 0.249,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.3732,
+              "y": 0.2135,
+              "width": 0.249,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "lo-univalence-axiom-is-a-proposition"
+        },
+        "name": {
+          "page_number": 45,
+          "box": {
+            "x": 0.3732,
+            "y": 0.2135,
+            "width": 0.249,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.3732,
+              "y": 0.2135,
+              "width": 0.249,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Univalence Axiom is a Proposition"
+        },
+        "entry_type": {
+          "page_number": 45,
+          "box": {
+            "x": 0.2051,
+            "y": 0.1882,
+            "width": 0.0685,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.2051,
+              "y": 0.1882,
+              "width": 0.0685,
+              "height": 0.0145
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-h-level-of-h-universes",
+    "name": "h-Level of h-Universes",
+    "aliases": [
+      "Theorem isofhlevelSnhn"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Homotopy Type Theory",
+      "Homotopy Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B15",
+      "55P99"
+    ],
+    "statement_summary": "Assuming the Univalence Axiom, for every natural number n, the h-universe total (fun x : UU => isofhlevel n x) of all small types of h-level n is itself of h-level (n + 1). In particular, hProp is a set (h-level 2) and hSet is a groupoid (h-level 3).",
+    "originators": [
+      "Vladimir Voevodsky"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Proved using the Univalence Axiom, the weak equivalence between paths in the h-universe and weak equivalences of underlying types (isweqhlevelneqweqmap), iscontrandweq (n = 0), and hlevelweqcodomain (n = m + 1).",
+    "related_entries": [
+      "Homotopy Levels (h-levels)",
+      "Univalence Axiom",
+      "Impredicativity of h-Levels"
+    ],
+    "source_paper_id": "1210.5658",
+    "source_paper_url": "https://arxiv.org/abs/1210.5658",
+    "primary_references": [
+      {
+        "citation_text": "V. Voevodsky, Coq library, available at www.math.ias.edu/~vladimir, 2011.",
+        "authors": "V. Voevodsky",
+        "year": 2011,
+        "title": "Coq library",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "1210.5658",
+      "arxiv": "1210.5658",
+      "file_path": "/home/peter/mathdb/data/downloads/1210.5658/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 46,
+      "box": {
+        "x": 0.2037,
+        "y": 0.1471,
+        "width": 0.5925,
+        "height": 0.0559
+      },
+      "rects": [
+        {
+          "x": 0.2037,
+          "y": 0.1471,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2051,
+          "y": 0.1746,
+          "width": 0.4936,
+          "height": 0.0146
+        },
+        {
+          "x": 0.2235,
+          "y": 0.1885,
+          "width": 0.3368,
+          "height": 0.0145
+        }
+      ],
+      "target_text": "Finally, we observe that the h-universe of types of h-level n itself has h-level (n+ 1): Theorem isofhlevelSnhn ( n : nat ) : isofhlevel ( S n ) ( total ( fun x : UU => isofhlevel n x ) ) .",
+      "fields": {
+        "name": {
+          "page_number": 46,
+          "box": {
+            "x": 0.539,
+            "y": 0.1477,
+            "width": 0.0701,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.539,
+              "y": 0.1477,
+              "width": 0.0701,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "h-Level of h-Universes"
+        },
+        "entry_type": {
+          "page_number": 46,
+          "box": {
+            "x": 0.2051,
+            "y": 0.1747,
+            "width": 0.0685,
+            "height": 0.0145
+          },
+          "rects": [
+            {
+              "x": 0.2051,
+              "y": 0.1747,
+              "width": 0.0685,
+              "height": 0.0145
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 46,
+          "box": {
+            "x": 0.6731,
+            "y": 0.8339,
+            "width": 0.0534,
+            "height": 0.014
+          },
+          "rects": [
+            {
+              "x": 0.6731,
+              "y": 0.8339,
+              "width": 0.0534,
+              "height": 0.014
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  }
+]

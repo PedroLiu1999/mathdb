@@ -1,0 +1,1534 @@
+[
+  {
+    "entry_id": "pr-ewens-pitman-random-partition-model",
+    "name": "Ewens\u2013Pitman Model",
+    "aliases": [
+      "Two-Parameter Ewens-Pitman Model",
+      "Ewens-Pitman Sampling Model"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Bayesian Nonparametrics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60C05",
+      "60G09"
+    ],
+    "statement_summary": "A two-parameter family of probability distributions on random partitions Pi_n of {1, ..., n} indexed by alpha in [0, 1) and theta > -alpha, assigning probability (1/k!) * multinom(n; n_1,...,n_k) * ([theta]_{k,alpha} / [theta]_n) * prod_{i=1}^k [1-alpha]_{n_i-1} to k blocks of sizes (n_1,...,n_k). Admits sequential Chinese restaurant process and Poisson-Dirichlet sampling constructions.",
+    "originators": [
+      "Jim Pitman"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Foundational framework in population genetics, Bayesian statistics, combinatorics, machine learning, and statistical physics.",
+    "related_entries": [
+      "Ewens Model (Ewens Sampling Formula)",
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime",
+      "Negative-Binomial Compound Poisson Representation of Ewens\u2013Pitman Blocks"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Pitman, J. (1995). Exchangeable and partially exchangeable random partitions. Probability Theory and Related Fields 102, 145\u2013158.",
+        "authors": "J. Pitman",
+        "year": 1995,
+        "title": "Exchangeable and partially exchangeable random partitions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Pitman, J. (2006). Combinatorial stochastic processes. Lecture Notes in Mathematics, Springer Verlag.",
+        "authors": "J. Pitman",
+        "year": 2006,
+        "title": "Combinatorial stochastic processes",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Pitman, J. and Yor, M. (1997). The two parameter Poisson-Dirichlet distribution derived from a stable subordinator. The Annals of Probability 25, 855\u2013900.",
+        "authors": "J. Pitman, M. Yor",
+        "year": 1997,
+        "title": "The two parameter Poisson-Dirichlet distribution derived from a stable subordinator",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1239,
+        "width": 0.7706,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1239,
+          "width": 0.7706,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.141,
+          "width": 0.6786,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The Ewens-Pitman model for random partitions first appeared in Pitman (1995) as a two-parameter generalization of the Ewens model in population genetics (Ewens, 1972; Crane, 2016).",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1494,
+            "y": 0.1239,
+            "width": 0.2601,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.1494,
+              "y": 0.1239,
+              "width": 0.2601,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2171,
+              "y": 0.1581,
+              "width": 0.1425,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "pr-ewens-pitman-random-partition-model"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1494,
+            "y": 0.1239,
+            "width": 0.1708,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1494,
+              "y": 0.1239,
+              "width": 0.1708,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Ewens\u2013Pitman Model"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6782,
+            "y": 0.1239,
+            "width": 0.056,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6782,
+              "y": 0.1239,
+              "width": 0.056,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1995"
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3902,
+            "width": 0.7705,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.7368,
+              "y": 0.3902,
+              "width": 0.0214,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2631,
+              "y": 0.4073,
+              "width": 0.6218,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4244,
+              "width": 0.1482,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Foundational framework in population genetics, Bayesian statistics, combinatorics, machine learning, and statistical physics."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-ewens-sampling-formula",
+    "name": "Ewens Model",
+    "aliases": [
+      "Ewens Sampling Formula"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Population Genetics",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60C05",
+      "92D10"
+    ],
+    "statement_summary": "The special case alpha = 0 of the Ewens\u2013Pitman model for random partitions of {1, ..., n} with parameter theta > 0, arising by random sampling from the Poisson\u2013Dirichlet distribution (Kingman, 1975). Its number of blocks K_n equals a sum of independent non-identically distributed Bernoulli random variables.",
+    "originators": [
+      "Warren Ewens"
+    ],
+    "year_formulated": 1972,
+    "resolution_details": "Foundational model in population genetics describing gene frequencies in a large neutral population at a locus.",
+    "related_entries": [
+      "Ewens\u2013Pitman Model",
+      "Korwar\u2013Hollander Almost-Sure and Gaussian Fluctuations for the Ewens Model",
+      "Berry\u2013Esseen Inequality for the Ewens Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Ewens, W. (1972). The sampling theory or selectively neutral alleles. Theoretical Population Biology 3, 87\u2013112.",
+        "authors": "W. Ewens",
+        "year": 1972,
+        "title": "The sampling theory or selectively neutral alleles",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Kingman, J.F.C. (1975). Random discrete distributions. Journal of the Royal Statistical Society Series B 37, 1\u201315.",
+        "authors": "J. F. C. Kingman",
+        "year": 1975,
+        "title": "Random discrete distributions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Crane, H. (2016). The ubiquitous Ewens sampling formula. Statistical Science 31, 1\u201319.",
+        "authors": "H. Crane",
+        "year": 2016,
+        "title": "The ubiquitous Ewens sampling formula",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.356,
+        "width": 0.7706,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.699,
+          "y": 0.356,
+          "width": 0.1806,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3731,
+          "width": 0.7706,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3902,
+          "width": 0.2431,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "For \u03b1 = 0 the Ewens-Pitman model reduces to the Ewens model, arising by random sampling the Poisson-Dirichlet distribution (Kingman, 1975).",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1494,
+            "y": 0.1239,
+            "width": 0.1708,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1494,
+              "y": 0.1239,
+              "width": 0.1708,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Ewens Model"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6345,
+            "y": 0.141,
+            "width": 0.0471,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6345,
+              "y": 0.141,
+              "width": 0.0471,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1972"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-korwar-hollander-ewens-fluctuations",
+    "name": "Korwar\u2013Hollander Almost-Sure and Gaussian Fluctuations for the Ewens Model",
+    "aliases": [
+      "Korwar-Hollander Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "graduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Limit Theorems",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F05",
+      "60F15"
+    ],
+    "statement_summary": "For the Ewens model (alpha = 0) with fixed theta > 0, as n -> +infinity the number of blocks K_n satisfies K_n / log(n) -> theta almost surely and sqrt(log n) * (K_n / log(n) - theta) -> sqrt(theta) N(0, 1) weakly.",
+    "originators": [
+      "Ramesh M. Korwar",
+      "Myles Hollander"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": "Proved in Korwar and Hollander (1973, Theorem 2.3); contrasted in this paper with the linear regime theta = lambda * n.",
+    "related_entries": [
+      "Ewens Model",
+      "Almost-Sure and Mittag-Leffler Fluctuations for the Ewens\u2013Pitman Model"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Korwar, R.M. and Hollander, M. (1973). Contribution to the theory of Dirichlet processes. The Annals of Probability 1, 705\u2013711.",
+        "authors": "R. M. Korwar, M. Hollander",
+        "year": 1973,
+        "title": "Contribution to the theory of Dirichlet processes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.51,
+        "width": 0.7712,
+        "height": 0.1553
+      },
+      "rects": [
+        {
+          "x": 0.5686,
+          "y": 0.51,
+          "width": 0.317,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5271,
+          "width": 0.0402,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4608,
+          "y": 0.5377,
+          "width": 0.069,
+          "height": 0.0194
+        },
+        {
+          "x": 0.8563,
+          "y": 0.5471,
+          "width": 0.0293,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4546,
+          "y": 0.5565,
+          "width": 0.0432,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5767,
+          "width": 0.0352,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4344,
+          "y": 0.5886,
+          "width": 0.1164,
+          "height": 0.0379
+        },
+        {
+          "x": 0.3735,
+          "y": 0.5979,
+          "width": 0.0432,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5755,
+          "y": 0.5976,
+          "width": 0.0688,
+          "height": 0.0289
+        },
+        {
+          "x": 0.8563,
+          "y": 0.5979,
+          "width": 0.0293,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4282,
+          "y": 0.6074,
+          "width": 0.0432,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.629,
+          "width": 0.7707,
+          "height": 0.0289
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6464,
+          "width": 0.1164,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "For \u03b1 = 0 and \u03b8 > 0, as n \u2192 +\u221e there hold Kn / log n a.s. \u2192 \u03b8 (2) and \u221alog n (Kn / log n \u2212 \u03b8) w\u2192 \u221a\u03b8 N(0, 1), (3) where N(0, 1) denotes the standard Gaussian random variable; see Korwar and Hollander (1973, Theorem 2.3).",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6464,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6464,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.831,
+            "y": 0.6293,
+            "width": 0.054,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.831,
+              "y": 0.6293,
+              "width": 0.054,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "1973"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-pitman-alpha-diversity-fluctuations",
+    "name": "Almost-Sure and Mittag-Leffler Fluctuations for the Ewens\u2013Pitman Model",
+    "aliases": [
+      "Pitman Alpha-Diversity Limit Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Limit Theorems",
+      "Mittag-Leffler Distribution",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F05",
+      "60F15"
+    ],
+    "statement_summary": "For the Ewens\u2013Pitman model with alpha in (0, 1) and fixed theta > -alpha, as n -> +infinity the number of blocks satisfies K_n / n^alpha -> S_{alpha,theta} almost surely and n^{alpha/2} (K_n / n^alpha - S_{alpha,theta}) -> sqrt(S~_{alpha,theta}) N(0, 1) weakly, where S_{alpha,theta} and S~_{alpha,theta} are scaled Mittag-Leffler random variables independent of N(0, 1).",
+    "originators": [
+      "Jim Pitman"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Established in Pitman (2006, Theorem 3.8) and Bercu and Favaro (2024, Theorem 2.8).",
+    "related_entries": [
+      "Ewens\u2013Pitman Model",
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Pitman, J. (2006). Combinatorial stochastic processes. Lecture Notes in Mathematics, Springer Verlag.",
+        "authors": "J. Pitman",
+        "year": 2006,
+        "title": "Combinatorial stochastic processes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Bercu, B. and Favaro, S. (2024). A martingale approach to Gaussian fluctuations and laws of iterated logarithm for Ewens-Pitman model. Stochastic Processes and Their Applications. To appear.",
+        "authors": "B. Bercu, S. Favaro",
+        "year": 2024,
+        "title": "A martingale approach to Gaussian fluctuations and laws of iterated logarithm for Ewens-Pitman model",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Zolotarev, V.M. (1986). One-dimensional Stable distributions. American Mathematical Society.",
+        "authors": "V. M. Zolotarev",
+        "year": 1986,
+        "title": "One-dimensional Stable distributions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7634,
+        "width": 0.7711,
+        "height": 0.0565
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7634,
+          "width": 0.7708,
+          "height": 0.0231
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7805,
+          "width": 0.7711,
+          "height": 0.0321
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8011,
+          "width": 0.459,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "where S\u03b1,\u03b8 and S\u02dc\u03b1,\u03b8 denote scaled Mittag-Leffler random variables (Zolotarev, 1986; Bingham et al., 1989), sharing the same distribution, and S\u02dc\u03b1,\u03b8 is independent of N(0, 1); see Pitman (2006, Theorem 3.8) and Bercu and Favaro (2024, Theorem 2.8).",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.8011,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.8011,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.8314,
+            "y": 0.784,
+            "width": 0.054,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.8314,
+              "y": 0.784,
+              "width": 0.054,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "2006"
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.784,
+            "width": 0.7711,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7664,
+              "y": 0.784,
+              "width": 0.1191,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8011,
+              "width": 0.459,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Established in Pitman (2006, Theorem 3.8) and Bercu and Favaro (2024, Theorem 2.8)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-ewens-pitman-linear-regime-lln-clt",
+    "name": "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime",
+    "aliases": [
+      "Theorem 1.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Limit Theorems",
+      "Ewens\u2013Pitman Model",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F05",
+      "60C05"
+    ],
+    "statement_summary": "For alpha in [0, 1) and theta = lambda * n with lambda > 0, the number of blocks K_n in the Ewens\u2013Pitman model satisfies E[K_n] = n * m_{alpha,lambda} + O(1), Var(K_n) = n * s_{alpha,lambda}^2 + O(1), the weak LLN K_n / n -> m_{alpha,lambda} in probability, and the CLT (K_n - n * m_{alpha,lambda}) / sqrt(n * s_{alpha,lambda}^2) -> N(0, 1) weakly. Moreover, m_{0,lambda} = lim_{alpha -> 0+} m_{alpha,lambda} and s_{0,lambda}^2 = lim_{alpha -> 0+} s_{alpha,lambda}^2.",
+    "originators": [
+      "Claudia Contardi",
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 2 for alpha in (0, 1) via the negative-Binomial compound Poisson construction and in Section 3 for alpha = 0 via the independent Bernoulli sum representation and characteristic function asymptotics.",
+    "related_entries": [
+      "Ewens\u2013Pitman Model",
+      "Strong Law of Large Numbers for the Ewens\u2013Pitman Model in the Linear Regime",
+      "Berry\u2013Esseen Inequality for the Ewens Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Feng, S. (2007). Large deviations associated with Poisson\u2013Dirichlet distribution and Ewens sampling formula. The Annals of Applied Probability17, 1570\u20131595.",
+        "authors": "S. Feng",
+        "year": 2007,
+        "title": "Large deviations associated with Poisson\u2013Dirichlet distribution and Ewens sampling formula",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Dolera, E. and Favaro, S. (2020). A Berry\u2013Esseen theorem for Pitman\u2019s \u03b1\u2013diversity. The Annals of Applied Probability 30, 847\u2013869.",
+        "authors": "E. Dolera, S. Favaro",
+        "year": 2020,
+        "title": "A Berry\u2013Esseen theorem for Pitman\u2019s \u03b1\u2013diversity",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2355,
+        "width": 0.7718,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2355,
+          "width": 0.7718,
+          "height": 0.0194
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2526,
+          "width": 0.3938,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 1.2. For n \u2208 N, let Kn be the number of partition blocks under the Ewens-Pitman model with parameter \u03b1 \u2208 [0, 1) and \u03b8 = \u03bbn, with \u03bb > 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2363,
+            "width": 0.0867,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2363,
+              "width": 0.0867,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-ewens-pitman-linear-regime-slln",
+    "name": "Strong Law of Large Numbers for the Ewens\u2013Pitman Model in the Linear Regime",
+    "aliases": [
+      "Equation (10)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Random Partitions",
+      "Limit Theorems",
+      "Almost-Sure Convergence",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F15",
+      "60C05"
+    ],
+    "statement_summary": "For alpha in [0, 1) and theta = lambda * n with lambda > 0, the sequence K_n of block counts in the Ewens\u2013Pitman model satisfies K_n / n -> m_{alpha,lambda} almost surely as n -> +infinity.",
+    "originators": [
+      "Claudia Contardi",
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 4 by combining the fourth central moment bound E[(K_n - E[K_n])^4] = O(n^2) with Markov's inequality (exponent p = 4) and the Borel\u2013Cantelli lemma.",
+    "related_entries": [
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime",
+      "Borel\u2013Cantelli Lemma and Fourth-Moment Strong LLN Argument"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.0931,
+        "width": 0.7712,
+        "height": 0.068
+      },
+      "rects": [
+        {
+          "x": 0.4365,
+          "y": 0.0931,
+          "width": 0.4487,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1103,
+          "width": 0.1457,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4451,
+          "y": 0.1236,
+          "width": 0.0629,
+          "height": 0.0194
+        },
+        {
+          "x": 0.5101,
+          "y": 0.1329,
+          "width": 0.0468,
+          "height": 0.0188
+        },
+        {
+          "x": 0.8474,
+          "y": 0.1329,
+          "width": 0.0382,
+          "height": 0.0188
+        },
+        {
+          "x": 0.452,
+          "y": 0.1424,
+          "width": 0.0172,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "A stronger version of the LLN (8) will be also established, showing that as n \u2192 +\u221e Kn / n a.s. \u2192 m\u03b1,\u03bb. (10)",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.754,
+            "y": 0.8791,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.754,
+              "y": 0.8791,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-ewens-linear-regime-berry-esseen",
+    "name": "Berry\u2013Esseen Inequality for the Ewens Model in the Linear Regime",
+    "aliases": [
+      "Equation (11)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Berry\u2013Esseen Bounds",
+      "Random Partitions",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F05",
+      "60C05"
+    ],
+    "statement_summary": "For the Ewens model (alpha = 0) with theta = lambda * n (lambda > 0), letting F_n and Phi be the CDFs of n^{-1/2} s_{0,lambda}^{-1} (K_n - n m_{0,lambda}) and N(0, 1), there exist C > 0 and n_bar in N such that ||F_n - Phi||_inf <= C log(n) / n^{1/8} for all n >= n_bar.",
+    "originators": [
+      "Claudia Contardi",
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Section 5 using Lemma 3.1 (characteristic function approximation via Stirling's expansion of the Gamma function) and Petrov's Berry\u2013Esseen smoothing inequality (Petrov, 1975, Chapter V, Theorem 2).",
+    "related_entries": [
+      "Ewens Model",
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Petrov, V.V. (1975). Sums of independent random variables. Springer.",
+        "authors": "V. V. Petrov",
+        "year": 1975,
+        "title": "Sums of independent random variables",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Chow, Y.S. and Teicher, H. (1997) Probability theory. Independence, interchangeability, martingales. Springer.",
+        "authors": "Y. S. Chow, H. Teicher",
+        "year": 1997,
+        "title": "Probability theory. Independence, interchangeability, martingales",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2986,
+        "width": 0.7712,
+        "height": 0.1044
+      },
+      "rects": [
+        {
+          "x": 0.6986,
+          "y": 0.2986,
+          "width": 0.1867,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3157,
+          "width": 0.3925,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5187,
+          "y": 0.341,
+          "width": 0.0741,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4052,
+          "y": 0.35,
+          "width": 0.0353,
+          "height": 0.0289
+        },
+        {
+          "x": 0.8474,
+          "y": 0.3503,
+          "width": 0.0382,
+          "height": 0.0188
+        },
+        {
+          "x": 0.5364,
+          "y": 0.3597,
+          "width": 0.038,
+          "height": 0.0195
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3843,
+          "width": 0.1831,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "then we will show that there exist a constant C > 0 and n\u00af \u2208 N such that \u2225Fn \u2212 \u03a6\u2225\u221e \u2264 C log(n) / n^{1/8} (11) holds for every n \u2265 n\u00af;",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.449,
+            "y": 0.8962,
+            "width": 0.0699,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.449,
+              "y": 0.8962,
+              "width": 0.0699,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-negative-binomial-compound-poisson-representation",
+    "name": "Negative-Binomial Compound Poisson Representation of Ewens\u2013Pitman Blocks",
+    "aliases": [
+      "Dolera\u2013Favaro Representation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "graduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Compound Poisson Processes",
+      "Random Partitions",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60C05",
+      "60E05"
+    ],
+    "statement_summary": "For alpha in (0, 1), theta > 0, and every n in N, the number of blocks K_n under the Ewens\u2013Pitman model satisfies the distributional identity K_n =^d R(alpha, n, Z_{theta,n}), where R(alpha, n, z) is the number of blocks in a negative-Binomial compound Poisson random partition and Z_{theta,n} = S_{alpha,theta} G_{theta+n,1}^alpha for independent scaled Mittag-Leffler S_{alpha,theta} and Gamma G_{theta+n,1} random variables.",
+    "originators": [
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Established in Dolera and Favaro (2020, Proposition 1); used here with theta = lambda * n to prove the CLT for alpha in (0, 1).",
+    "related_entries": [
+      "Ewens\u2013Pitman Model",
+      "LLN and Berry\u2013Esseen Theorem for the Negative-Binomial Compound Poisson Random Partition"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Dolera, E. and Favaro, S. (2020). A Berry\u2013Esseen theorem for Pitman\u2019s \u03b1\u2013diversity. The Annals of Applied Probability 30, 847\u2013869.",
+        "authors": "E. Dolera, S. Favaro",
+        "year": 2020,
+        "title": "A Berry\u2013Esseen theorem for Pitman\u2019s \u03b1\u2013diversity",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Dolera, E. and Favaro, S. (2021). A compound Poisson perspective of Ewens-Pitman sampling model. Mathematics 9, 2820.",
+        "authors": "E. Dolera, S. Favaro",
+        "year": 2021,
+        "title": "A compound Poisson perspective of Ewens-Pitman sampling model",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Charalambides, C.A. (2007). Distributions of random partitions and their applications. Methodology and Computing in Applied Probability 9, 163\u2013193.",
+        "authors": "C. A. Charalambides",
+        "year": 2007,
+        "title": "Distributions of random partitions and their applications",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8476,
+        "width": 0.7712,
+        "height": 0.068
+      },
+      "rects": [
+        {
+          "x": 0.5756,
+          "y": 0.8476,
+          "width": 0.3099,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8647,
+          "width": 0.4316,
+          "height": 0.0188
+        },
+        {
+          "x": 0.4184,
+          "y": 0.8918,
+          "width": 0.1631,
+          "height": 0.0239
+        },
+        {
+          "x": 0.8474,
+          "y": 0.8962,
+          "width": 0.0382,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "For \u03b1 \u2208 (0, 1) and \u03b8 > 0, Dolera and Favaro (2020, Proposition 1) shows that for any n \u2208 N Kn d= R(\u03b1, n, Z\u03b8,n), (16)",
+      "fields": {
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1721,
+            "y": 0.8647,
+            "width": 0.054,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1721,
+              "y": 0.8647,
+              "width": 0.054,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "2020"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-neg-binomial-compound-poisson-lln-berry-esseen",
+    "name": "LLN and Berry\u2013Esseen Theorem for the Negative-Binomial Compound Poisson Random Partition",
+    "aliases": [
+      "Proposition 2.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "education_level": "research_frontier",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Compound Poisson Processes",
+      "Berry\u2013Esseen Bounds",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F05",
+      "60C05"
+    ],
+    "statement_summary": "For R_n(z) := R(alpha, n, nz) with alpha in (0, 1) and z > 0, E[R_n(z)] = n mu(z) + O(1), Var(R_n(z)) = n sigma^2(z) + O(1), R_n(z)/n -> mu(z) in probability, and the Kolmogorov distance between the standardized CDF F_{W_n(z)} and Phi is bounded uniformly on compact intervals [zeta_0, zeta_1] by C(z) log(n) / n^{1/8}.",
+    "originators": [
+      "Claudia Contardi",
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Proved in Appendix A.5 of the paper.",
+    "related_entries": [
+      "Negative-Binomial Compound Poisson Representation of Ewens\u2013Pitman Blocks",
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.0931,
+        "width": 0.7719,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.0931,
+          "width": 0.7719,
+          "height": 0.0188
+        },
+        {
+          "x": 0.14,
+          "y": 0.1103,
+          "width": 0.4615,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Proposition 2.2 (LLN and Berry-Esseen theorem for Rn(z)). For any \u03b1 \u2208 (0, 1) and z > 0, let \u00b5 : (0, +\u221e) \u2192 R and \u03c3 : (0, +\u221e) \u2192 R be functions defined as",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.4526,
+            "y": 0.0931,
+            "width": 0.0699,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4526,
+              "y": 0.0931,
+              "width": 0.0699,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "pr-ewens-pitman-linear-regime-ldp-open",
+    "name": "Large Deviation Principle for the Ewens\u2013Pitman Model in the Linear Regime",
+    "aliases": [
+      "Extension of Feng (2007) LDP to Alpha in (0, 1)"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "education_level": "research_frontier",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Large Deviations",
+      "Random Partitions",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F10",
+      "60C05"
+    ],
+    "statement_summary": "Extend the large deviation principle of Feng (2007, Theorems 4.1 and 4.4) for the number of blocks K_n in the Ewens model (alpha = 0) under the linear regime theta = lambda * n to the two-parameter Ewens\u2013Pitman random partition with alpha in (0, 1).",
+    "originators": [
+      "Claudia Contardi",
+      "Emanuele Dolera",
+      "Stefano Favaro"
+    ],
+    "year_formulated": 2024,
+    "resolution_details": "Open; noted in Section 1.2 that nothing is known on the large theta asymptotic behaviour of K_n for alpha in (0, 1), not even an extension of Feng (2007).",
+    "related_entries": [
+      "Ewens\u2013Pitman Model",
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [
+      {
+        "citation_text": "Feng, S. (2007). Large deviations associated with Poisson\u2013Dirichlet distribution and Ewens sampling formula. The Annals of Applied Probability17, 1570\u20131595.",
+        "authors": "S. Feng",
+        "year": 2007,
+        "title": "Large deviations associated with Poisson\u2013Dirichlet distribution and Ewens sampling formula",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Feng, S. and Gao, F.Q. (2010). Asymptotic results for the two-parameter Poisson-Dirichlet distribution. Stochastic Processes and their Applications120, 1159\u20131177.",
+        "authors": "S. Feng, F. Q. Gao",
+        "year": 2010,
+        "title": "Asymptotic results for the two-parameter Poisson-Dirichlet distribution",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7429,
+        "width": 0.7711,
+        "height": 0.053
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7429,
+          "width": 0.7711,
+          "height": 0.0194
+        },
+        {
+          "x": 0.1144,
+          "y": 0.76,
+          "width": 0.7705,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7771,
+          "width": 0.3377,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Instead, nothing is known on the large \u03b8 asymptotic behaviour of the number Kn of blocks in the Ewens-Pitman random partition, not even an extension of the large deviation principle of Feng (2007, Theorem 4.1. and Theorem 4.4.)."
+    }
+  },
+  {
+    "entry_id": "pr-chebyshev-inequality-lln",
+    "name": "Chebyshev's Inequality (Weak Law of Large Numbers Application)",
+    "aliases": [
+      "Chebyshev's Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Probability Inequalities",
+      "Weak Law of Large Numbers",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60E15",
+      "60F05"
+    ],
+    "statement_summary": "For a random variable X with finite mean and variance and any epsilon > 0, P[|X - E[X]| > n * epsilon] <= Var(X) / (n^2 * epsilon^2). Applied here to K_n and Z_n with Var = O(n) to deduce convergence in probability of K_n/n and Z_n/n.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Classical probability inequality used in Section 2.2 and Appendix A.3 to establish weak laws of large numbers.",
+    "related_entries": [
+      "Law of Large Numbers and Central Limit Theorem for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1861,
+        "width": 0.7705,
+        "height": 0.1066
+      },
+      "rects": [
+        {
+          "x": 0.8079,
+          "y": 0.1861,
+          "width": 0.0769,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1465,
+          "y": 0.2032,
+          "width": 0.4504,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2576,
+          "y": 0.2292,
+          "width": 0.0988,
+          "height": 0.0194
+        },
+        {
+          "x": 0.6205,
+          "y": 0.2292,
+          "width": 0.1402,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2234,
+          "y": 0.2385,
+          "width": 0.02,
+          "height": 0.0188
+        },
+        {
+          "x": 0.423,
+          "y": 0.2382,
+          "width": 0.1783,
+          "height": 0.0289
+        },
+        {
+          "x": 0.7122,
+          "y": 0.2385,
+          "width": 0.0201,
+          "height": 0.0188
+        },
+        {
+          "x": 0.2984,
+          "y": 0.248,
+          "width": 0.0172,
+          "height": 0.0188
+        },
+        {
+          "x": 0.6362,
+          "y": 0.2473,
+          "width": 0.0402,
+          "height": 0.0195
+        },
+        {
+          "x": 0.7443,
+          "y": 0.248,
+          "width": 0.0172,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2738,
+          "width": 0.0391,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Then, fix \u03b5 > 0 and combine Chebyshev\u2019s inequality with (7) to obtain P[|Kn \u2212 E[Kn]| > n\u03b5] \u2264 Var(Kn) / (n2\u03b52) = O(1/n) as n \u2192 +\u221e."
+    }
+  },
+  {
+    "entry_id": "pr-borel-cantelli-strong-lln-method",
+    "name": "Borel\u2013Cantelli Lemma and Markov's Inequality Strong LLN Criterion",
+    "aliases": [
+      "Borel-Cantelli Lemma",
+      "Markov's Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "education_level": "undergraduate",
+    "primary_field": "Probability, Stochastic Analysis & Statistics",
+    "subfields": [
+      "Probability Inequalities",
+      "Strong Law of Large Numbers",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "60F15",
+      "60E15"
+    ],
+    "statement_summary": "If sum_{n=0}^{+inf} P(|X_n - E[X_n]| > n * epsilon) < +infinity for every epsilon > 0, the Borel\u2013Cantelli lemma implies (X_n - E[X_n])/n -> 0 almost surely. By Markov's inequality with exponent p = 4, a fourth central moment bound E[(X_n - E[X_n])^4] = O(n^2) guarantees summability since O(n^2 / n^4) = O(n^{-2}).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Classical criterion applied in Section 4 to establish the strong law of large numbers (10).",
+    "related_entries": [
+      "Strong Law of Large Numbers for the Ewens\u2013Pitman Model in the Linear Regime"
+    ],
+    "source_paper_id": "2412.11493",
+    "source_paper_url": "https://arxiv.org/abs/2412.11493",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2412.11493",
+      "arxiv": "2412.11493",
+      "file_path": "/home/peter/mathdb/data/downloads/2412.11493/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1839,
+        "width": 0.7706,
+        "height": 0.1226
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1839,
+          "width": 0.7706,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.201,
+          "width": 0.4679,
+          "height": 0.0188
+        },
+        {
+          "x": 0.3957,
+          "y": 0.2437,
+          "width": 0.1822,
+          "height": 0.0289
+        },
+        {
+          "x": 0.3666,
+          "y": 0.2637,
+          "width": 0.0326,
+          "height": 0.014
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2877,
+          "width": 0.1963,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The almost sure convergence to 0 of the first term on the right-hand side follows from a standard application of the Borel\u2013Cantelli lemma, after proving that \u2211 P(|Kn \u2212 E[Kn]| > n\u03b5) < +\u221e holds true for any \u03b5 > 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.6783,
+            "y": 0.662,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6783,
+              "y": 0.662,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 17,
+          "box": {
+            "x": 0.5111,
+            "y": 0.2877,
+            "width": 0.0585,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5111,
+              "y": 0.2877,
+              "width": 0.0585,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3722 @@
+[
+  {
+    "entry_id": "cs-no-cloning-theorem",
+    "name": "No-Cloning Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Information Theory",
+      "Quantum Error Correction",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "No machine can copy an arbitrary unknown quantum state, although some specific restricted sets of states can be cloned. This obstacle prevents classical error correction algorithms from being directly applied to quantum systems.",
+    "originators": [
+      "W. K. Wootters",
+      "W. H. Zurek"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Established theorem cited as a fundamental barrier motivating quantum error correction codes.",
+    "related_entries": [
+      "Quantum Error Correction",
+      "Shor's 9-Qubit Code"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Wootters, W. K., and Zurek, W. H. The no-cloning theorem. Physics Today 62, 2 (2009), 76\u201377.",
+        "authors": "W. K. Wootters, W. H. Zurek",
+        "year": 2009,
+        "title": "The no-cloning theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.4749,
+        "y": 0.5891,
+        "width": 0.3484,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.7236,
+          "y": 0.5891,
+          "width": 0.0997,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.6064,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.6236,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.641,
+          "width": 0.1333,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "The no-cloning theorem, as described in [273], states that no machine can copy any given quantum state (note that some but not all states can be cloned).",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4749,
+            "y": 0.5891,
+            "width": 0.3484,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.7508,
+              "y": 0.5891,
+              "width": 0.0725,
+              "height": 0.0157
+            },
+            {
+              "x": 0.4749,
+              "y": 0.6064,
+              "width": 0.059,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "No-Cloning Theorem"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4749,
+            "y": 0.6064,
+            "width": 0.059,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4749,
+              "y": 0.6064,
+              "width": 0.059,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-shor-9-qubit-code-and-css-stabilizer-codes",
+    "name": "Shor's 9-Qubit Code, CSS Codes, and Stabilizer Codes",
+    "aliases": [
+      "CSS code",
+      "Stabilizer codes"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Error Correction",
+      "Coding Theory",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Shor's 9-qubit code encodes 1 logical qubit in 9 qubits to correct arbitrary single-qubit errors; higher-rate CSS codes (Calderbank-Shor-Steane) were inspired by classical Hamming codes, and stabilizer codes generalize both constructions.",
+    "originators": [
+      "Peter Shor",
+      "A. R. Calderbank",
+      "A. Steane",
+      "Daniel Gottesman",
+      "E. M. Rains",
+      "N. J. A. Sloane"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Foundational family of quantum error-correcting codes mitigating decoherence.",
+    "related_entries": [
+      "No-Cloning Theorem",
+      "Quantum Tanner Codes"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Shor, P. W. Scheme for reducing decoherence in quantum computer memory. R2493\u2013R2496.",
+        "authors": "P. W. Shor",
+        "year": 1995,
+        "title": "Scheme for reducing decoherence in quantum computer memory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Calderbank, A. R., and Shor, P. W. Good quantum error-correcting codes exist. Phys. Rev. A 54 (Aug 1996), 1098\u20131105.",
+        "authors": "A. R. Calderbank, P. W. Shor",
+        "year": 1996,
+        "title": "Good quantum error-correcting codes exist",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Gottesman, D. Stabilizer codes and quantum error correction, 1997.",
+        "authors": "D. Gottesman",
+        "year": 1997,
+        "title": "Stabilizer codes and quantum error correction",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Calderbank, A. R., Rains, E. M., Shor, P. W., and Sloane, N. J. A. Quantum error correction via codes over gf(4), 1997.",
+        "authors": "A. R. Calderbank, E. M. Rains, P. W. Shor, N. J. A. Sloane",
+        "year": 1997,
+        "title": "Quantum error correction via codes over gf(4)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1767,
+        "y": 0.1221,
+        "width": 0.3484,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.1767,
+          "y": 0.1221,
+          "width": 0.3459,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.1394,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.1567,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1767,
+          "y": 0.174,
+          "width": 0.0403,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "One of the famous codes is Peter Schor\u2019s 9-qubit code, first introduced in 1995 in [250], which encodes 1 logical qubit in 9 qubits, capable of correcting arbitrary errors in a single qubit.",
+      "fields": {
+        "era_tier": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2366,
+            "y": 0.7275,
+            "width": 0.0546,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2366,
+              "y": 0.7275,
+              "width": 0.0546,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "classical"
+        },
+        "year_formulated": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2335,
+            "y": 0.1394,
+            "width": 0.0343,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2335,
+              "y": 0.1394,
+              "width": 0.0343,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "1995"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-margolus-levitin-aharonov-quantum-speed-limits",
+    "name": "Margolus-Levitin and Aharonov et al. Quantum Time Bounds",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Quantum Physics",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Physical bounds establishing the minimum time required to evolve a quantum state into an orthogonal state based on the energy expectation value.",
+    "originators": [
+      "Margolus",
+      "Levitin",
+      "Y. Aharonov",
+      "D. Bohm",
+      "J. Anandan"
+    ],
+    "year_formulated": 1961,
+    "resolution_details": "Proved physical lower bounds connecting quantum computational complexity to energy constraints.",
+    "related_entries": [
+      "Quantum Computational Complexity",
+      "Quantum Kolmogorov Complexity"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aharonov, Y., and Bohm, D. Time in the quantum theory and the uncertainty relation for time and energy. Physical Review 122, 5 (1961), 1649.",
+        "authors": "Y. Aharonov, D. Bohm",
+        "year": 1961,
+        "title": "Time in the quantum theory and the uncertainty relation for time and energy",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Anandan, J., and Aharonov, Y. Geometry of quantum evolution. Physical review letters 65, 14 (1990), 1697.",
+        "authors": "J. Anandan, Y. Aharonov",
+        "year": 1990,
+        "title": "Geometry of quantum evolution",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1167,
+        "y": 0.1567,
+        "width": 0.3484,
+        "height": 0.1194
+      },
+      "rects": [
+        {
+          "x": 0.4004,
+          "y": 0.1567,
+          "width": 0.0621,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.174,
+          "width": 0.3458,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.1913,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2086,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2259,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2432,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2605,
+          "width": 0.2082,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "In the domain of quantum mechanics, the time required for computation is bound by physical limits, as indicated by the Margolus and Levitin [209] bounds and the Aharonov et al. [12, 20, 207] bounds, which establish the minimum time needed to evolve a state into an orthogonal state based on the energy expectation value.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1167,
+            "y": 0.2086,
+            "width": 0.3484,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.1167,
+              "y": 0.2086,
+              "width": 0.3484,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1167,
+              "y": 0.2259,
+              "width": 0.02,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Margolus-Levitin and Aharonov et al. Quantum Time Bounds"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1167,
+            "y": 0.1913,
+            "width": 0.3484,
+            "height": 0.0848
+          },
+          "rects": [
+            {
+              "x": 0.2476,
+              "y": 0.1913,
+              "width": 0.0571,
+              "height": 0.0156
+            },
+            {
+              "x": 0.2852,
+              "y": 0.2086,
+              "width": 0.1001,
+              "height": 0.0156
+            },
+            {
+              "x": 0.3501,
+              "y": 0.2259,
+              "width": 0.115,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1649,
+              "y": 0.2432,
+              "width": 0.3002,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1167,
+              "y": 0.2605,
+              "width": 0.2082,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Physical bounds establishing the minimum time required to evolve a quantum state into an orthogonal state based on the energy expectation value."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-bqp-relationship-to-p-and-np",
+    "name": "Relationship of BQP to P, BPP, and NP-Complete",
+    "aliases": [
+      "BQP vs NP-complete"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Complexity Classes",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Determines the exact relationship between Bounded-error Quantum Polynomial-time (BQP) and the classical complexity classes P, BPP, and NP, in particular whether BQP contains or interacts with NP-complete problems.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Remains open (listed as Open Problem 58 in the survey).",
+    "related_entries": [
+      "Yamakawa-Zhandry Random Oracle Separation",
+      "QCMA vs QMA Separation"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 53,
+      "box": {
+        "x": 0.4749,
+        "y": 0.4075,
+        "width": 0.3492,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.5729,
+          "y": 0.4075,
+          "width": 0.2471,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4247,
+          "width": 0.3492,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4421,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4594,
+          "width": 0.3461,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4767,
+          "width": 0.068,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "The relationship between the class of problems solvable by quantum algorithms (denoted by BQP) and the well-known classical classes P and NP has already been discussed in the literature [217]. Does BQP interact with NP-Complete?",
+      "fields": {
+        "entry_type": {
+          "page_number": 53,
+          "box": {
+            "x": 0.4912,
+            "y": 0.4075,
+            "width": 0.0605,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4912,
+              "y": 0.4075,
+              "width": 0.0605,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-yamakawa-zhandry-oracle-separation",
+    "name": "Yamakawa-Zhandry Unconditional Random Oracle Separation",
+    "aliases": [
+      "Verifiable Quantum Advantage without Structure"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Cryptography",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Unconditionally relative to a random oracle with probability one: BQP can solve certain NP search problems that BPP cannot; there exist functions efficiently invertible quantumly that remain one-way and collision-resistant classically; and there exist publicly verifiable proofs of quantumness with minimal interaction (non-interactive for uniform adversaries).",
+    "originators": [
+      "Takashi Yamakawa",
+      "Mark Zhandry"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved unconditionally in the random oracle model; can be heuristically instantiated in Minicrypt using a hash function like SHA2.",
+    "related_entries": [
+      "Aaronson-Ambainis Conjecture",
+      "Proof of Quantum Depth"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Yamakawa, T., and Zhandry, M. Verifiable quantum advantage without structure. In 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS) (2022), IEEE, pp. 69\u201374.",
+        "authors": "T. Yamakawa, M. Zhandry",
+        "year": 2022,
+        "title": "Verifiable quantum advantage without structure",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.5349,
+        "y": 0.2086,
+        "width": 0.3488,
+        "height": 0.0925
+      },
+      "rects": [
+        {
+          "x": 0.558,
+          "y": 0.2086,
+          "width": 0.3257,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.2259,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5349,
+          "y": 0.2432,
+          "width": 0.1797,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5748,
+          "y": 0.2682,
+          "width": 0.3085,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5748,
+          "y": 0.2855,
+          "width": 0.2148,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Yamakawa and Zhandry [278] proved unconditionally unless otherwise stated, that relative to the oracle, with probability one, it holds that: BQP may solve some NP search problems, but the same is not true for BPP machines.",
+      "fields": {
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.7396,
+            "y": 0.2086,
+            "width": 0.0473,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.7396,
+              "y": 0.2086,
+              "width": 0.0473,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.5743,
+            "y": 0.4584,
+            "width": 0.3065,
+            "height": 0.0675
+          },
+          "rects": [
+            {
+              "x": 0.5743,
+              "y": 0.4584,
+              "width": 0.214,
+              "height": 0.0156
+            },
+            {
+              "x": 0.6302,
+              "y": 0.4757,
+              "width": 0.2065,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5748,
+              "y": 0.493,
+              "width": 0.0902,
+              "height": 0.0156
+            },
+            {
+              "x": 0.7893,
+              "y": 0.493,
+              "width": 0.0915,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5748,
+              "y": 0.5103,
+              "width": 0.044,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Unconditionally relative to a random oracle with probability one: BQP can solve certain NP search problems that BPP cannot; there exist functions efficiently invertible quantumly that remain one-way and collision-resistant classically; and there exist publicly verifiable proofs of quantumness with minimal interaction (non-interactive for uniform adversaries)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-aaronson-ambainis-conjecture",
+    "name": "Aaronson-Ambainis Conjecture",
+    "aliases": [
+      "Need for structure in quantum speedups"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Query Complexity",
+      "Boolean Functions",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A conjecture about the structure needed for quantum speedups (specifically referenced in the context of the Yamakawa-Zhandry theorem): if true, it implies the existence of publicly verifiable certifiable randomness with minimal rounds of interaction.",
+    "originators": [
+      "Scott Aaronson",
+      "Andris Ambainis"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Not contradicted by the Yamakawa-Zhandry oracle separation; remains open.",
+    "related_entries": [
+      "Yamakawa-Zhandry Unconditional Random Oracle Separation",
+      "Certified Randomness from Quantum Supremacy"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aaronson, S., and Ambainis, A. The need for structure in quantum speedups. Theory of Computing 10, 1 (2014), 133\u2013166.",
+        "authors": "S. Aaronson, A. Ambainis",
+        "year": 2014,
+        "title": "The need for structure in quantum speedups",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.5742,
+        "y": 0.5968,
+        "width": 0.3094,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.5742,
+          "y": 0.5968,
+          "width": 0.309,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5748,
+          "y": 0.6141,
+          "width": 0.3089,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5748,
+          "y": 0.6314,
+          "width": 0.3085,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5748,
+          "y": 0.6487,
+          "width": 0.2964,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "As a conjecture, they mentioned that considering the Aaronson-Ambanis conjecture is true, one may conclude that there is publicly verifiable certifiable randomness with minimal rounds of interaction.",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.6053,
+            "y": 0.5968,
+            "width": 0.0737,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.6053,
+              "y": 0.5968,
+              "width": 0.0737,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "resolution_details": {
+          "page_number": 18,
+          "box": {
+            "x": 0.6311,
+            "y": 0.1567,
+            "width": 0.0543,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.6311,
+              "y": 0.1567,
+              "width": 0.0543,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Not contradicted by the Yamakawa-Zhandry oracle separation; remains open."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-abrams-lloyd-nonlinear-quantum-mechanics",
+    "name": "Abrams-Lloyd Nonlinear Quantum Mechanics Complexity Collapse",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Quantum Foundations",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Nonlinear time evolution (as in the Weinberg model of nonlinear quantum mechanics) would allow a quantum computer to solve NP-complete and #P problems in polynomial time.",
+    "originators": [
+      "D. S. Abrams",
+      "S. Lloyd"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Proved under the hypothetical assumption of nonlinear quantum mechanics; all known experiments confirm the linearity of quantum mechanics to high accuracy.",
+    "related_entries": [
+      "BQP vs NP-complete"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Abrams, D. S., and Lloyd, S. Nonlinear quantum mechanics implies polynomial-time solution for np-complete and# p problems. Physical Review Letters 81, 18 (1998), 3992.",
+        "authors": "D. S. Abrams, S. Lloyd",
+        "year": 1998,
+        "title": "Nonlinear quantum mechanics implies polynomial-time solution for np-complete and #p problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.5349,
+        "y": 0.7774,
+        "width": 0.3646,
+        "height": 0.0502
+      },
+      "rects": [
+        {
+          "x": 0.847,
+          "y": 0.7774,
+          "width": 0.0524,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5349,
+          "y": 0.7947,
+          "width": 0.346,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.812,
+          "width": 0.3484,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Abrams et al. [8] illustrated that one may exploit nonlinear time evolution to allow a quantum computer to solve NP-complete"
+    }
+  },
+  {
+    "entry_id": "cs-qma-plus-2-equals-nexp",
+    "name": "QMA+(2) = NEXP and NP \u2286 QMA+_log(2)",
+    "aliases": [
+      "Unentangled quantum proofs with non-negative amplitudes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Interactive Proof Systems",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For unentangled quantum proofs with non-negative amplitudes (QMA+(2)), there exist global verification protocols for small set expansion, unique games, and PCP verification giving NP \u2286 QMA+_log(2) with a constant soundness gap, which scales up to QMA+(2) = NEXP.",
+    "originators": [
+      "Fernando Granha Jeronimo",
+      "Pei Wu"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Proved via constant-gap protocols in STOC 2023. Open Problem 50 asks whether these protocols can be generalized to QMA(2).",
+    "related_entries": [
+      "Quantum Merlin Arthur (QMA)",
+      "QMA(2)"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Jeronimo, F. G., and Wu, P. The power of unentangled quantum proofs with non-negative amplitudes. In Proceedings of the 55th Annual ACM Symposium on Theory of Computing (New York, NY, USA, 2023), STOC 2023, Association for Computing Machinery, p. 1629\u20131642.",
+        "authors": "F. G. Jeronimo, P. Wu",
+        "year": 2023,
+        "title": "The power of unentangled quantum proofs with non-negative amplitudes",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.4749,
+        "y": 0.2951,
+        "width": 0.3488,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.7088,
+          "y": 0.2951,
+          "width": 0.1144,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3124,
+          "width": 0.3488,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.327,
+          "width": 0.3484,
+          "height": 0.0183
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3443,
+          "width": 0.3487,
+          "height": 0.0183
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3643,
+          "width": 0.2519,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Taking advantage of the mentioned constant gap, the authors could scale up the aforementioned result to QMA+ (2). So, they were able to obtain QMA+ (2) = NEXP by setting up stronger in-detail properties of the PCP for NEXP.",
+      "fields": {
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4749,
+            "y": 0.2778,
+            "width": 0.214,
+            "height": 0.0373
+          },
+          "rects": [
+            {
+              "x": 0.6598,
+              "y": 0.2778,
+              "width": 0.029,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.2924,
+              "width": 0.1097,
+              "height": 0.0183
+            },
+            {
+              "x": 0.5442,
+              "y": 0.3014,
+              "width": 0.0216,
+              "height": 0.0137
+            }
+          ],
+          "target_text": "QMA+(2) = NEXP and NP \u2286 QMA+_log(2)"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4749,
+            "y": 0.5199,
+            "width": 0.0474,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4749,
+              "y": 0.5199,
+              "width": 0.0474,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-translationally-invariant-tiling-and-1d-hamiltonian-hardness",
+    "name": "Gottesman-Irani Hardness of Translationally Invariant Tiling and 1D Quantum Systems",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Hamiltonian Complexity",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "With the problem instance encoded solely in the binary size N of the system, a classical translationally invariant tiling problem on an N x N 2D grid is NEXP-complete, and finding the ground state energy of a 1D translationally invariant quantum system of N particles is QMA_EXP-complete.",
+    "originators": [
+      "Daniel Gottesman",
+      "Sandy Irani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved in FOCS 2009; polynomial-time algorithms in N would imply EXP = NEXP or BQEXP = QMA_EXP, respectively.",
+    "related_entries": [
+      "Quantum Satisfiability",
+      "Quantum Merlin Arthur (QMA)"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Gottesman, D., and Irani, S. The quantum and classical complexity of translationally invariant tiling and hamiltonian problems. In 2009 50th Annual IEEE Symposium on Foundations of Computer Science (2009), IEEE, pp. 95\u2013104.",
+        "authors": "D. Gottesman, S. Irani",
+        "year": 2009,
+        "title": "The quantum and classical complexity of translationally invariant tiling and hamiltonian problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.4749,
+        "y": 0.5026,
+        "width": 0.3484,
+        "height": 0.0851
+      },
+      "rects": [
+        {
+          "x": 0.6399,
+          "y": 0.5026,
+          "width": 0.1833,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.5199,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.5372,
+          "width": 0.3484,
+          "height": 0.0159
+        },
+        {
+          "x": 0.4749,
+          "y": 0.5545,
+          "width": 0.3354,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.5718,
+          "width": 0.2527,
+          "height": 0.0159
+        }
+      ],
+      "target_text": "The classical problem is then proved to be NEXP-complete and the quantum problem is QMAE\ud835\udc4b \ud835\udc43 complete. Thus, an algorithm for these problems that runs in time polynomial in \ud835\udc41 would imply that E\ud835\udc4b\ud835\udc43 = NEXP or BQEXP= QMAE\ud835\udc4b \ud835\udc43 , respectively.",
+      "fields": {
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.4749,
+            "y": 0.5199,
+            "width": 0.0474,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4749,
+              "y": 0.5199,
+              "width": 0.0474,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-quantum-k-sat-complexity-dichotomy",
+    "name": "Complexity of Quantum k-SAT",
+    "aliases": [
+      "Quantum 3-SAT is QMA_1-complete"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Constraint Satisfaction",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "In Quantum k-SAT, constraints are k-local projectors satisfied by states in their null space. Quantum 2-SAT can be solved efficiently on a classical computer, Quantum k-SAT for k >= 4 is QMA-complete, and Quantum 3-SAT is QMA_1-complete (QMA-hard and in QMA).",
+    "originators": [
+      "Sergey Bravyi",
+      "David Gosset",
+      "Daniel Nagaj"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "Bravyi (2011) resolved k=2 and k>=4; Gosset and Nagaj (2016) proved Quantum 3-SAT is QMA_1-complete.",
+    "related_entries": [
+      "Quantum Merlin Arthur (QMA)",
+      "Quantum PCP Conjecture"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Bravyi, S. Efficient algorithm for a quantum analogue of 2-sat. Contemporary Mathematics 536 (2011), 33\u201348.",
+        "authors": "S. Bravyi",
+        "year": 2011,
+        "title": "Efficient algorithm for a quantum analogue of 2-sat",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Gosset, D., and Nagaj, D. Quantum 3-sat is qma _1-complete. SIAM Journal on Computing 45, 3 (2016), 1080\u20131128.",
+        "authors": "D. Gosset, D. Nagaj",
+        "year": 2016,
+        "title": "Quantum 3-sat is qma_1-complete",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1767,
+        "y": 0.1394,
+        "width": 0.3484,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.1767,
+          "y": 0.1394,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1767,
+          "y": 0.1567,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.174,
+          "width": 0.3459,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1767,
+          "y": 0.1913,
+          "width": 0.1558,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Previously, Quantum 3-SAT was recognized as being in QMA [58]. Nonetheless, its computational hardness was unknown. Gosset and Nagaj [132] then proved that quantum 3-SAT is QMA-hard.",
+      "fields": {
+        "status": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1767,
+            "y": 0.1221,
+            "width": 0.0476,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1767,
+              "y": 0.1221,
+              "width": 0.0476,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1767,
+            "y": 0.174,
+            "width": 0.3459,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.2409,
+              "y": 0.174,
+              "width": 0.1107,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4139,
+              "y": 0.174,
+              "width": 0.1088,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1767,
+              "y": 0.1913,
+              "width": 0.1558,
+              "height": 0.0156
+            },
+            {
+              "x": 0.43,
+              "y": 0.1913,
+              "width": 0.0743,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Bravyi (2011) resolved k=2 and k>=4; Gosset and Nagaj (2016) proved Quantum 3-SAT is QMA_1-complete."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-gurvits-edmonds-problem-and-separability",
+    "name": "Gurvits Quantum Reformulation of Edmonds' Problem and Separability Hardness",
+    "aliases": [
+      "Weak membership problem for separable density matrices"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Algebraic Complexity",
+      "Quantum Entanglement",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Edmonds' problem (1967) asks whether the span of a tuple of square matrices contains a non-singular matrix. Reformulating it via completely positive operators and bipartite density matrices, Gurvits gave a deterministic polynomial-time algorithm for a general class of linear subspaces and proved that the weak membership problem for the convex set of separable normalized bipartite density matrices is NP-hard.",
+    "originators": [
+      "J. Edmonds",
+      "Leonid Gurvits"
+    ],
+    "year_formulated": 1967,
+    "resolution_details": "NP-hardness of weak membership for separable bipartite density matrices proved by Gurvits (2004, JCSS / STOC 2003).",
+    "related_entries": [
+      "Quantum Entanglement"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Gurvits, L. Classical complexity and quantum entanglement. Journal of Computer and System Sciences 69, 3 (2004), 448\u2013484. Special Issue on STOC 2003.",
+        "authors": "L. Gurvits",
+        "year": 2004,
+        "title": "Classical complexity and quantum entanglement",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1767,
+        "y": 0.6756,
+        "width": 0.3488,
+        "height": 0.0502
+      },
+      "rects": [
+        {
+          "x": 0.2854,
+          "y": 0.6756,
+          "width": 0.2401,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.6929,
+          "width": 0.3459,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.7102,
+          "width": 0.2799,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Finally, Gurvits proved that the weak membership problem for the convex set of separable normalized bipartite density matrices is NP-hard.",
+      "fields": {
+        "status": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3857,
+            "y": 0.6756,
+            "width": 0.0488,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3857,
+              "y": 0.6756,
+              "width": 0.0488,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 20,
+          "box": {
+            "x": 0.3612,
+            "y": 0.468,
+            "width": 0.0364,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3612,
+              "y": 0.468,
+              "width": 0.0364,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "1967"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-linear-time-classical-verification-of-quantum-computation",
+    "name": "Classical Verification of Quantum Computation (CVQC) in Linear Time",
+    "aliases": [
+      "CVQC",
+      "Mahadev Protocol",
+      "Zhang Protocol"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Cryptography",
+      "Verification of Quantum Computation",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A single-server classical verifier can verify the output of a quantum circuit C evaluated by a quantum server. Mahadev's protocol achieved O(poly(kappa)|C|^3) server time; Zhang improved this to linear time O(poly(kappa)|C|) assuming noisy trapdoor claw-free functions in the quantum random oracle model.",
+    "originators": [
+      "Urmila Mahadev",
+      "Jiayu Zhang"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Linear-time server complexity achieved by Zhang (2022) assuming noisy trapdoor claw-free functions in the QROM. Open Problems 51\u201353 and 71 address round complexity, random oracle instantiation, and constant factors.",
+    "related_entries": [
+      "Yamakawa-Zhandry Unconditional Random Oracle Separation"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Zhang, J. Classical verification of quantum computations in linear time. In 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS) (2022), IEEE, pp. 46\u201357.",
+        "authors": "J. Zhang",
+        "year": 2022,
+        "title": "Classical verification of quantum computations in linear time",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1163,
+        "y": 0.2949,
+        "width": 0.3596,
+        "height": 0.0504
+      },
+      "rects": [
+        {
+          "x": 0.133,
+          "y": 0.2949,
+          "width": 0.3429,
+          "height": 0.0159
+        },
+        {
+          "x": 0.1163,
+          "y": 0.3123,
+          "width": 0.3464,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.3297,
+          "width": 0.1881,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Zhang [283] improved the above bound to O (poly(\ud835\udf05)|\ud835\udc36|). The protocol in [283] assumes the existence of noisy trapdoor claw-free functions [52].",
+      "fields": {
+        "era_tier": {
+          "page_number": 21,
+          "box": {
+            "x": 0.5459,
+            "y": 0.2086,
+            "width": 0.0714,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5459,
+              "y": 0.2086,
+              "width": 0.0714,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.1167,
+            "y": 0.3124,
+            "width": 0.3459,
+            "height": 0.0675
+          },
+          "rects": [
+            {
+              "x": 0.3959,
+              "y": 0.3124,
+              "width": 0.0667,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1167,
+              "y": 0.3297,
+              "width": 0.1567,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1398,
+              "y": 0.3643,
+              "width": 0.2137,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "A single-server classical verifier can verify the output of a quantum circuit C evaluated by a quantum server. Mahadev's protocol achieved O(poly(kappa)|C|^3) server time; Zhang improved this to linear time O(poly(kappa)|C|) assuming noisy trapdoor claw-free functions in the quantum random oracle model."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-brown-susskind-complexity-growth-conjecture",
+    "name": "Brown-Susskind Quantum Complexity Growth Conjecture",
+    "aliases": [
+      "Linear growth of quantum complexity"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Circuit Complexity",
+      "Quantum Chaos",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The quantum circuit complexity of a state or unitary governed by a chaotic many-body Hamiltonian or random quantum circuit grows linearly with time for exponentially long times.",
+    "originators": [
+      "Adam R. Brown",
+      "Leonard Susskind"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Brand\u00e3o et al. (2021) proved that an element sampled from an approximate unitary k-design has strong complexity scaling at least linearly in k, establishing linear complexity growth for random quantum circuits. Time-dependent and specific Hamiltonian cases remain open (Open Problem 59).",
+    "related_entries": [
+      "Quantum Computational Complexity"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Brown, A. R., and Susskind, L. Second law of quantum complexity. Phys. Rev. D 97 (Apr 2018), 086015.",
+        "authors": "A. R. Brown, L. Susskind",
+        "year": 2018,
+        "title": "Second law of quantum complexity",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Brand\u00e3o, F. G., Chemissany, W., Hunter-Jones, N., Kueng, R., and Preskill, J. Models of quantum complexity growth. PRX Quantum 2, 3 (2021), 030316.",
+        "authors": "F. G. Brand\u00e3o, W. Chemissany, N. Hunter-Jones, R. Kueng, J. Preskill",
+        "year": 2021,
+        "title": "Models of quantum complexity growth",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.4742,
+        "y": 0.3297,
+        "width": 0.3491,
+        "height": 0.1021
+      },
+      "rects": [
+        {
+          "x": 0.6229,
+          "y": 0.3297,
+          "width": 0.2004,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.347,
+          "width": 0.3459,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4742,
+          "y": 0.3642,
+          "width": 0.3491,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3816,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3989,
+          "width": 0.346,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4162,
+          "width": 0.0501,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "For random quantum circuits in particular, the authors make substantial progress on conjectures by Brown and Susskind [61]. In addition, by using an established linear relation between the circuit size and design order, they prove a linear growth of quantum complexity.",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.4749,
+            "y": 0.3643,
+            "width": 0.346,
+            "height": 0.0675
+          },
+          "rects": [
+            {
+              "x": 0.5423,
+              "y": 0.3643,
+              "width": 0.1265,
+              "height": 0.0156
+            },
+            {
+              "x": 0.6702,
+              "y": 0.3989,
+              "width": 0.1506,
+              "height": 0.0157
+            },
+            {
+              "x": 0.4749,
+              "y": 0.4162,
+              "width": 0.0501,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Brown-Susskind Quantum Complexity Growth Conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-pdqp-qpoly-equals-all",
+    "name": "Aaronson's Theorem: PDQP/qpoly = ALL",
+    "aliases": [
+      "Quantum advice with non-collapsing measurements"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Advice Classes",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Combining two hypothetical enhancements to quantum computation\u2014quantum advice and non-collapsing measurements\u2014allows a quantum computer to compute every decision problem in polynomial time, even though neither enhancement alone provides such power.",
+    "originators": [
+      "Scott Aaronson"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved using locally decodable codes.",
+    "related_entries": [
+      "Quantum PCP Theorem"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aaronson, S. Pdqp/qpoly= all. arXiv preprint arXiv:1805.08577 (2018).",
+        "authors": "S. Aaronson",
+        "year": 2018,
+        "title": "Pdqp/qpoly = all",
+        "doi_or_arxiv": "arXiv:1805.08577",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.4749,
+        "y": 0.4334,
+        "width": 0.3488,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.4912,
+          "y": 0.4334,
+          "width": 0.3308,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4507,
+          "width": 0.3458,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.468,
+          "width": 0.346,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4853,
+          "width": 0.3488,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.5026,
+          "width": 0.2322,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Aaronson [3] proved that one may combine two different hypothetical enhancements to quantum computation. Namely, quantum advice and non-collapsing measurements. This allows a quantum computer to compute every decision problem in polynomial time.",
+      "fields": {
+        "status": {
+          "page_number": 21,
+          "box": {
+            "x": 0.578,
+            "y": 0.4335,
+            "width": 0.0488,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.578,
+              "y": 0.4335,
+              "width": 0.0488,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 21,
+          "box": {
+            "x": 0.5459,
+            "y": 0.2086,
+            "width": 0.0714,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5459,
+              "y": 0.2086,
+              "width": 0.0714,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.4749,
+            "y": 0.4335,
+            "width": 0.3488,
+            "height": 0.1021
+          },
+          "rects": [
+            {
+              "x": 0.7697,
+              "y": 0.4335,
+              "width": 0.0298,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5148,
+              "y": 0.4507,
+              "width": 0.3059,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.468,
+              "width": 0.0331,
+              "height": 0.0156
+            },
+            {
+              "x": 0.555,
+              "y": 0.468,
+              "width": 0.2659,
+              "height": 0.0157
+            },
+            {
+              "x": 0.4749,
+              "y": 0.4853,
+              "width": 0.3488,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.5026,
+              "width": 0.2322,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.5199,
+              "width": 0.182,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Combining two hypothetical enhancements to quantum computation\u2014quantum advice and non-collapsing measurements\u2014allows a quantum computer to compute every decision problem in polynomial time, even though neither enhancement alone provides such power."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-jozsa-conjecture-shallow-quantum-circuits",
+    "name": "Jozsa's Conjecture on Shallow Quantum Circuits",
+    "aliases": [
+      "BPP^{QNC^{BPP}} != BQP"
+    ],
+    "entry_type": "conjecture",
+    "status": "disproved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Circuit Depth",
+      "Complexity Separations",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Concerns whether polynomial-time classical computation combined with shallow quantum circuits (QNC) can simulate all of BQP.",
+    "originators": [
+      "Richard Jozsa"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Refuted relative to a random oracle (and instantiatably using a cryptographic hash function) by Arora et al. (2023), showing BPP^{QNC^{BPP}} != BQP and resolving one of Aaronson's ten semi-grand challenges. Decision-problem and plain-model separations remain open (Open Problems 62\u201364, 72).",
+    "related_entries": [
+      "Proof of Quantum Depth",
+      "Yamakawa-Zhandry Unconditional Random Oracle Separation"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Jozsa, R. An introduction to measurement based quantum computation. NATO Science Series, III: Computer and Systems Sciences. Quantum Information Processing-From Theory to Experiment 199 (2006), 137\u2013158.",
+        "authors": "R. Jozsa",
+        "year": 2006,
+        "title": "An introduction to measurement based quantum computation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Arora, A. S., Coladangelo, A., Coudron, M., Gheorghiu, A., Singh, U., and Waldner, H. Quantum depth in the random oracle model. In Proceedings of the 55th Annual ACM Symposium on Theory of Computing (2023), pp. 1111\u20131124.",
+        "authors": "A. S. Arora, A. Coladangelo, M. Coudron, A. Gheorghiu, U. Singh, H. Waldner",
+        "year": 2023,
+        "title": "Quantum depth in the random oracle model",
+        "doi_or_arxiv": null,
+        "role": "disproof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.5336,
+        "y": 0.2086,
+        "width": 0.3519,
+        "height": 0.0329
+      },
+      "rects": [
+        {
+          "x": 0.6347,
+          "y": 0.2086,
+          "width": 0.2498,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5336,
+          "y": 0.2215,
+          "width": 0.3519,
+          "height": 0.02
+        }
+      ],
+      "target_text": "First, they proved that the conjecture of Jozsa [168] has to be refused. Becuase BPPQNCBPP \u2260 BQP.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.7968,
+            "y": 0.2086,
+            "width": 0.0706,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.7968,
+              "y": 0.2086,
+              "width": 0.0706,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-boson-sampling-hardness",
+    "name": "Aaronson-Arkhipov Hardness of Exact Boson Sampling",
+    "aliases": [
+      "BosonSampling"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Supremacy",
+      "Sampling Complexity",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Exact Boson Sampling cannot be solved efficiently by a classical computer unless P^{#P} = BPP^{NP} and the polynomial hierarchy collapses to the third level.",
+    "originators": [
+      "Scott Aaronson",
+      "Alex Arkhipov"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Conditional on non-collapse of the polynomial hierarchy; Clifford and Clifford (2018) gave an O(n 2^n + poly(m,n)) time and O(m) space classical algorithm.",
+    "related_entries": [
+      "Certified Randomness from Quantum Supremacy"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aaronson, S., and Arkhipov, A. The computational complexity of linear optics, 2010.",
+        "authors": "S. Aaronson, A. Arkhipov",
+        "year": 2010,
+        "title": "The computational complexity of linear optics",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Clifford, P., and Clifford, R. The classical complexity of boson sampling. In Proceedings of the Twenty-Ninth Annual ACM-SIAM Symposium on Discrete Algorithms (2018), SIAM, pp. 146\u2013155.",
+        "authors": "P. Clifford, R. Clifford",
+        "year": 2018,
+        "title": "The classical complexity of boson sampling",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.5349,
+        "y": 0.7448,
+        "width": 0.3484,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.5724,
+          "y": 0.7448,
+          "width": 0.3109,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5349,
+          "y": 0.7621,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.7794,
+          "width": 0.1071,
+          "height": 0.0156
+        },
+        {
+          "x": 0.7271,
+          "y": 0.7794,
+          "width": 0.1536,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5349,
+          "y": 0.7966,
+          "width": 0.2239,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Aaronson and Arkhipov demonstrated that exact Boson Sampling is not efficiently solvable by a classical computer unless \ud835\udc43 #\ud835\udc43 = \ud835\udc35\ud835\udc43\ud835\udc43\ud835\udc41 \ud835\udc43 and the polynomial hierarchy collapses to the third level [6].",
+      "fields": {
+        "name": {
+          "page_number": 22,
+          "box": {
+            "x": 0.5349,
+            "y": 0.7275,
+            "width": 0.3484,
+            "height": 0.0503
+          },
+          "rects": [
+            {
+              "x": 0.5727,
+              "y": 0.7275,
+              "width": 0.02,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5724,
+              "y": 0.7448,
+              "width": 0.1566,
+              "height": 0.0156
+            },
+            {
+              "x": 0.8449,
+              "y": 0.7448,
+              "width": 0.0384,
+              "height": 0.0156
+            },
+            {
+              "x": 0.5349,
+              "y": 0.7621,
+              "width": 0.1058,
+              "height": 0.0157
+            }
+          ],
+          "target_text": "Aaronson-Arkhipov Hardness of Exact Boson Sampling"
+        },
+        "era_tier": {
+          "page_number": 22,
+          "box": {
+            "x": 0.7948,
+            "y": 0.6583,
+            "width": 0.0729,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.7948,
+              "y": 0.6583,
+              "width": 0.0729,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-quantum-polynomial-hierarchy-approximation-hardness",
+    "name": "Quantum Polynomial Hierarchy and Hardness of Approximation",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Hardness of Approximation",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Defines a quantum generalization of the polynomial hierarchy, exhibits complete problems for its second level that are hard to approximate, and derives hardness of approximation results for quantum Succinct Set Cover and a hybrid classical-quantum local Hamiltonian problem.",
+    "originators": [
+      "Sevag Gharibian",
+      "Julia Kempe"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved using dispersers inspired by Umans' classical hardness of approximation results.",
+    "related_entries": [
+      "Quantum Merlin Arthur (QMA)"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Gharibian, S., and Kempe, J. Hardness of approximation for quantum problems. In Automata, Languages, and Programming: 39th International Colloquium, ICALP 2012, Warwick, UK, July 9-13, 2012, Proceedings, Part I 39 (2012), Springer, pp. 387\u2013398.",
+        "authors": "S. Gharibian, J. Kempe",
+        "year": 2012,
+        "title": "Hardness of approximation for quantum problems",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1167,
+        "y": 0.3815,
+        "width": 0.3487,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.133,
+          "y": 0.3815,
+          "width": 0.3295,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.3989,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.4162,
+          "width": 0.3487,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.4335,
+          "width": 0.2631,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Gharibian and Kempe [125] defined a quantum generalization of the polynomial hierarchy and initiated its study. They showed that there are complete problems for the second level of this quantum hierarchy.",
+      "fields": {
+        "name": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1404,
+            "y": 0.3989,
+            "width": 0.2508,
+            "height": 0.0848
+          },
+          "rects": [
+            {
+              "x": 0.1856,
+              "y": 0.3989,
+              "width": 0.2056,
+              "height": 0.0156
+            },
+            {
+              "x": 0.2155,
+              "y": 0.4335,
+              "width": 0.1643,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1404,
+              "y": 0.468,
+              "width": 0.171,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Quantum Polynomial Hierarchy and Hardness of Approximation"
+        },
+        "status": {
+          "page_number": 23,
+          "box": {
+            "x": 0.7535,
+            "y": 0.468,
+            "width": 0.0473,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.7535,
+              "y": 0.468,
+              "width": 0.0473,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1589,
+            "y": 0.468,
+            "width": 0.3063,
+            "height": 0.0502
+          },
+          "rects": [
+            {
+              "x": 0.4252,
+              "y": 0.468,
+              "width": 0.0399,
+              "height": 0.0157
+            },
+            {
+              "x": 0.2201,
+              "y": 0.4853,
+              "width": 0.2451,
+              "height": 0.0156
+            },
+            {
+              "x": 0.1589,
+              "y": 0.5026,
+              "width": 0.1689,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Proved using dispersers inspired by Umans' classical hardness of approximation results."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-streaming-max-cut-quantum-space-lower-bound",
+    "name": "Optimal Streaming Space Complexity of Max-Cut and Quantum Max-Cut",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Streaming Algorithms",
+      "Quantum Complexity",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Any streaming algorithm (even maintaining a quantum state) achieving a (2 - epsilon)-approximation for Max-Cut or Quantum Max-Cut requires Omega(n) space, matching the classical bound of Kapralov and Krachun. Moreover, Quantum Max-Cut admits a (2 + epsilon)-approximation in O(log n) space.",
+    "originators": [
+      "Michael Kapralov",
+      "Dmitry Krachun",
+      "John Kallaugher",
+      "Ojas Parekh"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Resolved by Kallaugher and Parekh (FOCS 2022) for both classical and quantum Max-Cut in o(n) space.",
+    "related_entries": [
+      "Max-Cut Problem"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Kapralov, M., and Krachun, D. An optimal space lower bound for approximating max-cut. In Proceedings of the 51st Annual ACM SIGACT Symposium on Theory of Computing (2019), pp. 277\u2013288.",
+        "authors": "M. Kapralov, D. Krachun",
+        "year": 2019,
+        "title": "An optimal space lower bound for approximating max-cut",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Kallaugher, J., and Parekh, O. The quantum and classical streaming complexity of quantum and classical max-cut. In 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS) (2022), IEEE, pp. 498\u2013506.",
+        "authors": "J. Kallaugher, O. Parekh",
+        "year": 2022,
+        "title": "The quantum and classical streaming complexity of quantum and classical max-cut",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.4749,
+        "y": 0.3642,
+        "width": 0.3487,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.6168,
+          "y": 0.3642,
+          "width": 0.2064,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3816,
+          "width": 0.3487,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4756,
+          "y": 0.3987,
+          "width": 0.3477,
+          "height": 0.0158
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4162,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4335,
+          "width": 0.1056,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "In [169], the authors generalized the above cases and proved an \u03a9(\ud835\udc5b) space lower bound for (2 \u2212 \ud835\udf00)-approximation for MC and QMC. Notice that the lower bound also holds when the algorithm may maintain a quantum state.",
+      "fields": {
+        "status": {
+          "page_number": 23,
+          "box": {
+            "x": 0.5224,
+            "y": 0.1221,
+            "width": 0.0472,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5224,
+              "y": 0.1221,
+              "width": 0.0472,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-k-forrelation-optimal-separation",
+    "name": "k-Forrelation Optimal Quantum-Classical Query Separation",
+    "aliases": [
+      "Aaronson-Ambainis k-Forrelation Conjecture"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Query Complexity",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The partial function k-Forrelation on N bits can be solved with q = ceil(k/2) quantum queries, while any randomized classical decision tree with advantage delta = 2^{-O(k)} requires Omega_tilde(N^{1 - 1/k}) queries, proving the Aaronson-Ambainis conjecture for extremal quantum-classical query separations.",
+    "originators": [
+      "Scott Aaronson",
+      "Andris Ambainis",
+      "Nikhil Bansal",
+      "Makrand Sinha"
+    ],
+    "year_formulated": 2015,
+    "resolution_details": "Conjectured by Aaronson and Ambainis (STOC 2015) and proved by Bansal and Sinha (STOC 2021).",
+    "related_entries": [
+      "Aaronson-Ambainis Conjecture"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aaronson, S., and Ambainis, A. Forrelation: A problem that optimally separates quantum from classical computing. In Proceedings of the forty-seventh annual ACM symposium on Theory of computing (2015), pp. 307\u2013316.",
+        "authors": "S. Aaronson, A. Ambainis",
+        "year": 2015,
+        "title": "Forrelation: A problem that optimally separates quantum from classical computing",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Bansal, N., and Sinha, M. k-forrelation optimally separates quantum and classical query complexity. In Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing (2021), pp. 1303\u20131316.",
+        "authors": "N. Bansal, M. Sinha",
+        "year": 2021,
+        "title": "k-forrelation optimally separates quantum and classical query complexity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1162,
+        "y": 0.3129,
+        "width": 0.3502,
+        "height": 0.0675
+      },
+      "rects": [
+        {
+          "x": 0.2742,
+          "y": 0.3129,
+          "width": 0.1922,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1162,
+          "y": 0.3302,
+          "width": 0.3489,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.3425,
+          "width": 0.3458,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1167,
+          "y": 0.3621,
+          "width": 0.1457,
+          "height": 0.0184
+        }
+      ],
+      "target_text": "They proved the conjecture of Aaronson and Ambainis by showing a tight lower bound of \u03a9\u02dc (\ud835\udc41 1\u2212 1 \ud835\udc58 ) for the randomized query complexity of k-Forrelation s.t. \ud835\udeff = 2 \u2212 O (\ud835\udc58).",
+      "fields": {
+        "status": {
+          "page_number": 25,
+          "box": {
+            "x": 0.3093,
+            "y": 0.3129,
+            "width": 0.0488,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3093,
+              "y": 0.3129,
+              "width": 0.0488,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 25,
+          "box": {
+            "x": 0.4749,
+            "y": 0.2012,
+            "width": 0.077,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4749,
+              "y": 0.2012,
+              "width": 0.077,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-k-distinctness-quantum-walk-bounds",
+    "name": "Quantum Query and Time Complexity Bounds for k-Distinctness and Welded Trees",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Algorithms",
+      "Quantum Walks",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For constant k >= 4, the quantum query complexity of k-distinctness is O(n^{3/4 - 1/(4(2^k - 1))}) (Belovs) and its quantum time complexity matches up to polylogarithmic factors (Jeffery and Zur). The same multidimensional quantum walk framework solves the welded trees problem in O(n) queries and O(n^2) time.",
+    "originators": [
+      "Aleksandrs Belovs",
+      "Stacey Jeffery",
+      "Sebastian Zur"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Query bound proved by Belovs (2012); matching time bound (up to polylog factors) proved by Jeffery and Zur (2022).",
+    "related_entries": [
+      "Quantum Random Walk"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Belovs, A. Learning-graph-based quantum algorithm for k-distinctness. In 2012 IEEE 53rd Annual Symposium on Foundations of Computer Science (2012), IEEE, pp. 207\u2013216.",
+        "authors": "A. Belovs",
+        "year": 2012,
+        "title": "Learning-graph-based quantum algorithm for k-distinctness",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jeffery, S., and Zur, S. Multidimensional quantum walks, with application to k-distinctness. arXiv preprint arXiv:2208.13492 (2022).",
+        "authors": "S. Jeffery, S. Zur",
+        "year": 2022,
+        "title": "Multidimensional quantum walks, with application to k-distinctness",
+        "doi_or_arxiv": "arXiv:2208.13492",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1767,
+        "y": 0.296,
+        "width": 0.3496,
+        "height": 0.0684
+      },
+      "rects": [
+        {
+          "x": 0.4616,
+          "y": 0.296,
+          "width": 0.0611,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1767,
+          "y": 0.3133,
+          "width": 0.3496,
+          "height": 0.0157
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3246,
+          "width": 0.0439,
+          "height": 0.0115
+        },
+        {
+          "x": 0.1771,
+          "y": 0.3314,
+          "width": 0.348,
+          "height": 0.0158
+        },
+        {
+          "x": 0.1767,
+          "y": 0.3488,
+          "width": 0.3148,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Nevertheless, Jeffery and Zur [162] proved a tighter upper bound of O (\u02dc \ud835\udc5b 3 4 \u2212 1 4 1 2\ud835\udc58 \u22121 ) for the time complexity. This matches the query complexity, yet up to polylogarithmic factors.",
+      "fields": {
+        "status": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3313,
+            "y": 0.3133,
+            "width": 0.0472,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3313,
+              "y": 0.3133,
+              "width": 0.0472,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2316,
+            "y": 0.4007,
+            "width": 0.0769,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2316,
+              "y": 0.4007,
+              "width": 0.0769,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-qaoa-overlap-gap-property-limitation",
+    "name": "Overlap Gap Property Limitation on Local QAOA",
+    "aliases": [
+      "QAOA needs to see the whole graph"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Optimization",
+      "Combinatorial Optimization",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For Maximum Independent Set on sparse random graphs with dn/2 edges (fixed large d), when QAOA circuit depth p is less than a d-dependent constant times log n, the locality of QAOA and the Overlap Gap Property of near-optimal independent sets prevent it from achieving better than a 0.854 approximation factor.",
+    "originators": [
+      "Edward Farhi",
+      "David Gamarnik",
+      "Sam Gutmann"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved for logarithmic depth p < c(d) log n; behavior at higher depth remains open.",
+    "related_entries": [
+      "QAOA Parisi Value Conjecture"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Farhi, E., Gamarnik, D., and Gutmann, S. The quantum approximate optimization algorithm needs to see the whole graph: A typical case. arXiv preprint arXiv:2004.09002 (2020).",
+        "authors": "E. Farhi, D. Gamarnik, S. Gutmann",
+        "year": 2020,
+        "title": "The quantum approximate optimization algorithm needs to see the whole graph: A typical case",
+        "doi_or_arxiv": "arXiv:2004.09002",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1167,
+        "y": 0.683,
+        "width": 0.3484,
+        "height": 0.0503
+      },
+      "rects": [
+        {
+          "x": 0.4044,
+          "y": 0.683,
+          "width": 0.0608,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.7003,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.7176,
+          "width": 0.3221,
+          "height": 0.0157
+        }
+      ],
+      "target_text": "They use the Overlap Gap Property of almost optimal independent sets in random graphs. Also the locality of the QAOA."
+    }
+  },
+  {
+    "entry_id": "cs-qaoa-parisi-value-conjecture",
+    "name": "QAOA Parisi Value Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Optimization",
+      "Spin Glasses",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "As the depth p tends to infinity, the Quantum Approximate Optimization Algorithm (QAOA) on the Sherrington-Kirkpatrick model and large-girth D-regular graphs (for MaxCut as D -> infinity) achieves the Parisi value.",
+    "originators": [
+      "Joao Basso",
+      "Edward Farhi",
+      "Kunal Marwaha",
+      "Benjamin Villalonga",
+      "Leo Zhou"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Open; Basso et al. showed that p = 11 QAOA already outperforms other known classical algorithms free of unproven conjectures on large-girth random D-regular graphs as D -> infinity (see also Open Problems 5\u20137).",
+    "related_entries": [
+      "Overlap Gap Property Limitation on Local QAOA"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Basso, J., Farhi, E., Marwaha, K., Villalonga, B., and Zhou, L. The quantum approximate optimization algorithm at high depth for maxcut on large-girth regular graphs and the sherrington-kirkpatrick model. arXiv preprint arXiv:2110.14206 (2021).",
+        "authors": "J. Basso, E. Farhi, K. Marwaha, B. Villalonga, L. Zhou",
+        "year": 2021,
+        "title": "The quantum approximate optimization algorithm at high depth for maxcut on large-girth regular graphs and the sherrington-kirkpatrick model",
+        "doi_or_arxiv": "arXiv:2110.14206",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 36,
+      "box": {
+        "x": 0.5512,
+        "y": 0.1221,
+        "width": 0.3015,
+        "height": 0.0329
+      },
+      "rects": [
+        {
+          "x": 0.5512,
+          "y": 0.1221,
+          "width": 0.3015,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5556,
+          "y": 0.1394,
+          "width": 0.1628,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Lastly, the authors conjectured that the QAOA, as \ud835\udc5d \u2192 \u221e, achieves the Parisi value."
+    }
+  },
+  {
+    "entry_id": "cs-quantum-chromatic-number-separation",
+    "name": "Separation Between Classical and Quantum Chromatic Numbers",
+    "aliases": [
+      "Quantum Chromatic Number"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Graph Theory",
+      "Nonlocal Games",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "The quantum chromatic number (QN) is the minimum number of colors needed for two separated quantum provers to convince an interrogator they have a valid coloring of a graph G. There can be no separation from the classical chromatic number if QN = 2 (nor for QN = 3 in a restricted model), yet a graph with |V| = 18, |E| = 44 exhibits clique number 5 and QN = 4, and random graphs yield large separations.",
+    "originators": [
+      "P. J. Cameron",
+      "A. Montanaro",
+      "M. W. Newman",
+      "S. Severini",
+      "A. Winter"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Finding the smallest graph exhibiting a separation (Open Problem 82) and the asymptotic quantum chromatic number of G(n,p) (Open Problem 81) remain open.",
+    "related_entries": [
+      "Quantum Stiebitz Theorem"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Cameron, P. J., Montanaro, A., Newman, M. W., Severini, S., and Winter, A. On the quantum chromatic number of a graph. arXiv preprint quant-ph/0608016 (2006).",
+        "authors": "P. J. Cameron, A. Montanaro, M. W. Newman, S. Severini, A. Winter",
+        "year": 2006,
+        "title": "On the quantum chromatic number of a graph",
+        "doi_or_arxiv": "quant-ph/0608016",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.4749,
+        "y": 0.2928,
+        "width": 0.3507,
+        "height": 0.0502
+      },
+      "rects": [
+        {
+          "x": 0.5704,
+          "y": 0.2928,
+          "width": 0.2505,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3101,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.3274,
+          "width": 0.3507,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "They also proved that there can be no separation between classical and quantum chromatic numbers if the latter is 2, nor if it is 3 in a restricted quantum model.",
+      "fields": {
+        "name": {
+          "page_number": 39,
+          "box": {
+            "x": 0.4749,
+            "y": 0.2928,
+            "width": 0.3484,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.7949,
+              "y": 0.2928,
+              "width": 0.026,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.3101,
+              "width": 0.3484,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Separation Between Classical and Quantum Chromatic Numbers"
+        },
+        "status": {
+          "page_number": 39,
+          "box": {
+            "x": 0.6305,
+            "y": 0.2928,
+            "width": 0.0472,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.6305,
+              "y": 0.2928,
+              "width": 0.0472,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-quantum-generic-group-model-dlog-lower-bound",
+    "name": "Quantum Generic Group Model Lower Bound for Discrete Logarithm",
+    "aliases": [
+      "Optimality of Shor's algorithm in the generic group model"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Cryptography",
+      "Quantum Lower Bounds",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "In the quantum generic group model over a cyclic group G of prime order, any generic quantum discrete logarithm algorithm requires group operation query depth Omega(log |G|), proving Shor's algorithm is asymptotically optimal among generic quantum algorithms even with parallelism. In the hybrid classical-quantum model with Q total group operations, Omega(log|G|/log Q) quantum operations of depth Omega(log log |G| - log log Q) are required.",
+    "originators": [
+      "Minki Hhan",
+      "Takashi Yamakawa",
+      "Aaram Yun"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Proved in 2023.",
+    "related_entries": [
+      "Discrete Logarithm Problem",
+      "Shor's Algorithm"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Hhan, M., Yamakawa, T., and Yun, A. Quantum complexity for discrete logarithms and related problems. arXiv preprint arXiv:2307.03065 (2023).",
+        "authors": "M. Hhan, T. Yamakawa, A. Yun",
+        "year": 2023,
+        "title": "Quantum complexity for discrete logarithms and related problems",
+        "doi_or_arxiv": "arXiv:2307.03065",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 46,
+      "box": {
+        "x": 0.5349,
+        "y": 0.2432,
+        "width": 0.3484,
+        "height": 0.1021
+      },
+      "rects": [
+        {
+          "x": 0.8048,
+          "y": 0.2432,
+          "width": 0.0785,
+          "height": 0.0156
+        },
+        {
+          "x": 0.5349,
+          "y": 0.2605,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.2778,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.2941,
+          "width": 0.3484,
+          "height": 0.0166
+        },
+        {
+          "x": 0.5349,
+          "y": 0.3124,
+          "width": 0.3484,
+          "height": 0.0157
+        },
+        {
+          "x": 0.5349,
+          "y": 0.3297,
+          "width": 0.3191,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "The authors proved that the depth of group operation queries made by every generic quantum discrete logarithm algorithm is lower bounded by \u03a9(log G). This result implies that Shor\u2019s algorithm is asymptotically optimal among the generic quantum algorithms, even under parallel settings.",
+      "fields": {
+        "status": {
+          "page_number": 46,
+          "box": {
+            "x": 0.5349,
+            "y": 0.2605,
+            "width": 0.0488,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.5349,
+              "y": 0.2605,
+              "width": 0.0488,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-certified-randomness-quantum-supremacy",
+    "name": "Cryptographically Certified Randomness from Quantum Supremacy",
+    "aliases": [
+      "Long List Quantum Supremacy Verification"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Cryptography",
+      "Quantum Supremacy",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Under the Long List Quantum Supremacy Verification assumption, outputs of random circuit sampling experiments on n qubits that pass the Linear Cross-Entropy Benchmark contain Omega(n) min-entropy, allowing a small seed to bootstrap certified nearly-uniform random bits. Proof is unconditional in the random oracle model against an eavesdropper sharing arbitrary entanglement with the device.",
+    "originators": [
+      "Scott Aaronson",
+      "Shih-Han Hung"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Conditional on Long List Quantum Supremacy Verification; verification incurs exponential cost, limiting n to roughly 60 qubits. Open Problems 49 and 54 address BosonSampling LXEB advantage and NISQ-feasible certified randomness.",
+    "related_entries": [
+      "Aaronson-Ambainis Conjecture",
+      "Boson Sampling Hardness"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aaronson, S., and Hung, S.-H. Certified randomness from quantum supremacy. arXiv preprint arXiv:2303.01625 (2023).",
+        "authors": "S. Aaronson, S.-H. Hung",
+        "year": 2023,
+        "title": "Certified randomness from quantum supremacy",
+        "doi_or_arxiv": "arXiv:2303.01625",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 47,
+      "box": {
+        "x": 0.1167,
+        "y": 0.174,
+        "width": 0.35,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.3887,
+          "y": 0.174,
+          "width": 0.0764,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.1913,
+          "width": 0.346,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2086,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2259,
+          "width": 0.35,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.2432,
+          "width": 0.2624,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "The authors particularly showed that under plausible hardness assumptions, every time the outputs of the latter experiments pass the now-standard Linear Cross-Entropy Benchmark, they necessarily contain \u03a9(\ud835\udc5b) min-entropy."
+    }
+  },
+  {
+    "entry_id": "cs-quantum-tanner-codes-decoding",
+    "name": "Linear-Time and Logarithmic-Time Decoders for Quantum Tanner Codes",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Error Correction",
+      "LDPC Codes",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Quantum Tanner codes admit decoders correcting adversarial errors of linear weight in linear time (alternating sequential and parallel procedures) as well as parallel logarithmic-time decoders. The decoder also adapts to the Lifted Product codes of Panteleev and Kalachev.",
+    "originators": [
+      "Anthony Leverrier",
+      "Gilles Z\u00e9mor"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Surpasses previous quantum LDPC decoders that supported error weights of O(sqrt(n log n)).",
+    "related_entries": [
+      "Shor's 9-Qubit Code, CSS Codes, and Stabilizer Codes",
+      "NLTS Conjecture"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Panteleev, P., and Kalachev, G. Asymptotically good quantum and locally testable classical ldpc codes. In Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing (2022), pp. 375\u2013388.",
+        "authors": "P. Panteleev, G. Kalachev",
+        "year": 2022,
+        "title": "Asymptotically good quantum and locally testable classical ldpc codes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 47,
+      "box": {
+        "x": 0.1167,
+        "y": 0.641,
+        "width": 0.3484,
+        "height": 0.0503
+      },
+      "rects": [
+        {
+          "x": 0.133,
+          "y": 0.641,
+          "width": 0.3297,
+          "height": 0.0157
+        },
+        {
+          "x": 0.1167,
+          "y": 0.6583,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.6756,
+          "width": 0.2169,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Leverrier and Z\u00e9mor [196] introduced and analyzed a decoder for quantum tanner codes. These codes may correct adversarial errors of linear weight.",
+      "fields": {
+        "name": {
+          "page_number": 47,
+          "box": {
+            "x": 0.2487,
+            "y": 0.1221,
+            "width": 0.5746,
+            "height": 0.7075
+          },
+          "rects": [
+            {
+              "x": 0.5475,
+              "y": 0.1221,
+              "width": 0.0281,
+              "height": 0.0156
+            },
+            {
+              "x": 0.6841,
+              "y": 0.1394,
+              "width": 0.1392,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.1567,
+              "width": 0.0851,
+              "height": 0.0156
+            },
+            {
+              "x": 0.2487,
+              "y": 0.814,
+              "width": 0.0745,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Linear-Time and Logarithmic-Time Decoders for Quantum Tanner Codes"
+        },
+        "status": {
+          "page_number": 47,
+          "box": {
+            "x": 0.2698,
+            "y": 0.7621,
+            "width": 0.0471,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2698,
+              "y": 0.7621,
+              "width": 0.0471,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-qcma-vs-qma-classical-oracle-separation",
+    "name": "Classical Oracle Separation Between QCMA and QMA",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Oracle Separations",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Asks whether there exists a classical oracle separating QCMA (quantum verification with classical proofs) from QMA (quantum verification with quantum proofs), as well as whether pseudorandom unitaries or states exist relative to a classical oracle (Open Problems 75, 76, 98).",
+    "originators": [
+      "William Kretschmer"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Kretschmer (2021) constructed a quantum oracle relative to which BQP = QMA and pseudorandom states exist; the classical oracle separation between QCMA and QMA remains open.",
+    "related_entries": [
+      "Quantum Merlin Arthur (QMA)",
+      "Relationship of BQP to P, BPP, and NP-Complete"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Kretschmer, W. Quantum Pseudorandomness and Classical Complexity. In 16th Conference on the Theory of Quantum Computation, Communication and Cryptography (TQC 2021) (Dagstuhl, Germany, 2021), M.-H. Hsieh, Ed., vol. 197 of Leibniz International Proceedings in Informatics (LIPIcs), Schloss Dagstuhl \u2013 Leibniz-Zentrum f\u00fcr Informatik, pp. 2:1\u20132:20.",
+        "authors": "W. Kretschmer",
+        "year": 2021,
+        "title": "Quantum Pseudorandomness and Classical Complexity",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-27",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 55,
+      "box": {
+        "x": 0.1167,
+        "y": 0.5658,
+        "width": 0.3488,
+        "height": 0.0502
+      },
+      "rects": [
+        {
+          "x": 0.2165,
+          "y": 0.5658,
+          "width": 0.249,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.5831,
+          "width": 0.0585,
+          "height": 0.0156
+        },
+        {
+          "x": 0.2606,
+          "y": 0.5831,
+          "width": 0.2046,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.6004,
+          "width": 0.3187,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "A quantum oracle already exists, relative to which \ud835\udc35\ud835\udc44\ud835\udc43 = \ud835\udc44\ud835\udc40\ud835\udc34 [185]. Is it possible to construct a classical oracle separation between QCMA and QMA?",
+      "fields": {
+        "name": {
+          "page_number": 55,
+          "box": {
+            "x": 0.1167,
+            "y": 0.6004,
+            "width": 0.3187,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1167,
+              "y": 0.6004,
+              "width": 0.3187,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Classical Oracle Separation Between QCMA and QMA"
+        },
+        "entry_type": {
+          "page_number": 55,
+          "box": {
+            "x": 0.133,
+            "y": 0.5658,
+            "width": 0.0618,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.133,
+              "y": 0.5658,
+              "width": 0.0618,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 55,
+          "box": {
+            "x": 0.3456,
+            "y": 0.7277,
+            "width": 0.037,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3456,
+              "y": 0.7277,
+              "width": 0.037,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "open"
+        },
+        "resolution_details": {
+          "page_number": 55,
+          "box": {
+            "x": 0.1167,
+            "y": 0.6004,
+            "width": 0.3187,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.1167,
+              "y": 0.6004,
+              "width": 0.3187,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Kretschmer (2021) constructed a quantum oracle relative to which BQP = QMA and pseudorandom states exist; the classical oracle separation between QCMA and QMA remains open."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-quantum-stiebitz-theorem",
+    "name": "Quantum Version of Stiebitz's Theorem",
+    "aliases": [
+      "Quantum Mycielski graphs"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Graph Theory",
+      "Graph Coloring",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "For generalized Mycielski transformations of the quantum complete graph K_2, asks for which types of quantum chromatic numbers chi_q(G) >= k holds for all G in M_k.",
+    "originators": [
+      "A. Bochniak",
+      "P. Kasprzak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Open (Problem 80 in the survey).",
+    "related_entries": [
+      "Separation Between Classical and Quantum Chromatic Numbers"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Bochniak, A., and Kasprzak, P. Quantum mycielski graphs. arXiv preprint arXiv:2306.09994 (2023).",
+        "authors": "A. Bochniak, P. Kasprzak",
+        "year": 2023,
+        "title": "Quantum mycielski graphs",
+        "doi_or_arxiv": "arXiv:2306.09994",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-28",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 55,
+      "box": {
+        "x": 0.4749,
+        "y": 0.7463,
+        "width": 0.3488,
+        "height": 0.033
+      },
+      "rects": [
+        {
+          "x": 0.4749,
+          "y": 0.7463,
+          "width": 0.3488,
+          "height": 0.0157
+        },
+        {
+          "x": 0.491,
+          "y": 0.7635,
+          "width": 0.1443,
+          "height": 0.0159
+        }
+      ],
+      "target_text": "For which type of (quantum) chromatic numbers do we have \ud835\udf12\ud835\udc5e (G) \u2265 \ud835\udc58 for all G \u2208 M\ud835\udc58 ?",
+      "fields": {
+        "name": {
+          "page_number": 55,
+          "box": {
+            "x": 0.4749,
+            "y": 0.4092,
+            "width": 0.3488,
+            "height": 0.0329
+          },
+          "rects": [
+            {
+              "x": 0.6431,
+              "y": 0.4092,
+              "width": 0.1806,
+              "height": 0.0156
+            },
+            {
+              "x": 0.4749,
+              "y": 0.4265,
+              "width": 0.0546,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Quantum Version of Stiebitz's Theorem"
+        },
+        "entry_type": {
+          "page_number": 55,
+          "box": {
+            "x": 0.4912,
+            "y": 0.4091,
+            "width": 0.0596,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.4912,
+              "y": 0.4091,
+              "width": 0.0596,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 55,
+          "box": {
+            "x": 0.3456,
+            "y": 0.7277,
+            "width": 0.037,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3456,
+              "y": 0.7277,
+              "width": 0.037,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-quantum-pcp-conjecture",
+    "name": "Quantum PCP Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Hamiltonian Complexity",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "A major open conjecture in quantum complexity theory concerning hardness of approximating ground-state energies of local Hamiltonians, motivated in part by results on clustering of low-energy states and NLTS Hamiltonians.",
+    "originators": [
+      "Dorit Aharonov",
+      "Itai Arad",
+      "Thomas Vidick"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Still open; Anshu, Breuckmann, and Nirkhe (2023) proved the NLTS conjecture using a clustering property weaker than quantum local testability (Open Problem 93 asks what implications this property has for the quantum PCP conjecture).",
+    "related_entries": [
+      "NLTS Conjecture",
+      "Complexity of Quantum k-SAT"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Aharonov, D., Arad, I., and Vidick, T. Guest column: the quantum pcp conjecture. Acm sigact news 44, 2 (2013), 47\u201379.",
+        "authors": "D. Aharonov, I. Arad, T. Vidick",
+        "year": 2013,
+        "title": "Guest column: the quantum pcp conjecture",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-29",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 57,
+      "box": {
+        "x": 0.1167,
+        "y": 0.4076,
+        "width": 0.3488,
+        "height": 0.0329
+      },
+      "rects": [
+        {
+          "x": 0.1557,
+          "y": 0.4076,
+          "width": 0.3098,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1167,
+          "y": 0.4248,
+          "width": 0.3444,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "It is worthwhile to investigate the implications codes with Property 1 have for the quantum PCP conjecture [10].",
+      "fields": {
+        "name": {
+          "page_number": 57,
+          "box": {
+            "x": 0.2824,
+            "y": 0.4248,
+            "width": 0.1495,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.2824,
+              "y": 0.4248,
+              "width": 0.1495,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "Quantum PCP Conjecture"
+        },
+        "entry_type": {
+          "page_number": 57,
+          "box": {
+            "x": 0.3665,
+            "y": 0.4248,
+            "width": 0.0654,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.3665,
+              "y": 0.4248,
+              "width": 0.0654,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "cs-nlts-conjecture",
+    "name": "No Low-Energy Trivial State (NLTS) Conjecture",
+    "aliases": [
+      "NLTS Hamiltonians"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Theoretical Computer Science, Complexity & Information Theory",
+    "subfields": [
+      "Quantum Computational Complexity",
+      "Quantum LDPC Codes",
+      "cs.CC"
+    ],
+    "msc2020_codes": [],
+    "statement_summary": "Asserts the existence of local Hamiltonians whose low-energy states all require non-trivial quantum circuit depth to prepare. Constant-rate and linear-distance quantum LDPC error-correcting codes correspond to NLTS local Hamiltonians.",
+    "originators": [
+      "Anurag Anshu",
+      "Nikolas P. Breuckmann",
+      "Chinmay Nirkhe"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Proved by Anshu, Breuckmann, and Nirkhe (STOC 2023). Extending the techniques to non-commuting Hamiltonians remains open (Open Problem 77).",
+    "related_entries": [
+      "Quantum PCP Conjecture",
+      "Linear-Time and Logarithmic-Time Decoders for Quantum Tanner Codes"
+    ],
+    "source_paper_id": "2312.14075",
+    "source_paper_url": "https://arxiv.org/abs/2312.14075",
+    "primary_references": [
+      {
+        "citation_text": "Anshu, A., Breuckmann, N. P., and Nirkhe, C. Nlts hamiltonians from good quantum codes. In Proceedings of the 55th Annual ACM Symposium on Theory of Computing (2023), pp. 1090\u20131096.",
+        "authors": "A. Anshu, N. P. Breuckmann, C. Nirkhe",
+        "year": 2023,
+        "title": "Nlts hamiltonians from good quantum codes",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-30",
+      "paper_id": "2312.14075",
+      "arxiv": "2312.14075",
+      "file_path": "/home/peter/mathdb/data/downloads/2312.14075/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 61,
+      "box": {
+        "x": 0.4749,
+        "y": 0.3988,
+        "width": 0.3488,
+        "height": 0.0848
+      },
+      "rects": [
+        {
+          "x": 0.4912,
+          "y": 0.3988,
+          "width": 0.3325,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4161,
+          "width": 0.3458,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4335,
+          "width": 0.3484,
+          "height": 0.0156
+        },
+        {
+          "x": 0.4749,
+          "y": 0.4507,
+          "width": 0.346,
+          "height": 0.0157
+        },
+        {
+          "x": 0.4749,
+          "y": 0.468,
+          "width": 0.2214,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "Anshu et al. [21] made a remarkable contribution by proving the No Low-Energy Trivial State (NLTS) conjecture. They demonstrated that specific constant-rate and linear-distance Quantum LDPC error-correcting codes correspond to NLTS local Hamiltonians.",
+      "fields": {
+        "name": {
+          "page_number": 61,
+          "box": {
+            "x": 0.4749,
+            "y": 0.4161,
+            "width": 0.3458,
+            "height": 0.033
+          },
+          "rects": [
+            {
+              "x": 0.5493,
+              "y": 0.4161,
+              "width": 0.2714,
+              "height": 0.0157
+            },
+            {
+              "x": 0.4749,
+              "y": 0.4335,
+              "width": 0.0345,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "No Low-Energy Trivial State (NLTS) Conjecture"
+        }
+      }
+    }
+  }
+]

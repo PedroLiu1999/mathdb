@@ -1,0 +1,3120 @@
+[
+  {
+    "entry_id": "de-navier-stokes-millennium-problem",
+    "name": "3D Navier-Stokes Global Regularity (Millennium Problem)",
+    "aliases": [
+      "Navier-Stokes existence and smoothness",
+      "Occurrence of singular points for Leray-Hopf solutions"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "76D05",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "Determine whether finite-time space-time singular points can occur for Leray-Hopf weak solutions of the 3D incompressible Navier-Stokes equations \u2202t U - \u0394U + U \u00b7 \u2207U + \u2207P = 0, \u2207 \u00b7 U = 0. A point (x*, T*) is singular if U is unbounded in every parabolic cylinder Q(x*,T*)(r) = B_{x*}(r) \u00d7 (T* - r^2, T*).",
+    "originators": [
+      "Jean Leray"
+    ],
+    "year_formulated": 1934,
+    "resolution_details": "Open. The survey emphasizes that determining whether singular points occur for Leray-Hopf solutions is equivalent to the Millennium problem, and reviews partial results via norm concentration, quantitative regularity, and mild criticality breaking.",
+    "related_entries": [
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+      "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem",
+      "Leray Lower Bound on Subcritical Blow-Up Rates"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[50] J. Leray. Sur le mouvement d'un liquide visqueux emplissant l'espace. Acta Math., 63(1):193\u2013248, 1934.",
+        "authors": "J. Leray",
+        "year": 1934,
+        "title": "Sur le mouvement d'un liquide visqueux emplissant l'espace",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8829,
+        "width": 0.7712,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.2281,
+          "y": 0.8829,
+          "width": 0.6575,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1144,
+          "y": 0.898,
+          "width": 0.2494,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "It is known that determining whether or not the singular points occur for Leray-Hopf solutions is equivalent to the Millenium problem.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.299,
+            "y": 0.898,
+            "width": 0.0649,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.299,
+              "y": 0.898,
+              "width": 0.0649,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-escau-seregin-sverak-l3-criterion",
+    "name": "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+    "aliases": [
+      "L^\u221e_t L^3_x regularity criterion",
+      "Blow-up of the critical L^3 norm"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Navier-Stokes Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "For potentially singular solutions of the 3D incompressible Navier-Stokes equations, the critical borderline L^3(R^3) norm must blow up as time approaches a potential first-time singularity T*. Equivalently, a priori control in L^\u221e(-1, 0; L^3(R^3)) implies regularity.",
+    "originators": [
+      "L. Escauriaza",
+      "G. A. Seregin",
+      "V. \u0160ver\u00e1k"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Originally proved qualitatively in 2003 using backward uniqueness and Carleman inequalities. Quantified explicitly by Tao (2019/2021) with a triple-logarithmic blow-up rate and localized quantitatively by Barker (2022).",
+    "related_entries": [
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Seregin Liminf L3 Regularity Criterion",
+      "Barker Localized Quantitative L3 Blow-Up Rate",
+      "Lady\u017eenskaja-Prodi-Serrin Regularity Criterion"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[29] L. Escauriaza, G. A. Seregin, and V. \u0160ver\u00e1k. L3,\u221e-solutions of Navier-Stokes equations and backward uniqueness. Uspekhi Mat. Nauk, 58(2(350)):3\u201344, 2003.",
+        "authors": "L. Escauriaza, G. A. Seregin, V. \u0160ver\u00e1k",
+        "year": 2003,
+        "title": "L3,\u221e-solutions of Navier-Stokes equations and backward uniqueness",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3943,
+        "width": 0.7652,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.3943,
+          "width": 0.2658,
+          "height": 0.0186
+        },
+        {
+          "x": 0.467,
+          "y": 0.3943,
+          "width": 0.4125,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4097,
+          "width": 0.5455,
+          "height": 0.0208
+        }
+      ],
+      "target_text": "In 2003 Escauriaza, Seregin and \u0160ver\u00e1k [29] were able to the blow-up of the critical borderline norm L3 for potentially singular solutions of 3D Navier-Stokes.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1569,
+            "y": 0.3944,
+            "width": 0.0456,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.1569,
+              "y": 0.3944,
+              "width": 0.0456,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "2003"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-tao-quantitative-l3-blowup-rate",
+    "name": "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+    "aliases": [
+      "Triple-logarithmic blow-up rate for L^3",
+      "Tao's quantitative bound for critically bounded Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Quantitative Regularity",
+      "Harmonic Analysis",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "For a classical solution U of the 3D Navier-Stokes equations in the critical space L^\u221e(-1, 0; L^3(R^3)), there is a universal constant c \u2208 (0, \u221e) such that ||U||_{L^\u221e(R^3 \u00d7 (-1/2, 0))} \u2272 exp exp exp(||U||^c_{L^\u221e(-1,0;L^3(R^3))}). Near a potential first blow-up time T*, lim sup_{t\u2192T*} ||U(\u00b7,t)||_{L^3(R^3)} / (log log log(T* - t))^c = \u221e. The Kolmogorov/dissipative frequency scale satisfies N*(A) \u2243 exp exp exp(A^c).",
+    "originators": [
+      "Terence Tao"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Proved via Fourier-space frequency bubbling, transfer to physical-space scale-invariant enstrophy, quantitative Carleman inequalities from Escauriaza-Seregin-\u0160ver\u00e1k, and a stacking-of-scales argument. Published in AMS (2021).",
+    "related_entries": [
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+      "Tao Orlicz Norm Blow-Up Conjecture",
+      "Barker Localized Quantitative L3 Blow-Up Rate",
+      "Palasek Quantitative Regularity in Higher Dimensions and Axisymmetric Case"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[84] T. Tao. Quantitative bounds for critically bounded solutions to the Navier-Stokes equations. In A. Kechris, N. Makarov, D. Ramakrishnan, and X. Zhu, editors, Nine Mathematical Challenges: An Elucidation, volume 104. American Mathematical Society, 2021.",
+        "authors": "T. Tao",
+        "year": 2021,
+        "title": "Quantitative bounds for critically bounded solutions to the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5,
+        "width": 0.7712,
+        "height": 0.0539
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.5,
+          "width": 0.7517,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5154,
+          "width": 0.7712,
+          "height": 0.0208
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5352,
+          "width": 0.0901,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "A breakthrough for the Navier-Stokes equations was achieved by Tao in 2019 [84]. He was able to explicitly quantify the rate of blow-up of the critical L3 norm near a potential first-time singularity",
+      "fields": {
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.7276,
+            "y": 0.5,
+            "width": 0.0456,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.7276,
+              "y": 0.5,
+              "width": 0.0456,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "2019"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-tao-orlicz-norm-blowup-conjecture",
+    "name": "Tao Orlicz Norm Blow-Up Conjecture",
+    "aliases": [
+      "Blow-up of L^3(log log log L)^{-c} Orlicz norm"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Supercritical Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "If a solution U to the 3D Navier-Stokes equations first loses smoothness at time T* > 0, then the slightly supercritical Orlicz norm ||U(\u00b7, t)||_{L^3(log log log L)^{-c}(R^3)} must blow up as t approaches T*.",
+    "originators": [
+      "Terence Tao"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Partially resolved positively by Barker and Prange (2021, Result D), who proved blow-up of a slightly supercritical Orlicz norm at the cost of one additional logarithm (quadruple-logarithmic weight).",
+    "related_entries": [
+      "Barker-Prange Orlicz Norm Blow-Up Theorem",
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Mild Criticality Breaking Regularity Criterion"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[84] T. Tao. Quantitative bounds for critically bounded solutions to the Navier-Stokes equations. In A. Kechris, N. Makarov, D. Ramakrishnan, and X. Zhu, editors, Nine Mathematical Challenges: An Elucidation, volume 104. American Mathematical Society, 2021.",
+        "authors": "T. Tao",
+        "year": 2021,
+        "title": "Quantitative bounds for critically bounded solutions to the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[8] T. Barker and C. Prange. Mild criticality breaking for the Navier-Stokes equations. J. Math. Fluid Mech., 23(3):Paper No. 66, 12, 2021.",
+        "authors": "T. Barker, C. Prange",
+        "year": 2021,
+        "title": "Mild criticality breaking for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7245,
+        "width": 0.7712,
+        "height": 0.038
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.7245,
+          "width": 0.7517,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7411,
+          "width": 0.3516,
+          "height": 0.021
+        },
+        {
+          "x": 0.5657,
+          "y": 0.7419,
+          "width": 0.2328,
+          "height": 0.0188
+        },
+        {
+          "x": 0.462,
+          "y": 0.7474,
+          "width": 0.1043,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Recently, in [84, Remark 1.6], Tao conjectured that if a solution first loses smoothness at time T* > 0, then the Orlicz norm kU(\u00b7, t)kL3(log log log L)\u2212c(R3) must blow-up as t tends to T*.",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2497,
+            "y": 0.7421,
+            "width": 0.4302,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.2497,
+              "y": 0.7422,
+              "width": 0.1017,
+              "height": 0.0185
+            },
+            {
+              "x": 0.6087,
+              "y": 0.7421,
+              "width": 0.0712,
+              "height": 0.0186
+            },
+            {
+              "x": 0.3461,
+              "y": 0.7598,
+              "width": 0.1395,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Tao Orlicz Norm Blow-Up Conjecture"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3928,
+            "y": 0.7598,
+            "width": 0.0928,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3928,
+              "y": 0.7598,
+              "width": 0.0928,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.462,
+            "y": 0.7419,
+            "width": 0.2513,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5657,
+              "y": 0.7419,
+              "width": 0.1476,
+              "height": 0.0188
+            },
+            {
+              "x": 0.462,
+              "y": 0.7474,
+              "width": 0.1043,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "If a solution U to the 3D Navier-Stokes equations first loses smoothness at time T* > 0, then the slightly supercritical Orlicz norm ||U(\u00b7, t)||_{L^3(log log log L)^{-c}(R^3)} must blow up as t approaches T*."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-barker-prange-orlicz-norm-blowup",
+    "name": "Barker-Prange Orlicz Norm Blow-Up Theorem",
+    "aliases": [
+      "Result D: blow-up of slightly supercritical Orlicz norms"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Supercritical Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "There exists a universal constant \u03b8 \u2208 (0, 1) such that if U is a Leray-Hopf solution to the 3D Navier-Stokes equations on R^3 \u00d7 (0, \u221e) with initial data U0 \u2208 L^2(R^3) \u2229 L^4(R^3) that first blows up at T* \u2208 (0, \u221e), then lim sup_{t\u2191T*} \u222b_{R^3} |U(x,t)|^3 / (log log log((log(e^{e^{3ee}} + |U(x,t)|))^{1/3}))^\u03b8 dx = \u221e.",
+    "originators": [
+      "Tobias Barker",
+      "Christophe Prange"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved using the mild criticality breaking result (Result E) and careful parameter tuning of the L^{3-\u03bc} norm. Gives a positive answer to Tao's conjecture at the cost of one additional logarithm.",
+    "related_entries": [
+      "Tao Orlicz Norm Blow-Up Conjecture",
+      "Mild Criticality Breaking Regularity Criterion",
+      "Chan-Vasseur Logarithmic Prodi-Serrin Criterion"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[8] T. Barker and C. Prange. Mild criticality breaking for the Navier-Stokes equations. J. Math. Fluid Mech., 23(3):Paper No. 66, 12, 2021.",
+        "authors": "T. Barker, C. Prange",
+        "year": 2021,
+        "title": "Mild criticality breaking for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7422,
+        "width": 0.7713,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.81,
+          "y": 0.7422,
+          "width": 0.0757,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7597,
+          "width": 0.6782,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Result D provides a positive answer to Tao\u2019s conjecture, at the cost of one additional logarithm.",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.5866,
+            "y": 0.7864,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.5866,
+              "y": 0.7864,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.6316,
+            "y": 0.8726,
+            "width": 0.0663,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.6706,
+              "y": 0.8726,
+              "width": 0.0273,
+              "height": 0.0185
+            },
+            {
+              "x": 0.6316,
+              "y": 0.8869,
+              "width": 0.0125,
+              "height": 0.0118
+            },
+            {
+              "x": 0.6316,
+              "y": 0.8949,
+              "width": 0.0125,
+              "height": 0.0118
+            }
+          ],
+          "target_text": "There exists a universal constant \u03b8 \u2208 (0, 1) such that if U is a Leray-Hopf solution to the 3D Navier-Stokes equations on R^3 \u00d7 (0, \u221e) with initial data U0 \u2208 L^2(R^3) \u2229 L^4(R^3) that first blows up at T* \u2208 (0, \u221e), then lim sup_{t\u2191T*} \u222b_{R^3} |U(x,t)|^3 / (log log log((log(e^{e^{3ee}} + |U(x,t)|))^{1/3}))^\u03b8 dx = \u221e."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-barker-prange-mild-criticality-breaking",
+    "name": "Mild Criticality Breaking Regularity Criterion",
+    "aliases": [
+      "Result E: mild criticality breaking",
+      "Mild supercritical regularity criterion for 3D Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Supercritical Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "For all sufficiently large M, A \u2208 [1, \u221e), there exists an explicit \u03b4(M, A) \u2208 (0, 1/2] with \u03b4(M, A) \u2192 0 as M \u2192 \u221e or A \u2192 \u221e such that any suitable weak Leray-Hopf solution U on R^3 \u00d7 (0, \u221e) with ||U0||_{L^2}, ||U0||_{L^4} \u2264 M and ||U||_{L^\u221e(0,\u221e; L^{3-\u03b4(M,A)}(R^3))} \u2264 A is smooth on R^3 \u00d7 (0, \u221e). The L^4 initial data condition can be replaced by any subcritical U0 \u2208 L^{3+}(R^3).",
+    "originators": [
+      "Tobias Barker",
+      "Christophe Prange"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved by transferring subcritical L^4 information forward in time via interpolation between L^{3-\u03b4} and L^4, Tao's triple-exponential quantitative bound controlling L^5_{t,x}, and L^4 energy estimates on a time-independent number of epochs. Inspired by Bulut (2020) for supercritical NLS.",
+    "related_entries": [
+      "Bulut Mild Criticality Breaking for Supercritical NLS",
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Barker-Prange Orlicz Norm Blow-Up Theorem"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[8] T. Barker and C. Prange. Mild criticality breaking for the Navier-Stokes equations. J. Math. Fluid Mech., 23(3):Paper No. 66, 12, 2021.",
+        "authors": "T. Barker, C. Prange",
+        "year": 2021,
+        "title": "Mild criticality breaking for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[13] A. Bulut. Blow-up criteria below scaling for defocusing energy-supercritical NLS and quantitative global scattering bounds. arXiv e-prints, page arXiv:2001.05477, Jan. 2020.",
+        "authors": "A. Bulut",
+        "year": 2020,
+        "title": "Blow-up criteria below scaling for defocusing energy-supercritical NLS and quantitative global scattering bounds",
+        "doi_or_arxiv": "arXiv:2001.05477",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5803,
+        "width": 0.7712,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.5803,
+          "width": 0.7517,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5979,
+          "width": 0.7712,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "We call Result E a \u2018mild breaking of the criticality\u2019, or a \u2018mild supercritical regularity criteria\u2019 as opposed to strong criticality breaking results obtained for instance in the axisymmetric case",
+      "fields": {
+        "name": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2857,
+            "y": 0.5803,
+            "width": 0.5326,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2857,
+              "y": 0.5803,
+              "width": 0.1227,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4585,
+              "y": 0.5804,
+              "width": 0.0928,
+              "height": 0.0185
+            },
+            {
+              "x": 0.7361,
+              "y": 0.5804,
+              "width": 0.0822,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "Mild Criticality Breaking Regularity Criterion"
+        },
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.4414,
+            "y": 0.3919,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.4414,
+              "y": 0.3919,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7722,
+            "width": 0.7712,
+            "height": 0.0393
+          },
+          "rects": [
+            {
+              "x": 0.293,
+              "y": 0.7739,
+              "width": 0.1114,
+              "height": 0.0191
+            },
+            {
+              "x": 0.5868,
+              "y": 0.7722,
+              "width": 0.2988,
+              "height": 0.0217
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7898,
+              "width": 0.4781,
+              "height": 0.0217
+            }
+          ],
+          "target_text": "For all sufficiently large M, A \u2208 [1, \u221e), there exists an explicit \u03b4(M, A) \u2208 (0, 1/2] with \u03b4(M, A) \u2192 0 as M \u2192 \u221e or A \u2192 \u221e such that any suitable weak Leray-Hopf solution U on R^3 \u00d7 (0, \u221e) with ||U0||_{L^2}, ||U0||_{L^4} \u2264 M and ||U||_{L^\u221e(0,\u221e; L^{3-\u03b4(M,A)}(R^3))} \u2264 A is smooth on R^3 \u00d7 (0, \u221e). The L^4 initial data condition can be replaced by any subcritical U0 \u2208 L^{3+}(R^3)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-leray-algebraic-blowup-rate",
+    "name": "Leray Lower Bound on Subcritical Blow-Up Rates",
+    "aliases": [
+      "Leray's blow-up rate",
+      "Algebraic blow-up lower bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44"
+    ],
+    "statement_summary": "Near a potential blow-up time T* of a 3D Navier-Stokes solution U, subcritical Lebesgue norms blow up with an algebraic rate: ||U(\u00b7, t)||_{L^q(R^3)} \u2273 (T* - t)^{-(3/2)(1/3 - 1/q)} for all q \u2208 (3, \u221e) and t \u2208 [0, T*).",
+    "originators": [
+      "Jean Leray"
+    ],
+    "year_formulated": 1934,
+    "resolution_details": "Classical proved theorem. Used in the survey together with scaling and quantitative regularity estimates to derive quantitative blow-up rates for critical norms such as L^5_{t,x} and L^\u221e_t L^3_x.",
+    "related_entries": [
+      "3D Navier-Stokes Global Regularity (Millennium Problem)",
+      "Li-Ozawa-Wang Weak Concentration Theorem",
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[50] J. Leray. Sur le mouvement d'un liquide visqueux emplissant l'espace. Acta Math., 63(1):193\u2013248, 1934.",
+        "authors": "J. Leray",
+        "year": 1934,
+        "title": "Sur le mouvement d'un liquide visqueux emplissant l'espace",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7003,
+        "width": 0.7712,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.39,
+          "y": 0.7003,
+          "width": 0.4956,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7178,
+          "width": 0.5513,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "It is known since the seminal work of Leray [50] that subcritical norms blow-up with an algebraic rate near a potential blow-up time T*,",
+      "fields": {
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2781,
+            "y": 0.7453,
+            "width": 0.4523,
+            "height": 0.0265
+          },
+          "rects": [
+            {
+              "x": 0.4522,
+              "y": 0.7453,
+              "width": 0.0484,
+              "height": 0.0118
+            },
+            {
+              "x": 0.2781,
+              "y": 0.7504,
+              "width": 0.4523,
+              "height": 0.0214
+            }
+          ],
+          "target_text": "Near a potential blow-up time T* of a 3D Navier-Stokes solution U, subcritical Lebesgue norms blow up with an algebraic rate: ||U(\u00b7, t)||_{L^q(R^3)} \u2273 (T* - t)^{-(3/2)(1/3 - 1/q)} for all q \u2208 (3, \u221e) and t \u2208 [0, T*)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-ladyzhenskaya-prodi-serrin-criterion",
+    "name": "Lady\u017eenskaja-Prodi-Serrin Regularity Criterion",
+    "aliases": [
+      "Prodi-Serrin criterion",
+      "L^5_{t,x} regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Navier-Stokes Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "A priori control of a weak solution U of the 3D Navier-Stokes equations in a critical non-borderline space-time Lebesgue space such as L^5(R^3 \u00d7 (-1, 0)) guarantees regularity of the solution.",
+    "originators": [
+      "O. A. Lady\u017eenskaja",
+      "G. Prodi",
+      "J. Serrin"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Classical qualitative theorem from the 1960s. Quantified in the L^5_{t,x} toy model of the survey by a single-exponential bound ||U||_{L^\u221e(R^3 \u00d7 (-1/2,0))} \u2272 exp(||U||^5_{L^5(R^3 \u00d7 (-1,0))}).",
+    "related_entries": [
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+      "Chan-Vasseur Logarithmic Prodi-Serrin Criterion",
+      "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[79] J. Serrin. On the interior regularity of weak solutions of the Navier-Stokes equations. Archive for Rational Mechanics and Analysis, 9(1):187\u2013195, Jan 1962.",
+        "authors": "J. Serrin",
+        "year": 1962,
+        "title": "On the interior regularity of weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[81] S. Takahashi. On interior regularity criteria for weak solutions of the Navier-Stokes equations. Manuscripta Math., 69(3):237\u2013254, 1990.",
+        "authors": "S. Takahashi",
+        "year": 1990,
+        "title": "On interior regularity criteria for weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1404,
+        "y": 0.8499,
+        "width": 0.7398,
+        "height": 0.0164
+      },
+      "rects": [
+        {
+          "x": 0.1404,
+          "y": 0.8499,
+          "width": 0.7398,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "In this case the qualitative regularity is the classical Lady\u017eenskaja-Prodi-Serrin criteria, see for instance [79, 81].",
+      "fields": {
+        "era_tier": {
+          "page_number": 9,
+          "box": {
+            "x": 0.4198,
+            "y": 0.8499,
+            "width": 0.0617,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4198,
+              "y": 0.8499,
+              "width": 0.0617,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "classical"
+        },
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2234,
+            "y": 0.6402,
+            "width": 0.1466,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.2234,
+              "y": 0.6402,
+              "width": 0.1466,
+              "height": 0.0213
+            }
+          ],
+          "target_text": "Classical qualitative theorem from the 1960s. Quantified in the L^5_{t,x} toy model of the survey by a single-exponential bound ||U||_{L^\u221e(R^3 \u00d7 (-1/2,0))} \u2272 exp(||U||^5_{L^5(R^3 \u00d7 (-1,0))})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-caffarelli-kohn-nirenberg-partial-regularity",
+    "name": "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem",
+    "aliases": [
+      "CKN epsilon-regularity theorem",
+      "CKN iteration scheme"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Partial Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "Epsilon-regularity and partial regularity framework for suitable weak solutions of the 3D Navier-Stokes equations, showing that smallness of scale-invariant local energy/velocity quantities implies local boundedness and smoothness.",
+    "originators": [
+      "L. Caffarelli",
+      "R. Kohn",
+      "L. Nirenberg"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Proved via an iteration scheme (1982) and later reproved using a compactness method by Lin (1998). Both schemes are adapted in modern local-in-space smoothing proofs for perturbed Navier-Stokes equations with critical drift.",
+    "related_entries": [
+      "Jia-\u0160ver\u00e1k Local-in-Space Short-Time Smoothing",
+      "Lady\u017eenskaja-Prodi-Serrin Regularity Criterion"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[14] L. Caffarelli, R. Kohn, and L. Nirenberg. Partial regularity of suitable weak solutions of the Navier-Stokes equations. Comm. Pure Appl. Math., 35(6):771\u2013831, 1982.",
+        "authors": "L. Caffarelli, R. Kohn, L. Nirenberg",
+        "year": 1982,
+        "title": "Partial regularity of suitable weak solutions of the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[52] F. Lin. A new proof of the Caffarelli-Kohn-Nirenberg theorem. Comm. Pure Appl. Math., 51(3):241\u2013257, 1998.",
+        "authors": "F. Lin",
+        "year": 1998,
+        "title": "A new proof of the Caffarelli-Kohn-Nirenberg theorem",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1083,
+        "width": 0.7712,
+        "height": 0.0538
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1083,
+          "width": 0.7712,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1259,
+          "width": 0.7712,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1436,
+          "width": 0.044,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "In the paper [6, Section 2], we prove an epsilon regularity result for the perturbed Navier-Stokes equations with critical drift terms by using an iteration scheme \u00e0 la Caffarelli, Kohn and Nirenberg [14].",
+      "fields": {
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.8205,
+            "y": 0.0907,
+            "width": 0.0651,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.8205,
+              "y": 0.0907,
+              "width": 0.0651,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-li-ozawa-wang-weak-concentration",
+    "name": "Li-Ozawa-Wang Weak Concentration Theorem",
+    "aliases": [
+      "Weak L^q concentration for 3D Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Norm Concentration",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44"
+    ],
+    "statement_summary": "For any Leray-Hopf solution U of the 3D Navier-Stokes equations that first blows up at time T* \u2208 (0, \u221e), and for any q \u2208 [1, \u221e], there exist sequences tn \u2192 T* and xn \u2208 R^3 such that ||U(\u00b7, tn)||_{L^q(|\u00b7 - xn| \u2272 \u03c9(tn)^{-1})} \u2273 \u03c9(tn)^{1 - 3/q}, where \u03c9(tn) := ||U(\u00b7, tn)||_{L^\u221e(R^3)} \u2192 \u221e.",
+    "originators": [
+      "K. Li",
+      "T. Ozawa",
+      "B. Wang"
+    ],
+    "year_formulated": 2018,
+    "resolution_details": "Proved by selecting times of large L^\u221e growth and showing that low frequencies \u2272 \u03c9(tn) contribute a large part of that growth. Holds without any Type I assumption, for subcritical, critical, and supercritical Lebesgue exponents.",
+    "related_entries": [
+      "Leray Lower Bound on Subcritical Blow-Up Rates",
+      "Strong Concentration of Critical Norms Under Type I Bounds"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[51] K. Li, T. Ozawa, and B. Wang. Dynamical behavior for the solutions of the Navier-Stokes equation. Commun. Pure Appl. Anal., 17(4):1511\u20131560, 2018.",
+        "authors": "K. Li, T. Ozawa, B. Wang",
+        "year": 2018,
+        "title": "Dynamical behavior for the solutions of the Navier-Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4852,
+        "width": 0.7652,
+        "height": 0.0539
+      },
+      "rects": [
+        {
+          "x": 0.5349,
+          "y": 0.4852,
+          "width": 0.3442,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5029,
+          "width": 0.7652,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5205,
+          "width": 0.1434,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Li, Ozawa and Wang [51, Theorem 1.2] prove what we believe is the first concentration result for potential blow-up solutions of the 3D Navier-Stokes equations.",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4852,
+            "width": 0.1612,
+            "height": 0.0183
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4852,
+              "width": 0.1612,
+              "height": 0.0183
+            }
+          ],
+          "target_text": "de-li-ozawa-wang-weak-concentration"
+        },
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4852,
+            "width": 0.6992,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4852,
+              "width": 0.1612,
+              "height": 0.0183
+            },
+            {
+              "x": 0.5349,
+              "y": 0.4852,
+              "width": 0.1687,
+              "height": 0.0186
+            },
+            {
+              "x": 0.7365,
+              "y": 0.4852,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Li-Ozawa-Wang Weak Concentration Theorem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.7365,
+            "y": 0.4852,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.7365,
+              "y": 0.4852,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2917,
+            "y": 0.5205,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.2917,
+              "y": 0.5205,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3086,
+            "y": 0.5379,
+            "width": 0.3734,
+            "height": 0.1234
+          },
+          "rects": [
+            {
+              "x": 0.6625,
+              "y": 0.5379,
+              "width": 0.0195,
+              "height": 0.0185
+            },
+            {
+              "x": 0.3086,
+              "y": 0.6438,
+              "width": 0.0276,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "For any Leray-Hopf solution U of the 3D Navier-Stokes equations that first blows up at time T* \u2208 (0, \u221e), and for any q \u2208 [1, \u221e], there exist sequences tn \u2192 T* and xn \u2208 R^3 such that ||U(\u00b7, tn)||_{L^q(|\u00b7 - xn| \u2272 \u03c9(tn)^{-1})} \u2273 \u03c9(tn)^{1 - 3/q}, where \u03c9(tn) := ||U(\u00b7, tn)||_{L^\u221e(R^3)} \u2192 \u221e."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-jia-sverak-local-in-space-smoothing",
+    "name": "Jia-\u0160ver\u00e1k Local-in-Space Short-Time Smoothing",
+    "aliases": [
+      "Local-in-space smoothing for Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Local Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "For a local energy solution U of the 3D Navier-Stokes equations with rough (e.g., L^2_{uloc}) initial data that is locally subcritical or small in a critical space such as L^3(B0(1)), the solution enjoys short-time smoothing sup_{t\u2208(0,S(M))} t^{1/2} ||U(\u00b7, t)||_{L^\u221e(B0(1/2))} \u2272 1 on a smaller ball.",
+    "originators": [
+      "H. Jia",
+      "V. \u0160ver\u00e1k"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "Pioneered by Jia-\u0160ver\u00e1k (2014) for subcritical local data using Lin-type compactness. Extended to critical L^3 data and endpoint Besov spaces by Barker-Prange (2020), Kang-Miura-Tsai (2020, 2021), Kwon (2021), and to the half-space with no-slip boundary conditions by Albritton-Barker-Prange (2021).",
+    "related_entries": [
+      "Caffarelli-Kohn-Nirenberg Partial Regularity Theorem",
+      "Strong Concentration of Critical Norms Under Type I Bounds",
+      "Kwon Local-in-Space Smoothing for Dissipative Solutions"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[35] H. Jia and V. \u0160ver\u00e1k. Local-in-space estimates near initial time for weak solutions of the Navier-Stokes equations and forward self-similar solutions. Invent. Math., 196(1):233\u2013265, 2014.",
+        "authors": "H. Jia, V. \u0160ver\u00e1k",
+        "year": 2014,
+        "title": "Local-in-space estimates near initial time for weak solutions of the Navier-Stokes equations and forward self-similar solutions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.634,
+        "width": 0.7712,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.5314,
+          "y": 0.634,
+          "width": 0.3542,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6517,
+          "width": 0.3066,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "When the answer is yes, we call such results \u2018local-in-space short-time smoothing\u2019.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7861,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7861,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6448,
+            "y": 0.8036,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.6448,
+              "y": 0.8036,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kwon-dissipative-local-smoothing",
+    "name": "Kwon Local-in-Space Smoothing for Dissipative Solutions",
+    "aliases": [
+      "Pressure-independent local smoothing for L^3 data"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Local Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "Extends local-in-space short-time smoothing for initial data locally small in L^3 from suitable weak solutions (with pressure in L^{3/2}) to the broader class of dissipative solutions (where pressure is merely a distribution), with a smoothing time interval independent of the pressure.",
+    "originators": [
+      "H. Kwon"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved by building upon the scaled local energy method of Kang, Miura, and Tsai (2021).",
+    "related_entries": [
+      "Jia-\u0160ver\u00e1k Local-in-Space Short-Time Smoothing",
+      "Kang-Miura-Tsai Scaled Local Energy Concentration"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[46] H. Kwon. The role of the pressure in the regularity theory for the Navier-Stokes equations. arXiv preprint arXiv:2104.03160, 2021.",
+        "authors": "H. Kwon",
+        "year": 2021,
+        "title": "The role of the pressure in the regularity theory for the Navier-Stokes equations",
+        "doi_or_arxiv": "arXiv:2104.03160",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5972,
+        "width": 0.7712,
+        "height": 0.0714
+      },
+      "rects": [
+        {
+          "x": 0.7659,
+          "y": 0.5972,
+          "width": 0.1197,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6147,
+          "width": 0.7647,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6302,
+          "width": 0.7712,
+          "height": 0.0208
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6499,
+          "width": 0.2629,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Building upon the method of Kang, Miura and Tsai [39], Kwon [46, Theorem 1.6] was able to extend the local-in-space smoothing result for data locally in L3 to the class of dissipative solutions, for which the pressure is barely a distribution.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6147,
+            "width": 0.7647,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.4515,
+              "y": 0.6148,
+              "width": 0.0541,
+              "height": 0.0185
+            },
+            {
+              "x": 0.8346,
+              "y": 0.6147,
+              "width": 0.0445,
+              "height": 0.0186
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6323,
+              "width": 0.236,
+              "height": 0.0186
+            },
+            {
+              "x": 0.6056,
+              "y": 0.6323,
+              "width": 0.17,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "Kwon Local-in-Space Smoothing for Dissipative Solutions"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.541,
+            "y": 0.6148,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.541,
+              "y": 0.6148,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.616,
+            "y": 0.7824,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.616,
+              "y": 0.7824,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kang-miura-tsai-scaled-local-energy-concentration",
+    "name": "Kang-Miura-Tsai Scaled Local Energy Concentration",
+    "aliases": [
+      "Weak and strong concentration of supercritical L^2 norm"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Norm Concentration",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44"
+    ],
+    "statement_summary": "Establishes both weak concentration (without Type I, around some x(t)) and strong concentration (under generalized Type I, centered at a singular point (0, T*)) of the supercritical scaled local L^2 energy (T* - t)^{-1/2} \u222b_{B(\u221a(T*-t)/S)} |U(x, t)|^2 dx > \u03b3_univ near a potential singularity of the 3D Navier-Stokes equations.",
+    "originators": [
+      "K. Kang",
+      "H. Miura",
+      "T.-P. Tsai"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved via direct propagation of smallness for scale-invariant local energy and pressure quantities using local energy estimates and a nonlinear Gr\u00f6nwall-type inequality, without splitting the solution into a mild part and a perturbation.",
+    "related_entries": [
+      "Jia-\u0160ver\u00e1k Local-in-Space Short-Time Smoothing",
+      "Strong Concentration of Critical Norms Under Type I Bounds",
+      "Li-Ozawa-Wang Weak Concentration Theorem"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[39] K. Kang, H. Miura, and T.-P. Tsai. Regular sets and an \u03b5-regularity theorem in terms of initial data for the Navier-Stokes equations. Pure Appl. Anal., 3(3):567\u2013594, 2021.",
+        "authors": "K. Kang, H. Miura, T.-P. Tsai",
+        "year": 2021,
+        "title": "Regular sets and an \u03b5-regularity theorem in terms of initial data for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4071,
+        "width": 0.7712,
+        "height": 0.0363
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.4071,
+          "width": 0.7517,
+          "height": 0.0187
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4247,
+          "width": 0.7712,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "In [39, Theorem 1.6 (ii)] Kang, Miura and Tsai prove the strong concentration of the scaled energy on concentrating balls. Their result holds under the generalized Type I condition (4.1).",
+      "fields": {
+        "entry_id": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3411,
+            "y": 0.4071,
+            "width": 0.4348,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.3411,
+              "y": 0.4072,
+              "width": 0.1084,
+              "height": 0.0185
+            },
+            {
+              "x": 0.485,
+              "y": 0.4071,
+              "width": 0.0402,
+              "height": 0.0186
+            },
+            {
+              "x": 0.663,
+              "y": 0.4072,
+              "width": 0.1129,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "de-kang-miura-tsai-scaled-local-energy-concentration"
+        },
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3411,
+            "y": 0.4071,
+            "width": 0.4348,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.3411,
+              "y": 0.4072,
+              "width": 0.1084,
+              "height": 0.0185
+            },
+            {
+              "x": 0.485,
+              "y": 0.4071,
+              "width": 0.0402,
+              "height": 0.0186
+            },
+            {
+              "x": 0.663,
+              "y": 0.4072,
+              "width": 0.1129,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "Kang-Miura-Tsai Scaled Local Energy Concentration"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.195,
+            "y": 0.4072,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.195,
+              "y": 0.4072,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3694,
+            "y": 0.898,
+            "width": 0.0513,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3694,
+              "y": 0.898,
+              "width": 0.0513,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-barker-prange-strong-critical-concentration",
+    "name": "Strong Concentration of Critical Norms Under Type I Bounds",
+    "aliases": [
+      "Strong concentration of L^3, L^{3,\u221e} and Besov norms"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Norm Concentration",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44"
+    ],
+    "statement_summary": "For a 3D Navier-Stokes solution U satisfying the generalized Type I bound and having a singularity at (0, T*), the critical L^3, weak L^{3,\u221e}, and endpoint Besov B^{-1+3/q}_{q,\u221e} (q \u2208 (3, \u221e)) norms strongly concentrate on shrinking balls centered at 0: ||U(\u00b7, t)||_{L^3(B0(\u221a((T*-t)/(S(M)/2))))} > \u03b3_univ for t close to T*.",
+    "originators": [
+      "Tobias Barker",
+      "Christophe Prange"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Deduced by contradiction from local-in-space short-time smoothing for critical data in the whole space (2020) and later extended to the half-space by Albritton, Barker, and Prange (2021).",
+    "related_entries": [
+      "Jia-\u0160ver\u00e1k Local-in-Space Short-Time Smoothing",
+      "Kang-Miura-Tsai Scaled Local Energy Concentration",
+      "Barker-Prange Localized Type I Quantitative Regularity"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[6] T. Barker and C. Prange. Localized Smoothing for the Navier-Stokes Equations and Concentration of Critical Norms Near Singularities. Arch. Ration. Mech. Anal., 236(3):1487\u20131541, 2020.",
+        "authors": "T. Barker, C. Prange",
+        "year": 2020,
+        "title": "Localized Smoothing for the Navier-Stokes Equations and Concentration of Critical Norms Near Singularities",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.251,
+        "width": 0.7712,
+        "height": 0.0459
+      },
+      "rects": [
+        {
+          "x": 0.7237,
+          "y": 0.251,
+          "width": 0.0429,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1339,
+          "y": 0.258,
+          "width": 0.7517,
+          "height": 0.0219
+        },
+        {
+          "x": 0.7227,
+          "y": 0.265,
+          "width": 0.0309,
+          "height": 0.0146
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2784,
+          "width": 0.0946,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "In [6], strong concentration of the critical L3, L3,\u221e and Besov norms B\u22121+3/q_{q,\u221e} (q \u2208 (3,\u221e)) are proven.",
+      "fields": {
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.6067,
+            "y": 0.2366,
+            "width": 0.0651,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.6067,
+              "y": 0.2366,
+              "width": 0.0651,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1144,
+            "y": 0.338,
+            "width": 0.524,
+            "height": 0.053
+          },
+          "rects": [
+            {
+              "x": 0.5874,
+              "y": 0.338,
+              "width": 0.0509,
+              "height": 0.0187
+            },
+            {
+              "x": 0.432,
+              "y": 0.348,
+              "width": 0.0219,
+              "height": 0.0151
+            },
+            {
+              "x": 0.4571,
+              "y": 0.3491,
+              "width": 0.0229,
+              "height": 0.0149
+            },
+            {
+              "x": 0.4991,
+              "y": 0.3547,
+              "width": 0.0485,
+              "height": 0.0118
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3709,
+              "width": 0.1309,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "For a 3D Navier-Stokes solution U satisfying the generalized Type I bound and having a singularity at (0, T*), the critical L^3, weak L^{3,\u221e}, and endpoint Besov B^{-1+3/q}_{q,\u221e} (q \u2208 (3, \u221e)) norms strongly concentrate on shrinking balls centered at 0: ||U(\u00b7, t)||_{L^3(B0(\u221a((T*-t)/(S(M)/2))))} > \u03b3_univ for t close to T*."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-barker-prange-localized-type-i-quantitative-regularity",
+    "name": "Barker-Prange Localized Type I Quantitative Regularity",
+    "aliases": [
+      "Result A, B, C: quantitative regularity in the Type I case"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Quantitative Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "For a smooth 3D Navier-Stokes solution U with Type I bound A := ||U||_{L^\u221e(0,T*; L^{3,\u221e}(R^3))} < \u221e and a singular point (0, T*), the localized L^3 norm blows up pointwise as t \u2192 T* with a logarithmic lower bound \u222b_{|x|<R} |U(x,t)|^3 dx \u2265 log(R^2 / (A^{802}(T*-t))) / exp(exp(A^{1025})). Corresponding localized quantitative boundedness and dissipative scale estimates hold with a single exponential in the localized L^3 norm at the final time.",
+    "originators": [
+      "Tobias Barker",
+      "Christophe Prange"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved via a physical-space parallel to Tao's strategy using localized scale-invariant enstrophies, quantitative local-in-space smoothing, quantitative Carleman inequalities, and summation over disjoint annuli.",
+    "related_entries": [
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Strong Concentration of Critical Norms Under Type I Bounds",
+      "Regularity Under Type I Bounds Without Axisymmetry"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[9] T. Barker and C. Prange. Quantitative regularity for the Navier-Stokes equations via spatial concentration. Comm. Math. Phys., 385(2):717\u2013792, 2021.",
+        "authors": "T. Barker, C. Prange",
+        "year": 2021,
+        "title": "Quantitative regularity for the Navier-Stokes equations via spatial concentration",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.675,
+        "width": 0.7647,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.675,
+          "width": 0.7452,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6925,
+          "width": 0.26,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Notice that contrary to (1.1), it is stated in (7.2) that the norm blows-up not only along a subsequence but pointwise for t \u2192 T*.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.23,
+            "y": 0.3676,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.23,
+              "y": 0.3676,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 16,
+          "box": {
+            "x": 0.4941,
+            "y": 0.2622,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.4941,
+              "y": 0.2622,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-type-i-regularity-non-axisymmetric",
+    "name": "Regularity Under Type I Bounds Without Axisymmetry",
+    "aliases": [
+      "Type I blow-up problem for non-axisymmetric 3D Navier-Stokes",
+      "Type I regularity in the half-space"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "Determine whether a priori Type I control (such as U \u2208 L^\u221e_t L^{3,\u221e}_x or \u221a(T*-t)|U(x,t)| \u2264 M0) rules out finite-time singularities for general 3D Navier-Stokes solutions without axisymmetry, and for axisymmetric solutions in the half-space (even without swirl).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open. Regularity in the Type I case has been proved only for axisymmetric flows in the whole space and self-similar cases, due to additional scalar structure. In the half-space, it remains open even without swirl.",
+    "related_entries": [
+      "Barker-Prange Localized Type I Quantitative Regularity",
+      "O\u017ca\u0144ski-Palasek Quantitative Control for Axisymmetric Navier-Stokes",
+      "3D Navier-Stokes Global Regularity (Millennium Problem)"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[22] C.-C. Chen, R. M. Strain, H.-T. Yau, and T.-P. Tsai. Lower bound on the blow-up rate of the axisymmetric Navier-Stokes equations. International Mathematics Research Notices, 2008, 2008.",
+        "authors": "C.-C. Chen, R. M. Strain, H.-T. Yau, T.-P. Tsai",
+        "year": 2008,
+        "title": "Lower bound on the blow-up rate of the axisymmetric Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[45] G. Koch, N. Nadirashvili, G. Seregin, and V. \u0160ver\u00e1k. Liouville theorems for the Navier-Stokes equations and applications. Acta Mathematica, 203(1):83\u2013105, 2009.",
+        "authors": "G. Koch, N. Nadirashvili, G. Seregin, V. \u0160ver\u00e1k",
+        "year": 2009,
+        "title": "Liouville theorems for the Navier-Stokes equations and applications",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3353,
+        "width": 0.7712,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.2014,
+          "y": 0.3353,
+          "width": 0.6842,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3529,
+          "width": 0.3148,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "a mere Type I assumption is at this point not enough to beat the scaling except in the axisymmetric case and the self-similar case."
+    }
+  },
+  {
+    "entry_id": "de-barker-localized-tao-blowup-rate",
+    "name": "Barker Localized Quantitative L3 Blow-Up Rate",
+    "aliases": [
+      "Localized quantification of Escauriaza-Seregin-\u0160ver\u00e1k"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Quantitative Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "For a smooth suitable weak solution U to the 3D Navier-Stokes equations on B(0, 4) \u00d7 (0, T*) with a singular point (x0, T*) \u2208 B(0, 4) \u00d7 {T*}, and for all sufficiently small \u03b4 > 0, lim sup_{t\u2191T*} ||U(\u00b7, t)||_{L^3(B(x0, \u03b4))} / (log log log((T* - t)^{-1/4}))^{1/1129} = \u221e.",
+    "originators": [
+      "Tobias Barker"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved by establishing quantitative annuli and epochs of regularity for local suitable weak solutions, yielding a true localized quantification of the qualitative Escauriaza-Seregin-\u0160ver\u00e1k criterion.",
+    "related_entries": [
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[5] T. Barker. Localized quantitative estimates and potential blow-up rates for the Navier-Stokes equations. arXiv e-prints, page arXiv:2209.15627, Sept. 2022.",
+        "authors": "T. Barker",
+        "year": 2022,
+        "title": "Localized quantitative estimates and potential blow-up rates for the Navier-Stokes equations",
+        "doi_or_arxiv": "arXiv:2209.15627",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1339,
+        "y": 0.1523,
+        "width": 0.7517,
+        "height": 0.0186
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.1523,
+          "width": 0.7517,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Very recently, the paper [5] was able to give a localized version of Tao\u2019s blow-up rate (1.1).",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.1514,
+            "y": 0.6146,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.1514,
+              "y": 0.6146,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 21,
+          "box": {
+            "x": 0.408,
+            "y": 0.2101,
+            "width": 0.2075,
+            "height": 0.0592
+          },
+          "rects": [
+            {
+              "x": 0.4761,
+              "y": 0.2101,
+              "width": 0.1045,
+              "height": 0.0206
+            },
+            {
+              "x": 0.408,
+              "y": 0.2376,
+              "width": 0.2075,
+              "height": 0.0228
+            },
+            {
+              "x": 0.5055,
+              "y": 0.2543,
+              "width": 0.0561,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "For a smooth suitable weak solution U to the 3D Navier-Stokes equations on B(0, 4) \u00d7 (0, T*) with a singular point (x0, T*) \u2208 B(0, 4) \u00d7 {T*}, and for all sufficiently small \u03b4 > 0, lim sup_{t\u2191T*} ||U(\u00b7, t)||_{L^3(B(x0, \u03b4))} / (log log log((T* - t)^{-1/4}))^{1/1129} = \u221e."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-palasek-high-dim-and-axisymmetric-quantitative-regularity",
+    "name": "Palasek Quantitative Regularity in Higher Dimensions and Axisymmetric Case",
+    "aliases": [
+      "Double-logarithmic blow-up rate for axisymmetric Navier-Stokes",
+      "High-dimensional L^d quantitative regularity"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Quantitative Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "For the Navier-Stokes equations in dimensions d \u2265 4, U \u2208 L^\u221e_t L^d_x admits an effective quantitative regularity bound (with one additional logarithm in the blow-up rate compared to 3D). In 3D, for axisymmetric solutions (or without symmetry for the scale-invariant norm ||r^{1-3/q} U||_{L^\u221e_t L^q_x} with q \u2208 (3, \u221e)), Tao's triple-logarithmic blow-up rate is improved to a double-logarithmic rate.",
+    "originators": [
+      "S. Palasek"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Gives an effective quantification of the qualitative Dong-Du (2009) result in higher dimensions and improves Tao's (2019/2021) rate in axisymmetric and weighted critical spaces.",
+    "related_entries": [
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[68] S. Palasek. Improved quantitative regularity for the Navier-Stokes equations in a scale of critical spaces. Archive for Rational Mechanics and Analysis, 242(3):1479\u20131531, Sep 2021.",
+        "authors": "S. Palasek",
+        "year": 2021,
+        "title": "Improved quantitative regularity for the Navier-Stokes equations in a scale of critical spaces",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[69] S. Palasek. A minimum critical blowup rate for the high-dimensional Navier-Stokes equations, 2021.",
+        "authors": "S. Palasek",
+        "year": 2021,
+        "title": "A minimum critical blowup rate for the high-dimensional Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[27] H. Dong and D. Du. The Navier-Stokes equations in the critical Lebesgue space. Comm. Math. Phys., 292(3):811\u2013827, 2009.",
+        "authors": "H. Dong, D. Du",
+        "year": 2009,
+        "title": "The Navier-Stokes equations in the critical Lebesgue space",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3436,
+        "width": 0.7713,
+        "height": 0.0384
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.3436,
+          "width": 0.7517,
+          "height": 0.0208
+        },
+        {
+          "x": 0.5145,
+          "y": 0.3528,
+          "width": 0.0115,
+          "height": 0.014
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3632,
+          "width": 0.4072,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The quantitative regularity for solutions U \u2208 L\u221et Ldx to the Navier-Stokes equations in higher dimensions d \u2265 4 was handled by Palasek in [69].",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.3889,
+            "y": 0.6674,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.3889,
+              "y": 0.6674,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-ozanski-palasek-weak-l3-quantitative-control",
+    "name": "O\u017ca\u0144ski-Palasek Quantitative Control for Axisymmetric Navier-Stokes",
+    "aliases": [
+      "Quantitative weak L^3 control for axisymmetric Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Quantitative Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44",
+      "35B65"
+    ],
+    "statement_summary": "For axisymmetric solutions of the 3D Navier-Stokes equations, establishes a quantitative L^\u221e bound solely in terms of the L^\u221e_t L^{3,\u221e}_x norm and recovers a quantitative blow-up rate for the weak L^{3,\u221e}(R^3) norm.",
+    "originators": [
+      "W. S. O\u017ca\u0144ski",
+      "S. Palasek"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Proved using Harnack inequalities in place of the Carleman inequalities used by Tao (2019/2021).",
+    "related_entries": [
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Regularity Under Type I Bounds Without Axisymmetry"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[67] W. S. O\u017ca\u0144ski and S. Palasek. Quantitative control of solutions to axisymmetric Navier-Stokes equations in terms of the weak L3 norm. arXiv e-prints, page arXiv:2210.10030, Oct. 2022.",
+        "authors": "W. S. O\u017ca\u0144ski, S. Palasek",
+        "year": 2022,
+        "title": "Quantitative control of solutions to axisymmetric Navier-Stokes equations in terms of the weak L3 norm",
+        "doi_or_arxiv": "arXiv:2210.10030",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6145,
+        "width": 0.7712,
+        "height": 0.0539
+      },
+      "rects": [
+        {
+          "x": 0.2698,
+          "y": 0.6145,
+          "width": 0.6158,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6322,
+          "width": 0.044,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2237,
+          "y": 0.6321,
+          "width": 0.3742,
+          "height": 0.0186
+        },
+        {
+          "x": 0.6745,
+          "y": 0.632,
+          "width": 0.2047,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6497,
+          "width": 0.0787,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Using Harnack inequalities instead of the Carleman inequalities used by Tao [84], O\u017ca\u0144ski and Palasek [67] recover the blow-up rate of the L3,\u221e(R3) norm of U; see [67, Corollary 1.2].",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.1514,
+            "y": 0.6146,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.1514,
+              "y": 0.6146,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-seregin-liminf-l3-regularity-criterion",
+    "name": "Seregin Liminf L3 Regularity Criterion",
+    "aliases": [
+      "Liminf L^3 criterion for Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Navier-Stokes Regularity",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "If a suitable weak solution of the 3D Navier-Stokes equations satisfies sup_j ||U(\u00b7, t_j)||_{L^3(R^3)} < \u221e along a sequence of times t_j \u2191 0, then the solution is regular at time t = 0 (going beyond the global critical L^\u221e_t L^3_x assumption).",
+    "originators": [
+      "G. Seregin"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Originally proved qualitatively by Seregin (2012). Quantified explicitly by Barker and Prange (2021, Theorem B).",
+    "related_entries": [
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion",
+      "Barker-Prange Localized Type I Quantitative Regularity"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[73] G. Seregin. A certain necessary condition of potential blow up for Navier-Stokes equations. Communications in Mathematical Physics, 312(3):833\u2013845, 2012.",
+        "authors": "G. Seregin",
+        "year": 2012,
+        "title": "A certain necessary condition of potential blow up for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8373,
+        "width": 0.7712,
+        "height": 0.0318
+      },
+      "rects": [
+        {
+          "x": 0.3944,
+          "y": 0.8373,
+          "width": 0.4912,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8527,
+          "width": 0.3174,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "That result quantifies Seregin\u2019s 2012 liminf qualitative criteria [73], and is hence a result that goes beyond the critical case.",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.6002,
+            "y": 0.8528,
+            "width": 0.0653,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6002,
+              "y": 0.8528,
+              "width": 0.0653,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 10,
+          "box": {
+            "x": 0.1586,
+            "y": 0.4095,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.1586,
+              "y": 0.4095,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 10,
+          "box": {
+            "x": 0.6012,
+            "y": 0.8374,
+            "width": 0.0391,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6012,
+              "y": 0.8374,
+              "width": 0.0391,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "2012"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-chan-vasseur-log-prodi-serrin-criterion",
+    "name": "Chan-Vasseur Logarithmic Prodi-Serrin Criterion",
+    "aliases": [
+      "Log improvement of the Prodi-Serrin criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Supercritical Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "If a Leray-Hopf solution U of the 3D Navier-Stokes equations satisfies \u222b_0^\u221e \u222b_{R^3} |U|^5 / log(1 + |U|) dx dt < \u221e, then U is smooth on R^3 \u00d7 (0, \u221e).",
+    "originators": [
+      "C. H. Chan",
+      "A. Vasseur"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Proved in 2007 for the non-borderline L^5_{t,x} space; subsequent logarithmic improvements were obtained by Bjorland-Vasseur (2011) and Lei-Zhou (2013).",
+    "related_entries": [
+      "Lady\u017eenskaja-Prodi-Serrin Regularity Criterion",
+      "Barker-Prange Orlicz Norm Blow-Up Theorem"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[20] C. H. Chan and A. Vasseur. Log improvement of the Prodi-Serrin criteria for Navier-Stokes equations. Methods Appl. Anal., 14(2):197\u2013212, 2007.",
+        "authors": "C. H. Chan, A. Vasseur",
+        "year": 2007,
+        "title": "Log improvement of the Prodi-Serrin criteria for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[10] C. Bjorland and A. Vasseur. Weak in space, log in time improvement of the Lady\u017eenskaja-Prodi-Serrin criteria. J. Math. Fluid Mech., 13(2):259\u2013269, 2011.",
+        "authors": "C. Bjorland, A. Vasseur",
+        "year": 2011,
+        "title": "Weak in space, log in time improvement of the Lady\u017eenskaja-Prodi-Serrin criteria",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[49] Z. Lei and Y. Zhou. Logarithmically improved criteria for Euler and Navier-Stokes equations. Commun. Pure Appl. Anal., 12(6):2715\u20132719, 2013.",
+        "authors": "Z. Lei, Y. Zhou",
+        "year": 2013,
+        "title": "Logarithmically improved criteria for Euler and Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1363,
+        "width": 0.7647,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.6135,
+          "y": 0.1363,
+          "width": 0.2657,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1537,
+          "width": 0.6976,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Previously, it was shown for non-borderline spaces by Chan and Vasseur [20] that if U is a Leray-Hopf solution satisfying",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.4414,
+            "y": 0.3919,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.4414,
+              "y": 0.3919,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1966,
+            "width": 0.4591,
+            "height": 0.0662
+          },
+          "rects": [
+            {
+              "x": 0.5293,
+              "y": 0.1966,
+              "width": 0.0441,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2415,
+              "width": 0.2903,
+              "height": 0.0213
+            }
+          ],
+          "target_text": "If a Leray-Hopf solution U of the 3D Navier-Stokes equations satisfies \u222b_0^\u221e \u222b_{R^3} |U|^5 / log(1 + |U|) dx dt < \u221e, then U is smooth on R^3 \u00d7 (0, \u221e)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-merle-raphael-nls-critical-norm-blowup",
+    "name": "Merle-Rapha\u00ebl Quantitative Critical Norm Blow-Up for Supercritical NLS",
+    "aliases": [
+      "Stacking of scales for radial supercritical NLS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Dispersive Equations",
+      "Nonlinear Schr\u00f6dinger Equation",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q55",
+      "35B44"
+    ],
+    "statement_summary": "Establishes a quantitative logarithmic blow-up rate for the critical Sobolev norm of radial blow-up solutions to L^2-supercritical nonlinear Schr\u00f6dinger equations via a stacking-of-scales argument on disjoint spatial annuli.",
+    "originators": [
+      "F. Merle",
+      "P. Rapha\u00ebl"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved in 2008; the survey notes that this stacking-of-scales scheme directly inspired the quantitative regularity arguments of Tao (2019/2021) and Barker-Prange (2021) for 3D Navier-Stokes.",
+    "related_entries": [
+      "Tao Quantitative L3 Blow-Up Rate and Regularity Bound",
+      "Barker-Prange Localized Type I Quantitative Regularity"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[58] F. Merle and P. Rapha\u00ebl. Blow up of the critical norm for some radial L2 super critical nonlinear Schr\u00f6dinger equations. American journal of mathematics, 130(4):945\u2013978, 2008.",
+        "authors": "F. Merle, P. Rapha\u00ebl",
+        "year": 2008,
+        "title": "Blow up of the critical norm for some radial L2 super critical nonlinear Schr\u00f6dinger equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1126,
+        "width": 0.7647,
+        "height": 0.0539
+      },
+      "rects": [
+        {
+          "x": 0.1339,
+          "y": 0.1126,
+          "width": 0.4898,
+          "height": 0.0186
+        },
+        {
+          "x": 0.6889,
+          "y": 0.1126,
+          "width": 0.1902,
+          "height": 0.0187
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1303,
+          "width": 0.6716,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1479,
+          "width": 0.2446,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Let us note that ideas in a similar spirit were used by Merle and Rapha\u00ebl in [58] to prove a quantitative rate of blow-up of a critical norm for radial solutions of a supercritical nonlinear Schr\u00f6dinger equation; see [58, Theorem 2].",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2563,
+            "y": 0.1479,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.2563,
+              "y": 0.1479,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 16,
+          "box": {
+            "x": 0.4941,
+            "y": 0.2622,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.4941,
+              "y": 0.2622,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-bulut-supercritical-nls-mild-criticality-breaking",
+    "name": "Bulut Mild Criticality Breaking for Supercritical NLS",
+    "aliases": [
+      "Below-scaling blow-up criteria for defocusing energy-supercritical NLS"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Dispersive Equations",
+      "Nonlinear Schr\u00f6dinger Equation",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q55",
+      "35B44"
+    ],
+    "statement_summary": "Establishes blow-up criteria below scaling and quantitative global scattering bounds for the defocusing energy-supercritical nonlinear Schr\u00f6dinger equation by transferring subcritical information forward in time using quantitative critical bounds.",
+    "originators": [
+      "A. Bulut"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Directly inspired the mild criticality breaking result (Result E) of Barker and Prange (2021) for the 3D Navier-Stokes equations.",
+    "related_entries": [
+      "Mild Criticality Breaking Regularity Criterion",
+      "Merle-Rapha\u00ebl Quantitative Critical Norm Blow-Up for Supercritical NLS"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[13] A. Bulut. Blow-up criteria below scaling for defocusing energy-supercritical NLS and quantitative global scattering bounds. arXiv e-prints, page arXiv:2001.05477, Jan. 2020.",
+        "authors": "A. Bulut",
+        "year": 2020,
+        "title": "Blow-up criteria below scaling for defocusing energy-supercritical NLS and quantitative global scattering bounds",
+        "doi_or_arxiv": "arXiv:2001.05477",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3462,
+        "width": 0.7722,
+        "height": 0.0362
+      },
+      "rects": [
+        {
+          "x": 0.4655,
+          "y": 0.3462,
+          "width": 0.4211,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3638,
+          "width": 0.3993,
+          "height": 0.0186
+        },
+        {
+          "x": 0.6124,
+          "y": 0.3639,
+          "width": 0.0787,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Lemma E is directly inspired by the recent result of Bulut [13] for a nonlinear supercritical defocusing Schr\u00f6dinger equation.",
+      "fields": {
+        "name": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3638,
+            "width": 0.3087,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3638,
+              "width": 0.1151,
+              "height": 0.0186
+            },
+            {
+              "x": 0.32,
+              "y": 0.3638,
+              "width": 0.1031,
+              "height": 0.0186
+            },
+            {
+              "x": 0.1925,
+              "y": 0.3918,
+              "width": 0.2224,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "Bulut Mild Criticality Breaking for Supercritical NLS"
+        },
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.4414,
+            "y": 0.3919,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.4414,
+              "y": 0.3919,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-chae-wolf-euler-energy-concentration",
+    "name": "Chae-Wolf Non-Concentration of Energy for Type I 3D Euler",
+    "aliases": [
+      "No isolated-point energy concentration for 3D Euler"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Euler Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q31",
+      "35B44"
+    ],
+    "statement_summary": "For solutions of the 3D incompressible Euler equations satisfying a Type I condition, there is no concentration of kinetic energy into isolated points at possible blow-up times.",
+    "originators": [
+      "D. Chae",
+      "J. Wolf"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved in 2020. Mentioned in the survey as a fluid-dynamics energy concentration result alongside Arnold-Craig's lower bound on the Navier-Stokes energy concentrating set.",
+    "related_entries": [
+      "Li-Ozawa-Wang Weak Concentration Theorem",
+      "3D Navier-Stokes Global Regularity (Millennium Problem)"
+    ],
+    "source_paper_id": "2211.16215",
+    "source_paper_url": "https://arxiv.org/abs/2211.16215",
+    "primary_references": [
+      {
+        "citation_text": "[19] D. Chae and J. Wolf. Energy concentrations and Type I blow-up for the 3D Euler equations. Communications in Mathematical Physics, 376(2):1627\u20131669, 2020.",
+        "authors": "D. Chae, J. Wolf",
+        "year": 2020,
+        "title": "Energy concentrations and Type I blow-up for the 3D Euler equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "2211.16215",
+      "arxiv": "2211.16215",
+      "file_path": "/home/peter/mathdb/data/downloads/2211.16215/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3548,
+        "width": 0.7713,
+        "height": 0.0538
+      },
+      "rects": [
+        {
+          "x": 0.6347,
+          "y": 0.3548,
+          "width": 0.251,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3724,
+          "width": 0.7712,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.39,
+          "width": 0.2105,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "Chae and Wolf [19] proved that for 3D Euler under a Type I condition there is no concentration of the energy into isolated points at possible blow-up times.",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1721,
+            "y": 0.3548,
+            "width": 0.5859,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.6347,
+              "y": 0.3548,
+              "width": 0.1232,
+              "height": 0.0186
+            },
+            {
+              "x": 0.1721,
+              "y": 0.3725,
+              "width": 0.0489,
+              "height": 0.0185
+            },
+            {
+              "x": 0.5077,
+              "y": 0.3725,
+              "width": 0.1129,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "de-chae-wolf-euler-energy-concentration"
+        },
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3548,
+            "width": 0.6435,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.6347,
+              "y": 0.3548,
+              "width": 0.1232,
+              "height": 0.0186
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3724,
+              "width": 0.2269,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5077,
+              "y": 0.3724,
+              "width": 0.2224,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "Chae-Wolf Non-Concentration of Energy for Type I 3D Euler"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1686,
+            "y": 0.1083,
+            "width": 0.0771,
+            "height": 0.0185
+          },
+          "rects": [
+            {
+              "x": 0.1686,
+              "y": 0.1083,
+              "width": 0.0771,
+              "height": 0.0185
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.7917,
+            "y": 0.3548,
+            "width": 0.0602,
+            "height": 0.0186
+          },
+          "rects": [
+            {
+              "x": 0.7917,
+              "y": 0.3548,
+              "width": 0.0602,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3724,
+            "width": 0.7712,
+            "height": 0.0362
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3724,
+              "width": 0.7712,
+              "height": 0.0186
+            },
+            {
+              "x": 0.1144,
+              "y": 0.39,
+              "width": 0.2105,
+              "height": 0.0186
+            }
+          ],
+          "target_text": "For solutions of the 3D incompressible Euler equations satisfying a Type I condition, there is no concentration of kinetic energy into isolated points at possible blow-up times."
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3234 @@
+[
+  {
+    "entry_id": "ap-smolyak-bakhvalov-optimality-linear-algorithms",
+    "name": "Smolyak\u2013Bakhvalov Theorem on Optimality of Linear Algorithms",
+    "aliases": [
+      "Smolyak-Bakhvalov theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "41A55"
+    ],
+    "statement_summary": "For deterministic numerical integration of a convex and symmetric class F_d of integrable functions, non-adaptive sample points x_1, ..., x_n and linear quadrature rules A_n(f) = sum_{i=1}^n a_i f(x_i) are optimal, and the optimal worst-case error equals e(n, F_d) = inf_{x_1,...,x_n} sup_{f in F_d, N(f)=0} S_d(f).",
+    "originators": [
+      "Sergei Smolyak",
+      "Nikolai S. Bakhvalov"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Standard foundational theorem in information-based complexity (see Novak-Wo\u017aniakowski 2008, Theorem 4.7). In contrast, Stefan Heinrich showed in work in progress cited in this paper that adaption can help significantly for randomized algorithms on some convex symmetric classes.",
+    "related_entries": [
+      "Power of Adaption for Randomized Algorithms on Convex Symmetric Classes"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Novak, E., Wo\u017aniakowski, H.: Tractability of Multivariate Problems, Volume I: Linear Information. European Mathematical Society, 2008.",
+        "authors": "E. Novak, H. Wo\u017aniakowski",
+        "year": 2008,
+        "title": "Tractability of Multivariate Problems, Volume I: Linear Information",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Traub, J.F., Wasilkowski, G.W., Wo\u017aniakowski, H.: Information-Based Complexity. Academic Press, 1988.",
+        "authors": "J.F. Traub, G.W. Wasilkowski, H. Wo\u017aniakowski",
+        "year": 1988,
+        "title": "Information-Based Complexity",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2169,
+        "y": 0.452,
+        "width": 0.5494,
+        "height": 0.0476
+      },
+      "rects": [
+        {
+          "x": 0.2365,
+          "y": 0.452,
+          "width": 0.5298,
+          "height": 0.0178
+        },
+        {
+          "x": 0.2169,
+          "y": 0.4662,
+          "width": 0.5459,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2169,
+          "y": 0.4812,
+          "width": 0.3057,
+          "height": 0.0184
+        }
+      ],
+      "target_text": "It was proved by Smolyak and Bakhvalov that as long as the class Fd is convex and symmetric we may restrict the minimization of e(An) by considering only non-adaptive choices of xj and linear mappings \u03c6n",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.634,
+            "y": 0.6217,
+            "width": 0.0657,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.634,
+              "y": 0.6217,
+              "width": 0.0657,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.281,
+            "y": 0.452,
+            "width": 0.0517,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.281,
+              "y": 0.452,
+              "width": 0.0517,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4592,
+            "y": 0.5635,
+            "width": 0.1333,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.5091,
+              "y": 0.5635,
+              "width": 0.0834,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4592,
+              "y": 0.574,
+              "width": 0.0804,
+              "height": 0.0186
+            },
+            {
+              "x": 0.4998,
+              "y": 0.5877,
+              "width": 0.0471,
+              "height": 0.0135
+            }
+          ],
+          "target_text": "For deterministic numerical integration of a convex and symmetric class F_d of integrable functions, non-adaptive sample points x_1, ..., x_n and linear quadrature rules A_n(f) = sum_{i=1}^n a_i f(x_i) are optimal, and the optimal worst-case error equals e(n, F_d) = inf_{x_1,...,x_n} sup_{f in F_d, N(f)=0} S_d(f)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-power-of-adaption-randomized",
+    "name": "Power of Adaption for Randomized Algorithms on Convex Symmetric Classes",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Information-Based Complexity",
+      "Monte Carlo Methods",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65C05",
+      "65Y20"
+    ],
+    "statement_summary": "Does adaption help for randomized algorithms on convex and symmetric function classes F, in contrast to the deterministic setting where non-adaptive algorithms are optimal by Smolyak-Bakhvalov?",
+    "originators": [
+      "Stefan Heinrich"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Long-standing open question reported as recently solved by Stefan Heinrich (work in progress): for some convex and symmetric classes F, adaption helps a lot in the randomized setting.",
+    "related_entries": [
+      "Smolyak\u2013Bakhvalov Theorem on Optimality of Linear Algorithms"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Heinrich, S.: Randomized complexity of mean computation and the adaption problem. Work in progress.",
+        "authors": "S. Heinrich",
+        "year": null,
+        "title": "Randomized complexity of mean computation and the adaption problem",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2169,
+        "y": 0.1225,
+        "width": 0.549,
+        "height": 0.0316
+      },
+      "rects": [
+        {
+          "x": 0.3644,
+          "y": 0.1225,
+          "width": 0.4015,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.1376,
+          "width": 0.0541,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "For some classes F adaption helps a lot in the randomized setting."
+    }
+  },
+  {
+    "entry_id": "ap-bakhvalov-deterministic-integration-rate",
+    "name": "Bakhvalov's Optimal Deterministic Integration Rate",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65Y20"
+    ],
+    "statement_summary": "For the class F_d^k = {f : [0,1]^d -> R | ||D^alpha f||_infty <= 1, |alpha| <= k} of smooth functions of order k on the d-dimensional unit cube, the optimal deterministic worst-case integration error satisfies e(n, F_d^k) = Theta(n^{-k/d}) as n -> infinity.",
+    "originators": [
+      "Nikolai S. Bakhvalov"
+    ],
+    "year_formulated": 1959,
+    "resolution_details": "Bakhvalov's classical lower bound contained hidden factors c_{d,k} tending to zero as d -> infinity; Hinrichs, Novak, Ullrich, and Wo\u017aniakowski (2017) later sharpened this to explicit dimension-dependent bounds showing the curse of dimensionality.",
+    "related_entries": [
+      "Explicit Dimension-Dependent Bounds for Classical Smoothness Spaces (Theorem 1)",
+      "Bakhvalov's Optimal Randomized Integration Rate"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Bakhvalov, N.S.: On the approximate calculation of multiple integrals. Vestnik MGU, Ser. Math. Mech. Astron. Phys. Chem. 4, 3\u201318, 1959, in Russian. English translation: J. Complexity 31, 502\u2013516, 2015.",
+        "authors": "N.S. Bakhvalov",
+        "year": 1959,
+        "title": "On the approximate calculation of multiple integrals",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.3877,
+        "y": 0.3438,
+        "width": 0.1578,
+        "height": 0.0508
+      },
+      "rects": [
+        {
+          "x": 0.3877,
+          "y": 0.3438,
+          "width": 0.1538,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4314,
+          "y": 0.3722,
+          "width": 0.1141,
+          "height": 0.021
+        },
+        {
+          "x": 0.4679,
+          "y": 0.3813,
+          "width": 0.0129,
+          "height": 0.0134
+        }
+      ],
+      "target_text": "Bakhvalov proved that e(n, F^k_d) \u224d n^{\u2212k/d}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5447,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5447,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4616,
+            "y": 0.3438,
+            "width": 0.0517,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4616,
+              "y": 0.3438,
+              "width": 0.0517,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2934,
+            "y": 0.2432,
+            "width": 0.0616,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2934,
+              "y": 0.2432,
+              "width": 0.0616,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-explicit-curse-of-dimensionality-ck",
+    "name": "Explicit Dimension-Dependent Bounds for Classical Smoothness Spaces (Theorem 1)",
+    "aliases": [
+      "Optimality of product rules in classical smoothness spaces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65Y20"
+    ],
+    "statement_summary": "For F_d^k = {f : [0,1]^d -> R | ||D^alpha f||_infty <= 1, |alpha| <= k}, the optimal deterministic error satisfies min(1/2, c_{k,1} d n^{-k/d}) <= e(n, F_d^k) <= min(1, c_{k,2} d n^{-k/d}) (with n = m^d for the upper bound). Thus n(epsilon, F_d^k) is of order (c k d / epsilon)^{d/k}, and the curse of dimensionality holds. The lower bounds hold for all open domains D_d of volume 1.",
+    "originators": [
+      "Aicke Hinrichs",
+      "Erich Novak",
+      "Mario Ullrich",
+      "Henryk Wo\u017aniakowski"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Upper bounds are achieved by universal standard product rules independent of smoothness k. For k = 2, n(epsilon, F_d^2(D_d)) >= (2/(2+d)) ((1/533) (d/(d+2)) (d/epsilon))^{d/2}.",
+    "related_entries": [
+      "Bakhvalov's Optimal Deterministic Integration Rate",
+      "Curse of Dimensionality and Polynomial Tractability"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Novak, E., Ullrich, M., Wo\u017aniakowski, H.: Product rules are optimal for numerical integration in classical smoothness spaces. J. Complexity 38, 39\u201349, 2017.",
+        "authors": "A. Hinrichs, E. Novak, M. Ullrich, H. Wo\u017aniakowski",
+        "year": 2017,
+        "title": "Product rules are optimal for numerical integration in classical smoothness spaces",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2169,
+        "y": 0.4841,
+        "width": 0.5427,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.2365,
+          "y": 0.4841,
+          "width": 0.5231,
+          "height": 0.0187
+        },
+        {
+          "x": 0.7446,
+          "y": 0.4926,
+          "width": 0.0129,
+          "height": 0.0134
+        },
+        {
+          "x": 0.2169,
+          "y": 0.501,
+          "width": 0.1786,
+          "height": 0.0191
+        }
+      ],
+      "target_text": "The result of Bakhvalov was recently improved and now we know that n(\u03b5, F^k_d) is of the order (ckd/\u03b5)^{d/k}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5447,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5447,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4616,
+            "y": 0.3438,
+            "width": 0.0517,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4616,
+              "y": 0.3438,
+              "width": 0.0517,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2165,
+            "y": 0.501,
+            "width": 0.5493,
+            "height": 0.157
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.501,
+              "width": 0.1786,
+              "height": 0.0187
+            },
+            {
+              "x": 0.5414,
+              "y": 0.5032,
+              "width": 0.2244,
+              "height": 0.0164
+            },
+            {
+              "x": 0.3107,
+              "y": 0.5695,
+              "width": 0.3492,
+              "height": 0.0193
+            },
+            {
+              "x": 0.2618,
+              "y": 0.6001,
+              "width": 0.1432,
+              "height": 0.0163
+            },
+            {
+              "x": 0.5056,
+              "y": 0.5978,
+              "width": 0.1077,
+              "height": 0.0186
+            },
+            {
+              "x": 0.5605,
+              "y": 0.6264,
+              "width": 0.2049,
+              "height": 0.0178
+            },
+            {
+              "x": 0.2165,
+              "y": 0.6415,
+              "width": 0.0714,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "For F_d^k = {f : [0,1]^d -> R | ||D^alpha f||_infty <= 1, |alpha| <= k}, the optimal deterministic error satisfies min(1/2, c_{k,1} d n^{-k/d}) <= e(n, F_d^k) <= min(1, c_{k,2} d n^{-k/d}) (with n = m^d for the upper bound). Thus n(epsilon, F_d^k) is of order (c k d / epsilon)^{d/k}, and the curse of dimensionality holds. The lower bounds hold for all open domains D_d of volume 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-curse-of-dimensionality-and-tractability",
+    "name": "Curse of Dimensionality and Tractability (Information-Based Complexity)",
+    "aliases": [
+      "Polynomial tractability",
+      "Strong polynomial tractability",
+      "Curse of dimensionality"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Information-Based Complexity",
+      "Numerical Analysis",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65Y20",
+      "65D30"
+    ],
+    "statement_summary": "A multivariate integration problem exhibits the curse of dimensionality if n(epsilon, F_d) >= c(1+gamma)^d for all epsilon <= epsilon_0 and infinitely many d. It is polynomially tractable if n(epsilon, F_d) is bounded by a polynomial in d and epsilon^{-1}, and strongly polynomially tractable if bounded by C epsilon^{-alpha} independently of d.",
+    "originators": [
+      "Erich Novak",
+      "Henryk Wo\u017aniakowski"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Systematically developed in the three-volume monograph Tractability of Multivariate Problems (2008, 2010, 2012), with recent extensions to unweighted spaces (Dick 2014, Goda 2022/2023, Krieg 2023), exponential tractability for analytic functions, and L_p-discrepancy (Novak-Pillichshammer 2023).",
+    "related_entries": [
+      "Explicit Dimension-Dependent Bounds for Classical Smoothness Spaces (Theorem 1)",
+      "Curse of Dimensionality for Tensor Product RKHS Integration (Theorem 2)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Novak, E., Wo\u017aniakowski, H.: Tractability of Multivariate Problems, Volume I: Linear Information. European Mathematical Society, 2008.",
+        "authors": "E. Novak, H. Wo\u017aniakowski",
+        "year": 2008,
+        "title": "Tractability of Multivariate Problems, Volume I: Linear Information",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Novak, E., Wo\u017aniakowski, H.: Tractability of Multivariate Problems, Volume II: Standard Information for Functionals. European Mathematical Society, 2010.",
+        "authors": "E. Novak, H. Wo\u017aniakowski",
+        "year": 2010,
+        "title": "Tractability of Multivariate Problems, Volume II: Standard Information for Functionals",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Novak, E., Wo\u017aniakowski, H.: Tractability of Multivariate Problems, Volume III: Standard Information for Operators. European Mathematical Society, 2012.",
+        "authors": "E. Novak, H. Wo\u017aniakowski",
+        "year": 2012,
+        "title": "Tractability of Multivariate Problems, Volume III: Standard Information for Operators",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.2163,
+        "y": 0.7433,
+        "width": 0.552,
+        "height": 0.0612
+      },
+      "rects": [
+        {
+          "x": 0.2365,
+          "y": 0.7433,
+          "width": 0.5318,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2163,
+          "y": 0.7581,
+          "width": 0.3668,
+          "height": 0.0187
+        },
+        {
+          "x": 0.2628,
+          "y": 0.784,
+          "width": 0.4567,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "By the curse of dimensionality we mean that n(\u03b5, Fd) is exponentially large in d. That is, there are positive numbers c, \u03b50 and \u03b3 such that n(\u03b5, Fd) \u2265 c(1+\u03b3)^d for all \u03b5 \u2264 \u03b50 and infinitely many d \u2208 N.",
+      "fields": {
+        "era_tier": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2934,
+            "y": 0.2432,
+            "width": 0.0616,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2934,
+              "y": 0.2432,
+              "width": 0.0616,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "classical"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-bakhvalov-randomized-integration-rate",
+    "name": "Bakhvalov's Optimal Randomized Integration Rate",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Monte Carlo Methods",
+      "Numerical Integration",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65C05",
+      "65D30"
+    ],
+    "statement_summary": "For the classical smoothness class F_d^k = {f : [0,1]^d -> R | ||D^alpha f||_infty <= 1, |alpha| <= k}, the optimal randomized (Monte Carlo) integration error satisfies e^{ran}(n, F_d^k) = Theta(n^{-k/d - 1/2}).",
+    "originators": [
+      "Nikolai S. Bakhvalov"
+    ],
+    "year_formulated": 1959,
+    "resolution_details": "The upper bound can be proved using separation of the main part (control variates), combining a deterministic L_2 approximation f_m using m evaluations with Monte Carlo sampling of f - f_m. A universal version is given by the randomized Frolov algorithm of Krieg and Novak (2017).",
+    "related_entries": [
+      "Bakhvalov's Optimal Deterministic Integration Rate",
+      "Randomized Frolov Algorithm (Theorem 3)",
+      "Optimal Dimension Dependence of Randomized Integration for C^k Classes"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Bakhvalov, N.S.: On the approximate calculation of multiple integrals. Vestnik MGU, Ser. Math. Mech. Astron. Phys. Chem. 4, 3\u201318, 1959, in Russian. English translation: J. Complexity 31, 502\u2013516, 2015.",
+        "authors": "N.S. Bakhvalov",
+        "year": 1959,
+        "title": "On the approximate calculation of multiple integrals",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Bakhvalov, N.S.: On the rate of convergence of indeterministic integration processes within the functional classes W^{(l)}_p. Theor. Probability Appl. 7, 227, 1962.",
+        "authors": "N.S. Bakhvalov",
+        "year": 1962,
+        "title": "On the rate of convergence of indeterministic integration processes within the functional classes W^{(l)}_p",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2169,
+        "y": 0.2299,
+        "width": 0.5497,
+        "height": 0.037
+      },
+      "rects": [
+        {
+          "x": 0.2365,
+          "y": 0.2299,
+          "width": 0.5301,
+          "height": 0.0193
+        },
+        {
+          "x": 0.2169,
+          "y": 0.2451,
+          "width": 0.2286,
+          "height": 0.0187
+        },
+        {
+          "x": 0.4305,
+          "y": 0.2535,
+          "width": 0.0129,
+          "height": 0.0134
+        }
+      ],
+      "target_text": "Bakhvalov [2] found the optimal rate of convergence for the numbers e^{ran}(n, Fd) already in 1959 for the classes F^k_d",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4401,
+            "y": 0.7784,
+            "width": 0.0643,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4401,
+              "y": 0.7784,
+              "width": 0.0643,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3705,
+            "y": 0.2625,
+            "width": 0.0517,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3705,
+              "y": 0.2625,
+              "width": 0.0517,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2867,
+            "y": 0.2473,
+            "width": 0.0394,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2867,
+              "y": 0.2473,
+              "width": 0.0394,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "1959"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-upper-bound-ck-general-domains-open",
+    "name": "Explicit Upper Bounds for C^k Integration on General Domains",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65Y20"
+    ],
+    "statement_summary": "For which open domains D_d of Lebesgue measure 1 do explicit upper bounds of the form e(n, F_d^k(D_d)) <= c_k d n^{-k/d} hold, and can algorithms achieving this bound be constructed for such domains?",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Matching lower bounds hold for all domains of volume 1 by Hinrichs-Novak-Ullrich-Wo\u017aniakowski (2017), and matching upper bounds hold on the cube via product rules, while sup_{D_d} e(n, F_d^k(D_d)) = 1 without boundary conditions.",
+    "related_entries": [
+      "Explicit Dimension-Dependent Bounds for Classical Smoothness Spaces (Theorem 1)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Novak, E., Ullrich, M., Wo\u017aniakowski, H.: Product rules are optimal for numerical integration in classical smoothness spaces. J. Complexity 38, 39\u201349, 2017.",
+        "authors": "A. Hinrichs, E. Novak, M. Ullrich, H. Wo\u017aniakowski",
+        "year": 2017,
+        "title": "Product rules are optimal for numerical integration in classical smoothness spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2169,
+        "y": 0.3333,
+        "width": 0.4584,
+        "height": 0.0718
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.3333,
+          "width": 0.4584,
+          "height": 0.0178
+        },
+        {
+          "x": 0.4028,
+          "y": 0.3581,
+          "width": 0.1686,
+          "height": 0.0197
+        },
+        {
+          "x": 0.4393,
+          "y": 0.3666,
+          "width": 0.0129,
+          "height": 0.0134
+        },
+        {
+          "x": 0.2169,
+          "y": 0.3887,
+          "width": 0.4181,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Open Problem: For which Dd do we have upper bounds of the form e(n, F^k_d(Dd)) \u2264 ckdn^{\u2212k/d}? Construct algorithms that achieve this bound for such domains.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2169,
+            "y": 0.3333,
+            "width": 0.1137,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.3333,
+              "width": 0.1137,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2169,
+            "y": 0.3333,
+            "width": 0.0446,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.3333,
+              "width": 0.0446,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-randomized-ck-dimension-dependence-open",
+    "name": "Optimal Dimension Dependence of Randomized Integration for C^k Classes",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Monte Carlo Methods",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65C05",
+      "65Y20"
+    ],
+    "statement_summary": "Determine the sharp dependence on dimension d for the randomized integration error e^{ran}(n, F_d^k), specifically finding the smallest exponent t such that e^{ran}(n, F_d^k) <= c_k d^t n^{-k/d - 1/2}.",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Using results of Krieg (2019), upper bounds of the form d^t n^{-k/d - 1/2} hold with t = (k+1)/2, but the optimal (smallest) t is not known.",
+    "related_entries": [
+      "Bakhvalov's Optimal Randomized Integration Rate",
+      "Explicit Dimension-Dependent Bounds for Classical Smoothness Spaces (Theorem 1)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D.: Uniform recovery of high dimensional C^r-functions. J. Complexity 50, 116\u2013126, 2019.",
+        "authors": "D. Krieg",
+        "year": 2019,
+        "title": "Uniform recovery of high dimensional C^r-functions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2169,
+        "y": 0.6241,
+        "width": 0.549,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.4359,
+          "y": 0.6241,
+          "width": 0.33,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6363,
+          "width": 0.5458,
+          "height": 0.021
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6543,
+          "width": 0.1316,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Using results of Krieg [53] one can prove upper bounds of the form d^t n^{\u2212k/d\u22121/2}. One may take t = (k+1)/2, but the optimal (smallest) t is not known.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2169,
+            "y": 0.6089,
+            "width": 0.1143,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.6089,
+              "width": 0.1143,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2169,
+            "y": 0.6089,
+            "width": 0.0446,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.6089,
+              "width": 0.0446,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6495,
+            "y": 0.834,
+            "width": 0.1163,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.834,
+              "width": 0.1163,
+              "height": 0.0126
+            }
+          ],
+          "target_text": "2023"
+        },
+        "resolution_details": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2169,
+            "y": 0.6241,
+            "width": 0.549,
+            "height": 0.0466
+          },
+          "rects": [
+            {
+              "x": 0.4359,
+              "y": 0.6241,
+              "width": 0.1551,
+              "height": 0.0164
+            },
+            {
+              "x": 0.722,
+              "y": 0.6241,
+              "width": 0.044,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2169,
+              "y": 0.6363,
+              "width": 0.2116,
+              "height": 0.021
+            },
+            {
+              "x": 0.5222,
+              "y": 0.6383,
+              "width": 0.2405,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2169,
+              "y": 0.6543,
+              "width": 0.1316,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Using results of Krieg (2019), upper bounds of the form d^t n^{-k/d - 1/2} hold with t = (k+1)/2, but the optimal (smallest) t is not known."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-vybiral-schur-product-improvement",
+    "name": "Vyb\u00edral's Variant of the Schur Product Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Matrix Analysis",
+      "Numerical Integration",
+      "Information-Based Complexity"
+    ],
+    "msc2020_codes": [
+      "15B48",
+      "65D30"
+    ],
+    "statement_summary": "If M in R^{n x n} is positive semi-definite, then M o M - (1/n) (diag M)(diag M)^T is also positive semi-definite, where M o M is the entrywise (Schur) product. This strictly sharpens the classical Schur product theorem when both factors coincide.",
+    "originators": [
+      "Jan Vyb\u00edral"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Solved old open problems on positive definite matrices (including the example from Novak 1999) and enabled new lower bounds for quadrature on RKHS tensor products and analytic function spaces.",
+    "related_entries": [
+      "Curse of Dimensionality for Tensor Product RKHS Integration (Theorem 2)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Vyb\u00edral, J.: A variant of Schur's product theorem and applications. Adv. Math. 368, 107140, 2020.",
+        "authors": "J. Vyb\u00edral",
+        "year": 2020,
+        "title": "A variant of Schur's product theorem and applications",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Novak, E.: Intractability results for positive quadrature formulas and extremal problems for trigonometric polynomials. J. Complexity 15, 299\u2013316, 1999.",
+        "authors": "E. Novak",
+        "year": 1999,
+        "title": "Intractability results for positive quadrature formulas and extremal problems for trigonometric polynomials",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2169,
+        "y": 0.1202,
+        "width": 0.5458,
+        "height": 0.0784
+      },
+      "rects": [
+        {
+          "x": 0.4983,
+          "y": 0.1202,
+          "width": 0.2644,
+          "height": 0.0187
+        },
+        {
+          "x": 0.2169,
+          "y": 0.1376,
+          "width": 0.1272,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4536,
+          "y": 0.1475,
+          "width": 0.0147,
+          "height": 0.0164
+        },
+        {
+          "x": 0.3931,
+          "y": 0.1531,
+          "width": 0.1942,
+          "height": 0.0197
+        },
+        {
+          "x": 0.4536,
+          "y": 0.1646,
+          "width": 0.0147,
+          "height": 0.0163
+        },
+        {
+          "x": 0.2169,
+          "y": 0.1822,
+          "width": 0.1684,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Assume that M \u2208 R^{n\u00d7n} is positive semi-definite. Then also M \u25e6 M \u2212 (1/n)(diagM)(diagM)^T is positive semi-definite.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2169,
+            "y": 0.7603,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.7603,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5414,
+            "y": 0.6485,
+            "width": 0.0559,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.5414,
+              "y": 0.6485,
+              "width": 0.0559,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-rkhs-tensor-product-curse-of-dimensionality",
+    "name": "Curse of Dimensionality for Tensor Product RKHS Integration (Theorem 2)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Reproducing Kernel Hilbert Spaces",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "46E22",
+      "65Y20"
+    ],
+    "statement_summary": "For each i <= d, let H_i be a RKHS with unit-norm functional S_i having nonnegative representer h_i. If there exist f_i, g_i in H_i and alpha_i in (0, 1] such that (h_i, f_i, g_i) is orthonormal and alpha_i h_i = sqrt(f_i^2 + g_i^2), then the tensor product integration problem satisfies e(n, F_d)^2 >= 1 - n prod_{i=1}^d (1 + alpha_i^2)^{-1}, implying the curse of dimensionality when alpha_i = alpha > 0.",
+    "originators": [
+      "Aicke Hinrichs",
+      "David Krieg",
+      "Erich Novak",
+      "Jan Vyb\u00edral"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Applies even to polynomials and analytic functions (unlike decomposable kernels), yielding lower bounds for Korobov spaces with increasing smoothness and univariate periodic Sobolev spaces with logarithmic smoothness.",
+    "related_entries": [
+      "Vyb\u00edral's Variant of the Schur Product Theorem",
+      "Banach Space Analogues of Vyb\u00edral-Type Quadrature Lower Bounds"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Krieg, D., Novak, E., Vyb\u00edral, J.: Lower bounds for the error of quadrature formulas for Hilbert spaces. J. Complexity 65, 101544, 2021.",
+        "authors": "A. Hinrichs, D. Krieg, E. Novak, J. Vyb\u00edral",
+        "year": 2021,
+        "title": "Lower bounds for the error of quadrature formulas for Hilbert spaces",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Hinrichs, A., Krieg, D., Novak, E., Vyb\u00edral, J.: Lower bounds for integration and recovery in L2 spaces. J. Complexity 72, 101662, 2022.",
+        "authors": "A. Hinrichs, D. Krieg, E. Novak, J. Vyb\u00edral",
+        "year": 2022,
+        "title": "Lower bounds for integration and recovery in L2 spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Krieg, D., Vyb\u00edral, J.: New lower bounds for the integration of periodic functions. J. Fourier Anal. Appl. 29, 41, 2023.",
+        "authors": "D. Krieg, J. Vyb\u00edral",
+        "year": 2023,
+        "title": "New lower bounds for the integration of periodic functions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2169,
+        "y": 0.1229,
+        "width": 0.5476,
+        "height": 0.0862
+      },
+      "rects": [
+        {
+          "x": 0.4275,
+          "y": 0.1229,
+          "width": 0.337,
+          "height": 0.0285
+        },
+        {
+          "x": 0.6861,
+          "y": 0.1299,
+          "width": 0.0784,
+          "height": 0.0136
+        },
+        {
+          "x": 0.2169,
+          "y": 0.1427,
+          "width": 0.1743,
+          "height": 0.0165
+        },
+        {
+          "x": 0.502,
+          "y": 0.1693,
+          "width": 0.0129,
+          "height": 0.0134
+        },
+        {
+          "x": 0.3836,
+          "y": 0.1769,
+          "width": 0.2098,
+          "height": 0.021
+        },
+        {
+          "x": 0.5571,
+          "y": 0.1858,
+          "width": 0.0099,
+          "height": 0.0134
+        },
+        {
+          "x": 0.4965,
+          "y": 0.1956,
+          "width": 0.0253,
+          "height": 0.0135
+        }
+      ],
+      "target_text": "Then the tensor product problem Sd = S\u02dc1 \u2297...\u2297S\u02dcd satisfies for all n \u2208 N that e(n, Fd)^2 \u2265 1 \u2212 n prod_{i=1}^d (1+\u03b1^2_i)^{-1}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.6501,
+            "y": 0.3631,
+            "width": 0.0657,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6501,
+              "y": 0.3631,
+              "width": 0.0657,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-banach-space-rkhs-lower-bounds-open",
+    "name": "Banach Space Analogues of Vyb\u00edral-Type Quadrature Lower Bounds",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Banach Spaces",
+      "Information-Based Complexity"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "46B99"
+    ],
+    "statement_summary": "Do lower bounds analogous to Theorem 2 (Hinrichs-Krieg-Novak-Vyb\u00edral 2021) for the error of quadrature formulas on tensor products of Hilbert spaces also hold for Banach spaces?",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Open as stated in Section 2.",
+    "related_entries": [
+      "Curse of Dimensionality for Tensor Product RKHS Integration (Theorem 2)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Krieg, D., Novak, E., Vyb\u00edral, J.: Lower bounds for the error of quadrature formulas for Hilbert spaces. J. Complexity 65, 101544, 2021.",
+        "authors": "A. Hinrichs, D. Krieg, E. Novak, J. Vyb\u00edral",
+        "year": 2021,
+        "title": "Lower bounds for the error of quadrature formulas for Hilbert spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2169,
+        "y": 0.5328,
+        "width": 0.5489,
+        "height": 0.0315
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.5328,
+          "width": 0.5489,
+          "height": 0.0165
+        },
+        {
+          "x": 0.2169,
+          "y": 0.5479,
+          "width": 0.2179,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Open Problem: The lower bounds of [42] are for Hilbert spaces. Do similar lower bounds exist for Banach spaces?",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5328,
+            "width": 0.1133,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5328,
+              "width": 0.1133,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5328,
+            "width": 0.0446,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5328,
+              "width": 0.0446,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 7,
+          "box": {
+            "x": 0.6495,
+            "y": 0.834,
+            "width": 0.1163,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.834,
+              "width": 0.1163,
+              "height": 0.0126
+            }
+          ],
+          "target_text": "2023"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-randomized-frolov-algorithm",
+    "name": "Randomized Frolov Algorithm (Theorem 3)",
+    "aliases": [
+      "Krieg-Novak universal integration algorithm"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Monte Carlo Methods",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65C05"
+    ],
+    "statement_summary": "The randomized Frolov algorithm A_n^omega(f) = sum_{j=1}^n a_j(omega) f(x_j(omega)) is unbiased for all f in L_1([0,1]^d) and simultaneously achieves optimal convergence rates in both the randomized and deterministic settings for isotropic Sobolev spaces H_d^k (k > d/2: n^{-k/d-1/2} and n^{-k/d}) and dominating mixed smoothness spaces H_d^{k,mix} (k in N: n^{-k-1/2} and n^{-k}(log n)^{(d-1)/2}), without knowing k.",
+    "originators": [
+      "David Krieg",
+      "Erich Novak",
+      "Mario Ullrich"
+    ],
+    "year_formulated": 2017,
+    "resolution_details": "Introduced by Krieg and Novak (2017); the sharp log-free randomized rate for H_d^{k,mix} was proved by Mario Ullrich (2017). The paper notes the algorithm is difficult to implement in higher dimensions and has large error for moderate n.",
+    "related_entries": [
+      "Bakhvalov's Optimal Randomized Integration Rate",
+      "Universal Randomized Algorithms for Weighted Integration on General Domains"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D., Novak, E.: A universal algorithm for multivariate integration. Found. Comput. Math. 17, 895\u2013916, 2017.",
+        "authors": "D. Krieg, E. Novak",
+        "year": 2017,
+        "title": "A universal algorithm for multivariate integration",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Ullrich, M.: A Monte Carlo method for integration of multivariate smooth functions. SIAM J. Numer. Anal., 55, 1188\u20131200, 2017.",
+        "authors": "M. Ullrich",
+        "year": 2017,
+        "title": "A Monte Carlo method for integration of multivariate smooth functions",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2169,
+        "y": 0.6499,
+        "width": 0.5484,
+        "height": 0.0493
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.6499,
+          "width": 0.5484,
+          "height": 0.0191
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6673,
+          "width": 0.0965,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4258,
+          "y": 0.6815,
+          "width": 0.1307,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3. [56, 112]. For all f \u2208 L1([0,1]^d) the randomized Frolov algorithm is unbiased, i.e., E(An(f)) = Sd(f).",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.5507,
+            "y": 0.6522,
+            "width": 0.1995,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5507,
+              "y": 0.6522,
+              "width": 0.1995,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Randomized Frolov Algorithm (Theorem 3)"
+        },
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2169,
+            "y": 0.6521,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.6521,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-smolyak-sparse-grid-algorithm",
+    "name": "Clenshaw\u2013Curtis Smolyak (Sparse Grid) Algorithm",
+    "aliases": [
+      "Smolyak algorithm",
+      "Sparse grids"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Approximation Theory",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65D05"
+    ],
+    "statement_summary": "A multivariate quadrature and interpolation construction combining Smolyak's sparse grid formula with univariate Clenshaw-Curtis quadrature (or Chebyshev polynomial interpolation), achieving strong universality and tractability properties for very smooth functions over cubes.",
+    "originators": [
+      "Erich Novak",
+      "Klaus Ritter",
+      "Volker Barthelmann"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": "Studied for weak tractability by Hinrichs-Novak-Ullrich (2014) and Xu (2015), and in randomized variants by Gnewuch and Wnuk (2020).",
+    "related_entries": [
+      "Randomized Frolov Algorithm (Theorem 3)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Novak, E., Ritter, K.: High dimensional integration of smooth functions over cubes. Numer. Math. 75, 79\u201397, 1996.",
+        "authors": "E. Novak, K. Ritter",
+        "year": 1996,
+        "title": "High dimensional integration of smooth functions over cubes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Barthelmann, V., Novak, E., Ritter, K.: High dimensional polynomial interpolation on sparse grids. Adv. in Comput. Math. 12, 273\u2013288, 1999.",
+        "authors": "V. Barthelmann, E. Novak, K. Ritter",
+        "year": 1999,
+        "title": "High dimensional polynomial interpolation on sparse grids",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Hinrichs, A., Novak, E., Ullrich, M.: On weak tractability of the Clenshaw Curtis Smolyak algorithm. J. Approx. Th. 183, 31\u201344, 2014.",
+        "authors": "A. Hinrichs, E. Novak, M. Ullrich",
+        "year": 2014,
+        "title": "On weak tractability of the Clenshaw Curtis Smolyak algorithm",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2169,
+        "y": 0.2394,
+        "width": 0.5498,
+        "height": 0.0316
+      },
+      "rects": [
+        {
+          "x": 0.3516,
+          "y": 0.2394,
+          "width": 0.4151,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.2546,
+          "width": 0.3726,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "The algorithm is a combination of the Smolyak (sparse grids) algorithm with the Clenshaw Curtis quadrature formula.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2169,
+            "y": 0.2394,
+            "width": 0.5067,
+            "height": 0.0316
+          },
+          "rects": [
+            {
+              "x": 0.6081,
+              "y": 0.2394,
+              "width": 0.1155,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2169,
+              "y": 0.2546,
+              "width": 0.0702,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Clenshaw\u2013Curtis Smolyak (Sparse Grid) Algorithm"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-universal-integration-tractability-open",
+    "name": "Universality for Tractability and General Domains",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65Y20"
+    ],
+    "statement_summary": "Develop universal numerical integration algorithms achieving good tractability properties (not merely optimal convergence rates) and extend universal algorithms beyond the unit cube [0,1]^d to general domains.",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Partial progress for lattice rules and median quasi-Monte Carlo exists (Dick-Kritzer-Pillichshammer 2022; Dick-Goda-Suzuki 2022; Goda-Suzuki 2022; Kritzer-Kuo-Nuyens-Ullrich 2019; Kuo-Nuyens-Wilkes 2023).",
+    "related_entries": [
+      "Randomized Frolov Algorithm (Theorem 3)",
+      "Universal Randomized Algorithms for Weighted Integration on General Domains"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Dick, J., Kritzer, P., Pillichshammer, F.: Lattice Rules. Numerical Integration, Approximation, and Discrepancy. Springer Series in Computational Mathematics 58, Springer, 2022.",
+        "authors": "J. Dick, P. Kritzer, F. Pillichshammer",
+        "year": 2022,
+        "title": "Lattice Rules. Numerical Integration, Approximation, and Discrepancy",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "Goda, T., Suzuki, K.: A universal median quasi-Monte Carlo integration, arxiv 2209.13186.",
+        "authors": "T. Goda, K. Suzuki",
+        "year": 2022,
+        "title": "A universal median quasi-Monte Carlo integration",
+        "doi_or_arxiv": "arXiv:2209.13186",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2169,
+        "y": 0.5693,
+        "width": 0.5489,
+        "height": 0.0488
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.5693,
+          "width": 0.5488,
+          "height": 0.0191
+        },
+        {
+          "x": 0.2169,
+          "y": 0.5867,
+          "width": 0.5489,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6017,
+          "width": 0.1035,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Open Problem: So far only the domain [0,1]^d was studied for the construction of universal algorithms. One might speculate that universal algorithms also exist for other domains.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5074,
+            "width": 0.1135,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5074,
+              "width": 0.1135,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5074,
+            "width": 0.0446,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5074,
+              "width": 0.0446,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-asymptotic-error-lipschitz-general-domains",
+    "name": "Asymptotic Error and Uniform Lower Bound for Lipschitz Functions on General Domains (Theorem 4)",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Convex Geometry",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "41A55"
+    ],
+    "statement_summary": "For any bounded Jordan measurable set D_d in R^d with an interior point and Lipschitz functions F^B(D_d) with respect to a norm whose unit ball is B, e(n, F^B(D_d)) is asymptotically xi_B lambda^d(D_d) (lambda^d(D_d)/lambda^d(B))^{1/d} n^{-1/d}, where d/(d+1) <= xi_B <= (d/(d+1))(d log d + d log log d + 5d)^{1/d}. The infimum of e(n, F^B(D_d)) lambda^d(D_d)^{-(d+1)/d} is attained by n disjoint equal-radius balls.",
+    "originators": [
+      "E. V. Chernaya",
+      "Peter M. Gruber",
+      "Erich Novak"
+    ],
+    "year_formulated": 1995,
+    "resolution_details": "Asymptotic formulas proved by Chernaya (1995) and Gruber (2004); explicit uniform lower bound from Novak (2020).",
+    "related_entries": [
+      "Uniform Lower Bound Conjecture for Rotationally Invariant C^2 Functions"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Chernaya, E.V.: On the optimization of weighted cubature formulae on certain classes of continuous functions, East J. Approx. 1, 47\u201360, 1995.",
+        "authors": "E.V. Chernaya",
+        "year": 1995,
+        "title": "On the optimization of weighted cubature formulae on certain classes of continuous functions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Gruber, P.M.: Optimum quantization and its applications, Adv. Math. 186, 456\u2013497, 2004.",
+        "authors": "P.M. Gruber",
+        "year": 2004,
+        "title": "Optimum quantization and its applications",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Novak, E.: Algorithms and complexity for functions on general domains. J. Complexity 61 (2020), 101458.",
+        "authors": "E. Novak",
+        "year": 2020,
+        "title": "Algorithms and complexity for functions on general domains",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.2169,
+        "y": 0.3681,
+        "width": 0.5486,
+        "height": 0.0336
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.3681,
+          "width": 0.5486,
+          "height": 0.02
+        },
+        {
+          "x": 0.2169,
+          "y": 0.3854,
+          "width": 0.0983,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "Theorem 4. Assume that Dd \u2282 R^d is a bounded Jordan measurable set with an interior point.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2169,
+            "y": 0.3703,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.3703,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.4712,
+            "y": 0.2987,
+            "width": 0.0517,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4712,
+              "y": 0.2987,
+              "width": 0.0517,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2169,
+            "y": 0.3127,
+            "width": 0.5486,
+            "height": 0.2972
+          },
+          "rects": [
+            {
+              "x": 0.3769,
+              "y": 0.3137,
+              "width": 0.05,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5593,
+              "y": 0.3127,
+              "width": 0.0516,
+              "height": 0.0184
+            },
+            {
+              "x": 0.2169,
+              "y": 0.3288,
+              "width": 0.0445,
+              "height": 0.0164
+            },
+            {
+              "x": 0.352,
+              "y": 0.3288,
+              "width": 0.0192,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4299,
+              "y": 0.3681,
+              "width": 0.3357,
+              "height": 0.0186
+            },
+            {
+              "x": 0.2169,
+              "y": 0.3854,
+              "width": 0.0983,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3259,
+              "y": 0.4217,
+              "width": 0.1803,
+              "height": 0.0208
+            },
+            {
+              "x": 0.6083,
+              "y": 0.4211,
+              "width": 0.0427,
+              "height": 0.021
+            },
+            {
+              "x": 0.2169,
+              "y": 0.4591,
+              "width": 0.0931,
+              "height": 0.0184
+            },
+            {
+              "x": 0.474,
+              "y": 0.4601,
+              "width": 0.0939,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3814,
+              "y": 0.4928,
+              "width": 0.1561,
+              "height": 0.0184
+            },
+            {
+              "x": 0.5895,
+              "y": 0.4909,
+              "width": 0.0637,
+              "height": 0.0198
+            },
+            {
+              "x": 0.2169,
+              "y": 0.5922,
+              "width": 0.1561,
+              "height": 0.0163
+            },
+            {
+              "x": 0.4082,
+              "y": 0.5922,
+              "width": 0.1181,
+              "height": 0.0177
+            },
+            {
+              "x": 0.5644,
+              "y": 0.5922,
+              "width": 0.1892,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "For any bounded Jordan measurable set D_d in R^d with an interior point and Lipschitz functions F^B(D_d) with respect to a norm whose unit ball is B, e(n, F^B(D_d)) is asymptotically xi_B lambda^d(D_d) (lambda^d(D_d)/lambda^d(B))^{1/d} n^{-1/d}, where d/(d+1) <= xi_B <= (d/(d+1))(d log d + d log log d + 5d)^{1/d}. The infimum of e(n, F^B(D_d)) lambda^d(D_d)^{-(d+1)/d} is attained by n disjoint equal-radius balls."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-uniform-lower-bound-isotropic-c2-conjecture",
+    "name": "Uniform Lower Bound Conjecture for Rotationally Invariant C^2 Functions",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Information-Based Complexity",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65Y20"
+    ],
+    "statement_summary": "For the orthogonally invariant class C_tilde^2(D_d) = {f in C^2(D_d) | ||f||_infty <= 1, Lip(f) <= d^{-1/2}, Lip(D^Theta f) <= d^{-1}} on any open set D_d in R^d of Lebesgue measure 1, there exists a universal constant C > 0 independent of d and D_d such that e(n, C_tilde^2(D_d)) >= C n^{-2/d}.",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Known to hold for cubes with grid points and for disjoint unions of n equal Euclidean balls; the curse of dimensionality is known for domains with small radius such as l_p^d balls with p >= 2 (Hinrichs-Prochno-Ullrich 2019), but not for p < 2.",
+    "related_entries": [
+      "Asymptotic Error and Uniform Lower Bound for Lipschitz Functions on General Domains (Theorem 4)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Prochno, J., Ullrich, M.: The curse of dimensionality for numerical integration on general domains, J. Complexity 50, 25\u201342, 2019.",
+        "authors": "A. Hinrichs, J. Prochno, M. Ullrich",
+        "year": 2019,
+        "title": "The curse of dimensionality for numerical integration on general domains",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Hinrichs, A., Novak, E., Ullrich, M., Wo\u017aniakowski, H.: The curse of dimensionality for numerical integration of smooth functions. Math. Comp. 83, 2853\u20132863, 2014.",
+        "authors": "A. Hinrichs, E. Novak, M. Ullrich, H. Wo\u017aniakowski",
+        "year": 2014,
+        "title": "The curse of dimensionality for numerical integration of smooth functions",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2169,
+        "y": 0.5873,
+        "width": 0.5485,
+        "height": 0.0685
+      },
+      "rects": [
+        {
+          "x": 0.6373,
+          "y": 0.5873,
+          "width": 0.1281,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6023,
+          "width": 0.4334,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4058,
+          "y": 0.6264,
+          "width": 0.1654,
+          "height": 0.0294
+        }
+      ],
+      "target_text": "We conjecture that there exists a constant C > 0 (independent on d and Dd) such that e(n, C\u02dc^2(Dd)) \u2265 C \u00b7 n^{\u22122/d}.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.6626,
+            "y": 0.5873,
+            "width": 0.0747,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.6626,
+              "y": 0.5873,
+              "width": 0.0747,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 12,
+          "box": {
+            "x": 0.4601,
+            "y": 0.5873,
+            "width": 0.0384,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.4601,
+              "y": 0.5873,
+              "width": 0.0384,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5187,
+            "width": 0.4528,
+            "height": 0.1371
+          },
+          "rects": [
+            {
+              "x": 0.376,
+              "y": 0.5187,
+              "width": 0.0381,
+              "height": 0.0163
+            },
+            {
+              "x": 0.4671,
+              "y": 0.5187,
+              "width": 0.03,
+              "height": 0.0164
+            },
+            {
+              "x": 0.6383,
+              "y": 0.5187,
+              "width": 0.0314,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2254,
+              "y": 0.5315,
+              "width": 0.0568,
+              "height": 0.0187
+            },
+            {
+              "x": 0.3914,
+              "y": 0.5524,
+              "width": 0.0501,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3352,
+              "y": 0.5849,
+              "width": 0.0921,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4601,
+              "y": 0.5873,
+              "width": 0.0603,
+              "height": 0.0164
+            },
+            {
+              "x": 0.2169,
+              "y": 0.6023,
+              "width": 0.4334,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4058,
+              "y": 0.6264,
+              "width": 0.1654,
+              "height": 0.0294
+            }
+          ],
+          "target_text": "For the orthogonally invariant class C_tilde^2(D_d) = {f in C^2(D_d) | ||f||_infty <= 1, Lip(f) <= d^{-1/2}, Lip(D^Theta f) <= d^{-1}} on any open set D_d in R^d of Lebesgue measure 1, there exists a universal constant C > 0 independent of d and D_d such that e(n, C_tilde^2(D_d)) >= C n^{-2/d}."
+        },
+        "year_formulated": {
+          "page_number": 12,
+          "box": {
+            "x": 0.6495,
+            "y": 0.834,
+            "width": 0.1163,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.834,
+              "width": 0.1163,
+              "height": 0.0126
+            }
+          ],
+          "target_text": "2023"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-iid-sampling-sobolev-mc-error",
+    "name": "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Monte Carlo Error (Theorem 5)",
+    "aliases": [
+      "Krieg-Novak-Sonnleitner Theorem 5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Approximation Theory",
+      "Monte Carlo Methods",
+      "Sobolev Spaces",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "41A25",
+      "65C05",
+      "46E35"
+    ],
+    "statement_summary": "For an open bounded domain D_d in R^d satisfying an interior cone condition, 1 <= p, q <= infinity, and s in N with s > d/p (or p = 1, s = d), n independent uniformly distributed sample points P_n achieve optimal Monte Carlo L_q-approximation error Theta(n^{-s/d + (1/p - 1/q)_+}) on W_p^s(D_d) for all (p, q) except p = q = infinity, where there is a logarithmic loss Theta((n/log n)^{-s/d}).",
+    "originators": [
+      "David Krieg",
+      "Erich Novak",
+      "Mathias Sonnleitner"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Upper bounds achieved via a polynomial reproducing map.",
+    "related_entries": [
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Uniform Error (Theorem 6)",
+      "Power of i.i.d. Sampling for Numerical Integration on Sobolev Spaces"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D., Novak, E., Sonnleitner, M.: Recovery of Sobolev functions restricted to iid sampling, Math. Comp. 91, 2715\u20132738, 2022, arXiv 2108.02055.",
+        "authors": "D. Krieg, E. Novak, M. Sonnleitner",
+        "year": 2022,
+        "title": "Recovery of Sobolev functions restricted to iid sampling",
+        "doi_or_arxiv": "arXiv:2108.02055",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.2163,
+        "y": 0.7017,
+        "width": 0.5506,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.2163,
+          "y": 0.7017,
+          "width": 0.5506,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.7169,
+          "width": 0.5486,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.7319,
+          "width": 0.0902,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "This means that independent and uniformly distributed points are (asymptotically) as good as optimally selected (deterministic or random) sampling points in all cases except p = q = \u221e.",
+      "fields": {
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5771,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.5771,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2169,
+            "y": 0.479,
+            "width": 0.5514,
+            "height": 0.1891
+          },
+          "rects": [
+            {
+              "x": 0.2969,
+              "y": 0.4792,
+              "width": 0.1239,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5508,
+              "y": 0.479,
+              "width": 0.047,
+              "height": 0.0177
+            },
+            {
+              "x": 0.2807,
+              "y": 0.4942,
+              "width": 0.0793,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4593,
+              "y": 0.4942,
+              "width": 0.0257,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3716,
+              "y": 0.5192,
+              "width": 0.2718,
+              "height": 0.0207
+            },
+            {
+              "x": 0.3697,
+              "y": 0.5735,
+              "width": 0.3959,
+              "height": 0.02
+            },
+            {
+              "x": 0.2169,
+              "y": 0.5886,
+              "width": 0.285,
+              "height": 0.0205
+            },
+            {
+              "x": 0.5667,
+              "y": 0.591,
+              "width": 0.2016,
+              "height": 0.0181
+            },
+            {
+              "x": 0.3671,
+              "y": 0.606,
+              "width": 0.0459,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4508,
+              "y": 0.606,
+              "width": 0.3148,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2169,
+              "y": 0.6212,
+              "width": 0.0447,
+              "height": 0.0191
+            },
+            {
+              "x": 0.4881,
+              "y": 0.6466,
+              "width": 0.0943,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "For an open bounded domain D_d in R^d satisfying an interior cone condition, 1 <= p, q <= infinity, and s in N with s > d/p (or p = 1, s = d), n independent uniformly distributed sample points P_n achieve optimal Monte Carlo L_q-approximation error Theta(n^{-s/d + (1/p - 1/q)_+}) on W_p^s(D_d) for all (p, q) except p = q = infinity, where there is a logarithmic loss Theta((n/log n)^{-s/d})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-iid-sampling-sobolev-uniform-error",
+    "name": "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Uniform Error (Theorem 6)",
+    "aliases": [
+      "Krieg-Novak-Sonnleitner Theorem 6"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Approximation Theory",
+      "Monte Carlo Methods",
+      "Sobolev Spaces",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "41A25",
+      "65C05",
+      "46E35"
+    ],
+    "statement_summary": "Under the hypotheses of Theorem 5, for the stronger uniform error criterion e^{unif}(P_n, W_p^s(D_d), L_q(D_d)) = E sup_{||f||<=1} ||f - A(f)||_{L_q}, i.i.d. uniform points yield Theta((n/log n)^{-s/d + 1/p - 1/q}) when q >= p and Theta(n^{-s/d}) when q < p. Thus i.i.d. samples match optimal sampling points if and only if q < p.",
+    "originators": [
+      "David Krieg",
+      "Erich Novak",
+      "Mathias Sonnleitner"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "First proved for bounded convex domains by Krieg and Sonnleitner (2023) and extended to interior cone domains by Krieg-Novak-Sonnleitner (2022).",
+    "related_entries": [
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Monte Carlo Error (Theorem 5)",
+      "Power of i.i.d. Sampling for Numerical Integration on Sobolev Spaces"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D., Novak, E., Sonnleitner, M.: Recovery of Sobolev functions restricted to iid sampling, Math. Comp. 91, 2715\u20132738, 2022, arXiv 2108.02055.",
+        "authors": "D. Krieg, E. Novak, M. Sonnleitner",
+        "year": 2022,
+        "title": "Recovery of Sobolev functions restricted to iid sampling",
+        "doi_or_arxiv": "arXiv:2108.02055",
+        "role": "proof"
+      },
+      {
+        "citation_text": "Krieg, D., Sonnleitner, M.: Random points are optimal for the approximation of Sobolev functions, IMA J. Num. Anal. 00, 1\u201326, 2023, arXiv 2009.11275.",
+        "authors": "D. Krieg, M. Sonnleitner",
+        "year": 2023,
+        "title": "Random points are optimal for the approximation of Sobolev functions",
+        "doi_or_arxiv": "arXiv:2009.11275",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.2163,
+        "y": 0.6546,
+        "width": 0.5502,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.2163,
+          "y": 0.6546,
+          "width": 0.5502,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6696,
+          "width": 0.5492,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6847,
+          "width": 0.0473,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "This means, with respect to the uniform error criterion, independent and uniformly distributed samples are as good as optimally chosen sampling points if and only if q < p.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2169,
+            "y": 0.53,
+            "width": 0.0697,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.53,
+              "width": 0.0697,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-iid-sampling-sobolev-integration",
+    "name": "Power of i.i.d. Sampling for Numerical Integration on Sobolev Spaces",
+    "aliases": [
+      "Corollaries 1 and 2 of Krieg-Novak-Sonnleitner"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Monte Carlo Methods",
+      "Sobolev Spaces",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65C05",
+      "46E35"
+    ],
+    "statement_summary": "For numerical integration on W_p^s(D_d) over an open bounded domain satisfying an interior cone condition (s > d/p or p = 1, s = d), n i.i.d. uniform points achieve the optimal Monte Carlo rate Theta(n^{-s/d + (1/p - 1/2)_+ - 1/2}) for all p in [1, infinity]. For the uniform error criterion, they achieve Theta((n/log n)^{-s/d}) for p = 1 and Theta(n^{-s/d}) for p > 1, matching optimal sampling iff p > 1.",
+    "originators": [
+      "David Krieg",
+      "Erich Novak",
+      "Mathias Sonnleitner"
+    ],
+    "year_formulated": 2022,
+    "resolution_details": "Follows as Corollaries 1 and 2 from Theorems 5 and 6.",
+    "related_entries": [
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Monte Carlo Error (Theorem 5)",
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Uniform Error (Theorem 6)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D., Novak, E., Sonnleitner, M.: Recovery of Sobolev functions restricted to iid sampling, Math. Comp. 91, 2715\u20132738, 2022, arXiv 2108.02055.",
+        "authors": "D. Krieg, E. Novak, M. Sonnleitner",
+        "year": 2022,
+        "title": "Recovery of Sobolev functions restricted to iid sampling",
+        "doi_or_arxiv": "arXiv:2108.02055",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.2169,
+        "y": 0.6402,
+        "width": 0.5463,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.2365,
+          "y": 0.6402,
+          "width": 0.5264,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6553,
+          "width": 0.5463,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.6703,
+          "width": 0.323,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "This means that, with respect to the Monte Carlo error, independent and uniformly distributed points are (asymptotically) as good as optimally selected (deterministic or random) sampling points in all cases.",
+      "fields": {
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.3779,
+            "y": 0.527,
+            "width": 0.0657,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.3779,
+              "y": 0.527,
+              "width": 0.0657,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2169,
+            "y": 0.5511,
+            "width": 0.5516,
+            "height": 0.181
+          },
+          "rects": [
+            {
+              "x": 0.3729,
+              "y": 0.5511,
+              "width": 0.3927,
+              "height": 0.02
+            },
+            {
+              "x": 0.2169,
+              "y": 0.5683,
+              "width": 0.2634,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5426,
+              "y": 0.5685,
+              "width": 0.2232,
+              "height": 0.0164
+            },
+            {
+              "x": 0.6744,
+              "y": 0.5837,
+              "width": 0.094,
+              "height": 0.0163
+            },
+            {
+              "x": 0.3663,
+              "y": 0.6102,
+              "width": 0.2771,
+              "height": 0.0214
+            },
+            {
+              "x": 0.2734,
+              "y": 0.6703,
+              "width": 0.2242,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4165,
+              "y": 0.6855,
+              "width": 0.0514,
+              "height": 0.0164
+            },
+            {
+              "x": 0.275,
+              "y": 0.7006,
+              "width": 0.1723,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5503,
+              "y": 0.7006,
+              "width": 0.2183,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5401,
+              "y": 0.7156,
+              "width": 0.1857,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "For numerical integration on W_p^s(D_d) over an open bounded domain satisfying an interior cone condition (s > d/p or p = 1, s = d), n i.i.d. uniform points achieve the optimal Monte Carlo rate Theta(n^{-s/d + (1/p - 1/2)_+ - 1/2}) for all p in [1, infinity]. For the uniform error criterion, they achieve Theta((n/log n)^{-s/d}) for p = 1 and Theta(n^{-s/d}) for p > 1, matching optimal sampling iff p > 1."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-mixed-smoothness-iid-log-loss-open",
+    "name": "Logarithmic Loss for i.i.d. Sampling on Mixed Smoothness Spaces H^{k,mix}(T^d)",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Approximation Theory",
+      "Numerical Integration",
+      "Mixed Smoothness",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "41A25",
+      "65D30"
+    ],
+    "statement_summary": "For functions with dominating mixed smoothness H^{k,mix}(T^d) on the d-torus, i.i.d. uniform samples are known to be optimal up to logarithmic factors for the uniform error in L_2-approximation and for integration under both Monte Carlo and uniform error criteria. Can the logarithmic loss be avoided with uniformly distributed samples?",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "For Monte Carlo L_2-approximation, i.i.d. uniform samples are optimal (Krieg 2019); for uniform error, they are optimal up to a log factor (Krieg-Ullrich 2021, M. Ullrich 2020, Dolbeault-Krieg-Ullrich 2023).",
+    "related_entries": [
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Uniform Error (Theorem 6)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Krieg, D.: Optimal Monte Carlo methods for L2-approximation. Constr. Approx., 49, 385\u2013403, 2019.",
+        "authors": "D. Krieg",
+        "year": 2019,
+        "title": "Optimal Monte Carlo methods for L2-approximation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Dolbeault, M., Krieg, D., Ullrich, M.: A sharp upper bound for sampling numbers in L2, Appl. Comput. Harmonic Anal. 63, 113\u2013134, 2023, arxiv 2204.12621.",
+        "authors": "M. Dolbeault, D. Krieg, M. Ullrich",
+        "year": 2023,
+        "title": "A sharp upper bound for sampling numbers in L2",
+        "doi_or_arxiv": "arXiv:2204.12621",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2163,
+        "y": 0.1678,
+        "width": 0.5492,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.3583,
+          "y": 0.1678,
+          "width": 0.4072,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2163,
+          "y": 0.1829,
+          "width": 0.5491,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.1979,
+          "width": 0.1732,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "We do not know whether the logarithmic loss can be avoided with uniformly distributed samples, as it is the case with isotropic smoothness. This is another Open Problem.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2169,
+            "y": 0.2697,
+            "width": 0.1143,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.2697,
+              "width": 0.1143,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2848,
+            "y": 0.1979,
+            "width": 0.0419,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2848,
+              "y": 0.1979,
+              "width": 0.0419,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.6495,
+            "y": 0.834,
+            "width": 0.1163,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.834,
+              "width": 0.1163,
+              "height": 0.0126
+            }
+          ],
+          "target_text": "2023"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-iid-tractability-and-asymptotic-constants",
+    "name": "i.i.d. Tractability and Asymptotic Constants Conjecture",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Information-Based Complexity",
+      "Monte Carlo Methods",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65Y20",
+      "65C05"
+    ],
+    "statement_summary": "Conjecture that the asymptotic constants lim_{n->infinity} e(P_n, W_p^s(D_d), L_q(D_d)) n^{s/d - (1/p - 1/q)_+} for i.i.d. uniform sampling exist and possibly depend only on the volume of D_d rather than its shape. Also poses the open problem of characterizing i.i.d. tractability.",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "For L_1-approximation of 1-Lipschitz functions on the d-torus with the maximum metric, the constant is (1/2) Gamma(1 + 1/d), only roughly exp(1 - gamma) \u2248 1.526 times more sample points than optimal grids.",
+    "related_entries": [
+      "Power of i.i.d. Sampling for Sobolev Approximation \u2014 Monte Carlo Error (Theorem 5)",
+      "Curse of Dimensionality and Tractability (Information-Based Complexity)"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Hinrichs, A., Krieg, D., Novak, E., Prochno, J., Ullrich, M.: On the power of random information. In F. J. Hickernell and P. Kritzer, editors, Multivariate Algorithms and Information-Based Complexity, pages 43\u201364. De Gruyter, Berlin/Boston, 2020.",
+        "authors": "A. Hinrichs, D. Krieg, E. Novak, J. Prochno, M. Ullrich",
+        "year": 2020,
+        "title": "On the power of random information",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2161,
+        "y": 0.457,
+        "width": 0.5495,
+        "height": 0.0314
+      },
+      "rects": [
+        {
+          "x": 0.2161,
+          "y": 0.457,
+          "width": 0.5495,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.472,
+          "width": 0.3096,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "We conjecture that all these asymptotic constants exist and possibly they do not depend on the shape of Dd, only on its volume.",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2436,
+            "y": 0.457,
+            "width": 0.0747,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2436,
+              "y": 0.457,
+              "width": 0.0747,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2169,
+            "y": 0.2697,
+            "width": 0.0446,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2169,
+              "y": 0.2697,
+              "width": 0.0446,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.6495,
+            "y": 0.834,
+            "width": 0.1163,
+            "height": 0.0126
+          },
+          "rects": [
+            {
+              "x": 0.6495,
+              "y": 0.834,
+              "width": 0.1163,
+              "height": 0.0126
+            }
+          ],
+          "target_text": "2023"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-equidistant-nodes-oscillatory-fourier",
+    "name": "Optimality of Equidistant Nodes for Fourier Coefficients in H^1([0,1])",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Oscillatory Integration",
+      "Numerical Integration",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65T40"
+    ],
+    "statement_summary": "For computing Fourier coefficients int_0^1 f(x) exp(-2 pi i k x) dx of integrands f in the Sobolev space H^1([0,1]), equidistant nodes are optimal when n >= 2.7|k| + 1, may be suboptimal for small n, and the specific equidistant nodes x_j = j/|k| (n = |k| + 1) are the worst possible nodes giving no useful information.",
+    "originators": [
+      "S. Zhang",
+      "Erich Novak"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Proved in Zhang and Novak (2019).",
+    "related_entries": [
+      "Universal Randomized Algorithms for Weighted Integration on General Domains"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Zhang, S., Novak, E.: Optimal quadrature formulas for the Sobolev space H^1. J. Scientific Computing 78, 274\u2013289, 2019.",
+        "authors": "S. Zhang, E. Novak",
+        "year": 2019,
+        "title": "Optimal quadrature formulas for the Sobolev space H^1",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.2169,
+        "y": 0.7615,
+        "width": 0.5489,
+        "height": 0.0466
+      },
+      "rects": [
+        {
+          "x": 0.6969,
+          "y": 0.7615,
+          "width": 0.0689,
+          "height": 0.0164
+        },
+        {
+          "x": 0.2169,
+          "y": 0.7758,
+          "width": 0.5485,
+          "height": 0.0266
+        },
+        {
+          "x": 0.2169,
+          "y": 0.7917,
+          "width": 0.2222,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "We prove that this depends on n and k: equidistant nodes are optimal if n \u2265 2.7|k| + 1 but might be suboptimal for small n."
+    }
+  },
+  {
+    "entry_id": "ap-universal-randomized-weighted-integration-open",
+    "name": "Universal Randomized Algorithms for Weighted Integration on General Domains",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Integration",
+      "Monte Carlo Methods",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65D30",
+      "65C05"
+    ],
+    "statement_summary": "Construct universal randomized quadrature formulas A_n^omega(f) = sum_{j=1}^n a_j(omega) f(x_j(omega)) (possibly with i.i.d. uniform nodes x_j) for weighted integrals int_{D_d} f(x) rho(x) dx on general open domains D_d achieving optimal error bounds as in Theorem 3 (or up to logarithmic factors with practical constants).",
+    "originators": [
+      "Erich Novak"
+    ],
+    "year_formulated": 2023,
+    "resolution_details": "Currently known only for rho = 1 on D_d = [0,1]^d via the randomized Frolov algorithm.",
+    "related_entries": [
+      "Randomized Frolov Algorithm (Theorem 3)",
+      "Universality for Tractability and General Domains"
+    ],
+    "source_paper_id": "2307.06787",
+    "source_paper_url": "https://arxiv.org/abs/2307.06787",
+    "primary_references": [
+      {
+        "citation_text": "Migliorati, G., Nobile, F.: Stable high-order randomized cubature formulae in arbitrary dimension, J. Approximation Th. 275, 105706, 2022, arXiv 1812.07761.",
+        "authors": "G. Migliorati, F. Nobile",
+        "year": 2022,
+        "title": "Stable high-order randomized cubature formulae in arbitrary dimension",
+        "doi_or_arxiv": "arXiv:1812.07761",
+        "role": "related"
+      },
+      {
+        "citation_text": "K\u00e4mmerer, L., Ullrich, T., Volkmer, T.: Worst-case recovery guarantees for least squares approximation using random samples. Constr. Approx. 54, 295\u2013352, 2021.",
+        "authors": "L. K\u00e4mmerer, T. Ullrich, T. Volkmer",
+        "year": 2021,
+        "title": "Worst-case recovery guarantees for least squares approximation using random samples",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2307.06787",
+      "arxiv": "2307.06787",
+      "file_path": "/home/peter/mathdb/data/downloads/2307.06787/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2169,
+        "y": 0.2131,
+        "width": 0.5498,
+        "height": 0.1005
+      },
+      "rects": [
+        {
+          "x": 0.2169,
+          "y": 0.2131,
+          "width": 0.263,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4071,
+          "y": 0.2446,
+          "width": 0.1681,
+          "height": 0.0176
+        },
+        {
+          "x": 0.7328,
+          "y": 0.2453,
+          "width": 0.0339,
+          "height": 0.0164
+        },
+        {
+          "x": 0.4725,
+          "y": 0.2575,
+          "width": 0.0204,
+          "height": 0.015
+        },
+        {
+          "x": 0.2169,
+          "y": 0.2799,
+          "width": 0.5486,
+          "height": 0.02
+        },
+        {
+          "x": 0.2169,
+          "y": 0.2972,
+          "width": 0.2374,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Study the approximation of the integral Sd(f) = \u222b_Dd f(x)\u03c1(x) dx (17) over an open subset Dd \u2282 R^d for integrable functions f : Dd \u2192 R. We are interested in universal randomized algorithms",
+      "fields": {
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2675,
+            "y": 0.1828,
+            "width": 0.1028,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2675,
+              "y": 0.1828,
+              "width": 0.1028,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2681,
+            "y": 0.2822,
+            "width": 0.0384,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2681,
+              "y": 0.2822,
+              "width": 0.0384,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  }
+]

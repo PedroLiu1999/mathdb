@@ -1,0 +1,2230 @@
+[
+  {
+    "entry_id": "de-four-class-zero-viscosity-spectral-limit",
+    "name": "Four-Category Classification of Zero-Viscosity Spectral Limits",
+    "aliases": [
+      "Persistence, Condensation, Singularity, and Addition"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Spectral Theory",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "In the zero-viscosity limit (epsilon -> 0+), the spectra of linearized Navier-Stokes operators relative to the corresponding linearized Euler operator are classified into four categories: Persistence (eigenvalues converging to Euler eigenvalues), Condensation (eigenvalues converging to form continuous spectrum of Euler), Singularity (eigenvalues converging to a set not in the Euler spectrum), and Addition (subsets of the Euler spectrum with no overlap with the zero-viscosity limit of the Navier-Stokes spectrum).",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Demonstrated numerically and analytically across 2D shear, 2D cat's eye, 3D shear, and ABC fixed points.",
+    "related_entries": [
+      "The Spectral Theorem for 2D Linear Navier-Stokes Operator",
+      "Vertical-Band Essential Spectrum of Linear Euler Operators"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations, Dynamics of PDE 2, no.2 (2005), 159-186.",
+        "authors": "Y. Li",
+        "year": 2005,
+        "title": "Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Y. Li, Zero dispersion and viscosity limits of invariant manifolds for focusing nonlinear Schr\u00f6dinger equations, J. Math. Anal. Appl. 315 (2006), 642-655.",
+        "authors": "Y. Li",
+        "year": 2006,
+        "title": "Zero dispersion and viscosity limits of invariant manifolds for focusing nonlinear Schr\u00f6dinger equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6976,
+        "width": 0.5928,
+        "height": 0.144
+      },
+      "rects": [
+        {
+          "x": 0.5248,
+          "y": 0.6976,
+          "width": 0.2716,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7126,
+          "width": 0.5927,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7277,
+          "width": 0.1101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2412,
+          "y": 0.7485,
+          "width": 0.555,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.7635,
+          "width": 0.5265,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.7786,
+          "width": 0.124,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2412,
+          "y": 0.7936,
+          "width": 0.5497,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.8088,
+          "width": 0.5261,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.8239,
+          "width": 0.1899,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "We find that the spectra of the linear Navier-Stokes and Euler operators can be classified into four categories in the zero viscosity limit: (1) Persistence: These are the eigenvalues that persist and approach to the eigenvalues of the corresponding linear Euler operator when the viscosity approaches zero. (2) Condensation: These are the eigenvalues that approach and form a continuous spectrum for the corresponding linear Euler operator when the viscosity approaches zero.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7126,
+            "width": 0.5928,
+            "height": 0.1591
+          },
+          "rects": [
+            {
+              "x": 0.7142,
+              "y": 0.7126,
+              "width": 0.0823,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.7277,
+              "width": 0.1101,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.7485,
+              "width": 0.0913,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7464,
+              "y": 0.7485,
+              "width": 0.0499,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.7635,
+              "width": 0.2365,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5501,
+              "y": 0.7635,
+              "width": 0.1106,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7014,
+              "y": 0.7635,
+              "width": 0.0951,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.7936,
+              "width": 0.1082,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4277,
+              "y": 0.7936,
+              "width": 0.1416,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6748,
+              "y": 0.7936,
+              "width": 0.1162,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.8088,
+              "width": 0.0587,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.8389,
+              "width": 0.0886,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6438,
+              "y": 0.8389,
+              "width": 0.0578,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7485,
+              "y": 0.8389,
+              "width": 0.0478,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.8541,
+              "width": 0.2453,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "In the zero-viscosity limit (epsilon -> 0+), the spectra of linearized Navier-Stokes operators relative to the corresponding linearized Euler operator are classified into four categories: Persistence (eigenvalues converging to Euler eigenvalues), Condensation (eigenvalues converging to form continuous spectrum of Euler), Singularity (eigenvalues converging to a set not in the Euler spectrum), and Addition (subsets of the Euler spectrum with no overlap with the zero-viscosity limit of the Navier-Stokes spectrum)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-global-well-posedness-3d-ns-euler",
+    "name": "Global Well-Posedness of 3D Navier-Stokes and Euler Equations",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Dynamics",
+      "Partial Differential Equations",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35"
+    ],
+    "statement_summary": "Whether the Cauchy problem for the three-dimensional Navier-Stokes and Euler equations is globally well-posed in time remains an open mathematical problem, although local well-posedness holds and suffices for local dynamical systems studies in phase space.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open; the paper notes that local well-posedness is already established for 3D Navier-Stokes and Euler equations.",
+    "related_entries": [
+      "Global Well-Posedness of 2D Euler Equation"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "T. Kato, Quasi-linear equations of evolution, with applications to partial differential equations, Lecture Notes in Mathematics 448 (1975), 25-70.",
+        "authors": "T. Kato",
+        "year": 1975,
+        "title": "Quasi-linear equations of evolution, with applications to partial differential equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5617,
+        "width": 0.5926,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.233,
+          "y": 0.5617,
+          "width": 0.5634,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5768,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5918,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.607,
+          "width": 0.1893,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Even though the global well-posedness of 3D Navier-Stokes and Euler equations is still an interesting open mathematical problem, 3D Navier-Stokes and Euler equations have local well-posedness which is often enough for a dynamical system study in the phase space.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3532,
+            "y": 0.5617,
+            "width": 0.4432,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3532,
+              "y": 0.5617,
+              "width": 0.4432,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Global Well-Posedness of 3D Navier-Stokes and Euler Equations"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.5768,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.5768,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3652,
+            "y": 0.5768,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3652,
+              "y": 0.5768,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-existence-of-invariant-manifolds-euler",
+    "name": "Existence of Invariant Manifolds for Euler Equations",
+    "aliases": [
+      "Invariant Manifolds for 2D Euler Equations"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Infinite-Dimensional Dynamical Systems",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "Whether unstable and stable invariant manifolds exist around hyperbolic fixed points (such as the shear flow Omega = Gamma cos x1) for the 2D and 3D Euler equations in infinite-dimensional phase space. The main analytical obstacle is that the nonlinear term is not quadratic in a Banach algebra, and the size of Navier-Stokes invariant manifolds shrinks to zero as viscosity tends to zero.",
+    "originators": [
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Open for full Euler equations; proved for Navier-Stokes equations and for the truncated line model of 2D Euler.",
+    "related_entries": [
+      "Invariant Manifold Theorem for 2D Navier-Stokes Equations",
+      "The Heteroclinics Conjecture for 2D Euler Equation"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations, Dynamics of PDE 2, no.2 (2005), 159-186.",
+        "authors": "Y. Li",
+        "year": 2005,
+        "title": "Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6523,
+        "width": 0.5935,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.703,
+          "y": 0.6523,
+          "width": 0.0943,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6674,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6824,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6976,
+          "width": 0.3203,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Existence of invariant manifolds can be proved for Navier-Stokes equations [17], but is still open for Euler equations. The size of the invariant manifolds for Navier-Stokes equations tends to zero in the zero viscosity limit [17].",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6523,
+            "width": 0.5935,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.703,
+              "y": 0.6523,
+              "width": 0.0943,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6674,
+              "width": 0.1422,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2277,
+              "y": 0.6824,
+              "width": 0.0449,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-existence-of-invariant-manifolds-euler"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2038,
+            "y": 0.6523,
+            "width": 0.5935,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.703,
+              "y": 0.6523,
+              "width": 0.0943,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6674,
+              "width": 0.1422,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.6824,
+              "width": 0.1454,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Existence of Invariant Manifolds for Euler Equations"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.512,
+            "y": 0.5768,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.512,
+              "y": 0.5768,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3652,
+            "y": 0.5768,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3652,
+              "y": 0.5768,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-liouville-integrability-2d-3d-euler",
+    "name": "Liouville Integrability Conjecture for 2D and 3D Euler Equations",
+    "aliases": [
+      "Integrability of 2D Euler Equation"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Integrable Systems",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "Conjecture that the 2D Euler equation\u2014and even the 3D Euler equations\u2014are integrable as Hamiltonian systems in the Liouville sense, motivated by the existence of infinitely many constants of motion in 2D and Lax pairs for both 2D and 3D Euler equations.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Open; the authors note that Galerkin truncations are singular perturbations and do not resolve integrability of the full PDE.",
+    "related_entries": [
+      "The Heteroclinics Conjecture for 2D Euler Equation",
+      "The Heteroclinics Conjecture for 3D Euler Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, A Lax pair for 2D Euler equation, J. Math. Phys. 42, No.8 (2001), 3552-3553.",
+        "authors": "Y. Li",
+        "year": 2001,
+        "title": "A Lax pair for 2D Euler equation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Y. Li, A. Yurov, Lax pairs and Darboux transformations for Euler equations, Studies in Appl. Math. 111 (2003), 101-113.",
+        "authors": "Y. Li, A. Yurov",
+        "year": 2003,
+        "title": "Lax pairs and Darboux transformations for Euler equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Y. Li, Ergodic isospectral theory of the Lax pairs of Euler equations with harmonic analysis flavor, Proc. Amer. Math. Soc. 133 (2005), 2681-2687.",
+        "authors": "Y. Li",
+        "year": 2005,
+        "title": "Ergodic isospectral theory of the Lax pairs of Euler equations with harmonic analysis flavor",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.283,
+        "width": 0.5927,
+        "height": 0.0779
+      },
+      "rects": [
+        {
+          "x": 0.2553,
+          "y": 0.283,
+          "width": 0.5409,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.298,
+          "width": 0.5927,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3132,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3283,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3433,
+          "width": 0.0815,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Since 2D Euler equation possesses infinitely many constants of motion, it is tempting to conjecture that 2D Euler equation is integrable. Another support to such a conjecture is that both 2D and 3D Euler equations have Lax pairs [11] [23] [20]. In fact, it is even rational to conjecture that 3D Euler equations are integrable.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3128,
+            "y": 0.298,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3128,
+              "y": 0.298,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4926,
+            "y": 0.2527,
+            "width": 0.0405,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4926,
+              "y": 0.2527,
+              "width": 0.0405,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2679,
+            "width": 0.5926,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.2556,
+              "y": 0.2679,
+              "width": 0.3672,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6785,
+              "y": 0.2679,
+              "width": 0.1179,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.283,
+              "width": 0.0475,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5097,
+              "y": 0.283,
+              "width": 0.2689,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3128,
+              "y": 0.298,
+              "width": 0.3536,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2758,
+              "y": 0.3132,
+              "width": 0.3752,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Conjecture that the 2D Euler equation\u2014and even the 3D Euler equations\u2014are integrable as Hamiltonian systems in the Liouville sense, motivated by the existence of infinitely many constants of motion in 2D and Lax pairs for both 2D and 3D Euler equations."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-spectral-theorem-2d-linear-ns-shear",
+    "name": "The Spectral Theorem for 2D Linear Navier-Stokes Operator",
+    "aliases": [
+      "Theorem 2.1",
+      "Shear Fixed Point Spectral Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Spectral Theory",
+      "Partial Differential Equations",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "46"
+    ],
+    "statement_summary": "Characterizes the decoupled spectra of the 2D linear Navier-Stokes operator linearized at the shear fixed point Omega = 2 cos x1 on T^2 with aspect parameter alpha: for modes outside the disk there is no eigenvalue with non-negative real part (continuous spectrum [-i alpha |k2_hat|, i alpha |k2_hat|] at epsilon = 0); for k2_hat = 0, k1_hat = 1 eigenvalues are -epsilon n^2; and for k2_hat = -1, k1_hat = 0 with alpha in (0.5, 0.95) there is a unique threshold epsilon*(alpha) below which a unique positive eigenvalue lambda(epsilon) exists and converges as epsilon -> 0+ to the positive Euler eigenvalue lambda0 when alpha in (0.5, 0.8469), while the full union of continuous spectra at epsilon = 0 is iR.",
+    "originators": [
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved in [17] (Y. Li, Dynamics of PDE 2, 2005, 159-186).",
+    "related_entries": [
+      "Invariant Manifold Theorem for 2D Navier-Stokes Equations",
+      "Four-Category Classification of Zero-Viscosity Spectral Limits"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations, Dynamics of PDE 2, no.2 (2005), 159-186.",
+        "authors": "Y. Li",
+        "year": 2005,
+        "title": "Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3561,
+        "width": 0.5937,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3561,
+          "width": 0.5937,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3712,
+          "width": 0.3186,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 2.1 (The Spectral Theorem [17]). The spectra of the 2D linear NS operator (2.2) have the following properties.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5323,
+            "y": 0.3173,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5323,
+              "y": 0.3173,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.5275,
+            "y": 0.3324,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5275,
+              "y": 0.3324,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-invariant-manifold-theorem-2d-ns-shear",
+    "name": "Invariant Manifold Theorem for 2D Navier-Stokes Equations",
+    "aliases": [
+      "Theorem 2.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Infinite-Dimensional Dynamical Systems",
+      "Partial Differential Equations",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "For any alpha in (0.5, 0.95) and viscosity epsilon in (0, epsilon*(alpha)), in a neighborhood of the shear fixed point Omega = 2 cos x1 in the Sobolev space H^l(T^2) (l >= 3), the 2D Navier-Stokes equation possesses a 1-dimensional C^infinity unstable manifold and a 1-codimensional C^infinity stable manifold.",
+    "originators": [
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved in [17] (Y. Li, Dynamics of PDE 2, 2005, 159-186).",
+    "related_entries": [
+      "The Spectral Theorem for 2D Linear Navier-Stokes Operator",
+      "Existence of Invariant Manifolds for Euler Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations, Dynamics of PDE 2, no.2 (2005), 159-186.",
+        "authors": "Y. Li",
+        "year": 2005,
+        "title": "Invariant manifolds and their zero-viscosity limits for Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5439,
+        "width": 0.5933,
+        "height": 0.0635
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5439,
+          "width": 0.5933,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2314,
+          "y": 0.5589,
+          "width": 0.5651,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5724,
+          "width": 0.5929,
+          "height": 0.02
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5874,
+          "width": 0.3241,
+          "height": 0.02
+        }
+      ],
+      "target_text": "Theorem 2.3 (Invariant Manifold Theorem [17]). For any \u03b1 \u2208 (0.5, 0.95), and \u01eb \u2208 (0, \u01eb\u2217(\u03b1)) where \u01eb\u2217(\u03b1) > 0 satisfies (2.3), in a neighborhood of \u2126 = 2 cos x1 in the Sobolev space H\u2113 (T 2 ) (\u2113 \u2265 3), there are an 1-dimensional C\u221e unstable manifold and an 1-codimensional C\u221e stable manifold.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.4817,
+            "y": 0.5061,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4817,
+              "y": 0.5061,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3585,
+            "y": 0.5212,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3585,
+              "y": 0.5212,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-essential-spectrum-vertical-band-euler",
+    "name": "Vertical-Band Essential Spectrum of Linearized Euler Operators",
+    "aliases": [
+      "Continuous Spectrum at Cat's Eye and ABC Flows"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Spectral Theory",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "46"
+    ],
+    "statement_summary": "For the linearized 2D Euler operator at the cat's eye flow (and similarly for the linearized 3D Euler operator at the ABC flow), the continuous spectrum in any Sobolev space H^s (s >= 0 integer) is a vertical band {lambda : |Re(lambda)| <= s sigma} symmetric with respect to the imaginary axis, where sigma > 0 is the largest Lyapunov exponent of the underlying fluid velocity vector field. In the zero-viscosity limit of linear NS, eigenvalues condense into the left half-plane for cat's eye (leaving the right half-band as 'Addition'), whereas for the ABC flow they condense into the entire complex plane.",
+    "originators": [
+      "R. Shvydkoy",
+      "Y. Latushkin"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Established in [29] (2D Euler, 2003) and [28] (advective/3D Euler, 2006).",
+    "related_entries": [
+      "Four-Category Classification of Zero-Viscosity Spectral Limits"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "R. Shvydkoy, Y. Latushkin, The essential spectrum of the linearized 2D Euler operator is a vertical band, Contemp. Math. 327 (2003), 299-304.",
+        "authors": "R. Shvydkoy, Y. Latushkin",
+        "year": 2003,
+        "title": "The essential spectrum of the linearized 2D Euler operator is a vertical band",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. Shvydkoy, The essential spectrum of advective equations, Preprint (2006).",
+        "authors": "R. Shvydkoy",
+        "year": 2006,
+        "title": "The essential spectrum of advective equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.2038,
+        "y": 0.8239,
+        "width": 0.5935,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.5872,
+          "y": 0.8239,
+          "width": 0.2101,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8372,
+          "width": 0.5925,
+          "height": 0.0193
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8541,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.869,
+          "width": 0.5924,
+          "height": 0.0268
+        }
+      ],
+      "target_text": "The continuous spectrum of the linear Euler, i.e. \u01eb = 0 in (2.6), in any Sobolev space Hs (T 2 ) where s is a non-negative integer, is a vertical band of width 2s\u03c3 symmetric with respect to the imaginary axis {\u03bb : |Re(\u03bb)| \u2264 s\u03c3} as shown in Figure 19, where \u03c3 > 0 is the largest Liapunov exponent of the vector field given by the cat\u2019s eye (2.5) [29]."
+    }
+  },
+  {
+    "entry_id": "de-heteroclinics-conjecture-2d-euler",
+    "name": "The Heteroclinics Conjecture for 2D Euler Equation",
+    "aliases": [
+      "Heteroclinic Cycles Conjecture for 2D Euler"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Infinite-Dimensional Dynamical Systems",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "There exists a heteroclinic orbit of the 2D Euler equation connecting the unstable shear fixed point Omega = Gamma cos x1 and its negative -Omega (which by symmetries generates a pair of heteroclinic cycles).",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Open analytically; approximate heteroclinic orbits were obtained numerically in Galerkin truncations (best for |k1|, |k2| <= 2, and numerically exact for the line model and |k1| <= 2 two-lines model).",
+    "related_entries": [
+      "Symmetry-Intersection Criterion for 2D Euler Heteroclinic Orbits",
+      "The Heteroclinics Conjecture for 3D Euler Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, On 2D Euler equations: Part II. Lax pairs and homoclinic structures, Comm. on Appl. Nonlinear Analysis 10, no.1 (2003), 1-43.",
+        "authors": "Y. Li",
+        "year": 2003,
+        "title": "On 2D Euler equations: Part II. Lax pairs and homoclinic structures",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.2701,
+        "y": 0.6853,
+        "width": 0.5263,
+        "height": 0.0335
+      },
+      "rects": [
+        {
+          "x": 0.2701,
+          "y": 0.6853,
+          "width": 0.5263,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.7003,
+          "width": 0.2936,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "The Heteroclinics Conjecture: There is a heteroclinic orbit of the 2D Euler equation that connects \u2126 = \u0393 cos x1 and \u2212\u2126.",
+      "fields": {
+        "entry_id": {
+          "page_number": 14,
+          "box": {
+            "x": 0.3022,
+            "y": 0.6853,
+            "width": 0.4941,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3022,
+              "y": 0.6853,
+              "width": 0.184,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7269,
+              "y": 0.6853,
+              "width": 0.0694,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-heteroclinics-conjecture-2d-euler"
+        },
+        "name": {
+          "page_number": 14,
+          "box": {
+            "x": 0.2701,
+            "y": 0.6853,
+            "width": 0.5263,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.2701,
+              "y": 0.6853,
+              "width": 0.2161,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7003,
+              "y": 0.6853,
+              "width": 0.0961,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2701,
+              "y": 0.7003,
+              "width": 0.0678,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "The Heteroclinics Conjecture for 2D Euler Equation"
+        },
+        "entry_type": {
+          "page_number": 14,
+          "box": {
+            "x": 0.3977,
+            "y": 0.6853,
+            "width": 0.0885,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3977,
+              "y": 0.6853,
+              "width": 0.0885,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-theorem-3-1-heteroclinics-criterion-2d-euler",
+    "name": "Symmetry-Intersection Criterion for 2D Euler Heteroclinic Orbits",
+    "aliases": [
+      "Theorem 3.1"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Infinite-Dimensional Dynamical Systems",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "Assuming that the fixed point Omega = Gamma cos x1 of the 2D Euler equation has a 1-dimensional local unstable manifold W^u and that W^u intersects the hyperplane Sigma = {omega | omega_k = 0 for all even k2}, the Heteroclinics Conjecture is true: concatenating the orbit segment with its image under time-reversal, negation, and spatial translation by pi/alpha produces a heteroclinic orbit connecting Omega and -Omega.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved conditionally on the open problem of existence of W^u and its intersection with Sigma.",
+    "related_entries": [
+      "The Heteroclinics Conjecture for 2D Euler Equation",
+      "Existence of Invariant Manifolds for Euler Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.2038,
+        "y": 0.585,
+        "width": 0.5931,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.585,
+          "width": 0.5931,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5984,
+          "width": 0.5927,
+          "height": 0.0283
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6152,
+          "width": 0.5916,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6303,
+          "width": 0.0331,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.1. Assume that the fixed point \u2126 = \u0393 cos x1 has a 1-dimensional local unstable manifold Wu , and Wu \u2229 \u03a3 6= \u2205; then the heteroclinics conjecture is true, i.e. there is a heteroclinic orbit to the 2D Euler equation that connects \u2126 = \u0393 cos x1 and \u2212\u2126.",
+      "fields": {
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5856,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5856,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-unstable-disk-theorem-euler",
+    "name": "Unstable Disk Theorem for Linearized Euler Operators",
+    "aliases": [
+      "Unstable Disk Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Spectral Theory",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "For the linearized 2D Euler operator at a single-mode shear fixed point with wavevector p, there exists an eigenvalue with positive real part if |k_hat + j p| < |p| for some integer j, and no eigenvalue with positive real part if |k_hat + j p| > |p| for all j. Numerical results in Section 7.1 indicate this criterion also appears to hold for the 3D shear fixed point.",
+    "originators": [
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Proved for 2D linear Euler in [10]; observed numerically to appear valid for the 3D shear fixed point.",
+    "related_entries": [
+      "The Spectral Theorem for 2D Linear Navier-Stokes Operator"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, On 2D Euler equations: Part I. On the energy-Casimir stabilities and the spectra for linearized 2D Euler equations, J. Math. Phys. 41, no.2 (2000), 728-758.",
+        "authors": "Y. Li",
+        "year": 2000,
+        "title": "On 2D Euler equations: Part I. On the energy-Casimir stabilities and the spectra for linearized 2D Euler equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6974,
+        "width": 0.5935,
+        "height": 0.0657
+      },
+      "rects": [
+        {
+          "x": 0.2903,
+          "y": 0.6974,
+          "width": 0.5061,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7106,
+          "width": 0.5935,
+          "height": 0.0299
+        },
+        {
+          "x": 0.2038,
+          "y": 0.727,
+          "width": 0.5926,
+          "height": 0.0299
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7455,
+          "width": 0.1515,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "It seems that the Unstable Disk Theorem [10] of the 2D linear Euler case is still valid: | \u02c6k + jp| < |p| for some j, implies that there is an eigenvalue of positive real part; while | \u02c6k + jp| > |p| for all j, implies that there is no eigenvalue of positive real part.",
+      "fields": {
+        "entry_id": {
+          "page_number": 32,
+          "box": {
+            "x": 0.4202,
+            "y": 0.6974,
+            "width": 0.3761,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4202,
+              "y": 0.6974,
+              "width": 0.1774,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7515,
+              "y": 0.6974,
+              "width": 0.0449,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-unstable-disk-theorem-euler"
+        },
+        "entry_type": {
+          "page_number": 32,
+          "box": {
+            "x": 0.5275,
+            "y": 0.6974,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5275,
+              "y": 0.6974,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-heteroclinics-conjecture-3d-euler",
+    "name": "The Heteroclinics Conjecture for 3D Euler Equations",
+    "aliases": [],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Infinite-Dimensional Dynamical Systems",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "There exists a heteroclinic orbit of the 3D Euler equations connecting the 3D shear fixed point Omega = (2 sin x3, 2 cos x3, 0) and -Omega, motivated by the existence of a Lax pair for 3D Euler equations.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Open analytically; verified approximately in the smallest Galerkin truncation |kappa_n| <= 1 (n=1,2,3), reaching an O(10^-3) neighborhood of -omega*.",
+    "related_entries": [
+      "The Heteroclinics Conjecture for 2D Euler Equation",
+      "Liouville Integrability Conjecture for 2D and 3D Euler Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, A. Yurov, Lax pairs and Darboux transformations for Euler equations, Studies in Appl. Math. 111 (2003), 101-113.",
+        "authors": "Y. Li, A. Yurov",
+        "year": 2003,
+        "title": "Lax pairs and Darboux transformations for Euler equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.2701,
+        "y": 0.7608,
+        "width": 0.5263,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2701,
+          "y": 0.7608,
+          "width": 0.5263,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2701,
+          "y": 0.7759,
+          "width": 0.2633,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The Heteroclinics Conjecture: There is a heteroclinic orbit of the 3D Euler equations that connects \u2126 (7.4) and \u2212\u2126.",
+      "fields": {
+        "entry_id": {
+          "page_number": 35,
+          "box": {
+            "x": 0.3022,
+            "y": 0.7608,
+            "width": 0.4941,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3022,
+              "y": 0.7608,
+              "width": 0.184,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7269,
+              "y": 0.7608,
+              "width": 0.0694,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-heteroclinics-conjecture-3d-euler"
+        },
+        "name": {
+          "page_number": 35,
+          "box": {
+            "x": 0.4426,
+            "y": 0.7059,
+            "width": 0.3516,
+            "height": 0.0314
+          },
+          "rects": [
+            {
+              "x": 0.4426,
+              "y": 0.7059,
+              "width": 0.3516,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4681,
+              "y": 0.7209,
+              "width": 0.0878,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "The Heteroclinics Conjecture for 3D Euler Equations"
+        },
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.6601,
+            "y": 0.743,
+            "width": 0.084,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6601,
+              "y": 0.743,
+              "width": 0.084,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-melnikov-integral-method-ns",
+    "name": "Melnikov Integral Criterion for Chaos and Control in Navier-Stokes Equations",
+    "aliases": [
+      "Navier-Stokes Melnikov Integral"
+    ],
+    "entry_type": "principle",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Chaos Theory",
+      "Control Theory",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "Uses a conserved quantity G of the Euler equations (G = enstrophy - energy in 2D; G = energy - helicity in 3D) to construct a Melnikov integral M = M0 + b Mc evaluated along an approximate heteroclinic orbit of the Euler equation. Zeros of M heuristically indicate leading-order re-intersection of the broken heteroclinic orbit with a center-stable manifold, serving as a non-rigorous indicator for predicting and controlling (taming or enhancing) transient chaos in forced, damped Navier-Stokes flows.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Rigorous justification remains open because existence of Euler invariant manifolds is open; numerical tests show it performs as a rough indicator in full 2D/3D NS truncations and performs notably better in the line and two-lines models.",
+    "related_entries": [
+      "The Heteroclinics Conjecture for 2D Euler Equation",
+      "Sine-Gordon Melnikov Chaos Control Theorem"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Chaos in Partial Differential Equations, International Press, Somerville, MA, USA, (2004).",
+        "authors": "Y. Li",
+        "year": 2004,
+        "title": "Chaos in Partial Differential Equations",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.2038,
+        "y": 0.8389,
+        "width": 0.5935,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.7748,
+          "y": 0.8389,
+          "width": 0.0215,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8541,
+          "width": 0.5935,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8693,
+          "width": 0.5928,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In general, the zeros of a Melnikov integral do not immediately imply the existence of heteroclinic or homoclinic chaos, rather they imply the intersections of the broken heteroclinic orbit with certain center-stable manifold [16]."
+    }
+  },
+  {
+    "entry_id": "de-line-model-heteroclinics-criterion",
+    "name": "Line Model Heteroclinics Criterion",
+    "aliases": [
+      "Corollary 11.1"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Galerkin Truncations",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "34",
+      "35",
+      "37"
+    ],
+    "statement_summary": "For the inviscid line model of 2D Euler ({+-p, +-(k_hat + np)}), the fixed point Omega = 2 cos x1 admits a provable 1-dimensional local unstable manifold W^u (via Riesz projections, since the nonlinear coefficients are bounded in a Banach algebra). If W^u intersects the codimension-1 hyperplane Sigma = {omega | omega_(1,0) = 0}, then there exists a heteroclinic orbit connecting Omega and -Omega.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Verified numerically to obtain numerically exact heteroclinic orbits for every tested truncation |n| <= N (e.g., |n| <= 32), with zero Lyapunov exponent suggesting possible integrability when epsilon = 0.",
+    "related_entries": [
+      "Symmetry-Intersection Criterion for 2D Euler Heteroclinic Orbits",
+      "Two Lines Model Heteroclinics Criterion"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, On 2D Euler equations: Part II. Lax pairs and homoclinic structures, Comm. on Appl. Nonlinear Analysis 10, no.1 (2003), 1-43.",
+        "authors": "Y. Li",
+        "year": 2003,
+        "title": "On 2D Euler equations: Part II. Lax pairs and homoclinic structures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4584,
+        "width": 0.5926,
+        "height": 0.0354
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4584,
+          "width": 0.5926,
+          "height": 0.0283
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4753,
+          "width": 0.4896,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Corollary 11.1. Assume that Wu \u2229 \u03a3 6= \u2205; then the heteroclinics conjecture is true, i.e. there is a heteroclinic orbit that connects \u2126 = 2 cos x1 and \u2212\u2126.",
+      "fields": {
+        "entry_type": {
+          "page_number": 43,
+          "box": {
+            "x": 0.3834,
+            "y": 0.435,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3834,
+              "y": 0.435,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-two-lines-model-heteroclinics-criterion",
+    "name": "Two Lines Model Heteroclinics Criterion",
+    "aliases": [
+      "Corollary 14.1"
+    ],
+    "entry_type": "theorem",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Galerkin Truncations",
+      "Fluid Dynamics",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "34",
+      "35",
+      "37"
+    ],
+    "statement_summary": "For the two lines model Galerkin truncation {(k1, k2), |k2| <= 1} of 2D Euler, assuming the fixed point Omega = 2 cos x1 has a 1-dimensional local unstable manifold W^u intersecting Sigma = {omega | omega_k = 0 whenever k2 = 0}, there exists a heteroclinic orbit connecting Omega and -Omega.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Existence of W^u for epsilon = 0 is open because the nonlinear coefficients are unbounded. Numerically exact heteroclinic orbit obtained for |k1| <= 2, while |k1| <= 4 and |k1| <= 16 yield approximate orbits with small positive distance to Sigma.",
+    "related_entries": [
+      "Line Model Heteroclinics Criterion",
+      "Symmetry-Intersection Criterion for 2D Euler Heteroclinic Orbits"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 46,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3335,
+        "width": 0.5929,
+        "height": 0.0486
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3335,
+          "width": 0.5929,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3469,
+          "width": 0.5926,
+          "height": 0.0283
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3636,
+          "width": 0.4896,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Corollary 14.1. Assume that the fixed point \u2126 = 2 cos x1 has a 1-dimensional local unstable manifold Wu , and Wu \u2229 \u03a3 6= \u2205; then the heteroclinics conjecture is true, i.e. there is a heteroclinic orbit that connects \u2126 = 2 cos x1 and \u2212\u2126.",
+      "fields": {
+        "entry_type": {
+          "page_number": 46,
+          "box": {
+            "x": 0.5568,
+            "y": 0.31,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5568,
+              "y": 0.31,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-sine-gordon-chaos-theorem",
+    "name": "Homoclinic Chaos Theorem for Perturbed Sine-Gordon Equation",
+    "aliases": [
+      "Theorem 18.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Integrable Systems",
+      "Chaos Theory",
+      "Partial Differential Equations",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "For the damped, periodically forced sine-Gordon equation under periodic boundary conditions and odd constraint (with control parameter b = 0), there exists a0 > 0 such that for sufficiently small epsilon and any a in ((1/100)a0, a0), there is a symmetric pair of homoclinic orbits h_+- asymptotic to (0,0) and an invariant Cantor set Xi in H^{n+1} x H^n on which an iterate P^K of the Poincare period-2pi map is topologically conjugate to the Bernoulli shift on two symbols.",
+    "originators": [
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Proved in [15] (and [19]).",
+    "related_entries": [
+      "Sine-Gordon Melnikov Chaos Control Theorem"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Homoclinic tubes and chaos in perturbed sine-Gordon equation, Chaos Solitons Fractals 20, no. 4 (2004), 791-798.",
+        "authors": "Y. Li",
+        "year": 2004,
+        "title": "Homoclinic tubes and chaos in perturbed sine-Gordon equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "Y. Li, Chaos and shadowing around a heteroclinically tubular cycle with an application to sine-Gordon equation, Studies in Appl. Math. 116 (2006), 145-171.",
+        "authors": "Y. Li",
+        "year": 2006,
+        "title": "Chaos and shadowing around a heteroclinically tubular cycle with an application to sine-Gordon equation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 50,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4543,
+        "width": 0.5932,
+        "height": 0.0628
+      },
+      "rects": [
+        {
+          "x": 0.6324,
+          "y": 0.4543,
+          "width": 0.1646,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2207,
+          "y": 0.4675,
+          "width": 0.5755,
+          "height": 0.0193
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4827,
+          "width": 0.5926,
+          "height": 0.0193
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4994,
+          "width": 0.2866,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "There is a Cantor set \u039e of points in Hn+1 \u00d7 Hn (n \u2265 0), which is invariant under an iterated Poincar\u00e9 period-2\u03c0 P K for some K. The action of P K on \u039e is topologically conjugate to the Bernoulli shift on two symbols 0 and 1.",
+      "fields": {
+        "entry_type": {
+          "page_number": 50,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4096,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.4096,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-sine-gordon-chaos-control-theorem",
+    "name": "Sine-Gordon Melnikov Chaos Control Theorem",
+    "aliases": [
+      "Theorem 18.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Control Theory",
+      "Chaos Theory",
+      "Partial Differential Equations",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "When the spatially localized control parameter b in the perturbed sine-Gordon equation satisfies -a|M_a| - M_0 < b M_b < a|M_a| - M_0, the Melnikov function M(t0, a, b) has no zeros for any t0, so the unstable and stable manifolds W^u and W^s of (0,0) do not intersect and the homoclinic chaos of Theorem 18.1 disappears.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved in Appendix A of this paper.",
+    "related_entries": [
+      "Homoclinic Chaos Theorem for Perturbed Sine-Gordon Equation",
+      "Melnikov Integral Criterion for Chaos and Control in Navier-Stokes Equations"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "Y. Li, Chaos in Partial Differential Equations, International Press, Somerville, MA, USA, (2004).",
+        "authors": "Y. Li",
+        "year": 2004,
+        "title": "Chaos in Partial Differential Equations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5191,
+        "width": 0.5867,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5191,
+          "width": 0.5867,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5341,
+          "width": 0.1604,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 18.2. When the control parameter b satisfies (18.7), the chaos in Theorem 18.1 disappears.",
+      "fields": {
+        "entry_type": {
+          "page_number": 51,
+          "box": {
+            "x": 0.2038,
+            "y": 0.5197,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.5197,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 51,
+          "box": {
+            "x": 0.2189,
+            "y": 0.4673,
+            "width": 0.5775,
+            "height": 0.1403
+          },
+          "rects": [
+            {
+              "x": 0.4422,
+              "y": 0.4676,
+              "width": 0.0289,
+              "height": 0.0185
+            },
+            {
+              "x": 0.5381,
+              "y": 0.4673,
+              "width": 0.0477,
+              "height": 0.0268
+            },
+            {
+              "x": 0.5071,
+              "y": 0.5599,
+              "width": 0.0135,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6324,
+              "y": 0.5599,
+              "width": 0.1639,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2189,
+              "y": 0.5733,
+              "width": 0.3775,
+              "height": 0.0193
+            },
+            {
+              "x": 0.6367,
+              "y": 0.575,
+              "width": 0.1597,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4144,
+              "y": 0.59,
+              "width": 0.1672,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "When the spatially localized control parameter b in the perturbed sine-Gordon equation satisfies -a|M_a| - M_0 < b M_b < a|M_a| - M_0, the Melnikov function M(t0, a, b) has no zeros for any t0, so the unstable and stable manifolds W^u and W^s of (0,0) do not intersect and the homoclinic chaos of Theorem 18.1 disappears."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-lagrange-flow-2d-euler-integrable",
+    "name": "Integrability of Lagrange Flows Induced by 2D Euler Solutions",
+    "aliases": [
+      "Theorem 19.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Integrable Systems",
+      "Fluid Dynamics",
+      "Hamiltonian Systems",
+      "nlin.CD"
+    ],
+    "msc2020_codes": [
+      "35",
+      "37"
+    ],
+    "statement_summary": "The Lagrangian particle flow dx1/dt = -dPsi/dx2, dx2/dt = dPsi/dx1 induced by any solution of the 2D Euler equation is always integrable in the Liouville sense (in contrast to 3D steady flows such as the ABC flow, which can have chaotic Lagrangian streamlines). For unsteady flows, extending phase space with H = Psi(theta, x1, x2) - psi yields two functionally independent constants of motion: H and the vorticity Omega = Delta Psi.",
+    "originators": [
+      "Yueheng Lan",
+      "Y. Charles Li"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved in Appendix B of this paper.",
+    "related_entries": [
+      "Global Well-Posedness of 2D Euler Equation"
+    ],
+    "source_paper_id": "nlin/0611021",
+    "source_paper_url": "https://arxiv.org/abs/nlin/0611021",
+    "primary_references": [
+      {
+        "citation_text": "T. Kato, Remarks on the Euler and Navier-Stokes equations in R2, Proc. Symp. Pure Math., Part 2 45 (1986), 1-7.",
+        "authors": "T. Kato",
+        "year": 1986,
+        "title": "Remarks on the Euler and Navier-Stokes equations in R2",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "T. Dombre, et al., Chaotic streamlines in the ABC flows, J. Fluid Mech. 167 (1986), 353-391.",
+        "authors": "T. Dombre, et al.",
+        "year": 1986,
+        "title": "Chaotic streamlines in the ABC flows",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "nlin/0611021",
+      "arxiv": "nlin/0611021",
+      "file_path": "/home/peter/mathdb/data/downloads/nlin_0611021/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 52,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2702,
+        "width": 0.5935,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2702,
+          "width": 0.5935,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2853,
+          "width": 0.2129,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 19.1. The Lagrange flow (19.1) induced by a solution to the 2D Euler equation is always integrable.",
+      "fields": {
+        "entry_id": {
+          "page_number": 52,
+          "box": {
+            "x": 0.3381,
+            "y": 0.2702,
+            "width": 0.4592,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.3646,
+              "y": 0.2702,
+              "width": 0.1057,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7246,
+              "y": 0.2702,
+              "width": 0.0727,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3381,
+              "y": 0.2853,
+              "width": 0.0786,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "de-lagrange-flow-2d-euler-integrable"
+        },
+        "entry_type": {
+          "page_number": 52,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2708,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2708,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

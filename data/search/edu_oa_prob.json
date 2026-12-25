@@ -1,0 +1,1276 @@
+{
+  "meta": {
+    "count": 3069,
+    "db_response_time_ms": 138,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (central limit theorem law of large numbers Bayes theorem) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (central limit theorem law of large numbers Bayes theorem) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "central limit theorem law of large numbers Bayes theorem",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:central limit theorem law of large numbers Bayes theorem,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2062125287",
+      "doi": "https://doi.org/10.1016/s0047-259x(03)00096-4",
+      "display_name": "A well-conditioned estimator for large-dimensional covariance matrices",
+      "publication_year": 2003,
+      "cited_by_count": 4525,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S0047259X03000964/pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/s0047-259x(03)00096-4",
+        "doi": "https://doi.org/10.1016/s0047-259x(03)00096-4",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/s0047-259x(03)00096-4",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0047259X03000964/pdf",
+        "source": {
+          "id": "https://openalex.org/S133905466",
+          "display_name": "Journal of Multivariate Analysis",
+          "issn_l": "0047-259X",
+          "issn": [
+            "0047-259X",
+            "1095-7243"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Multivariate Analysis",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2062125287",
+        "doi": "https://doi.org/10.1016/s0047-259x(03)00096-4",
+        "mag": "2062125287"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5012343164",
+            "display_name": "Olivier Ledoit",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2073-797X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2073-797X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161318765",
+              "display_name": "University of California, Los Angeles",
+              "ror": "https://ror.org/046rm7j60",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161318765"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Olivier Ledoit",
+          "raw_affiliation_strings": [
+            "Anderson Graduate School of Management, UCLA, USA",
+            "Equities Division, Credit Suisse First Boston, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Anderson Graduate School of Management, UCLA, USA",
+              "institution_ids": [
+                "https://openalex.org/I161318765"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Equities Division, Credit Suisse First Boston, USA",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5011662854",
+            "display_name": "Michael Wolf",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0259-9945",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0259-9945"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I170486558",
+              "display_name": "Universitat Pompeu Fabra",
+              "ror": "https://ror.org/04n0g0b29",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I170486558"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Wolf",
+          "raw_affiliation_strings": [
+            "Department of Economics and Business, Universitat Pompeu Fabra, Ramon Trias Fargas 25\u201327, 08005 Barcelona, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Economics and Business, Universitat Pompeu Fabra, Ramon Trias Fargas 25\u201327, 08005 Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I170486558"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2135194391",
+      "doi": "https://doi.org/10.1023/a:1020281327116",
+      "display_name": "An Introduction to MCMC for Machine Learning",
+      "publication_year": 2003,
+      "cited_by_count": 3284,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://link.springer.com/content/pdf/10.1023/A:1020281327116.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1023/a:1020281327116",
+        "doi": "https://doi.org/10.1023/a:1020281327116",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1023/a:1020281327116",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1023/A:1020281327116.pdf",
+        "source": {
+          "id": "https://openalex.org/S62148650",
+          "display_name": "Machine Learning",
+          "issn_l": "0885-6125",
+          "issn": [
+            "0885-6125",
+            "1573-0565"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-b",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Machine Learning",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2135194391",
+        "doi": "https://doi.org/10.1023/a:1020281327116",
+        "mag": "2135194391"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5110930504",
+            "display_name": "Christophe Andrieu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9320-6398",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9320-6398"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36234482",
+              "display_name": "University of Bristol",
+              "ror": "https://ror.org/0524sp257",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36234482"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Christophe Andrieu",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Statistics Group, University of Bristol, University Walk, Bristol, BS8 1TW, UK",
+            "Department of Mathematics, Statistics Group, University of Bristol, University Walk, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Statistics Group, University of Bristol, University Walk, Bristol, BS8 1TW, UK",
+              "institution_ids": [
+                "https://openalex.org/I36234482"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Mathematics, Statistics Group, University of Bristol, University Walk, UK",
+              "institution_ids": [
+                "https://openalex.org/I36234482"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082304130",
+            "display_name": "Nando de Freitas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4770-7217",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4770-7217"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I141945490",
+              "display_name": "University of British Columbia",
+              "ror": "https://ror.org/03rmrcq20",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I141945490"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nando de Freitas",
+          "raw_affiliation_strings": [
+            "Department of Computer Science, University of British Columbia, 2366 Main Mall, Vancouver, BC, V6T 1Z4, Canada",
+            "Department of Computer Science,  University of British Columbia,  Vancouver, Canada"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science, University of British Columbia, 2366 Main Mall, Vancouver, BC, V6T 1Z4, Canada",
+              "institution_ids": [
+                "https://openalex.org/I141945490"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Computer Science,  University of British Columbia,  Vancouver, Canada",
+              "institution_ids": [
+                "https://openalex.org/I141945490"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091677854",
+            "display_name": "Arnaud Doucet",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7662-419X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7662-419X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165779595",
+              "display_name": "The University of Melbourne",
+              "ror": "https://ror.org/01ej9dk98",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Arnaud Doucet",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Electronic Engineering, University of Melbourne, Parkville, Victoria, 3052, Australia",
+            "[Department of Electrical and Electronic Engineering, University of Melbourne, Parkville, Australia]"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Electronic Engineering, University of Melbourne, Parkville, Victoria, 3052, Australia",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            },
+            {
+              "raw_affiliation_string": "[Department of Electrical and Electronic Engineering, University of Melbourne, Parkville, Australia]",
+              "institution_ids": [
+                "https://openalex.org/I165779595"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5049812527",
+            "display_name": "Michael I. Jordan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8935-817X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8935-817X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michael I. Jordan",
+          "raw_affiliation_strings": [
+            "Departments of Computer Science and Statistics, University of California at Berkeley, 387 Soda Hall, Berkeley, CA, 94720-1776, USA",
+            "Departments of Computer Science and Statistics, University of California at Berkeley, Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departments of Computer Science and Statistics, University of California at Berkeley, 387 Soda Hall, Berkeley, CA, 94720-1776, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Departments of Computer Science and Statistics, University of California at Berkeley, Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1507985183",
+      "doi": "https://doi.org/10.1214/ss/1032280214",
+      "display_name": "Bootstrap confidence intervals",
+      "publication_year": 1996,
+      "cited_by_count": 2885,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://projecteuclid.org/journals/statistical-science/volume-11/issue-3/Bootstrap-confidence-intervals/10.1214/ss/1032280214.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1214/ss/1032280214",
+        "doi": "https://doi.org/10.1214/ss/1032280214",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1214/ss/1032280214",
+        "pdf_url": "https://projecteuclid.org/journals/statistical-science/volume-11/issue-3/Bootstrap-confidence-intervals/10.1214/ss/1032280214.pdf",
+        "source": {
+          "id": "https://openalex.org/S12967704",
+          "display_name": "Statistical Science",
+          "issn_l": "0883-4237",
+          "issn": [
+            "0883-4237",
+            "2168-8745"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319881",
+          "host_organization_name": "Institute of Mathematical Statistics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319881"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Mathematical Statistics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Statistical Science",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1507985183",
+        "doi": "https://doi.org/10.1214/ss/1032280214",
+        "mag": "1507985183"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5013596280",
+            "display_name": "Thomas J. DiCiccio",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1697-7137",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1697-7137"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I205783295",
+              "display_name": "Cornell University",
+              "ror": "https://ror.org/05bnh6r87",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I205783295"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Thomas J. DiCiccio",
+          "raw_affiliation_strings": [
+            "Cornell University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Cornell University",
+              "institution_ids": [
+                "https://openalex.org/I205783295"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5108567924",
+            "display_name": "Bradley Efron",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bradley Efron",
+          "raw_affiliation_strings": [
+            "Stanford University, California"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford University, California",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3123059484",
+      "doi": "https://doi.org/10.1257/jep.15.4.69",
+      "display_name": "Instrumental Variables and the Search for Identification: From Supply and Demand to Natural Experiments",
+      "publication_year": 2001,
+      "cited_by_count": 2826,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.4.69",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1257/jep.15.4.69",
+        "doi": "https://doi.org/10.1257/jep.15.4.69",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1257/jep.15.4.69",
+        "pdf_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.15.4.69",
+        "source": {
+          "id": "https://openalex.org/S72880728",
+          "display_name": "The Journal of Economic Perspectives",
+          "issn_l": "0895-3309",
+          "issn": [
+            "0895-3309",
+            "1944-7965"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "jufo-2",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315912",
+          "host_organization_name": "American Economic Association",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315912"
+          ],
+          "host_organization_lineage_names": [
+            "American Economic Association"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Economic Perspectives",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3123059484",
+        "doi": "https://doi.org/10.1257/jep.15.4.69",
+        "mag": "3123059484"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5109581806",
+            "display_name": "Joshua David Angrist",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6992-8956",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6992-8956"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Joshua D Angrist",
+          "raw_affiliation_strings": [
+            "Massachusetts Institute of Technology, Cambridge, Massachusetts"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Massachusetts Institute of Technology, Cambridge, Massachusetts",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5108453089",
+            "display_name": "Alan B. Krueger",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20089843",
+              "display_name": "Princeton University",
+              "ror": "https://ror.org/00hx57361",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alan B Krueger",
+          "raw_affiliation_strings": [
+            "Princeton University, Princeton, New Jersey"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Princeton University, Princeton, New Jersey",
+              "institution_ids": [
+                "https://openalex.org/I20089843"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W70948400",
+      "doi": "https://doi.org/10.1515/9781400840908",
+      "display_name": "Ecological Models and Data in R",
+      "publication_year": 2008,
+      "cited_by_count": 2531,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://doi.org/10.2307/j.ctvcm4g37",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1515/9781400840908",
+        "doi": "https://doi.org/10.1515/9781400840908",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1515/9781400840908",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463805",
+          "display_name": "Princeton University Press eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310316492",
+          "host_organization_name": "Princeton University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316492"
+          ],
+          "host_organization_lineage_names": [
+            "Princeton University Press"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W70948400",
+        "doi": "https://doi.org/10.1515/9781400840908",
+        "mag": "70948400",
+        "isbn": [
+          "9780691125220",
+          "9781400840908"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5021063042",
+            "display_name": "Benjamin M. Bolker",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2127-0443",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2127-0443"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Benjamin M. Bolker",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1990119892",
+      "doi": "https://doi.org/10.1214/06-ba127",
+      "display_name": "Nested sampling for general Bayesian computation",
+      "publication_year": 2006,
+      "cited_by_count": 2292,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://projecteuclid.org/journals/bayesian-analysis/volume-1/issue-4/Nested-sampling-for-general-Bayesian-computation/10.1214/06-BA127.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1214/06-ba127",
+        "doi": "https://doi.org/10.1214/06-ba127",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1214/06-ba127",
+        "pdf_url": "https://projecteuclid.org/journals/bayesian-analysis/volume-1/issue-4/Nested-sampling-for-general-Bayesian-computation/10.1214/06-BA127.pdf",
+        "source": {
+          "id": "https://openalex.org/S127898559",
+          "display_name": "Bayesian Analysis",
+          "issn_l": "1931-6690",
+          "issn": [
+            "1931-6690",
+            "1936-0975"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "norway-2",
+            "oarl",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310321640",
+          "host_organization_name": "International Society for Bayesian Analysis",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321640"
+          ],
+          "host_organization_lineage_names": [
+            "International Society for Bayesian Analysis"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bayesian Analysis",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1990119892",
+        "doi": "https://doi.org/10.1214/06-ba127",
+        "mag": "1990119892"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5067562531",
+            "display_name": "John Skilling",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8063-4473",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8063-4473"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "IE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "John Skilling",
+          "raw_affiliation_strings": [
+            "Maximum Entropy Data Consultants Ltd. , Killaha East",
+            "Maximum Entropy Data Consultants Ltd., Killaha East, Kenmare, County Kerry, Ireland,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Maximum Entropy Data Consultants Ltd. , Killaha East",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Maximum Entropy Data Consultants Ltd., Killaha East, Kenmare, County Kerry, Ireland,",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1886713477",
+      "doi": "https://doi.org/10.21105/astro.1306.2144",
+      "display_name": "Importance Nested Sampling and the MultiNest Algorithm",
+      "publication_year": 2019,
+      "cited_by_count": 1375,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://astro.theoj.org/article/11120.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.21105/astro.1306.2144",
+        "doi": "https://doi.org/10.21105/astro.1306.2144",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.21105/astro.1306.2144",
+        "pdf_url": "https://astro.theoj.org/article/11120.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210224606",
+          "display_name": "The Open Journal of Astrophysics",
+          "issn_l": "2565-6120",
+          "issn": [
+            "2565-6120"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/I157286207",
+          "host_organization_name": "National University of Ireland, Maynooth",
+          "host_organization_lineage": [
+            "https://openalex.org/I157286207"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Open Journal of Astrophysics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1886713477",
+        "doi": "https://doi.org/10.21105/astro.1306.2144",
+        "mag": "1886713477",
+        "arxiv": "https://arxiv.org/abs/1306.2144"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5107233901",
+            "display_name": "Farhan Feroz",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I241749",
+              "display_name": "University of Cambridge",
+              "ror": "https://ror.org/013meh722",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Farhan Feroz",
+          "raw_affiliation_strings": [
+            "University of Cambridge,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Cambridge,",
+              "institution_ids": [
+                "https://openalex.org/I241749"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5107395082",
+            "display_name": "M. Hobson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0384-0182",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0384-0182"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael P. Hobson",
+          "raw_affiliation_strings": [
+            "ASTROPHYSICS GROUP, CAVENDISH LABORATORY, JJ THOMSON AVENUE, CAMBRIDGE, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ASTROPHYSICS GROUP, CAVENDISH LABORATORY, JJ THOMSON AVENUE, CAMBRIDGE, UK",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018561836",
+            "display_name": "Ewan Cameron",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8842-3811",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8842-3811"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ewan Cameron",
+          "raw_affiliation_strings": [
+            "BIG DATA INSTITUTE, LI KA SHING CENTRE FOR HEALTH INFORMATION AND DISCOVERY, UNIVERSITY OF OXFORD, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "BIG DATA INSTITUTE, LI KA SHING CENTRE FOR HEALTH INFORMATION AND DISCOVERY, UNIVERSITY OF OXFORD, UK",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5006042857",
+            "display_name": "Anthony N. Pettitt",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4816-4595",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4816-4595"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I160993911",
+              "display_name": "Queensland University of Technology",
+              "ror": "https://ror.org/03pnv4752",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I160993911"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anthony N. Pettitt",
+          "raw_affiliation_strings": [
+            "SCHOOL OF MATHEMATICAL SCIENCES (STATISTICAL SCIENCE), QUEENSLAND UNIVERSITY OF TECHNOLOGY (QUT), BRISBANE, AUSTRALIA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "SCHOOL OF MATHEMATICAL SCIENCES (STATISTICAL SCIENCE), QUEENSLAND UNIVERSITY OF TECHNOLOGY (QUT), BRISBANE, AUSTRALIA",
+              "institution_ids": [
+                "https://openalex.org/I160993911"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2154483904",
+      "doi": "https://doi.org/10.48550/arxiv.0811.2435",
+      "display_name": "Stability structures, motivic Donaldson-Thomas invariants and cluster transformations",
+      "publication_year": 2008,
+      "cited_by_count": 1152,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/0811.2435",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:0811.2435",
+        "doi": "https://doi.org/10.48550/arxiv.0811.2435",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/0811.2435",
+        "pdf_url": "https://arxiv.org/pdf/0811.2435",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2154483904",
+        "doi": "https://doi.org/10.48550/arxiv.0811.2435",
+        "mag": "2154483904",
+        "arxiv": "https://arxiv.org/abs/0811.2435"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5018376358",
+            "display_name": "Maxim Kontsevich",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-0665-8982",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-0665-8982"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kontsevich, Maxim",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5108354427",
+            "display_name": "Yan Soibelman",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Soibelman, Yan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

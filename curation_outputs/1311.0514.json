@@ -1,0 +1,3428 @@
+[
+  {
+    "entry_id": "tp-mathew-meier-0-affineness-theorem",
+    "name": "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks",
+    "aliases": [
+      "Theorem 4.1 (Mathew-Meier)",
+      "Main Theorem of Affineness and Chromatic Homotopy Theory"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Derived Algebraic Geometry",
+      "Algebraic Topology",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55P43",
+      "14A30"
+    ],
+    "statement_summary": "Let X be a noetherian separated Deligne-Mumford stack equipped with a flat quasi-affine morphism X -> M_FG to the moduli stack of formal groups, and let X_top = (X, O^top) be an even periodic refinement. Then X_top is 0-affine: the global sections functor establishes a symmetric monoidal equivalence QCoh(X_top) ~ Mod(Gamma(X_top, O^top)).",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Proved via Schwede-Shipley theory, the Hopkins-Ravenel smash product theorem, and an arithmetic square argument gluing p-local results across all primes.",
+    "related_entries": [
+      "Equivalence of QCoh(M_ell) with Mod(TMF) and Mod(Tmf)",
+      "Hopkins-Ravenel Smash Product Theorem",
+      "Schwede-Shipley-Lurie Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Dennis Gaitsgory. Sheaves of categories and the notion of 1-affineness. Contemp. Math., 643:127\u2013225, 2015.",
+        "authors": "Dennis Gaitsgory",
+        "year": 2015,
+        "title": "Sheaves of categories and the notion of 1-affineness",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Douglas C. Ravenel. Nilpotence and periodicity in stable homotopy theory, volume 128 of Annals of Mathematics Studies. Princeton University Press, 1992.",
+        "authors": "Douglas C. Ravenel",
+        "year": 1992,
+        "title": "Nilpotence and periodicity in stable homotopy theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1379,
+        "y": 0.67,
+        "width": 0.7249,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.67,
+          "width": 0.7241,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.6852,
+          "width": 0.7249,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1379,
+          "y": 0.7003,
+          "width": 0.1884,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.1. Let X be a noetherian and separated Deligne-Mumford stack, equipped with a flat map X \u2192 MF G that is quasi-affine. Let X be an even periodic refinement of X. Then the derived stack X = (X, Otop) is 0-affine.",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.1379,
+            "y": 0.6706,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.6706,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-tmf-qcoh-equivalence-theorem",
+    "name": "Equivalence of QCoh(M_ell) with Mod(TMF) and Mod(Tmf)",
+    "aliases": [
+      "Theorem 7.2 (Mathew-Meier)",
+      "0-Affineness of M_ell and M_ell-bar"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Topological Modular Forms",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P43"
+    ],
+    "statement_summary": "The global sections functor establishes symmetric monoidal equivalences of infinity-categories QCoh(M_ell) ~ Mod(TMF) and QCoh(M_ell-bar) ~ Mod(Tmf) for the periodic and non-periodic compactified derived moduli stacks of elliptic curves.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Away from the prime 2, the TMF equivalence was originally proved in Meier's thesis [Mei12] (2012). The full integral results follow from Theorem 4.1 because M_ell -> M_FG is affine and M_ell-bar -> M_FG is quasi-affine.",
+    "related_entries": [
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks",
+      "Goerss-Hopkins-Miller-Lurie Theorem on TMF"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Lennart Meier. United elliptic homology. PhD thesis, University of Bonn, 2012.",
+        "authors": "Lennart Meier",
+        "year": 2012,
+        "title": "United elliptic homology",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Jacob Lurie. A survey of elliptic cohomology. In Algebraic topology, volume 4 of Abel Symp., pages 219\u2013277. Springer, Berlin, 2009.",
+        "authors": "Jacob Lurie",
+        "year": 2009,
+        "title": "A survey of elliptic cohomology",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 36,
+      "box": {
+        "x": 0.1379,
+        "y": 0.5391,
+        "width": 0.7264,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.5391,
+          "width": 0.7264,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5543,
+          "width": 0.2313,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1648,
+          "y": 0.5694,
+          "width": 0.6979,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5844,
+          "width": 0.3407,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.2. (1) The \u221e-category of TMF-modules is equivalent (via \u0393) to the \u221e-category of quasi-coherent sheaves on Mell. (2) The \u221e-category of Tmf-modules is equivalent (via \u0393) to the \u221e-category of quasi-coherent sheaves on the compactified derived stack Mell.",
+      "fields": {
+        "entry_type": {
+          "page_number": 36,
+          "box": {
+            "x": 0.4485,
+            "y": 0.6103,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4485,
+              "y": 0.6103,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 36,
+          "box": {
+            "x": 0.6465,
+            "y": 0.6103,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6465,
+              "y": 0.6103,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-serre-affineness-criterion",
+    "name": "Serre's Affineness Criterion",
+    "aliases": [
+      "Serre's Theorem on Cohomological Characterization of Affine Schemes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Algebraic Geometry",
+      "Sheaf Cohomology"
+    ],
+    "msc2020_codes": [
+      "14F06",
+      "14A15"
+    ],
+    "statement_summary": "Let X be a quasi-compact scheme. If the higher cohomologies H^i(X, F) vanish for all i >= 1 and every quasi-coherent sheaf F on X, then X is affine.",
+    "originators": [
+      "Jean-Pierre Serre"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Classical theorem in algebraic geometry; referenced in [Sta15, Tag 01XF].",
+    "related_entries": [
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "The Stacks Project Authors. Stacks Project. http://stacks.math.columbia.edu, 2015.",
+        "authors": "The Stacks Project Authors",
+        "year": 2015,
+        "title": "Stacks Project",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1379,
+        "y": 0.3794,
+        "width": 0.752,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.3794,
+          "width": 0.752,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1379,
+          "y": 0.3976,
+          "width": 0.5327,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem (Serre). Let X be a quasi-compact scheme. Suppose that the higher cohomologies {Hi (X, F)}i\u22651 vanish, for every quasi-coherent sheaf F \u2208 QCohab(X). Then X is affine.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1379,
+            "y": 0.3817,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.3817,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3685,
+            "y": 0.2982,
+            "width": 0.064,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.2982,
+              "width": 0.064,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "classical"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1379,
+            "y": 0.3811,
+            "width": 0.752,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.2759,
+              "y": 0.3811,
+              "width": 0.2415,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6099,
+              "y": 0.3811,
+              "width": 0.2801,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3976,
+              "width": 0.5327,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let X be a quasi-compact scheme. If the higher cohomologies H^i(X, F) vanish for all i >= 1 and every quasi-coherent sheaf F on X, then X is affine."
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6452,
+            "y": 0.418,
+            "width": 0.1505,
+            "height": 0.0196
+          },
+          "rects": [
+            {
+              "x": 0.6452,
+              "y": 0.418,
+              "width": 0.1505,
+              "height": 0.0196
+            }
+          ],
+          "target_text": "Classical theorem in algebraic geometry; referenced in [Sta15, Tag 01XF]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-quillen-formal-group-theorem",
+    "name": "Quillen's Theorem on Complex Bordism and the Lazard Ring",
+    "aliases": [
+      "Quillen's Theorem on MU"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Algebraic Topology",
+      "Chromatic Homotopy Theory",
+      "Formal Group Laws"
+    ],
+    "msc2020_codes": [
+      "55N22",
+      "14L05"
+    ],
+    "statement_summary": "The coefficient ring MU_* = MUP_0 of complex bordism is isomorphic to the Lazard ring L carrying the universal one-dimensional commutative formal group law, and the Hopf algebroid (MUP_0, MUP_0 MUP) is isomorphic to (L, W) presenting the moduli stack M_FG of formal groups.",
+    "originators": [
+      "Daniel Quillen"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Referenced in Adams [Ada74].",
+    "related_entries": [
+      "Landweber Exact Functor Theorem",
+      "Devinatz-Hopkins-Smith Nilpotence Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "J. F. Adams. Stable homotopy and generalised homology. University of Chicago Press, Chicago, Ill., 1974.",
+        "authors": "J. F. Adams",
+        "year": 1974,
+        "title": "Stable homotopy and generalised homology",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1379,
+        "y": 0.6403,
+        "width": 0.7251,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.7587,
+          "y": 0.6403,
+          "width": 0.1043,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.6555,
+          "width": 0.7188,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1379,
+          "y": 0.6705,
+          "width": 0.2606,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "A theorem of Quillen (see, e.g., [Ada74]) shows that MU\u2217 = MUP0 is isomorphic to the Lazard ring L, which carries the universal formal group law.",
+      "fields": {
+        "entry_id": {
+          "page_number": 4,
+          "box": {
+            "x": 0.341,
+            "y": 0.8367,
+            "width": 0.4083,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.6487,
+              "y": 0.8367,
+              "width": 0.1007,
+              "height": 0.0176
+            },
+            {
+              "x": 0.341,
+              "y": 0.8518,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "tp-quillen-formal-group-theorem"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4936,
+            "y": 0.2755,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4936,
+              "y": 0.2755,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "primary_field": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3728,
+            "y": 0.8971,
+            "width": 0.0724,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3728,
+              "y": 0.8971,
+              "width": 0.0724,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1681,
+            "y": 0.6009,
+            "width": 0.6941,
+            "height": 0.1023
+          },
+          "rects": [
+            {
+              "x": 0.5206,
+              "y": 0.6009,
+              "width": 0.3416,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1907,
+              "y": 0.6161,
+              "width": 0.0328,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2787,
+              "y": 0.6305,
+              "width": 0.0201,
+              "height": 0.0444
+            },
+            {
+              "x": 0.563,
+              "y": 0.6403,
+              "width": 0.191,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5261,
+              "y": 0.6555,
+              "width": 0.2569,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1681,
+              "y": 0.6705,
+              "width": 0.2305,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7324,
+              "y": 0.6705,
+              "width": 0.0721,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4359,
+              "y": 0.6836,
+              "width": 0.0617,
+              "height": 0.0196
+            }
+          ],
+          "target_text": "The coefficient ring MU_* = MUP_0 of complex bordism is isomorphic to the Lazard ring L carrying the universal one-dimensional commutative formal group law, and the Hopf algebroid (MUP_0, MUP_0 MUP) is isomorphic to (L, W) presenting the moduli stack M_FG of formal groups."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-landweber-exact-functor-theorem",
+    "name": "Landweber Exact Functor Theorem",
+    "aliases": [
+      "LEFT"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Formal Group Laws",
+      "Algebraic Topology"
+    ],
+    "msc2020_codes": [
+      "55N22",
+      "14L05"
+    ],
+    "statement_summary": "Gives a concrete algebraic criterion for a morphism phi: Spec R -> M_FG classifying a formal group over R to be flat, in which case pulling back the Z/2-graded quasi-coherent sheaf F_*(X) associated to MUP_*(X) defines an even periodic homology theory E_* with formal group classified by phi.",
+    "originators": [
+      "Peter S. Landweber"
+    ],
+    "year_formulated": 1976,
+    "resolution_details": "Proved by Landweber [Lan76] (1976).",
+    "related_entries": [
+      "Quillen's Theorem on Complex Bordism and the Lazard Ring",
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Peter S. Landweber. Homological properties of comodules over MU*(MU) and BP*(BP). Amer. J. Math., 98(3):591\u2013610, 1976.",
+        "authors": "Peter S. Landweber",
+        "year": 1976,
+        "title": "Homological properties of comodules over MU*(MU) and BP*(BP)",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1379,
+        "y": 0.4617,
+        "width": 0.7242,
+        "height": 0.0337
+      },
+      "rects": [
+        {
+          "x": 0.2426,
+          "y": 0.4617,
+          "width": 0.6195,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4768,
+          "width": 0.4475,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "For example, the Landweber exact functor theorem [Lan76] gives a concrete and often easily checked criterion for a map \u03c6: Spec R \u2192 MF G to be flat.",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3689,
+            "y": 0.4617,
+            "width": 0.2422,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3689,
+              "y": 0.4617,
+              "width": 0.2422,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "tp-landweber-exact-functor-theorem"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3689,
+            "y": 0.4617,
+            "width": 0.2422,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3689,
+              "y": 0.4617,
+              "width": 0.2422,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Landweber Exact Functor Theorem"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5487,
+            "y": 0.4617,
+            "width": 0.0624,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5487,
+              "y": 0.4617,
+              "width": 0.0624,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-topological-invariance-etale-site-e-infinity",
+    "name": "Topological Invariance of the \u00c9tale Site for E_infinity-Rings",
+    "aliases": [
+      "Theorem 2.12 (Mathew-Meier)",
+      "Lurie's \u00c9tale Lifting Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Derived Algebraic Geometry",
+      "Structured Ring Spectra",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P43",
+      "14A30"
+    ],
+    "statement_summary": "For any E_infinity-ring R, taking pi_0 induces an equivalence of infinity-categories between the infinity-category CAlg^{et}_{R/} of \u00e9tale E_infinity R-algebras and the discrete category Ring^{et}_{pi_0 R/} of \u00e9tale pi_0 R-algebras.",
+    "originators": [
+      "Jacob Lurie"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Proved in Lurie's Higher Algebra [Lur12, \u00a78.4]; lifted functorially to diagrams in Corollary 2.13 of Mathew-Meier.",
+    "related_entries": [
+      "Rognes's Theory of Faithful Galois Extensions of E_infinity-Rings"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Jacob Lurie. Higher algebra. 2012.",
+        "authors": "Jacob Lurie",
+        "year": 2012,
+        "title": "Higher algebra",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1379,
+        "y": 0.3668,
+        "width": 0.4389,
+        "height": 0.0616
+      },
+      "rects": [
+        {
+          "x": 0.1575,
+          "y": 0.3668,
+          "width": 0.3283,
+          "height": 0.0176
+        },
+        {
+          "x": 0.4232,
+          "y": 0.3837,
+          "width": 0.1287,
+          "height": 0.0233
+        },
+        {
+          "x": 0.5344,
+          "y": 0.3894,
+          "width": 0.0424,
+          "height": 0.0199
+        },
+        {
+          "x": 0.4601,
+          "y": 0.3954,
+          "width": 0.023,
+          "height": 0.0139
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4108,
+          "width": 0.221,
+          "height": 0.0176
+        },
+        {
+          "x": 0.3946,
+          "y": 0.4108,
+          "width": 0.1023,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Then we have an equivalence of \u221e-categories CAlget R/ \u03c00\u2243 Ringet \u03c00R/, with the (discrete) category of \u00e9tale \u03c00R-algebras.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2555,
+            "width": 0.297,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.2555,
+              "width": 0.2153,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3912,
+              "y": 0.2555,
+              "width": 0.0437,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topological Invariance of the \u00c9tale Site for E_infinity-Rings"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2784,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.2784,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-keel-mori-coarse-moduli-theorem",
+    "name": "Keel-Mori Coarse Moduli Space Theorem",
+    "aliases": [
+      "Keel-Mori Theorem",
+      "Theorem 2.19 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Algebraic Stacks",
+      "Moduli Theory"
+    ],
+    "msc2020_codes": [
+      "14A20",
+      "14D23"
+    ],
+    "statement_summary": "Every algebraic stack X locally of finite presentation over a base scheme S with finite inertia stack admits a coarse moduli space f: X -> Y where Y is an algebraic space (separated if X is separated), f is proper and quasi-finite, and formation of Y commutes with flat base change.",
+    "originators": [
+      "Se\u00e1n Keel",
+      "Shigefumi Mori"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Proved in Keel-Mori [KM97] (1997) and reformulated by Conrad [Con05] (2005).",
+    "related_entries": [
+      "Abramovich-Olsson-Vistoli Characterization of Tame Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Se\u00e1n Keel and Shigefumi Mori. Quotients by groupoids. Ann. of Math. (2), 145(1):193\u2013213, 1997.",
+        "authors": "Se\u00e1n Keel and Shigefumi Mori",
+        "year": 1997,
+        "title": "Quotients by groupoids",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Brian Conrad. Keel\u2013Mori theorem via stacks. preprint, 2005.",
+        "authors": "Brian Conrad",
+        "year": 2005,
+        "title": "Keel\u2013Mori theorem via stacks",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3252,
+        "width": 0.7249,
+        "height": 0.0335
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.3252,
+          "width": 0.7245,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3402,
+          "width": 0.6782,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Theorem 2.19. Let X be an algebraic stack locally of finite presentation over a base scheme S with finite inertia stack \u03c0: X \u00d7X\u00d7SX X \u2192 X. Then X has a coarse moduli space f : X \u2192 Y .",
+      "fields": {
+        "entry_id": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2871,
+            "width": 0.5441,
+            "height": 0.0707
+          },
+          "rects": [
+            {
+              "x": 0.404,
+              "y": 0.2871,
+              "width": 0.1107,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3258,
+              "width": 0.0798,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5767,
+              "y": 0.3402,
+              "width": 0.1053,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "tp-keel-mori-coarse-moduli-theorem"
+        },
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2871,
+            "width": 0.5881,
+            "height": 0.0707
+          },
+          "rects": [
+            {
+              "x": 0.404,
+              "y": 0.2871,
+              "width": 0.1107,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3258,
+              "width": 0.0798,
+              "height": 0.0164
+            },
+            {
+              "x": 0.5767,
+              "y": 0.3402,
+              "width": 0.1493,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Keel-Mori Coarse Moduli Space Theorem"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1379,
+            "y": 0.7667,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.7667,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3252,
+            "width": 0.7249,
+            "height": 0.0629
+          },
+          "rects": [
+            {
+              "x": 0.3558,
+              "y": 0.3252,
+              "width": 0.5066,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1375,
+              "y": 0.3402,
+              "width": 0.3184,
+              "height": 0.0185
+            },
+            {
+              "x": 0.5607,
+              "y": 0.3402,
+              "width": 0.255,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3553,
+              "width": 0.3796,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5789,
+              "y": 0.3553,
+              "width": 0.2049,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1646,
+              "y": 0.3705,
+              "width": 0.1982,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4109,
+              "y": 0.3705,
+              "width": 0.2347,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Every algebraic stack X locally of finite presentation over a base scheme S with finite inertia stack admits a coarse moduli space f: X -> Y where Y is an algebraic space (separated if X is separated), f is proper and quasi-finite, and formation of Y commutes with flat base change."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-abramovich-olsson-vistoli-tame-stacks",
+    "name": "Abramovich-Olsson-Vistoli Characterization of Tame Stacks",
+    "aliases": [
+      "Theorem 2.23 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Algebraic Stacks",
+      "Moduli Theory"
+    ],
+    "msc2020_codes": [
+      "14A20",
+      "14D23"
+    ],
+    "statement_summary": "An algebraic stack X (with finite inertia) is tame\u2014meaning pushforward to its coarse moduli space is exact on quasi-coherent sheaves\u2014if and only if for every geometric point Spec k -> X, the automorphism group scheme Aut_k(xi) is linearly reductive over Spec k.",
+    "originators": [
+      "Dan Abramovich",
+      "Martin Olsson",
+      "Angelo Vistoli"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved in [AOV08, Theorem 3.2] (2008). Implies that quasi-compact separated tame stacks have finite cohomological dimension (Proposition 2.27).",
+    "related_entries": [
+      "Keel-Mori Coarse Moduli Space Theorem",
+      "Cocontinuity of Global Sections for Tame Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Dan Abramovich, Martin Olsson, and Angelo Vistoli. Tame stacks in positive characteristic. Ann. Inst. Fourier (Grenoble), 58(4):1057\u20131091, 2008.",
+        "authors": "Dan Abramovich, Martin Olsson, and Angelo Vistoli",
+        "year": 2008,
+        "title": "Tame stacks in positive characteristic",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1379,
+        "y": 0.8343,
+        "width": 0.7245,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.8343,
+          "width": 0.7245,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.8494,
+          "width": 0.7243,
+          "height": 0.0199
+        },
+        {
+          "x": 0.1379,
+          "y": 0.8646,
+          "width": 0.2241,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 2.23 ([AOV08, Theorem 3.2] ). An algebraic stack X is tame if and only if for every geometric point Spec k \u2192 X and object \u03be \u2208 X(Spec k), the automorphism group scheme Autk (\u03be) is linearly reductive over Spec k.",
+      "fields": {
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8349,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.8349,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-schwede-shipley-lurie-morita-theorem",
+    "name": "Schwede-Shipley-Lurie Theorem",
+    "aliases": [
+      "Derived Morita Theory",
+      "Theorems 3.3 and 3.5 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Homotopy Theory",
+      "Higher Category Theory",
+      "Derived Algebraic Geometry"
+    ],
+    "msc2020_codes": [
+      "18N60",
+      "55P43"
+    ],
+    "statement_summary": "A presentable stable infinity-category C is equivalent to Mod(R) for an A_infinity-ring R if and only if it has a compact generator. In the symmetric monoidal setting, if the unit object 1 is a compact generator, then C is symmetric monoidally equivalent to Mod(End(1)) for the E_infinity-ring End(1).",
+    "originators": [
+      "Stefan Schwede",
+      "Brooke Shipley",
+      "Jacob Lurie"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Proved for stable model categories by Schwede-Shipley [SS03] (2003) and reformulated for stable infinity-categories by Lurie [Lur12, Theorem 8.1.2.1 and Prop. 8.1.2.7].",
+    "related_entries": [
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Stefan Schwede and Brooke Shipley. Stable model categories are categories of modules. Topology, 42(1):103\u2013153, 2003.",
+        "authors": "Stefan Schwede and Brooke Shipley",
+        "year": 2003,
+        "title": "Stable model categories are categories of modules",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jacob Lurie. Higher algebra. 2012.",
+        "authors": "Jacob Lurie",
+        "year": 2012,
+        "title": "Higher algebra",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1379,
+        "y": 0.1599,
+        "width": 0.6961,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.1599,
+          "width": 0.6961,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.175,
+          "width": 0.6266,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 3.3 (Schwede-Shipley; Lurie). A presentable, stable \u221e-category C is equivalent to the \u221e-category of modules over an A\u221e-ring if and only if it has a compact generator X \u2208 C",
+      "fields": {
+        "name": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2481,
+            "y": 0.1599,
+            "width": 0.1888,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2481,
+              "y": 0.1599,
+              "width": 0.1888,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Schwede-Shipley-Lurie Theorem"
+        },
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.1379,
+            "y": 0.1605,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.1605,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-0-affineness-quasi-affine-schemes",
+    "name": "0-Affineness of Even Periodic Derived Schemes with Ample Line Bundle",
+    "aliases": [
+      "Corollary 3.25 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Derived Algebraic Geometry",
+      "Algebraic Topology",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "14A30",
+      "55P43"
+    ],
+    "statement_summary": "For an even periodic quasi-compact separated derived scheme X such that pi_k O^top_X is an ample O_X-module for some k (in particular, for any quasi-affine scheme X), the global sections functor establishes an equivalence QCoh(X) ~ Mod(Gamma(X, O^top_X)).",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier",
+      "Jacob Lurie"
+    ],
+    "year_formulated": 2011,
+    "resolution_details": "In the quasi-affine case, already proved in Lurie [Lur11b, Propositions 2.4.4 and 2.4.8] for connective spectral Deligne-Mumford stacks.",
+    "related_entries": [
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Jacob Lurie. DAG VIII: Quasi-coherent sheaves and Tannaka duality theorems. 2011.",
+        "authors": "Jacob Lurie",
+        "year": 2011,
+        "title": "DAG VIII: Quasi-coherent sheaves and Tannaka duality theorems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 24,
+      "box": {
+        "x": 0.1379,
+        "y": 0.6139,
+        "width": 0.7244,
+        "height": 0.0818
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.6139,
+          "width": 0.7244,
+          "height": 0.0209
+        },
+        {
+          "x": 0.3677,
+          "y": 0.6242,
+          "width": 0.016,
+          "height": 0.0131
+        },
+        {
+          "x": 0.1379,
+          "y": 0.6304,
+          "width": 0.7061,
+          "height": 0.0209
+        },
+        {
+          "x": 0.2895,
+          "y": 0.6407,
+          "width": 0.016,
+          "height": 0.0131
+        },
+        {
+          "x": 0.402,
+          "y": 0.6534,
+          "width": 0.2043,
+          "height": 0.0207
+        },
+        {
+          "x": 0.5807,
+          "y": 0.6636,
+          "width": 0.016,
+          "height": 0.0131
+        },
+        {
+          "x": 0.1379,
+          "y": 0.678,
+          "width": 0.1331,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Corollary 3.25. Let X = (X, O top X ) be an even periodic, quasi-compact and separated derived scheme X. Assume that \u03c0kO top X is an ample OX-module for some k \u2208 Z. Then the global sections functor \u0393: QCoh(X) \u2192 Mod(\u0393(X, O top X )) is an equivalence.",
+      "fields": {
+        "primary_field": {
+          "page_number": 24,
+          "box": {
+            "x": 0.6822,
+            "y": 0.5206,
+            "width": 0.0683,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6822,
+              "y": 0.5206,
+              "width": 0.0683,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        },
+        "statement_summary": {
+          "page_number": 24,
+          "box": {
+            "x": 0.2259,
+            "y": 0.6171,
+            "width": 0.6363,
+            "height": 0.057
+          },
+          "rects": [
+            {
+              "x": 0.4185,
+              "y": 0.6171,
+              "width": 0.4438,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2259,
+              "y": 0.6304,
+              "width": 0.3466,
+              "height": 0.0209
+            },
+            {
+              "x": 0.6522,
+              "y": 0.6336,
+              "width": 0.1918,
+              "height": 0.0176
+            },
+            {
+              "x": 0.402,
+              "y": 0.6534,
+              "width": 0.2043,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "For an even periodic quasi-compact separated derived scheme X such that pi_k O^top_X is an ample O_X-module for some k (in particular, for any quasi-affine scheme X), the global sections functor establishes an equivalence QCoh(X) ~ Mod(Gamma(X, O^top_X))."
+        },
+        "resolution_details": {
+          "page_number": 24,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8367,
+            "width": 0.7242,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.2557,
+              "y": 0.8367,
+              "width": 0.1744,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5667,
+              "y": 0.8367,
+              "width": 0.0588,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6773,
+              "y": 0.8367,
+              "width": 0.1848,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.8518,
+              "width": 0.4781,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "In the quasi-affine case, already proved in Lurie [Lur11b, Propositions 2.4.4 and 2.4.8] for connective spectral Deligne-Mumford stacks."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-devinatz-hopkins-smith-nilpotence-theorem",
+    "name": "Devinatz-Hopkins-Smith Nilpotence Theorem",
+    "aliases": [
+      "Nilpotence Theorem",
+      "Theorem 4.3 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Stable Homotopy Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55Q10",
+      "55P42"
+    ],
+    "statement_summary": "(1) An element alpha in pi_* R of a ring spectrum R mapping to zero in MU_*(R) is nilpotent. (2) A self-map f: Sigma^k X -> X of a finite spectrum is nilpotent if and only if MU_*(f) is nilpotent.",
+    "originators": [
+      "Ethan S. Devinatz",
+      "Michael J. Hopkins",
+      "Jeffrey H. Smith"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Proved in Devinatz-Hopkins-Smith [DHS88] (1988).",
+    "related_entries": [
+      "Hopkins-Smith Thick Subcategory Theorem",
+      "Hopkins-Ravenel Smash Product Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Ethan S. Devinatz, Michael J. Hopkins, and Jeffrey H. Smith. Nilpotence and stable homotopy theory. I. Ann. of Math. (2), 128(2):207\u2013241, 1988.",
+        "authors": "Ethan S. Devinatz, Michael J. Hopkins, and Jeffrey H. Smith",
+        "year": 1988,
+        "title": "Nilpotence and stable homotopy theory. I",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1379,
+        "y": 0.1432,
+        "width": 0.7247,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.1432,
+          "width": 0.7247,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1946,
+          "y": 0.1583,
+          "width": 0.6127,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.3 (Nilpotence theorem; [DHS88]). (1) Let R be a (not necessarily structured) ring spectrum and let \u03b1 \u2208 \u03c0\u2217R. Suppose \u03b1 maps to zero in MU\u2217(R). Then \u03b1 is nilpotent.",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1379,
+            "y": 0.1438,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.1438,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "primary_field": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3759,
+            "y": 0.2432,
+            "width": 0.0724,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3759,
+              "y": 0.2432,
+              "width": 0.0724,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1648,
+            "y": 0.1432,
+            "width": 0.6978,
+            "height": 0.0479
+          },
+          "rects": [
+            {
+              "x": 0.5087,
+              "y": 0.1432,
+              "width": 0.115,
+              "height": 0.0176
+            },
+            {
+              "x": 0.8271,
+              "y": 0.1432,
+              "width": 0.0354,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5103,
+              "y": 0.1583,
+              "width": 0.297,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1648,
+              "y": 0.1735,
+              "width": 0.3994,
+              "height": 0.0176
+            },
+            {
+              "x": 0.6059,
+              "y": 0.1735,
+              "width": 0.2562,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "(1) An element alpha in pi_* R of a ring spectrum R mapping to zero in MU_*(R) is nilpotent. (2) A self-map f: Sigma^k X -> X of a finite spectrum is nilpotent if and only if MU_*(f) is nilpotent."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-hopkins-smith-thick-subcategory-theorem",
+    "name": "Hopkins-Smith Thick Subcategory Theorem",
+    "aliases": [
+      "Thick Subcategory Theorem",
+      "Theorem 4.4 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Stable Homotopy Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55Q10"
+    ],
+    "statement_summary": "The thick subcategories of the infinity-category Sp^omega_{(p)} of finite p-local spectra are in natural bijection with the reduced closed substacks of (M_FG)_{(p)} of finite presentation. In particular, any thick subcategory containing a spectrum with nontrivial rational homology is all of Sp^omega_{(p)}.",
+    "originators": [
+      "Michael J. Hopkins",
+      "Jeffrey H. Smith"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Proved in Hopkins-Smith [HS98] (1998).",
+    "related_entries": [
+      "Devinatz-Hopkins-Smith Nilpotence Theorem",
+      "Hopkins-Ravenel Smash Product Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Michael J. Hopkins and Jeffrey H. Smith. Nilpotence and stable homotopy theory. II. Ann. of Math. (2), 148(1):1\u201349, 1998.",
+        "authors": "Michael J. Hopkins and Jeffrey H. Smith",
+        "year": 1998,
+        "title": "Nilpotence and stable homotopy theory. II",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1379,
+        "y": 0.3104,
+        "width": 0.725,
+        "height": 0.0376
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.3104,
+          "width": 0.725,
+          "height": 0.0203
+        },
+        {
+          "x": 0.7336,
+          "y": 0.3191,
+          "width": 0.0234,
+          "height": 0.0139
+        },
+        {
+          "x": 0.1379,
+          "y": 0.3291,
+          "width": 0.5545,
+          "height": 0.019
+        }
+      ],
+      "target_text": "Theorem 4.4 (Thick subcategory theorem; [HS98]). The thick subcategories of Sp\u03c9 (p) are in natural bijection with the reduced, closed substacks of (MF G)(p) of finite presentation.",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1379,
+            "y": 0.3137,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.3137,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "primary_field": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3759,
+            "y": 0.2432,
+            "width": 0.0724,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3759,
+              "y": 0.2432,
+              "width": 0.0724,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2736,
+            "width": 0.725,
+            "height": 0.0881
+          },
+          "rects": [
+            {
+              "x": 0.2801,
+              "y": 0.2736,
+              "width": 0.4643,
+              "height": 0.0203
+            },
+            {
+              "x": 0.5261,
+              "y": 0.3104,
+              "width": 0.3368,
+              "height": 0.0203
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3291,
+              "width": 0.3272,
+              "height": 0.0176
+            },
+            {
+              "x": 0.534,
+              "y": 0.3291,
+              "width": 0.3286,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3032,
+              "y": 0.3441,
+              "width": 0.3296,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "The thick subcategories of the infinity-category Sp^omega_{(p)} of finite p-local spectra are in natural bijection with the reduced closed substacks of (M_FG)_{(p)} of finite presentation. In particular, any thick subcategory containing a spectrum with nontrivial rational homology is all of Sp^omega_{(p)}."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-hopkins-ravenel-smash-product-theorem",
+    "name": "Hopkins-Ravenel Smash Product Theorem",
+    "aliases": [
+      "Smash Product Theorem",
+      "Theorem 4.5 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Bousfield Localization",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55P60"
+    ],
+    "statement_summary": "The Morava E_n-localization functor L_n: Sp -> Sp commutes with homotopy colimits, so that for every spectrum X, the natural map X smash L_n S^0 -> L_n X is an equivalence.",
+    "originators": [
+      "Michael J. Hopkins",
+      "Douglas C. Ravenel"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Proved in Ravenel [Rav92] (1992). Implies that the E_n-local Adams-Novikov spectral sequence has a uniform horizontal vanishing line (Theorem 4.6) and that E_n generates L_n Sp as a thick tensor-ideal (Corollary 4.8).",
+    "related_entries": [
+      "Constancy of the Morava E-Theory Cobar Pro-Spectrum",
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Douglas C. Ravenel. Nilpotence and periodicity in stable homotopy theory, volume 128 of Annals of Mathematics Studies. Princeton University Press, 1992.",
+        "authors": "Douglas C. Ravenel",
+        "year": 1992,
+        "title": "Nilpotence and periodicity in stable homotopy theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Mark Hovey and Neil P. Strickland. Morava K-theories and localisation. Mem. Amer. Math. Soc., 139(666):viii+100, 1999.",
+        "authors": "Mark Hovey and Neil P. Strickland",
+        "year": 1999,
+        "title": "Morava K-theories and localisation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1379,
+        "y": 0.4356,
+        "width": 0.7187,
+        "height": 0.0735
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.4356,
+          "width": 0.7187,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4508,
+          "width": 0.5468,
+          "height": 0.0176
+        },
+        {
+          "x": 0.4285,
+          "y": 0.4687,
+          "width": 0.143,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4915,
+          "width": 0.1307,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.5 (Smash product theorem; [Rav92]). The En-localization functor Ln : Sp \u2192 Sp commutes with homotopy colimits, so that for any spectrum X, the natural map X \u2297 LnS 0 \u2192 LnX, is an equivalence.",
+      "fields": {
+        "entry_id": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2203,
+            "y": 0.1217,
+            "width": 0.304,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2203,
+              "y": 0.1217,
+              "width": 0.304,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "tp-hopkins-ravenel-smash-product-theorem"
+        },
+        "name": {
+          "page_number": 26,
+          "box": {
+            "x": 0.2203,
+            "y": 0.1217,
+            "width": 0.304,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2203,
+              "y": 0.1217,
+              "width": 0.304,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Hopkins-Ravenel Smash Product Theorem"
+        },
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.4552,
+            "y": 0.1217,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4552,
+              "y": 0.1217,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "primary_field": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3759,
+            "y": 0.2432,
+            "width": 0.0724,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3759,
+              "y": 0.2432,
+              "width": 0.0724,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        },
+        "statement_summary": {
+          "page_number": 26,
+          "box": {
+            "x": 0.1379,
+            "y": 0.4356,
+            "width": 0.7187,
+            "height": 0.0735
+          },
+          "rects": [
+            {
+              "x": 0.2499,
+              "y": 0.4356,
+              "width": 0.0591,
+              "height": 0.0176
+            },
+            {
+              "x": 0.514,
+              "y": 0.4356,
+              "width": 0.3426,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1379,
+              "y": 0.4508,
+              "width": 0.5468,
+              "height": 0.0176
+            },
+            {
+              "x": 0.494,
+              "y": 0.4687,
+              "width": 0.013,
+              "height": 0.0139
+            },
+            {
+              "x": 0.1379,
+              "y": 0.4915,
+              "width": 0.1307,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "The Morava E_n-localization functor L_n: Sp -> Sp commutes with homotopy colimits, so that for every spectrum X, the natural map X smash L_n S^0 -> L_n X is an equivalence."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-morava-e-theory-cobar-constancy",
+    "name": "Constancy of the Morava E-Theory Cobar Pro-Spectrum",
+    "aliases": [
+      "Theorem 4.7 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Pro-Spectra",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55P60"
+    ],
+    "statement_summary": "The pro-spectrum associated to the Tot-tower of the cobar construction E_n^{tensor (bullet+1)} on Morava E-theory E_n is constant with value the E_n-local sphere L_n S^0.",
+    "originators": [
+      "Michael J. Hopkins",
+      "Douglas C. Ravenel"
+    ],
+    "year_formulated": 1992,
+    "resolution_details": "Follows from the uniform horizontal vanishing line in the L_n-local Adams-Novikov spectral sequence (Theorem 4.6) and Bousfield's constancy criterion; exposed in [Rav92, Ch. 8] and [Lur10, Lectures 30\u201331].",
+    "related_entries": [
+      "Hopkins-Ravenel Smash Product Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Douglas C. Ravenel. Nilpotence and periodicity in stable homotopy theory, volume 128 of Annals of Mathematics Studies. Princeton University Press, 1992.",
+        "authors": "Douglas C. Ravenel",
+        "year": 1992,
+        "title": "Nilpotence and periodicity in stable homotopy theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jacob Lurie. Chromatic homotopy theory, 2010. Course notes.",
+        "authors": "Jacob Lurie",
+        "year": 2010,
+        "title": "Chromatic homotopy theory",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1379,
+        "y": 0.1314,
+        "width": 0.7243,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.1314,
+          "width": 0.7243,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1379,
+          "y": 0.1447,
+          "width": 0.1862,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "Theorem 4.7 (Hopkins-Ravenel). The pro-spectrum associated to the cobar construction on En is constant with value LnS 0 .",
+      "fields": {
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2344,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.2344,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 27,
+          "box": {
+            "x": 0.3663,
+            "y": 0.1739,
+            "width": 0.1562,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3663,
+              "y": 0.1739,
+              "width": 0.1562,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Follows from the uniform horizontal vanishing line in the L_n-local Adams-Novikov spectral sequence (Theorem 4.6) and Bousfield's constancy criterion; exposed in [Rav92, Ch. 8] and [Lur10, Lectures 30\u201331]."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-chromatic-global-sections-cocontinuity",
+    "name": "Cocontinuity of Global Sections for Tame Derived Stacks",
+    "aliases": [
+      "Theorem 4.14 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Derived Algebraic Geometry",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55P43",
+      "14A30"
+    ],
+    "statement_summary": "For a noetherian separated Deligne-Mumford stack X with a flat tame morphism X -> M_FG and an even periodic refinement X_top, the global sections functor Gamma: QCoh(X_top) -> Mod(Gamma(X_top, O^top)) commutes with arbitrary homotopy colimits.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Proved by combining the p-local cocontinuity (Proposition 4.11) with a finite-N localization lemma (Lemma 4.15) and an arithmetic square induction (Lemma 4.16).",
+    "related_entries": [
+      "Mathew-Meier 0-Affineness Theorem for Chromatic Derived Stacks",
+      "Vanishing of Tate Spectra for Tame Derived Stacks"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1379,
+        "y": 0.2826,
+        "width": 0.7249,
+        "height": 0.0822
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.2826,
+          "width": 0.7248,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.2977,
+          "width": 0.7248,
+          "height": 0.0185
+        },
+        {
+          "x": 0.1379,
+          "y": 0.3129,
+          "width": 0.1198,
+          "height": 0.0176
+        },
+        {
+          "x": 0.402,
+          "y": 0.3263,
+          "width": 0.2178,
+          "height": 0.02
+        },
+        {
+          "x": 0.1379,
+          "y": 0.3471,
+          "width": 0.2509,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.14. Let X be a noetherian and separated Deligne-Mumford stack, equipped with a flat map X \u2192 MF G. Let X be an even periodic refinement of X. Then, if X \u2192 MF G is tame, the global sections functor \u0393: QCoh(X) \u2192 Mod(\u0393(X, O top)) commutes with homotopy colimits.",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2832,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.2832,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 29,
+          "box": {
+            "x": 0.575,
+            "y": 0.3738,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.575,
+              "y": 0.3738,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1379,
+            "y": 0.2826,
+            "width": 0.7249,
+            "height": 0.0822
+          },
+          "rects": [
+            {
+              "x": 0.3373,
+              "y": 0.2826,
+              "width": 0.5254,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2922,
+              "y": 0.2977,
+              "width": 0.3712,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7438,
+              "y": 0.2977,
+              "width": 0.119,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3129,
+              "width": 0.1198,
+              "height": 0.0176
+            },
+            {
+              "x": 0.402,
+              "y": 0.3263,
+              "width": 0.2178,
+              "height": 0.02
+            },
+            {
+              "x": 0.1379,
+              "y": 0.3471,
+              "width": 0.2509,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For a noetherian separated Deligne-Mumford stack X with a flat tame morphism X -> M_FG and an even periodic refinement X_top, the global sections functor Gamma: QCoh(X_top) -> Mod(Gamma(X_top, O^top)) commutes with arbitrary homotopy colimits."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-rognes-galois-extensions-theory",
+    "name": "Rognes's Theory of Faithful Galois Extensions of E_infinity-Rings",
+    "aliases": [
+      "Spectral Galois Theory",
+      "Rognes Galois Extensions"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Structured Ring Spectra",
+      "Algebraic Topology",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P43",
+      "55N99"
+    ],
+    "statement_summary": "Generalizes \u00e9tale Galois extensions of commutative rings to E_infinity-ring spectra: for a finite group G acting on B with A = B^{hG}, A -> B is a G-Galois extension if B smash_A B -> prod_G B is an equivalence, and faithful if A and B have the same Bousfield class of A-modules. Encompasses non-\u00e9tale examples such as KO -> KU.",
+    "originators": [
+      "John Rognes"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Developed in Rognes's AMS Memoir [Rog08] (2008). For faithful Galois extensions, the Tate spectrum B^{tG} vanishes.",
+    "related_entries": [
+      "Faithful Galois Extensions from 0-Affine Galois Covers",
+      "Wood's Theorem"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "John Rognes. Galois extensions of structured ring spectra. Stably dualizable groups. Mem. Amer. Math. Soc., 192(898):viii+137, 2008.",
+        "authors": "John Rognes",
+        "year": 2008,
+        "title": "Galois extensions of structured ring spectra. Stably dualizable groups",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 30,
+      "box": {
+        "x": 0.1379,
+        "y": 0.7008,
+        "width": 0.7128,
+        "height": 0.0796
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.7008,
+          "width": 0.7128,
+          "height": 0.0176
+        },
+        {
+          "x": 0.5171,
+          "y": 0.7135,
+          "width": 0.0273,
+          "height": 0.0444
+        },
+        {
+          "x": 0.4326,
+          "y": 0.7258,
+          "width": 0.1348,
+          "height": 0.0185
+        },
+        {
+          "x": 0.5148,
+          "y": 0.7436,
+          "width": 0.0322,
+          "height": 0.0139
+        },
+        {
+          "x": 0.1379,
+          "y": 0.7618,
+          "width": 0.5159,
+          "height": 0.0185
+        }
+      ],
+      "target_text": "Definition 5.1 ([Rog08]). A \u2192 B is said to be a G-Galois extension if the map of E\u221e-A-algebras B \u2297A B \u2192 Y g\u2208G B, which informally is given by b1 \u2297 b2 7\u2192 {b1 \u00b7 g(b2)}g\u2208G, is an equivalence.",
+      "fields": {
+        "entry_type": {
+          "page_number": 30,
+          "box": {
+            "x": 0.4291,
+            "y": 0.5718,
+            "width": 0.0687,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4291,
+              "y": 0.5718,
+              "width": 0.0687,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        },
+        "primary_field": {
+          "page_number": 30,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8641,
+            "width": 0.0756,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.8641,
+              "width": 0.0756,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Topology & Geometry"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-wood-theorem",
+    "name": "Wood's Theorem",
+    "aliases": [
+      "Theorem 5.7 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "K-Theory",
+      "Stable Homotopy Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N15",
+      "55P42"
+    ],
+    "statement_summary": "There is an equivalence of spectra KO smash Sigma^{-2} CP^2 ~ KU, relating real and complex topological K-theory via the cofiber of eta.",
+    "originators": [
+      "R. Wood"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Used in Rognes [Rog08, Ch. 5] to show KO -> KU is a faithful Z/2-Galois extension; a proof also appears in Mathew [Mat16b].",
+    "related_entries": [
+      "Rognes's Theory of Faithful Galois Extensions of E_infinity-Rings"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "John Rognes. Galois extensions of structured ring spectra. Stably dualizable groups. Mem. Amer. Math. Soc., 192(898):viii+137, 2008.",
+        "authors": "John Rognes",
+        "year": 2008,
+        "title": "Galois extensions of structured ring spectra. Stably dualizable groups",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "Akhil Mathew. The homology of tmf. Homology, Homotopy, and Applications, 18(2):1\u201329, 2016.",
+        "authors": "Akhil Mathew",
+        "year": 2016,
+        "title": "The homology of tmf",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1379,
+        "y": 0.8384,
+        "width": 0.5896,
+        "height": 0.0204
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.8384,
+          "width": 0.5896,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "Theorem 5.7 (Wood). There is an equivalence of spectra KO \u2297 \u03a3 \u22122CP2 \u2243 KU.",
+      "fields": {
+        "entry_type": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8419,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.8419,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-0-affine-galois-cover-theorem",
+    "name": "Faithful Galois Extensions from 0-Affine Galois Covers",
+    "aliases": [
+      "Theorem 5.8 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Spectral Galois Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P43",
+      "55P42"
+    ],
+    "statement_summary": "Let G be a finite group acting on a Deligne-Mumford stack X with quotient Y = X/G equipped with a flat map Y -> M_FG. If Y admits a 0-affine even periodic refinement Y_top and X_top is the induced refinement of X, then Gamma(X_top, O^top) is a faithful G-Galois extension of Gamma(Y_top, O^top) = Gamma(X_top, O^top)^{hG}, and its Tate spectrum vanishes.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Proved using symmetric monoidality of global sections and faithful flatness of pullback on quasi-coherent sheaves.",
+    "related_entries": [
+      "Rognes's Theory of Faithful Galois Extensions of E_infinity-Rings",
+      "Faithful Galois Extensions of TMF with Level Structure",
+      "Faithful (Z/nZ)^x-Galois Extension Tmf_0(n) -> Tmf_1(n)"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.1379,
+        "y": 0.1186,
+        "width": 0.6998,
+        "height": 0.0415
+      },
+      "rects": [
+        {
+          "x": 0.3958,
+          "y": 0.1186,
+          "width": 0.442,
+          "height": 0.0209
+        },
+        {
+          "x": 0.4859,
+          "y": 0.1289,
+          "width": 0.016,
+          "height": 0.0131
+        },
+        {
+          "x": 0.812,
+          "y": 0.1289,
+          "width": 0.0175,
+          "height": 0.0131
+        },
+        {
+          "x": 0.1379,
+          "y": 0.1368,
+          "width": 0.6396,
+          "height": 0.0209
+        },
+        {
+          "x": 0.1863,
+          "y": 0.1469,
+          "width": 0.016,
+          "height": 0.0131
+        },
+        {
+          "x": 0.6356,
+          "y": 0.1469,
+          "width": 0.016,
+          "height": 0.0131
+        }
+      ],
+      "target_text": "Then \u0393(X, O top X ) is a faithful G-Galois extension of \u0393(Y, O top Y ) = \u0393(X, O top X ) hG. In particular, the Tate spectrum of G acting on \u0393(X, O top X ) is contractible.",
+      "fields": {
+        "entry_type": {
+          "page_number": 32,
+          "box": {
+            "x": 0.1379,
+            "y": 0.0922,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.0922,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 32,
+          "box": {
+            "x": 0.1379,
+            "y": 0.0915,
+            "width": 0.7244,
+            "height": 0.0661
+          },
+          "rects": [
+            {
+              "x": 0.2565,
+              "y": 0.0915,
+              "width": 0.6057,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.1067,
+              "width": 0.1105,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3218,
+              "y": 0.1067,
+              "width": 0.1005,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4705,
+              "y": 0.1067,
+              "width": 0.3909,
+              "height": 0.0185
+            },
+            {
+              "x": 0.1379,
+              "y": 0.1186,
+              "width": 0.6998,
+              "height": 0.0209
+            },
+            {
+              "x": 0.1379,
+              "y": 0.1368,
+              "width": 0.1049,
+              "height": 0.0209
+            },
+            {
+              "x": 0.3444,
+              "y": 0.14,
+              "width": 0.1342,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Let G be a finite group acting on a Deligne-Mumford stack X with quotient Y = X/G equipped with a flat map Y -> M_FG. If Y admits a 0-affine even periodic refinement Y_top and X_top is the induced refinement of X, then Gamma(X_top, O^top) is a faithful G-Galois extension of Gamma(Y_top, O^top) = Gamma(X_top, O^top)^{hG}, and its Tate spectrum vanishes."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-tame-stack-tate-vanishing-theorem",
+    "name": "Vanishing of Tate Spectra for Tame Derived Stacks",
+    "aliases": [
+      "Theorem 5.10 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Chromatic Homotopy Theory",
+      "Equivariant Homotopy Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55P42",
+      "55P91"
+    ],
+    "statement_summary": "Let X be a noetherian separated Deligne-Mumford stack with a flat tame map X -> M_FG, and let q: Y -> X be a G-torsor for a finite group G. For an even periodic refinement X_top and any quasi-coherent sheaf F in QCoh(X_top), the Tate spectrum (Gamma(Y_top, q^* F))^{tG} is contractible.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Proved using Galois descent and cocontinuity of global sections (Theorem 4.14).",
+    "related_entries": [
+      "Cocontinuity of Global Sections for Tame Derived Stacks",
+      "Vanishing of the Tate Spectrum Tmf(n)^{t GL_2(Z/nZ)}"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 33,
+      "box": {
+        "x": 0.2205,
+        "y": 0.2352,
+        "width": 0.3505,
+        "height": 0.0423
+      },
+      "rects": [
+        {
+          "x": 0.2205,
+          "y": 0.2352,
+          "width": 0.2769,
+          "height": 0.0176
+        },
+        {
+          "x": 0.4291,
+          "y": 0.257,
+          "width": 0.1418,
+          "height": 0.0205
+        }
+      ],
+      "target_text": "Then, for any F \u2208 QCoh(X), we have (\u0393(Y, q\u2217F))tG \u2243 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 33,
+          "box": {
+            "x": 0.6746,
+            "y": 0.4652,
+            "width": 0.0701,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6746,
+              "y": 0.4652,
+              "width": 0.0701,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 33,
+          "box": {
+            "x": 0.1379,
+            "y": 0.1715,
+            "width": 0.7248,
+            "height": 0.1059
+          },
+          "rects": [
+            {
+              "x": 0.2665,
+              "y": 0.1715,
+              "width": 0.4476,
+              "height": 0.0176
+            },
+            {
+              "x": 0.7801,
+              "y": 0.1715,
+              "width": 0.0826,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1379,
+              "y": 0.1867,
+              "width": 0.0561,
+              "height": 0.0176
+            },
+            {
+              "x": 0.302,
+              "y": 0.1867,
+              "width": 0.4039,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1575,
+              "y": 0.2015,
+              "width": 0.6045,
+              "height": 0.0207
+            },
+            {
+              "x": 0.5457,
+              "y": 0.22,
+              "width": 0.2569,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2675,
+              "y": 0.2352,
+              "width": 0.1682,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4291,
+              "y": 0.257,
+              "width": 0.1067,
+              "height": 0.0205
+            }
+          ],
+          "target_text": "Let X be a noetherian separated Deligne-Mumford stack with a flat tame map X -> M_FG, and let q: Y -> X be a G-torsor for a finite group G. For an even periodic refinement X_top and any quasi-coherent sheaf F in QCoh(X_top), the Tate spectrum (Gamma(Y_top, q^* F))^{tG} is contractible."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-goerss-hopkins-miller-lurie-tmf-theorem",
+    "name": "Goerss-Hopkins-Miller-Lurie Theorem on TMF",
+    "aliases": [
+      "Theorem 7.1 (Mathew-Meier)",
+      "Existence of the Derived Moduli Stack of Elliptic Curves"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Topological Modular Forms",
+      "Derived Algebraic Geometry",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P43"
+    ],
+    "statement_summary": "The compactified moduli stack M_ell-bar of stable 1-pointed genus-one curves (with its flat morphism M_ell-bar -> M_FG) admits an even periodic refinement to a derived stack (M_ell-bar, O^top), whose global sections define Tmf (and TMF over the smooth locus M_ell).",
+    "originators": [
+      "Paul G. Goerss",
+      "Michael J. Hopkins",
+      "Haynes Miller",
+      "Jacob Lurie"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Construction detailed in Behrens [Beh11] and sketched in Lurie [Lur09b]; obstruction theory developed by Goerss-Hopkins [GH04].",
+    "related_entries": [
+      "Equivalence of QCoh(M_ell) with Mod(TMF) and Mod(Tmf)",
+      "Goerss-Hopkins and Hill-Lawson Theorem on Tmf(n)"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "P. G. Goerss and M. J. Hopkins. Moduli spaces of commutative ring spectra. London Math. Soc. Lecture Note Ser., 315:151\u2013200, 2004.",
+        "authors": "P. G. Goerss and M. J. Hopkins",
+        "year": 2004,
+        "title": "Moduli spaces of commutative ring spectra",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Jacob Lurie. A survey of elliptic cohomology. Abel Symp., 4:219\u2013277, 2009.",
+        "authors": "Jacob Lurie",
+        "year": 2009,
+        "title": "A survey of elliptic cohomology",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Mark Behrens. Notes on the construction of tmf. 2011.",
+        "authors": "Mark Behrens",
+        "year": 2011,
+        "title": "Notes on the construction of tmf",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1379,
+        "y": 0.617,
+        "width": 0.7242,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.617,
+          "width": 0.7242,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1379,
+          "y": 0.6321,
+          "width": 0.299,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.1 (Goerss-Hopkins-Miller, Lurie). The stack Mell (together with the map Mell \u2192 MF G) admits an even periodic refinement Mell.",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.1379,
+            "y": 0.6176,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.6176,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-tmf-level-structure-galois-theorem",
+    "name": "Faithful Galois Extensions of TMF with Level Structure",
+    "aliases": [
+      "Theorem 7.6 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Topological Modular Forms",
+      "Spectral Galois Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P43"
+    ],
+    "statement_summary": "For every positive integer n, TMF[1/n] -> TMF(n) is a faithful GL_2(Z/nZ)-Galois extension of E_infinity-ring spectra, and TMF_0(n) -> TMF_1(n) is a faithful (Z/nZ)^x-Galois extension. In particular, the Tate spectra of these group actions vanish.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Follows from the 0-affineness of M_ell (Theorem 7.2), affine ascent (Proposition 3.29), and Theorem 5.8. The n = 5 case of Tate vanishing for TMF_1(5) was proved differently in [BO12].",
+    "related_entries": [
+      "Faithful Galois Extensions from 0-Affine Galois Covers",
+      "Equivalence of QCoh(M_ell) with Mod(TMF) and Mod(Tmf)"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Mark Behrens and Kyle Ormsby. On the homotopy of Q(3) and Q(5) at the prime 2. 2012.",
+        "authors": "Mark Behrens and Kyle Ormsby",
+        "year": 2012,
+        "title": "On the homotopy of Q(3) and Q(5) at the prime 2",
+        "doi_or_arxiv": "arXiv:1211.0076",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 38,
+      "box": {
+        "x": 0.1379,
+        "y": 0.0915,
+        "width": 0.7247,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.0915,
+          "width": 0.7239,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.105,
+          "width": 0.7247,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1379,
+          "y": 0.1217,
+          "width": 0.2174,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.6. The map TMF[1/n] \u2192 TMF(n) is a faithful GL2(Z/nZ)-Galois extension. Similarly, the map TMF0(n) \u2192 TMF1(n) is a faithful (Z/nZ) \u00d7-Galois extension. In particular, the Tate spectra of these group actions vanish.",
+      "fields": {
+        "entry_type": {
+          "page_number": 38,
+          "box": {
+            "x": 0.1379,
+            "y": 0.0922,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.0922,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 38,
+          "box": {
+            "x": 0.5179,
+            "y": 0.1456,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5179,
+              "y": 0.1456,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 38,
+          "box": {
+            "x": 0.1379,
+            "y": 0.0915,
+            "width": 0.7247,
+            "height": 0.0478
+          },
+          "rects": [
+            {
+              "x": 0.3208,
+              "y": 0.0915,
+              "width": 0.4652,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1991,
+              "y": 0.105,
+              "width": 0.6635,
+              "height": 0.0193
+            },
+            {
+              "x": 0.1379,
+              "y": 0.1217,
+              "width": 0.2174,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For every positive integer n, TMF[1/n] -> TMF(n) is a faithful GL_2(Z/nZ)-Galois extension of E_infinity-ring spectra, and TMF_0(n) -> TMF_1(n) is a faithful (Z/nZ)^x-Galois extension. In particular, the Tate spectra of these group actions vanish."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-goerss-hopkins-hill-lawson-tmf-level",
+    "name": "Goerss-Hopkins and Hill-Lawson Theorem on Tmf(n)",
+    "aliases": [
+      "Theorem 7.11 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Topological Modular Forms",
+      "Derived Algebraic Geometry",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P43"
+    ],
+    "statement_summary": "The compactified moduli stack M_ell-bar(n) of generalized elliptic curves with level n structure admits an even periodic refinement to a derived stack with a GL_2(Z/nZ)-equivariant map to M_ell-bar, defining E_infinity-ring spectra Tmf(n), Tmf_1(n), and Tmf_0(n).",
+    "originators": [
+      "Paul G. Goerss",
+      "Michael J. Hopkins",
+      "Michael Hill",
+      "Tyler Lawson"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Proved in Hill-Lawson [HL16] (2016), building on Goerss-Hopkins obstruction theory and Deligne-Rapoport compactifications [DR73].",
+    "related_entries": [
+      "Goerss-Hopkins-Miller-Lurie Theorem on TMF",
+      "Vanishing of the Tate Spectrum Tmf(n)^{t GL_2(Z/nZ)}"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Michael Hill and Tyler Lawson. Topological modular forms with level structure. Invent. Math., 203(2):359\u2013416, 2016.",
+        "authors": "Michael Hill and Tyler Lawson",
+        "year": 2016,
+        "title": "Topological modular forms with level structure",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Deligne and M. Rapoport. Les sch\u00e9mas de modules de courbes elliptiques. Lecture Notes in Math., Vol. 349, pages 143\u2013316. Springer, Berlin, 1973.",
+        "authors": "P. Deligne and M. Rapoport",
+        "year": 1973,
+        "title": "Les sch\u00e9mas de modules de courbes elliptiques",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.1379,
+        "y": 0.3949,
+        "width": 0.7186,
+        "height": 0.0822
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.3949,
+          "width": 0.7186,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4099,
+          "width": 0.3189,
+          "height": 0.0176
+        },
+        {
+          "x": 0.4381,
+          "y": 0.433,
+          "width": 0.1238,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1379,
+          "y": 0.4594,
+          "width": 0.4103,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.11 (Goerss-Hopkins; Hill\u2013Lawson [HL16]). The moduli stack Mell(n) has an even periodic refinement Mell(n), in such a way that Mell(n) \u2192 Mell, is a GL2(Z/nZ)-equivariant morphism of derived stacks.",
+      "fields": {
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1379,
+            "y": 0.3955,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.3955,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-tmf-tate-vanishing-theorem",
+    "name": "Vanishing of the Tate Spectrum Tmf(n)^{t GL_2(Z/nZ)}",
+    "aliases": [
+      "Theorem 7.12 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Topological Modular Forms",
+      "Equivariant Homotopy Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P91"
+    ],
+    "statement_summary": "For every positive integer n, the Tate spectrum Tmf(n)^{t GL_2(Z/nZ)} is contractible (equivalently, the norm map Tmf(n)_{hGL_2(Z/nZ)} -> Tmf(n)^{hGL_2(Z/nZ)} is an equivalence), even though Tmf[1/n] -> Tmf(n) is not a Galois extension.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "For n = 2, proved by Stojanoska [Sto12] (2012) in her study of Anderson self-duality of Tmf. Proved for all n via Theorem 5.10 since M_ell^{(n)} -> M_FG is quasi-compact, separated, and tame.",
+    "related_entries": [
+      "Vanishing of Tate Spectra for Tame Derived Stacks",
+      "Goerss-Hopkins and Hill-Lawson Theorem on Tmf(n)"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Vesna Stojanoska. Duality for topological modular forms. Documenta Math., (17):271\u2013311, 2012.",
+        "authors": "Vesna Stojanoska",
+        "year": 2012,
+        "title": "Duality for topological modular forms",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.1379,
+        "y": 0.6261,
+        "width": 0.5666,
+        "height": 0.0176
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.6261,
+          "width": 0.5666,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.12. The Tate spectrum of GL2(Z/nZ) on Tmf(n) is contractible.",
+      "fields": {
+        "name": {
+          "page_number": 39,
+          "box": {
+            "x": 0.264,
+            "y": 0.6261,
+            "width": 0.2481,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.264,
+              "y": 0.6261,
+              "width": 0.2481,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Vanishing of the Tate Spectrum Tmf(n)^{t GL_2(Z/nZ)}"
+        },
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1379,
+            "y": 0.6267,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.6267,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-tmf0-tmf1-galois-theorem",
+    "name": "Faithful (Z/nZ)^x-Galois Extension Tmf_0(n) -> Tmf_1(n)",
+    "aliases": [
+      "Theorem 7.13 (Mathew-Meier)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Topological Modular Forms",
+      "Spectral Galois Theory",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "55N34",
+      "55P43"
+    ],
+    "statement_summary": "For every squarefree positive integer n, the map of E_infinity-ring spectra Tmf_0(n) -> Tmf_1(n) is a faithful (Z/nZ)^x-Galois extension.",
+    "originators": [
+      "Akhil Mathew",
+      "Lennart Meier"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Follows from Theorem 5.8, Proposition 3.29, the 0-affineness of M_ell-bar, and Conrad [Con07, 4.1.1] showing that M_ell-bar,0(n) -> M_ell-bar is finite and representable.",
+    "related_entries": [
+      "Faithful Galois Extensions from 0-Affine Galois Covers",
+      "Faithful Galois Extensions of TMF with Level Structure"
+    ],
+    "source_paper_id": "1311.0514",
+    "source_paper_url": "https://arxiv.org/abs/1311.0514",
+    "primary_references": [
+      {
+        "citation_text": "Brian Conrad. Arithmetic moduli of generalized elliptic curves. J. Inst. Math. Jussieu, 6(2):209\u2013278, 2007.",
+        "authors": "Brian Conrad",
+        "year": 2007,
+        "title": "Arithmetic moduli of generalized elliptic curves",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1311.0514",
+      "arxiv": "1311.0514",
+      "file_path": "/home/peter/mathdb/data/downloads/1311.0514/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 39,
+      "box": {
+        "x": 0.1379,
+        "y": 0.8803,
+        "width": 0.7188,
+        "height": 0.0345
+      },
+      "rects": [
+        {
+          "x": 0.1379,
+          "y": 0.8803,
+          "width": 0.7188,
+          "height": 0.0193
+        },
+        {
+          "x": 0.1379,
+          "y": 0.8971,
+          "width": 0.0405,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 7.13. For n squarefree, the map Tmf0(n) \u2192 Tmf1(n) is a faithful (Z/nZ) \u00d7-Galois extension.",
+      "fields": {
+        "entry_id": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8826,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.8826,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "tp-tmf0-tmf1-galois-theorem"
+        },
+        "entry_type": {
+          "page_number": 39,
+          "box": {
+            "x": 0.1379,
+            "y": 0.8826,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.1379,
+              "y": 0.8826,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

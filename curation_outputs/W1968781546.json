@@ -1,0 +1,2791 @@
+[
+  {
+    "entry_id": "an-mccann-displacement-convexity-classes",
+    "name": "McCann Displacement Convexity Classes DC_N and DC_infinity",
+    "aliases": [
+      "DC_N",
+      "DC_infinity",
+      "Iterated Pressure Condition"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Convex Analysis",
+      "Metric Measure Spaces",
+      "math.DG",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "53C23",
+      "52A41"
+    ],
+    "statement_summary": "For N in [1, infinity), DC_N is the class of continuous convex functions U : [0, infinity) -> R with U(0) = 0 such that psi(lambda) = lambda^N U(lambda^{-N}) is convex on (0, infinity). DC_infinity requires psi(lambda) = e^lambda U(e^{-lambda}) to be convex on (-infinity, infinity). Equivalently, in terms of pressure p(r) = r U'_+(r) - U(r), r -> p(r)/r^{1-1/N} is nondecreasing (Lemma 5.7). If N <= N', then DC_{N'} is a subset of DC_N (Lemma 5.6).",
+    "originators": [
+      "Robert J. McCann",
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Key examples are the R\u00e9nyi-type entropy densities U_N(r) = Nr(1 - r^{-1/N}) for 1 < N < infinity and the Boltzmann entropy density U_infinity(r) = r log r.",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds CD(K, N)",
+      "McCann's Displacement Convexity Criterion",
+      "Legendre Duality and Contraction of Internal Energy Functionals"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "R.J. McCann, \u201cA convexity principle for interacting gases\u201d, Adv. Math. 128, p. 153-179 (1997)",
+        "authors": "R.J. McCann",
+        "year": 1997,
+        "title": "A convexity principle for interacting gases",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1139,
+        "y": 0.6228,
+        "width": 0.7583,
+        "height": 0.0896
+      },
+      "rects": [
+        {
+          "x": 0.262,
+          "y": 0.6228,
+          "width": 0.6101,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1139,
+          "y": 0.6404,
+          "width": 0.5145,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6665,
+          "width": 0.046,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4861,
+          "y": 0.664,
+          "width": 0.0802,
+          "height": 0.0226
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6922,
+          "width": 0.1383,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "For N \u2208 [1, \u221e), we define DCN to be the set of all continuous convex functions U on [0, \u221e), with U(0) = 0, such that the function (5.4) \u03c8(\u03bb) = \u03bbN U(\u03bb\u2212N ) is convex on (0, \u221e)."
+    }
+  },
+  {
+    "entry_id": "an-synthetic-n-ricci-curvature-lv",
+    "name": "Lott-Villani Synthetic Ricci Curvature Bounds",
+    "aliases": [
+      "Nonnegative N-Ricci Curvature",
+      "Infinity-Ricci Curvature Bounded Below by K",
+      "Weak Displacement Convexity Definition of Ricci Curvature"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "53C21"
+    ],
+    "statement_summary": "A compact measured length space (X, d, nu) has nonnegative N-Ricci curvature (N in [1, infinity]) if for all mu_0, mu_1 in P_2(X, nu) there exists a Wasserstein geodesic {mu_t} from mu_0 to mu_1 along which U_nu(mu_t) <= t U_nu(mu_1) + (1-t) U_nu(mu_0) holds for all U in DC_N. It has infinity-Ricci curvature bounded below by K in R if U_nu(mu_t) <= t U_nu(mu_1) + (1-t) U_nu(mu_0) - (1/2) lambda(U) t(1-t) W_2(mu_0, mu_1)^2 holds for all U in DC_infinity, where lambda(U) = inf_{r>0} K p(r)/r.",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Equivalent to classical Ric_N >= 0 and Ric_infinity >= Kg on smooth compact Riemannian manifolds (Theorem 0.12 / 7.3) and stable under measured Gromov-Hausdorff convergence (Theorem 0.13 / 5.19). Localizes to totally convex closed subsets (Proposition 5.15).",
+    "related_entries": [
+      "McCann Displacement Convexity Classes DC_N and DC_infinity",
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "Equivalence of Synthetic and Classical N-Ricci Curvature on Manifolds",
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "K.-T. Sturm, \u201cOn the geometry of metric measure spaces\u201d, to appear, Acta Math.",
+        "authors": "K.-T. Sturm",
+        "year": null,
+        "title": "On the geometry of metric measure spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "M.-K. von Renesse and K.-T. Sturm, \u201cTransport inequalities, gradient estimates and Ricci curvature\u201d, Comm. Pure Appl. Math. 68, p. 923-940 (2005)",
+        "authors": "M.-K. von Renesse and K.-T. Sturm",
+        "year": 2005,
+        "title": "Transport inequalities, gradient estimates and Ricci curvature",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1139,
+        "y": 0.1174,
+        "width": 0.7582,
+        "height": 0.0977
+      },
+      "rects": [
+        {
+          "x": 0.2589,
+          "y": 0.1174,
+          "width": 0.5907,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1349,
+          "width": 0.7577,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1525,
+          "width": 0.7574,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1139,
+          "y": 0.1701,
+          "width": 0.2894,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1939,
+          "width": 0.046,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3354,
+          "y": 0.1939,
+          "width": 0.3146,
+          "height": 0.0212
+        }
+      ],
+      "target_text": "Given N \u2208 [1, \u221e], we say that a compact measured length space (X, d, \u03bd) has nonnegative N-Ricci curvature if for all \u00b50, \u00b51 \u2208 P2(X) with supp(\u00b50) \u2282 supp(\u03bd) and supp(\u00b51) \u2282 supp(\u03bd), there is some Wasserstein geodesic {\u00b5t}t\u2208[0,1] from \u00b50 to \u00b51 so that for all U \u2208 DCN and all t \u2208 [0, 1], (0.8) U\u03bd (\u00b5t) \u2264 t U\u03bd (\u00b51) + (1 \u2212 t) U\u03bd (\u00b50)."
+    }
+  },
+  {
+    "entry_id": "an-bakry-emery-n-ricci-tensor",
+    "name": "Bakry-\u00c9mery N-Ricci Tensor",
+    "aliases": [
+      "Ric_N",
+      "Weighted Ricci Tensor",
+      "Bakry-Emery Tensor"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Differential Geometry",
+      "Optimal Transport",
+      "Markov Semigroups",
+      "math.DG",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "53C21",
+      "58J65"
+    ],
+    "statement_summary": "For a smooth n-dimensional Riemannian manifold (M, g) with weighted probability measure d nu = e^{-Psi} dvol_M, the N-Ricci tensor Ric_N is defined as Ric + Hess(Psi) for N = infinity, Ric + Hess(Psi) - (1/(N-n)) dPsi tensor dPsi for n < N < infinity, Ric + Hess(Psi) - infinity (dPsi tensor dPsi) for N = n, and -infinity for N < n. The bound Ric_N >= K g is equivalent to Bakry's curvature-dimension condition CD(K, N) for L = Delta - (nabla Psi) . nabla.",
+    "originators": [
+      "Dominique Bakry",
+      "Michel \u00c9mery",
+      "Zhongmin Qian",
+      "John Lott"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Appears as the exact smooth counterpart of synthetic N-Ricci curvature bounds in Theorem 0.12 / 7.3.",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Equivalence of Synthetic and Classical N-Ricci Curvature on Manifolds",
+      "Synthetic Ricci O'Neill Theorem"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "D. Bakry and M. \u00c9mery, \u201cDiffusions hypercontractives\u201d, in S\u00e9minaire de probabilit\u00e9s XIX, Lecture Notes in Math. 1123, Springer, Berlin, p. 177-206 (1985)",
+        "authors": "D. Bakry and M. \u00c9mery",
+        "year": 1985,
+        "title": "Diffusions hypercontractives",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Z. Qian, \u201cEstimates for weighted volumes and applications\u201d, Quart. J. Math. Oxford 48, p. 235-242 (1997)",
+        "authors": "Z. Qian",
+        "year": 1997,
+        "title": "Estimates for weighted volumes and applications",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "J. Lott, \u201cSome geometric properties of the Bakry-\u00c9mery-Ricci tensor\u201d, Comment. Math. Helv. 78, p. 865-883 (2003)",
+        "authors": "J. Lott",
+        "year": 2003,
+        "title": "Some geometric properties of the Bakry-\u00c9mery-Ricci tensor",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 41,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4351,
+        "width": 0.7566,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.4644,
+          "y": 0.4351,
+          "width": 0.4066,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4527,
+          "width": 0.2648,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5518,
+          "y": 0.4527,
+          "width": 0.3188,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4702,
+          "width": 0.3474,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "The statement RicN \u2265 Kg is equivalent to the statement that the operator L = \u25b3 \u2212 (\u2207\u03a8) \u00b7 \u2207 satisfies Bakry\u2019s curvature-dimension condition CD(K, N) [5, Proposition 6.2]."
+    }
+  },
+  {
+    "entry_id": "an-wasserstein-length-space-geodesics",
+    "name": "Wasserstein Space Geodesics as Optimal Dynamical Transference Plans",
+    "aliases": [
+      "Displacement Interpolation Representation of W_2 Geodesics"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "54E35",
+      "53C23"
+    ],
+    "statement_summary": "If (X, d) is a compact length space, then P_2(X) = (P(X), W_2) is also a compact length space (Corollary 2.7), and every constant-speed geodesic {mu_t}_{t in [0,1]} in P_2(X) arises as the displacement interpolation mu_t = (e_t)_* Pi associated to some optimal dynamical transference plan Pi on the space Gamma of minimizing geodesics of X (Proposition 2.10).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved using dyadic decomposition, the gluing lemma, and weak-* compactness of measures on Gamma. Extends to complete pointed locally compact length spaces in Proposition E.6.",
+    "related_entries": [
+      "Wasserstein Distances",
+      "McCann's Displacement Interpolation",
+      "Gromov-Hausdorff Convergence of Wasserstein Spaces"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "C. Villani, Topics in optimal transportation, Graduate Studies in Mathematics 58, American Mathematical Society, Providence (2003)",
+        "authors": "C. Villani",
+        "year": 2003,
+        "title": "Topics in optimal transportation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3805,
+        "width": 0.7574,
+        "height": 0.0662
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3805,
+          "width": 0.7569,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3981,
+          "width": 0.7574,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4159,
+          "width": 0.4738,
+          "height": 0.0309
+        }
+      ],
+      "target_text": "Proposition 2.10. Let (X, d) be a compact length space and let {\u00b5t}t\u2208[0,1] be a geodesic path in P2(X). Then there exists some optimal dynamical transference plan \u03a0 such that {\u00b5t}t\u2208[0,1] is the displacement interpolation associated to \u03a0.",
+      "fields": {
+        "entry_id": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1538,
+            "y": 0.3375,
+            "width": 0.45,
+            "height": 0.0632
+          },
+          "rects": [
+            {
+              "x": 0.1538,
+              "y": 0.3375,
+              "width": 0.2158,
+              "height": 0.0187
+            },
+            {
+              "x": 0.4967,
+              "y": 0.3805,
+              "width": 0.107,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "an-wasserstein-length-space-geodesics"
+        },
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.1538,
+            "y": 0.3375,
+            "width": 0.5677,
+            "height": 0.0808
+          },
+          "rects": [
+            {
+              "x": 0.1538,
+              "y": 0.3375,
+              "width": 0.2433,
+              "height": 0.0187
+            },
+            {
+              "x": 0.554,
+              "y": 0.3805,
+              "width": 0.0498,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4538,
+              "y": 0.3981,
+              "width": 0.2676,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Wasserstein Space Geodesics as Optimal Dynamical Transference Plans"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-weak-displacement-convexity-ac-equivalence",
+    "name": "Equivalence of Weak and Weak-a.c. Displacement Convexity",
+    "aliases": [
+      "Weak Displacement Convexity Approximation Principle"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Measure Theory",
+      "math.DG",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "28A33"
+    ],
+    "statement_summary": "For a continuous convex function U on [0, infinity) with U(0) = 0 and a compact measured length space (X, d, nu), U_nu is weakly lambda-displacement convex on P_2(X, nu) if and only if it is weakly lambda-a.c. displacement convex on P^{ac}_2(X, nu) (Proposition 3.21). The same equivalence holds simultaneously for an entire family F of such functions and lambda : F -> R union {-infinity} (Proposition 4.28).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved using continuous-density mollifier approximation (Theorem C.12), uniform convergence of geodesics, and weak-* lower semicontinuity of U_nu (Theorem B.33).",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Legendre Duality and Contraction of Internal Energy Functionals"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1174,
+        "width": 0.7594,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1174,
+          "width": 0.7574,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1349,
+          "width": 0.7594,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1525,
+          "width": 0.434,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Proposition 3.21. Let U be a continuous convex function on [0, \u221e) with U(0) = 0. Let (X, d, \u03bd) be a compact measured length space. Then U\u03bd is weakly \u03bb-displacement convex if and only if it is weakly \u03bb-a.c. displacement convex.",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.7358,
+            "y": 0.4413,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.7358,
+              "y": 0.4413,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-generalized-hwi-inequalities-mms",
+    "name": "Generalized HWI Inequalities on Metric-Measure Spaces",
+    "aliases": [
+      "HWI Inequality",
+      "Entropy-Wasserstein-Fisher Information Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Functional Inequalities",
+      "math.DG",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "39B62",
+      "53C23"
+    ],
+    "statement_summary": "If (X, d, nu) has infinity-Ricci curvature bounded below by K in R and mu = rho nu with rho positive Lipschitz, then H_{infinity, nu}(mu) <= W_2(mu, nu) sqrt(I_{infinity, nu}(mu)) - (K/2) W_2(mu, nu)^2, where I_{infinity, nu}(mu) = integral (|nabla^- rho|^2 / rho) d nu is the generalized Fisher information. For nonnegative N-Ricci curvature, H_{N, nu}(mu) <= diam(X) sqrt(I_{N, nu}(mu)) (Proposition 3.36, Theorem 6.1).",
+    "originators": [
+      "Felix Otto",
+      "C\u00e9dric Villani",
+      "John Lott"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Extends the Riemannian HWI inequality of Otto and Villani (2000) to non-smooth compact measured length spaces using convexity inequalities along optimal dynamical transference plans, avoiding explicit computation of phi'(0).",
+    "related_entries": [
+      "Synthetic Logarithmic Sobolev Inequality LSI(K)",
+      "Synthetic Talagrand Inequality T(K)",
+      "Synthetic Poincar\u00e9 Inequality P(K)"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "F. Otto and C. Villani, \u201cGeneralization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality\u201d, J. Funct. Anal. 173, p. 361-400 (2000)",
+        "authors": "F. Otto and C. Villani",
+        "year": 2000,
+        "title": "Generalization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5433,
+        "width": 0.5848,
+        "height": 0.0624
+      },
+      "rects": [
+        {
+          "x": 0.3836,
+          "y": 0.5433,
+          "width": 0.0501,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5751,
+          "width": 0.0556,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2801,
+          "y": 0.5727,
+          "width": 0.4191,
+          "height": 0.0236
+        },
+        {
+          "x": 0.6018,
+          "y": 0.5855,
+          "width": 0.0161,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Then (3.37) \u03bb/2 W2(\u00b5, \u03bd)2 \u2264 U\u03bd(\u00b5) \u2212 U\u03bd(\u03bd). ... (3.38) U\u03bd (\u00b5) \u2212 U\u03bd (\u03bd) \u2264 W2(\u00b5, \u03bd)\u221aIU (\u00b5) \u2212 \u03bb/2 W2(\u00b5, \u03bd)2."
+    }
+  },
+  {
+    "entry_id": "an-gromov-hausdorff-stability-wasserstein",
+    "name": "Gromov-Hausdorff Convergence of Wasserstein Spaces",
+    "aliases": [
+      "Functoriality of P_2 under GH Convergence"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Geometry",
+      "math.MG",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "54E35"
+    ],
+    "statement_summary": "If f : (X_1, d_1) -> (X_2, d_2) is an epsilon-Gromov-Hausdorff approximation between compact metric spaces, then f_* : P_2(X_1) -> P_2(X_2) is an epsilon_tilde-Gromov-Hausdorff approximation with epsilon_tilde = 4 epsilon + sqrt(epsilon (2 diam(X_2) + epsilon)) (Proposition 4.1). Consequently, if X_i -> X in Gromov-Hausdorff topology, then P_2(X_i) -> P_2(X) in Gromov-Hausdorff topology (Corollary 4.3).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Key metric ingredient in proving stability of weak displacement convexity and synthetic Ricci curvature bounds under measured Gromov-Hausdorff convergence.",
+    "related_entries": [
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds",
+      "Wasserstein Distances"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2139,
+        "width": 0.7569,
+        "height": 0.0553
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2139,
+          "width": 0.7567,
+          "height": 0.0309
+        },
+        {
+          "x": 0.6912,
+          "y": 0.2213,
+          "width": 0.0289,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2315,
+          "width": 0.7569,
+          "height": 0.0309
+        },
+        {
+          "x": 0.7554,
+          "y": 0.239,
+          "width": 0.0289,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.249,
+          "width": 0.38,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Corollary 4.3. If a sequence of compact metric spaces {(Xi, di)}\u221ei=1 converges in the Gromov\u2013Hausdorff topology to a compact metric space (X, d) then {P2(Xi)}\u221ei=1 converges in the Gromov\u2013Hausdorff topology to P2(X).",
+      "fields": {
+        "entry_id": {
+          "page_number": 23,
+          "box": {
+            "x": 0.5371,
+            "y": 0.1437,
+            "width": 0.2096,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.5371,
+              "y": 0.1437,
+              "width": 0.2096,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "an-gromov-hausdorff-stability-wasserstein"
+        },
+        "name": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1538,
+            "y": 0.1181,
+            "width": 0.4953,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1538,
+              "y": 0.1181,
+              "width": 0.338,
+              "height": 0.0187
+            },
+            {
+              "x": 0.5291,
+              "y": 0.1181,
+              "width": 0.1199,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "Gromov-Hausdorff Convergence of Wasserstein Spaces"
+        },
+        "statement_summary": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1437,
+            "width": 0.7574,
+            "height": 0.1255
+          },
+          "rects": [
+            {
+              "x": 0.2779,
+              "y": 0.1437,
+              "width": 0.5938,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1613,
+              "width": 0.5967,
+              "height": 0.0611
+            },
+            {
+              "x": 0.3934,
+              "y": 0.1874,
+              "width": 0.1879,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2139,
+              "width": 0.1688,
+              "height": 0.0202
+            },
+            {
+              "x": 0.4101,
+              "y": 0.2139,
+              "width": 0.1981,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6912,
+              "y": 0.2213,
+              "width": 0.0289,
+              "height": 0.0151
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2315,
+              "width": 0.5646,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.249,
+              "width": 0.2927,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "If f : (X_1, d_1) -> (X_2, d_2) is an epsilon-Gromov-Hausdorff approximation between compact metric spaces, then f_* : P_2(X_1) -> P_2(X_2) is an epsilon_tilde-Gromov-Hausdorff approximation with epsilon_tilde = 4 epsilon + sqrt(epsilon (2 diam(X_2) + epsilon)) (Proposition 4.1). Consequently, if X_i -> X in Gromov-Hausdorff topology, then P_2(X_i) -> P_2(X) in Gromov-Hausdorff topology (Corollary 4.3)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-mgh-stability-ricci-bounds",
+    "name": "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds",
+    "aliases": [
+      "Stability of N-Ricci Curvature",
+      "Main Theorem of Lott-Villani"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "53C21"
+    ],
+    "statement_summary": "Let {(X_i, d_i, nu_i)} be a sequence of compact measured length spaces converging to (X, d, nu) in the measured Gromov-Hausdorff topology. For any N in [1, infinity), if each (X_i, d_i, nu_i) has nonnegative N-Ricci curvature, then so does (X, d, nu). For any K in R, if each has infinity-Ricci curvature bounded below by K, then so does (X, d, nu) (Theorems 0.13 and 5.19).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Follows from the general stability theorem for weak lambda-displacement convexity of a family F (Theorem 4.27), which combines generalized Arzel\u00e0-Ascoli compactness, Gromov-Hausdorff convergence of P_2(X_i), lower semicontinuity, and pushforward contraction of U_nu (Theorem B.33).",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Gromov-Hausdorff Convergence of Wasserstein Spaces",
+      "Legendre Duality and Contraction of Internal Energy Functionals",
+      "Noncompact Stability of Nonnegative N-Ricci Curvature"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "K.-T. Sturm, \u201cOn the geometry of metric measure spaces\u201d, to appear, Acta Math.",
+        "authors": "K.-T. Sturm",
+        "year": null,
+        "title": "On the geometry of metric measure spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 29,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1174,
+        "width": 0.757,
+        "height": 0.0812
+      },
+      "rects": [
+        {
+          "x": 0.5652,
+          "y": 0.1174,
+          "width": 0.3054,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1349,
+          "width": 0.3017,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1598,
+          "width": 0.757,
+          "height": 0.0309
+        },
+        {
+          "x": 0.3952,
+          "y": 0.1672,
+          "width": 0.0289,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1774,
+          "width": 0.6344,
+          "height": 0.0212
+        }
+      ],
+      "target_text": "The next theorem can be considered to be the main result of this paper. Theorem 5.19. Let {(Xi, di, \u03bdi)}\u221ei=1 be a sequence of compact measured length spaces with limi\u2192\u221e(Xi, di, \u03bdi) = (X, d, \u03bd) in the measured Gromov\u2013Hausdorff topology.",
+      "fields": {
+        "entry_type": {
+          "page_number": 29,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1605,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1605,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synthetic-bishop-gromov-inequality",
+    "name": "Synthetic Bishop-Gromov Inequality",
+    "aliases": [
+      "Volume Doubling for Nonnegative N-Ricci Curvature"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Measure Spaces",
+      "Optimal Transport",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20"
+    ],
+    "statement_summary": "If a compact measured length space (X, d, nu) has nonnegative N-Ricci curvature for some N in [1, infinity) (or merely weak displacement convexity of H_{N, nu} for N in (1, infinity)), then for all x in supp(nu) and all 0 < r_1 <= r_2, nu(B_{r_2}(x)) <= (r_2 / r_1)^N nu(B_{r_1}(x)) (Proposition 5.27, Theorem 5.31).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved by applying weak displacement convexity of H_{N, nu} along a Wasserstein geodesic joining mu_0 = delta_x to the normalized restriction of nu on B_{r_2}(x), together with H\u00f6lder's inequality.",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Sequential Compactness of Spaces with Nonnegative N-Ricci Curvature",
+      "Weak Bonnet-Myers Theorem"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "M. Gromov, Metric structures for Riemannian and non-Riemannian spaces, Progress in Mathematics 152, Birkh\u00e4user, Boston (1999)",
+        "authors": "M. Gromov",
+        "year": 1999,
+        "title": "Metric structures for Riemannian and non-Riemannian spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2109,
+        "width": 0.7572,
+        "height": 0.0935
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2109,
+          "width": 0.7572,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2286,
+          "width": 0.6406,
+          "height": 0.0212
+        },
+        {
+          "x": 0.5016,
+          "y": 0.2437,
+          "width": 0.0328,
+          "height": 0.0606
+        },
+        {
+          "x": 0.4834,
+          "y": 0.2543,
+          "width": 0.0221,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2645,
+          "width": 0.0556,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3612,
+          "y": 0.2645,
+          "width": 0.0861,
+          "height": 0.0219
+        },
+        {
+          "x": 0.5324,
+          "y": 0.2645,
+          "width": 0.0915,
+          "height": 0.0219
+        },
+        {
+          "x": 0.4834,
+          "y": 0.2748,
+          "width": 0.0221,
+          "height": 0.0212
+        }
+      ],
+      "target_text": "Theorem 5.31. If a compact measured length space (X, d, \u03bd) has nonnegative N-Ricci curvature for some N \u2208 [1, \u221e) then for all x \u2208 supp(\u03bd) and all 0 < r1 \u2264 r2, (5.32) \u03bd(Br2(x)) \u2264 (r2/r1)N \u03bd(Br1(x)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2116,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2116,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-precompactness-nonnegative-n-ricci",
+    "name": "Sequential Compactness of Spaces with Nonnegative N-Ricci Curvature",
+    "aliases": [
+      "Synthetic Gromov Precompactness Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "math.MG",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20"
+    ],
+    "statement_summary": "Given N in [1, infinity) and D >= 0, the class of compact measured length spaces (X, d, nu) with nonnegative N-Ricci curvature, diam(X, d) <= D, and supp(nu) = X is sequentially compact in the measured Gromov-Hausdorff topology (Corollary 5.33). The analog fails for N = infinity.",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Combines the synthetic Bishop-Gromov inequality (Theorem 5.31), Gromov's precompactness theorem, compactness of P_2(X), and measured Gromov-Hausdorff stability (Theorem 5.19).",
+    "related_entries": [
+      "Synthetic Bishop-Gromov Inequality",
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "M. Gromov, Metric structures for Riemannian and non-Riemannian spaces, Progress in Mathematics 152, Birkh\u00e4user, Boston (1999)",
+        "authors": "M. Gromov",
+        "year": 1999,
+        "title": "Metric structures for Riemannian and non-Riemannian spaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 31,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3602,
+        "width": 0.757,
+        "height": 0.0555
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3602,
+          "width": 0.757,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.378,
+          "width": 0.7555,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3955,
+          "width": 0.5779,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Corollary 5.33. Given N \u2208 [1, \u221e) and D \u2265 0, the space of compact measured length spaces (X, d, \u03bd) with nonnegative N-Ricci curvature, diam(X, d) \u2264 D and supp(\u03bd) = X is sequentially compact in the measured Gromov\u2013Hausdorff topology.",
+      "fields": {
+        "entry_type": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2116,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2116,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 31,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3602,
+            "width": 0.757,
+            "height": 0.0555
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3602,
+              "width": 0.4657,
+              "height": 0.0202
+            },
+            {
+              "x": 0.6324,
+              "y": 0.3602,
+              "width": 0.2389,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.378,
+              "width": 0.7555,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.3955,
+              "width": 0.5779,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Given N in [1, infinity) and D >= 0, the class of compact measured length spaces (X, d, nu) with nonnegative N-Ricci curvature, diam(X, d) <= D, and supp(nu) = X is sequentially compact in the measured Gromov-Hausdorff topology (Corollary 5.33). The analog fails for N = infinity."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-compact-group-quotient-ricci-bounds",
+    "name": "Preservation of Lower Ricci Curvature Bounds under Compact Group Quotients",
+    "aliases": [
+      "Quotient Stability of N-Ricci Curvature"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "Lie Groups",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "57S15"
+    ],
+    "statement_summary": "If a compact topological group G acts continuously and isometrically on (X, d, nu) preserving nu, and any two measures in P^{ac}_2(X, nu) are joined by a unique Wasserstein geodesic lying in P^{ac}_2(X, nu), then nonnegative N-Ricci curvature and lower infinity-Ricci curvature bounds by K pass to the quotient space (X/G, d_{X/G}, p_* nu) (Theorem 5.35). In particular, this applies to compact Lie group actions on compact Riemannian manifolds (Corollary 7.51).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Follows from Lemma 5.36 showing that p_* restricts to an isometric isomorphism between G-invariant measures P_2(X)^G and P_2(X/G).",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Synthetic Ricci O'Neill Theorem"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 32,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1349,
+        "width": 0.7565,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.141,
+          "y": 0.1349,
+          "width": 0.7299,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1525,
+          "width": 0.3024,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "For N \u2208 [1, \u221e), if (X, d, \u03bd) has nonnegative N-Ricci curvature then (X/G, dX/G, p\u2217\u03bd) has nonnegative N-Ricci curvature.",
+      "fields": {
+        "entry_type": {
+          "page_number": 32,
+          "box": {
+            "x": 0.2873,
+            "y": 0.2199,
+            "width": 0.0744,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.2873,
+              "y": 0.2199,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 32,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2696,
+            "width": 0.7574,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2704,
+              "width": 0.1315,
+              "height": 0.0187
+            },
+            {
+              "x": 0.332,
+              "y": 0.2696,
+              "width": 0.5397,
+              "height": 0.0212
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2872,
+              "width": 0.0701,
+              "height": 0.0202
+            },
+            {
+              "x": 0.2458,
+              "y": 0.2855,
+              "width": 0.1988,
+              "height": 0.0218
+            }
+          ],
+          "target_text": "Follows from Lemma 5.36 showing that p_* restricts to an isometric isomorphism between G-invariant measures P_2(X)^G and P_2(X/G)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-convexity-of-pac2-nonnegative-n-ricci",
+    "name": "Convexity of P^{ac}_2(X, nu) and supp(nu) under Nonnegative N-Ricci Curvature",
+    "aliases": [
+      "Absolute Continuity along Wasserstein Geodesics"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Measure Theory",
+      "Metric Measure Spaces",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "If a compact measured length space (X, d, nu) has nonnegative N-Ricci curvature for some N in [1, infinity), then P^{ac}_2(X, nu) is a convex subset of P_2(X) (Theorem 5.52), and supp(nu) is a convex subset of X with (supp(nu), d|_{supp(nu)}, nu) also having nonnegative N-Ricci curvature (Theorem 5.53).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Uses a Dunford-Pettis refinement (Lemma 5.43) producing a superlinear U in DC_N with U'(infinity) = infinity that integrates both endpoint densities, forcing all intermediate measures along the geodesic to remain absolutely continuous.",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "McCann Displacement Convexity Classes DC_N and DC_infinity"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 35,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2295,
+        "width": 0.7569,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2295,
+          "width": 0.7569,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1436,
+          "y": 0.2471,
+          "width": 0.2998,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 5.52. If (X, d, \u03bd) has nonnegative N-Ricci curvature for some N \u2208 [1, \u221e) then Pac2 (X, \u03bd) is a convex subset of P2(X).",
+      "fields": {
+        "entry_type": {
+          "page_number": 35,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2302,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2302,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synthetic-log-sobolev-inequality",
+    "name": "Synthetic Logarithmic Sobolev Inequality LSI(K)",
+    "aliases": [
+      "LSI(K)",
+      "Bakry-\u00c9mery Log Sobolev Inequality on Metric-Measure Spaces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Functional Inequalities",
+      "Optimal Transport",
+      "Analysis in Metric Spaces",
+      "math.PR",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "39B62",
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "If a compact measured length space (X, d, nu) has infinity-Ricci curvature bounded below by K > 0, then for every f in Lip(X) with integral f^2 d nu = 1, integral f^2 log(f^2) d nu <= (2/K) integral |nabla^- f|^2 d nu (Theorem 0.16, Corollary 6.12). For K <= 0, integral f^2 log(f^2) d nu <= 2 diam(X) sqrt(integral |nabla^- f|^2 d nu) - (1/2) K diam(X)^2.",
+    "originators": [
+      "Dominique Bakry",
+      "Michel \u00c9mery",
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 1985,
+    "resolution_details": "Derived directly from the generalized HWI inequality (Theorem 6.1) by maximizing in W_2(mu, nu). Extends the Bakry-\u00c9mery log Sobolev inequality to non-smooth spaces, using the finer descending gradient norm |nabla^- f|.",
+    "related_entries": [
+      "Generalized HWI Inequalities on Metric-Measure Spaces",
+      "Synthetic Talagrand Inequality T(K)",
+      "Synthetic Poincar\u00e9 Inequality P(K)"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "D. Bakry and M. \u00c9mery, \u201cDiffusions hypercontractives\u201d, in S\u00e9minaire de probabilit\u00e9s XIX, Lecture Notes in Math. 1123, Springer, Berlin, p. 177-206 (1985)",
+        "authors": "D. Bakry and M. \u00c9mery",
+        "year": 1985,
+        "title": "Diffusions hypercontractives",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4246,
+        "width": 0.751,
+        "height": 0.0998
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.4246,
+          "width": 0.751,
+          "height": 0.0309
+        },
+        {
+          "x": 0.6771,
+          "y": 0.4305,
+          "width": 0.0184,
+          "height": 0.0606
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4405,
+          "width": 0.6891,
+          "height": 0.0218
+        },
+        {
+          "x": 0.6863,
+          "y": 0.4513,
+          "width": 0.0181,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4601,
+          "width": 0.1548,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4919,
+          "width": 0.0556,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3644,
+          "y": 0.4895,
+          "width": 0.1166,
+          "height": 0.0226
+        },
+        {
+          "x": 0.3479,
+          "y": 0.5093,
+          "width": 0.0181,
+          "height": 0.0151
+        }
+      ],
+      "target_text": "Theorem 0.16. Suppose that a compact measured length space (X, d, \u03bd) has \u221e-Ricci curvature bounded below by K \u2208 R. Suppose that f \u2208 Lip(X) satisfies \u222bX f2 d\u03bd = 1. (a) If K > 0 then (0.17) \u222bX f2 log(f2) d\u03bd \u2264 2/K \u222bX |\u2207f|2 d\u03bd.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4254,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4254,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 5,
+          "box": {
+            "x": 0.5687,
+            "y": 0.5534,
+            "width": 0.1954,
+            "height": 0.0305
+          },
+          "rects": [
+            {
+              "x": 0.6358,
+              "y": 0.5534,
+              "width": 0.0161,
+              "height": 0.0202
+            },
+            {
+              "x": 0.5687,
+              "y": 0.5613,
+              "width": 0.1954,
+              "height": 0.0226
+            }
+          ],
+          "target_text": "If a compact measured length space (X, d, nu) has infinity-Ricci curvature bounded below by K > 0, then for every f in Lip(X) with integral f^2 d nu = 1, integral f^2 log(f^2) d nu <= (2/K) integral |nabla^- f|^2 d nu (Theorem 0.16, Corollary 6.12). For K <= 0, integral f^2 log(f^2) d nu <= 2 diam(X) sqrt(integral |nabla^- f|^2 d nu) - (1/2) K diam(X)^2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synthetic-talagrand-inequality",
+    "name": "Synthetic Talagrand Transportation Inequality T(K)",
+    "aliases": [
+      "T(K)",
+      "Talagrand Cost-Information Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Concentration of Measure",
+      "Functional Inequalities",
+      "math.PR",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "60E15",
+      "53C23"
+    ],
+    "statement_summary": "If a compact measured length space (X, d, nu) has infinity-Ricci curvature bounded below by K > 0, then for all mu in P_2(X, nu), W_2(mu, nu) <= sqrt(2 H_{infinity, nu}(mu) / K) (Theorem 6.1, Definition 6.6). T(K) implies Gaussian concentration of measure and the Poincar\u00e9 inequality P(K) (Theorem 6.22).",
+    "originators": [
+      "Felix Otto",
+      "C\u00e9dric Villani",
+      "John Lott"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Follows immediately from K-displacement convexity of H_{infinity, nu} and its minimization at nu (Proposition 3.36).",
+    "related_entries": [
+      "Generalized HWI Inequalities on Metric-Measure Spaces",
+      "Synthetic Logarithmic Sobolev Inequality LSI(K)",
+      "Synthetic Poincar\u00e9 Inequality P(K)",
+      "Weak Bonnet-Myers Theorem"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "F. Otto and C. Villani, \u201cGeneralization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality\u201d, J. Funct. Anal. 173, p. 361-400 (2000)",
+        "authors": "F. Otto and C. Villani",
+        "year": 2000,
+        "title": "Generalization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 37,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5443,
+        "width": 0.7191,
+        "height": 0.0859
+      },
+      "rects": [
+        {
+          "x": 0.151,
+          "y": 0.5443,
+          "width": 0.6824,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5619,
+          "width": 0.0556,
+          "height": 0.0201
+        },
+        {
+          "x": 0.5063,
+          "y": 0.5895,
+          "width": 0.0846,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5996,
+          "width": 0.046,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3873,
+          "y": 0.5996,
+          "width": 0.0566,
+          "height": 0.0201
+        },
+        {
+          "x": 0.5363,
+          "y": 0.6101,
+          "width": 0.0236,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "We say that \u03bd satisfies a Talagrand inequality with constant K, T(K), if for all \u00b5 \u2208 P2(X, \u03bd), (6.8) W2(\u00b5, \u03bd) \u2264 \u221a(2H\u221e,\u03bd(\u00b5)/K)."
+    }
+  },
+  {
+    "entry_id": "an-synthetic-poincare-inequality",
+    "name": "Synthetic Poincar\u00e9 Inequality P(K)",
+    "aliases": [
+      "P(K)",
+      "Lichnerowicz Spectral Gap Inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Functional Inequalities",
+      "Spectral Geometry",
+      "math.DG",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "39B62",
+      "58J50",
+      "53C23"
+    ],
+    "statement_summary": "If a compact measured length space (X, d, nu) satisfies LSI(K) for K > 0 (in particular, if it has infinity-Ricci curvature bounded below by K > 0), then it satisfies the Poincar\u00e9 inequality P(K): for all h in Lip(X) with integral h d nu = 0, integral h^2 d nu <= (1/K) integral |nabla^- h|^2 d nu (Corollary 0.19, Theorem 6.18).",
+    "originators": [
+      "Andr\u00e9 Lichnerowicz",
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 1958,
+    "resolution_details": "Proved by linearizing LSI(K) around the constant density 1 using f_epsilon = sqrt(1 + epsilon h). Generalizes the classical Lichnerowicz bound on the first nonzero eigenvalue of the Laplacian.",
+    "related_entries": [
+      "Synthetic Logarithmic Sobolev Inequality LSI(K)",
+      "Synthetic Talagrand Inequality T(K)"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "A. Lichnerowicz, G\u00e9om\u00e9trie des groupes de transformations, Travaux et Recherches Math\u00e9matiques III, Dunod, Paris (1958)",
+        "authors": "A. Lichnerowicz",
+        "year": 1958,
+        "title": "G\u00e9om\u00e9trie des groupes de transformations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 38,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6324,
+        "width": 0.7579,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6324,
+          "width": 0.7579,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6499,
+          "width": 0.3563,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem 6.18. Let (X, d, \u03bd) be a compact measured length space satisfying LSI(K) for some K > 0. Then it also satisfies P(K).",
+      "fields": {
+        "entry_type": {
+          "page_number": 38,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6331,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6331,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-weak-bonnet-myers-theorem",
+    "name": "Weak Bonnet-Myers Theorem for Metric-Measure Spaces",
+    "aliases": [
+      "Synthetic Bonnet-Myers Diameter Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "Optimal Transport",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "53C20",
+      "49Q20"
+    ],
+    "statement_summary": "There exists a universal constant C > 0 (C = 7.7 is admissible) such that if a compact measured length space (X, d, nu) with supp(nu) = X has nonnegative N-Ricci curvature and infinity-Ricci curvature bounded below by K > 0, then diam(X) <= C sqrt(N/K) (Theorem 6.30).",
+    "originators": [
+      "Michel Ledoux",
+      "Felix Otto",
+      "C\u00e9dric Villani",
+      "John Lott"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Combines the Bishop-Gromov volume growth bound (Theorem 5.31) with the Talagrand inequality T(K) (Theorem 6.1), repeating the argument of Otto and Villani (2000).",
+    "related_entries": [
+      "Synthetic Bishop-Gromov Inequality",
+      "Synthetic Talagrand Inequality T(K)"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "F. Otto and C. Villani, \u201cGeneralization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality\u201d, J. Funct. Anal. 173, p. 361-400 (2000)",
+        "authors": "F. Otto and C. Villani",
+        "year": 2000,
+        "title": "Generalization of an inequality by Talagrand, and links with the logarithmic Sobolev inequality",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 40,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4936,
+        "width": 0.757,
+        "height": 0.103
+      },
+      "rects": [
+        {
+          "x": 0.7226,
+          "y": 0.4936,
+          "width": 0.1487,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5112,
+          "width": 0.7565,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5287,
+          "width": 0.5095,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5454,
+          "y": 0.5559,
+          "width": 0.0233,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.566,
+          "width": 0.0556,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4087,
+          "y": 0.566,
+          "width": 0.1209,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5452,
+          "y": 0.5765,
+          "width": 0.0236,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Let (X, d, \u03bd) be a compact measured length space with nonnegative N-Ricci curvature, and \u221e-Ricci curvature bounded below by K > 0. Suppose that supp(\u03bd) = X. Then (6.31) diam(X) \u2264 C \u221a(N/K).",
+      "fields": {
+        "entry_id": {
+          "page_number": 40,
+          "box": {
+            "x": 0.1538,
+            "y": 0.3355,
+            "width": 0.2997,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1538,
+              "y": 0.3355,
+              "width": 0.2997,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "an-weak-bonnet-myers-theorem"
+        },
+        "entry_type": {
+          "page_number": 40,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4943,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4943,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-riemannian-equivalence-n-ricci",
+    "name": "Equivalence of Synthetic and Classical N-Ricci Curvature on Manifolds",
+    "aliases": [
+      "Theorem 0.12",
+      "Theorem 7.3",
+      "Riemannian Characterization of Displacement Convexity"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Differential Geometry",
+      "math.DG",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "53C21",
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "Let (M, g) be a smooth compact connected n-dimensional Riemannian manifold with d nu = e^{-Psi} dvol_M. For N in [1, infinity), (M, g, nu) has nonnegative N-Ricci curvature if and only if Ric_N >= 0 (equivalently, H_{N, nu} is weakly a.c. displacement convex for N > 1). For K in R, (M, g, nu) has infinity-Ricci curvature bounded below by K if and only if Ric_infinity >= K g (equivalently, H_{infinity, nu} is weakly K-a.c. displacement convex) (Theorems 0.12, 7.3, 7.42).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Proved using McCann's optimal transport maps on manifolds, the Jacobi-field differential inequality for det^{1/n}(dF_t) (Lemma 7.4), and nonsmooth change of variables along Wasserstein geodesics. Extends Cordero-Erausquin\u2013McCann\u2013Schmuckenschl\u00e4ger (2001) and von Renesse\u2013Sturm (2005).",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Bakry-\u00c9mery N-Ricci Tensor",
+      "Equivalence of Ricci Curvature Lower Bounds and Entropy Convexity"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "D. Cordero-Erausquin, R. McCann and M. Schmuckenschl\u00e4ger, \u201cA Riemannian interpolation inequality \u00e0 la Borell, Brascamp and Lieb\u201d, Invent. Math. 146, p. 219-257 (2001)",
+        "authors": "D. Cordero-Erausquin, R. McCann and M. Schmuckenschl\u00e4ger",
+        "year": 2001,
+        "title": "A Riemannian interpolation inequality \u00e0 la Borell, Brascamp and Lieb",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "M.-K. von Renesse and K.-T. Sturm, \u201cTransport inequalities, gradient estimates and Ricci curvature\u201d, Comm. Pure Appl. Math. 68, p. 923-940 (2005)",
+        "authors": "M.-K. von Renesse and K.-T. Sturm",
+        "year": 2005,
+        "title": "Transport inequalities, gradient estimates and Ricci curvature",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6099,
+        "width": 0.7568,
+        "height": 0.066
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6099,
+          "width": 0.7568,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6275,
+          "width": 0.3714,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6451,
+          "width": 0.7102,
+          "height": 0.0309
+        }
+      ],
+      "target_text": "Theorem 0.12. (a) For N \u2208 [1, \u221e), the measured length space (M, g, \u03bd) has nonnegative N-Ricci curvature if and only if RicN \u2265 0. (b) (M, g, \u03bd) has \u221e-Ricci curvature bounded below by K if and only if Ric\u221e \u2265 Kg.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6107,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.6107,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-smooth-ricci-limit-characterization",
+    "name": "Characterization of Smooth Measured Gromov-Hausdorff Ricci Limit Spaces",
+    "aliases": [
+      "Corollaries 0.14 and 7.45",
+      "Average Scalar Curvature Bound for Ricci Limits"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Differential Geometry",
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C21",
+      "53C23",
+      "49Q20"
+    ],
+    "statement_summary": "If a smooth compact connected n-dimensional Riemannian manifold (B, g_B) with d nu = e^{-Psi} dvol_B is a measured Gromov-Hausdorff limit of manifolds with Ric >= 0 and dim <= N, then Ric_N(B) >= 0; if Ric >= K, then Ric_infinity(B) >= K g_B (Corollary 0.14 / 7.45), implying the average scalar curvature satisfies (1/vol(B)) integral_B S dvol_B >= nK (Corollary 7.49). In the noncollapsing case (dim B = n), Ric(B) >= 0 (Corollary 7.47).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Direct corollary of Theorems 5.19 and 7.3. Partial converses hold via warped products when N >= dim(B) + 2.",
+    "related_entries": [
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds",
+      "Equivalence of Synthetic and Classical N-Ricci Curvature on Manifolds",
+      "Bakry-\u00c9mery N-Ricci Tensor"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "J. Lott, \u201cSome geometric properties of the Bakry-\u00c9mery-Ricci tensor\u201d, Comment. Math. Helv. 78, p. 865-883 (2003)",
+        "authors": "J. Lott",
+        "year": 2003,
+        "title": "Some geometric properties of the Bakry-\u00c9mery-Ricci tensor",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "J. Cheeger and T. Colding, \u201cOn the structure of spaces with Ricci curvature bounded below I\u201d, J. Diff. Geom. 46, p. 37-74 (1997)",
+        "authors": "J. Cheeger and T. Colding",
+        "year": 1997,
+        "title": "On the structure of spaces with Ricci curvature bounded below I",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2237,
+        "width": 0.7574,
+        "height": 0.073
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2237,
+          "width": 0.7574,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2413,
+          "width": 0.7565,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.259,
+          "width": 0.7571,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2766,
+          "width": 0.5016,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Corollary 0.14. (a) If (B, gB, \u03bd) is a measured Gromov\u2013Hausdorff limit of Riemannian manifolds with nonnegative Ricci curvature and dimension at most N then RicN (B) \u2265 0. (b) If (B, gB, \u03bd) is a measured Gromov\u2013Hausdorff limit of Riemannian manifolds with Ricci curvature bounded below by K \u2208 R then Ric\u221e(B) \u2265 K gB.",
+      "fields": {
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.4254,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.4254,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-alexandrov-to-n-ricci-conjecture",
+    "name": "Alexandrov Curvature to Synthetic Ricci Curvature Conjecture",
+    "aliases": [
+      "Remark 7.48",
+      "n-Ricci Curvature of Alexandrov Spaces"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Measure Spaces",
+      "Alexandrov Geometry",
+      "Optimal Transport",
+      "math.MG",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20"
+    ],
+    "statement_summary": "For an n-dimensional compact length space (X, d) with Alexandrov curvature bounded below, equipped with normalized n-dimensional Hausdorff measure nu_H: (1) if X has nonnegative Alexandrov curvature, then (X, d, nu_H) has nonnegative n-Ricci curvature; (2) for n > 1, if X has Alexandrov curvature bounded below by K/(n-1), then (X, d, nu_H) has infinity-Ricci curvature bounded below by K (Remark 7.48).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Verified in the paper for the special case of n-dimensional Gromov-Hausdorff limits of n-dimensional Riemannian manifolds with nonnegative sectional curvature (Corollary 7.47.a); posed as an expectation for general Alexandrov spaces.",
+    "related_entries": [
+      "Lott-Villani Synthetic Ricci Curvature Bounds",
+      "Characterization of Smooth Measured Gromov-Hausdorff Ricci Limit Spaces"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 48,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3055,
+        "width": 0.7566,
+        "height": 0.0906
+      },
+      "rects": [
+        {
+          "x": 0.4199,
+          "y": 0.3055,
+          "width": 0.4509,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3231,
+          "width": 0.7566,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3409,
+          "width": 0.4104,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3584,
+          "width": 0.7565,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.376,
+          "width": 0.0909,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "More generally, we expect that for an n-dimensional compact length space (X, d) with Alexandrov curvature bounded below, equipped with the normalized n-dimensional Hausdorff measure \u03bdH , 1. If (X, d) has nonnegative Alexandrov curvature then (X, d, \u03bdH) has nonnegative n-Ricci curvature",
+      "fields": {
+        "statement_summary": {
+          "page_number": 48,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3914,
+            "width": 0.7565,
+            "height": 0.051
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3914,
+              "width": 0.7565,
+              "height": 0.0223
+            },
+            {
+              "x": 0.1144,
+              "y": 0.4116,
+              "width": 0.382,
+              "height": 0.0309
+            }
+          ],
+          "target_text": "For an n-dimensional compact length space (X, d) with Alexandrov curvature bounded below, equipped with normalized n-dimensional Hausdorff measure nu_H: (1) if X has nonnegative Alexandrov curvature, then (X, d, nu_H) has nonnegative n-Ricci curvature; (2) for n > 1, if X has Alexandrov curvature bounded below by K/(n-1), then (X, d, nu_H) has infinity-Ricci curvature bounded below by K (Remark 7.48)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-synthetic-ricci-oneill-theorem",
+    "name": "Synthetic Ricci O'Neill Theorem",
+    "aliases": [
+      "Riemannian Submersion Lower Ricci Bound"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Differential Geometry",
+      "Optimal Transport",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "53C21",
+      "49Q20"
+    ],
+    "statement_summary": "Let p : M -> B be a Riemannian submersion of compact connected manifolds with N >= dim(M) and d nu_M = e^{-Psi_M} dvol_M (Psi_M constant if N = dim M), and let p_* nu_M = e^{-Psi_B} dvol_B. If fiber parallel transport preserves the fiberwise measures up to multiplicative constants, then Ric_N(M) >= 0 implies Ric_N(B) >= 0, and Ric_infinity(M) >= K g_M implies Ric_infinity(B) >= K g_B (Corollary 7.52).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Gives a synthetic optimal-transport proof of part of Lott's (2003) Ricci O'Neill theorem by horizontally lifting optimal Monge transport maps and geodesics from B to M.",
+    "related_entries": [
+      "Bakry-\u00c9mery N-Ricci Tensor",
+      "Preservation of Lower Ricci Curvature Bounds under Compact Group Quotients"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "J. Lott, \u201cSome geometric properties of the Bakry-\u00c9mery-Ricci tensor\u201d, Comment. Math. Helv. 78, p. 865-883 (2003)",
+        "authors": "J. Lott",
+        "year": 2003,
+        "title": "Some geometric properties of the Bakry-\u00c9mery-Ricci tensor",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3825,
+        "width": 0.5285,
+        "height": 0.0563
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3825,
+          "width": 0.2104,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4001,
+          "width": 0.3253,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4177,
+          "width": 0.5285,
+          "height": 0.0212
+        }
+      ],
+      "target_text": "With these assumptions, a. If RicN (M) \u2265 0 then RicN (B) \u2265 0. b. For any K \u2208 R, if Ric\u221e(M) \u2265 KgM then Ric\u221e(B) \u2265 KgB.",
+      "fields": {
+        "name": {
+          "page_number": 49,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1589,
+            "width": 0.7564,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.4583,
+              "y": 0.1589,
+              "width": 0.1008,
+              "height": 0.0202
+            },
+            {
+              "x": 0.7556,
+              "y": 0.1589,
+              "width": 0.1152,
+              "height": 0.0202
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1765,
+              "width": 0.0744,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "Synthetic Ricci O'Neill Theorem"
+        },
+        "entry_type": {
+          "page_number": 49,
+          "box": {
+            "x": 0.1877,
+            "y": 0.638,
+            "width": 0.0807,
+            "height": 0.0202
+          },
+          "rects": [
+            {
+              "x": 0.1877,
+              "y": 0.638,
+              "width": 0.0807,
+              "height": 0.0202
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-wasserstein-alexandrov-curvature",
+    "name": "Nonnegative Alexandrov Curvature of P_2(M)",
+    "aliases": [
+      "Theorem A.8",
+      "Tangent Cones of Wasserstein Space"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Alexandrov Geometry",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "A smooth compact connected Riemannian manifold M has nonnegative sectional curvature if and only if its 2-Wasserstein space P_2(M) has nonnegative Alexandrov curvature (Theorem A.8). When M has nonnegative sectional curvature, the tangent cone of P_2(M) at any absolutely continuous measure mu in P^{ac}_2(M) is the inner product space obtained by completing Lip(M) modulo kernel with respect to Q(phi) = integral_M |nabla phi|^2 d mu (Proposition A.33).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Rigorously justifies Otto's (2001) formal infinite-dimensional Riemannian metric on P_2(M) and its formal nonnegative sectional curvature.",
+    "related_entries": [
+      "Wasserstein Gradient Flows",
+      "Wasserstein Space Geodesics as Optimal Dynamical Transference Plans"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "F. Otto, \u201cThe geometry of dissipative evolution equations: the porous medium equation\u201d, Comm. Partial Differential Equations 26, p. 101-174 (2001)",
+        "authors": "F. Otto",
+        "year": 2001,
+        "title": "The geometry of dissipative evolution equations: the porous medium equation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 51,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3545,
+        "width": 0.751,
+        "height": 0.0379
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3545,
+          "width": 0.751,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3722,
+          "width": 0.5646,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem A.8. A smooth compact connected manifold M has nonnegative sectional curvature if and only if P2(M) has nonnegative Alexandrov curvature.",
+      "fields": {
+        "name": {
+          "page_number": 51,
+          "box": {
+            "x": 0.3846,
+            "y": 0.3722,
+            "width": 0.4861,
+            "height": 0.0498
+          },
+          "rects": [
+            {
+              "x": 0.3846,
+              "y": 0.3722,
+              "width": 0.2944,
+              "height": 0.0202
+            },
+            {
+              "x": 0.7999,
+              "y": 0.3993,
+              "width": 0.0708,
+              "height": 0.0202
+            },
+            {
+              "x": 0.8122,
+              "y": 0.4069,
+              "width": 0.0135,
+              "height": 0.0151
+            }
+          ],
+          "target_text": "Nonnegative Alexandrov Curvature of P_2(M)"
+        },
+        "entry_type": {
+          "page_number": 51,
+          "box": {
+            "x": 0.1144,
+            "y": 0.3552,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.3552,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-legendre-duality-internal-energy",
+    "name": "Legendre Duality and Pushforward Contraction of Internal Energy Functionals",
+    "aliases": [
+      "Theorems B.2 and B.33",
+      "Lower Semicontinuity of U_nu"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Convex Analysis",
+      "Measure Theory",
+      "Optimal Transport",
+      "math.FA",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "28A33",
+      "49N15"
+    ],
+    "statement_summary": "For a compact Hausdorff space X, continuous convex U : [0, infinity) -> R with U(0) = 0, and mu, nu in P(X), U_nu(mu) = sup { integral phi d mu - integral U^*(phi) d nu : phi in L^infinity(X), phi <= U'(infinity) } = sup_M sup { integral phi d mu - integral U^*(phi) d nu : phi in C(X), phi <= U'(M) } (Theorem B.2). Consequently, (mu, nu) -> U_nu(mu) is jointly weak-* lower semicontinuous and nonincreasing under Borel pushforwards: U_{f_* nu}(f_* mu) <= U_nu(mu) (Theorem B.33).",
+    "originators": [
+      "Friedrich Liese",
+      "Igor Vajda",
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 1987,
+    "resolution_details": "As noted in the introduction, Theorem B.33 was previously proved by different means in Liese and Vajda (1987); Lott and Villani provide an independent Legendre-transform proof used also in the noncompact extension (Appendix E).",
+    "related_entries": [
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds",
+      "Equivalence of Weak and Weak-a.c. Displacement Convexity"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "F. Liese and I. Vajda, Convex statistical distances, Teubner-Texte zur Mathematik 95, BSB B. G. Teubner Verlagsgesellschaft, Leipzig (1987)",
+        "authors": "F. Liese and I. Vajda",
+        "year": 1987,
+        "title": "Convex statistical distances",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 60,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3021,
+        "width": 0.7594,
+        "height": 0.1727
+      },
+      "rects": [
+        {
+          "x": 0.825,
+          "y": 0.3021,
+          "width": 0.0488,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1869,
+          "y": 0.3196,
+          "width": 0.0379,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4369,
+          "y": 0.3196,
+          "width": 0.054,
+          "height": 0.0202
+        },
+        {
+          "x": 0.6732,
+          "y": 0.3196,
+          "width": 0.0379,
+          "height": 0.0202
+        },
+        {
+          "x": 0.2818,
+          "y": 0.3372,
+          "width": 0.0426,
+          "height": 0.0202
+        },
+        {
+          "x": 0.3903,
+          "y": 0.3686,
+          "width": 0.0544,
+          "height": 0.0202
+        },
+        {
+          "x": 0.5205,
+          "y": 0.3686,
+          "width": 0.0328,
+          "height": 0.0223
+        },
+        {
+          "x": 0.1534,
+          "y": 0.4059,
+          "width": 0.7203,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4234,
+          "width": 0.3658,
+          "height": 0.0202
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4546,
+          "width": 0.0595,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4105,
+          "y": 0.4546,
+          "width": 0.0854,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "(i) U\u03bd (\u00b5) is a lower semicontinuous function of (\u00b5, \u03bd) \u2208 P(X) \u00d7 P(X). ... (ii) U\u03bd (\u00b5) is nonincreasing under pushforward. That is, if Y is a compact Hausdorff space and f : X \u2192 Y is a Borel map then (B.35) Uf\u2217\u03bd(f\u2217\u00b5) \u2264 U\u03bd (\u00b5).",
+      "fields": {
+        "entry_type": {
+          "page_number": 60,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2852,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2852,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-noncompact-mgh-stability-n-ricci",
+    "name": "Noncompact Stability of Nonnegative N-Ricci Curvature and Tangent Cones",
+    "aliases": [
+      "Theorem E.40",
+      "Corollary E.44",
+      "Proper Pointed Measured Gromov-Hausdorff Stability"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Metric Measure Spaces",
+      "Optimal Transport",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20"
+    ],
+    "statement_summary": "For complete pointed locally compact measured length spaces with reference measure nu in M_{-2(N-1)}(X), nonnegative N-Ricci curvature is preserved under proper pointed M_{-2(N-1)}-measured Gromov-Hausdorff limits (Theorem E.40). For N in (2, infinity), it is preserved under ordinary pointed measured Gromov-Hausdorff limits (Corollary E.44); in particular, every tangent cone (T_* X, o, nu_infinity) of such a space also has nonnegative N-Ricci curvature (Example E.45).",
+    "originators": [
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2009,
+    "resolution_details": "Extends Theorem 5.19 to noncompact spaces with infinite-mass Radon reference measures. Note that the borderline case N = 2 (e.g. R^2 with Lebesgue measure) is not covered by M_{-2(N-1)}.",
+    "related_entries": [
+      "Measured Gromov-Hausdorff Stability of Lower Ricci Bounds",
+      "Synthetic Bishop-Gromov Inequality"
+    ],
+    "source_paper_id": "W1968781546",
+    "source_paper_url": "https://openalex.org/W1968781546",
+    "primary_references": [
+      {
+        "citation_text": "J. Cheeger and T. Colding, \u201cOn the structure of spaces with Ricci curvature bounded below I\u201d, J. Diff. Geom. 46, p. 37-74 (1997)",
+        "authors": "J. Cheeger and T. Colding",
+        "year": 1997,
+        "title": "On the structure of spaces with Ricci curvature bounded below I",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "W1968781546",
+      "openalex": "W1968781546",
+      "file_path": "/home/peter/mathdb/data/downloads/W1968781546/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 76,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1174,
+        "width": 0.7572,
+        "height": 0.0729
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1174,
+          "width": 0.7572,
+          "height": 0.0309
+        },
+        {
+          "x": 0.4044,
+          "y": 0.1248,
+          "width": 0.0289,
+          "height": 0.0151
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1349,
+          "width": 0.7565,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1525,
+          "width": 0.7565,
+          "height": 0.0212
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1701,
+          "width": 0.4157,
+          "height": 0.0202
+        }
+      ],
+      "target_text": "Theorem E.40. Let {(Xi, \u22c6i, \u03bdi)}\u221ei=1 be a sequence of complete pointed measured locally compact length spaces with limi\u2192\u221e(Xi, \u22c6i, \u03bdi) = (X, \u22c6, \u03bd\u221e) in the proper pointed M\u22122(N\u22121)-measured Gromov\u2013Hausdorff topology. If each (Xi, \u03bdi) has nonnegative N-Ricci curvature then (X, \u03bd\u221e) has nonnegative N-Ricci curvature.",
+      "fields": {
+        "entry_type": {
+          "page_number": 76,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1181,
+            "width": 0.0923,
+            "height": 0.0187
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1181,
+              "width": 0.0923,
+              "height": 0.0187
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

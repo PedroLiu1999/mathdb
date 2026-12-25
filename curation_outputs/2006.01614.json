@@ -1,0 +1,3347 @@
+[
+  {
+    "entry_id": "lo-ncc",
+    "name": "NCC (Weak Countable Choice Principle for Existential Cantor-Space Formulas)",
+    "aliases": [
+      "NCC"
+    ],
+    "entry_type": "principle",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Axiom of Choice",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03D65",
+      "03F35"
+    ],
+    "statement_summary": "For any type-2 functional Y^2 and A(n, m) defined as (exists f in 2^N)(Y(f, m, n) = 0), if (forall n^0)(exists m^0) A(n, m) then (exists g^1)(forall n^0) A(n, g(n)). This weak choice principle is provable in ZF and in Z_2^Omega (a conservative extension of Z_2) and suffices to replace QF-AC^{0,1} in many higher-order Reverse Mathematics equivalences.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Provable in ZF, in Z_2^Omega, and in RCA_0^omega + BOOT. Over RCA_0^omega, QF-AC^{0,1} -> NCC -> Delta-CA. NCC also implies NBI (no bijection from [0,1] to N) but cannot prove NIN (no injection from [0,1] to N) even combined with Z_2^omega.",
+    "related_entries": [
+      "Quantifier-Free Axiom of Choice (QF-AC)",
+      "Delta-Comprehension (Delta-CA)",
+      "Bootstrap Axiom (BOOT)",
+      "MCC",
+      "Pincherle's Theorem (PIT_o)",
+      "HBC"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, On the uncountability of R, Submitted, arxiv: https://arxiv.org/abs/2007.07560 (2020), pp. 37.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "On the uncountability of R",
+        "doi_or_arxiv": "arXiv:2007.07560",
+        "role": "related"
+      },
+      {
+        "citation_text": "Sam Sanders, Plato and the foundations of mathematics, Submitted, arxiv: https://arxiv.org/abs/1908.05676 (2019), pp. 40.",
+        "authors": "Sam Sanders",
+        "year": 2019,
+        "title": "Plato and the foundations of mathematics",
+        "doi_or_arxiv": "arXiv:1908.05676",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2683,
+        "width": 0.5927,
+        "height": 0.0634
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.2683,
+          "width": 0.5732,
+          "height": 0.0197
+        },
+        {
+          "x": 0.5991,
+          "y": 0.2742,
+          "width": 0.013,
+          "height": 0.0138
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2812,
+          "width": 0.5927,
+          "height": 0.0213
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2991,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3141,
+          "width": 0.0754,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Clearly, this principle is provable in ZF and even in Z\u21262, a conservative extension of Z2 introduced in Section 2.2. The replacement of QF-AC0,1 by NCC is for the most part non-trivial and introduces a lot more technical detail, as will become clear in Section 3.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.3895,
+            "y": 0.2076,
+            "width": 0.0726,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3895,
+              "y": 0.2076,
+              "width": 0.0726,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "principle"
+        },
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.4832,
+            "y": 0.1924,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4832,
+              "y": 0.1924,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-mcc",
+    "name": "MCC (Weak Countable Choice Principle for Universal Cantor-Space Formulas)",
+    "aliases": [
+      "MCC"
+    ],
+    "entry_type": "principle",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Axiom of Choice",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03D65",
+      "03F35"
+    ],
+    "statement_summary": "For any type-2 functional Y^2 and A(n, m) defined as (forall g in 2^N)(Y(g, m, n) = 0), if (forall n^0)(exists m^0) A(n, m) then (exists h^1)(forall n^0) A(n, h(n)). Used for proving the Baire category theorem for higher-order open sets; total realisers (theta-functionals) for MCC are computationally equivalent to Kleene's exists^3.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Total realisers theta satisfying MCC(theta) compute Kleene's exists^3 via a term of Godel's T and vice versa; RCA_0^omega proves (exists theta)MCC(theta) <-> (exists^3).",
+    "related_entries": [
+      "NCC",
+      "Baire Category Theorem",
+      "Kleene's exists^3"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Open sets in Reverse Mathematics and Computability Theory, Journal of Logic and Computability 30 (2020), no. 8.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Open sets in Reverse Mathematics and Computability Theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5036,
+        "width": 0.5926,
+        "height": 0.0808
+      },
+      "rects": [
+        {
+          "x": 0.5175,
+          "y": 0.5036,
+          "width": 0.2789,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5186,
+          "width": 0.4646,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5413,
+          "width": 0.5328,
+          "height": 0.0193
+        },
+        {
+          "x": 0.3373,
+          "y": 0.5645,
+          "width": 0.3252,
+          "height": 0.02
+        }
+      ],
+      "target_text": "Similarly, NCC does not seem to suffice to prove the Baire category theorem and the following one does. Definition 3.8. [MCC] For Y2 and A(n, m) \u2261 (\u2200g \u2208 2N)(Y (g, m, n) = 0): (\u2200n0)(\u2203m0)A(n, m) \u2192 (\u2203h1)(\u2200n0)A(n, h(n)).",
+      "fields": {
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.402,
+            "y": 0.7994,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.402,
+              "y": 0.7994,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-pincherles-theorem",
+    "name": "Pincherle's Theorem",
+    "aliases": [
+      "PITo",
+      "Pincherle's original theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03D65",
+      "03F35"
+    ],
+    "statement_summary": "A locally bounded function F : 2^N -> N (with a realiser G : 2^N -> N such that g in [f bar G(f)] implies F(g) <= G(f)) is bounded on Cantor space 2^N: there exists N in N such that F(g) <= N for all g in 2^N.",
+    "originators": [
+      "Salvatore Pincherle"
+    ],
+    "year_formulated": 1882,
+    "resolution_details": "Exhibits the Pincherle phenomenon: Z_2^omega cannot prove PITo while Z_2^Omega (and ZF) can; RCA_0^omega + QF-AC^{0,1} proves WKL <-> PITo, and this equivalence also holds over RCA_0^omega + NCC. Even a weak realiser for PITo cannot be computed (Kleene S1-S9) in terms of any type-2 functional.",
+    "related_entries": [
+      "Uniform Pincherle's Theorem (PITu)",
+      "Weak Konig's Lemma (WKL)",
+      "NCC",
+      "Heine-Borel Theorem for Closed Sets (HBC)"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Salvatore Pincherle, Sopra alcuni sviluppi in serie per funzioni analitiche (1882), Opere Scelte, I, Roma (1954), 64\u201391.",
+        "authors": "Salvatore Pincherle",
+        "year": 1882,
+        "title": "Sopra alcuni sviluppi in serie per funzioni analitiche",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Pincherle\u2019s theorem in Reverse Mathematics and computability theory, Annals of Pure and Applied Logic, doi: 10.1016/j.apal.2020.102788 (2020).",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Pincherle's theorem in Reverse Mathematics and computability theory",
+        "doi_or_arxiv": "10.1016/j.apal.2020.102788",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6671,
+        "width": 0.5926,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.7616,
+          "y": 0.6671,
+          "width": 0.0345,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6823,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6973,
+          "width": 0.5924,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7124,
+          "width": 0.4034,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "The most basic example is Pincherle\u2019s theorem, published around 1882 in [32, p. 67] and studied in [29]. This third-order theorem expresses that a locally bounded function is bounded, say on Cantor space for simplicity.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3707,
+            "y": 0.6823,
+            "width": 0.1524,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3707,
+              "y": 0.6823,
+              "width": 0.1524,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Pincherle's Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4565,
+            "y": 0.6823,
+            "width": 0.0665,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4565,
+              "y": 0.6823,
+              "width": 0.0665,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6557,
+            "y": 0.6823,
+            "width": 0.0394,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6557,
+              "y": 0.6823,
+              "width": 0.0394,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "1882"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-uniform-pincherles-theorem",
+    "name": "Uniform Pincherle's Theorem",
+    "aliases": [
+      "PITu"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03D65",
+      "03F35"
+    ],
+    "statement_summary": "For every G : 2^N -> N, there exists N in N such that for every F : 2^N -> N satisfying LOC(F, G), F(g) <= N for all g in 2^N.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Computing a realiser M_u(G) for PITu amounts to finding a bound k on the size of a finite sub-cover of the canonical cover of 2^N (task (B)). Any weak partial NCC-realiser computes M_u(G). Together with exists^2, M_u computes a total extension of transfinite recursion Gamma.",
+    "related_entries": [
+      "Pincherle's Theorem (PITo)",
+      "HBU",
+      "Partial NCC-realisers"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Pincherle\u2019s theorem in Reverse Mathematics and computability theory, Annals of Pure and Applied Logic, doi: 10.1016/j.apal.2020.102788 (2020).",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Pincherle's theorem in Reverse Mathematics and computability theory",
+        "doi_or_arxiv": "10.1016/j.apal.2020.102788",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2833,
+        "width": 0.5926,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.2833,
+          "width": 0.5732,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2972,
+          "width": 0.5919,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3136,
+          "width": 0.2775,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "For the uniform version PITu, we considered Pincherle realisers M3u in [29] such that whenever G : 2N \u2192 N then Mu(G) is an upper bound for all functions F satisfying LOC(F, G) from Section 3.2.",
+      "fields": {
+        "name": {
+          "page_number": 23,
+          "box": {
+            "x": 0.4052,
+            "y": 0.5009,
+            "width": 0.2083,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4052,
+              "y": 0.5009,
+              "width": 0.2083,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Uniform Pincherle's Theorem"
+        },
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4858,
+            "width": 0.587,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.7481,
+              "y": 0.4858,
+              "width": 0.0427,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.5009,
+              "width": 0.0338,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 23,
+          "box": {
+            "x": 0.7036,
+            "y": 0.5009,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.7036,
+              "y": 0.5009,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 23,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2985,
+            "width": 0.153,
+            "height": 0.1082
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2985,
+              "width": 0.0364,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.3136,
+              "width": 0.153,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2536,
+              "y": 0.3286,
+              "width": 0.0201,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2999,
+              "y": 0.3589,
+              "width": 0.026,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2716,
+              "y": 0.3891,
+              "width": 0.0291,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "For every G : 2^N -> N, there exists N in N such that for every F : 2^N -> N satisfying LOC(F, G), F(g) <= N for all g in 2^N."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-reverse-mathematics",
+    "name": "Reverse Mathematics",
+    "aliases": [
+      "RM"
+    ],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Second-Order Arithmetic",
+      "Foundations of Mathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "A program in the foundations of mathematics initiated around 1975 by Harvey Friedman and developed extensively by Stephen Simpson. Its main question asks what minimal axioms are needed to prove a given theorem of ordinary (non-set-theoretic) mathematics, typically calibrated over the base theory RCA_0 in second-order arithmetic Z_2.",
+    "originators": [
+      "Harvey Friedman",
+      "Stephen G. Simpson"
+    ],
+    "year_formulated": 1975,
+    "resolution_details": null,
+    "related_entries": [
+      "Higher-Order Reverse Mathematics",
+      "RCA_0^omega",
+      "Weak Konig's Lemma (WKL)",
+      "ACA_0",
+      "Pi_1^1-CA_0"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Harvey Friedman, Some systems of second order arithmetic and their use, Proceedings of the International Congress of Mathematicians (Vancouver, B. C., 1974), Vol. 1, 1975, pp. 235\u2013242.",
+        "authors": "Harvey Friedman",
+        "year": 1975,
+        "title": "Some systems of second order arithmetic and their use",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Stephen G. Simpson, Subsystems of second order arithmetic, 2nd ed., Perspectives in Logic, CUP, 2009.",
+        "authors": "Stephen G. Simpson",
+        "year": 2009,
+        "title": "Subsystems of second order arithmetic",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3317,
+        "width": 0.5928,
+        "height": 0.0629
+      },
+      "rects": [
+        {
+          "x": 0.4283,
+          "y": 0.3317,
+          "width": 0.3625,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3467,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3618,
+          "width": 0.5928,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.377,
+          "width": 0.5452,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Reverse Mathematics is a program in the foundations of mathematics initiated around 1975 by Friedman ([7, 8]) and developed extensively by Simpson ([47]). The aim of RM is to identify the minimal axioms needed to prove theorems of ordinary, i.e. non-set theoretical, mathematics.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2371,
+            "y": 0.3323,
+            "width": 0.1896,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2371,
+              "y": 0.3323,
+              "width": 0.1896,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Reverse Mathematics"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.6203,
+            "y": 0.3317,
+            "width": 0.0668,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.6203,
+              "y": 0.3317,
+              "width": 0.0668,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "program"
+        },
+        "era_tier": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4167,
+            "y": 0.4738,
+            "width": 0.073,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4167,
+              "y": 0.4738,
+              "width": 0.073,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "classical"
+        },
+        "year_formulated": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4908,
+            "y": 0.3467,
+            "width": 0.0394,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4908,
+              "y": 0.3467,
+              "width": 0.0394,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "1975"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-higher-order-reverse-mathematics",
+    "name": "Higher-Order Reverse Mathematics",
+    "aliases": [
+      "Kohlenbach's higher-order Reverse Mathematics"
+    ],
+    "entry_type": "program",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "A generalisation of classical second-order Reverse Mathematics to the language L^omega of higher-order arithmetic (all finite types T), formulated over Kohlenbach's base theory RCA_0^omega. It calibrates theorems involving genuinely higher-order objects such as arbitrary functions, functionals, and uncountable open covers without coding them into second-order arithmetic.",
+    "originators": [
+      "Ulrich Kohlenbach"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": null,
+    "related_entries": [
+      "Reverse Mathematics",
+      "RCA_0^omega",
+      "ECF-Interpretation",
+      "Z_2^omega and Z_2^Omega"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Ulrich Kohlenbach, Higher order reverse mathematics, Reverse mathematics 2001, Lect. Notes Log., vol. 21, ASL, 2005, pp. 281\u2013295.",
+        "authors": "Ulrich Kohlenbach",
+        "year": 2005,
+        "title": "Higher order reverse mathematics",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4103,
+        "width": 0.5926,
+        "height": 0.0499
+      },
+      "rects": [
+        {
+          "x": 0.2407,
+          "y": 0.4103,
+          "width": 0.5503,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4253,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4381,
+          "width": 0.1683,
+          "height": 0.02
+        },
+        {
+          "x": 0.2356,
+          "y": 0.4463,
+          "width": 0.013,
+          "height": 0.0138
+        }
+      ],
+      "target_text": "We expect basic familiarity with RM, but do sketch some aspects of Kohlenbach\u2019s higher-order RM ([19]) essential to this paper, including the base theory RCA\u03c90 (Definition 2.1).",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2924,
+            "width": 0.2229,
+            "height": 0.0563
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2924,
+              "width": 0.0935,
+              "height": 0.0166
+            },
+            {
+              "x": 0.2371,
+              "y": 0.3323,
+              "width": 0.1896,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "lo-higher-order-reverse-mathematics"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-rca0-omega",
+    "name": "RCA_0^omega",
+    "aliases": [
+      "Kohlenbach's base theory"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Type Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "The base theory of higher-order Reverse Mathematics in L^omega, consisting of ordered semi-ring axioms for N, axioms for the K and S combinators, the recursor constant R_0 for primitive recursion, the axiom of extensionality E_{rho,tau} for all finite types, quantifier-free induction, and QF-AC^{1,0}. It is conservative over RCA_0 via the ECF-interpretation.",
+    "originators": [
+      "Ulrich Kohlenbach"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "RCA_0^omega and RCA_0 prove the same sentences up to language, connected by the ECF-interpretation.",
+    "related_entries": [
+      "Higher-Order Reverse Mathematics",
+      "QF-AC",
+      "ECF-Interpretation",
+      "Godel's System T"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Ulrich Kohlenbach, Higher order reverse mathematics, Reverse mathematics 2001, Lect. Notes Log., vol. 21, ASL, 2005, pp. 281\u2013295.",
+        "authors": "Ulrich Kohlenbach",
+        "year": 2005,
+        "title": "Higher order reverse mathematics",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3791,
+        "width": 0.5871,
+        "height": 0.035
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.3791,
+          "width": 0.5677,
+          "height": 0.0209
+        },
+        {
+          "x": 0.4334,
+          "y": 0.3874,
+          "width": 0.013,
+          "height": 0.0138
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3965,
+          "width": 0.4426,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "As discussed in [19, \u00a72], RCA\u03c90 and RCA0 prove the same sentences \u2018up to language\u2019 as the latter is set-based and the former function-based.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4699,
+            "y": 0.2756,
+            "width": 0.0536,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4699,
+              "y": 0.2756,
+              "width": 0.0536,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-qf-ac",
+    "name": "Quantifier-Free Axiom of Choice",
+    "aliases": [
+      "QF-AC",
+      "QF-AC^{sigma,tau}",
+      "QF-AC^{0,1}"
+    ],
+    "entry_type": "axiom_system",
+    "status": "independent",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Axiom of Choice",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03E25",
+      "03F35"
+    ],
+    "statement_summary": "Axiom schema for finite types sigma, tau stating that for any quantifier-free formula A in L^omega, (forall x^sigma)(exists y^tau) A(x, y) implies (exists Y^{sigma->tau})(forall x^sigma) A(x, Y(x)). While QF-AC^{1,0} is included in RCA_0^omega, QF-AC^{0,1} is a strong fragment of countable choice not provable in ZF.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "QF-AC^{0,1} is not provable in ZF, yet over RCA_0^omega it implies NCC and proves equivalences such as WKL <-> PITo and WKL <-> HBC.",
+    "related_entries": [
+      "Axiom of Choice (AC)",
+      "NCC",
+      "RCA_0^omega"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Ulrich Kohlenbach, Higher order reverse mathematics, Reverse mathematics 2001, Lect. Notes Log., vol. 21, ASL, 2005, pp. 281\u2013295.",
+        "authors": "Ulrich Kohlenbach",
+        "year": 2005,
+        "title": "Higher order reverse mathematics",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3191,
+        "width": 0.5847,
+        "height": 0.0584
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.3191,
+          "width": 0.5512,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2881,
+          "y": 0.3394,
+          "width": 0.3442,
+          "height": 0.0176
+        },
+        {
+          "x": 0.7103,
+          "y": 0.337,
+          "width": 0.0783,
+          "height": 0.02
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3599,
+          "width": 0.4003,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Definition 2.2. The axiom QF-AC consists of the following for all \u03c3, \u03c4 \u2208 T: (\u2200x\u03c3)(\u2203y\u03c4)A(x, y) \u2192 (\u2203Y\u03c3\u2192\u03c4)(\u2200x\u03c3)A(x, Y(x)), (QF-AC\u03c3,\u03c4) for any quantifier-free formula A in the language of L\u03c9.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3652,
+            "y": 0.2756,
+            "width": 0.2302,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3652,
+              "y": 0.2756,
+              "width": 0.2302,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Quantifier-Free Axiom of Choice"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3661,
+            "y": 0.26,
+            "width": 0.0497,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3661,
+              "y": 0.26,
+              "width": 0.0497,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-godels-system-t",
+    "name": "G\u00f6del's System T",
+    "aliases": [
+      "System T"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Type Theory",
+      "Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F10",
+      "03D65"
+    ],
+    "statement_summary": "The class of all higher-order primitive recursive functionals obtained from combinators and the recursor constants R_rho for all finite types rho in T.",
+    "originators": [
+      "Kurt G\u00f6del"
+    ],
+    "year_formulated": null,
+    "resolution_details": null,
+    "related_entries": [
+      "RCA_0^omega",
+      "Dialectica Interpretation",
+      "ECF-Interpretation"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Jeremy Avigad and Solomon Feferman, G\u00f6del\u2019s functional (\u201cDialectica\u201d) interpretation, Handbook of proof theory, Stud. Logic Found. Math., vol. 137, 1998, pp. 337\u2013405.",
+        "authors": "Jeremy Avigad, Solomon Feferman",
+        "year": 1998,
+        "title": "G\u00f6del's functional (\"Dialectica\") interpretation",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.2038,
+        "y": 0.3965,
+        "width": 0.5925,
+        "height": 0.0479
+      },
+      "rects": [
+        {
+          "x": 0.6465,
+          "y": 0.3965,
+          "width": 0.1497,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4117,
+          "width": 0.5925,
+          "height": 0.0182
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4268,
+          "width": 0.5636,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Recursion as in (2.2) is called primitive recursion; the class of functionals obtained from R\u03c1 for all \u03c1 \u2208 T is called G\u00f6del\u2019s system T of all (higher-order) primitive recursive functionals.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.2661,
+            "y": 0.4273,
+            "width": 0.1296,
+            "height": 0.0168
+          },
+          "rects": [
+            {
+              "x": 0.2661,
+              "y": 0.4273,
+              "width": 0.1296,
+              "height": 0.0168
+            }
+          ],
+          "target_text": "G\u00f6del's System T"
+        },
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.501,
+            "y": 0.1198,
+            "width": 0.0622,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.501,
+              "y": 0.1198,
+              "width": 0.0622,
+              "height": 0.0138
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-ecf-interpretation",
+    "name": "ECF-Interpretation",
+    "aliases": [
+      "ECF"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F35",
+      "03B30"
+    ],
+    "statement_summary": "A canonical translation [A]_ECF of higher-order formulas A in L^omega into second-order formulas by replacing all variables of type 2 and higher with type-1 variables ranging over associates (RM-codes) for continuous functionals. If RCA_0^omega proves A, then RCA_0 proves [A]_ECF up to language.",
+    "originators": [
+      "Anne Sjerp Troelstra"
+    ],
+    "year_formulated": 1973,
+    "resolution_details": null,
+    "related_entries": [
+      "RCA_0^omega",
+      "Higher-Order Reverse Mathematics",
+      "Delta-Comprehension (Delta-CA)"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Anne Sjerp Troelstra, Metamathematical investigation of intuitionistic arithmetic and analysis, Springer Berlin, 1973. Lecture Notes in Mathematics, Vol. 344.",
+        "authors": "Anne Sjerp Troelstra",
+        "year": 1973,
+        "title": "Metamathematical investigation of intuitionistic arithmetic and analysis",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2758,
+        "width": 0.5935,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.2758,
+          "width": 0.5741,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2909,
+          "width": 0.5925,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.3059,
+          "width": 0.5614,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "In light of the widespread use of codes in RM and the common practise of identifying codes with the objects being coded, it is no exaggeration to refer to ECF as the canonical embedding of higher-order into second-order arithmetic.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3481,
+            "y": 0.1471,
+            "width": 0.1511,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3481,
+              "y": 0.1471,
+              "width": 0.1511,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "ECF-Interpretation"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.5514,
+            "y": 0.6032,
+            "width": 0.0524,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5514,
+              "y": 0.6032,
+              "width": 0.0524,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3822,
+            "y": 0.6665,
+            "width": 0.0861,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.6665,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3822,
+            "y": 0.6665,
+            "width": 0.0861,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.6665,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-kleene-s1-s9-computability",
+    "name": "Kleene's S1-S9 Higher-Order Computability",
+    "aliases": [
+      "Kleene computability",
+      "S1-S9 computation schemes"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Computability Theory",
+      "Higher-Order Computability",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65"
+    ],
+    "statement_summary": "A formal definition of computability for functionals of arbitrary finite type given by Kleene's nine inductive clauses S1-S9 (including S8 functional composition and S9 reflection/enumeration). Serves as the standard framework for higher-order relative computability and non-computability results.",
+    "originators": [
+      "Stephen C. Kleene"
+    ],
+    "year_formulated": 1959,
+    "resolution_details": null,
+    "related_entries": [
+      "Countably Based Functionals",
+      "Kleene's exists^3",
+      "Gandy's Superjump"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Stephen C. Kleene, Recursive functionals and quantifiers of finite types. I, Trans. Amer. Math. Soc. 91 (1959), 1\u201352, DOI 10.2307/1993145. MR102480",
+        "authors": "Stephen C. Kleene",
+        "year": 1959,
+        "title": "Recursive functionals and quantifiers of finite types. I",
+        "doi_or_arxiv": "10.2307/1993145",
+        "role": "origin"
+      },
+      {
+        "citation_text": "John Longley and Dag Normann, Higher-order Computability, Theory and Applications of Computability, Springer, 2015.",
+        "authors": "John Longley, Dag Normann",
+        "year": 2015,
+        "title": "Higher-order Computability",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2603,
+        "y": 0.6335,
+        "width": 0.5359,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.2603,
+          "y": 0.6335,
+          "width": 0.5359,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2603,
+          "y": 0.6485,
+          "width": 0.5359,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "We adopt Kleene\u2019s notion of higher-order computation as given by his nine clauses S1-S9 (see [21, Ch. 5] or [17]) as our official notion of \u2018computable\u2019.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3336,
+            "y": 0.6335,
+            "width": 0.2259,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3336,
+              "y": 0.6335,
+              "width": 0.0655,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4659,
+              "y": 0.6339,
+              "width": 0.0935,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Kleene's S1-S9 Higher-Order Computability"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.472,
+            "y": 0.5556,
+            "width": 0.0633,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.472,
+              "y": 0.5556,
+              "width": 0.0633,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3822,
+            "y": 0.6665,
+            "width": 0.0861,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.6665,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "foundational_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-countably-based-functionals",
+    "name": "Countably Based Functionals",
+    "aliases": [
+      "Countably based type-3 functional"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65"
+    ],
+    "statement_summary": "A functional Phi^3 is countably based if for every F^2 there exists a countable subset X of N^N such that Phi(F) = Phi(G) for every G agreeing with F on X. This provides a higher-order analogue of continuous functionals; in particular, Kleene's exists^3 is not countably based, so no countably based functional can compute exists^3.",
+    "originators": [
+      "Stanley Wainer",
+      "John P. Hartley"
+    ],
+    "year_formulated": 1983,
+    "resolution_details": "Under ZFC + CH, Hartley (1983) proved that if Phi^3 is not countably based, then there is some F^2 such that exists^3 is computable in Phi and F. Normann and Sanders (2020) proved that CH is equivalent to the existence of a countably based partial NCC-realiser.",
+    "related_entries": [
+      "Kleene's S1-S9 Higher-Order Computability",
+      "Continuum Hypothesis (CH)",
+      "Kleene's exists^3"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "John P. Hartley, The countably based functionals, J. Symbolic Logic 48 (1983), no. 2, 458\u2013474.",
+        "authors": "John P. Hartley",
+        "year": 1983,
+        "title": "The countably based functionals",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.2038,
+        "y": 0.751,
+        "width": 0.5926,
+        "height": 0.0345
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.751,
+          "width": 0.5926,
+          "height": 0.0193
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7666,
+          "width": 0.5112,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "Definition 2.6. A functional \u03a63 is countably based if for every F2 there is countable X \u2282 NN such that \u03a6(F) = \u03a6(G) for every G that agrees with F on X.",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3159,
+            "y": 0.8389,
+            "width": 0.2047,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3159,
+              "y": 0.8389,
+              "width": 0.2047,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Countably Based Functionals"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.4257,
+            "y": 0.8211,
+            "width": 0.0524,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4257,
+              "y": 0.8211,
+              "width": 0.0524,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3822,
+            "y": 0.6665,
+            "width": 0.0861,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.6665,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 7,
+          "box": {
+            "x": 0.3822,
+            "y": 0.6665,
+            "width": 0.0861,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3822,
+              "y": 0.6665,
+              "width": 0.0861,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-z2-omega-and-z2-capital-omega",
+    "name": "Conservative Extensions Z_2^omega and Z_2^Omega of Second-Order Arithmetic",
+    "aliases": [
+      "Z_2^omega",
+      "Z_2^Omega"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Second-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "Two conservative extensions of full second-order arithmetic Z_2 in L^omega: Z_2^omega is the union over k of Pi_k^1-CA_0^omega = RCA_0^omega + (S_k^2) where S_k^2 decides Sigma_k^1-formulas, while Z_2^Omega = RCA_0^omega + (exists^3) where Kleene's fourth-order quantifier exists^3 decides (exists f^1)(Y(f) = 0). Despite both being conservative over Z_2, Z_2^Omega proves PITo, HBC, and HBU whereas Z_2^omega cannot.",
+    "originators": [
+      "James Hunter",
+      "Ulrich Kohlenbach"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Conservative over Z_2 by Hunter (2008, Cor. 2.6). Over RCA_0^omega, (exists^3) <-> [(exists^2) + (kappa_0^3)].",
+    "related_entries": [
+      "Higher-Order Reverse Mathematics",
+      "RCA_0^omega",
+      "Pincherle's Theorem (PITo)",
+      "HBU",
+      "HBC"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "James Hunter, Higher-order reverse topology, ProQuest LLC, Ann Arbor, MI, 2008. Thesis (Ph.D.)\u2013The University of Wisconsin - Madison.",
+        "authors": "James Hunter",
+        "year": 2008,
+        "title": "Higher-order reverse topology",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7837,
+        "width": 0.5926,
+        "height": 0.0515
+      },
+      "rects": [
+        {
+          "x": 0.2363,
+          "y": 0.7837,
+          "width": 0.5546,
+          "height": 0.0221
+        },
+        {
+          "x": 0.3885,
+          "y": 0.7919,
+          "width": 0.0797,
+          "height": 0.0138
+        },
+        {
+          "x": 0.5636,
+          "y": 0.7919,
+          "width": 0.1132,
+          "height": 0.014
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8024,
+          "width": 0.5926,
+          "height": 0.0199
+        },
+        {
+          "x": 0.691,
+          "y": 0.8084,
+          "width": 0.0711,
+          "height": 0.0138
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8176,
+          "width": 0.391,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "we therefore define Z\u21262 \u2261 RCA\u03c90 + (\u22033) and Z\u03c92 \u2261 \u222ak\u03a01k-CA\u03c90, which are conservative over Z2 by [15, Cor. 2.6]. Despite this close connection, Z\u03c92 and Z\u21262 can behave quite differently, as discussed in e.g. [27, \u00a72.2].",
+      "fields": {
+        "entry_type": {
+          "page_number": 8,
+          "box": {
+            "x": 0.2299,
+            "y": 0.1198,
+            "width": 0.0522,
+            "height": 0.0138
+          },
+          "rects": [
+            {
+              "x": 0.2299,
+              "y": 0.1198,
+              "width": 0.0522,
+              "height": 0.0138
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-heine-borel-uncountable",
+    "name": "Uncountable Heine-Borel Theorem (Cousin's Lemma)",
+    "aliases": [
+      "HBU",
+      "HBUc",
+      "Cousin's lemma",
+      "Special fan functional"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Real Analysis",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03D65",
+      "03F35"
+    ],
+    "statement_summary": "For any functional Psi : R -> R^+, the uncountable canonical open cover union_{x in [0,1]} (x - Psi(x), x + Psi(x)) of [0,1] admits a finite sub-covering. Equivalently on Cantor space (HBUc), for any G : 2^N -> N there exist f_1, ..., f_k in 2^N such that union_{i<=k} [f_i bar G(f_i)] covers 2^N. A realiser Theta for HBUc is called a special fan functional.",
+    "originators": [
+      "Pierre Cousin"
+    ],
+    "year_formulated": 1895,
+    "resolution_details": "Z_2^Omega proves HBU, but Z_2^omega + QF-AC^{0,1} cannot prove HBU. Basic properties of the gauge integral are equivalent to HBU.",
+    "related_entries": [
+      "Z_2^omega and Z_2^Omega",
+      "Uniform Pincherle's Theorem (PITu)",
+      "HBC"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Pierre Cousin, Sur les fonctions de n variables complexes, Acta Math. 19 (1895), 1\u201361.",
+        "authors": "Pierre Cousin",
+        "year": 1895,
+        "title": "Sur les fonctions de n variables complexes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Dag Normann and Sam Sanders, On the mathematical and foundational significance of the uncountable, Journal of Mathematical Logic, https://doi.org/10.1142/S0219061319500016 (2019).",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2019,
+        "title": "On the mathematical and foundational significance of the uncountable",
+        "doi_or_arxiv": "10.1142/S0219061319500016",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2688,
+        "width": 0.5928,
+        "height": 0.0326
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2688,
+          "width": 0.5928,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2838,
+          "width": 0.3108,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Note that HBU is almost verbatim Cousin\u2019s lemma ([5, p. 22]), i.e. the Heine-Borel theorem restricted to canonical coverings.",
+      "fields": {
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.3181,
+            "y": 0.2258,
+            "width": 0.2521,
+            "height": 0.0601
+          },
+          "rects": [
+            {
+              "x": 0.3181,
+              "y": 0.2258,
+              "width": 0.1581,
+              "height": 0.0176
+            },
+            {
+              "x": 0.4518,
+              "y": 0.2692,
+              "width": 0.1184,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "Uncountable Heine-Borel Theorem (Cousin's Lemma)"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.4071,
+            "y": 0.2258,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.4071,
+              "y": 0.2258,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2354,
+            "y": 0.2965,
+            "width": 0.561,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.4871,
+              "y": 0.2965,
+              "width": 0.3093,
+              "height": 0.0204
+            },
+            {
+              "x": 0.4971,
+              "y": 0.3051,
+              "width": 0.013,
+              "height": 0.0138
+            },
+            {
+              "x": 0.2354,
+              "y": 0.3143,
+              "width": 0.269,
+              "height": 0.0176
+            },
+            {
+              "x": 0.5703,
+              "y": 0.3143,
+              "width": 0.1691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Z_2^Omega proves HBU, but Z_2^omega + QF-AC^{0,1} cannot prove HBU. Basic properties of the gauge integral are equivalent to HBU."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-boot-axiom",
+    "name": "Bootstrap Axiom (BOOT)",
+    "aliases": [
+      "BOOT"
+    ],
+    "entry_type": "axiom_system",
+    "status": "independent",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For every type-2 functional Y^2, there exists a subset X of N such that for all n in N, n in X if and only if (exists f in N^N)(Y(f, n) = 0). Equivalent to the monotone convergence theorem for nets indexed by Baire space and closely related to Feferman's projection axiom (Proj_1) and Hilbert-Bernays' system H.",
+    "originators": [
+      "Sam Sanders"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Over RCA_0^omega + NCC, BOOT is equivalent to open+ + ACA_0. Also RCA_0^omega + BOOT proves NCC.",
+    "related_entries": [
+      "open+ Coding Principle",
+      "NCC",
+      "Cantor-Bendixson Theorem (CBT)",
+      "ACA_0"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Sam Sanders, Plato and the foundations of mathematics, Submitted, arxiv: https://arxiv.org/abs/1908.05676 (2019), pp. 40.",
+        "authors": "Sam Sanders",
+        "year": 2019,
+        "title": "Plato and the foundations of mathematics",
+        "doi_or_arxiv": "arXiv:1908.05676",
+        "role": "origin"
+      },
+      {
+        "citation_text": "David Hilbert and Paul Bernays, Grundlagen der Mathematik. II, Zweite Auflage. Die Grundlehren der mathematischen Wissenschaften, Band 50, Springer, 1970.",
+        "authors": "David Hilbert, Paul Bernays",
+        "year": 1970,
+        "title": "Grundlagen der Mathematik. II",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.2232,
+        "y": 0.6186,
+        "width": 0.573,
+        "height": 0.0634
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.6186,
+          "width": 0.4961,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2518,
+          "y": 0.6381,
+          "width": 0.5444,
+          "height": 0.0439
+        }
+      ],
+      "target_text": "Sixth, a number of higher-order axioms are studied in [40] including: (\u2200Y2)(\u2203X \u2282 N)(\u2200n \u2208 N)(n \u2208 X \u2194 (\u2203f \u2208 NN)(Y (f, n) = 0)). (BOOT)",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7453,
+            "width": 0.0552,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.7453,
+              "width": 0.0552,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "axiom_system"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-delta-comprehension",
+    "name": "Delta-Comprehension (Delta-CA)",
+    "aliases": [
+      "Delta-CA"
+    ],
+    "entry_type": "principle",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For any type-2 functionals Y^2 and Z^2, if for all n^0, (exists f^1)(Y(f, n) = 0) <-> (forall g^1)(Z(g, n) = 0), then there exists a set X^1 such that for all n^0, n in X <-> (exists f^1)(Y(f, n) = 0). Its ECF-interpretation is recursive comprehension from RCA_0.",
+    "originators": [
+      "Sam Sanders"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "RCA_0^omega proves QF-AC^{0,1} -> NCC -> Delta-CA.",
+    "related_entries": [
+      "NCC",
+      "ECF-Interpretation",
+      "RCA_0^omega"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Sam Sanders, Plato and the foundations of mathematics, Submitted, arxiv: https://arxiv.org/abs/1908.05676 (2019), pp. 40.",
+        "authors": "Sam Sanders",
+        "year": 2019,
+        "title": "Plato and the foundations of mathematics",
+        "doi_or_arxiv": "arXiv:1908.05676",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.2038,
+        "y": 0.6318,
+        "width": 0.5929,
+        "height": 0.0478
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.6318,
+          "width": 0.5924,
+          "height": 0.0185
+        },
+        {
+          "x": 0.2038,
+          "y": 0.6468,
+          "width": 0.5929,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.662,
+          "width": 0.0379,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Now, \u2206-CA is mapped to recursive comprehension from RCA0 by ECF, i.e. the former axiom is needed to do higher-order RM in a fashion similar to second-order RM.",
+      "fields": {
+        "resolution_details": {
+          "page_number": 10,
+          "box": {
+            "x": 0.3469,
+            "y": 0.7183,
+            "width": 0.297,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.3469,
+              "y": 0.7183,
+              "width": 0.297,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "RCA_0^omega proves QF-AC^{0,1} -> NCC -> Delta-CA."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-heine-borel-closed-sets",
+    "name": "Heine-Borel Theorem for Countable Covers of Higher-Order Closed Sets",
+    "aliases": [
+      "HBC"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For any closed set C subseteq [0, 1] (given as the complement of an open set represented by a characteristic function Y : R -> R) and sequences of reals a_n, b_n with C subseteq union_{n in N} (a_n, b_n), there exists n_0 such that C subseteq union_{n <= n_0} (a_n, b_n).",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Exhibits the Pincherle phenomenon: Z_2^omega cannot prove HBC, while Z_2^Omega and RCA_0^omega + HBU can. RCA_0^omega + NCC proves WKL <-> HBC (replacing QF-AC^{0,1}).",
+    "related_entries": [
+      "Pincherle's Theorem (PITo)",
+      "Weak Konig's Lemma (WKL)",
+      "NCC",
+      "HBU"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Open sets in Reverse Mathematics and Computability Theory, Journal of Logic and Computability 30 (2020), no. 8.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Open sets in Reverse Mathematics and Computability Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.2038,
+        "y": 0.5071,
+        "width": 0.5935,
+        "height": 0.0341
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.5071,
+          "width": 0.5935,
+          "height": 0.0182
+        },
+        {
+          "x": 0.2038,
+          "y": 0.5219,
+          "width": 0.5852,
+          "height": 0.0194
+        }
+      ],
+      "target_text": "Definition 3.5. [HBC] Let C \u2286 [0, 1] be a closed set and let an, bn be sequences of reals such that C \u2286 \u222an\u2208N(an, bn). Then there is n0 such that C \u2286 \u222an\u2264n0(an, bn).",
+      "fields": {
+        "entry_id": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2746,
+            "y": 0.4541,
+            "width": 0.3597,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.544,
+              "y": 0.4541,
+              "width": 0.0903,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2746,
+              "y": 0.4691,
+              "width": 0.0829,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "lo-heine-borel-closed-sets"
+        },
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2038,
+            "y": 0.4541,
+            "width": 0.5926,
+            "height": 0.0326
+          },
+          "rects": [
+            {
+              "x": 0.544,
+              "y": 0.4541,
+              "width": 0.2524,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.4691,
+              "width": 0.1537,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Heine-Borel Theorem for Countable Covers of Higher-Order Closed Sets"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.633,
+            "y": 0.4541,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.633,
+              "y": 0.4541,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "resolution_details": {
+          "page_number": 12,
+          "box": {
+            "x": 0.2603,
+            "y": 0.5607,
+            "width": 0.5003,
+            "height": 0.0385
+          },
+          "rects": [
+            {
+              "x": 0.2603,
+              "y": 0.5635,
+              "width": 0.0345,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3477,
+              "y": 0.5607,
+              "width": 0.2867,
+              "height": 0.0204
+            },
+            {
+              "x": 0.3477,
+              "y": 0.5772,
+              "width": 0.4128,
+              "height": 0.02
+            },
+            {
+              "x": 0.3577,
+              "y": 0.5854,
+              "width": 0.013,
+              "height": 0.0138
+            }
+          ],
+          "target_text": "Exhibits the Pincherle phenomenon: Z_2^omega cannot prove HBC, while Z_2^Omega and RCA_0^omega + HBU can. RCA_0^omega + NCC proves WKL <-> HBC (replacing QF-AC^{0,1})."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-urysohn-lemma-higher-order",
+    "name": "Urysohn's Lemma for Higher-Order Closed Sets (URY)",
+    "aliases": [
+      "URY"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Topology",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For any two closed disjoint sets C_0, C_1 subseteq R (represented via characteristic functions), there exists a continuous function g : R -> [0, 1] such that x in C_i if and only if g(x) = i for any x in R and i in {0, 1}.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "The system RCA_0^omega + NCC + coco proves TIE <-> URY (where coco states every continuous Y : R -> R has an RM-code), replacing QF-AC^{0,1}.",
+    "related_entries": [
+      "Tietze Extension Theorem (TIE)",
+      "NCC"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Open sets in Reverse Mathematics and Computability Theory, Journal of Logic and Computability 30 (2020), no. 8.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Open sets in Reverse Mathematics and Computability Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.8667,
+        "width": 0.5082,
+        "height": 0.0222
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.8667,
+          "width": 0.5082,
+          "height": 0.0202
+        },
+        {
+          "x": 0.4481,
+          "y": 0.8751,
+          "width": 0.013,
+          "height": 0.0138
+        }
+      ],
+      "target_text": "Theorem 3.11. The system RCA\u03c90 + NCC + coco proves TIE \u2194 URY.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.5973,
+            "y": 0.6459,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5973,
+              "y": 0.6459,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.402,
+            "y": 0.7994,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.402,
+              "y": 0.7994,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-tietze-extension-theorem-higher-order",
+    "name": "Tietze Extension Theorem for Higher-Order Closed Sets (TIE)",
+    "aliases": [
+      "TIE"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Topology",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For any function f : R -> R continuous on a closed set D subset [0, 1] (represented via a characteristic function), there exists a function g : R -> R continuous on [0, 1] such that f(x) =_R g(x) for all x in D.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Equivalent to URY over RCA_0^omega + NCC + coco.",
+    "related_entries": [
+      "Urysohn's Lemma (URY)",
+      "NCC"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Open sets in Reverse Mathematics and Computability Theory, Journal of Logic and Computability 30 (2020), no. 8.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "Open sets in Reverse Mathematics and Computability Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7593,
+        "width": 0.5926,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7593,
+          "width": 0.5926,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.7744,
+          "width": 0.4691,
+          "height": 0.018
+        }
+      ],
+      "target_text": "Definition 3.10. [TIE] For f : R \u2192 R continuous on the closed D \u2282 [0, 1], there is g : R \u2192 R, continuous on [0, 1] such that f(x) =R g(x) for x \u2208 D.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.5973,
+            "y": 0.6459,
+            "width": 0.0646,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.5973,
+              "y": 0.6459,
+              "width": 0.0646,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.402,
+            "y": 0.7994,
+            "width": 0.0544,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.402,
+              "y": 0.7994,
+              "width": 0.0544,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2038,
+            "y": 0.7349,
+            "width": 0.5763,
+            "height": 0.0576
+          },
+          "rects": [
+            {
+              "x": 0.5697,
+              "y": 0.7349,
+              "width": 0.1018,
+              "height": 0.0176
+            },
+            {
+              "x": 0.3767,
+              "y": 0.7593,
+              "width": 0.4034,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.7744,
+              "width": 0.4691,
+              "height": 0.018
+            }
+          ],
+          "target_text": "For any function f : R -> R continuous on a closed set D subset [0, 1] (represented via a characteristic function), there exists a function g : R -> R continuous on [0, 1] such that f(x) =_R g(x) for all x in D."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-open-plus-coding",
+    "name": "Open Set Coding Principle (open+)",
+    "aliases": [
+      "open+"
+    ],
+    "entry_type": "principle",
+    "status": "independent",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "For every open set Z subseteq R represented as an uncountable union of open intervals (by psi : R -> R^2), there exists X subseteq N such that for all n in N, n in X if and only if the n-th basic rational open ball B(q_n, r_n) is contained in Z.",
+    "originators": [
+      "Sam Sanders"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Theorem 3.14 shows that RCA_0^omega + NCC proves BOOT <-> [open+ + ACA_0], replacing QF-AC^{0,1}.",
+    "related_entries": [
+      "Bootstrap Axiom (BOOT)",
+      "NCC",
+      "Cantor-Bendixson Theorem (CBT)"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Sam Sanders, Plato and the foundations of mathematics, Submitted, arxiv: https://arxiv.org/abs/1908.05676 (2019), pp. 40.",
+        "authors": "Sam Sanders",
+        "year": 2019,
+        "title": "Plato and the foundations of mathematics",
+        "doi_or_arxiv": "arXiv:1908.05676",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2741,
+        "width": 0.556,
+        "height": 0.0222
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2741,
+          "width": 0.556,
+          "height": 0.02
+        },
+        {
+          "x": 0.4481,
+          "y": 0.2825,
+          "width": 0.013,
+          "height": 0.0138
+        }
+      ],
+      "target_text": "Theorem 3.14. The system RCA\u03c90 + NCC proves BOOT \u2194 [open+ + ACA0].",
+      "fields": {
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1471,
+            "width": 0.2557,
+            "height": 0.0328
+          },
+          "rects": [
+            {
+              "x": 0.3287,
+              "y": 0.1471,
+              "width": 0.1308,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.1623,
+              "width": 0.0436,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Open Set Coding Principle (open+)"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.3869,
+            "y": 0.1471,
+            "width": 0.0726,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.3869,
+              "y": 0.1471,
+              "width": 0.0726,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "principle"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-cantor-bendixson-theorem",
+    "name": "Cantor-Bendixson Theorem (CBT)",
+    "aliases": [
+      "CBT"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Reverse Mathematics",
+      "Higher-Order Arithmetic",
+      "Descriptive Set Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03B30",
+      "03F35",
+      "03E15"
+    ],
+    "statement_summary": "For any closed set C subseteq [0, 1] (given as the complement of an open set represented as an uncountable union of intervals), there exist P, S subset C such that C = P union S, P is perfect and closed, and S is a sequence of reals.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Over RCA_0^omega + NCC (weakening QF-AC^{0,1}), [ACA_0 + CBT] <-> [Pi_1^1-CA_0 + BOOT].",
+    "related_entries": [
+      "Bootstrap Axiom (BOOT)",
+      "open+ Coding Principle",
+      "NCC",
+      "Pi_1^1-CA_0"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Sam Sanders, Plato and the foundations of mathematics, Submitted, arxiv: https://arxiv.org/abs/1908.05676 (2019), pp. 40.",
+        "authors": "Sam Sanders",
+        "year": 2019,
+        "title": "Plato and the foundations of mathematics",
+        "doi_or_arxiv": "arXiv:1908.05676",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1471,
+        "width": 0.5929,
+        "height": 0.0324
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.1471,
+          "width": 0.5929,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1606,
+          "width": 0.5278,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "Principle 3.15 (CBT). For any closed set C \u2286 [0, 1], there exist P, S \u2282 C such that C = P \u222a S, P is perfect and closed, and S0\u21921 is a sequence of reals.",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2675,
+            "y": 0.6202,
+            "width": 0.0691,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2675,
+              "y": 0.6202,
+              "width": 0.0691,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-total-ncc-realiser-equivalence",
+    "name": "Equivalence of Total NCC-Realisers and Kleene's exists^3",
+    "aliases": [
+      "Theorem 4.5"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Computability Theory",
+      "Reverse Mathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65",
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "A total realiser zeta^{2->1} for NCC computes Kleene's fourth-order quantifier exists^3 via a term of G\u00f6del's T, and vice versa. Over RCA_0^omega, (exists zeta)NCC(zeta) <-> (exists^3). The proof uses a relatively strong fragment of the axiom of extensionality (E)_{2,0}.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved via Lemmas 4.3 and 4.4 showing that any total zeta-functional computes both kappa_0^3 and exists^2, and using the splitting (exists^3) <-> [(kappa_0^3) + (exists^2)].",
+    "related_entries": [
+      "NCC",
+      "Weak Total NCC-Realisers Equivalence",
+      "MCC",
+      "Z_2^omega and Z_2^Omega"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, Nonstandard Analysis, Computability Theory, and their connections, Journal of Symbolic Logic 84 (2019), no. 4, 1422\u20131465.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2019,
+        "title": "Nonstandard Analysis, Computability Theory, and their connections",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.2038,
+        "y": 0.7989,
+        "width": 0.5922,
+        "height": 0.0366
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.7989,
+          "width": 0.5922,
+          "height": 0.0189
+        },
+        {
+          "x": 0.2038,
+          "y": 0.8134,
+          "width": 0.4565,
+          "height": 0.02
+        },
+        {
+          "x": 0.4579,
+          "y": 0.8216,
+          "width": 0.013,
+          "height": 0.0138
+        }
+      ],
+      "target_text": "Theorem 4.5. The functional \u22033 computes a \u03b6-functional via a term of G\u00f6del\u2019s T, and vice versa. The system RCA\u03c90 proves (\u2203\u03b6)NCC(\u03b6) \u2194 (\u22033).",
+      "fields": {
+        "name": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2371,
+            "y": 0.1198,
+            "width": 0.3608,
+            "height": 0.045
+          },
+          "rects": [
+            {
+              "x": 0.2812,
+              "y": 0.1198,
+              "width": 0.0249,
+              "height": 0.0138
+            },
+            {
+              "x": 0.5624,
+              "y": 0.1198,
+              "width": 0.0356,
+              "height": 0.0138
+            },
+            {
+              "x": 0.2371,
+              "y": 0.1478,
+              "width": 0.1262,
+              "height": 0.0164
+            },
+            {
+              "x": 0.4652,
+              "y": 0.1454,
+              "width": 0.0852,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "Equivalence of Total NCC-Realisers and Kleene's exists^3"
+        },
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2038,
+            "y": 0.8012,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.8012,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-weak-total-ncc-realiser-equivalence",
+    "name": "Equivalence of Weak Total NCC-Realisers and Kleene's exists^3",
+    "aliases": [
+      "Theorem 4.11",
+      "NCCw(zeta_w)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Computability Theory",
+      "Reverse Mathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65",
+      "03B30",
+      "03F35"
+    ],
+    "statement_summary": "A weak total realiser zeta_w for NCC\u2014which only outputs an upper bound on the witness m in (forall n^0)(exists m <= zeta_w(Y)(n))(exists f in 2^N)(Y(f, m, n) = 0)\u2014still computes Kleene's exists^3 via a term of G\u00f6del's T and vice versa. Over RCA_0^omega, (exists zeta_w)NCCw(zeta_w) <-> (exists^3).",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved via Lemmas 4.9 and 4.10 using extensionality (E)_{2,1}.",
+    "related_entries": [
+      "NCC",
+      "Equivalence of Total NCC-Realisers and Kleene's exists^3"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.2038,
+        "y": 0.2094,
+        "width": 0.5922,
+        "height": 0.0367
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.2094,
+          "width": 0.5922,
+          "height": 0.0191
+        },
+        {
+          "x": 0.2038,
+          "y": 0.2238,
+          "width": 0.4726,
+          "height": 0.02
+        },
+        {
+          "x": 0.4579,
+          "y": 0.2322,
+          "width": 0.013,
+          "height": 0.0138
+        }
+      ],
+      "target_text": "Theorem 4.11. The functional \u22033 computes a \u03b6w-functional via a term of G\u00f6del\u2019s T, and vice versa. The system RCA\u03c90 proves (\u2203\u03b6w)NCC(\u03b6w) \u2194 (\u22033).",
+      "fields": {
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.2038,
+            "y": 0.2119,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.2119,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-partial-ncc-realiser-non-computability",
+    "name": "Non-Computability of Partial NCC-Realisers from Type-2 Functionals",
+    "aliases": [
+      "Corollary 4.16",
+      "Theorem 4.14"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65"
+    ],
+    "statement_summary": "Any weak partial NCC-realiser computes a partial selector nu mapping every nonempty closed subset X of 2^N to an element nu(X) in X. Because no selector is computable (Kleene S1-S9) in any functional of type 2, no partial NCC-realiser is computable in any type-2 functional. Moreover, any weak partial NCC-realiser can compute a finite sub-cover size bound k and a Lebesgue number for canonical covers of 2^N.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved in Section 4.3.1 (Lemma 4.13, Theorem 4.14, Lemma 4.15, Corollary 4.16, and Theorem 4.17).",
+    "related_entries": [
+      "NCC",
+      "Uniform Pincherle's Theorem (PITu)",
+      "Continuum Hypothesis (CH)"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [
+      {
+        "citation_text": "Dag Normann and Sam Sanders, On the uncountability of R, Submitted, arxiv: https://arxiv.org/abs/2007.07560 (2020), pp. 37.",
+        "authors": "Dag Normann, Sam Sanders",
+        "year": 2020,
+        "title": "On the uncountability of R",
+        "doi_or_arxiv": "arXiv:2007.07560",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.2038,
+        "y": 0.4079,
+        "width": 0.5869,
+        "height": 0.0321
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.4079,
+          "width": 0.5869,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.4233,
+          "width": 0.0517,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Corollary 4.16. There is no partial NCC-realiser computable in any type 2 functional.",
+      "fields": {
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1478,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.1478,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-continuum-hypothesis-ncc-realiser",
+    "name": "Continuum Hypothesis Equivalence with Countably Based Partial NCC-Realisers",
+    "aliases": [
+      "CH",
+      "Theorem 4.19"
+    ],
+    "entry_type": "theorem",
+    "status": "independent",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Set Theory",
+      "Higher-Order Computability Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E50",
+      "03D65"
+    ],
+    "statement_summary": "Assuming ZFC, Cantor's Continuum Hypothesis (CH) is equivalent to the existence of a countably based partial realiser zeta_p for NCC. Since exists^3 is not countably based, such a realiser cannot compute exists^3 and is therefore strictly weaker than any total NCC-realiser.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved in Theorem 4.19 of Normann and Sanders (2020). Under CH, enumerating sequences in N x 2^N of length aleph_1 yields a countably based partial NCC-realiser; conversely, any countably based partial NCC-realiser covers 2^N by aleph_1 many countable sets A_f.",
+    "related_entries": [
+      "Countably Based Functionals",
+      "NCC",
+      "Equivalence of Total NCC-Realisers and Kleene's exists^3"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.2038,
+        "y": 0.398,
+        "width": 0.446,
+        "height": 0.051
+      },
+      "rects": [
+        {
+          "x": 0.2038,
+          "y": 0.398,
+          "width": 0.446,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2314,
+          "y": 0.4162,
+          "width": 0.3939,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2314,
+          "y": 0.4314,
+          "width": 0.2533,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Theorem 4.19. Assuming ZFC, the following are equivalent: (1) There is a countably based partial NCC-realiser \u03b6p. (2) The continuum hypothesis CH.",
+      "fields": {
+        "entry_id": {
+          "page_number": 21,
+          "box": {
+            "x": 0.435,
+            "y": 0.1476,
+            "width": 0.197,
+            "height": 0.0324
+          },
+          "rects": [
+            {
+              "x": 0.435,
+              "y": 0.1476,
+              "width": 0.1739,
+              "height": 0.0166
+            },
+            {
+              "x": 0.5365,
+              "y": 0.1623,
+              "width": 0.0954,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "lo-continuum-hypothesis-ncc-realiser"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.2038,
+            "y": 0.3987,
+            "width": 0.0798,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.2038,
+              "y": 0.3987,
+              "width": 0.0798,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-partial-ncc-realiser-conjectures",
+    "name": "Conjectures on Weak Partial NCC-Realisers in ZFC",
+    "aliases": [
+      "Partial NCC-realiser sub-cover conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Computability Theory",
+      "Set Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03D65",
+      "03E50"
+    ],
+    "statement_summary": "Normann and Sanders conjecture: (1) partial NCC-realisers cannot perform computational task (A), i.e., compute an actual finite sub-cover f_1, ..., f_k of union_{f in 2^N} [f bar G(f)] (rather than merely a bound k on its size); and (2) it is provable in ZFC (without assuming CH) that there exists a partial NCC-realiser that does not compute Kleene's exists^3 relative to any type-2 functional.",
+    "originators": [
+      "Dag Normann",
+      "Sam Sanders"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Remains open in ZFC; the existence of a countably based partial NCC-realiser not computing exists^3 is equivalent to CH.",
+    "related_entries": [
+      "Continuum Hypothesis Equivalence with Countably Based Partial NCC-Realisers",
+      "HBU",
+      "Uniform Pincherle's Theorem (PITu)"
+    ],
+    "source_paper_id": "2006.01614",
+    "source_paper_url": "https://arxiv.org/abs/2006.01614",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "2006.01614",
+      "arxiv": "2006.01614",
+      "file_path": "/home/peter/mathdb/data/downloads/2006.01614/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.2038,
+        "y": 0.1471,
+        "width": 0.5925,
+        "height": 0.0328
+      },
+      "rects": [
+        {
+          "x": 0.2232,
+          "y": 0.1471,
+          "width": 0.573,
+          "height": 0.0176
+        },
+        {
+          "x": 0.2038,
+          "y": 0.1606,
+          "width": 0.4081,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "We conjecture that it is provable in ZFC that there is a partial NCC-realiser that does not compute \u22033 relative to any functional of type 2.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2507,
+            "y": 0.1471,
+            "width": 0.0795,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2507,
+              "y": 0.1471,
+              "width": 0.0795,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2038,
+            "y": 0.1198,
+            "width": 0.5925,
+            "height": 0.0601
+          },
+          "rects": [
+            {
+              "x": 0.5624,
+              "y": 0.1198,
+              "width": 0.0356,
+              "height": 0.0138
+            },
+            {
+              "x": 0.3281,
+              "y": 0.1471,
+              "width": 0.4681,
+              "height": 0.0176
+            },
+            {
+              "x": 0.2038,
+              "y": 0.1606,
+              "width": 0.4081,
+              "height": 0.0193
+            }
+          ],
+          "target_text": "Normann and Sanders conjecture: (1) partial NCC-realisers cannot perform computational task (A), i.e., compute an actual finite sub-cover f_1, ..., f_k of union_{f in 2^N} [f bar G(f)] (rather than merely a bound k on its size); and (2) it is provable in ZFC (without assuming CH) that there exists a partial NCC-realiser that does not compute Kleene's exists^3 relative to any type-2 functional."
+        }
+      }
+    }
+  }
+]

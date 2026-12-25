@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathDB Entry",
+  "description": "A literature-grounded mathematical theory, theorem, conjecture, hypothesis, open problem, program, principle, or axiom system.",
+  "type": "object",
+  "required": [
+    "entry_id",
+    "name",
+    "aliases",
+    "entry_type",
+    "status",
+    "era_tier",
+    "primary_field",
+    "subfields",
+    "msc2020_codes",
+    "statement_summary",
+    "originators",
+    "year_formulated",
+    "resolution_details",
+    "related_entries",
+    "source_paper_id",
+    "source_paper_url",
+    "primary_references",
+    "provenance"
+  ],
+  "properties": {
+    "entry_id": {
+      "type": "string",
+      "description": "Deterministic slug: <2-letter-domain-code>-<kebab-case-name>",
+      "pattern": "^(lo|nt|al|ag|tp|an|de|co|pr|cs|mp|ap)-[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Canonical name of the mathematical theory, theorem, conjecture, hypothesis, etc."
+    },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Alternate names mentioned in the source paper."
+    },
+    "entry_type": {
+      "type": "string",
+      "enum": [
+        "theory",
+        "theorem",
+        "conjecture",
+        "hypothesis",
+        "open_problem",
+        "program",
+        "principle",
+        "axiom_system"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "proved",
+        "disproved",
+        "independent",
+        "partially_resolved",
+        "foundational_framework",
+        "conditional"
+      ]
+    },
+    "era_tier": {
+      "type": "string",
+      "enum": [
+        "foundations",
+        "classical",
+        "modern_framework",
+        "leading_open_question"
+      ]
+    },
+    "education_level": {
+      "type": "string",
+      "enum": [
+        "primary",
+        "secondary",
+        "undergraduate",
+        "graduate",
+        "research_frontier"
+      ],
+      "description": "Curriculum/research tier: primary (K-6), secondary (7-12), undergraduate, graduate, or research_frontier."
+    },
+    "primary_field": {
+      "type": "string",
+      "enum": [
+        "Foundations, Mathematical Logic & Set Theory",
+        "Number Theory & Arithmetic Geometry",
+        "Algebra, Representation Theory & Category Theory",
+        "Algebraic & Complex Geometry",
+        "Topology & Geometry",
+        "Real, Complex, Harmonic & Functional Analysis",
+        "Differential Equations & Dynamical Systems",
+        "Combinatorics, Graph Theory & Discrete Mathematics",
+        "Probability, Stochastic Analysis & Statistics",
+        "Theoretical Computer Science, Complexity & Information Theory",
+        "Mathematical Physics & Quantum Mathematics",
+        "Applied Mathematics, Optimization, Numerical Analysis & Game Theory"
+      ]
+    },
+    "subfields": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Specific subfields or arXiv categories (e.g., Analytic Number Theory, math.NT)."
+    },
+    "msc2020_codes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "MSC2020 classification codes when stated in the source or directly mapped."
+    },
+    "statement_summary": {
+      "type": "string",
+      "minLength": 15,
+      "description": "Concise, mathematically precise summary as presented in the source paper."
+    },
+    "originators": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Credited mathematician(s) per the source paper."
+    },
+    "year_formulated": {
+      "type": ["integer", "null"],
+      "description": "Year formulated or first published as stated in the source paper, or null if absent."
+    },
+    "resolution_details": {
+      "type": ["string", "null"],
+      "description": "Solver(s), resolution year, or latest major progress/barriers reported in the source paper."
+    },
+    "related_entries": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Names of related theories, conjectures, theorems, or implications cited in the source."
+    },
+    "source_paper_id": {
+      "type": "string",
+      "description": "Canonical paper ID (arXiv ID, DOI, or OpenAlex ID) of the downloaded source paper."
+    },
+    "source_paper_url": {
+      "type": "string",
+      "description": "Direct URL of the source paper."
+    },
+    "primary_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["citation_text", "authors", "year", "title", "doi_or_arxiv", "role"],
+        "properties": {
+          "citation_text": { "type": "string" },
+          "authors": { "type": ["string", "null"] },
+          "year": { "type": ["integer", "null"] },
+          "title": { "type": ["string", "null"] },
+          "doi_or_arxiv": { "type": ["string", "null"] },
+          "role": {
+            "type": "string",
+            "enum": ["origin", "proof", "disproof", "major_progress", "survey", "related"]
+          }
+        }
+      },
+      "description": "Foundational or milestone papers actually cited in the source paper."
+    },
+    "provenance": {
+      "description": "Sidecar provenance object (single source) or array of provenance objects (merged across multiple sources).",
+      "oneOf": [
+        { "$ref": "#/$defs/provenanceItem" },
+        {
+          "type": "array",
+          "items": { "$ref": "#/$defs/provenanceItem" },
+          "minItems": 1
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "provenanceItem": {
+      "type": "object",
+      "required": ["paper_id", "file_path", "source_type", "type", "page_number", "target_text"],
+      "properties": {
+        "paper_id": { "type": "string" },
+        "file_path": {
+          "type": "string",
+          "pattern": "^data/downloads/"
+        },
+        "source_type": {
+          "type": "string",
+          "enum": ["pdf_text", "pdf_table", "pdf_figure", "supplement_table", "supplement_text", "xml_text"]
+        },
+        "type": {
+          "type": "string",
+          "enum": ["text", "image"]
+        },
+        "page_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "target_text": {
+          "type": "string",
+          "minLength": 10
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2458 @@
+[
+  {
+    "entry_id": "ap-nash-existence-theorem",
+    "name": "Nash's Theorem",
+    "aliases": [
+      "Existence of Nash equilibrium",
+      "Nash equilibrium theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Algorithmic Game Theory",
+      "cs.GT",
+      "math.GT"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "91A06"
+    ],
+    "statement_summary": "Every finite noncooperative game with k >= 2 players, finite pure-strategy sets S_i, and real-valued payoffs possesses at least one mixed-strategy Nash equilibrium in which no player can improve expected payoff by unilaterally deviating.",
+    "originators": [
+      "John Nash"
+    ],
+    "year_formulated": 1951,
+    "resolution_details": "Existence of exact Nash equilibria follows from Brouwer's fixed point theorem (or as a compactness limit of epsilon-Nash equilibria guaranteed by membership in PPAD). For 2-player games with rational payoffs, rational Nash equilibria exist; for 3 or more players, equilibria may require irrational algebraic numbers of exponentially large degree.",
+    "related_entries": [
+      "Brouwer's Fixed Point Theorem",
+      "Sperner's Lemma",
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "PPAD Complexity Class"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "J. Nash, Noncooperative Games, Annals of Mathematics 54 (1951), 289-295.",
+        "authors": "J. Nash",
+        "year": 1951,
+        "title": "Noncooperative Games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Nisan, T. Roughgarden, E. Tardos and V.V. Vazirani, Algorithmic Game Theory, Cambridge University Press, (2007).",
+        "authors": "N. Nisan, T. Roughgarden, E. Tardos and V.V. Vazirani",
+        "year": 2007,
+        "title": "Algorithmic Game Theory",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "M.J. Osborne and A. Rubinstein, A Course in Game Theory, MIT Press, (1994).",
+        "authors": "M.J. Osborne and A. Rubinstein",
+        "year": 1994,
+        "title": "A Course in Game Theory",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 10,
+      "box": {
+        "x": 0.1946,
+        "y": 0.3788,
+        "width": 0.6651,
+        "height": 0.0177
+      },
+      "rects": [
+        {
+          "x": 0.1946,
+          "y": 0.3788,
+          "width": 0.6651,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The celebrated theorem of Nash [53] states that every game has a Nash equilibrium.",
+      "fields": {
+        "entry_type": {
+          "page_number": 10,
+          "box": {
+            "x": 0.3169,
+            "y": 0.3795,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3169,
+              "y": 0.3795,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-ppad-complexity-class",
+    "name": "PPAD Complexity Class",
+    "aliases": [
+      "Polynomial Parity Argument on a Directed Graph",
+      "End of the line"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Computational Complexity",
+      "Total Search Problems",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "91A10"
+    ],
+    "statement_summary": "PPAD is the class of total NP search problems (TFNP) reducible in polynomial time to End of the line: given boolean circuits S and P defining a directed graph of indegree and outdegree at most 1 on {0,1}^n with P(0^n) = 0^n != S(0^n), find x such that P(S(x)) != x or S(P(x)) != x != 0^n.",
+    "originators": [
+      "Christos H. Papadimitriou"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Introduced by Papadimitriou (1994) in terms of Turing machines and reformulated via boolean circuits in Daskalakis\u2013Goldberg\u2013Papadimitriou (2009). Lies between P and NP (in the search sense); PPAD != P implies P != NP. Oracle separation results were established by Beame, Cook, Edmonds, Impagliazzo, and Pitassi (1995).",
+    "related_entries": [
+      "PPP and PPA Complexity Classes",
+      "Megiddo's Theorem on NP Total Search Problems",
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "PPAD-Completeness of 2D and 3D Sperner"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C.H. Papadimitriou, On the complexity of the parity argument and other inefficient proofs of existence, J. Comput. System Sci. 48 (1994), 498-532.",
+        "authors": "C.H. Papadimitriou",
+        "year": 1994,
+        "title": "On the complexity of the parity argument and other inefficient proofs of existence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Beame, S. Cook, J. Edmonds, R. Impagliazzo and T. Pitassi, The relative complexity of NP search problems, in 27th ACM Symposium on Theory of Computing (1995), 303-314.",
+        "authors": "P. Beame, S. Cook, J. Edmonds, R. Impagliazzo and T. Pitassi",
+        "year": 1995,
+        "title": "The relative complexity of NP search problems",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1946,
+        "y": 0.5009,
+        "width": 0.6734,
+        "height": 0.0648
+      },
+      "rects": [
+        {
+          "x": 0.3291,
+          "y": 0.5009,
+          "width": 0.5388,
+          "height": 0.0167
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5173,
+          "width": 0.6734,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5333,
+          "width": 0.6733,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5494,
+          "width": 0.2738,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "A computational problem X belong to the complexity class PPAD provided that X reduces to End of the line in polynomial time. Problem X is PPAD-complete provided that X is in PPAD, and in addition End of the line reduces to X in polynomial time."
+    }
+  },
+  {
+    "entry_id": "ap-megiddo-tfnp-np-conp",
+    "name": "Megiddo's Theorem on NP Total Search Problems",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Computational Complexity",
+      "Total Search Problems",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "If any NP total search problem (such as Nash equilibrium computation or Pigeonhole circuit) is NP-complete, then NP = co-NP.",
+    "originators": [
+      "Nimrod Megiddo"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Proved via a direct reduction from SAT showing that an NP-hard total search problem yields a nondeterministic certificate for unsatisfiability.",
+    "related_entries": [
+      "PPAD Complexity Class",
+      "PPP and PPA Complexity Classes",
+      "Nash's Theorem"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "N. Megiddo, A note on the complexity of P-matrix LCP and computing an equilibrium, Res. Rep. RJ6439, IBM Almaden Research Center, San Jose. (1988), 1-5.",
+        "authors": "N. Megiddo",
+        "year": 1988,
+        "title": "A note on the complexity of P-matrix LCP and computing an equilibrium",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1946,
+        "y": 0.1234,
+        "width": 0.6733,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.223,
+          "y": 0.1234,
+          "width": 0.6448,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.1402,
+          "width": 0.3719,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "A simple result due to Megiddo [51] shows that if such a problem is NP-complete, then NP would have to be equal to co-NP",
+      "fields": {
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.6026,
+            "y": 0.1402,
+            "width": 0.0602,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6026,
+              "y": 0.1402,
+              "width": 0.0602,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-ppp-ppa-complexity-classes",
+    "name": "PPP and PPA Complexity Classes",
+    "aliases": [
+      "Polynomial Pigeonhole Principle",
+      "Polynomial Parity Argument"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Computational Complexity",
+      "Total Search Problems",
+      "Combinatorial Principles",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "PPP consists of all total search problems reducible to Pigeonhole circuit (finding a collision or preimage of 0 for a circuit f : {0,1}^n -> {0,1}^n). PPA corresponds to finding another degree-1 vertex in an implicitly given undirected graph of degree at most 2 with a known endpoint (such as Circuit maze).",
+    "originators": [
+      "Christos H. Papadimitriou"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "PPAD is a subclass of PPP because End of the line reduces to Pigeonhole circuit; whether PPP reduces to PPAD remains open in the survey.",
+    "related_entries": [
+      "PPAD Complexity Class",
+      "Megiddo's Theorem on NP Total Search Problems"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C.H. Papadimitriou, On the complexity of the parity argument and other inefficient proofs of existence, J. Comput. System Sci. 48 (1994), 498-532.",
+        "authors": "C.H. Papadimitriou",
+        "year": 1994,
+        "title": "On the complexity of the parity argument and other inefficient proofs of existence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1946,
+        "y": 0.4639,
+        "width": 0.6732,
+        "height": 0.0492
+      },
+      "rects": [
+        {
+          "x": 0.477,
+          "y": 0.4639,
+          "width": 0.3908,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.48,
+          "width": 0.6728,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4968,
+          "width": 0.2915,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "The complexity class PPP [57] (for \u201cpolynomial pigeonhole principle\u201d) is defined as the set of all total search problems that are reducible to Pigeonhole circuit."
+    }
+  },
+  {
+    "entry_id": "ap-sperners-lemma",
+    "name": "Sperner's Lemma",
+    "aliases": [
+      "Theorem 2.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Combinatorics",
+      "Combinatorial Topology",
+      "Algorithmic Game Theory",
+      "math.CO",
+      "math.AT"
+    ],
+    "msc2020_codes": [
+      "05C15",
+      "55M20"
+    ],
+    "statement_summary": "Let {v_0, ..., v_d} be the vertices of a d-simplex S subdivided into smaller simplices. If each vertex is colored from {0, ..., d} so that v_i gets color i and every vertex on a face uses only colors of that face's vertices, then there exists a panchromatic simplex whose vertices all have distinct colors.",
+    "originators": [
+      "Emanuel Sperner"
+    ],
+    "year_formulated": 1928,
+    "resolution_details": "Used to prove Brouwer's fixed point theorem; its constructive proof is essentially a reduction from Sperner to End of the line.",
+    "related_entries": [
+      "Brouwer's Fixed Point Theorem",
+      "PPAD-Completeness of 2D and 3D Sperner",
+      "PPAD Complexity Class"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "E. Sperner, Neuer Beweis f\u00fcr die Invarianz der Dimensionszahl und des Gebietes, Abhandlungen aus dem Mathematischen Seminar Universit\u00e4t Hamburg 6 (1928), 265-272.",
+        "authors": "E. Sperner",
+        "year": 1928,
+        "title": "Neuer Beweis f\u00fcr die Invarianz der Dimensionszahl und des Gebietes",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1946,
+        "y": 0.117,
+        "width": 0.673,
+        "height": 0.0324
+      },
+      "rects": [
+        {
+          "x": 0.4678,
+          "y": 0.117,
+          "width": 0.3998,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1946,
+          "y": 0.1331,
+          "width": 0.584,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "Then, this simplicial decomposition must include a panchromatic simplex, i.e. one whose vertices has all distinct colours.",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.382,
+            "y": 0.4913,
+            "width": 0.1447,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.4913,
+              "width": 0.1447,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "Sperner's Lemma"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-sperner-ppad-completeness",
+    "name": "PPAD-Completeness of 2D and 3D Sperner",
+    "aliases": [
+      "2D discrete fixed point PPAD-completeness",
+      "Sperner problem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Computational Complexity",
+      "Combinatorial Topology",
+      "Algorithmic Game Theory",
+      "cs.CC",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "05C15"
+    ],
+    "statement_summary": "The total search problem Sperner\u2014finding a panchromatic simplex in an exponentially large regular-grid triangulation whose vertex colors are computed by a polynomial-size boolean circuit\u2014is PPAD-complete in both 3 dimensions and 2 dimensions.",
+    "originators": [
+      "Christos H. Papadimitriou",
+      "Xi Chen",
+      "Xiaotie Deng"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Papadimitriou (1994) proved 3-dimensional Sperner is PPAD-complete without crossover gadgets. Chen and Deng (2006) proved 2-dimensional Sperner is PPAD-complete using a crossover gadget.",
+    "related_entries": [
+      "Sperner's Lemma",
+      "PPAD Complexity Class",
+      "PPAD-Completeness of Computing a Nash Equilibrium"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C.H. Papadimitriou, On the complexity of the parity argument and other inefficient proofs of existence, J. Comput. System Sci. 48 (1994), 498-532.",
+        "authors": "C.H. Papadimitriou",
+        "year": 1994,
+        "title": "On the complexity of the parity argument and other inefficient proofs of existence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "X. Chen and X. Deng, On the complexity of 2D discrete fixed point problem, in 33rd International Colloquium on Automata, Languages and Programming (2006), 489-500.",
+        "authors": "X. Chen and X. Deng",
+        "year": 2006,
+        "title": "On the complexity of 2D discrete fixed point problem",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1946,
+        "y": 0.7321,
+        "width": 0.6731,
+        "height": 0.0338
+      },
+      "rects": [
+        {
+          "x": 0.223,
+          "y": 0.7321,
+          "width": 0.6447,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.7482,
+          "width": 0.5414,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "2-dimensional Sperner is known to be PPAD-complete [10]; previously it was known from [57] that 3-dimensional Sperner is PPAD-complete."
+    }
+  },
+  {
+    "entry_id": "ap-brouwer-fixed-point-theorem",
+    "name": "Brouwer's Fixed Point Theorem",
+    "aliases": [
+      "Brouwer's fixpoint theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Topology",
+      "Fixed Point Theory",
+      "Game Theory",
+      "math.AT",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "55M20",
+      "47H10"
+    ],
+    "statement_summary": "Every continuous function f from a convex compact domain (such as a d-simplex or d-cube) to itself must have a fixed point x satisfying f(x) = x.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Can be proved using Sperner's lemma by coloring sample points according to the displacement direction f(x) - x and taking a limit of increasingly fine simplicial decompositions. Discrete Brouwer functions (DBFs) serve as the bridge from End of the line to Nash equilibrium computation.",
+    "related_entries": [
+      "Sperner's Lemma",
+      "Nash's Theorem",
+      "Exponential Lower Bound for Black-Box Brouwer Fixed Points",
+      "PPAD-Completeness of Computing a Nash Equilibrium"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "E. Sperner, Neuer Beweis f\u00fcr die Invarianz der Dimensionszahl und des Gebietes, Abhandlungen aus dem Mathematischen Seminar Universit\u00e4t Hamburg 6 (1928), 265-272.",
+        "authors": "E. Sperner",
+        "year": 1928,
+        "title": "Neuer Beweis f\u00fcr die Invarianz der Dimensionszahl und des Gebietes",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "H. Scarf, The approximation of fixed points of a continuous mapping, SIAM J. Appl. Math. 15 (1967), 1328-1343.",
+        "authors": "H. Scarf",
+        "year": 1967,
+        "title": "The approximation of fixed points of a continuous mapping",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1946,
+        "y": 0.374,
+        "width": 0.6728,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.223,
+          "y": 0.374,
+          "width": 0.6443,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1946,
+          "y": 0.3895,
+          "width": 0.6257,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Brouwer\u2019s fixpoint theorem states that every continuous function from a convex compact domain to itself, must have a fixpoint, a point x for which f(x) = x.",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3755,
+            "y": 0.3742,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3755,
+              "y": 0.3742,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-ppad-completeness-nash-equilibrium",
+    "name": "PPAD-Completeness of Computing a Nash Equilibrium",
+    "aliases": [
+      "PPAD-completeness of 2-Nash",
+      "PPAD-completeness of 3-Nash",
+      "PPAD-completeness of 4-Nash"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Computational Complexity",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "68Q15"
+    ],
+    "statement_summary": "Computing a Nash equilibrium (or an epsilon-Nash equilibrium with inverse-polynomial epsilon) is PPAD-complete for 4-player, 3-player, and 2-player normal-form games, as well as for graphical games and polymatrix games. In particular, 2-Nash has no FPTAS unless PPAD is in P.",
+    "originators": [
+      "Constantinos Daskalakis",
+      "Paul W. Goldberg",
+      "Christos H. Papadimitriou",
+      "Xi Chen",
+      "Xiaotie Deng",
+      "Shang-Hua Teng"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "First proved for 4-player games by Daskalakis, Goldberg, and Papadimitriou (2006/2009), then for 3-player games by Daskalakis\u2013Papadimitriou (2005) and Chen\u2013Deng (2005), and for 2-player games by Chen\u2013Deng (2006) and Chen\u2013Deng\u2013Teng (2009) (using snake embeddings for inverse-polynomial epsilon). Daskalakis, Fabrikant, and Papadimitriou (2006) showed most standard concisely-represented games reduce to 2-Nash and belong to PPAD.",
+    "related_entries": [
+      "PPAD Complexity Class",
+      "Nash's Theorem",
+      "PPAD-Completeness of Sparse and Win-Lose Bimatrix Games",
+      "FIXP and LINEAR-FIXP Complexity Classes"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C. Daskalakis, P.W. Goldberg and C.H. Papadimitriou, The Complexity of Computing a Nash Equilibrium, SIAM Journal on Computing 39(1) (2009), 195-259.",
+        "authors": "C. Daskalakis, P.W. Goldberg and C.H. Papadimitriou",
+        "year": 2009,
+        "title": "The Complexity of Computing a Nash Equilibrium",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "X. Chen and X. Deng, Settling the complexity of 2-player Nash Equilibrium, in 47th Symposium on Foundations of Computer Science IEEE Computer Society, (2006), 261-272.",
+        "authors": "X. Chen and X. Deng",
+        "year": 2006,
+        "title": "Settling the complexity of 2-player Nash Equilibrium",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "X. Chen, X. Deng and S.-H. Teng, Settling the complexity of computing two-player Nash equilibria, Journal of the ACM 56(3) (2009), 1-57.",
+        "authors": "X. Chen, X. Deng and S.-H. Teng",
+        "year": 2009,
+        "title": "Settling the complexity of computing two-player Nash equilibria",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "C. Daskalakis and C.H. Papadimitriou, Three-player games are hard, Technical Report TR05-139, ECCC (2005), 1-10.",
+        "authors": "C. Daskalakis and C.H. Papadimitriou",
+        "year": 2005,
+        "title": "Three-player games are hard",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Daskalakis, A. Fabrikant, C.H. Papadimitriou, The Game World Is Flat: The Complexity of Nash Equilibria in Succinct Games, in 33rd ICALP (2006), 513-524.",
+        "authors": "C. Daskalakis, A. Fabrikant, C.H. Papadimitriou",
+        "year": 2006,
+        "title": "The Game World Is Flat: The Complexity of Nash Equilibria in Succinct Games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1946,
+        "y": 0.7976,
+        "width": 0.6727,
+        "height": 0.0492
+      },
+      "rects": [
+        {
+          "x": 0.5218,
+          "y": 0.7976,
+          "width": 0.3455,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.8137,
+          "width": 0.6666,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.8305,
+          "width": 0.0576,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "the first results, for 4 players [21], then 3 players [12, 25], and then 2 players [11] can be seen as the initial chapter in this narrative.",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.1946,
+            "y": 0.0583,
+            "width": 0.6665,
+            "height": 0.075
+          },
+          "rects": [
+            {
+              "x": 0.2905,
+              "y": 0.0583,
+              "width": 0.1679,
+              "height": 0.0163
+            },
+            {
+              "x": 0.7543,
+              "y": 0.1009,
+              "width": 0.1068,
+              "height": 0.0163
+            },
+            {
+              "x": 0.1946,
+              "y": 0.117,
+              "width": 0.0444,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "ap-ppad-completeness-nash-equilibrium"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-bubelis-reduction-theorem",
+    "name": "Bubelis's Reduction Theorem",
+    "aliases": [
+      "Reduction from k-player to 3-player games"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Algebraic Properties of Equilibria",
+      "math.GT",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "91A06"
+    ],
+    "statement_summary": "Any k-player finite game (k > 3) can be reduced algebraically to a 3-player game in a way that preserves key algebraic properties of the Nash equilibrium probabilities, such as their algebraic degree.",
+    "originators": [
+      "V. Bubelis"
+    ],
+    "year_formulated": 1979,
+    "resolution_details": "Highlights a fundamental distinction between 2-player games (which have rational Nash equilibria when payoffs are rational) and k >= 3-player games (which can have irrational equilibria of exponentially large algebraic degree). Feige and Talgam-Cohen (2010) later gave a direct reduction from approximate k-player to 2-player Nash.",
+    "related_entries": [
+      "Nash's Theorem",
+      "FIXP and LINEAR-FIXP Complexity Classes",
+      "PPAD-Completeness of Computing a Nash Equilibrium"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "V. Bubelis, On equilibria in finite games, International Journal of Game Theory 8 (1979), 65-79.",
+        "authors": "V. Bubelis",
+        "year": 1979,
+        "title": "On equilibria in finite games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "U. Feige and I. Talgam-Cohen, A Direct Reduction from k-Player to 2-Player Approximate Nash, in 3rd SAGT, Springer LNCS 6386 (2010), 138-149.",
+        "authors": "U. Feige and I. Talgam-Cohen",
+        "year": 2010,
+        "title": "A Direct Reduction from k-Player to 2-Player Approximate Nash",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1946,
+        "y": 0.6267,
+        "width": 0.673,
+        "height": 0.0338
+      },
+      "rects": [
+        {
+          "x": 0.454,
+          "y": 0.6267,
+          "width": 0.4135,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.6428,
+          "width": 0.4484,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "An important one is Bubelis [8] that reduces (in a more algebraic style) k-player games to 3-player games.",
+      "fields": {
+        "entry_type": {
+          "page_number": 11,
+          "box": {
+            "x": 0.4257,
+            "y": 0.8294,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4257,
+              "y": 0.8294,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-fixp-linear-fixp",
+    "name": "FIXP and LINEAR-FIXP Complexity Classes",
+    "aliases": [
+      "FIXP",
+      "LINEAR-FIXP"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Computational Complexity",
+      "Fixed Point Theory",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "91A10"
+    ],
+    "statement_summary": "FIXP is the algebraic complexity class capturing exact fixed points of functions computed by arithmetic circuits allowing multiplication of computed quantities (corresponding to exact equilibria of 3-player or more games). LINEAR-FIXP restricts circuits to omit such product nodes and corresponds to PPAD (and 2-player games).",
+    "originators": [
+      "Kousha Etessami",
+      "Mihalis Yannakakis"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Etessami and Yannakakis (2010) also proved that even for exponentially small epsilon, an epsilon-Nash equilibrium of a 3-player game may be at variation distance 1 from any true Nash equilibrium, and that computing an epsilon-near equilibrium (within variation distance epsilon of a true equilibrium) is square-root-sum hard.",
+    "related_entries": [
+      "PPAD Complexity Class",
+      "Square-Root-Sum Problem",
+      "PPAD-Completeness of Computing a Nash Equilibrium"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "K. Etessami and M. Yannakakis, On the Complexity of Nash Equilibria and Other Fixed Points, SIAM Journal on Computing 39(6) (2010), 2531-2597.",
+        "authors": "K. Etessami and M. Yannakakis",
+        "year": 2010,
+        "title": "On the Complexity of Nash Equilibria and Other Fixed Points",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1946,
+        "y": 0.202,
+        "width": 0.6728,
+        "height": 0.0499
+      },
+      "rects": [
+        {
+          "x": 0.1946,
+          "y": 0.202,
+          "width": 0.6727,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.2181,
+          "width": 0.6728,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.2342,
+          "width": 0.648,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "The more general circuits introduced in [22] correspond to the algebraic complexity class FIXP of Etessami and Yannakakis [31]; the ones without these product nodes correspond to PPAD, the linear version of FIXP, called LINEAR-FIXP in [31].",
+      "fields": {
+        "name": {
+          "page_number": 18,
+          "box": {
+            "x": 0.7736,
+            "y": 0.2027,
+            "width": 0.0937,
+            "height": 0.0164
+          },
+          "rects": [
+            {
+              "x": 0.7736,
+              "y": 0.2027,
+              "width": 0.0937,
+              "height": 0.0164
+            }
+          ],
+          "target_text": "FIXP and LINEAR-FIXP Complexity Classes"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-square-root-sum-problem",
+    "name": "Square-Root-Sum Problem",
+    "aliases": [
+      "Sum of square roots problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Computational Complexity",
+      "Numerical Analysis",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15",
+      "68Q25"
+    ],
+    "statement_summary": "Given two sets of positive integers {x_1, ..., x_n} and {y_1, ..., y_n}, decide whether sum_i sqrt(x_i) > sum_i sqrt(y_i).",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Not known to belong to NP and not known to be hard for any well-known complexity class. Can be placed in PSPACE via the existential theory of real arithmetic (Renegar, 1988). Etessami and Yannakakis (2010) showed computing an epsilon-near Nash equilibrium reduces from this problem.",
+    "related_entries": [
+      "FIXP and LINEAR-FIXP Complexity Classes"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "K. Etessami and M. Yannakakis, On the Complexity of Nash Equilibria and Other Fixed Points, SIAM Journal on Computing 39(6) (2010), 2531-2597.",
+        "authors": "K. Etessami and M. Yannakakis",
+        "year": 2010,
+        "title": "On the Complexity of Nash Equilibria and Other Fixed Points",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "J. Renegar, A faster PSPACE algorithm for deciding the existential theory of the reals, in 29th FOCS (1988), 291-295.",
+        "authors": "J. Renegar",
+        "year": 1988,
+        "title": "A faster PSPACE algorithm for deciding the existential theory of the reals",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1946,
+        "y": 0.4942,
+        "width": 0.6731,
+        "height": 0.0487
+      },
+      "rects": [
+        {
+          "x": 0.3291,
+          "y": 0.4942,
+          "width": 0.5385,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5097,
+          "width": 0.6731,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5264,
+          "width": 0.6487,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "The square root sum problem takes as input two sets of positive integers, say {x1, . . . , xn} and {y1, . . . , yn}. The question is: is the sum of the square roots of the first set, greater than the sum of square roots of the second?",
+      "fields": {
+        "entry_id": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3685,
+            "y": 0.4943,
+            "width": 0.2095,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.4943,
+              "width": 0.2095,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "ap-square-root-sum-problem"
+        },
+        "name": {
+          "page_number": 12,
+          "box": {
+            "x": 0.3685,
+            "y": 0.4943,
+            "width": 0.2095,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.4943,
+              "width": 0.2095,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Square-Root-Sum Problem"
+        },
+        "entry_type": {
+          "page_number": 12,
+          "box": {
+            "x": 0.5061,
+            "y": 0.4943,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5061,
+              "y": 0.4943,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-hirsch-papadimitriou-vavasis-lower-bound",
+    "name": "Exponential Lower Bound for Black-Box Brouwer Fixed Points",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Numerical Analysis",
+      "Fixed Point Computation",
+      "Information-Based Complexity",
+      "cs.CC",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "65H10",
+      "68Q25"
+    ],
+    "statement_summary": "In the black-box query model, finding an approximate fixed point of a Lipschitz continuous function in 2 dimensions accurate to p binary digits requires Omega(c^p) function evaluations for some constant c > 1, in contrast to 1 dimension where bisection suffices.",
+    "originators": [
+      "Michael D. Hirsch",
+      "Christos H. Papadimitriou",
+      "Stephen A. Vavasis"
+    ],
+    "year_formulated": 1989,
+    "resolution_details": null,
+    "related_entries": [
+      "Brouwer's Fixed Point Theorem",
+      "Sperner's Lemma",
+      "PPAD Complexity Class"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "M.D. Hirsch, C.H. Papadimitriou and S. Vavasis, Exponential Lower Bounds for Finding Brouwer Fixed Points, Journal of Complexity 5(4) (1989), 379-416.",
+        "authors": "M.D. Hirsch, C.H. Papadimitriou and S. Vavasis",
+        "year": 1989,
+        "title": "Exponential Lower Bounds for Finding Brouwer Fixed Points",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1946,
+        "y": 0.8081,
+        "width": 0.6733,
+        "height": 0.0534
+      },
+      "rects": [
+        {
+          "x": 0.7665,
+          "y": 0.8081,
+          "width": 0.1014,
+          "height": 0.0143
+        },
+        {
+          "x": 0.1946,
+          "y": 0.821,
+          "width": 0.6729,
+          "height": 0.0144
+        },
+        {
+          "x": 0.1946,
+          "y": 0.834,
+          "width": 0.6733,
+          "height": 0.0144
+        },
+        {
+          "x": 0.1946,
+          "y": 0.845,
+          "width": 0.5682,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "They contrast the one-dimension case with the 2-dimensional case by showing that in 2 dimensions, the search for an approximate fixed point of a Lipschitz continuous function in 2D, accurate to p binary digits, requires \u2126(c p ) for some constant c, in contrast to 1D where bisection may be used."
+    }
+  },
+  {
+    "entry_id": "ap-sparse-win-lose-bimatrix-ppad",
+    "name": "PPAD-Completeness of Sparse and Win-Lose Bimatrix Games",
+    "aliases": [
+      "Sparse bimatrix PPAD-hardness",
+      "0/1-payoff bimatrix games"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Computational Complexity",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "91A05",
+      "68Q15"
+    ],
+    "statement_summary": "Computing a Nash equilibrium of a 2-player game remains PPAD-complete when payoffs are restricted to {0, 1} (win-lose games), and remains PPAD-hard for sparse bimatrix games with at most 10 non-zero entries per row and column.",
+    "originators": [
+      "Timothy G. Abbott",
+      "Daniel M. Kane",
+      "Paul Valiant",
+      "Xi Chen",
+      "Xiaotie Deng",
+      "Shang-Hua Teng"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Abbott, Kane, and Valiant (2005) reduced general 2-player games to win-lose (0/1 payoff) 2-player games via a Nash homomorphism. Chen, Deng, and Teng (2006/2009) proved sparse bimatrix games with constant row/column sparsity (up to 10 non-zero entries) are PPAD-hard. Polynomial-time algorithms exist for planar win-lose games (Addario-Berry, Olver, and Vetta, 2007) and win-lose games with at most 2 winning entries per row or column (Codenotti, Leoncini, and Resta, 2006).",
+    "related_entries": [
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "PPAD-Completeness of Computing Market Equilibria"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "T.G. Abbott, D.M. Kane and P. Valiant, On the complexity of two-player win-lose games, in 46th FOCS (2005), 113-122.",
+        "authors": "T.G. Abbott, D.M. Kane and P. Valiant",
+        "year": 2005,
+        "title": "On the complexity of two-player win-lose games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "X. Chen, X. Deng and S.-H. Teng, Sparse Games are Hard, in 2nd WINE (2006), 262-273.",
+        "authors": "X. Chen, X. Deng and S.-H. Teng",
+        "year": 2006,
+        "title": "Sparse Games are Hard",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "L. Addario-Berry, N. Olver and A. Vetta, A polynomial time algorithm for finding Nash equilibria in planar win-lose games, J. Graph Algorithms Appl. 11(1) (2007), 309-319.",
+        "authors": "L. Addario-Berry, N. Olver and A. Vetta",
+        "year": 2007,
+        "title": "A polynomial time algorithm for finding Nash equilibria in planar win-lose games",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "B. Codenotti, M. Leoncini and G. Resta, Efficient computation of Nash equilibria for very sparse win-lose games, in 14th ESA (2006), 232-243.",
+        "authors": "B. Codenotti, M. Leoncini and G. Resta",
+        "year": 2006,
+        "title": "Efficient computation of Nash equilibria for very sparse win-lose games",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1946,
+        "y": 0.3695,
+        "width": 0.6733,
+        "height": 0.0492
+      },
+      "rects": [
+        {
+          "x": 0.4492,
+          "y": 0.3695,
+          "width": 0.4187,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1946,
+          "y": 0.3849,
+          "width": 0.6733,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.3994,
+          "width": 0.3266,
+          "height": 0.0193
+        }
+      ],
+      "target_text": "2-player games remain PPAD-hard when rows and columns have up to 10 non-zero entries.) 2-player games are also PPAD-complete to solve when they have 0/1 payoffs [1]",
+      "fields": {
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1946,
+            "y": 0.3695,
+            "width": 0.078,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.3695,
+              "width": 0.078,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-graphical-games-complexity",
+    "name": "Complexity of Graphical Games",
+    "aliases": [
+      "Pathwidth dichotomy for graphical games"
+    ],
+    "entry_type": "theorem",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Graph Theory",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91A43",
+      "68Q15"
+    ],
+    "statement_summary": "Graphical games of maximum degree 2 are solvable in polynomial time, whereas graphical games on graphs of constant pathwidth are PPAD-complete.",
+    "originators": [
+      "Edith Elkind",
+      "Leslie Ann Goldberg",
+      "Paul W. Goldberg"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "It remains an open question precisely what pathwidth is required to make computing a Nash equilibrium in a graphical game PPAD-complete.",
+    "related_entries": [
+      "PPAD-Completeness of Computing a Nash Equilibrium"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "E. Elkind, L.A. Goldberg and P.W. Goldberg, Nash Equilibria in Graphical Games on Trees Revisited, in 7th ACM Conference on Electronic Commerce (2006), 100-109.",
+        "authors": "E. Elkind, L.A. Goldberg and P.W. Goldberg",
+        "year": 2006,
+        "title": "Nash Equilibria in Graphical Games on Trees Revisited",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "M. Kearns, M.L. Littman and S. Singh, Graphical models for game theory, in 17th UAI (2001), 253-260.",
+        "authors": "M. Kearns, M.L. Littman and S. Singh",
+        "year": 2001,
+        "title": "Graphical models for game theory",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1946,
+        "y": 0.4352,
+        "width": 0.6731,
+        "height": 0.0653
+      },
+      "rects": [
+        {
+          "x": 0.4647,
+          "y": 0.4352,
+          "width": 0.4029,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4519,
+          "width": 0.6731,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4674,
+          "width": 0.6727,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4842,
+          "width": 0.2582,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "It is shown in [30] that degree-2 graphical games are solvable in polynomial time, but PPAD-complete for graphs with constant pathwidth (it is an open question precisely what pathwidth is required to make the problem PPAD-complete).",
+      "fields": {
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1946,
+            "y": 0.3695,
+            "width": 0.078,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.3695,
+              "width": 0.078,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-potential-congestion-games-equivalence",
+    "name": "Equivalence of Potential Games and Congestion Games",
+    "aliases": [
+      "Monderer\u2013Shapley theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Game Theory",
+      "Combinatorial Optimization",
+      "math.GT",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "91A06"
+    ],
+    "statement_summary": "Games whose pure-strategy Nash equilibria are guaranteed to exist via a potential function argument (potential games) are equivalent to congestion games.",
+    "originators": [
+      "Robert W. Rosenthal",
+      "Dov Monderer",
+      "Lloyd S. Shapley"
+    ],
+    "year_formulated": 1996,
+    "resolution_details": null,
+    "related_entries": [
+      "Nash's Theorem"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "D. Monderer and L. Shapley, Potential Games, Games and Economic Behavior 14 (1996), 124-143.",
+        "authors": "D. Monderer and L. Shapley",
+        "year": 1996,
+        "title": "Potential Games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R.W. Rosenthal, A Class of Games Possessing Pure-Strategy Nash Equilibria, International Journal of Game Theory 2 (1973), 65-67.",
+        "authors": "R.W. Rosenthal",
+        "year": 1973,
+        "title": "A Class of Games Possessing Pure-Strategy Nash Equilibria",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1946,
+        "y": 0.1009,
+        "width": 0.6738,
+        "height": 0.0492
+      },
+      "rects": [
+        {
+          "x": 0.3731,
+          "y": 0.1009,
+          "width": 0.4883,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1946,
+          "y": 0.1163,
+          "width": 0.6738,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.1324,
+          "width": 0.1317,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "We do not consider games where solutions can be shown to exist by means of a potential function argument (known to be equivalent to congestion games [52, 59]).",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1946,
+            "y": 0.0569,
+            "width": 0.6734,
+            "height": 0.0764
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.0569,
+              "width": 0.0965,
+              "height": 0.0177
+            },
+            {
+              "x": 0.2988,
+              "y": 0.1156,
+              "width": 0.1122,
+              "height": 0.0177
+            },
+            {
+              "x": 0.7783,
+              "y": 0.1156,
+              "width": 0.0896,
+              "height": 0.0177
+            }
+          ],
+          "target_text": "Equivalence of Potential Games and Congestion Games"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-approximate-nash-threshold-problem",
+    "name": "Polynomial-Time Approximation of \u03b5-Nash Equilibria",
+    "aliases": [
+      "Constant-approximation Nash equilibrium problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Approximation Algorithms",
+      "cs.GT",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "68W25"
+    ],
+    "statement_summary": "Asks for what values of epsilon > 0 an epsilon-Nash equilibrium of a 2-player (or k-player) game can be computed in polynomial time.",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Chen, Deng, and Teng (2009) ruled out an FPTAS (unless PPAD = P). Lipton, Markakis, and Mehta (2003) gave a subexponential-time algorithm for any constant epsilon > 0. Simple polynomial-time algorithms achieve approximation guarantee 1 - 1/k for k players (Daskalakis\u2013Mehta\u2013Papadimitriou 2009; Briest\u2013Goldberg\u2013R\u00f6glin 2008; H\u00e9mon\u2013de Rougemont\u2013Santha 2008).",
+    "related_entries": [
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "Exact Equilibrium Computation for Anonymous Games"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "R. Lipton, V. Markakis and A. Mehta, Playing Large Games using Simple Strategies, in 4th ACM EC (2003), 36-41.",
+        "authors": "R. Lipton, V. Markakis and A. Mehta",
+        "year": 2003,
+        "title": "Playing Large Games using Simple Strategies",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "C. Daskalakis, A. Mehta and C.H. Papadimitriou, A Note on Approximate Nash Equilibria, Theoretical Computer Science 410(17) (2009), 1581-1588.",
+        "authors": "C. Daskalakis, A. Mehta and C.H. Papadimitriou",
+        "year": 2009,
+        "title": "A Note on Approximate Nash Equilibria",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "P. Briest, P.W. Goldberg and H. R\u00f6glin, Approximate Equilibria in Games with Few Players, CoRR abs/0804.4524 (2008).",
+        "authors": "P. Briest, P.W. Goldberg and H. R\u00f6glin",
+        "year": 2008,
+        "title": "Approximate Equilibria in Games with Few Players",
+        "doi_or_arxiv": "arXiv:0804.4524",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1946,
+        "y": 0.5001,
+        "width": 0.6734,
+        "height": 0.0486
+      },
+      "rects": [
+        {
+          "x": 0.4293,
+          "y": 0.5001,
+          "width": 0.4386,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5162,
+          "width": 0.6729,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1946,
+          "y": 0.5325,
+          "width": 0.2585,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "The main question is: for what values of \u03b5 > 0 can one compute \u03b5-Nash equilibria in polynomial time? The question has mainly been considered in the 2-player case.",
+      "fields": {
+        "name": {
+          "page_number": 21,
+          "box": {
+            "x": 0.1946,
+            "y": 0.5486,
+            "width": 0.5903,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.5486,
+              "width": 0.2597,
+              "height": 0.0163
+            },
+            {
+              "x": 0.6378,
+              "y": 0.5486,
+              "width": 0.1472,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "Polynomial-Time Approximation of \u03b5-Nash Equilibria"
+        },
+        "entry_type": {
+          "page_number": 21,
+          "box": {
+            "x": 0.5862,
+            "y": 0.5647,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.5862,
+              "y": 0.5647,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-anonymous-games-exact-equilibrium",
+    "name": "Exact Equilibrium Computation for Anonymous Games",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91A10",
+      "91A06"
+    ],
+    "statement_summary": "In an anonymous game, all players share the same pure-strategy set {a_1, ..., a_k} and each player's payoff depends only on their own action and the count of players choosing each action. Daskalakis and Papadimitriou (2008) gave a PTAS, leaving open whether an exact equilibrium can be computed in polynomial time.",
+    "originators": [
+      "Constantinos Daskalakis",
+      "Christos H. Papadimitriou"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Open for exact equilibrium computation; PTAS exists (Daskalakis and Papadimitriou, 2008).",
+    "related_entries": [
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "Polynomial-Time Approximation of \u03b5-Nash Equilibria"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C. Daskalakis and C.H. Papadimitriou, Discretized Multinomial Distributions and Nash Equilibria in Anonymous Games, in 49th FOCS (2008), 25-34.",
+        "authors": "C. Daskalakis and C.H. Papadimitriou",
+        "year": 2008,
+        "title": "Discretized Multinomial Distributions and Nash Equilibria in Anonymous Games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1946,
+        "y": 0.4471,
+        "width": 0.6728,
+        "height": 0.0645
+      },
+      "rects": [
+        {
+          "x": 0.7423,
+          "y": 0.4471,
+          "width": 0.125,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4624,
+          "width": 0.6728,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4793,
+          "width": 0.6727,
+          "height": 0.0164
+        },
+        {
+          "x": 0.1946,
+          "y": 0.4953,
+          "width": 0.1633,
+          "height": 0.0163
+        }
+      ],
+      "target_text": "Daskalakis and Papadimitriou [26] give a polynomial-time approximation scheme for these games, but note that it is an open problem whether an exact equilibrium may be computed in polynomial time.",
+      "fields": {
+        "entry_id": {
+          "page_number": 22,
+          "box": {
+            "x": 0.5684,
+            "y": 0.4471,
+            "width": 0.299,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.5684,
+              "y": 0.4471,
+              "width": 0.1055,
+              "height": 0.0163
+            },
+            {
+              "x": 0.8066,
+              "y": 0.4632,
+              "width": 0.0607,
+              "height": 0.0164
+            },
+            {
+              "x": 0.575,
+              "y": 0.4793,
+              "width": 0.1454,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "ap-anonymous-games-exact-equilibrium"
+        },
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3665,
+            "y": 0.4793,
+            "width": 0.1154,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3665,
+              "y": 0.4793,
+              "width": 0.1154,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 22,
+          "box": {
+            "x": 0.3665,
+            "y": 0.4793,
+            "width": 0.0449,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3665,
+              "y": 0.4793,
+              "width": 0.0449,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-oeotl-pspace-completeness",
+    "name": "PSPACE-Completeness of Other End of This Line",
+    "aliases": [
+      "Theorem 7.1",
+      "OEOTL is PSPACE-complete"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Computational Complexity",
+      "Path-Following Algorithms",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "68Q15"
+    ],
+    "statement_summary": "The problem OEOTL (Other End of This Line), which asks for the specific endpoint reached by following directed edges from 0^n in an End of the line (S, P)-graph, is PSPACE-complete.",
+    "originators": [
+      "Christos H. Papadimitriou"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved by simulating polynomial-space-bounded Turing machines via reversible Turing machines (Crescenzi and Papadimitriou, 1995), where S computes the next configuration and P computes the previous configuration.",
+    "related_entries": [
+      "PPAD Complexity Class",
+      "PSPACE-Completeness of Computing Lemke\u2013Howson Equilibria"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "C.H. Papadimitriou, On the complexity of the parity argument and other inefficient proofs of existence, J. Comput. System Sci. 48 (1994), 498-532.",
+        "authors": "C.H. Papadimitriou",
+        "year": 1994,
+        "title": "On the complexity of the parity argument and other inefficient proofs of existence",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Crescenzi and C.H. Papadimitriou, Reversible Simulation of Space-Bounded Computations, Theoretical Computer Science 143(1) (1995), 159-165.",
+        "authors": "P. Crescenzi and C.H. Papadimitriou",
+        "year": 1995,
+        "title": "Reversible Simulation of Space-Bounded Computations",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1946,
+        "y": 0.8448,
+        "width": 0.4168,
+        "height": 0.0177
+      },
+      "rects": [
+        {
+          "x": 0.1946,
+          "y": 0.8448,
+          "width": 0.4168,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "Theorem 7.1 [57] Oeotl is PSPACE-complete.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.1946,
+            "y": 0.8455,
+            "width": 0.0892,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.8455,
+              "width": 0.0892,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-lemke-howson-pspace-completeness",
+    "name": "PSPACE-Completeness of Computing Lemke\u2013Howson Equilibria",
+    "aliases": [
+      "Theorem 7.2",
+      "Complexity of the homotopy method and Lemke\u2013Howson"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Homotopy Methods",
+      "Computational Complexity",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "91A05",
+      "68Q15",
+      "65H20"
+    ],
+    "statement_summary": "It is PSPACE-complete to compute any of the Nash equilibria obtained by the Lemke\u2013Howson path-following algorithm (equivalently viewed as a homotopy method using Browder's fixed point theorem).",
+    "originators": [
+      "Paul W. Goldberg",
+      "Christos H. Papadimitriou",
+      "Rahul Savani"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Strengthens Savani and von Stengel's (2006) result that Lemke\u2013Howson can take exponentially many steps, showing there are no shortcuts unless PSPACE collapses. Proof uses a 3D linear homotopy of discrete Brouwer functions avoiding crossover gadgets.",
+    "related_entries": [
+      "PSPACE-Completeness of Other End of This Line",
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "Brouwer's Fixed Point Theorem"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "P.W. Goldberg, C.H. Papadimitriou and R. Savani, The Complexity of the Homotopy Method, Equilibrium Selection, and Lemke-Howson Solutions, Arxiv technical report 1006.5352 (2010), 1-22.",
+        "authors": "P.W. Goldberg, C.H. Papadimitriou and R. Savani",
+        "year": 2010,
+        "title": "The Complexity of the Homotopy Method, Equilibrium Selection, and Lemke-Howson Solutions",
+        "doi_or_arxiv": "arXiv:1006.5352",
+        "role": "origin"
+      },
+      {
+        "citation_text": "C.E. Lemke and J.T. Howson, Jr., Equilibrium points of bimatrix games, SIAM J. Appl. Math. 12(2) (1964), 413-423.",
+        "authors": "C.E. Lemke and J.T. Howson, Jr.",
+        "year": 1964,
+        "title": "Equilibrium points of bimatrix games",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "R. Savani and B. von Stengel, Hard-to-Solve Bimatrix Games, Econometrica 74(2) (2006), 397-429.",
+        "authors": "R. Savani and B. von Stengel",
+        "year": 2006,
+        "title": "Hard-to-Solve Bimatrix Games",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "F.E. Browder, On continuity of fixed points under deformations of continuous mappings, Summa Brasiliensis Math. 4 (1960), 183-191.",
+        "authors": "F.E. Browder",
+        "year": 1960,
+        "title": "On continuity of fixed points under deformations of continuous mappings",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1946,
+        "y": 0.8137,
+        "width": 0.6739,
+        "height": 0.0332
+      },
+      "rects": [
+        {
+          "x": 0.1946,
+          "y": 0.8137,
+          "width": 0.6739,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.8305,
+          "width": 0.3721,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "Theorem 7.2 [38] It is PSPACE-complete to compute any of the equilibria that are obtained by the Lemke-Howson algorithm.",
+      "fields": {
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.1946,
+            "y": 0.8144,
+            "width": 0.0892,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.1946,
+              "y": 0.8144,
+              "width": 0.0892,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-arrow-debreu-market-equilibrium",
+    "name": "Arrow\u2013Debreu Market Equilibrium Existence Theorem",
+    "aliases": [
+      "Existence of competitive market equilibrium"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Mathematical Economics",
+      "Game Theory",
+      "Fixed Point Theory",
+      "math.GT",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91B50",
+      "91A10"
+    ],
+    "statement_summary": "In an Arrow\u2013Debreu market of divisible goods where traders have initial endowments and continuous, non-decreasing, concave utility functions, there always exist non-negative unit prices allowing the market to clear (each trader exchanges their endowment for an optimal bundle of equal value and total quantities are conserved).",
+    "originators": [
+      "Kenneth J. Arrow",
+      "G\u00e9rard Debreu"
+    ],
+    "year_formulated": 1954,
+    "resolution_details": "Proved by expressing the market as an abstract economy and applying Nash's theorem (indirectly Brouwer's fixed point theorem). Fisher markets arise as a special case where traders are endowed with money.",
+    "related_entries": [
+      "Nash's Theorem",
+      "Brouwer's Fixed Point Theorem",
+      "PPAD-Completeness of Computing Market Equilibria"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "K.J. Arrow and G. Debreu, Existence of an Equilibrium for a Competitive Economy, Econometrica 22(3) (1954), 265-290.",
+        "authors": "K.J. Arrow and G. Debreu",
+        "year": 1954,
+        "title": "Existence of an Equilibrium for a Competitive Economy",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1946,
+        "y": 0.7726,
+        "width": 0.6733,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.8277,
+          "y": 0.7726,
+          "width": 0.0402,
+          "height": 0.0163
+        },
+        {
+          "x": 0.1946,
+          "y": 0.7879,
+          "width": 0.5952,
+          "height": 0.0177
+        }
+      ],
+      "target_text": "It is shown in [3] that there always exist prices that allow the market to clear."
+    }
+  },
+  {
+    "entry_id": "ap-market-equilibrium-ppad-completeness",
+    "name": "PPAD-Completeness of Computing Market Equilibria",
+    "aliases": [
+      "PPAD-hardness of Leontief, Arrow\u2013Debreu, and Fisher markets"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Mathematical Economics",
+      "Computational Complexity",
+      "cs.GT",
+      "cs.CC"
+    ],
+    "msc2020_codes": [
+      "91B50",
+      "68Q15"
+    ],
+    "statement_summary": "Computing market-clearing equilibrium prices is PPAD-hard (and PPAD-complete for additively separable piecewise linear concave utilities) in Leontief economies, Arrow\u2013Debreu markets, and Fisher markets.",
+    "originators": [
+      "Bruno Codenotti",
+      "Amin Saberi",
+      "Kasturi Varadarajan",
+      "Yinyu Ye",
+      "Xi Chen",
+      "Decheng Dai",
+      "Ye Du",
+      "Shang-Hua Teng",
+      "Vijay V. Vazirani",
+      "Mihalis Yannakakis"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Codenotti, Saberi, Varadarajan, and Ye (2006) gave the first PPAD-hardness result via reduction from 2-player games to Leontief economies. Chen, Dai, Du, and Teng (2009) proved PPAD-completeness for Arrow\u2013Debreu markets with additively separable piecewise linear concave utilities. Chen and Teng (2009) and Vazirani and Yannakakis (2010) proved PPAD-hardness for Fisher markets under additively separable piecewise linear concave utilities (with Vazirani\u2013Yannakakis showing equilibria are rational).",
+    "related_entries": [
+      "Arrow\u2013Debreu Market Equilibrium Existence Theorem",
+      "PPAD-Completeness of Computing a Nash Equilibrium",
+      "PPAD-Completeness of Sparse and Win-Lose Bimatrix Games"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "B. Codenotti, A. Saberi, K. Varadarajan and Y. Ye, Leontief economies encode nonzero sum two-player games, in 17th SODA (2006), 659-667.",
+        "authors": "B. Codenotti, A. Saberi, K. Varadarajan and Y. Ye",
+        "year": 2006,
+        "title": "Leontief economies encode nonzero sum two-player games",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "X. Chen, D. Dai, Y. Du and S.-H. Teng, Settling the Complexity of Arrow-Debreu Equilibria in Markets with Additively Separable Utilities, in 50th FOCS (2009), 273-282.",
+        "authors": "X. Chen, D. Dai, Y. Du and S.-H. Teng",
+        "year": 2009,
+        "title": "Settling the Complexity of Arrow-Debreu Equilibria in Markets with Additively Separable Utilities",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "X. Chen and S.-H. Teng, Spending Is Not Easier Than Trading: On the Computational Equivalence of Fisher and Arrow-Debreu Equilibria, in 20th ISAAC (2009), 647-656.",
+        "authors": "X. Chen and S.-H. Teng",
+        "year": 2009,
+        "title": "Spending Is Not Easier Than Trading: On the Computational Equivalence of Fisher and Arrow-Debreu Equilibria",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "V.V. Vazirani and M. Yannakakis, Market Equilibrium under Separable, Piecewise-Linear, Concave Utilities, in 1st ICS (2010), 156-165.",
+        "authors": "V.V. Vazirani and M. Yannakakis",
+        "year": 2010,
+        "title": "Market Equilibrium under Separable, Piecewise-Linear, Concave Utilities",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1946,
+        "y": 0.6833,
+        "width": 0.6729,
+        "height": 0.0493
+      },
+      "rects": [
+        {
+          "x": 0.6347,
+          "y": 0.6833,
+          "width": 0.2327,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.6998,
+          "width": 0.6729,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1946,
+          "y": 0.7161,
+          "width": 0.5798,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "Chen et al. [9] show that it is PPAD-complete to compute an Arrow-Debreu market equilibrium for the case of additively separable, piecewise linear and concave utility functions.",
+      "fields": {
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.4532,
+            "y": 0.207,
+            "width": 0.0769,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4532,
+              "y": 0.207,
+              "width": 0.0769,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "ap-linear-arrow-debreu-exact",
+    "name": "Linear Arrow\u2013Debreu Market Equilibrium Computation",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Applied Mathematics, Optimization, Numerical Analysis & Game Theory",
+    "subfields": [
+      "Algorithmic Game Theory",
+      "Convex Optimization",
+      "Mathematical Economics",
+      "cs.GT"
+    ],
+    "msc2020_codes": [
+      "91B50",
+      "90C25"
+    ],
+    "statement_summary": "Market equilibrium computation with linear utility functions is solvable in polynomial time for Fisher markets (Devanur\u2013Papadimitriou\u2013Saberi\u2013Vazirani, 2008) and admits both a strongly polynomial-time approximation scheme (Devanur\u2013Vazirani, 2003) and a polynomial-time algorithm (Jain, 2004) in the Arrow\u2013Debreu setting.",
+    "originators": [
+      "David Gale",
+      "Nikhil R. Devanur",
+      "Vijay V. Vazirani",
+      "Kamal Jain"
+    ],
+    "year_formulated": 1960,
+    "resolution_details": "Note: on page 27 the survey text states Devanur and Vazirani (2003) leave open finding an exact polynomial-time algorithm for linear Arrow\u2013Debreu equilibrium, while also citing Jain (2004) in the preceding sentence for linear utilities.",
+    "related_entries": [
+      "Arrow\u2013Debreu Market Equilibrium Existence Theorem",
+      "PPAD-Completeness of Computing Market Equilibria"
+    ],
+    "source_paper_id": "1103.2709",
+    "source_paper_url": "https://arxiv.org/abs/1103.2709",
+    "primary_references": [
+      {
+        "citation_text": "N. Devanur, C.H. Papadimitriou, A. Saberi and V.V. Vazirani, Market Equilibrium via a Primal-Dual-Type Algorithm for a Convex Program, Journal of the ACM 55(5) (2008), 1-18.",
+        "authors": "N. Devanur, C.H. Papadimitriou, A. Saberi and V.V. Vazirani",
+        "year": 2008,
+        "title": "Market Equilibrium via a Primal-Dual-Type Algorithm for a Convex Program",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "K. Jain, A polynomial-time algorithm for computing the Arrow-Debreu market equilibrium for linear utilities, in 45th FOCS (2004), 286-294.",
+        "authors": "K. Jain",
+        "year": 2004,
+        "title": "A polynomial-time algorithm for computing the Arrow-Debreu market equilibrium for linear utilities",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "N.R. Devanur and V.V. Vazirani, An improved approximation scheme for computing Arrow-Debreu prices for the linear case, in 23rd FSTTCS (2003), 149-155.",
+        "authors": "N.R. Devanur and V.V. Vazirani",
+        "year": 2003,
+        "title": "An improved approximation scheme for computing Arrow-Debreu prices for the linear case",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "D. Gale, Theory of Linear Economic Models, McGraw Hill, NY (1960).",
+        "authors": "D. Gale",
+        "year": 1960,
+        "title": "Theory of Linear Economic Models",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1103.2709",
+      "arxiv": "1103.2709",
+      "file_path": "/home/peter/mathdb/data/downloads/1103.2709/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1946,
+        "y": 0.6012,
+        "width": 0.6728,
+        "height": 0.0489
+      },
+      "rects": [
+        {
+          "x": 0.5599,
+          "y": 0.6012,
+          "width": 0.3075,
+          "height": 0.0165
+        },
+        {
+          "x": 0.1946,
+          "y": 0.6169,
+          "width": 0.6728,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1946,
+          "y": 0.6336,
+          "width": 0.4996,
+          "height": 0.0165
+        }
+      ],
+      "target_text": "For the Arrow-Debreu case, Devanur and Vazirani [29] give a strongly polynomial-time approximation scheme but leave open the problem of finding an exact one in polynomial time.",
+      "fields": {
+        "name": {
+          "page_number": 27,
+          "box": {
+            "x": 0.4835,
+            "y": 0.6998,
+            "width": 0.2821,
+            "height": 0.0165
+          },
+          "rects": [
+            {
+              "x": 0.4835,
+              "y": 0.6998,
+              "width": 0.2821,
+              "height": 0.0165
+            }
+          ],
+          "target_text": "Linear Arrow\u2013Debreu Market Equilibrium Computation"
+        },
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.4532,
+            "y": 0.207,
+            "width": 0.0769,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.4532,
+              "y": 0.207,
+              "width": 0.0769,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

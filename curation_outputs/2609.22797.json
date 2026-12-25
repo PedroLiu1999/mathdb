@@ -1,0 +1,2478 @@
+[
+  {
+    "entry_id": "lo-godel-rosser-incompleteness-theorems",
+    "name": "G\u00f6del-Rosser Incompleteness Theorems",
+    "aliases": [
+      "First and second incompleteness theorems",
+      "G2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "foundations",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Metamathematics",
+      "First-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F40"
+    ],
+    "statement_summary": "The G\u00f6del-Rosser first incompleteness theorem states that any consistent, recursively axiomatisable extension of Peano Arithmetic (PA) is incomplete: there exists a sentence phi such that neither phi nor not-phi is provable. (G\u00f6del's original proof required the stronger assumption of omega-consistency.) The second incompleteness theorem adds that no such theory proves its own canonical consistency statement Con(T).",
+    "originators": [
+      "Kurt G\u00f6del",
+      "J. Barkley Rosser"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proved by G\u00f6del (originally requiring omega-consistency) and strengthened by Rosser to require only consistency.",
+    "related_entries": [
+      "Pudl\u00e1k's Theorem on Consistency and 1-Consistency",
+      "Paris-Harrington Independence Strength",
+      "G\u00f6del's Program"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Cheng, Y. [2021]: \u2018Current research on G\u00f6del\u2019s incompleteness theorems\u2019, The Bulletin of Symbolic Logic, Volume 27, Issue 2, pp. 113-167. DOI: https://doi.org/10.1017/bsl.2020.44",
+        "authors": "Yong Cheng",
+        "year": 2021,
+        "title": "Current research on G\u00f6del's incompleteness theorems",
+        "doi_or_arxiv": "10.1017/bsl.2020.44",
+        "role": "survey"
+      },
+      {
+        "citation_text": "H\u00e1jek, P., Pudl\u00e1k, P. [1993]: Metamathematics of First-Order Arithmetic, Berlin: Springer.",
+        "authors": "Petr H\u00e1jek, Pavel Pudl\u00e1k",
+        "year": 1993,
+        "title": "Metamathematics of First-Order Arithmetic",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 1,
+      "box": {
+        "x": 0.1166,
+        "y": 0.7438,
+        "width": 0.7005,
+        "height": 0.0445
+      },
+      "rects": [
+        {
+          "x": 0.2273,
+          "y": 0.744,
+          "width": 0.0355,
+          "height": 0.0153
+        },
+        {
+          "x": 0.3268,
+          "y": 0.7438,
+          "width": 0.0211,
+          "height": 0.0154
+        },
+        {
+          "x": 0.1797,
+          "y": 0.7588,
+          "width": 0.6374,
+          "height": 0.0155
+        },
+        {
+          "x": 0.1166,
+          "y": 0.773,
+          "width": 0.6352,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "The G\u00f6del\u2013Rosser first incompleteness theorem states that any consistent, recursively axiomatisable extension of PA is incomplete: for some \u03d5, neither \u03d5 nor \u00ac\u03d5 is provable.",
+      "fields": {
+        "name": {
+          "page_number": 1,
+          "box": {
+            "x": 0.1367,
+            "y": 0.3602,
+            "width": 0.3864,
+            "height": 0.1127
+          },
+          "rects": [
+            {
+              "x": 0.4623,
+              "y": 0.3602,
+              "width": 0.0609,
+              "height": 0.0166
+            },
+            {
+              "x": 0.1367,
+              "y": 0.454,
+              "width": 0.2548,
+              "height": 0.019
+            }
+          ],
+          "target_text": "G\u00f6del-Rosser Incompleteness Theorems"
+        },
+        "entry_type": {
+          "page_number": 1,
+          "box": {
+            "x": 0.4378,
+            "y": 0.7589,
+            "width": 0.0662,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.4378,
+              "y": 0.7589,
+              "width": 0.0662,
+              "height": 0.0153
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-graded-epistemic-arithmetical-non-pluralism",
+    "name": "Graded Epistemic Arithmetical Non-Pluralism",
+    "aliases": [
+      "Graded non-pluralism"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Philosophy of Mathematics",
+      "Metamathematics",
+      "Large Cardinals",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03A05",
+      "03E55",
+      "03F40"
+    ],
+    "statement_summary": "A conditional, fallibilistic thesis concerning epistemic intra-framework arithmetical pluralism: the justification for choosing between incompatible extensions PA + phi and PA + not-phi varies with the set-theoretic strength of phi. For ZFC-provable sentences, justification is decisive; for sentences requiring small large cardinals, justification remains robust; for sentences requiring medium or very large cardinals (e.g., Supercompact, Huge), justification is weaker and hinges on ongoing progress in G\u00f6del's program.",
+    "originators": [
+      "Yong Cheng"
+    ],
+    "year_formulated": 2026,
+    "resolution_details": "Extends Koellner's layered non-pluralism downward to arithmetical sentences of varying large-cardinal strength.",
+    "related_entries": [
+      "G\u00f6del's Program",
+      "Friedman's Concrete Incompleteness with Large Cardinals",
+      "Shoenfield Absoluteness"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Koellner, P. [2009]: \u2018Truth in mathematics: The question of pluralism\u2019, In O. Bueno and O. Linnebo (Eds.), New Waves in Philosophy of Mathematics (pp. 80\u2013116). Palgrave Macmillian. DOI: https://doi.org/10.1057/9780230245198_5",
+        "authors": "Peter Koellner",
+        "year": 2009,
+        "title": "Truth in mathematics: The question of pluralism",
+        "doi_or_arxiv": "10.1057/9780230245198_5",
+        "role": "related"
+      },
+      {
+        "citation_text": "Koellner, P. [2013]: \u2018Large Cardinals and Determinacy\u2019, Stanford Encyclopedia of Philosophy.",
+        "authors": "Peter Koellner",
+        "year": 2013,
+        "title": "Large Cardinals and Determinacy",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1766,
+        "y": 0.3549,
+        "width": 0.7327,
+        "height": 0.0836
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.3549,
+          "width": 0.7126,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1766,
+          "y": 0.3714,
+          "width": 0.7062,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1766,
+          "y": 0.3878,
+          "width": 0.7063,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4044,
+          "width": 0.7062,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4211,
+          "width": 0.092,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "We now articulate our positive thesis\u2014graded epistemic arithmetical non-pluralism. Like the view it addresses, it belongs squarely to the epistemic intra-framework dimension: it concerns the justificatory status of competing PA-extensions within a fixed language, and takes no stand on semantic inter-framework or ontological pluralism.",
+      "fields": {
+        "entry_id": {
+          "page_number": 20,
+          "box": {
+            "x": 0.4567,
+            "y": 0.3549,
+            "width": 0.4527,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4567,
+              "y": 0.3549,
+              "width": 0.4527,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "lo-graded-epistemic-arithmetical-non-pluralism"
+        },
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.4567,
+            "y": 0.3549,
+            "width": 0.4527,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4567,
+              "y": 0.3549,
+              "width": 0.4527,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Graded Epistemic Arithmetical Non-Pluralism"
+        },
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1994,
+            "y": 0.1693,
+            "width": 0.081,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1994,
+              "y": 0.1693,
+              "width": 0.081,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "principle"
+        },
+        "status": {
+          "page_number": 20,
+          "box": {
+            "x": 0.7386,
+            "y": 0.3714,
+            "width": 0.1443,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.7386,
+              "y": 0.3714,
+              "width": 0.1443,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 20,
+          "box": {
+            "x": 0.7386,
+            "y": 0.3714,
+            "width": 0.1443,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.7386,
+              "y": 0.3714,
+              "width": 0.1443,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-interpretability-order-properties",
+    "name": "Interpretability Order Density and Incomparability",
+    "aliases": [
+      "Non-linearity and ill-foundedness of interpretability"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Metamathematics",
+      "First-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F25",
+      "03F30"
+    ],
+    "statement_summary": "In general, the interpretability order (S <= T if every theorem of S is provable in T after translation) is non-linear and ill-founded: between any two theories S < T extending PA there exists a third theory U with S < U < T, and there are incomparable theories above any given theory.",
+    "originators": [
+      "Peter Koellner"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": null,
+    "related_entries": [
+      "Pre-Well-Ordering of Natural Theories by Consistency Strength",
+      "Feferman-Pudl\u00e1k Non-Interpretability of Con(S)"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Visser, A. [2017]: \u2018On Q\u2019, Soft Comput, 21(1): 39-56. DOI: https://doi.org/10.1007/s00500-016-2341-5",
+        "authors": "Albert Visser",
+        "year": 2017,
+        "title": "On Q",
+        "doi_or_arxiv": "10.1007/s00500-016-2341-5",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1766,
+        "y": 0.775,
+        "width": 0.7061,
+        "height": 0.0444
+      },
+      "rects": [
+        {
+          "x": 0.2392,
+          "y": 0.775,
+          "width": 0.6435,
+          "height": 0.0155
+        },
+        {
+          "x": 0.1766,
+          "y": 0.7892,
+          "width": 0.7061,
+          "height": 0.0155
+        },
+        {
+          "x": 0.1766,
+          "y": 0.8029,
+          "width": 0.1786,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "One can show, for example, that between any two theories S < T extending PA there exists a third theory U with S < U < T, and that there are incomparable theories above any given theory [Koellner, 2013].",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2695,
+            "y": 0.3549,
+            "width": 0.0766,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2695,
+              "y": 0.3549,
+              "width": 0.0766,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1766,
+            "y": 0.3216,
+            "width": 0.1022,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1766,
+              "y": 0.3216,
+              "width": 0.1022,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "year_formulated": {
+          "page_number": 2,
+          "box": {
+            "x": 0.318,
+            "y": 0.4874,
+            "width": 0.0569,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.318,
+              "y": 0.4874,
+              "width": 0.0569,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "2013"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-natural-theories-hierarchy",
+    "name": "Pre-Well-Ordering of Natural Theories by Consistency Strength",
+    "aliases": [
+      "Hierarchy of natural theories"
+    ],
+    "entry_type": "hypothesis",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Set Theory",
+      "Large Cardinals",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E55",
+      "03F25"
+    ],
+    "statement_summary": "An empirical phenomenon documented in mainstream mathematical practice: natural axiomatic theories (from Q, EA, PRA, PA through second-order arithmetic, ZFC, and large cardinal axioms) are pre-well-ordered by consistency strength and interpretability strength, with no infinite descending sequences, in contrast to pathological self-referential theories like PA + not-Con(PA).",
+    "originators": [
+      "James Walsh",
+      "Peter Koellner"
+    ],
+    "year_formulated": 2025,
+    "resolution_details": "Empirical observation, not a formal theorem, as 'naturalness' lacks a precise universally accepted formal definition.",
+    "related_entries": [
+      "Steel's Maxim",
+      "Feferman-Pudl\u00e1k Non-Interpretability of Con(S)",
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Walsh, J. [2025]: \u2018On the hierarchy of natural theories\u2019, The Bulletin of Symbolic Logic, DOI: https://doi.org/10.1017/bsl.2025.10137",
+        "authors": "James Walsh",
+        "year": 2025,
+        "title": "On the hierarchy of natural theories",
+        "doi_or_arxiv": "10.1017/bsl.2025.10137",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1166,
+        "y": 0.4559,
+        "width": 0.6998,
+        "height": 0.0513
+      },
+      "rects": [
+        {
+          "x": 0.1367,
+          "y": 0.4559,
+          "width": 0.6797,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1166,
+          "y": 0.4733,
+          "width": 0.6997,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1166,
+          "y": 0.4897,
+          "width": 0.1993,
+          "height": 0.0175
+        }
+      ],
+      "target_text": "First, as Walsh [2025] documents, the theories that arise in mainstream mathematical practice are pre-well-ordered by consistency strength\u2014an empirical phenomenon, not a formal theorem.",
+      "fields": {
+        "year_formulated": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2748,
+            "y": 0.4559,
+            "width": 0.0569,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2748,
+              "y": 0.4559,
+              "width": 0.0569,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "2025"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-internal-categoricity",
+    "name": "Internal Categoricity of Peano Arithmetic",
+    "aliases": [
+      "Internal categoricity"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Philosophy of Mathematics",
+      "Model Theory",
+      "First-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03A05",
+      "03C62",
+      "03F30"
+    ],
+    "statement_summary": "Within a suitably enriched background extension of PA, any two interpretations PA_1(N_1) and PA_2(N_2) of the axioms of Peano Arithmetic (with induction schemas applying to formulas in the full combined vocabulary, including the leading background PA) are provably isomorphic.",
+    "originators": [
+      "Charles Parsons",
+      "Jouko V\u00e4\u00e4n\u00e4nen",
+      "Penelope Maddy"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Analyzed technically by Maddy and V\u00e4\u00e4n\u00e4nen (2023), showing its anti-pluralist force is conditional on accepting a unifying meta-language, expanded induction schemas, and a leading background PA.",
+    "related_entries": [
+      "Dedekind's Categoricity Theorem for Second-Order Arithmetic"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Parsons, C. [2008]: Mathematical Thought and Its Objects, Cambridge University Press. DOI: https://doi.org/10.1017/CBO9780511498534",
+        "authors": "Charles Parsons",
+        "year": 2008,
+        "title": "Mathematical Thought and Its Objects",
+        "doi_or_arxiv": "10.1017/CBO9780511498534",
+        "role": "origin"
+      },
+      {
+        "citation_text": "V\u00e4\u00e4n\u00e4nen, J. [2021]: \u2018Tracing internal categoricity\u2019, Theoria, 87, 986\u20131000. DOI: https://doi.org/10.1111/theo.12237",
+        "authors": "Jouko V\u00e4\u00e4n\u00e4nen",
+        "year": 2021,
+        "title": "Tracing internal categoricity",
+        "doi_or_arxiv": "10.1111/theo.12237",
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Maddy, P. and V\u00e4\u00e4n\u00e4nen, J. [2023]: Philosophical Uses of Categoricity Arguments, Cambridge University Press. DOI: https://doi.org/10.1017/9781009432894",
+        "authors": "Penelope Maddy, Jouko V\u00e4\u00e4n\u00e4nen",
+        "year": 2023,
+        "title": "Philosophical Uses of Categoricity Arguments",
+        "doi_or_arxiv": "10.1017/9781009432894",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1766,
+        "y": 0.5121,
+        "width": 0.7063,
+        "height": 0.0514
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.5121,
+          "width": 0.6862,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.528,
+          "width": 0.7062,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.5446,
+          "width": 0.4182,
+          "height": 0.0189
+        }
+      ],
+      "target_text": "For PA, internal categoricity shows that, within a modest extension of PA, any two interpretations satisfying its axioms are provably isomorphic (Parsons [2008]; V\u00e4\u00e4n\u00e4nen [2021]; Maddy and V\u00e4\u00e4n\u00e4nen [2023]).",
+      "fields": {
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1766,
+            "y": 0.6116,
+            "width": 0.064,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1766,
+              "y": 0.6116,
+              "width": 0.064,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "proved"
+        },
+        "era_tier": {
+          "page_number": 6,
+          "box": {
+            "x": 0.4678,
+            "y": 0.1693,
+            "width": 0.1432,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4678,
+              "y": 0.1693,
+              "width": 0.1432,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "year_formulated": {
+          "page_number": 6,
+          "box": {
+            "x": 0.8204,
+            "y": 0.528,
+            "width": 0.0624,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.8204,
+              "y": 0.528,
+              "width": 0.0624,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "2008"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-dedekind-categoricity-second-order",
+    "name": "Dedekind's Categoricity Theorem for Second-Order Arithmetic",
+    "aliases": [
+      "External categoricity of second-order arithmetic"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Model Theory",
+      "Second-Order Arithmetic",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03C85",
+      "03F35"
+    ],
+    "statement_summary": "Full second-order arithmetic is externally categorical (all its full models are isomorphic), in contrast to first-order PA which has continuum many non-isomorphic nonstandard models.",
+    "originators": [
+      "Richard Dedekind"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Proving external categoricity requires a strong background meta-theory, typically set theory.",
+    "related_entries": [
+      "Internal Categoricity of Peano Arithmetic"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1766,
+        "y": 0.7357,
+        "width": 0.7004,
+        "height": 0.0325
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.7357,
+          "width": 0.6803,
+          "height": 0.0183
+        },
+        {
+          "x": 0.1766,
+          "y": 0.7528,
+          "width": 0.5038,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "Dedekind\u2019s result shows that full second-order arithmetic is categorical. By contrast, first-order PA has continuum many non-isomorphic nonstandard models.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1766,
+            "y": 0.7385,
+            "width": 0.7004,
+            "height": 0.0297
+          },
+          "rects": [
+            {
+              "x": 0.4286,
+              "y": 0.7385,
+              "width": 0.4485,
+              "height": 0.0154
+            },
+            {
+              "x": 0.1766,
+              "y": 0.7528,
+              "width": 0.5038,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "Full second-order arithmetic is externally categorical (all its full models are isomorphic), in contrast to first-order PA which has continuum many non-isomorphic nonstandard models."
+        },
+        "resolution_details": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1766,
+            "y": 0.4294,
+            "width": 0.7001,
+            "height": 0.0506
+          },
+          "rects": [
+            {
+              "x": 0.3792,
+              "y": 0.4294,
+              "width": 0.2587,
+              "height": 0.0175
+            },
+            {
+              "x": 0.2597,
+              "y": 0.446,
+              "width": 0.4137,
+              "height": 0.0175
+            },
+            {
+              "x": 0.8351,
+              "y": 0.446,
+              "width": 0.0416,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1766,
+              "y": 0.4625,
+              "width": 0.0711,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Proving external categoricity requires a strong background meta-theory, typically set theory."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-pudlak-consistency-1con",
+    "name": "Pudl\u00e1k's Theorem on Consistency and 1-Consistency Extensions",
+    "aliases": [
+      "Meta-theoretic requirements for Con(T) independence"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Metamathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F40",
+      "03F30"
+    ],
+    "statement_summary": "For any consistent recursively enumerable extension T of PA: (1) T proves Con(T) -> Con(T + not-Con(T)); (2) T does not prove Con(T) -> Con(T + Con(T)); and (3) T proves 1-Con(T) -> Con(T + Con(T)). Thus establishing the independence of Con(PA) requires 1-Con(PA), strictly stronger than Con(PA).",
+    "originators": [
+      "Pavel Pudl\u00e1k"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "Proved in Pudl\u00e1k (1999).",
+    "related_entries": [
+      "G\u00f6del-Rosser Incompleteness Theorems",
+      "Paris-Harrington Independence Strength"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Pudl\u00e1k, P. [1999]: \u2018A note on applicability of the incompleteness theorem to human mind\u2019, Annals of Pure and Applied Logic 96, pp. 335-342. DOI: https://doi.org/10.1016/S0168-0072(98)00044-X",
+        "authors": "Pavel Pudl\u00e1k",
+        "year": 1999,
+        "title": "A note on applicability of the incompleteness theorem to human mind",
+        "doi_or_arxiv": "10.1016/S0168-0072(98)00044-X",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1166,
+        "y": 0.6011,
+        "width": 0.7072,
+        "height": 0.0514
+      },
+      "rects": [
+        {
+          "x": 0.3013,
+          "y": 0.6011,
+          "width": 0.5225,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1166,
+          "y": 0.617,
+          "width": 0.6851,
+          "height": 0.019
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6336,
+          "width": 0.6381,
+          "height": 0.019
+        }
+      ],
+      "target_text": "For any consistent recursively enumerable extension T of PA, Pudl\u00e1k [1999] established: (1) T \u22a2 Con(T) \u2192 Con(T + \u00acCon(T)); (2) T \u22ac Con(T) \u2192 Con(T + Con(T)); (3) T \u22a2 1-Con(T) \u2192 Con(T + Con(T)).",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2494,
+            "y": 0.4687,
+            "width": 0.0766,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2494,
+              "y": 0.4687,
+              "width": 0.0766,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1166,
+            "y": 0.136,
+            "width": 0.0968,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1166,
+              "y": 0.136,
+              "width": 0.0968,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "modern_framework"
+        },
+        "year_formulated": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2237,
+            "y": 0.617,
+            "width": 0.0569,
+            "height": 0.0189
+          },
+          "rects": [
+            {
+              "x": 0.2237,
+              "y": 0.617,
+              "width": 0.0569,
+              "height": 0.0189
+            }
+          ],
+          "target_text": "1999"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-paris-harrington-independence-strength",
+    "name": "Meta-Theoretic Independence Strength of the Paris-Harrington Principle",
+    "aliases": [
+      "Theorem 8.1",
+      "2-consistency requirement for PH"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Metamathematics",
+      "Combinatorics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F40",
+      "03F30"
+    ],
+    "statement_summary": "For the Paris-Harrington sentence PH (which is equivalent over PA to 1-Con(PA)): (1) PA + Con(PA) does not prove not-Pr_PA(not-PH); (2) PA + 1-Con(PA) does not prove not-Pr_PA(not-PH); (3) PA proves 2-Con(PA) <-> RFN_{Sigma^0_2}(PA); and (4) PA + 2-Con(PA) proves not-Pr_PA(not-PH). Hence proving PH independent of PA requires 2-consistency.",
+    "originators": [
+      "Yong Cheng"
+    ],
+    "year_formulated": 2026,
+    "resolution_details": "Proved in Theorem 8.1 of the Appendix of Cheng (2026).",
+    "related_entries": [
+      "G\u00f6del-Rosser Incompleteness Theorems",
+      "Pudl\u00e1k's Theorem on Consistency and 1-Consistency Extensions"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 25,
+      "box": {
+        "x": 0.1166,
+        "y": 0.644,
+        "width": 0.4354,
+        "height": 0.0701
+      },
+      "rects": [
+        {
+          "x": 0.1166,
+          "y": 0.644,
+          "width": 0.4354,
+          "height": 0.019
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6606,
+          "width": 0.3129,
+          "height": 0.019
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6771,
+          "width": 0.3082,
+          "height": 0.019
+        },
+        {
+          "x": 0.366,
+          "y": 0.689,
+          "width": 0.0121,
+          "height": 0.0111
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6951,
+          "width": 0.3129,
+          "height": 0.019
+        }
+      ],
+      "target_text": "Theorem 8.1. (1) PA + Con(PA) \u22ac \u00acPrPA(\u00acPH). (2) PA + 1-Con(PA) \u22ac \u00acPrPA(\u00acPH). (3) PA \u22a2 2-Con(PA) \u2194 RFN\u03a302(PA). (4) PA + 2-Con(PA) \u22a2 \u00acPrPA(\u00acPH).",
+      "fields": {
+        "entry_type": {
+          "page_number": 25,
+          "box": {
+            "x": 0.1166,
+            "y": 0.6448,
+            "width": 0.0949,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1166,
+              "y": 0.6448,
+              "width": 0.0949,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "era_tier": {
+          "page_number": 25,
+          "box": {
+            "x": 0.2022,
+            "y": 0.5338,
+            "width": 0.1442,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.2022,
+              "y": 0.5338,
+              "width": 0.1442,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-feferman-pudlak-non-interpretability",
+    "name": "Feferman-Pudl\u00e1k Non-Interpretability of Consistency Statements",
+    "aliases": [
+      "Feferman's interpretability theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Metamathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F25",
+      "03F40"
+    ],
+    "statement_summary": "PA + Con(PA) is not interpretable in PA (Feferman 1960), so PA < PA + Con(PA) strictly in the interpretability order; by contrast, PA + not-Con(PA) is mutually interpretable with PA via the arithmetized completeness theorem. More generally, for any consistent recursively enumerable theory S, Q + Con(S) is not interpretable in S (Pudl\u00e1k 1985).",
+    "originators": [
+      "Solomon Feferman",
+      "Pavel Pudl\u00e1k"
+    ],
+    "year_formulated": 1960,
+    "resolution_details": "Proved by Feferman (1960) and generalized by Pudl\u00e1k (1985).",
+    "related_entries": [
+      "Steel's Maxim",
+      "Pre-Well-Ordering of Natural Theories by Consistency Strength",
+      "Interpretability Order Density and Incomparability"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Feferman, S. [1960]: \u2018Arithmetization of metamathematics in a general setting\u2019, Fundamenta Mathematicae 49:35-92. DOI: https://doi.org/10.4064/fm-49-1-35-92",
+        "authors": "Solomon Feferman",
+        "year": 1960,
+        "title": "Arithmetization of metamathematics in a general setting",
+        "doi_or_arxiv": "10.4064/fm-49-1-35-92",
+        "role": "origin"
+      },
+      {
+        "citation_text": "Pudl\u00e1k, P. [1985]: \u2018Cuts, consistency statements and interpretations\u2019, The Journal of Symbolic Logic, 50, 423-441. DOI: https://doi.org/10.2307/2274231",
+        "authors": "Pavel Pudl\u00e1k",
+        "year": 1985,
+        "title": "Cuts, consistency statements and interpretations",
+        "doi_or_arxiv": "10.2307/2274231",
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1166,
+        "y": 0.6216,
+        "width": 0.706,
+        "height": 0.0443
+      },
+      "rects": [
+        {
+          "x": 0.2308,
+          "y": 0.6216,
+          "width": 0.5918,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6358,
+          "width": 0.706,
+          "height": 0.0166
+        },
+        {
+          "x": 0.1166,
+          "y": 0.6505,
+          "width": 0.1708,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "According to Feferman [1960], PA + Con(PA) is not interpretable in PA. Generally, Pudl\u00e1k [1985] shows that for any consistent recursively enumerable theory S, the theory Q + Con(S) is not interpretable in S.",
+      "fields": {
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.6332,
+            "y": 0.2965,
+            "width": 0.0821,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.6332,
+              "y": 0.2965,
+              "width": 0.0821,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 15,
+          "box": {
+            "x": 0.3252,
+            "y": 0.6216,
+            "width": 0.0541,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.3252,
+              "y": 0.6216,
+              "width": 0.0541,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "1960"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-steels-maxim",
+    "name": "Steel's Maxim",
+    "aliases": [],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Philosophy of Mathematics",
+      "Set Theory",
+      "Proof Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03A05",
+      "03E55"
+    ],
+    "statement_summary": "The methodological principle of theory selection stating that, other things being equal, theories with greater interpretability strength are to be preferred.",
+    "originators": [
+      "John Steel"
+    ],
+    "year_formulated": null,
+    "resolution_details": null,
+    "related_entries": [
+      "Feferman-Pudl\u00e1k Non-Interpretability of Consistency Statements",
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1166,
+        "y": 0.3489,
+        "width": 0.7064,
+        "height": 0.0506
+      },
+      "rects": [
+        {
+          "x": 0.1367,
+          "y": 0.3489,
+          "width": 0.6863,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1166,
+          "y": 0.3655,
+          "width": 0.7061,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1166,
+          "y": 0.382,
+          "width": 0.1318,
+          "height": 0.0175
+        }
+      ],
+      "target_text": "This aligns with Steel\u2019s Maxim\u2014the principle that, other things being equal, theories with greater interpretability strength are to be preferred\u2014thereby favoring PA + Con(PA).",
+      "fields": {
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.287,
+            "y": 0.3489,
+            "width": 0.1766,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.287,
+              "y": 0.3489,
+              "width": 0.1766,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Steel's Maxim"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.465,
+            "y": 0.3491,
+            "width": 0.081,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.465,
+              "y": 0.3491,
+              "width": 0.081,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "principle"
+        },
+        "statement_summary": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1166,
+            "y": 0.3491,
+            "width": 0.7064,
+            "height": 0.0341
+          },
+          "rects": [
+            {
+              "x": 0.465,
+              "y": 0.3491,
+              "width": 0.3581,
+              "height": 0.0175
+            },
+            {
+              "x": 0.1166,
+              "y": 0.3656,
+              "width": 0.6329,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "The methodological principle of theory selection stating that, other things being equal, theories with greater interpretability strength are to be preferred."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-turing-feferman-completeness-theorem",
+    "name": "Turing-Feferman Completeness Theorem for Transfinite Reflection Progressions",
+    "aliases": [
+      "Turing's completeness theorem",
+      "Turing-Feferman progression"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Metamathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03F40",
+      "03F15"
+    ],
+    "statement_summary": "Turing's completeness theorem shows that every true Pi^0_1 arithmetical sentence is provable in some transfinite iteration of PA via consistency statements (along ordinal notations). Feferman (1962) extended this to show that any true arithmetical sentence is a consequence of a suitable transfinite iteration of full uniform reflection of PA.",
+    "originators": [
+      "Alan Turing",
+      "Solomon Feferman"
+    ],
+    "year_formulated": 1962,
+    "resolution_details": "Intensional theorem depending on the choice of ordinal notation system.",
+    "related_entries": [
+      "G\u00f6del-Rosser Incompleteness Theorems",
+      "Pre-Well-Ordering of Natural Theories by Consistency Strength"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Feferman, S. [1962]: \u2018Transfinite recursive progressions of axiomatic theories\u2019. The Journal of Symbolic Logic, 27(3), 259\u2013316. DOI: https://doi.org/10.2307/2964649",
+        "authors": "Solomon Feferman",
+        "year": 1962,
+        "title": "Transfinite recursive progressions of axiomatic theories",
+        "doi_or_arxiv": "10.2307/2964649",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1766,
+        "y": 0.2628,
+        "width": 0.6997,
+        "height": 0.0505
+      },
+      "rects": [
+        {
+          "x": 0.3848,
+          "y": 0.2628,
+          "width": 0.4661,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1766,
+          "y": 0.2792,
+          "width": 0.6997,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.2937,
+          "width": 0.0696,
+          "height": 0.0196
+        }
+      ],
+      "target_text": "Turing\u2019s completeness theorem shows that any true \u03a001 arithmetical sentence is provable in some iteration of PA via the consistency statement.24",
+      "fields": {
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.5856,
+            "y": 0.2628,
+            "width": 0.0766,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.5856,
+              "y": 0.2628,
+              "width": 0.0766,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "year_formulated": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2839,
+            "y": 0.7658,
+            "width": 0.0495,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.2839,
+              "y": 0.7658,
+              "width": 0.0495,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "1962"
+        },
+        "resolution_details": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2427,
+            "y": 0.3125,
+            "width": 0.6402,
+            "height": 0.0339
+          },
+          "rects": [
+            {
+              "x": 0.2427,
+              "y": 0.3125,
+              "width": 0.0991,
+              "height": 0.0174
+            },
+            {
+              "x": 0.413,
+              "y": 0.3125,
+              "width": 0.0935,
+              "height": 0.0174
+            },
+            {
+              "x": 0.6425,
+              "y": 0.3125,
+              "width": 0.0766,
+              "height": 0.0174
+            },
+            {
+              "x": 0.808,
+              "y": 0.3125,
+              "width": 0.034,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3398,
+              "y": 0.3289,
+              "width": 0.0234,
+              "height": 0.0175
+            },
+            {
+              "x": 0.7329,
+              "y": 0.329,
+              "width": 0.1499,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Intensional theorem depending on the choice of ordinal notation system."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-implicit-commitment-thesis",
+    "name": "Implicit Commitment Thesis (ICT)",
+    "aliases": [
+      "ICT"
+    ],
+    "entry_type": "principle",
+    "status": "open",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Philosophy of Mathematics",
+      "Proof Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03A05",
+      "03F40"
+    ],
+    "statement_summary": "The philosophical thesis that accepting a formal theory S carries an implicit rational commitment to accepting its consistency statement Con(S) (and by reflection, iterating upward from S).",
+    "originators": [
+      "Carlo Nicolai",
+      "Mario Piazza",
+      "Leon Horsten",
+      "Ethan Brauer"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Remains philosophically contested.",
+    "related_entries": [
+      "Graded Epistemic Arithmetical Non-Pluralism",
+      "G\u00f6del-Rosser Incompleteness Theorems"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Nicolai, C., Piazza, M. [2019]: \u2018The Implicit Commitment of Arithmetical Theories and Its Semantic Core\u2019, Erkenntnis 84, 913\u2013937. DOI: https://doi.org/10.1007/s10670-018-9987-6",
+        "authors": "Carlo Nicolai, Mario Piazza",
+        "year": 2019,
+        "title": "The Implicit Commitment of Arithmetical Theories and Its Semantic Core",
+        "doi_or_arxiv": "10.1007/s10670-018-9987-6",
+        "role": "origin"
+      },
+      {
+        "citation_text": "Horsten, L. [2021]: \u2018On Reflection\u2019, The Philosophical Quarterly, Volume 71, Issue 4. DOI: https://doi.org/10.1093/pq/pqaa083",
+        "authors": "Leon Horsten",
+        "year": 2021,
+        "title": "On Reflection",
+        "doi_or_arxiv": "10.1093/pq/pqaa083",
+        "role": "related"
+      },
+      {
+        "citation_text": "Brauer, E. [2023]: \u2018In Defense of the Implicit Commitment Thesis\u2019, Ergo an Open Access Journal of Philosophy 9: 51. DOI: https://doi.org/10.3998/ergo.3114",
+        "authors": "Ethan Brauer",
+        "year": 2023,
+        "title": "In Defense of the Implicit Commitment Thesis",
+        "doi_or_arxiv": "10.3998/ergo.3114",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1766,
+        "y": 0.4359,
+        "width": 0.7063,
+        "height": 0.0521
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.4359,
+          "width": 0.6797,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4525,
+          "width": 0.7063,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4691,
+          "width": 0.5315,
+          "height": 0.019
+        }
+      ],
+      "target_text": "Second, the Implicit Commitment Thesis (ICT)\u2014the view that accepting a theory S carries an implicit commitment to Con(S)\u2014would justify PA + Con(PA) ([Nicolai and Piazza, 2019]; [Horsten, 2021]; [Brauer, 2023]).",
+      "fields": {
+        "name": {
+          "page_number": 16,
+          "box": {
+            "x": 0.3014,
+            "y": 0.4366,
+            "width": 0.5074,
+            "height": 0.0506
+          },
+          "rects": [
+            {
+              "x": 0.3014,
+              "y": 0.4366,
+              "width": 0.2535,
+              "height": 0.0175
+            },
+            {
+              "x": 0.7708,
+              "y": 0.4699,
+              "width": 0.038,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Implicit Commitment Thesis (ICT)"
+        },
+        "entry_type": {
+          "page_number": 16,
+          "box": {
+            "x": 0.5475,
+            "y": 0.1717,
+            "width": 0.0865,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.5475,
+              "y": 0.1717,
+              "width": 0.0865,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "principle"
+        },
+        "year_formulated": {
+          "page_number": 16,
+          "box": {
+            "x": 0.3647,
+            "y": 0.4699,
+            "width": 0.0569,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3647,
+              "y": 0.4699,
+              "width": 0.0569,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "2019"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-friedman-concrete-incompleteness-large-cardinals",
+    "name": "Friedman's Concrete Incompleteness Results Requiring Large Cardinals",
+    "aliases": [
+      "Propositions B and D",
+      "Boolean Relation Theory"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Large Cardinals",
+      "Combinatorics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E55",
+      "03F40"
+    ],
+    "statement_summary": "Harvey Friedman discovered concrete, finitary combinatorial arithmetical statements independent of PA and unprovable in ZFC whose proofs necessitate large cardinals. In Friedman (1998), Propositions B and D imply the consistency of 'ZFC + there exists a subtle cardinal', and in Friedman (2025c) statements from invariant maximality imply the consistency of 'ZFC + there exists a huge cardinal'.",
+    "originators": [
+      "Harvey M. Friedman"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Any extension of ZFC proving Propositions B or D interprets 'ZFC + there exists a subtle cardinal'. Whether such statements are truly 'natural' to mainstream mathematical practice remains debated (Feferman et al., 2000).",
+    "related_entries": [
+      "Friedman's Explicitly Pi^0_1 Statement for Con(SRP)",
+      "G\u00f6del's Program",
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Friedman M. H. [1998]: \u2018Finite Functions and the Necessary Use of Large Cardinals\u2019, Annals of Mathematics, Second Series, Vol. 148, No. 3, pp. 803-893. DOI: https://doi.org/10.2307/121032",
+        "authors": "Harvey M. Friedman",
+        "year": 1998,
+        "title": "Finite Functions and the Necessary Use of Large Cardinals",
+        "doi_or_arxiv": "10.2307/121032",
+        "role": "origin"
+      },
+      {
+        "citation_text": "Friedman M. H. [2011]: Boolean relation theory and incompleteness, ASL, In press.",
+        "authors": "Harvey M. Friedman",
+        "year": 2011,
+        "title": "Boolean relation theory and incompleteness",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "Feferman, S., Friedman, HM., Maddy, P., Steel, J. [2000]: \u2018Does Mathematics Need New Axioms?\u2019, Bulletin of Symbolic Logic 6(4): 401-446. DOI: https://doi.org/10.2307/420965",
+        "authors": "Solomon Feferman, Harvey M. Friedman, Penelope Maddy, John Steel",
+        "year": 2000,
+        "title": "Does Mathematics Need New Axioms?",
+        "doi_or_arxiv": "10.2307/420965",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1766,
+        "y": 0.3856,
+        "width": 0.7063,
+        "height": 0.0838
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.3856,
+          "width": 0.6863,
+          "height": 0.0175
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4015,
+          "width": 0.7063,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4187,
+          "width": 0.7063,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4353,
+          "width": 0.7063,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.4519,
+          "width": 0.7063,
+          "height": 0.0175
+        }
+      ],
+      "target_text": "For example, in the proof of Proposition B and Proposition D in H. Friedman [1998, pp. 808-809], the use of subtle cardinals is necessary, as Proposition B and Proposition D imply the consistency of \u201cZFC+ there exists a subtle cardinal\u201d, and any extension of ZFC that suffices to prove these arithmetical sentences is an extension of ZFC in which \u201cZFC + there exists a subtle cardinal\u201d is interpretable",
+      "fields": {
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.6759,
+            "y": 0.2382,
+            "width": 0.0719,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.6759,
+              "y": 0.2382,
+              "width": 0.0719,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 18,
+          "box": {
+            "x": 0.3064,
+            "y": 0.2535,
+            "width": 0.0602,
+            "height": 0.0163
+          },
+          "rects": [
+            {
+              "x": 0.3064,
+              "y": 0.2535,
+              "width": 0.0602,
+              "height": 0.0163
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 18,
+          "box": {
+            "x": 0.3071,
+            "y": 0.4686,
+            "width": 0.0515,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.3071,
+              "y": 0.4686,
+              "width": 0.0515,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "1998"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-friedman-explicit-pi01-srp",
+    "name": "Friedman's Explicitly Pi^0_1 Concrete Sentence at the Level of Con(SRP)",
+    "aliases": [
+      "k-stationary Ramsey property",
+      "k-SRP"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Proof Theory",
+      "Large Cardinals",
+      "Set Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E55",
+      "03F40"
+    ],
+    "statement_summary": "Harvey Friedman (2025a) announced an explicitly Pi^0_1 concrete mathematical sentence whose proof-theoretic strength lies at the level of large cardinals: it is provable in EFA + Con(SRP) and implies Con(SRP) over PRA, where SRP is the scheme ZFC + (exists lambda)(lambda has the k-SRP) for all k in omega (a large cardinal property compatible with L).",
+    "originators": [
+      "Harvey M. Friedman"
+    ],
+    "year_formulated": 2025,
+    "resolution_details": "Announced in Friedman (2025a), positively answering whether there exists an explicitly Pi^0_1 concrete independent sentence of PA requiring large cardinals.",
+    "related_entries": [
+      "Friedman's Concrete Incompleteness Results Requiring Large Cardinals",
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Friedman M. H. [2025a]: \u2018Finite invariant constructions\u2019, 2025.",
+        "authors": "Harvey M. Friedman",
+        "year": 2025,
+        "title": "Finite invariant constructions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Friedman M. H. [2025b]: \u2018Invariant maximality reversals\u2019, 2025.",
+        "authors": "Harvey M. Friedman",
+        "year": 2025,
+        "title": "Invariant maximality reversals",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1166,
+        "y": 0.1851,
+        "width": 0.7065,
+        "height": 0.0686
+      },
+      "rects": [
+        {
+          "x": 0.5301,
+          "y": 0.1851,
+          "width": 0.2931,
+          "height": 0.0189
+        },
+        {
+          "x": 0.1166,
+          "y": 0.2023,
+          "width": 0.7064,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1166,
+          "y": 0.2182,
+          "width": 0.7064,
+          "height": 0.019
+        },
+        {
+          "x": 0.1166,
+          "y": 0.2334,
+          "width": 0.2893,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "H. Friedman [2025a] discovers an explicitly \u03a001 sentence whose strength lies at the level of some large cardinals. This explicitly \u03a001 statement is provable in EFA + Con(SRP), and it implies Con(SRP) over PRA [H. Friedman, 2025a]."
+    }
+  },
+  {
+    "entry_id": "lo-harringtons-principle-fourth-order",
+    "name": "Harrington's Principle Implies Zero Sharp in Fourth-Order Arithmetic",
+    "aliases": [
+      "Harrington's principle"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Higher-Order Arithmetic",
+      "Determinacy",
+      "Large Cardinals",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E60",
+      "03E55",
+      "03F35"
+    ],
+    "statement_summary": "Isolated from the proof of Harrington's theorem (that determinacy of Sigma^1_1 games implies the existence of zero sharp), the concrete theorem 'Harrington's principle implies the existence of zero sharp' is expressible in second-order arithmetic, is unprovable in both second-order and third-order arithmetic, and is provable in fourth-order arithmetic.",
+    "originators": [
+      "Yong Cheng"
+    ],
+    "year_formulated": 2019,
+    "resolution_details": "Established in Cheng (2019), identifying fourth-order arithmetic as the minimal system in higher-order arithmetic proving this concrete theorem.",
+    "related_entries": [
+      "Friedman's Concrete Incompleteness Results Requiring Large Cardinals"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Cheng, Y. [2019]: \u2018Incompleteness for Higher-Order Arithmetic: An Example Based on Harrington\u2019s Principle\u2019, SpringerBriefs in Mathematics, Springer. DOI: https://doi.org/10.1007/978-981-13-9949-7",
+        "authors": "Yong Cheng",
+        "year": 2019,
+        "title": "Incompleteness for Higher-Order Arithmetic: An Example Based on Harrington's Principle",
+        "doi_or_arxiv": "10.1007/978-981-13-9949-7",
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1166,
+        "y": 0.7499,
+        "width": 0.706,
+        "height": 0.0438
+      },
+      "rects": [
+        {
+          "x": 0.1166,
+          "y": 0.7499,
+          "width": 0.706,
+          "height": 0.0154
+        },
+        {
+          "x": 0.1166,
+          "y": 0.7643,
+          "width": 0.7059,
+          "height": 0.0153
+        },
+        {
+          "x": 0.1166,
+          "y": 0.7783,
+          "width": 0.2971,
+          "height": 0.0154
+        }
+      ],
+      "target_text": "show that the theorem \u201cHarrington\u2019s principle implies the existence of zero sharp\u201d is expressible in second order arithmetic, neither provable in second order arithmetic or third order arithmetic, but provable in fourth order arithmetic",
+      "fields": {
+        "name": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2157,
+            "y": 0.7501,
+            "width": 0.507,
+            "height": 0.0437
+          },
+          "rects": [
+            {
+              "x": 0.2859,
+              "y": 0.7501,
+              "width": 0.2312,
+              "height": 0.0153
+            },
+            {
+              "x": 0.6327,
+              "y": 0.7501,
+              "width": 0.09,
+              "height": 0.0153
+            },
+            {
+              "x": 0.2157,
+              "y": 0.7783,
+              "width": 0.198,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "Harrington's Principle Implies Zero Sharp in Fourth-Order Arithmetic"
+        },
+        "entry_type": {
+          "page_number": 17,
+          "box": {
+            "x": 0.2868,
+            "y": 0.7217,
+            "width": 0.0662,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.2868,
+              "y": 0.7217,
+              "width": 0.0662,
+              "height": 0.0153
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 17,
+          "box": {
+            "x": 0.1166,
+            "y": 0.7215,
+            "width": 0.7069,
+            "height": 0.0722
+          },
+          "rects": [
+            {
+              "x": 0.6494,
+              "y": 0.7215,
+              "width": 0.1742,
+              "height": 0.0154
+            },
+            {
+              "x": 0.1166,
+              "y": 0.734,
+              "width": 0.7064,
+              "height": 0.0177
+            },
+            {
+              "x": 0.1575,
+              "y": 0.7499,
+              "width": 0.6651,
+              "height": 0.0154
+            },
+            {
+              "x": 0.3719,
+              "y": 0.7643,
+              "width": 0.4507,
+              "height": 0.0153
+            },
+            {
+              "x": 0.148,
+              "y": 0.7783,
+              "width": 0.2657,
+              "height": 0.0154
+            }
+          ],
+          "target_text": "Isolated from the proof of Harrington's theorem (that determinacy of Sigma^1_1 games implies the existence of zero sharp), the concrete theorem 'Harrington's principle implies the existence of zero sharp' is expressible in second-order arithmetic, is unprovable in both second-order and third-order arithmetic, and is provable in fourth-order arithmetic."
+        },
+        "year_formulated": {
+          "page_number": 17,
+          "box": {
+            "x": 0.5976,
+            "y": 0.7068,
+            "width": 0.0495,
+            "height": 0.0166
+          },
+          "rects": [
+            {
+              "x": 0.5976,
+              "y": 0.7068,
+              "width": 0.0495,
+              "height": 0.0166
+            }
+          ],
+          "target_text": "2019"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-godels-program",
+    "name": "G\u00f6del's Program",
+    "aliases": [
+      "Search for new axioms"
+    ],
+    "entry_type": "program",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Set Theory",
+      "Large Cardinals",
+      "Philosophy of Mathematics",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E55",
+      "03E50",
+      "03A05"
+    ],
+    "statement_summary": "The ongoing research program seeking new well-justified axioms\u2014particularly large cardinal axioms\u2014to settle statements independent of ZFC (and, via Friedman's concrete incompleteness results, certain Case Three arithmetical sentences independent of ZFC).",
+    "originators": [
+      "Kurt G\u00f6del"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Continues to be pursued through large cardinals, determinacy, inner model theory, and Woodin's Omega-logic; justification of very large cardinals (e.g., Supercompact, Huge) remains unsettled.",
+    "related_entries": [
+      "Graded Epistemic Arithmetical Non-Pluralism",
+      "Friedman's Concrete Incompleteness Results Requiring Large Cardinals",
+      "Kunen's Inconsistency Theorem"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Bagaria, J. and Ternullo, C. [2025]: \u2018Intrinsic Justification for Large Cardinals and Structural Reflection\u2019, Philosophia Mathematica. DOI: https://doi.org/10.1093/philmat/nkaf006",
+        "authors": "Joan Bagaria, Claudio Ternullo",
+        "year": 2025,
+        "title": "Intrinsic Justification for Large Cardinals and Structural Reflection",
+        "doi_or_arxiv": "10.1093/philmat/nkaf006",
+        "role": "related"
+      },
+      {
+        "citation_text": "Kanamori, A. [2005]: The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings, Springer Monographs in Mathematics, Springer.",
+        "authors": "Akihiro Kanamori",
+        "year": 2005,
+        "title": "The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1766,
+        "y": 0.2016,
+        "width": 0.7063,
+        "height": 0.0513
+      },
+      "rects": [
+        {
+          "x": 0.1967,
+          "y": 0.2016,
+          "width": 0.6862,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.2182,
+          "width": 0.6997,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.2356,
+          "width": 0.1019,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "G\u00f6del\u2019s program\u2014the search for new well-justified axioms (particularly large cardinal axioms) to settle statements independent of ZFC\u2014becomes directly relevant here.",
+      "fields": {
+        "entry_type": {
+          "page_number": 20,
+          "box": {
+            "x": 0.269,
+            "y": 0.2024,
+            "width": 0.1257,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.269,
+              "y": 0.2024,
+              "width": 0.1257,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "program"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-shoenfield-absoluteness",
+    "name": "Shoenfield Absoluteness",
+    "aliases": [
+      "Sigma^1_2-absoluteness"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Set Theory",
+      "Descriptive Set Theory",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E40",
+      "03E15"
+    ],
+    "statement_summary": "Sigma^1_2 sentences (and in particular all arithmetical sentences such as Con(PA) and the Paris-Harrington principle) are absolute across all transitive models of ZFC and forcing extensions.",
+    "originators": [
+      "Joseph Shoenfield"
+    ],
+    "year_formulated": null,
+    "resolution_details": null,
+    "related_entries": [
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 20,
+      "box": {
+        "x": 0.1766,
+        "y": 0.6771,
+        "width": 0.7065,
+        "height": 0.068
+      },
+      "rects": [
+        {
+          "x": 0.7632,
+          "y": 0.6771,
+          "width": 0.1197,
+          "height": 0.019
+        },
+        {
+          "x": 0.1766,
+          "y": 0.6943,
+          "width": 0.7063,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1766,
+          "y": 0.7109,
+          "width": 0.7065,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1766,
+          "y": 0.7275,
+          "width": 0.503,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Con(PA) and the Paris-Harrington principle are provable in ZFC and, being arithmetical, fall under Shoenfield absoluteness. They are \u03a312-absolute and thus have the same truth value across all transitive models and forcing extensions.",
+      "fields": {
+        "name": {
+          "page_number": 20,
+          "box": {
+            "x": 0.2308,
+            "y": 0.7109,
+            "width": 0.2114,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.2308,
+              "y": 0.7109,
+              "width": 0.2114,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "Shoenfield Absoluteness"
+        },
+        "statement_summary": {
+          "page_number": 20,
+          "box": {
+            "x": 0.1766,
+            "y": 0.6771,
+            "width": 0.7062,
+            "height": 0.068
+          },
+          "rects": [
+            {
+              "x": 0.5337,
+              "y": 0.6778,
+              "width": 0.0234,
+              "height": 0.0175
+            },
+            {
+              "x": 0.7632,
+              "y": 0.6771,
+              "width": 0.1197,
+              "height": 0.019
+            },
+            {
+              "x": 0.1766,
+              "y": 0.6945,
+              "width": 0.3039,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5626,
+              "y": 0.6943,
+              "width": 0.2848,
+              "height": 0.0175
+            },
+            {
+              "x": 0.4931,
+              "y": 0.7092,
+              "width": 0.1746,
+              "height": 0.0192
+            },
+            {
+              "x": 0.5387,
+              "y": 0.7178,
+              "width": 0.0138,
+              "height": 0.0132
+            },
+            {
+              "x": 0.2288,
+              "y": 0.7275,
+              "width": 0.4509,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Sigma^1_2 sentences (and in particular all arithmetical sentences such as Con(PA) and the Paris-Harrington principle) are absolute across all transitive models of ZFC and forcing extensions."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "lo-kunens-inconsistency-theorem",
+    "name": "Kunen's Inconsistency Theorem",
+    "aliases": [
+      "Kunen's theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Foundations, Mathematical Logic & Set Theory",
+    "subfields": [
+      "Set Theory",
+      "Large Cardinals",
+      "math.LO"
+    ],
+    "msc2020_codes": [
+      "03E55"
+    ],
+    "statement_summary": "Kunen's inconsistency theorem marks a fundamental consistency limit on large cardinal axioms: Reinhardt cardinals (a nontrivial elementary embedding j : V -> V) are incompatible with the Axiom of Choice (ZFC).",
+    "originators": [
+      "Kenneth Kunen"
+    ],
+    "year_formulated": null,
+    "resolution_details": null,
+    "related_entries": [
+      "G\u00f6del's Program",
+      "Graded Epistemic Arithmetical Non-Pluralism"
+    ],
+    "source_paper_id": "2609.22797",
+    "source_paper_url": "https://arxiv.org/abs/2609.22797",
+    "primary_references": [
+      {
+        "citation_text": "Kanamori, A. [2005]: The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings, Springer Monographs in Mathematics, Springer.",
+        "authors": "Akihiro Kanamori",
+        "year": 2005,
+        "title": "The Higher Infinite: Large Cardinals in Set Theory from Their Beginnings",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "2609.22797",
+      "arxiv": "2609.22797",
+      "file_path": "/home/peter/mathdb/data/downloads/2609.22797/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1166,
+        "y": 0.7622,
+        "width": 0.7061,
+        "height": 0.0331
+      },
+      "rects": [
+        {
+          "x": 0.1367,
+          "y": 0.7622,
+          "width": 0.686,
+          "height": 0.0183
+        },
+        {
+          "x": 0.1166,
+          "y": 0.7787,
+          "width": 0.5014,
+          "height": 0.0166
+        }
+      ],
+      "target_text": "Kunen\u2019s inconsistency theorem marks a known limit, which shows that Reinhardt cardinals (embedding j : V \u2192 V) are incompatible with the Axiom of Choice.",
+      "fields": {
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.317,
+            "y": 0.7651,
+            "width": 0.0662,
+            "height": 0.0153
+          },
+          "rects": [
+            {
+              "x": 0.317,
+              "y": 0.7651,
+              "width": 0.0662,
+              "height": 0.0153
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  }
+]

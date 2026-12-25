@@ -1,0 +1,1384 @@
+{
+  "meta": {
+    "count": 2694,
+    "db_response_time_ms": 98,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Hilbert problems Smale problems open problems mathematics) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (Hilbert problems Smale problems open problems mathematics) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Hilbert problems Smale problems open problems mathematics",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Hilbert problems Smale problems open problems mathematics,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W7213493103",
+      "doi": "https://doi.org/10.5281/zenodo.22821227",
+      "display_name": "On the Topological Necessity of Toroidal Attractors in Compact, Dissipative-Driven Dynamical Systems",
+      "publication_year": 2026,
+      "cited_by_count": 1785,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://zenodo.org/records/22821228/files/marlon-bulaquena-toroidal-proof.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.22821227",
+        "doi": "https://doi.org/10.5281/zenodo.22821227",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.22821227",
+        "pdf_url": "https://zenodo.org/records/22821228/files/marlon-bulaquena-toroidal-proof.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Preprint"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W7213493103",
+        "doi": "https://doi.org/10.5281/zenodo.22821227"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5133822044",
+            "display_name": "Marlon Bulaque\u00f1a",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-3966-0494",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-3966-0494"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bulaque\u00f1a, Marlon",
+          "raw_affiliation_strings": [
+            "Independent Researcher"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0007-3966-0494",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Independent Researcher",
+              "institution_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2027549187",
+      "doi": "https://doi.org/10.1007/bf02684341",
+      "display_name": "Infinitesimal computations in topology",
+      "publication_year": 1977,
+      "cited_by_count": 1740,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://pmihes.centre-mersenne.org/item/10.1007/BF02684341.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1007/bf02684341",
+        "doi": "https://doi.org/10.1007/bf02684341",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/bf02684341",
+        "pdf_url": "https://pmihes.centre-mersenne.org/item/10.1007/BF02684341.pdf",
+        "source": {
+          "id": "https://openalex.org/S25010850",
+          "display_name": "Publications math\u00e9matiques de l IH\u00c9S",
+          "issn_l": "0073-8301",
+          "issn": [
+            "0073-8301",
+            "1618-1913"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "ddh",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310311539",
+          "host_organization_name": "Institut des Hautes \u00c9tudes Scientifiques",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311539",
+            "https://openalex.org/P4310311411"
+          ],
+          "host_organization_lineage_names": [
+            "Institut des Hautes \u00c9tudes Scientifiques",
+            "National Center for Scientific Research"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Publications Math\u00e9matiques de l'IH\u00c9S",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2027549187",
+        "doi": "https://doi.org/10.1007/bf02684341",
+        "mag": "2027549187"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5113531422",
+            "display_name": "Dennis Sullivan",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Dennis Sullivan",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2079705627",
+      "doi": "https://doi.org/10.1145/2512329",
+      "display_name": "Most Tensor Problems Are NP-Hard",
+      "publication_year": 2013,
+      "cited_by_count": 1552,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/0911.1393",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1145/2512329",
+        "doi": "https://doi.org/10.1145/2512329",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/2512329",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2079705627",
+        "doi": "https://doi.org/10.1145/2512329",
+        "mag": "2079705627",
+        "arxiv": "https://arxiv.org/abs/0911.1393"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039959148",
+            "display_name": "Christopher J. Hillar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8575-2663",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8575-2663"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I73544541",
+              "display_name": "Mathematical Sciences Research Institute",
+              "ror": "https://ror.org/05hs5r386",
+              "country_code": "US",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I73544541"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Christopher J. Hillar",
+          "raw_affiliation_strings": [
+            "Mathematical Sciences Research Institute"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematical Sciences Research Institute",
+              "institution_ids": [
+                "https://openalex.org/I73544541"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5050794507",
+            "display_name": "Lek\u2010Heng Lim",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9808-0138",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9808-0138"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lek-Heng Lim",
+          "raw_affiliation_strings": [
+            "University of Chicago"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Chicago",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2084288035",
+      "doi": "https://doi.org/10.1016/0022-247x(81)90095-0",
+      "display_name": "Variational methods for non-differentiable functionals and their applications to partial differential equations",
+      "publication_year": 1981,
+      "cited_by_count": 967,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/0022247X81900950/pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1016/0022-247x(81)90095-0",
+        "doi": "https://doi.org/10.1016/0022-247x(81)90095-0",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/0022-247x(81)90095-0",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/0022247X81900950/pdf",
+        "source": {
+          "id": "https://openalex.org/S151579836",
+          "display_name": "Journal of Mathematical Analysis and Applications",
+          "issn_l": "0022-247X",
+          "issn": [
+            "0022-247X",
+            "1096-0813"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Mathematical Analysis and Applications",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2084288035",
+        "doi": "https://doi.org/10.1016/0022-247x(81)90095-0",
+        "mag": "2084288035"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5108809490",
+            "display_name": "Kung-Ching Chang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I20231570",
+              "display_name": "Peking University",
+              "ror": "https://ror.org/02v51f717",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I20231570"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I36672615",
+              "display_name": "Courant Institute School of Mathematics, Computing, and Data Science",
+              "ror": "https://ror.org/037tm7f56",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36672615",
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "CN",
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Kung-Ching Chang",
+          "raw_affiliation_strings": [
+            "Courant Institute of Mathematical Sciences, New York University, New York, New York 10012 U.S.A",
+            "Peking University, Peking, People's Republic of China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Courant Institute of Mathematical Sciences, New York University, New York, New York 10012 U.S.A",
+              "institution_ids": [
+                "https://openalex.org/I36672615",
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Peking University, Peking, People's Republic of China",
+              "institution_ids": [
+                "https://openalex.org/I20231570"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7161779024",
+      "doi": "https://doi.org/10.1201/9781003044024",
+      "display_name": "Bayesian Workflow",
+      "publication_year": 2026,
+      "cited_by_count": 798,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2011.01808",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1201/9781003044024",
+        "doi": "https://doi.org/10.1201/9781003044024",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1201/9781003044024",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306467597",
+          "display_name": "Chapman & Hall/CRC eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310320449",
+          "host_organization_name": "Informa",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320449"
+          ],
+          "host_organization_lineage_names": [
+            "Informa"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W7161779024",
+        "doi": "https://doi.org/10.1201/9781003044024",
+        "mag": "3097857172",
+        "arxiv": "https://arxiv.org/abs/2011.01808",
+        "isbn": [
+          "9781003044024"
+        ]
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5074093929",
+            "display_name": "Andrew E. Gelman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6975-2601",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6975-2601"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrew Gelman",
+          "raw_affiliation_strings": [
+            "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5047269552",
+            "display_name": "Aki Vehtari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2164-9469",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2164-9469"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aki Vehtari",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5133410103",
+            "display_name": "Richard McElreath",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Richard McElreath",
+          "raw_affiliation_strings": [
+            "222 Rosewood Drive , Danvers ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "222 Rosewood Drive , Danvers ,",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136593812",
+            "display_name": "Daniel Simpson",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel Simpson",
+          "raw_affiliation_strings": [
+            "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5041115861",
+            "display_name": "Charles C. Margossian",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3274-5619",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3274-5619"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Charles C. Margossian",
+          "raw_affiliation_strings": [
+            "222 Rosewood Drive , Danvers ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "222 Rosewood Drive , Danvers ,",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053957470",
+            "display_name": "Yuling Yao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0985-7233",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0985-7233"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yuling Yao",
+          "raw_affiliation_strings": [
+            "222 Rosewood Drive , Danvers ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "222 Rosewood Drive , Danvers ,",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136529659",
+            "display_name": "Lauren A. Kennedy",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9067-0221",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9067-0221"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lauren Kennedy",
+          "raw_affiliation_strings": [
+            "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001332022",
+            "display_name": "Jonah Gabry",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6437-6144",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6437-6144"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jonah Gabry",
+          "raw_affiliation_strings": [
+            "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082373943",
+            "display_name": "Paul\u2010Christian B\u00fcrkner",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5765-8995",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5765-8995"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul-Christian B\u00fcrkner",
+          "raw_affiliation_strings": [
+            "222 Rosewood Drive , Danvers ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "222 Rosewood Drive , Danvers ,",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070226118",
+            "display_name": "Martin Modr\u00e1k",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8886-7797",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8886-7797"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Martin Modr\u00e1k",
+          "raw_affiliation_strings": [
+            "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Kaufingerstra\u00dfe 24 , 80331 M\u00fcnchen , Germany",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5045313805",
+            "display_name": "Vianey Leos Barajas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8016-773X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8016-773X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210118560",
+              "display_name": "Max Planck Institute for Evolutionary Anthropology",
+              "ror": "https://ror.org/02a33b393",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I149899117",
+                "https://openalex.org/I4210118560"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vianey Leos Barajas",
+          "raw_affiliation_strings": [
+            "Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany",
+              "institution_ids": [
+                "https://openalex.org/I4210118560"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2092194892",
+      "doi": "https://doi.org/10.3934/dcds.2013.33.2105",
+      "display_name": "Variational methods for non-local operators of elliptic type",
+      "publication_year": 2012,
+      "cited_by_count": 735,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.aimsciences.org/data/article/export-pdf?id=d2fd6d9b-f445-4f78-816c-a7b6f26ebca7",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.3934/dcds.2013.33.2105",
+        "doi": "https://doi.org/10.3934/dcds.2013.33.2105",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3934/dcds.2013.33.2105",
+        "pdf_url": "https://www.aimsciences.org/data/article/export-pdf?id=d2fd6d9b-f445-4f78-816c-a7b6f26ebca7",
+        "source": {
+          "id": "https://openalex.org/S19392275",
+          "display_name": "Discrete and Continuous Dynamical Systems",
+          "issn_l": "1078-0947",
+          "issn": [
+            "1078-0947",
+            "1553-5231"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315844",
+          "host_organization_name": "American Institute of Mathematical Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315844"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Mathematical Sciences"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Discrete and Continuous Dynamical Systems",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2092194892",
+        "doi": "https://doi.org/10.3934/dcds.2013.33.2105",
+        "mag": "2092194892"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086859934",
+            "display_name": "Raffaella Servadei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0636-6463",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0636-6463"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I45204951",
+              "display_name": "University of Calabria",
+              "ror": "https://ror.org/02rc97e94",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I45204951"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Raffaella Servadei",
+          "raw_affiliation_strings": [
+            "Dipartimento di Matematica, Universit\u00e0 della Calabria, Ponte Pietro Bucci 31 B, Arcavacata di Rende (Cosenza), 87036",
+            "Dipartimento di Matematica, Universit\u00e0 di Roma 'Tor Vergata', Via della Ricerca Scien-tifica, 00133 Roma, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica, Universit\u00e0 della Calabria, Ponte Pietro Bucci 31 B, Arcavacata di Rende (Cosenza), 87036",
+              "institution_ids": [
+                "https://openalex.org/I45204951"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica, Universit\u00e0 di Roma 'Tor Vergata', Via della Ricerca Scien-tifica, 00133 Roma, Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5078447699",
+            "display_name": "Enrico Valdinoci",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6222-2272",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6222-2272"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I116067653",
+              "display_name": "University of Rome Tor Vergata",
+              "ror": "https://ror.org/02p77k626",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I116067653"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I189158943",
+              "display_name": "University of Milan",
+              "ror": "https://ror.org/00wjc7c48",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I189158943"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Enrico Valdinoci",
+          "raw_affiliation_strings": [
+            "Dipartimento di Matematica, Universit\u00e0 di Milano, Via Cesare Saldini 50, 20133 Milano",
+            "Dipartimento di Matematica, Universit\u00e0 di Roma 'Tor Vergata', Via della Ricerca Scien-tifica, 00133 Roma, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica, Universit\u00e0 di Milano, Via Cesare Saldini 50, 20133 Milano",
+              "institution_ids": [
+                "https://openalex.org/I189158943"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica, Universit\u00e0 di Roma 'Tor Vergata', Via della Ricerca Scien-tifica, 00133 Roma, Italy",
+              "institution_ids": [
+                "https://openalex.org/I116067653"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2049434583",
+      "doi": "https://doi.org/10.1090/s0002-9947-2014-05884-4",
+      "display_name": "The Brezis-Nirenberg result for the fractional Laplacian",
+      "publication_year": 2014,
+      "cited_by_count": 627,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://www.ams.org/tran/2015-367-01/S0002-9947-2014-05884-4/S0002-9947-2014-05884-4.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0002-9947-2014-05884-4",
+        "doi": "https://doi.org/10.1090/s0002-9947-2014-05884-4",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0002-9947-2014-05884-4",
+        "pdf_url": "https://www.ams.org/tran/2015-367-01/S0002-9947-2014-05884-4/S0002-9947-2014-05884-4.pdf",
+        "source": {
+          "id": "https://openalex.org/S60030702",
+          "display_name": "Transactions of the American Mathematical Society",
+          "issn_l": "0002-9947",
+          "issn": [
+            "0002-9947",
+            "1088-6850"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Transactions of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2049434583",
+        "doi": "https://doi.org/10.1090/s0002-9947-2014-05884-4",
+        "mag": "2049434583"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086859934",
+            "display_name": "Raffaella Servadei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0636-6463",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0636-6463"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I45204951",
+              "display_name": "University of Calabria",
+              "ror": "https://ror.org/02rc97e94",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I45204951"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Raffaella Servadei",
+          "raw_affiliation_strings": [
+            "Dipartimento di Matematica e Informatica, Universit\u00e0 della Calabria, Ponte Pietro Bucci 31 B, 87036 Arcavacata di Rende, Cosenza, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica e Informatica, Universit\u00e0 della Calabria, Ponte Pietro Bucci 31 B, 87036 Arcavacata di Rende, Cosenza, Italy",
+              "institution_ids": [
+                "https://openalex.org/I45204951"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5078447699",
+            "display_name": "Enrico Valdinoci",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6222-2272",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6222-2272"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I189158943",
+              "display_name": "University of Milan",
+              "ror": "https://ror.org/00wjc7c48",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I189158943"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210092021",
+              "display_name": "Weierstrass Institute for Applied Analysis and Stochastics",
+              "ror": "https://ror.org/00h1x4t21",
+              "country_code": "DE",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I315704651",
+                "https://openalex.org/I4210092021"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210137033",
+              "display_name": "Istituto di Matematica Applicata e Tecnologie Informatiche",
+              "ror": "https://ror.org/03m0n3c07",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137033",
+                "https://openalex.org/I4210155236"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210155236",
+              "display_name": "National Research Council",
+              "ror": "https://ror.org/04zaypm56",
+              "country_code": "IT",
+              "type": "nonprofit",
+              "lineage": [
+                "https://openalex.org/I4210155236"
+              ]
+            }
+          ],
+          "countries": [
+            "DE",
+            "IT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Enrico Valdinoci",
+          "raw_affiliation_strings": [
+            "Dipartimento di Matematica, Universit\u00e0 di Milano, Via Cesare Saldini 50, 20133 Milano, Italy and Weierstrass Institut f\u00fcr Angewandte Analysis und Stochastik, Mohrenstrasse 39, D-10117 Berlin, Germany and Istituto di Matematica Applicata e Tecnologie Informatiche, Consiglio Nazionale delle Ricerche, Via Ferrata 1, 27100 Pavia, Italy",
+            "University of Milan, Milan, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Dipartimento di Matematica, Universit\u00e0 di Milano, Via Cesare Saldini 50, 20133 Milano, Italy and Weierstrass Institut f\u00fcr Angewandte Analysis und Stochastik, Mohrenstrasse 39, D-10117 Berlin, Germany and Istituto di Matematica Applicata e Tecnologie Informatiche, Consiglio Nazionale delle Ricerche, Via Ferrata 1, 27100 Pavia, Italy",
+              "institution_ids": [
+                "https://openalex.org/I189158943",
+                "https://openalex.org/I4210092021",
+                "https://openalex.org/I4210137033",
+                "https://openalex.org/I4210155236"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of Milan, Milan, Italy",
+              "institution_ids": [
+                "https://openalex.org/I189158943"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2098960371",
+      "doi": "https://doi.org/10.1142/9789812799821_0007",
+      "display_name": "HOMOLOGICAL MIRROR SYMMETRY AND TORUS FIBRATIONS",
+      "publication_year": 2001,
+      "cited_by_count": 617,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/math/0011041",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1142/9789812799821_0007",
+        "doi": "https://doi.org/10.1142/9789812799821_0007",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/9789812799821_0007",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Symplectic Geometry and Mirror Symmetry",
+        "raw_type": "proceedings-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2098960371",
+        "doi": "https://doi.org/10.1142/9789812799821_0007",
+        "mag": "2098960371",
+        "arxiv": "https://arxiv.org/abs/math/0011041"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5018376358",
+            "display_name": "Maxim Kontsevich",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-0665-8982",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-0665-8982"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I84909340",
+              "display_name": "Institut des Hautes \u00c9tudes Scientifiques",
+              "ror": "https://ror.org/05d5m2r55",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I84909340"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "MAXIM KONTSEVICH",
+          "raw_affiliation_strings": [
+            "IHES, 35 route de Chartres, F-91440, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "IHES, 35 route de Chartres, F-91440, France",
+              "institution_ids": [
+                "https://openalex.org/I84909340"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5108354427",
+            "display_name": "Yan Soibelman",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I189590672",
+              "display_name": "Kansas State University",
+              "ror": "https://ror.org/05p1j8758",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I189590672"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "YAN SOIBELMAN",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, KSU, Manhattan, KS 66506, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, KSU, Manhattan, KS 66506, USA",
+              "institution_ids": [
+                "https://openalex.org/I189590672"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

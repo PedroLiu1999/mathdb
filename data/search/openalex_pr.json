@@ -1,0 +1,1281 @@
+{
+  "meta": {
+    "count": 1587,
+    "db_response_time_ms": 103,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (KPZ universality random matrix theory) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (KPZ universality random matrix theory) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "KPZ universality random matrix theory",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:KPZ universality random matrix theory,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2165878358",
+      "doi": "https://doi.org/10.1016/0370-1573(94)00084-g",
+      "display_name": "2D gravity and random matrices",
+      "publication_year": 1995,
+      "cited_by_count": 1508,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/hep-th/9306153",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/0370-1573(94)00084-g",
+        "doi": "https://doi.org/10.1016/0370-1573(94)00084-g",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/0370-1573(94)00084-g",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S48633963",
+          "display_name": "Physics Reports",
+          "issn_l": "0370-1573",
+          "issn": [
+            "0370-1573",
+            "1873-6270"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Physics Reports",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2165878358",
+        "doi": "https://doi.org/10.1016/0370-1573(94)00084-g",
+        "mag": "2165878358",
+        "arxiv": "https://arxiv.org/abs/hep-th/9306153"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5046514222",
+            "display_name": "Philippe Di Francesco",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0336-4814",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0336-4814"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "P.Di Francesco",
+          "raw_affiliation_strings": [
+            "CEA-Saclay, Service de Physique Th\u00e9orique, F-91191 Gif-sur-Yvette Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CEA-Saclay, Service de Physique Th\u00e9orique, F-91191 Gif-sur-Yvette Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060975667",
+            "display_name": "Paul H. Ginsparg",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3998-5973",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3998-5973"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1343871089",
+              "display_name": "Los Alamos National Laboratory",
+              "ror": "https://ror.org/01e41cf67",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1330989302",
+                "https://openalex.org/I1343871089",
+                "https://openalex.org/I198811213",
+                "https://openalex.org/I4210120050"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "P. Ginsparg",
+          "raw_affiliation_strings": [
+            "MS-B285, Los Alamos National Laboratory, Los Alamos, NM 87545, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "MS-B285, Los Alamos National Laboratory, Los Alamos, NM 87545, USA",
+              "institution_ids": [
+                "https://openalex.org/I1343871089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5066570966",
+            "display_name": "Jean Zinn\u2010Justin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5764-0621",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5764-0621"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J. Zinn-Justin",
+          "raw_affiliation_strings": [
+            "CEA-Saclay, Service de Physique Th\u00e9orique, F-91191 Gif-sur-Yvette Cedex, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CEA-Saclay, Service de Physique Th\u00e9orique, F-91191 Gif-sur-Yvette Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2152132117",
+      "doi": "https://doi.org/10.1007/s00222-014-0505-4",
+      "display_name": "A theory of regularity structures",
+      "publication_year": 2014,
+      "cited_by_count": 1359,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1303.5113",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s00222-014-0505-4",
+        "doi": "https://doi.org/10.1007/s00222-014-0505-4",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00222-014-0505-4",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S98347115",
+          "display_name": "Inventiones mathematicae",
+          "issn_l": "0020-9910",
+          "issn": [
+            "0020-9910",
+            "1432-1297"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Inventiones mathematicae",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2152132117",
+        "doi": "https://doi.org/10.1007/s00222-014-0505-4",
+        "mag": "2152132117",
+        "arxiv": "https://arxiv.org/abs/1303.5113"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5016315238",
+            "display_name": "Martin Hairer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2141-6561",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2141-6561"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I39555362",
+              "display_name": "University of Warwick",
+              "ror": "https://ror.org/01a77tt86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39555362"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "M. Hairer",
+          "raw_affiliation_strings": [
+            "Mathematics Department, University of Warwick, Coventry,  CV4 7AL, U.K"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematics Department, University of Warwick, Coventry,  CV4 7AL, U.K",
+              "institution_ids": [
+                "https://openalex.org/I39555362"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2027437004",
+      "doi": "https://doi.org/10.1088/1742-5468/2007/07/p07023",
+      "display_name": "Non-equilibrium steady states: fluctuations and large deviations of the density and of the current",
+      "publication_year": 2007,
+      "cited_by_count": 941,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/cond-mat/0703762",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1088/1742-5468/2007/07/p07023",
+        "doi": "https://doi.org/10.1088/1742-5468/2007/07/p07023",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1088/1742-5468/2007/07/p07023",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S167943036",
+          "display_name": "Journal of Statistical Mechanics: Theory and Experiment",
+          "issn_l": "1742-5468",
+          "issn": [
+            "1742-5468"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311669",
+          "host_organization_name": "Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311669"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Statistical Mechanics: Theory and Experiment",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2027437004",
+        "doi": "https://doi.org/10.1088/1742-5468/2007/07/p07023",
+        "mag": "2027437004",
+        "arxiv": "https://arxiv.org/abs/cond-mat/0703762"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5035928459",
+            "display_name": "Bernard Derrida",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6994-0226",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6994-0226"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I29607241",
+              "display_name": "\u00c9cole Normale Sup\u00e9rieure - PSL",
+              "ror": "https://ror.org/05a0dhs15",
+              "country_code": "FR",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I29607241"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405264447",
+              "display_name": "Universit\u00e9 Pierre-et-Marie-Curie",
+              "ror": "https://ror.org/01yvrd251",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39804081",
+                "https://openalex.org/I4405264447"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bernard Derrida",
+          "raw_affiliation_strings": [
+            "Laboratoire de Physique Statistique, \u00c9cole Normale Sup\u00e9rieure, 24, rue Lhomond, F-75231 Paris Cedex 05, France",
+            "LPS - Laboratoire de Physique Statistique de l'ENS (24 rue Lhomond 75231 PARIS Cedex 05 - France)",
+            "UPMC - Universit\u00e9 Pierre et Marie Curie - Paris 6 (4 place Jussieu - 75005 Paris - France)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Laboratoire de Physique Statistique, \u00c9cole Normale Sup\u00e9rieure, 24, rue Lhomond, F-75231 Paris Cedex 05, France",
+              "institution_ids": [
+                "https://openalex.org/I29607241"
+              ]
+            },
+            {
+              "raw_affiliation_string": "LPS - Laboratoire de Physique Statistique de l'ENS (24 rue Lhomond 75231 PARIS Cedex 05 - France)",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "UPMC - Universit\u00e9 Pierre et Marie Curie - Paris 6 (4 place Jussieu - 75005 Paris - France)",
+              "institution_ids": [
+                "https://openalex.org/I4405264447"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2166460007",
+      "doi": "https://doi.org/10.1142/s2010326311300014",
+      "display_name": "THE KARDAR\u2013PARISI\u2013ZHANG EQUATION AND UNIVERSALITY CLASS",
+      "publication_year": 2012,
+      "cited_by_count": 933,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1106.1596",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1142/s2010326311300014",
+        "doi": "https://doi.org/10.1142/s2010326311300014",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1142/s2010326311300014",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210169430",
+          "display_name": "Random Matrices Theory and Application",
+          "issn_l": "2010-3263",
+          "issn": [
+            "2010-3263",
+            "2010-3271"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "poland-140",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310319815",
+          "host_organization_name": "World Scientific",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319815"
+          ],
+          "host_organization_lineage_names": [
+            "World Scientific"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Random Matrices: Theory and Applications",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2166460007",
+        "doi": "https://doi.org/10.1142/s2010326311300014",
+        "mag": "2166460007",
+        "arxiv": "https://arxiv.org/abs/1106.1596"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5068442476",
+            "display_name": "Ivan Corwin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1499-3969",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1499-3969"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36672615",
+              "display_name": "Courant Institute School of Mathematics, Computing, and Data Science",
+              "ror": "https://ror.org/037tm7f56",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36672615",
+                "https://openalex.org/I57206974"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "IVAN CORWIN",
+          "raw_affiliation_strings": [
+            "Courant Institute, New York University, 251 Mercer Street, New York, NY 10012, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Courant Institute, New York University, 251 Mercer Street, New York, NY 10012, USA",
+              "institution_ids": [
+                "https://openalex.org/I36672615",
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2131099969",
+      "doi": "https://doi.org/10.4007/annals.2013.178.2.4",
+      "display_name": "Solving the KPZ equation",
+      "publication_year": 2013,
+      "cited_by_count": 702,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n2-p04-p.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.4007/annals.2013.178.2.4",
+        "doi": "https://doi.org/10.4007/annals.2013.178.2.4",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.4007/annals.2013.178.2.4",
+        "pdf_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n2-p04-p.pdf",
+        "source": {
+          "id": "https://openalex.org/S45918994",
+          "display_name": "Annals of Mathematics",
+          "issn_l": "0003-486X",
+          "issn": [
+            "0003-486X",
+            "1939-8980"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310316273",
+          "host_organization_name": "Princeton University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310316273"
+          ],
+          "host_organization_lineage_names": [
+            "Princeton University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Annals of Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2131099969",
+        "doi": "https://doi.org/10.4007/annals.2013.178.2.4",
+        "mag": "2131099969",
+        "arxiv": "https://arxiv.org/abs/1109.6811"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5016315238",
+            "display_name": "Martin Hairer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2141-6561",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2141-6561"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I39555362",
+              "display_name": "University of Warwick",
+              "ror": "https://ror.org/01a77tt86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39555362"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Martin Hairer",
+          "raw_affiliation_strings": [
+            "Mathematics Institute, University of Warwick, Coventry, CV4 7AL United Kingdom"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mathematics Institute, University of Warwick, Coventry, CV4 7AL United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I39555362"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1677703250",
+      "doi": "https://doi.org/10.1023/a:1019791415147",
+      "display_name": "Scale Invariance of the PNG Droplet and the Airy Process",
+      "publication_year": 2002,
+      "cited_by_count": 684,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/math/0105240",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1023/a:1019791415147",
+        "doi": "https://doi.org/10.1023/a:1019791415147",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1023/a:1019791415147",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S185067381",
+          "display_name": "Journal of Statistical Physics",
+          "issn_l": "0022-4715",
+          "issn": [
+            "0022-4715",
+            "1572-9613"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Statistical Physics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1677703250",
+        "doi": "https://doi.org/10.1023/a:1019791415147",
+        "mag": "1677703250",
+        "arxiv": "https://arxiv.org/abs/math/0105240"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004862879",
+            "display_name": "Michael Pr\u00e4hofer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5289-7898",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5289-7898"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I62916508",
+              "display_name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I62916508"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Pr\u00e4hofer",
+          "raw_affiliation_strings": [
+            "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, D-80290, M\u00fcnchen, Germany",
+            "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, M\u00fcnchen, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, D-80290, M\u00fcnchen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I62916508"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, M\u00fcnchen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I62916508"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5025672328",
+            "display_name": "Herbert E. Spohn",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9305-1234",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9305-1234"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I62916508",
+              "display_name": "Technical University of Munich",
+              "ror": "https://ror.org/02kkvpp62",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I62916508"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Herbert Spohn",
+          "raw_affiliation_strings": [
+            "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, D-80290, M\u00fcnchen, Germany",
+            "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, M\u00fcnchen, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, D-80290, M\u00fcnchen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I62916508"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Zentrum Mathematik and Physik Department, TU M\u00fcnchen, M\u00fcnchen, Germany",
+              "institution_ids": [
+                "https://openalex.org/I62916508"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2098932612",
+      "doi": "https://doi.org/10.1007/s00222-010-0308-1",
+      "display_name": "Liouville quantum gravity and KPZ",
+      "publication_year": 2010,
+      "cited_by_count": 580,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/0808.1560",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s00222-010-0308-1",
+        "doi": "https://doi.org/10.1007/s00222-010-0308-1",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00222-010-0308-1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S98347115",
+          "display_name": "Inventiones mathematicae",
+          "issn_l": "0020-9910",
+          "issn": [
+            "0020-9910",
+            "1432-1297"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Inventiones mathematicae",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2098932612",
+        "doi": "https://doi.org/10.1007/s00222-010-0308-1",
+        "mag": "2098932612",
+        "arxiv": "https://arxiv.org/abs/0808.1560"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5086251070",
+            "display_name": "Bertrand Duplantier",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0765-8476",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0765-8476"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2738703131",
+              "display_name": "Commissariat \u00e0 l'\u00c9nergie Atomique et aux \u00c9nergies Alternatives",
+              "ror": "https://ror.org/00jjx8s55",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2801360556",
+              "display_name": "CEA Paris-Saclay - Etablissement de Saclay",
+              "ror": "https://ror.org/01fv25t22",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210128565",
+              "display_name": "CEA Paris-Saclay",
+              "ror": "https://ror.org/03n15ch10",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210128565"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210163633",
+              "display_name": "Institut de Physique Th\u00e9orique",
+              "ror": "https://ror.org/058rvd314",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I4210098836",
+                "https://openalex.org/I4210113668",
+                "https://openalex.org/I4210163633"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bertrand Duplantier",
+          "raw_affiliation_strings": [
+            "Institut de Physique Th\u00e9orique, CEA/Saclay, 91191, Gif-sur-Yvette Cedex, France",
+            "CEA/Saclay"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut de Physique Th\u00e9orique, CEA/Saclay, 91191, Gif-sur-Yvette Cedex, France",
+              "institution_ids": [
+                "https://openalex.org/I4210163633"
+              ]
+            },
+            {
+              "raw_affiliation_string": "CEA/Saclay",
+              "institution_ids": [
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I2801360556",
+                "https://openalex.org/I4210128565"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5074134351",
+            "display_name": "Scott Sheffield\u22c6",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5951-4933",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5951-4933"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Scott Sheffield",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Massachusetts Institute for Technology, Cambridge, MA, 02139, USA",
+            "Massachusetts Institute for Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Massachusetts Institute for Technology, Cambridge, MA, 02139, USA",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Massachusetts Institute for Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1973766190",
+      "doi": "https://doi.org/10.1214/13-ps218",
+      "display_name": "Gaussian multiplicative chaos and applications: A review",
+      "publication_year": 2014,
+      "cited_by_count": 570,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "gold",
+        "oa_url": "https://doi.org/10.1214/13-ps218",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1214/13-ps218",
+        "doi": "https://doi.org/10.1214/13-ps218",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1214/13-ps218",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S55260584",
+          "display_name": "Probability Surveys",
+          "issn_l": "1549-5787",
+          "issn": [
+            "1549-5787"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310321360",
+          "host_organization_name": "Bernoulli Society for Mathematical Statistics and Probability",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321360"
+          ],
+          "host_organization_lineage_names": [
+            "Bernoulli Society for Mathematical Statistics and Probability"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Probability Surveys",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1973766190",
+        "doi": "https://doi.org/10.1214/13-ps218",
+        "mag": "1973766190",
+        "arxiv": "https://arxiv.org/abs/1305.6221"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5034900342",
+            "display_name": "R\u00e9mi Rhodes",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2234-7171",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2234-7171"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4387154463",
+              "display_name": "Universit\u00e9 Paris-Est Marne-la-Vall\u00e9e",
+              "ror": "https://ror.org/02aqt9c37",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I4210154111",
+                "https://openalex.org/I4387154463"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "R\u00e9mi Rhodes",
+          "raw_affiliation_strings": [
+            "University of Marne-la-Vallee"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Marne-la-Vallee",
+              "institution_ids": [
+                "https://openalex.org/I4387154463"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5113668799",
+            "display_name": "Vincent Vargas",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I29607241",
+              "display_name": "\u00c9cole Normale Sup\u00e9rieure - PSL",
+              "ror": "https://ror.org/05a0dhs15",
+              "country_code": "FR",
+              "type": "other",
+              "lineage": [
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I29607241"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vincent Vargas",
+          "raw_affiliation_strings": [
+            "\u00c9cole Normale sup\u00e9rieure"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "\u00c9cole Normale sup\u00e9rieure",
+              "institution_ids": [
+                "https://openalex.org/I29607241"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

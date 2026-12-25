@@ -1,0 +1,3354 @@
+[
+  {
+    "entry_id": "an-minimizing-movement-scheme",
+    "name": "Minimizing Movement Scheme (Generalized Minimizing Movements)",
+    "aliases": [
+      "Generalized Minimizing Movements",
+      "GMM",
+      "Implicit Euler Proximal Scheme"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Calculus of Variations",
+      "Metric Analysis",
+      "Evolution Equations",
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "34G25",
+      "49J45",
+      "54E35"
+    ],
+    "statement_summary": "Given a metric space (X, d), a lower semicontinuous functional F : X -> R union {+infinity}, and a time step tau > 0, the minimizing movement scheme recursively defines x^tau_{k+1} in argmin_x { F(x) + d(x, x^tau_k)^2 / (2 tau) }. A curve x : [0, T] -> X is a Generalized Minimizing Movement (GMM) if a sequence of piecewise constant interpolations x^{tau_j} converges uniformly to x as tau_j -> 0.",
+    "originators": [
+      "Ennio De Giorgi"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Provides existence of limit curves via an equi-H\u00f6lder 1/2 estimate (up to an error sqrt(tau)) under mild compactness and lower semicontinuity assumptions, and recovers x' in -partial F(x) in the Euclidean lambda-convex case (Proposition 2.3).",
+    "related_entries": [
+      "Jordan-Kinderlehrer-Otto (JKO) Scheme",
+      "Energy Dissipation Equality (EDE) Gradient Flow",
+      "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "E. De Giorgi, New problems on minimizing movements, Boundary Value Problems for PDE and Applications, C. Baiocchi and J. L. Lions eds. (Masson, 1993) 81\u201398.",
+        "authors": "E. De Giorgi",
+        "year": 1993,
+        "title": "New problems on minimizing movements",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Ambrosio, Movimenti minimizzanti, Rend. Accad. Naz. Sci. XL Mem. Mat. Sci. Fis. Natur. 113, 191\u2013246, 1995.",
+        "authors": "L. Ambrosio",
+        "year": 1995,
+        "title": "Movimenti minimizzanti",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6158,
+        "width": 0.7476,
+        "height": 0.0547
+      },
+      "rects": [
+        {
+          "x": 0.2533,
+          "y": 0.6158,
+          "width": 0.6316,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.633,
+          "width": 0.7476,
+          "height": 0.0218
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6499,
+          "width": 0.4379,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "A curve x : [0, T] \u2192 X is called Generalized Minimizing Movements (GMM) if there exists a sequence of time steps \u03c4j \u2192 0 such that the sequence of curves x\u03c4j defined in (2.10) using the iterated solutions of (2.9) uniformly converges to x in [0, T]."
+    }
+  },
+  {
+    "entry_id": "an-ede-gradient-flow",
+    "name": "Energy Dissipation Equality (EDE) Gradient Flow",
+    "aliases": [
+      "EDE",
+      "Curve of Maximal Slope",
+      "Metric Gradient Flow (EDE sense)"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Analysis in Metric Spaces",
+      "Gradient Flows",
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "34G25",
+      "49J45",
+      "54E35"
+    ],
+    "statement_summary": "A purely metric characterization of steepest descent curves: a curve x satisfies the Energy Dissipation Equality (EDE) if F(x(s)) - F(x(t)) = integral_s^t (1/2 |x'|(r)^2 + 1/2 |nabla^- F(x(r))|^2) dr for all s < t, where |x'| is the metric derivative and |nabla^- F| is the descending slope.",
+    "originators": [
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Existence of EDE gradient flows follows from De Giorgi's variational interpolation when F and |nabla^- F| are lower semicontinuous and |nabla^- F| is an upper gradient (which holds automatically for lambda-geodesically convex F). However, EDE does not guarantee uniqueness in general metric spaces (e.g., R^2 with the l_infinity norm and F(x1, x2) = x1).",
+    "related_entries": [
+      "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+      "Minimizing Movement Scheme (Generalized Minimizing Movements)",
+      "Gigli's Uniqueness Criterion for EDE Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 12,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5731,
+        "width": 0.7469,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.7252,
+          "y": 0.5731,
+          "width": 0.1592,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5902,
+          "width": 0.3066,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "Hence, the condition, called EDE (Energy Dissipation Equality)"
+    }
+  },
+  {
+    "entry_id": "an-evi-gradient-flow",
+    "name": "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+    "aliases": [
+      "EVI",
+      "EVI_lambda",
+      "EVI Contractivity"
+    ],
+    "entry_type": "principle",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Analysis in Metric Spaces",
+      "Gradient Flows",
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "34G25",
+      "49J45",
+      "54E35"
+    ],
+    "statement_summary": "A strong metric characterization of gradient flows: a curve x(t) satisfies EVI_lambda if for every y in X, d/dt (1/2 d(x(t), y)^2) <= F(y) - F(x(t)) - (lambda/2) d(x(t), y)^2. Any two EVI_lambda gradient flows x, y satisfy the exponential contraction estimate d(x(t), y(t)) <= e^{-lambda t} d(x(0), y(0)) (Proposition 3.1), yielding uniqueness and stability.",
+    "originators": [
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Every EVI_lambda flow satisfies EDE, and existence of EVI_lambda flows from every initial point implies that F is lambda-geodesically convex (Daneri\u2013Savar\u00e9 2008). Existence is guaranteed under compatible convexity along generalized geodesics (C2G^2).",
+    "related_entries": [
+      "Energy Dissipation Equality (EDE) Gradient Flow",
+      "Compatible Convexity along Generalized Geodesics (C2G^2)",
+      "Riemannian Curvature-Dimension Condition RCD(K, infinity)"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. Daneri and G. Savar\u00e9, Eulerian Calculus for the Displacement Convexity in the Wasserstein Distance. SIAM J. Math. An. 40, 1104-1122, 2008.",
+        "authors": "S. Daneri and G. Savar\u00e9",
+        "year": 2008,
+        "title": "Eulerian Calculus for the Displacement Convexity in the Wasserstein Distance",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 17,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6522,
+        "width": 0.6307,
+        "height": 0.0945
+      },
+      "rects": [
+        {
+          "x": 0.2646,
+          "y": 0.6522,
+          "width": 0.5036,
+          "height": 0.0206
+        },
+        {
+          "x": 0.3909,
+          "y": 0.6795,
+          "width": 0.0159,
+          "height": 0.0204
+        },
+        {
+          "x": 0.4048,
+          "y": 0.6862,
+          "width": 0.2303,
+          "height": 0.0326
+        },
+        {
+          "x": 0.3881,
+          "y": 0.6982,
+          "width": 0.021,
+          "height": 0.0204
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7249,
+          "width": 0.2573,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "If two curves x, y : [0, T] \u2192 X satisfy the EVI condition, then we have d/dt d(x(t), y(t))2 \u2264 \u22122\u03bbd(x(t), y(t))2 and d(x(t), y(t)) \u2264 e\u2212\u03bbtd(x(0), y(0)).",
+      "fields": {
+        "entry_id": {
+          "page_number": 17,
+          "box": {
+            "x": 0.6828,
+            "y": 0.5724,
+            "width": 0.1673,
+            "height": 0.0213
+          },
+          "rects": [
+            {
+              "x": 0.6828,
+              "y": 0.5724,
+              "width": 0.1673,
+              "height": 0.0213
+            }
+          ],
+          "target_text": "an-evi-gradient-flow"
+        },
+        "era_tier": {
+          "page_number": 17,
+          "box": {
+            "x": 0.5636,
+            "y": 0.1974,
+            "width": 0.0887,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5636,
+              "y": 0.1974,
+              "width": 0.0887,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-c2g2-compatible-convexity",
+    "name": "Compatible Convexity along Generalized Geodesics (C2G^2)",
+    "aliases": [
+      "C2G^2",
+      "Generalized Geodesic Convexity"
+    ],
+    "entry_type": "principle",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Analysis in Metric Spaces",
+      "math.AP",
+      "math.FA"
+    ],
+    "msc2020_codes": [
+      "34G25",
+      "49Q20",
+      "54E35"
+    ],
+    "statement_summary": "A compatibility condition between a functional F and a metric d requiring that for every pair (x0, x1) and base point y in X, there exists a curve x(t) joining x0 to x1 along which F is lambda-convex and t -> d^2(x(t), y) is 2-convex: d^2(x(t), y) <= (1-t)d^2(x0, y) + t d^2(x1, y) - t(1-t) d^2(x0, x1).",
+    "originators": [
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Implies (lambda + 1/tau)-convexity of the minimizing movement step functional along generalized geodesics, yielding uniqueness and explicit error estimates for convergence to EVI gradient flows. In W_2(Omega), the squared distance is not 2-convex along standard geodesics, but satisfies C2G^2 along generalized geodesics mu_t = ((1-t)T_0 + tT_1)_# nu.",
+    "related_entries": [
+      "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+      "McCann's Displacement Convexity Criterion",
+      "Wasserstein Distances"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 18,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5067,
+        "width": 0.7257,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1652,
+          "y": 0.5067,
+          "width": 0.698,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5221,
+          "width": 0.4696,
+          "height": 0.0223
+        }
+      ],
+      "target_text": "In other words, we require \u03bb-convexity of the function F, but also the 2-convexity of the function x \u2192 d2(x, y), along a same curve which is not necessarily the geodesic.",
+      "fields": {
+        "name": {
+          "page_number": 18,
+          "box": {
+            "x": 0.4532,
+            "y": 0.3786,
+            "width": 0.3891,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4532,
+              "y": 0.3786,
+              "width": 0.3891,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Compatible Convexity along Generalized Geodesics (C2G^2)"
+        },
+        "entry_type": {
+          "page_number": 18,
+          "box": {
+            "x": 0.3399,
+            "y": 0.3445,
+            "width": 0.0694,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3399,
+              "y": 0.3445,
+              "width": 0.0694,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "principle"
+        },
+        "statement_summary": {
+          "page_number": 18,
+          "box": {
+            "x": 0.1375,
+            "y": 0.3445,
+            "width": 0.5944,
+            "height": 0.1519
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.3445,
+              "width": 0.0204,
+              "height": 0.0206
+            },
+            {
+              "x": 0.621,
+              "y": 0.3787,
+              "width": 0.0468,
+              "height": 0.0204
+            },
+            {
+              "x": 0.2781,
+              "y": 0.3957,
+              "width": 0.4538,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1375,
+              "y": 0.4128,
+              "width": 0.0963,
+              "height": 0.0206
+            },
+            {
+              "x": 0.3195,
+              "y": 0.4489,
+              "width": 0.2282,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2961,
+              "y": 0.4733,
+              "width": 0.2031,
+              "height": 0.0231
+            }
+          ],
+          "target_text": "A compatibility condition between a functional F and a metric d requiring that for every pair (x0, x1) and base point y in X, there exists a curve x(t) joining x0 to x1 along which F is lambda-convex and t -> d^2(x(t), y) is 2-convex: d^2(x(t), y) <= (1-t)d^2(x0, y) + t d^2(x1, y) - t(1-t) d^2(x0, x1)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-monge-optimal-transport-problem",
+    "name": "Monge's Optimal Transport Problem",
+    "aliases": [
+      "Monge Problem",
+      "Monge Mass Transfer Problem"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Calculus of Variations",
+      "math.AP",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "49Q22"
+    ],
+    "statement_summary": "Given two non-negative probability densities f, g on R^d (or probability measures mu, nu), find a measurable transport map T pushing f onto g (T_# mu = nu) that minimizes the total transport cost integral |T(x) - x| f(x) dx (or more generally integral c(x, T(x)) d mu(x)).",
+    "originators": [
+      "Gaspard Monge"
+    ],
+    "year_formulated": 1781,
+    "resolution_details": "Remained open for over 160 years until Kantorovich introduced its linear relaxation via transport plans in the 1940s; existence and uniqueness of optimal transport maps for the quadratic cost were established by Brenier (1987, 1991).",
+    "related_entries": [
+      "Kantorovich Relaxation and Duality",
+      "Brenier's Theorem",
+      "Wasserstein Distances"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "G. Monge, M\u00e9moire sur la th\u00e9orie des d\u00e9blais et des remblais, Histoire de l\u2019Acad\u00e9mie Royale des Sciences de Paris, 666\u2013704, 1781.",
+        "authors": "G. Monge",
+        "year": 1781,
+        "title": "M\u00e9moire sur la th\u00e9orie des d\u00e9blais et des remblais",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Kantorovich, On the transfer of masses. Dokl. Acad. Nauk. USSR, 37, 7\u20138, 1942.",
+        "authors": "L. Kantorovich",
+        "year": 1942,
+        "title": "On the transfer of masses",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 19,
+      "box": {
+        "x": 0.1375,
+        "y": 0.7016,
+        "width": 0.7474,
+        "height": 0.0547
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.7016,
+          "width": 0.7474,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7169,
+          "width": 0.7474,
+          "height": 0.0222
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7357,
+          "width": 0.1088,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "The motivation for the whole subject is the following problem proposed by Monge in 1781 ([75]): given two densities of mass f, g \u2265 0 on Rd, with \u222b f = \u222b g = 1, find a map T : Rd \u2192 Rd pushing the first one onto the other",
+      "fields": {
+        "entry_id": {
+          "page_number": 19,
+          "box": {
+            "x": 0.3244,
+            "y": 0.6738,
+            "width": 0.2606,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.3244,
+              "y": 0.6738,
+              "width": 0.165,
+              "height": 0.0222
+            },
+            {
+              "x": 0.5195,
+              "y": 0.7016,
+              "width": 0.0655,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "an-monge-optimal-transport-problem"
+        },
+        "name": {
+          "page_number": 19,
+          "box": {
+            "x": 0.3244,
+            "y": 0.6738,
+            "width": 0.2606,
+            "height": 0.0484
+          },
+          "rects": [
+            {
+              "x": 0.3244,
+              "y": 0.6738,
+              "width": 0.165,
+              "height": 0.0222
+            },
+            {
+              "x": 0.5195,
+              "y": 0.7016,
+              "width": 0.0655,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Monge's Optimal Transport Problem"
+        },
+        "entry_type": {
+          "page_number": 19,
+          "box": {
+            "x": 0.5463,
+            "y": 0.8074,
+            "width": 0.0439,
+            "height": 0.0178
+          },
+          "rects": [
+            {
+              "x": 0.5463,
+              "y": 0.8074,
+              "width": 0.0439,
+              "height": 0.0178
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 19,
+          "box": {
+            "x": 0.5599,
+            "y": 0.8213,
+            "width": 0.0737,
+            "height": 0.0178
+          },
+          "rects": [
+            {
+              "x": 0.5599,
+              "y": 0.8213,
+              "width": 0.0737,
+              "height": 0.0178
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "year_formulated": {
+          "page_number": 19,
+          "box": {
+            "x": 0.7479,
+            "y": 0.7016,
+            "width": 0.0419,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.7479,
+              "y": 0.7016,
+              "width": 0.0419,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "1781"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-kantorovich-optimal-transport-duality",
+    "name": "Kantorovich Relaxation and Duality",
+    "aliases": [
+      "Kantorovich Problem",
+      "Monge-Kantorovich Duality",
+      "Kantorovich-Rubinstein Duality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Convex Analysis",
+      "math.AP",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "49N15"
+    ],
+    "statement_summary": "For a continuous cost function c on a compact metric space X and probability measures mu, nu in P(X), the primal Kantorovich problem min { integral c d gamma : gamma in Pi(mu, nu) } equals the dual problem max { integral phi d mu + integral phi^c d nu : phi in Psi_c(X) }, where phi^c(y) = inf_x (c(x, y) - phi(x)) is the c-transform and maximizers phi are Kantorovich potentials (Proposition 4.1). For c = d, this reduces to max_{phi in Lip_1} integral phi d(mu - nu).",
+    "originators": [
+      "Leonid Kantorovich"
+    ],
+    "year_formulated": 1942,
+    "resolution_details": "Existence of primal minimizers follows by the direct method under weak convergence; existence of dual maximizers follows from equicontinuity of c-concave functions and Ascoli-Arzel\u00e0.",
+    "related_entries": [
+      "Monge's Optimal Transport Problem",
+      "Brenier's Theorem",
+      "Wasserstein Distances"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Kantorovich, On the transfer of masses. Dokl. Acad. Nauk. USSR, 37, 7\u20138, 1942.",
+        "authors": "L. Kantorovich",
+        "year": 1942,
+        "title": "On the transfer of masses",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. Santambrogio Optimal Transport for Applied Mathematicians, Progress in Nonlinear Differential Equations and Their Applications no 87, Birkh\u00e4user Basel (2015).",
+        "authors": "F. Santambrogio",
+        "year": 2015,
+        "title": "Optimal Transport for Applied Mathematicians",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5961,
+        "width": 0.7474,
+        "height": 0.0748
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.5961,
+          "width": 0.1927,
+          "height": 0.0207
+        },
+        {
+          "x": 0.366,
+          "y": 0.6168,
+          "width": 0.2937,
+          "height": 0.0228
+        },
+        {
+          "x": 0.8444,
+          "y": 0.619,
+          "width": 0.0405,
+          "height": 0.0206
+        },
+        {
+          "x": 0.4544,
+          "y": 0.6315,
+          "width": 0.1588,
+          "height": 0.0194
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6505,
+          "width": 0.359,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "Proposition 4.1. We have min (KP) = max \u03c6\u2208\u03a8c(X) \u222bX \u03c6 d\u00b5 + \u222bX \u03c6c d\u03bd, (4.4) where the max on the right hand side is realized.",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.2538,
+            "y": 0.8095,
+            "width": 0.0751,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2538,
+              "y": 0.8095,
+              "width": 0.0751,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-brenier-theorem",
+    "name": "Brenier's Theorem",
+    "aliases": [
+      "Polar Factorization Theorem",
+      "Brenier Map Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Convex Analysis",
+      "math.AP",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "35J96"
+    ],
+    "statement_summary": "Given probability measures mu, nu on a domain Omega in R^d for the quadratic cost (1/2)|x - y|^2, there exists an optimal transport plan gamma. If mu is absolutely continuous, gamma is unique and induced by an optimal transport map T of the form T(x) = x - nabla phi(x) = nabla u(x), where phi is a Kantorovich potential and u(x) = |x|^2/2 - phi(x) is convex (Theorem 4.2).",
+    "originators": [
+      "Yann Brenier"
+    ],
+    "year_formulated": 1987,
+    "resolution_details": "Proved via Kantorovich duality and almost-everywhere differentiability of convex functions; extends to strictly convex costs c(x, y) = h(x - y) (including |x - y|^p for p > 1) and to Riemannian manifolds (McCann 2001). The converse also holds: any gradient of a convex function is optimal between mu and its pushforward.",
+    "related_entries": [
+      "Kantorovich Relaxation and Duality",
+      "McCann's Displacement Interpolation",
+      "Monge's Optimal Transport Problem",
+      "Wasserstein Distances"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "Y. Brenier, D\u00e9composition polaire et r\u00e9arrangement monotone des champs de vecteurs. (French) C. R. Acad. Sci. Paris S\u00e9r. I Math. 305 (19), 805\u2013808, 1987.",
+        "authors": "Y. Brenier",
+        "year": 1987,
+        "title": "D\u00e9composition polaire et r\u00e9arrangement monotone des champs de vecteurs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "Y. Brenier, Polar factorization and monotone rearrangement of vector-valued functions, Communications on Pure and Applied Mathematics 44, 375\u2013417, 1991.",
+        "authors": "Y. Brenier",
+        "year": 1991,
+        "title": "Polar factorization and monotone rearrangement of vector-valued functions",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. J. McCann Polar factorization of maps on Riemannian manifolds. Geom. Funct. Anal., 11 (3), 589\u2013608, 2001.",
+        "authors": "R. J. McCann",
+        "year": 2001,
+        "title": "Polar factorization of maps on Riemannian manifolds",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 23,
+      "box": {
+        "x": 0.1375,
+        "y": 0.8574,
+        "width": 0.7476,
+        "height": 0.0415
+      },
+      "rects": [
+        {
+          "x": 0.1903,
+          "y": 0.8574,
+          "width": 0.6948,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8708,
+          "width": 0.6737,
+          "height": 0.0242
+        },
+        {
+          "x": 0.7389,
+          "y": 0.8824,
+          "width": 0.013,
+          "height": 0.0164
+        }
+      ],
+      "target_text": "The optimal transport map T and the potential \u03d5 are linked by T(x) = x \u2212 \u2207\u03d5(x). Moreover, the optimal map T is equal a.e. to the gradient of a convex function u, given by u(x) := x2/2 \u2212 \u03d5(x).",
+      "fields": {
+        "entry_type": {
+          "page_number": 23,
+          "box": {
+            "x": 0.4909,
+            "y": 0.6934,
+            "width": 0.069,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4909,
+              "y": 0.6934,
+              "width": 0.069,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-wasserstein-distances",
+    "name": "Wasserstein Distances",
+    "aliases": [
+      "Monge-Kantorovich Distances",
+      "Kantorovich-Rubinstein Distances",
+      "W_p Metric"
+    ],
+    "entry_type": "theory",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Measure Theory",
+      "Metric Geometry",
+      "math.AP",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "60B10",
+      "54E35"
+    ],
+    "statement_summary": "For p in [1, +infinity), the p-Wasserstein distance on the space P_p(X) of probability measures with finite p-th moment is defined by W_p(mu, nu) = (min { integral d(x, y)^p d gamma : gamma in Pi(mu, nu) })^{1/p}. W_p is a metric on P_p(X) that metrizes weak convergence of probability measures on compact spaces (Theorem 4.4) and weak convergence plus convergence of p-th moments on noncompact spaces (Theorem 4.5).",
+    "originators": [
+      "Leonid Kantorovich",
+      "Leonid Vaserstein"
+    ],
+    "year_formulated": null,
+    "resolution_details": "The metric axioms are proved in Proposition 4.3, and the topological characterization is given in Theorems 4.4 and 4.5. Distances are ordered W_{p1} <= W_{p2} for p1 <= p2 by H\u00f6lder/Jensen inequalities.",
+    "related_entries": [
+      "Kantorovich Relaxation and Duality",
+      "Sliced Wasserstein Distance",
+      "Figalli-Gigli Dirichlet Wasserstein Distance",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "C. Villani Topics in Optimal Transportation. Graduate Studies in Mathematics, AMS, 2003.",
+        "authors": "C. Villani",
+        "year": 2003,
+        "title": "Topics in Optimal Transportation",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      },
+      {
+        "citation_text": "C. Villani, Optimal transport: Old and New, Springer Verlag, 2008.",
+        "authors": "C. Villani",
+        "year": 2008,
+        "title": "Optimal transport: Old and New",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5272,
+        "width": 0.7468,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.2433,
+          "y": 0.5272,
+          "width": 0.641,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5445,
+          "width": 0.6551,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "If X is compact, for any p \u2265 1 the function Wp is a distance over P(X) and the convergence with respect to this distance is equivalent to the weak convergence of probability measures.",
+      "fields": {
+        "name": {
+          "page_number": 26,
+          "box": {
+            "x": 0.3405,
+            "y": 0.6054,
+            "width": 0.0713,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3405,
+              "y": 0.6054,
+              "width": 0.0713,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Wasserstein Distances"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-ac-curves-continuity-equation",
+    "name": "Absolutely Continuous Curves in W_p and the Continuity Equation",
+    "aliases": [
+      "Metric Derivative in Wasserstein Space",
+      "AGS Characterization of Curves in W_p"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "35F05",
+      "54E35"
+    ],
+    "statement_summary": "For p > 1 and an open domain Omega in R^d, a curve (mu_t)_{t in [0,1]} is absolutely continuous in W_p(Omega) if and only if there exists a Borel family of vector fields v_t in L^p(mu_t; R^d) with integral ||v_t||_{L^p(mu_t)} dt < +infinity solving the continuity equation partial_t mu_t + nabla . (v_t mu_t) = 0 in the sense of distributions; moreover, the optimal velocity satisfies ||v_t||_{L^p(mu_t)} = |mu'|(t) for a.e. t (Theorem 4.6).",
+    "originators": [
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Originally proved in Ambrosio\u2013Gigli\u2013Savar\u00e9 (2005); provides the rigorous bridge between metric curves in Wasserstein space and evolution PDEs of continuity-equation type.",
+    "related_entries": [
+      "Benamou-Brenier Formula",
+      "McCann's Displacement Interpolation",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3539,
+        "width": 0.7468,
+        "height": 0.0375
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.3539,
+          "width": 0.7468,
+          "height": 0.0218
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3708,
+          "width": 0.2995,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "The main theorem in this setting (originally proven in [6]) relates absolutely continuous curves in Wp with solutions of the continuity equation:",
+      "fields": {
+        "entry_id": {
+          "page_number": 27,
+          "box": {
+            "x": 0.2881,
+            "y": 0.3539,
+            "width": 0.5466,
+            "height": 0.0375
+          },
+          "rects": [
+            {
+              "x": 0.7822,
+              "y": 0.3539,
+              "width": 0.0525,
+              "height": 0.0206
+            },
+            {
+              "x": 0.2881,
+              "y": 0.3708,
+              "width": 0.1489,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "an-ac-curves-continuity-equation"
+        },
+        "name": {
+          "page_number": 27,
+          "box": {
+            "x": 0.1375,
+            "y": 0.188,
+            "width": 0.6225,
+            "height": 0.0377
+          },
+          "rects": [
+            {
+              "x": 0.4016,
+              "y": 0.188,
+              "width": 0.2588,
+              "height": 0.0206
+            },
+            {
+              "x": 0.7032,
+              "y": 0.188,
+              "width": 0.0568,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1375,
+              "y": 0.2051,
+              "width": 0.1713,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Absolutely Continuous Curves in W_p and the Continuity Equation"
+        },
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.212,
+            "y": 0.3539,
+            "width": 0.0645,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.212,
+              "y": 0.3539,
+              "width": 0.0645,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-mccann-displacement-interpolation",
+    "name": "McCann's Displacement Interpolation",
+    "aliases": [
+      "Geodesics in W_p",
+      "Optimal Transport Geodesics"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Geometry",
+      "math.AP",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "53C22"
+    ],
+    "statement_summary": "If Omega in R^d is convex, W_p(Omega) is a length space and for any optimal transport plan gamma for c_p(x, y) = |x - y|^p, the curve mu^gamma(t) = (pi_t)_# gamma with pi_t(x, y) = (1 - t)x + ty is a constant-speed geodesic from mu to nu. For p > 1, all constant-speed geodesics have this form, and if mu is absolutely continuous the geodesic is unique: mu_t = ((1-t)id + tT)_# mu (Theorem 4.7).",
+    "originators": [
+      "Robert J. McCann"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Generalizes to Riemannian manifolds by replacing Euclidean segments with constant-speed Riemannian geodesics (McCann 2001).",
+    "related_entries": [
+      "Brenier's Theorem",
+      "McCann's Displacement Convexity Criterion",
+      "Benamou-Brenier Formula"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "R. J. McCann A convexity principle for interacting gases. Adv. Math. 128 (1), 153\u2013159, 1997.",
+        "authors": "R. J. McCann",
+        "year": 1997,
+        "title": "A convexity principle for interacting gases",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. J. McCann Polar factorization of maps on Riemannian manifolds. Geom. Funct. Anal., 11 (3), 589\u2013608, 2001.",
+        "authors": "R. J. McCann",
+        "year": 2001,
+        "title": "Polar factorization of maps on Riemannian manifolds",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 27,
+      "box": {
+        "x": 0.1375,
+        "y": 0.784,
+        "width": 0.7476,
+        "height": 0.111
+      },
+      "rects": [
+        {
+          "x": 0.771,
+          "y": 0.784,
+          "width": 0.1135,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.801,
+          "width": 0.401,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8265,
+          "width": 0.7476,
+          "height": 0.0222
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8436,
+          "width": 0.7166,
+          "height": 0.0318
+        },
+        {
+          "x": 0.4761,
+          "y": 0.8745,
+          "width": 0.0876,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "This procedure is also known as McCann\u2019s displacement interpolation. Theorem 4.7. If \u2126 \u2282 Rd is convex, then all the spaces Wp(\u2126) are length spaces and if \u00b5 and \u03bd belong to Wp(\u2126), and \u03b3 is an optimal transport plan from \u00b5 to \u03bd for the cost cp(x, y) = |x \u2212 y|p, then the curve \u00b5\u03b3(t) = (\u03c0t)#\u03b3",
+      "fields": {
+        "name": {
+          "page_number": 27,
+          "box": {
+            "x": 0.2586,
+            "y": 0.801,
+            "width": 0.2799,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2586,
+              "y": 0.801,
+              "width": 0.2799,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "McCann's Displacement Interpolation"
+        },
+        "entry_type": {
+          "page_number": 27,
+          "box": {
+            "x": 0.1375,
+            "y": 0.828,
+            "width": 0.0753,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.828,
+              "width": 0.0753,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-benamou-brenier-formula",
+    "name": "Benamou-Brenier Formula",
+    "aliases": [
+      "Dynamic Optimal Transport",
+      "Fluid Mechanics Formulation of Optimal Transport"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Numerical Analysis",
+      "Fluid Mechanics",
+      "math.AP",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "49M29",
+      "35F05"
+    ],
+    "statement_summary": "For p > 1, finding the optimal transport cost W_p^p(mu, nu) is equivalent to minimizing the kinetic energy integral_0^1 integral_Omega |v_t|^p d rho_t dt among pairs (rho_t, v_t) solving the continuity equation partial_t rho_t + nabla . (v_t rho_t) = 0 with rho_0 = mu and rho_1 = nu. Changing variables to momentum E_t = v_t rho_t transforms this into a convex optimization problem in (rho_t, E_t).",
+    "originators": [
+      "Jean-David Benamou",
+      "Yann Brenier"
+    ],
+    "year_formulated": 2000,
+    "resolution_details": "Enables convex optimization and augmented Lagrangian numerical algorithms for optimal transport and JKO steps (Benamou\u2013Carlier\u2013Laborde).",
+    "related_entries": [
+      "Absolutely Continuous Curves in W_p and the Continuity Equation",
+      "McCann's Displacement Interpolation",
+      "Jordan-Kinderlehrer-Otto (JKO) Scheme"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "J.-D. Benamou and Y. Brenier, A computational fluid mechanics solution to the Monge-Kantorovich mass transfer problem, Numer. Math., 84 (2000), 375\u2013393.",
+        "authors": "J.-D. Benamou and Y. Brenier",
+        "year": 2000,
+        "title": "A computational fluid mechanics solution to the Monge-Kantorovich mass transfer problem",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J.-D. Benamou, G. Carlier and M. Laborde An augmented Lagrangian approach to Wasserstein gradient flows and applications, preprint.",
+        "authors": "J.-D. Benamou, G. Carlier and M. Laborde",
+        "year": null,
+        "title": "An augmented Lagrangian approach to Wasserstein gradient flows and applications",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 28,
+      "box": {
+        "x": 0.1375,
+        "y": 0.636,
+        "width": 0.7417,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.636,
+          "width": 0.7417,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6531,
+          "width": 0.6512,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "selects constant-speed geodesics connecting \u00b5 to \u03bd, and hence allows to find the optimal transport between these two measures. This is what is usually called Benamou-Brenier formula ([14]).",
+      "fields": {
+        "name": {
+          "page_number": 28,
+          "box": {
+            "x": 0.5439,
+            "y": 0.6532,
+            "width": 0.1942,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.5439,
+              "y": 0.6532,
+              "width": 0.1942,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "Benamou-Brenier Formula"
+        },
+        "entry_type": {
+          "page_number": 28,
+          "box": {
+            "x": 0.2444,
+            "y": 0.2889,
+            "width": 0.0645,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2444,
+              "y": 0.2889,
+              "width": 0.0645,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-wasserstein-gradient-flows",
+    "name": "Wasserstein Gradient Flows",
+    "aliases": [
+      "Gradient Flows in W_2",
+      "Otto Calculus"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35K05",
+      "49Q20",
+      "34G25"
+    ],
+    "statement_summary": "A variational framework viewing evolution PDEs of the form partial_t rho - nabla . (rho nabla [delta F / delta rho]) = 0 (with no-flux boundary conditions on bounded domains) as steepest descent curves (gradient flows) of a free energy functional F on the space of probability measures endowed with the quadratic Wasserstein metric W_2.",
+    "originators": [
+      "Richard Jordan",
+      "David Kinderlehrer",
+      "Felix Otto"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Established in full metric generality by Ambrosio, Gigli, and Savar\u00e9 (2005). Encompasses the heat equation, Fokker-Planck equation, porous media and fast diffusion equations, nonlocal aggregation equations, Keller-Segel system, and constrained crowd motion.",
+    "related_entries": [
+      "Jordan-Kinderlehrer-Otto (JKO) Scheme",
+      "Porous Media Equation as a Wasserstein Gradient Flow",
+      "Keller-Segel System as a Gradient Flow",
+      "Crowd Motion Model as a Wasserstein Gradient Flow"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "R. Jordan, D. Kinderlehrer and F. Otto, The variational formulation of the Fokker-Planck equation, SIAM J. Math. Anal. 29 (1), 1\u201317, 1998.",
+        "authors": "R. Jordan, D. Kinderlehrer and F. Otto",
+        "year": 1998,
+        "title": "The variational formulation of the Fokker-Planck equation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "F. Otto, The geometry of dissipative evolution equations: The porous medium equation, Comm. Partial Differential Equations, 26, 101\u2013174, 2011.",
+        "authors": "F. Otto",
+        "year": 2011,
+        "title": "The geometry of dissipative evolution equations: The porous medium equation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6677,
+        "width": 0.7475,
+        "height": 0.0814
+      },
+      "rects": [
+        {
+          "x": 0.4067,
+          "y": 0.6677,
+          "width": 0.4725,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.6848,
+          "width": 0.747,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7019,
+          "width": 0.7475,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.7187,
+          "width": 0.5079,
+          "height": 0.0303
+        }
+      ],
+      "target_text": "The renovated interest for the notion of gradient flow arrived between the end of the 20th century and the beginning of the 21st, with the work of Jordan, Kinderleherer and Otto ([55]) and then of Otto [76], who saw a gradient flow structure in some equations of the form \u2202t\u033a \u2212 \u2207 \u00b7 (\u033av) = 0, where the vector field v is given by v = \u2207[\u03b4F/\u03b4\u033a].",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.3805,
+            "y": 0.7531,
+            "width": 0.0549,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3805,
+              "y": 0.7531,
+              "width": 0.0549,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theory"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6485,
+            "y": 0.8558,
+            "width": 0.0882,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6485,
+              "y": 0.8558,
+              "width": 0.0882,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "foundational_framework"
+        },
+        "era_tier": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6485,
+            "y": 0.8558,
+            "width": 0.0882,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6485,
+              "y": 0.8558,
+              "width": 0.0882,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-jko-scheme",
+    "name": "Jordan-Kinderlehrer-Otto (JKO) Scheme",
+    "aliases": [
+      "JKO Scheme",
+      "Wasserstein Minimizing Movement Scheme",
+      "Variational Formulation of the Fokker-Planck Equation"
+    ],
+    "entry_type": "theory",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "Numerical Analysis",
+      "math.AP",
+      "math.NA"
+    ],
+    "msc2020_codes": [
+      "35K05",
+      "49Q20",
+      "49M29"
+    ],
+    "statement_summary": "The time-discretized minimizing movement scheme in W_2(Omega): rho^tau_{k+1} in argmin_rho { F(rho) + W_2^2(rho, rho^tau_k) / (2 tau) }. For the free energy J(rho) = integral rho log rho + integral V d rho on a compact domain Omega with V in C^1, the interpolated discrete solutions converge as tau -> 0 to a distributional solution of the Fokker-Planck equation partial_t rho - Delta rho - nabla . (rho nabla V) = 0 with no-flux boundary conditions (Proposition 4.19).",
+    "originators": [
+      "Richard Jordan",
+      "David Kinderlehrer",
+      "Felix Otto"
+    ],
+    "year_formulated": 1998,
+    "resolution_details": "Full proof of convergence for the linear Fokker-Planck equation is given in Section 4.5 using strict positivity of minimizers (Lemma 4.15), first-variation optimality conditions (Proposition 4.16), piecewise constant and geodesic interpolations, and momentum identification (Lemma 4.18). Numerical implementations include augmented Lagrangian Benamou-Brenier methods and Laguerre-cell semi-discrete convex optimization.",
+    "related_entries": [
+      "Minimizing Movement Scheme (Generalized Minimizing Movements)",
+      "Wasserstein Gradient Flows",
+      "Benamou-Brenier Formula"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "R. Jordan, D. Kinderlehrer and F. Otto, The variational formulation of the Fokker-Planck equation, SIAM J. Math. Anal. 29 (1), 1\u201317, 1998.",
+        "authors": "R. Jordan, D. Kinderlehrer and F. Otto",
+        "year": 1998,
+        "title": "The variational formulation of the Fokker-Planck equation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J.-D. Benamou, G. Carlier, Q. M\u00e9rigot and E. Oudet Discretization of functionals involving the Monge-Amp\u00e8re operator, Numerische Mathematik, to appear.",
+        "authors": "J.-D. Benamou, G. Carlier, Q. M\u00e9rigot and E. Oudet",
+        "year": null,
+        "title": "Discretization of functionals involving the Monge-Amp\u00e8re operator",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 42,
+      "box": {
+        "x": 0.1375,
+        "y": 0.1611,
+        "width": 0.5035,
+        "height": 0.0736
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.1611,
+          "width": 0.476,
+          "height": 0.0207
+        },
+        {
+          "x": 0.3816,
+          "y": 0.1877,
+          "width": 0.2594,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2143,
+          "width": 0.2649,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "Proposition 4.19. The pair (\u033a, E) satisfies, in distributional sense \u2202t\u033a + \u2207 \u00b7 E = 0, E = \u2212\u2207\u033a \u2212 \u033a\u2207V, with no-flux boundary conditions on \u2202\u2126.",
+      "fields": {
+        "entry_type": {
+          "page_number": 42,
+          "box": {
+            "x": 0.3707,
+            "y": 0.7717,
+            "width": 0.0517,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3707,
+              "y": 0.7717,
+              "width": 0.0517,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-mccann-displacement-convexity",
+    "name": "McCann's Displacement Convexity Criterion",
+    "aliases": [
+      "Displacement Convexity",
+      "Geodesic Convexity in W_2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Calculus of Variations",
+      "math.AP",
+      "math.DG"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "52A40"
+    ],
+    "statement_summary": "On a convex domain Omega in R^d, an internal energy functional F(rho) = integral f(rho(x)) dx is geodesically convex (displacement convex) in W_2(Omega) provided f(0) = 0 and s -> s^d f(s^{-d}) is convex and decreasing (Theorem 4.10). Key examples include f(t) = t^q (q > 1), the entropy f(t) = t log t, and f(t) = -t^m for 1 - 1/d <= m < 1.",
+    "originators": [
+      "Robert J. McCann"
+    ],
+    "year_formulated": 1997,
+    "resolution_details": "Proved using the change-of-variables formula along McCann's displacement interpolation and concavity of t -> det(I + tA)^{1/d} (Lemma 4.9). Potential energy V and interaction energy W are displacement convex whenever V and W are convex.",
+    "related_entries": [
+      "McCann's Displacement Interpolation",
+      "Equivalence of Ricci Curvature Lower Bounds and Entropy Convexity",
+      "Compatible Convexity along Generalized Geodesics (C2G^2)"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "R. J. McCann A convexity principle for interacting gases. Adv. Math. 128 (1), 153\u2013159, 1997.",
+        "authors": "R. J. McCann",
+        "year": 1997,
+        "title": "A convexity principle for interacting gases",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 33,
+      "box": {
+        "x": 0.1375,
+        "y": 0.5236,
+        "width": 0.73,
+        "height": 0.0489
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.5236,
+          "width": 0.73,
+          "height": 0.0233
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5424,
+          "width": 0.4971,
+          "height": 0.0301
+        }
+      ],
+      "target_text": "Theorem 4.10. Suppose that f(0) = 0 and that s \u2192 sdf(s\u2212d) is convex and decreasing. Suppose that \u2126 is convex and take 1 < p < \u221e. Then F is geodesically convex in W2.",
+      "fields": {
+        "entry_type": {
+          "page_number": 33,
+          "box": {
+            "x": 0.1375,
+            "y": 0.5251,
+            "width": 0.0753,
+            "height": 0.0207
+          },
+          "rects": [
+            {
+              "x": 0.1375,
+              "y": 0.5251,
+              "width": 0.0753,
+              "height": 0.0207
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-ricci-curvature-entropy-convexity",
+    "name": "Equivalence of Ricci Curvature Lower Bounds and Entropy Convexity",
+    "aliases": [
+      "von Renesse-Sturm Theorem",
+      "Displacement Convexity and Ricci Curvature"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Differential Geometry",
+      "math.DG",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "53C21",
+      "49Q20",
+      "58J65"
+    ],
+    "statement_summary": "Let M be a compact Riemannian manifold of dimension d with volume measure Vol. The Boltzmann entropy functional E(rho) = integral rho log rho dVol is lambda-geodesically convex in W_2(M) if and only if Ric_M >= lambda. For lambda = 0, the same equivalence holds with the R\u00e9nyi-type entropy density f_N(t) = -t^{1-1/N} for N >= d (Proposition 4.11).",
+    "originators": [
+      "Max-K. von Renesse",
+      "Karl-Theodor Sturm"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Motivates the synthetic definition of lower Ricci curvature bounds CD(K, infinity) and CD(K, N) on general metric measure spaces by Sturm (2006) and Lott\u2013Villani (2009).",
+    "related_entries": [
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "McCann's Displacement Convexity Criterion",
+      "Riemannian Curvature-Dimension Condition RCD(K, infinity)"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "M.-K. von Renesse and K.-T. Sturm, Entropic measure and Wasserstein diffusion, Ann. Probab. 37 (2009), 1114\u20131191.",
+        "authors": "M.-K. von Renesse and K.-T. Sturm",
+        "year": 2009,
+        "title": "Entropic measure and Wasserstein diffusion",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "K.-T. Sturm On the geometry of metric measure spaces. I. Acta Math. 196, 65\u2013131, 2006.",
+        "authors": "K.-T. Sturm",
+        "year": 2006,
+        "title": "On the geometry of metric measure spaces. I",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "J. Lott and C. Villani Ricci curvature for metric-measure spaces via optimal transport Ann. of Math. 169, 903\u2013991, 2009.",
+        "authors": "J. Lott and C. Villani",
+        "year": 2009,
+        "title": "Ricci curvature for metric-measure spaces via optimal transport",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 36,
+      "box": {
+        "x": 0.1375,
+        "y": 0.1708,
+        "width": 0.7502,
+        "height": 0.0389
+      },
+      "rects": [
+        {
+          "x": 0.3869,
+          "y": 0.1708,
+          "width": 0.5008,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1375,
+          "y": 0.188,
+          "width": 0.3693,
+          "height": 0.0218
+        }
+      ],
+      "target_text": "Then E is \u03bb-geodesically convex in the Wasserstein space W2(M) if and only if the Ricci curvature RicM satisfies RicM \u2265 \u03bb.",
+      "fields": {
+        "entry_type": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1708,
+            "y": 0.3407,
+            "width": 0.069,
+            "height": 0.0204
+          },
+          "rects": [
+            {
+              "x": 0.1708,
+              "y": 0.3407,
+              "width": 0.069,
+              "height": 0.0204
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 36,
+          "box": {
+            "x": 0.1375,
+            "y": 0.1367,
+            "width": 0.7502,
+            "height": 0.0985
+          },
+          "rects": [
+            {
+              "x": 0.2746,
+              "y": 0.1367,
+              "width": 0.6105,
+              "height": 0.0301
+            },
+            {
+              "x": 0.4438,
+              "y": 0.1434,
+              "width": 0.0183,
+              "height": 0.0561
+            },
+            {
+              "x": 0.1375,
+              "y": 0.1539,
+              "width": 0.1648,
+              "height": 0.0204
+            },
+            {
+              "x": 0.3865,
+              "y": 0.1537,
+              "width": 0.1882,
+              "height": 0.0301
+            },
+            {
+              "x": 0.4283,
+              "y": 0.171,
+              "width": 0.2464,
+              "height": 0.03
+            },
+            {
+              "x": 0.8105,
+              "y": 0.1708,
+              "width": 0.0772,
+              "height": 0.0206
+            },
+            {
+              "x": 0.1375,
+              "y": 0.1881,
+              "width": 0.1097,
+              "height": 0.0204
+            },
+            {
+              "x": 0.4636,
+              "y": 0.188,
+              "width": 0.1276,
+              "height": 0.0218
+            },
+            {
+              "x": 0.6575,
+              "y": 0.188,
+              "width": 0.1943,
+              "height": 0.0206
+            },
+            {
+              "x": 0.3937,
+              "y": 0.2051,
+              "width": 0.1555,
+              "height": 0.0206
+            },
+            {
+              "x": 0.6104,
+              "y": 0.2033,
+              "width": 0.1695,
+              "height": 0.0319
+            }
+          ],
+          "target_text": "Let M be a compact Riemannian manifold of dimension d with volume measure Vol. The Boltzmann entropy functional E(rho) = integral rho log rho dVol is lambda-geodesically convex in W_2(M) if and only if Ric_M >= lambda. For lambda = 0, the same equivalence holds with the R\u00e9nyi-type entropy density f_N(t) = -t^{1-1/N} for N >= d (Proposition 4.11)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-wasserstein-gradient-flow-contraction",
+    "name": "Wasserstein Contraction for lambda-Geodesically Convex Gradient Flows",
+    "aliases": [
+      "Stability of Wasserstein Gradient Flows"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35K55",
+      "49Q20"
+    ],
+    "statement_summary": "If F : W_2(Omega) -> R union {+infinity} is lambda-geodesically convex and rho^0_t, rho^1_t are two solutions of the gradient flow PDE partial_t rho - nabla . (rho nabla [delta F / delta rho]) = 0, then d(t) := (1/2) W_2^2(rho^0_t, rho^1_t) satisfies d'(t) <= -lambda d(t) (Proposition 4.13). This yields uniqueness, stability, and exponential convergence to equilibrium when lambda > 0.",
+    "originators": [
+      "Jos\u00e9 A. Carrillo",
+      "Robert J. McCann",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2003,
+    "resolution_details": "Follows formally from differentiating the dual representation of W_2^2 and applying the monotonicity inequality of Lemma 4.12 for lambda-geodesically convex functionals.",
+    "related_entries": [
+      "McCann's Displacement Convexity Criterion",
+      "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "J.-A. Carrillo, R.J. McCann and C. Villani, Contractions in the 2-Wasserstein length space and thermalization of granular media, Arch. Rat. Mech. An. 179, 217\u2013263, 2006.",
+        "authors": "J.-A. Carrillo, R.J. McCann and C. Villani",
+        "year": 2006,
+        "title": "Contractions in the 2-Wasserstein length space and thermalization of granular media",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Gradient flows in metric spaces and in the spaces of probability measures. Lectures in Mathematics, ETH Zurich, Birkh\u00e4user, 2005.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2005,
+        "title": "Gradient flows in metric spaces and in the spaces of probability measures",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 37,
+      "box": {
+        "x": 0.1375,
+        "y": 0.4611,
+        "width": 0.7472,
+        "height": 0.0735
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.4611,
+          "width": 0.7472,
+          "height": 0.0303
+        },
+        {
+          "x": 0.1583,
+          "y": 0.4764,
+          "width": 0.3864,
+          "height": 0.0226
+        },
+        {
+          "x": 0.5931,
+          "y": 0.4767,
+          "width": 0.0954,
+          "height": 0.0223
+        },
+        {
+          "x": 0.1463,
+          "y": 0.4854,
+          "width": 0.0624,
+          "height": 0.0164
+        },
+        {
+          "x": 0.5552,
+          "y": 0.4854,
+          "width": 0.0573,
+          "height": 0.0175
+        },
+        {
+          "x": 0.4556,
+          "y": 0.5045,
+          "width": 0.1112,
+          "height": 0.0301
+        }
+      ],
+      "target_text": "Proposition 4.13. Suppose that F : W2(\u2126) \u2192 R\u222a {+\u221e} is \u03bb-geodesically convex and that the two curves \u033a0t and \u033a1t are solutions of (4.11). Then, setting d(t) := 1/2 W22(\u033a0t, \u033a1t), we have d\u2032(t) \u2264 \u2212\u03bbd(t).",
+      "fields": {
+        "entry_type": {
+          "page_number": 37,
+          "box": {
+            "x": 0.6659,
+            "y": 0.2164,
+            "width": 0.0706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6659,
+              "y": 0.2164,
+              "width": 0.0706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-porous-media-wasserstein-gradient-flow",
+    "name": "Porous Media Equation as a Wasserstein Gradient Flow",
+    "aliases": [
+      "Fast Diffusion Equation as W_2 Gradient Flow",
+      "Otto's Porous Medium Interpretation"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Partial Differential Equations",
+      "Optimal Transport",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35K65",
+      "49Q20",
+      "76S05"
+    ],
+    "statement_summary": "The porous media equation partial_t rho - Delta(rho^m) - nabla . (rho nabla V) = 0 (m > 1) is the W_2 gradient flow of the energy F(rho) = (1/(m-1)) integral rho^m(x) dx + integral V(x) rho(x) dx. The limit m -> 1 recovers the Fokker-Planck equation, and 1 - 1/d <= m < 1 gives the fast diffusion equation with a displacement convex energy.",
+    "originators": [
+      "Felix Otto"
+    ],
+    "year_formulated": 2001,
+    "resolution_details": "Compactness of the minimizing movement scheme for passing to the limit in the nonlinear term Delta(rho^m) requires spatial H^1-type bounds on rho^{m-1/2} combined with Aubin-Lions variants.",
+    "related_entries": [
+      "Wasserstein Gradient Flows",
+      "McCann's Displacement Convexity Criterion",
+      "Jordan-Kinderlehrer-Otto (JKO) Scheme"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "F. Otto, The geometry of dissipative evolution equations: The porous medium equation, Comm. Partial Differential Equations, 26, 101\u2013174, 2011.",
+        "authors": "F. Otto",
+        "year": 2011,
+        "title": "The geometry of dissipative evolution equations: The porous medium equation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J.-P. Aubin, Un th\u00e9or\u00e8me de compacit\u00e9. (French). C. R. Acad. Sci. Paris 256. pp. 5042\u20135044",
+        "authors": "J.-P. Aubin",
+        "year": null,
+        "title": "Un th\u00e9or\u00e8me de compacit\u00e9",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 43,
+      "box": {
+        "x": 0.3046,
+        "y": 0.2328,
+        "width": 0.5802,
+        "height": 0.0668
+      },
+      "rects": [
+        {
+          "x": 0.3046,
+          "y": 0.2328,
+          "width": 0.5802,
+          "height": 0.0206
+        },
+        {
+          "x": 0.4254,
+          "y": 0.2602,
+          "width": 0.0154,
+          "height": 0.0206
+        },
+        {
+          "x": 0.3534,
+          "y": 0.2696,
+          "width": 0.0391,
+          "height": 0.0206
+        },
+        {
+          "x": 0.4865,
+          "y": 0.2672,
+          "width": 0.1829,
+          "height": 0.023
+        },
+        {
+          "x": 0.4093,
+          "y": 0.279,
+          "width": 0.0476,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "One can formally check that this is the equation of the gradient flow of the energy F(\u033a) = 1/(m \u2212 1) \u222b \u033am(x) dx + \u222b V(x)\u033a(x) dx"
+    }
+  },
+  {
+    "entry_id": "an-keller-segel-wasserstein-gradient-flow",
+    "name": "Keller-Segel System as a Gradient Flow",
+    "aliases": [
+      "Patlak-Keller-Segel Chemotaxis Model",
+      "Parabolic-Elliptic Keller-Segel"
+    ],
+    "entry_type": "theory",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Partial Differential Equations",
+      "Optimal Transport",
+      "Mathematical Biology",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35K57",
+      "49Q20",
+      "92C17"
+    ],
+    "statement_summary": "The parabolic-elliptic Keller-Segel chemotaxis system partial_t rho + alpha nabla . (rho nabla u) - Delta rho = 0, -Delta u = rho (with no-flux boundary conditions on rho and Dirichlet u = 0 on partial Omega) is formally the W_2 gradient flow of F(rho) = integral rho log rho - (1/2) integral |nabla u_rho|^2, where the negative Dirichlet term equals -(1/2) ||rho||_{H^{-1}}^2.",
+    "originators": [
+      "Evelyn F. Keller",
+      "Lee A. Segel"
+    ],
+    "year_formulated": 1970,
+    "resolution_details": "Because of the negative sign of the H^{-1} term, JKO minimizers require subcriticality (in 2D linear diffusion, alpha <= 8 pi; or nonlinear diffusion with m > 2). The parabolic-parabolic version admits a hybrid gradient flow structure using W_2 on rho and L^2 on u (Blanchet et al. 2015).",
+    "related_entries": [
+      "Wasserstein Gradient Flows",
+      "Porous Media Equation as a Wasserstein Gradient Flow"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "E. F. Keller and L. A. Segel, Initiation of slide mold aggregation viewed as an instability, J. Theor. Biol., 26, 399\u2013415, 1970.",
+        "authors": "E. F. Keller and L. A. Segel",
+        "year": 1970,
+        "title": "Initiation of slide mold aggregation viewed as an instability",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "A. Blanchet, V. Calvez and J.A. Carrillo, Convergence of the mass-transport steepest descent scheme for the subcritical Patlak-Keller-Segel model, SIAM J. Numer. Anal. 46 (2), 691\u2013721, 2008.",
+        "authors": "A. Blanchet, V. Calvez and J.A. Carrillo",
+        "year": 2008,
+        "title": "Convergence of the mass-transport steepest descent scheme for the subcritical Patlak-Keller-Segel model",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "A. Blanchet, J.-A. Carrillo, D. Kinderlehrer, M. Kowalczyk, P. Lauren\u00e7ot and S. Lisini, A Hybrid Variational Principle for the Keller-Segel System in R2, ESAIM M2AN, Vol. 49, no 6, 1553\u20131576, 2015.",
+        "authors": "A. Blanchet, J.-A. Carrillo, D. Kinderlehrer, M. Kowalczyk, P. Lauren\u00e7ot and S. Lisini",
+        "year": 2015,
+        "title": "A Hybrid Variational Principle for the Keller-Segel System in R2",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 45,
+      "box": {
+        "x": 0.1652,
+        "y": 0.5025,
+        "width": 0.573,
+        "height": 0.067
+      },
+      "rects": [
+        {
+          "x": 0.1652,
+          "y": 0.5025,
+          "width": 0.4827,
+          "height": 0.0206
+        },
+        {
+          "x": 0.3958,
+          "y": 0.5301,
+          "width": 0.0154,
+          "height": 0.0206
+        },
+        {
+          "x": 0.2493,
+          "y": 0.537,
+          "width": 0.4889,
+          "height": 0.0325
+        },
+        {
+          "x": 0.3958,
+          "y": 0.5489,
+          "width": 0.0154,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "One can see that this equation is the gradient flow of the functional F(\u033a) = \u222b\u2126 \u033a log \u033a \u2212 1/2 \u222b\u2126 |\u2207u\u033a|2, where u\u033a \u2208 H10(\u2126) solves \u2212 \u2206u\u033a = \u033a.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 45,
+          "box": {
+            "x": 0.2579,
+            "y": 0.6968,
+            "width": 0.1149,
+            "height": 0.028
+          },
+          "rects": [
+            {
+              "x": 0.2579,
+              "y": 0.6968,
+              "width": 0.0448,
+              "height": 0.028
+            },
+            {
+              "x": 0.3614,
+              "y": 0.7002,
+              "width": 0.0114,
+              "height": 0.0136
+            }
+          ],
+          "target_text": "The parabolic-elliptic Keller-Segel chemotaxis system partial_t rho + alpha nabla . (rho nabla u) - Delta rho = 0, -Delta u = rho (with no-flux boundary conditions on rho and Dirichlet u = 0 on partial Omega) is formally the W_2 gradient flow of F(rho) = integral rho log rho - (1/2) integral |nabla u_rho|^2, where the negative Dirichlet term equals -(1/2) ||rho||_{H^{-1}}^2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-crowd-motion-wasserstein-gradient-flow",
+    "name": "Crowd Motion Model as a Wasserstein Gradient Flow",
+    "aliases": [
+      "Maury-Roudneff-Chupin-Santambrogio Crowd Motion Model",
+      "Congestion Gradient Flow"
+    ],
+    "entry_type": "theory",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35F20",
+      "49Q20",
+      "35Q91"
+    ],
+    "statement_summary": "A macroscopic model for crowd motion under the hard density constraint 0 <= rho <= 1: partial_t rho_t + nabla . (rho_t (u_t - nabla p_t)) = 0 with pressure p_t >= 0 and complementarity p_t(1 - rho_t) = 0. When u = -nabla D for a Lipschitz function D, it is the W_2 gradient flow of F(rho) = integral D d rho for rho <= 1 and +infinity otherwise.",
+    "originators": [
+      "Bertrand Maury",
+      "Aude Roudneff-Chupin",
+      "Filippo Santambrogio"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Existence is proved via the W_2 gradient flow scheme using strong compactness on the pressure gradient (Maury\u2013Roudneff-Chupin\u2013Santambrogio 2010). Uniqueness holds when D is lambda-convex or with added diffusion (Di Marino\u2013M\u00e9sz\u00e1ros 2016), but remains open in full generality without diffusion.",
+    "related_entries": [
+      "Wasserstein Gradient Flows",
+      "Jordan-Kinderlehrer-Otto (JKO) Scheme"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "B. Maury, A. Roudneff-Chupin and F. Santambrogio A macroscopic crowd motion model of gradient flow type, Math. Models and Methods in Appl. Sciences 20 (10), 1787\u20131821, 2010.",
+        "authors": "B. Maury, A. Roudneff-Chupin and F. Santambrogio",
+        "year": 2010,
+        "title": "A macroscopic crowd motion model of gradient flow type",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "S. Di Marino and A. R. M\u00e9sz\u00e1ros Uniqueness issues for evolution equations with density constraints, Math. Models Methods Appl. Sci., to appear (2016)",
+        "authors": "S. Di Marino and A. R. M\u00e9sz\u00e1ros",
+        "year": 2016,
+        "title": "Uniqueness issues for evolution equations with density constraints",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 47,
+      "box": {
+        "x": 0.2367,
+        "y": 0.3174,
+        "width": 0.4835,
+        "height": 0.073
+      },
+      "rects": [
+        {
+          "x": 0.2367,
+          "y": 0.3174,
+          "width": 0.4835,
+          "height": 0.0218
+        },
+        {
+          "x": 0.4899,
+          "y": 0.3493,
+          "width": 0.12,
+          "height": 0.0206
+        },
+        {
+          "x": 0.411,
+          "y": 0.359,
+          "width": 0.0391,
+          "height": 0.0206
+        },
+        {
+          "x": 0.5416,
+          "y": 0.3698,
+          "width": 0.0669,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "Indeed, (4.23) turns out to be the gradient flow in W2 of the energy F(\u033a) = { \u222b D d\u033a if \u033a \u2208 K; +\u221e if \u033a \u2209 K."
+    }
+  },
+  {
+    "entry_id": "an-sliced-wasserstein-distance",
+    "name": "Sliced Wasserstein Distance",
+    "aliases": [
+      "SW_2",
+      "Projected Wasserstein Distance"
+    ],
+    "entry_type": "theory",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Applied Mathematics",
+      "math.AP",
+      "math.OC"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "68U10"
+    ],
+    "statement_summary": "For mu, nu in P_2(R^d), the sliced Wasserstein distance is SW_2(mu, nu) = (average_{e in S^{d-1}} W_2^2((pi_e)_# mu, (pi_e)_# nu) d H^{d-1}(e))^{1/2}, where pi_e(x) = x . e. It satisfies SW_2 <= W_2, induces the same topology as W_2 on compact sets (with W_2 <= C SW_2^beta, beta = (2(d+1))^{-1}), and its induced geodesic distance equals W_2.",
+    "originators": [
+      "Julien Rabin",
+      "Gabriel Peyr\u00e9",
+      "Julie Delon",
+      "Marc Bernot"
+    ],
+    "year_formulated": 2012,
+    "resolution_details": "Existence and estimates for the W_2 gradient flow of F(rho) = (1/2) SW_2^2(rho, nu) are established in Bonnotte (2013), while asymptotic convergence rho_t -> nu and properties of the limiting transport map remain open.",
+    "related_entries": [
+      "Wasserstein Distances",
+      "Asymptotic Convergence of the Sliced Wasserstein Gradient Flow"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "J. Rabin, G. Peyr\u00e9, J. Delon and M. Bernot. Wasserstein Barycenter and Its Application to Texture Mixing. In Scale Space and Variational Methods in Computer Vision, Lecture Notes in Computer Science, vol. 6667, 435\u2013446, Springer Berlin Heidelberg, 2012.",
+        "authors": "J. Rabin, G. Peyr\u00e9, J. Delon and M. Bernot",
+        "year": 2012,
+        "title": "Wasserstein Barycenter and Its Application to Texture Mixing",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Bonnotte Unidimensional and Evolution Methods for Optimal Transportation, PhD Thesis, Universit\u00e9 Paris-Sud, 2013",
+        "authors": "N. Bonnotte",
+        "year": 2013,
+        "title": "Unidimensional and Evolution Methods for Optimal Transportation",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.1375,
+        "y": 0.2564,
+        "width": 0.7476,
+        "height": 0.0548
+      },
+      "rects": [
+        {
+          "x": 0.3983,
+          "y": 0.2564,
+          "width": 0.4868,
+          "height": 0.0218
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2736,
+          "width": 0.7476,
+          "height": 0.0218
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2907,
+          "width": 0.4041,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "We remark anyway an important difference between W2 and SW2: the latter is not a geodesic distance. On the contrary, the geodesic distance associated to SW2 (i.e. the minimal lenght to connect two measures) is exactly W2."
+    }
+  },
+  {
+    "entry_id": "an-sliced-wasserstein-gradient-flow-convergence",
+    "name": "Asymptotic Convergence of the Sliced Wasserstein Gradient Flow",
+    "aliases": [
+      "SW_2 Flow Convergence Problem"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "35F25"
+    ],
+    "statement_summary": "For the W_2 gradient flow partial_t rho_t + nabla . (rho_t v(rho_t)) = 0 of the squared sliced Wasserstein distance F(rho) = (1/2) SW_2^2(rho, nu), determine whether rho_t converges weakly to nu as t -> infinity, whether the Lagrangian flow of v(rho_t) can be defined under regularity assumptions on rho_0, and what its limit as t -> infinity is.",
+    "originators": [
+      "Marc Bernot",
+      "Nicolas Bonnotte"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Open as reported in Santambrogio (2016); existence of the PDE solution is known from Bonnotte (2013), and the discrete-time iterated projection scheme is also unproved to converge rigorously.",
+    "related_entries": [
+      "Sliced Wasserstein Distance",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "N. Bonnotte Unidimensional and Evolution Methods for Optimal Transportation, PhD Thesis, Universit\u00e9 Paris-Sud, 2013",
+        "authors": "N. Bonnotte",
+        "year": 2013,
+        "title": "Unidimensional and Evolution Methods for Optimal Transportation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 49,
+      "box": {
+        "x": 0.1375,
+        "y": 0.3419,
+        "width": 0.7485,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.7426,
+          "y": 0.3419,
+          "width": 0.1422,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.359,
+          "width": 0.7474,
+          "height": 0.0218
+        },
+        {
+          "x": 0.1375,
+          "y": 0.376,
+          "width": 0.7485,
+          "height": 0.0219
+        },
+        {
+          "x": 0.1375,
+          "y": 0.3933,
+          "width": 0.0959,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "On the other hand, many, natural and useful, questions are still open: is it true that \u033at \u21c0 \u03bd as t \u2192 \u221e? Can we define (at least under regularity assumptions on the initial data) the flow of the vector field v(\u033at), and what is the limit of this flow as t \u2192 \u221e?",
+      "fields": {
+        "entry_type": {
+          "page_number": 49,
+          "box": {
+            "x": 0.4477,
+            "y": 0.359,
+            "width": 0.0458,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4477,
+              "y": 0.359,
+              "width": 0.0458,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 49,
+          "box": {
+            "x": 0.4477,
+            "y": 0.359,
+            "width": 0.0458,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4477,
+              "y": 0.359,
+              "width": 0.0458,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "open"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-figalli-gigli-dirichlet-wasserstein",
+    "name": "Figalli-Gigli Dirichlet Wasserstein Distance",
+    "aliases": [
+      "Wb_2 Distance",
+      "Modified Wasserstein Distance for Dirichlet Boundary Conditions"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Partial Differential Equations",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "49Q20",
+      "35K05"
+    ],
+    "statement_summary": "On the space M_+(int(Omega)) of finite positive measures (not necessarily probabilities or equal mass), Wb_2(mu, nu) = (inf { integral_{Omega x Omega} |x - y|^2 d gamma : gamma in Pi_b(mu, nu) })^{1/2}, allowing mass to be created, destroyed, or transported freely along the boundary partial Omega. The Wb_2 gradient flow of F(rho) = integral (rho log rho - rho) dx solves the heat equation partial_t rho = Delta rho with Dirichlet boundary condition rho = 1 on partial Omega.",
+    "originators": [
+      "Alessio Figalli",
+      "Nicola Gigli"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Figalli and Gigli (2010) proved Wb_2 makes M_+(int(Omega)) a geodesic space regardless of convexity or connectedness of Omega. The entropy lacks geodesic convexity in Wb_2, so uniqueness is obtained via Hilbertian methods rather than abstract metric gradient flow theory. Extending to boundary value rho = 0 remains unachieved.",
+    "related_entries": [
+      "Wasserstein Distances",
+      "Wasserstein Gradient Flows"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "A. Figalli and N. Gigli, A new transportation distance between non-negative measures, with applications to gradients flows with Dirichlet boundary conditions, J. Math. Pures et Appl., 94 (2), 107\u2013130, 2010.",
+        "authors": "A. Figalli and N. Gigli",
+        "year": 2010,
+        "title": "A new transportation distance between non-negative measures, with applications to gradients flows with Dirichlet boundary conditions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 50,
+      "box": {
+        "x": 0.1375,
+        "y": 0.4628,
+        "width": 0.7472,
+        "height": 0.0377
+      },
+      "rects": [
+        {
+          "x": 0.1652,
+          "y": 0.4628,
+          "width": 0.7196,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.4799,
+          "width": 0.5005,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "With this choice of the functional and of the distance, the gradient flow that Figalli and Gigli obtain is the Heat equation with the particular boundary condition \u033a = 1 on \u2202\u2126.",
+      "fields": {
+        "entry_type": {
+          "page_number": 50,
+          "box": {
+            "x": 0.262,
+            "y": 0.6339,
+            "width": 0.0517,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.262,
+              "y": 0.6339,
+              "width": 0.0517,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-cheeger-energy-sobolev-mms",
+    "name": "Cheeger Energy and Sobolev Spaces on Metric Measure Spaces",
+    "aliases": [
+      "Cheeger Energy",
+      "H^1(X, d, m)"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Analysis in Metric Measure Spaces",
+      "Sobolev Spaces",
+      "math.FA",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "46E36",
+      "49J45",
+      "53C23"
+    ],
+    "statement_summary": "On a metric measure space (X, d, m), the Cheeger energy C(f) is defined by L^2(X, m)-relaxation of D(f) = integral |nabla f|^2 dm over Lipschitz functions f, where |nabla f| is the local Lipschitz constant. The Sobolev space H^1(X, d, m) = { f : C(f) < +infinity } is a Banach space (not necessarily Hilbertian), and -Delta f is defined as the minimal-norm element of the subdifferential partial C(f).",
+    "originators": [
+      "Jeff Cheeger",
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "Equivalence of various weak gradient notions in metric measure spaces without doubling or Poincar\u00e9 assumptions was established by Ambrosio, Gigli, and Savar\u00e9 (2013, 2014). Since C is convex on L^2(X, m), its L^2 gradient flow exists and is unique by Brezis' theory of maximal monotone operators.",
+    "related_entries": [
+      "Identification of Heat Flows on CD(K, infinity) Spaces",
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "Riemannian Curvature-Dimension Condition RCD(K, infinity)"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "J. Cheeger Differentiability of Lipschitz functions on metric measure spaces, Geom. Funct. Anal. 9 (1999), 428\u2013517.",
+        "authors": "J. Cheeger",
+        "year": 1999,
+        "title": "Differentiability of Lipschitz functions on metric measure spaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Density of Lipschitz functions and equivalence of weak gradients in metric measure spaces, Rev. Mat. Iberoamericana 29 (2013) 969-986.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2013,
+        "title": "Density of Lipschitz functions and equivalence of weak gradients in metric measure spaces",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Calculus and heat flow in metric measure spaces and applications to spaces with Ricci bounds from below, Inv. Math. 195 (2), 289\u2013391, 2014.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2014,
+        "title": "Calculus and heat flow in metric measure spaces and applications to spaces with Ricci bounds from below",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 58,
+      "box": {
+        "x": 0.1375,
+        "y": 0.135,
+        "width": 0.7476,
+        "height": 0.0564
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.135,
+          "width": 0.7476,
+          "height": 0.0319
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1537,
+          "width": 0.4227,
+          "height": 0.0206
+        },
+        {
+          "x": 0.6028,
+          "y": 0.1537,
+          "width": 0.2823,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1375,
+          "y": 0.1708,
+          "width": 0.0837,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "We then define the Sobolev space H1(X, d, m) as the space of functions such that C(f) < +\u221e. This space will be a Banach space, endowed with the norm f \u2192 \u221aC(f) and the function f \u2192 C(f) will be convex.",
+      "fields": {
+        "entry_type": {
+          "page_number": 58,
+          "box": {
+            "x": 0.1948,
+            "y": 0.4061,
+            "width": 0.0517,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.1948,
+              "y": 0.4061,
+              "width": 0.0517,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-cd-k-infinity-condition",
+    "name": "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+    "aliases": [
+      "CD(K, infinity)",
+      "Synthetic Lower Ricci Curvature Bound"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "53C21"
+    ],
+    "statement_summary": "A metric measure space (X, d, m) satisfies the curvature-dimension condition CD(K, infinity) (synthetic Ricci curvature bounded below by K in R) if the relative entropy functional E(rho) = integral f log f dm (for rho = f m, else +infinity) is K-geodesically convex in the Wasserstein space W_2(X) (Definition 5.1).",
+    "originators": [
+      "Karl-Theodor Sturm",
+      "John Lott",
+      "C\u00e9dric Villani"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Stable under measured Gromov-Hausdorff convergence. Generalizes Riemannian manifolds with Ric >= K, but also admits non-Riemannian Finsler manifolds.",
+    "related_entries": [
+      "Equivalence of Ricci Curvature Lower Bounds and Entropy Convexity",
+      "Riemannian Curvature-Dimension Condition RCD(K, infinity)",
+      "Identification of Heat Flows on CD(K, infinity) Spaces"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "K.-T. Sturm On the geometry of metric measure spaces. I. Acta Math. 196, 65\u2013131, 2006.",
+        "authors": "K.-T. Sturm",
+        "year": 2006,
+        "title": "On the geometry of metric measure spaces. I",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "J. Lott and C. Villani Ricci curvature for metric-measure spaces via optimal transport Ann. of Math. 169, 903\u2013991, 2009.",
+        "authors": "J. Lott and C. Villani",
+        "year": 2009,
+        "title": "Ricci curvature for metric-measure spaces via optimal transport",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-24",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 58,
+      "box": {
+        "x": 0.1371,
+        "y": 0.503,
+        "width": 0.7476,
+        "height": 0.1577
+      },
+      "rects": [
+        {
+          "x": 0.2519,
+          "y": 0.503,
+          "width": 0.6328,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.5201,
+          "width": 0.7076,
+          "height": 0.0301
+        },
+        {
+          "x": 0.3426,
+          "y": 0.559,
+          "width": 0.0183,
+          "height": 0.0561
+        },
+        {
+          "x": 0.4065,
+          "y": 0.5695,
+          "width": 0.0631,
+          "height": 0.0206
+        },
+        {
+          "x": 0.5177,
+          "y": 0.5696,
+          "width": 0.0194,
+          "height": 0.0204
+        },
+        {
+          "x": 0.2797,
+          "y": 0.5792,
+          "width": 0.0384,
+          "height": 0.0301
+        },
+        {
+          "x": 0.4507,
+          "y": 0.5902,
+          "width": 0.046,
+          "height": 0.0204
+        },
+        {
+          "x": 0.7216,
+          "y": 0.5902,
+          "width": 0.0194,
+          "height": 0.0204
+        },
+        {
+          "x": 0.1375,
+          "y": 0.623,
+          "width": 0.6613,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1371,
+          "y": 0.6402,
+          "width": 0.0553,
+          "height": 0.0204
+        }
+      ],
+      "target_text": "A metric measure space (X, d, m) is said to have a Ricci curvature bounded from below by a constant K \u2208 R in the sense of Sturm and Lott-Villani if the entropy functional E : P(X) \u2192 R \u222a {+\u221e} ... is K-geodesically convex in the space W2(X). In this case we say that (X, d, m) satisfies the condition CD(K, \u221e)."
+    }
+  },
+  {
+    "entry_id": "an-gigli-ede-uniqueness-criterion",
+    "name": "Gigli's Uniqueness Criterion for EDE Gradient Flows",
+    "aliases": [
+      "Uniqueness of Entropy Gradient Flows in P(X)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Analysis in Metric Measure Spaces",
+      "math.AP",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "34G25",
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "If a functional F : P(X) -> R union {+infinity} is strictly convex under linear convex combinations mu_s = (1 - s)mu_0 + s mu_1, its descending slope |nabla^- F| is an upper gradient, and |nabla^- F|^2 is convex, then for every initial measure mu_bar there exists at most one EDE gradient flow mu(t) of F with mu(0) = mu_bar (Proposition 5.1).",
+    "originators": [
+      "Nicola Gigli"
+    ],
+    "year_formulated": 2010,
+    "resolution_details": "Applies directly to the relative entropy functional E on CD(K, infinity) metric measure spaces, establishing uniqueness of the W_2 heat flow without requiring EVI or generalized geodesics.",
+    "related_entries": [
+      "Energy Dissipation Equality (EDE) Gradient Flow",
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "Identification of Heat Flows on CD(K, infinity) Spaces"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "N. Gigli On the Heat flow on metric measure spaces: existence, uniqueness and stability, Calc. Var. Part. Diff. Eq. 39 (2010), 101\u2013120.",
+        "authors": "N. Gigli",
+        "year": 2010,
+        "title": "On the Heat flow on metric measure spaces: existence, uniqueness and stability",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-25",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 58,
+      "box": {
+        "x": 0.1367,
+        "y": 0.7825,
+        "width": 0.7487,
+        "height": 0.0719
+      },
+      "rects": [
+        {
+          "x": 0.2623,
+          "y": 0.7825,
+          "width": 0.6222,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1367,
+          "y": 0.7996,
+          "width": 0.7487,
+          "height": 0.0301
+        },
+        {
+          "x": 0.1375,
+          "y": 0.815,
+          "width": 0.7474,
+          "height": 0.0319
+        },
+        {
+          "x": 0.1375,
+          "y": 0.8339,
+          "width": 0.5113,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "If F : P(X) \u2192 R \u222a {+\u221e} is a strictly convex functional (w.r.t. usual convex combinations \u00b5s := (1\u2212 s)\u00b50 + s\u00b51, which is meaningful in the set of probability measures), such that |\u2207\u2212F| is an upper gradient for F and such that |\u2207\u2212F|2 is convex, then for every initial measure \u00af\u00b5 there exists at most one gradient flow \u00b5(t) in the EDE sense for the functional F satisfying \u00b5(0) = \u00af\u00b5.",
+      "fields": {
+        "entry_id": {
+          "page_number": 58,
+          "box": {
+            "x": 0.162,
+            "y": 0.737,
+            "width": 0.4813,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.162,
+              "y": 0.737,
+              "width": 0.0431,
+              "height": 0.0206
+            },
+            {
+              "x": 0.3352,
+              "y": 0.737,
+              "width": 0.0233,
+              "height": 0.0206
+            },
+            {
+              "x": 0.5583,
+              "y": 0.737,
+              "width": 0.085,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "an-gigli-ede-uniqueness-criterion"
+        },
+        "entry_type": {
+          "page_number": 58,
+          "box": {
+            "x": 0.4156,
+            "y": 0.4746,
+            "width": 0.0645,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4156,
+              "y": 0.4746,
+              "width": 0.0645,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-heat-flow-identification-mms",
+    "name": "Identification of Heat Flows on CD(K, infinity) Spaces",
+    "aliases": [
+      "AGS-Gigli-Kuwada-Ohta Heat Flow Theorem",
+      "Equivalence of L^2 and W_2 Heat Flows"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Analysis in Metric Measure Spaces",
+      "math.AP",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "35K05",
+      "49Q20",
+      "53C23"
+    ],
+    "statement_summary": "On Alexandrov spaces (Gigli\u2013Kuwada\u2013Ohta 2013) and more generally on arbitrary CD(K, infinity) metric measure spaces (Ambrosio\u2013Gigli\u2013Savar\u00e9 2014), the L^2 gradient flow f_t of the Cheeger energy C satisfies the Fisher information dissipation identity -d/dt E(f_t) = C(2 sqrt(f_t)) >= |nabla^- E|^2(rho_t) and |rho'|(t)^2 <= C(2 sqrt(f_t)), so rho_t = f_t m coincides with the unique EDE gradient flow of the entropy E in W_2(X) (Proposition 5.2).",
+    "originators": [
+      "Nicola Gigli",
+      "Kazumasa Kuwada",
+      "Shin-ichi Ohta",
+      "Luigi Ambrosio",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2013,
+    "resolution_details": "Uses a lemma by Kuwada to bound the W_2 metric derivative of the L^2 gradient flow, unifying the Hilbertian and Wasserstein perspectives of heat diffusion in non-smooth spaces.",
+    "related_entries": [
+      "Cheeger Energy and Sobolev Spaces on Metric Measure Spaces",
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "Riemannian Curvature-Dimension Condition RCD(K, infinity)"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "N. Gigli, K. Kuwada and S. I. Ohta, Heat flow on Alexandrov spaces, Comm. Pure Appl. Math. Vol. LXVI, 307\u2013331 (2013).",
+        "authors": "N. Gigli, K. Kuwada and S. I. Ohta",
+        "year": 2013,
+        "title": "Heat flow on Alexandrov spaces",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Calculus and heat flow in metric measure spaces and applications to spaces with Ricci bounds from below, Inv. Math. 195 (2), 289\u2013391, 2014.",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2014,
+        "title": "Calculus and heat flow in metric measure spaces and applications to spaces with Ricci bounds from below",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-26",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 59,
+      "box": {
+        "x": 0.1375,
+        "y": 0.6728,
+        "width": 0.4816,
+        "height": 0.03
+      },
+      "rects": [
+        {
+          "x": 0.1375,
+          "y": 0.6728,
+          "width": 0.4816,
+          "height": 0.03
+        }
+      ],
+      "target_text": "these three estimates imply that \u033at is a gradient flow of E w.r.t. W2.",
+      "fields": {
+        "era_tier": {
+          "page_number": 59,
+          "box": {
+            "x": 0.4322,
+            "y": 0.3352,
+            "width": 0.0882,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.4322,
+              "y": 0.3352,
+              "width": 0.0882,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "modern_framework"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "an-rcd-k-infinity-condition",
+    "name": "Riemannian Curvature-Dimension Condition RCD(K, infinity)",
+    "aliases": [
+      "RCD(K, infinity)",
+      "Infinitesimally Hilbertian CD(K, infinity) Space"
+    ],
+    "entry_type": "axiom_system",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Real, Complex, Harmonic & Functional Analysis",
+    "subfields": [
+      "Optimal Transport",
+      "Metric Measure Spaces",
+      "Differential Geometry",
+      "math.DG",
+      "math.MG"
+    ],
+    "msc2020_codes": [
+      "53C23",
+      "49Q20",
+      "35K05"
+    ],
+    "statement_summary": "A metric measure space (X, d, m) satisfies RCD(K, infinity) if it satisfies CD(K, infinity) and is infinitesimally Hilbertian, i.e., its heat flow is linear. For CD(K, infinity) spaces, linearity of the heat flow is equivalent to the unique EDE gradient flow of the entropy E in W_2 satisfying the stronger EVI condition, and for smooth Finsler manifolds it characterizes Riemannian manifolds.",
+    "originators": [
+      "Luigi Ambrosio",
+      "Nicola Gigli",
+      "Giuseppe Savar\u00e9"
+    ],
+    "year_formulated": 2014,
+    "resolution_details": "RCD(K, infinity) excludes non-Riemannian Finsler geometries and is stable under measured Gromov-Hausdorff convergence.",
+    "related_entries": [
+      "Sturm-Lott-Villani Curvature-Dimension Condition CD(K, infinity)",
+      "Evolution Variational Inequality (EVI_lambda) Gradient Flow",
+      "Identification of Heat Flows on CD(K, infinity) Spaces"
+    ],
+    "source_paper_id": "1609.03890",
+    "source_paper_url": "https://arxiv.org/abs/1609.03890",
+    "primary_references": [
+      {
+        "citation_text": "L. Ambrosio, N. Gigli and G. Savar\u00e9, Metric measure spaces with Riemannian Ricci curvature bounded from below, Duke Math. J. 163 (2014) 1405\u20131490",
+        "authors": "L. Ambrosio, N. Gigli and G. Savar\u00e9",
+        "year": 2014,
+        "title": "Metric measure spaces with Riemannian Ricci curvature bounded from below",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-27",
+      "paper_id": "1609.03890",
+      "arxiv": "1609.03890",
+      "file_path": "/home/peter/mathdb/data/downloads/1609.03890/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 60,
+      "box": {
+        "x": 0.1373,
+        "y": 0.2561,
+        "width": 0.7478,
+        "height": 0.0548
+      },
+      "rects": [
+        {
+          "x": 0.1652,
+          "y": 0.2561,
+          "width": 0.7199,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1373,
+          "y": 0.2733,
+          "width": 0.7471,
+          "height": 0.0206
+        },
+        {
+          "x": 0.1375,
+          "y": 0.2904,
+          "width": 0.5847,
+          "height": 0.0206
+        }
+      ],
+      "target_text": "As a consequence, Ambrosio, Gigli and Savar\u00e9 proposed in [10] a definition of MMS having a Riemanniann ricci curvature bounded from below by requiring both to satisfy the CD(K, \u221e) condition, and the linearity of the heat flow (this double condition is usually written RCD(K, \u221e))."
+    }
+  }
+]

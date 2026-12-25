@@ -1,0 +1,2459 @@
+[
+  {
+    "entry_id": "de-leray-global-weak-solutions",
+    "name": "Leray Global-in-Time Weak Solutions of Navier-Stokes",
+    "aliases": [
+      "Leray weak solutions",
+      "Leray-Hopf energy inequality"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "76D05",
+      "35D30"
+    ],
+    "statement_summary": "For any divergence-free initial data u0 \u2208 L^2_df, there exists a global-in-time weak solution u of the 3D incompressible Navier-Stokes equations satisfying the energy inequality (1/2)||u(\u00b7,t)||^2_{L^2} + \u03bd \u222b_0^t ||\u2207u(\u00b7,\u03c4)||^2_{L^2} d\u03c4 \u2264 (1/2)||u0||^2_{L^2} for all 0 < t < +\u221e. Smoothness and uniqueness of Leray weak solutions remain open.",
+    "originators": [
+      "Jean Leray"
+    ],
+    "year_formulated": 1934,
+    "resolution_details": "Global existence proved by Leray (1934) by passing to weak limits of a mollified problem. Uniqueness and regularity in three dimensions remain open.",
+    "related_entries": [
+      "Fujita-Kato Mild Solutions of Navier-Stokes",
+      "3D Navier-Stokes Global Regularity (Millennium Problem)"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[26] Jean Leray, Sur le mouvement d'un liquide visqueux emplissant l'espace, Acta Math. 63 (1934), no. 1, 193\u2013248. MR1555394",
+        "authors": "Jean Leray",
+        "year": 1934,
+        "title": "Sur le mouvement d'un liquide visqueux emplissant l'espace",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1741,
+        "width": 0.77,
+        "height": 0.0534
+      },
+      "rects": [
+        {
+          "x": 0.1963,
+          "y": 0.1741,
+          "width": 0.6881,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.192,
+          "width": 0.77,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2102,
+          "width": 0.0704,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Leray proved the global-in-time existence of weak solutions of the Navier\u2013Stokes equation in the sense of integrating against smooth test functions and satisfying the energy inequality for all 0 < t < +\u221e,",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1963,
+            "y": 0.1742,
+            "width": 0.4558,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1963,
+              "y": 0.1742,
+              "width": 0.0504,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3295,
+              "y": 0.1742,
+              "width": 0.1144,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5343,
+              "y": 0.1742,
+              "width": 0.1178,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "de-leray-global-weak-solutions"
+        },
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1963,
+            "y": 0.1741,
+            "width": 0.6171,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.1963,
+              "y": 0.1742,
+              "width": 0.0504,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3295,
+              "y": 0.1742,
+              "width": 0.1144,
+              "height": 0.0174
+            },
+            {
+              "x": 0.5157,
+              "y": 0.1741,
+              "width": 0.2977,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Leray Global-in-Time Weak Solutions of Navier-Stokes"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2443,
+            "y": 0.1742,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2443,
+              "y": 0.1742,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-fujita-kato-mild-solutions",
+    "name": "Fujita-Kato Mild Solutions of Navier-Stokes",
+    "aliases": [
+      "Local-in-time existence of mild solutions"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "76D05",
+      "35A01"
+    ],
+    "statement_summary": "Defines mild solutions of the incompressible Navier-Stokes equations via Duhamel's formula \u2202t u - \u03bd\u0394u = -P_df((u \u00b7 \u2207)u) and establishes their local-in-time existence, uniqueness, and smoothness.",
+    "originators": [
+      "Hiroshi Fujita",
+      "Tosio Kato"
+    ],
+    "year_formulated": 1964,
+    "resolution_details": "Proved in 1964. Global-in-time existence (absence of finite-time blow-up) for large smooth initial data in 3D (R^3 or T^3) is the Clay Millennium Prize Problem.",
+    "related_entries": [
+      "Leray Global-in-Time Weak Solutions of Navier-Stokes",
+      "Kato and Koch-Tataru Small-Data Global Well-Posedness"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[13] Hiroshi Fujita and Tosio Kato, On the Navier-Stokes initial value problem. I, Arch. Rational Mech. Anal. 16 (1964), 269\u2013315. MR0166499",
+        "authors": "Hiroshi Fujita, Tosio Kato",
+        "year": 1964,
+        "title": "On the Navier-Stokes initial value problem. I",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4219,
+        "width": 0.77,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.6944,
+          "y": 0.4219,
+          "width": 0.19,
+          "height": 0.0173
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4397,
+          "width": 0.77,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4578,
+          "width": 0.0987,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Fujita and Kato proved the local-in-time existence of mild solutions, and furthermore that such solutions must be smooth and unique.",
+      "fields": {
+        "entry_id": {
+          "page_number": 2,
+          "box": {
+            "x": 0.345,
+            "y": 0.4219,
+            "width": 0.4814,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.6944,
+              "y": 0.4219,
+              "width": 0.1321,
+              "height": 0.0173
+            },
+            {
+              "x": 0.345,
+              "y": 0.4398,
+              "width": 0.1206,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "de-fujita-kato-mild-solutions"
+        },
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4044,
+            "y": 0.6292,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4044,
+              "y": 0.6292,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kato-koch-tataru-small-data-global-regularity",
+    "name": "Kato and Koch-Tataru Small-Data Global Well-Posedness",
+    "aliases": [
+      "Global existence for small data in L^3 and BMO^{-1}"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Harmonic Analysis",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35A01",
+      "76D05"
+    ],
+    "statement_summary": "Establishes global-in-time existence of mild solutions to the 3D incompressible Navier-Stokes equations for sufficiently small initial data in the scale-critical space L^3 (Kato, 1984) and in the larger scale-critical space BMO^{-1} (Koch and Tataru, 2001).",
+    "originators": [
+      "Tosio Kato",
+      "Herbert Koch",
+      "Daniel Tataru"
+    ],
+    "year_formulated": 1984,
+    "resolution_details": "Proved for small L^3 initial data by Kato (1984) and extended to small BMO^{-1} initial data by Koch and Tataru (2001).",
+    "related_entries": [
+      "Fujita-Kato Mild Solutions of Navier-Stokes",
+      "Escauriaza-Seregin-\u0160ver\u00e1k L3 Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[19] Tosio Kato, Strong Lp-solutions of the Navier-Stokes equation in Rm, with applications to weak solutions, Math. Z. 187 (1984), no. 4, 471\u2013480. MR760047",
+        "authors": "Tosio Kato",
+        "year": 1984,
+        "title": "Strong Lp-solutions of the Navier-Stokes equation in Rm, with applications to weak solutions",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[21] Herbert Koch and Daniel Tataru, Well-posedness for the Navier-Stokes equations, Adv. Math. 157 (2001), no. 1, 22\u201335. MR1808843",
+        "authors": "Herbert Koch, Daniel Tataru",
+        "year": 2001,
+        "title": "Well-posedness for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.629,
+        "width": 0.7707,
+        "height": 0.0541
+      },
+      "rects": [
+        {
+          "x": 0.3597,
+          "y": 0.629,
+          "width": 0.5247,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6447,
+          "width": 0.7707,
+          "height": 0.0205
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6643,
+          "width": 0.0981,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Kato proved the global existence of mild solutions for small initial data in L3 [19], and this was later extended to the larger scale critial space BMO\u22121 by Koch and Tataru [21].",
+      "fields": {
+        "status": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4044,
+            "y": 0.6292,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4044,
+              "y": 0.6292,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.629,
+            "width": 0.7707,
+            "height": 0.0534
+          },
+          "rects": [
+            {
+              "x": 0.195,
+              "y": 0.6292,
+              "width": 0.1028,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3597,
+              "y": 0.6292,
+              "width": 0.0451,
+              "height": 0.0173
+            },
+            {
+              "x": 0.4626,
+              "y": 0.629,
+              "width": 0.4218,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6447,
+              "width": 0.087,
+              "height": 0.0197
+            },
+            {
+              "x": 0.4611,
+              "y": 0.6471,
+              "width": 0.1463,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6583,
+              "y": 0.6447,
+              "width": 0.2268,
+              "height": 0.0197
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6651,
+              "width": 0.0595,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Establishes global-in-time existence of mild solutions to the 3D incompressible Navier-Stokes equations for sufficiently small initial data in the scale-critical space L^3 (Kato, 1984) and in the larger scale-critical space BMO^{-1} (Koch and Tataru, 2001)."
+        },
+        "resolution_details": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.629,
+            "width": 0.7707,
+            "height": 0.0534
+          },
+          "rects": [
+            {
+              "x": 0.4044,
+              "y": 0.6292,
+              "width": 0.0585,
+              "height": 0.0173
+            },
+            {
+              "x": 0.7581,
+              "y": 0.629,
+              "width": 0.1263,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6447,
+              "width": 0.1611,
+              "height": 0.0197
+            },
+            {
+              "x": 0.3854,
+              "y": 0.6471,
+              "width": 0.0981,
+              "height": 0.0173
+            },
+            {
+              "x": 0.7064,
+              "y": 0.6447,
+              "width": 0.1787,
+              "height": 0.0198
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6651,
+              "width": 0.0595,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Proved for small L^3 initial data by Kato (1984) and extended to small BMO^{-1} initial data by Koch and Tataru (2001)."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-chae-choe-two-vorticity-components-criterion",
+    "name": "Chae-Choe Two-Vorticity-Components Regularity Criterion",
+    "aliases": [
+      "e3 \u00d7 \u03c9 regularity criterion",
+      "First scale-critical component reduction regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "If a smooth solution of the 3D Navier-Stokes equations blows up in finite time T_max < +\u221e, then for all 2/p + 3/q = 2 with 3/2 < q < +\u221e, \u222b_0^{T_max} ||e3 \u00d7 \u03c9(\u00b7, t)||^p_{L^q} dt = +\u221e. Since e3 \u00d7 \u03c9 = (-\u03c92, \u03c91, 0), this controls only two components of the vorticity.",
+    "originators": [
+      "Dongho Chae",
+      "Hi-Jun Choe"
+    ],
+    "year_formulated": 1999,
+    "resolution_details": "Proved in 1999. Extended to non-endpoint Besov spaces by Chen-Zhang (2005) and endpoint Besov spaces by Guo-Ku\u010dera-Skal\u00e1k (2018). The endpoint case p = +\u221e, q = 3/2 remains open.",
+    "related_entries": [
+      "Endpoint Two-Vorticity-Components Blow-Up Problem",
+      "Equivalence of Se3 and e3 \u00d7 \u03c9 Norms (Miller Proposition 2.1)",
+      "Miller Locally Anisotropic Vorticity Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[5] Dongho Chae and Hi-Jun Choe, Regularity of solutions to the Navier-Stokes equation, Electron. J. Differential Equations (1999), No. 05, 7. MR1673067",
+        "authors": "Dongho Chae, Hi-Jun Choe",
+        "year": 1999,
+        "title": "Regularity of solutions to the Navier-Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[52] Zhang Zhifei and Chen Qionglei, Regularity criterion via two components of vorticity on weak solutions to the Navier-Stokes equations in R3, J. Differential Equations 216 (2005), no. 2, 470\u2013481. MR2165305",
+        "authors": "Zhang Zhifei, Chen Qionglei",
+        "year": 2005,
+        "title": "Regularity criterion via two components of vorticity on weak solutions to the Navier-Stokes equations in R3",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[16] Zhengguang Guo, Petr Ku\u010dera, and Zden\u011bk Skal\u00e1k, Regularity criterion for solutions to the Navier-Stokes equations in the whole 3D space based on two vorticity components, J. Math. Anal. Appl. 458 (2018), no. 1, 755\u2013766. MR3711930",
+        "authors": "Zhengguang Guo, Petr Ku\u010dera, Zden\u011bk Skal\u00e1k",
+        "year": 2018,
+        "title": "Regularity criterion for solutions to the Navier-Stokes equations in the whole 3D space based on two vorticity components",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1594,
+        "width": 0.77,
+        "height": 0.0374
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.1594,
+          "width": 0.77,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.178,
+          "width": 0.2011,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Chae and Choe proved the first scale-critical component reduction regularity criterion [5], proving that if Tmax < +\u221e, then",
+      "fields": {
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.2404,
+            "y": 0.1602,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.2404,
+              "y": 0.1602,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-endpoint-two-vorticity-components-problem",
+    "name": "Endpoint Two-Vorticity-Components Blow-Up Problem",
+    "aliases": [
+      "L^\u221e_t L^{3/2}_x blow-up problem for e3 \u00d7 \u03c9"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "Does finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution imply the endpoint blow-up lim sup_{t\u2192T_max} ||e3 \u00d7 \u03c9(\u00b7, t)||_{L^{3/2}} = +\u221e?",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open. The non-endpoint range 3/2 < q < +\u221e (2/p + 3/q = 2) was proved by Chae and Choe (1999).",
+    "related_entries": [
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion",
+      "Endpoint Unidirectional Derivative Blow-Up Problem"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[5] Dongho Chae and Hi-Jun Choe, Regularity of solutions to the Navier-Stokes equation, Electron. J. Differential Equations (1999), No. 05, 7. MR1673067",
+        "authors": "Dongho Chae, Hi-Jun Choe",
+        "year": 1999,
+        "title": "Regularity of solutions to the Navier-Stokes equation",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2968,
+        "width": 0.7271,
+        "height": 0.0242
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2968,
+          "width": 0.7271,
+          "height": 0.0215
+        },
+        {
+          "x": 0.2973,
+          "y": 0.307,
+          "width": 0.0135,
+          "height": 0.014
+        }
+      ],
+      "target_text": "The endpoint case q = 3/2 remains an interesting open question: does Tmax < +\u221e imply that",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.491,
+            "y": 0.2996,
+            "width": 0.0436,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.491,
+              "y": 0.2996,
+              "width": 0.0436,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.491,
+            "y": 0.2996,
+            "width": 0.0436,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.491,
+              "y": 0.2996,
+              "width": 0.0436,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5253,
+            "y": 0.7474,
+            "width": 0.0239,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.5367,
+              "y": 0.7474,
+              "width": 0.0125,
+              "height": 0.0118
+            },
+            {
+              "x": 0.5253,
+              "y": 0.7532,
+              "width": 0.0239,
+              "height": 0.014
+            }
+          ],
+          "target_text": "Does finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution imply the endpoint blow-up lim sup_{t\u2192T_max} ||e3 \u00d7 \u03c9(\u00b7, t)||_{L^{3/2}} = +\u221e?"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kukavica-ziane-one-directional-derivative-criterion",
+    "name": "Kukavica-Ziane One-Directional-Derivative Regularity Criterion",
+    "aliases": [
+      "\u22023 u regularity criterion",
+      "Unidirectional derivative regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "If a solution of the 3D Navier-Stokes equations blows up in finite time T_max < +\u221e, then \u222b_0^{T_max} ||\u22023 u(\u00b7, t)||^p_{L^q} dt = +\u221e for all 2/p + 3/q = 2 with 9/4 \u2264 q \u2264 3 (Kukavica-Ziane, 2007). Subsequent work extended the exponent range to 3/2 < q \u2264 6.",
+    "originators": [
+      "Igor Kukavica",
+      "Mohammed Ziane"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Originally proved for 9/4 \u2264 q \u2264 3 by Kukavica-Ziane (2007). Extended by Cao (2010), Zhang (2018), Namlyeyeva-Skal\u00e1k (2020), Skal\u00e1k (2020, 2021) down to 3/2 < q \u2264 19/6, and by Chen-Fang-Zhang (2021) and Giang-Khai (2021) to 3 \u2264 q \u2264 6. The endpoint q = 3/2 remains open.",
+    "related_entries": [
+      "Endpoint Unidirectional Derivative Blow-Up Problem",
+      "Liu-Zhang Global Regularity with Small Unidirectional Derivative",
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[24] Igor Kukavica and Mohammed Ziane, Navier-Stokes equations with regularity in one direction, J. Math. Phys. 48 (2007), no. 6, 065203, 10. MR2337002",
+        "authors": "Igor Kukavica, Mohammed Ziane",
+        "year": 2007,
+        "title": "Navier-Stokes equations with regularity in one direction",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[44] Zdenek Skalak, The end-point regularity criterion for the Navier-Stokes equations in terms of \u22023u, Nonlinear Anal. Real World Appl. 55 (2020), 103120, 10. MR4083827",
+        "authors": "Zdenek Skalak",
+        "year": 2020,
+        "title": "The end-point regularity criterion for the Navier-Stokes equations in terms of \u22023u",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[8] Hui Chen, Daoyuan Fang, and Ting Zhang, Critical regularity criteria for navier\u2013stokes equations in terms of one directional derivative of the velocity, Math. Methods Appl. Sci. 44 (2021), 5123\u20135132.",
+        "authors": "Hui Chen, Daoyuan Fang, Ting Zhang",
+        "year": 2021,
+        "title": "Critical regularity criteria for navier\u2013stokes equations in terms of one directional derivative of the velocity",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4432,
+        "width": 0.77,
+        "height": 0.036
+      },
+      "rects": [
+        {
+          "x": 0.1421,
+          "y": 0.4432,
+          "width": 0.7423,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4604,
+          "width": 0.3203,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Kukavica and Ziane proved a scale-critical component-reduction regularity criterion involving the derivative in just one direction [24],",
+      "fields": {
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1421,
+            "y": 0.4432,
+            "width": 0.6654,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.1421,
+              "y": 0.4432,
+              "width": 0.0783,
+              "height": 0.0173
+            },
+            {
+              "x": 0.256,
+              "y": 0.4432,
+              "width": 0.0491,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6535,
+              "y": 0.4432,
+              "width": 0.1539,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Kukavica-Ziane One-Directional-Derivative Regularity Criterion"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.3053,
+            "y": 0.4432,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3053,
+              "y": 0.4432,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-endpoint-unidirectional-derivative-problem",
+    "name": "Endpoint Unidirectional Derivative Blow-Up Problem",
+    "aliases": [
+      "L^\u221e_t L^{3/2}_x blow-up problem for \u22023 u"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "Does finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution imply the endpoint blow-up lim sup_{t\u2192T_max} ||\u22023 u(\u00b7, t)||_{L^{3/2}} = +\u221e?",
+    "originators": [],
+    "year_formulated": null,
+    "resolution_details": "Open. Known for the entire open range 3/2 < q \u2264 6 with 2/p + 3/q = 2.",
+    "related_entries": [
+      "Kukavica-Ziane One-Directional-Derivative Regularity Criterion",
+      "Endpoint Two-Vorticity-Components Blow-Up Problem"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[44] Zdenek Skalak, The end-point regularity criterion for the Navier-Stokes equations in terms of \u22023u, Nonlinear Anal. Real World Appl. 55 (2020), 103120, 10. MR4083827",
+        "authors": "Zdenek Skalak",
+        "year": 2020,
+        "title": "The end-point regularity criterion for the Navier-Stokes equations in terms of \u22023u",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7069,
+        "width": 0.7702,
+        "height": 0.0367
+      },
+      "rects": [
+        {
+          "x": 0.281,
+          "y": 0.7069,
+          "width": 0.6035,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1144,
+          "y": 0.725,
+          "width": 0.1996,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "The endpoint case itself remains open. In particular, it is not known whether Tmax < +\u221e implies that",
+      "fields": {
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5361,
+            "y": 0.707,
+            "width": 0.0486,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5361,
+              "y": 0.707,
+              "width": 0.0486,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5361,
+            "y": 0.707,
+            "width": 0.0486,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5361,
+              "y": 0.707,
+              "width": 0.0486,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "open"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5253,
+            "y": 0.7474,
+            "width": 0.0239,
+            "height": 0.0198
+          },
+          "rects": [
+            {
+              "x": 0.5367,
+              "y": 0.7474,
+              "width": 0.0125,
+              "height": 0.0118
+            },
+            {
+              "x": 0.5253,
+              "y": 0.7532,
+              "width": 0.0239,
+              "height": 0.014
+            }
+          ],
+          "target_text": "Does finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution imply the endpoint blow-up lim sup_{t\u2192T_max} ||\u22023 u(\u00b7, t)||_{L^{3/2}} = +\u221e?"
+        },
+        "resolution_details": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5386,
+            "y": 0.795,
+            "width": 0.3159,
+            "height": 0.0394
+          },
+          "rects": [
+            {
+              "x": 0.5386,
+              "y": 0.7952,
+              "width": 0.0491,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6888,
+              "y": 0.795,
+              "width": 0.0279,
+              "height": 0.0174
+            },
+            {
+              "x": 0.7286,
+              "y": 0.8103,
+              "width": 0.1259,
+              "height": 0.0201
+            },
+            {
+              "x": 0.7286,
+              "y": 0.8204,
+              "width": 0.0135,
+              "height": 0.014
+            }
+          ],
+          "target_text": "Open. Known for the entire open range 3/2 < q \u2264 6 with 2/p + 3/q = 2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-liu-zhang-small-unidirectional-derivative-global-regularity",
+    "name": "Liu-Zhang Global Regularity with Small Unidirectional Derivative",
+    "aliases": [
+      "Global well-posedness for 3D Navier-Stokes with small unidirectional derivative"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35A01",
+      "76D05"
+    ],
+    "statement_summary": "Establishes global regularity for solutions of the 3D incompressible Navier-Stokes equations when the initial data has a sufficiently small unidirectional derivative, requiring control only on the initial data rather than the history of the solution.",
+    "originators": [
+      "Yanlin Liu",
+      "Ping Zhang"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved in 2020, and generalized in the same year by Liu, Paicu, and Zhang to the 3D anisotropic Navier-Stokes system with dissipation in only the horizontal directions.",
+    "related_entries": [
+      "Kukavica-Ziane One-Directional-Derivative Regularity Criterion",
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[28] Yanlin Liu and Ping Zhang, Global solutions of 3-D Navier-Stokes system with small unidirectional derivative, Arch. Ration. Mech. Anal. 235 (2020), no. 2, 1405\u20131444. MR4064202",
+        "authors": "Yanlin Liu, Ping Zhang",
+        "year": 2020,
+        "title": "Global solutions of 3-D Navier-Stokes system with small unidirectional derivative",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[27] Yanlin Liu, Marius Paicu, and Ping Zhang, Global well-posedness of 3-D anisotropic Navier-Stokes system with small unidirectional derivative, Arch. Ration. Mech. Anal. 238 (2020), no. 2, 805\u2013843. MR4134152",
+        "authors": "Yanlin Liu, Marius Paicu, Ping Zhang",
+        "year": 2020,
+        "title": "Global well-posedness of 3-D anisotropic Navier-Stokes system with small unidirectional derivative",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8669,
+        "width": 0.77,
+        "height": 0.0355
+      },
+      "rects": [
+        {
+          "x": 0.4407,
+          "y": 0.8669,
+          "width": 0.4438,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.885,
+          "width": 0.7699,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "Liu and Zhang proved global regularity for initial data with a small unidirectional derivative, requiring control only on the initial data, not the history of the solution [28].",
+      "fields": {
+        "entry_id": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1723,
+            "y": 0.867,
+            "width": 0.5886,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.4407,
+              "y": 0.867,
+              "width": 0.3203,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1723,
+              "y": 0.885,
+              "width": 0.2491,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "de-liu-zhang-small-unidirectional-derivative-global-regularity"
+        },
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.867,
+            "width": 0.6465,
+            "height": 0.0352
+          },
+          "rects": [
+            {
+              "x": 0.4407,
+              "y": 0.867,
+              "width": 0.3203,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1144,
+              "y": 0.885,
+              "width": 0.3071,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Liu-Zhang Global Regularity with Small Unidirectional Derivative"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.5659,
+            "y": 0.867,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.5659,
+              "y": 0.867,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-chemin-zhang-one-velocity-component-criterion",
+    "name": "Chemin-Zhang Critical One-Velocity-Component Regularity Criterion",
+    "aliases": [
+      "One component u3 regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "If a smooth solution of the 3D Navier-Stokes equations blows up in finite time T_max < +\u221e, then \u222b_0^{T_max} ||u3(\u00b7, t)||^p_{H\u02d9^{1/2 + 2/p}} dt = +\u221e for all 4 < p < 6 (Chemin-Zhang, 2016), later extended to 2 \u2264 p < +\u221e.",
+    "originators": [
+      "Jean-Yves Chemin",
+      "Ping Zhang"
+    ],
+    "year_formulated": 2016,
+    "resolution_details": "Originally proved for 4 < p < 6 by Chemin-Zhang (2016), extended to 4 < p < +\u221e by Chemin-Zhang-Zhang (2017), and further to 2 \u2264 p < +\u221e by Han-Lei-Li-Zhao (2019).",
+    "related_entries": [
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion",
+      "Kukavica-Ziane One-Directional-Derivative Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[6] Jean-Yves Chemin and Ping Zhang, On the critical one component regularity for 3-D Navier-Stokes systems, Ann. Sci. \u00c9c. Norm. Sup\u00e9r. (4) 49 (2016), no. 1, 131\u2013167. MR3465978",
+        "authors": "Jean-Yves Chemin, Ping Zhang",
+        "year": 2016,
+        "title": "On the critical one component regularity for 3-D Navier-Stokes systems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[7] Jean-Yves Chemin, Ping Zhang, and Zhifei Zhang, On the critical one component regularity for 3-D Navier-Stokes system: general case, Arch. Ration. Mech. Anal. 224 (2017), no. 3, 871\u2013905. MR3621812",
+        "authors": "Jean-Yves Chemin, Ping Zhang, Zhifei Zhang",
+        "year": 2017,
+        "title": "On the critical one component regularity for 3-D Navier-Stokes system: general case",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "[18] Bin Han, Zhen Lei, Dong Li, and Na Zhao, Sharp one component regularity for Navier-Stokes, Arch. Ration. Mech. Anal. 231 (2019), no. 2, 939\u2013970. MR3900817",
+        "authors": "Bin Han, Zhen Lei, Dong Li, Na Zhao",
+        "year": 2019,
+        "title": "Sharp one component regularity for Navier-Stokes",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1458,
+        "width": 0.7707,
+        "height": 0.054
+      },
+      "rects": [
+        {
+          "x": 0.5599,
+          "y": 0.1458,
+          "width": 0.3245,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1644,
+          "width": 0.7707,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1825,
+          "width": 0.0858,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "Chemin and Zhang proved [6] that if a smooth solution of the Navier\u2013Stokes equation blows up in finite-time Tmax < +\u221e, then for all 4 < p < 6,",
+      "fields": {
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.7222,
+            "y": 0.1466,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.7222,
+              "y": 0.1466,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2039,
+            "width": 0.6227,
+            "height": 0.0525
+          },
+          "rects": [
+            {
+              "x": 0.498,
+              "y": 0.2039,
+              "width": 0.0693,
+              "height": 0.0214
+            },
+            {
+              "x": 0.4983,
+              "y": 0.2147,
+              "width": 0.046,
+              "height": 0.021
+            },
+            {
+              "x": 0.5126,
+              "y": 0.2209,
+              "width": 0.0318,
+              "height": 0.012
+            },
+            {
+              "x": 0.1144,
+              "y": 0.239,
+              "width": 0.1334,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3844,
+              "y": 0.2392,
+              "width": 0.0763,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5762,
+              "y": 0.2392,
+              "width": 0.0224,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6825,
+              "y": 0.2392,
+              "width": 0.0546,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "If a smooth solution of the 3D Navier-Stokes equations blows up in finite time T_max < +\u221e, then \u222b_0^{T_max} ||u3(\u00b7, t)||^p_{H\u02d9^{1/2 + 2/p}} dt = +\u221e for all 4 < p < 6 (Chemin-Zhang, 2016), later extended to 2 \u2264 p < +\u221e."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-neustupa-penel-middle-strain-eigenvalue-criterion",
+    "name": "Neustupa-Penel Middle Strain Eigenvalue Regularity Criterion",
+    "aliases": [
+      "\u03bb2^+ regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "Let \u03bb1 \u2264 \u03bb2 \u2264 \u03bb3 be the eigenvalues of the symmetric strain tensor S = (1/2)(\u2207u + (\u2207u)^T), and \u03bb2^+ = max(0, \u03bb2). If a 3D Navier-Stokes solution blows up in finite time T_max < +\u221e, then \u222b_0^{T_max} ||\u03bb2^+(\u00b7, t)||^p_{L^q} dt = +\u221e for all 2/p + 3/q = 2 with 3/2 < q \u2264 +\u221e. Physically, blow-up must be locally 3D with planar stretching and axial compression.",
+    "originators": [
+      "Ji\u0159\u00ed Neustupa",
+      "Patrick Penel"
+    ],
+    "year_formulated": 2001,
+    "resolution_details": "Proved by Neustupa and Penel (2001, 2003), independently reproved by Miller (2020) via the evolution equation for the strain, and localized by Neustupa and Penel (2005).",
+    "related_entries": [
+      "Miller Strain Blow-Up in All Directions Criterion",
+      "Finite-Time Blow-Up for the Strain Self-Amplification Model"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[35] Ji\u0159\u00ed Neustupa and Patrick Penel, Anisotropic and geometric criteria for interior regularity of weak solutions to the 3D Navier-Stokes equations, Mathematical fluid mechanics, recent results and open questions, 2001, pp. 237\u2013265. MR1865056",
+        "authors": "Ji\u0159\u00ed Neustupa, Patrick Penel",
+        "year": 2001,
+        "title": "Anisotropic and geometric criteria for interior regularity of weak solutions to the 3D Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[30] Evan Miller, A Regularity Criterion for the Navier\u2013Stokes Equation Involving Only the Middle Eigenvalue of the Strain Tensor, Arch. Ration. Mech. Anal. 235 (2020), no. 1, 99\u2013139. MR4062474",
+        "authors": "Evan Miller",
+        "year": 2020,
+        "title": "A Regularity Criterion for the Navier\u2013Stokes Equation Involving Only the Middle Eigenvalue of the Strain Tensor",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4339,
+        "width": 0.6653,
+        "height": 0.0242
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.4339,
+          "width": 0.6653,
+          "height": 0.0215
+        },
+        {
+          "x": 0.6481,
+          "y": 0.4441,
+          "width": 0.0978,
+          "height": 0.014
+        }
+      ],
+      "target_text": "Neustupa and Penel proved [35, 36] that if Tmax < +\u221e, then for all 2/p + 3/q = 2, 3/2 < q \u2264 +\u221e,",
+      "fields": {
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.277,
+            "y": 0.4368,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.277,
+              "y": 0.4368,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-miller-strain-blowup-all-directions",
+    "name": "Miller Strain Blow-Up in All Directions Criterion",
+    "aliases": [
+      "Sv regularity criterion for 3D Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "For any measurable unit-vector-valued function v \u2208 L^\u221e([0, T_max] \u00d7 R^3) with |v(x,t)| = 1 almost everywhere, finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution implies \u222b_0^{T_max} ||(Sv)(\u00b7, t)||^p_{L^q} dt = +\u221e for all 2/p + 3/q = 2 with 3/2 < q \u2264 +\u221e.",
+    "originators": [
+      "Evan Miller"
+    ],
+    "year_formulated": 2020,
+    "resolution_details": "Proved as a corollary of the middle strain eigenvalue regularity criterion (2020). Its special case v = e3 is equivalent via Helmholtz projection to the Chae-Choe criterion on e3 \u00d7 \u03c9.",
+    "related_entries": [
+      "Neustupa-Penel Middle Strain Eigenvalue Regularity Criterion",
+      "Equivalence of Se3 and e3 \u00d7 \u03c9 Norms (Miller Proposition 2.1)",
+      "Miller Locally Anisotropic Vorticity Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[30] Evan Miller, A Regularity Criterion for the Navier\u2013Stokes Equation Involving Only the Middle Eigenvalue of the Strain Tensor, Arch. Ration. Mech. Anal. 235 (2020), no. 1, 99\u2013139. MR4062474",
+        "authors": "Evan Miller",
+        "year": 2020,
+        "title": "A Regularity Criterion for the Navier\u2013Stokes Equation Involving Only the Middle Eigenvalue of the Strain Tensor",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5492,
+        "width": 0.7701,
+        "height": 0.0363
+      },
+      "rects": [
+        {
+          "x": 0.3504,
+          "y": 0.5492,
+          "width": 0.534,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5667,
+          "width": 0.1755,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "As a corollary the author proved that the strain must blow up in all directions [30].",
+      "fields": {
+        "status": {
+          "page_number": 4,
+          "box": {
+            "x": 0.572,
+            "y": 0.5495,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.572,
+              "y": 0.5495,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.116,
+            "y": 0.5824,
+            "width": 0.769,
+            "height": 0.0423
+          },
+          "rects": [
+            {
+              "x": 0.2021,
+              "y": 0.5824,
+              "width": 0.0325,
+              "height": 0.0203
+            },
+            {
+              "x": 0.8292,
+              "y": 0.5853,
+              "width": 0.0559,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1164,
+              "y": 0.6006,
+              "width": 0.1313,
+              "height": 0.0201
+            },
+            {
+              "x": 0.116,
+              "y": 0.6107,
+              "width": 0.0978,
+              "height": 0.014
+            }
+          ],
+          "target_text": "For any measurable unit-vector-valued function v \u2208 L^\u221e([0, T_max] \u00d7 R^3) with |v(x,t)| = 1 almost everywhere, finite-time blow-up T_max < +\u221e of a 3D Navier-Stokes solution implies \u222b_0^{T_max} ||(Sv)(\u00b7, t)||^p_{L^q} dt = +\u221e for all 2/p + 3/q = 2 with 3/2 < q \u2264 +\u221e."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-miller-equivalence-se3-and-e3-cross-omega",
+    "name": "Equivalence of Se3 and e3 \u00d7 \u03c9 Norms (Miller Proposition 2.1)",
+    "aliases": [
+      "Helmholtz equivalence of strain and vorticity components"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Vector Calculus",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65"
+    ],
+    "statement_summary": "For all 1 < q < +\u221e and divergence-free u \u2208 W^{1,q}, ||\u2207u3||_{L^q} + ||\u22023 u||_{L^q} is bounded by C_q ||2Se3||_{L^q} and C_q ||e3 \u00d7 \u03c9||_{L^q}, and C_q^{-1} ||e3 \u00d7 \u03c9||_{L^q} \u2264 ||2Se3||_{L^q} \u2264 C_q ||e3 \u00d7 \u03c9||_{L^q}. Consequently, Chae-Choe's criterion on e3 \u00d7 \u03c9 is equivalent to the Se3 criterion and strictly weaker than both the u3 and \u22023 u criteria.",
+    "originators": [
+      "Evan Miller"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved directly in the survey using 2Se3 = \u2207u3 + \u22023 u, e3 \u00d7 \u03c9 = \u2207u3 - \u22023 u, and L^q-boundedness of the Helmholtz decomposition.",
+    "related_entries": [
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion",
+      "Miller Strain Blow-Up in All Directions Criterion",
+      "Kukavica-Ziane One-Directional-Derivative Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5019,
+        "width": 0.7706,
+        "height": 0.0534
+      },
+      "rects": [
+        {
+          "x": 0.219,
+          "y": 0.5019,
+          "width": 0.666,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5199,
+          "width": 0.7703,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.538,
+          "width": 0.1328,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "This result implies that Chae and Choe\u2019s regularity criterion on e3 \u00d7 \u03c9 is equivalent to the regularity criterion on Se3, which is a special case of the result that the strain must blowup in all directions.",
+      "fields": {
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4958,
+            "y": 0.8719,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4958,
+              "y": 0.8719,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1144,
+            "y": 0.1106,
+            "width": 0.4706,
+            "height": 0.1056
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.1106,
+              "width": 0.0352,
+              "height": 0.0173
+            },
+            {
+              "x": 0.3733,
+              "y": 0.1278,
+              "width": 0.2117,
+              "height": 0.0194
+            },
+            {
+              "x": 0.3674,
+              "y": 0.1724,
+              "width": 0.0339,
+              "height": 0.0176
+            },
+            {
+              "x": 0.1144,
+              "y": 0.1987,
+              "width": 0.4368,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Proved directly in the survey using 2Se3 = \u2207u3 + \u22023 u, e3 \u00d7 \u03c9 = \u2207u3 - \u22023 u, and L^q-boundedness of the Helmholtz decomposition."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-miller-locally-anisotropic-vorticity-criterion",
+    "name": "Miller Locally Anisotropic Vorticity Regularity Criterion",
+    "aliases": [
+      "v \u00d7 \u03c9 regularity criterion with spatially varying unit vector"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "If a 3D Navier-Stokes solution blows up at T_max < +\u221e, then for any unit vector field v \u2208 L^\u221e([0, T_max] \u00d7 R^3) with |v| = 1 a.e. and \u2207v \u2208 L^\u221e([0, T_max] \u00d7 R^3), \u222b_0^{T_max} ||(v \u00d7 \u03c9)(\u00b7, t)||^4_{L^2} dt = +\u221e. Interpolates between Chae-Choe (v = e3) and Beir\u00e3o da Veiga\u2013Berselli (v = \u03b7 = \u03c9/|\u03c9|).",
+    "originators": [
+      "Evan Miller"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved for q = 2, p = 4 by Miller (2021). Skal\u00e1k (2021) subsequently expanded the exponent range to 3/2 < q < +\u221e and relaxed the regularity assumption on v, achieving an optimal interpolation.",
+    "related_entries": [
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion",
+      "Beir\u00e3o da Veiga\u2013Berselli Vorticity Direction Gradient Criterion",
+      "Constantin-Fefferman Vorticity Direction Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[32] Evan Miller, A locally anisotropic regularity criterion for the Navier\u2013Stokes equation in terms of vorticity, Proc. Amer. Math. Soc. Ser. B 8 (2021), 60\u201374. MR4214337",
+        "authors": "Evan Miller",
+        "year": 2021,
+        "title": "A locally anisotropic regularity criterion for the Navier\u2013Stokes equation in terms of vorticity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "[45] Zdenek Skalak, Locally space-time anisotropic regularity criteria for the Navier-Stokes equations in terms of two vorticity components, J. Math. Fluid Mech. 23 (2021), no. 2, Paper No. 41, 7. MR4234292",
+        "authors": "Zdenek Skalak",
+        "year": 2021,
+        "title": "Locally space-time anisotropic regularity criteria for the Navier-Stokes equations in terms of two vorticity components",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4442,
+        "width": 0.7707,
+        "height": 0.0535
+      },
+      "rects": [
+        {
+          "x": 0.1421,
+          "y": 0.4442,
+          "width": 0.7431,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4595,
+          "width": 0.3659,
+          "height": 0.0203
+        },
+        {
+          "x": 0.5477,
+          "y": 0.4623,
+          "width": 0.3373,
+          "height": 0.0174
+        },
+        {
+          "x": 0.4238,
+          "y": 0.4697,
+          "width": 0.0135,
+          "height": 0.014
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4803,
+          "width": 0.3537,
+          "height": 0.0174
+        }
+      ],
+      "target_text": "Skal\u00e1k recently weakened the assumptions on the regularity criterion involving v \u00d7 \u03c9, both expanding the range of exponents to 3/2 < q < +\u221e rather than just q = 2 and relaxing the regularity assumption on the unit vector v.",
+      "fields": {
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3391,
+            "y": 0.2182,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3391,
+              "y": 0.2182,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-constantin-fefferman-vorticity-direction-criterion",
+    "name": "Constantin-Fefferman Vorticity Direction Criterion",
+    "aliases": [
+      "Direction of vorticity regularity criterion"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "Turbulence",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "76F02"
+    ],
+    "statement_summary": "For a 3D Navier-Stokes solution blowing up at finite time T_max < +\u221e, the unit vorticity direction \u03b7 = \u03c9 / |\u03c9| must vary rapidly in regions of large vorticity: for every R > 0, sup_{|\u03c9(x,t)|, |\u03c9(y,t)| > R, x \u2260 y} |\u03b7(x,t) \u00d7 \u03b7(y,t)| / |x - y| = +\u221e.",
+    "originators": [
+      "Peter Constantin",
+      "Charles Fefferman"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Proved in 1993 and generalized by Beir\u00e3o da Veiga and Berselli (2002).",
+    "related_entries": [
+      "Beir\u00e3o da Veiga\u2013Berselli Vorticity Direction Gradient Criterion",
+      "Kolmogorov-Obukhov Theory of Turbulent Energy Cascade",
+      "Miller Locally Anisotropic Vorticity Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[9] Peter Constantin and Charles Fefferman, Direction of vorticity and the problem of global regularity for the Navier-Stokes equations, Indiana Univ. Math. J. 42 (1993), no. 3, 775\u2013789. MR1254117",
+        "authors": "Peter Constantin, Charles Fefferman",
+        "year": 1993,
+        "title": "Direction of vorticity and the problem of global regularity for the Navier-Stokes equations",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.2862,
+        "y": 0.8718,
+        "width": 0.5981,
+        "height": 0.0176
+      },
+      "rects": [
+        {
+          "x": 0.2862,
+          "y": 0.8718,
+          "width": 0.5981,
+          "height": 0.0176
+        }
+      ],
+      "target_text": "Constantin and Fefferman proved that the the vorticity direction must vary",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.2862,
+            "y": 0.8718,
+            "width": 0.5141,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2862,
+              "y": 0.8718,
+              "width": 0.21,
+              "height": 0.0174
+            },
+            {
+              "x": 0.6541,
+              "y": 0.8719,
+              "width": 0.1462,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Constantin-Fefferman Vorticity Direction Criterion"
+        },
+        "status": {
+          "page_number": 5,
+          "box": {
+            "x": 0.4958,
+            "y": 0.8719,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.4958,
+              "y": 0.8719,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-beirao-da-veiga-berselli-vorticity-gradient-criterion",
+    "name": "Beir\u00e3o da Veiga\u2013Berselli Vorticity Direction Gradient Criterion",
+    "aliases": [
+      "\u2207\u03b7 regularity criterion for 3D Navier-Stokes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Geometric Regularity Criteria",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B65",
+      "35B44"
+    ],
+    "statement_summary": "If a 3D Navier-Stokes solution blows up in finite time T_max < +\u221e, then for all 2/p + 3/q = 1/2 with 6 \u2264 q \u2264 +\u221e, \u222b_0^{T_max} ||\u2207\u03b7(\u00b7, t)||^p_{L^q} dt = +\u221e, where \u03b7 = \u03c9 / |\u03c9| is the unit vorticity direction.",
+    "originators": [
+      "Hugo Beir\u00e3o da Veiga",
+      "Luigi C. Berselli"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "Proved in 2002 as a corollary of their generalization of the Constantin-Fefferman vorticity direction criterion.",
+    "related_entries": [
+      "Constantin-Fefferman Vorticity Direction Criterion",
+      "Miller Locally Anisotropic Vorticity Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[2] Hugo Beir\u00e3o da Veiga and Luigi C. Berselli, On the regularizing effect of the vorticity direction in incompressible viscous flows, Differential Integral Equations 15 (2002), no. 3, 345\u2013356. MR1870646",
+        "authors": "Hugo Beir\u00e3o da Veiga, Luigi C. Berselli",
+        "year": 2002,
+        "title": "On the regularizing effect of the vorticity direction in incompressible viscous flows",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1999,
+        "width": 0.7702,
+        "height": 0.0575
+      },
+      "rects": [
+        {
+          "x": 0.7058,
+          "y": 0.1999,
+          "width": 0.1788,
+          "height": 0.0177
+        },
+        {
+          "x": 0.1144,
+          "y": 0.218,
+          "width": 0.7699,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2333,
+          "width": 0.4924,
+          "height": 0.0215
+        },
+        {
+          "x": 0.4752,
+          "y": 0.2434,
+          "width": 0.081,
+          "height": 0.014
+        }
+      ],
+      "target_text": "As a corollary of their generalized result, they also proved a regularity criterion in terms of the gradient of the vorticity direction, showing that if Tmax < +\u221e, for all 2/p + 3/q = 1/2, 6 \u2264 q \u2264 +\u221e,",
+      "fields": {
+        "name": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2002,
+            "width": 0.7699,
+            "height": 0.0532
+          },
+          "rects": [
+            {
+              "x": 0.4254,
+              "y": 0.2002,
+              "width": 0.1302,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5898,
+              "y": 0.2002,
+              "width": 0.0638,
+              "height": 0.0173
+            },
+            {
+              "x": 0.4947,
+              "y": 0.2182,
+              "width": 0.0719,
+              "height": 0.0173
+            },
+            {
+              "x": 0.6901,
+              "y": 0.2182,
+              "width": 0.1942,
+              "height": 0.0174
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2361,
+              "width": 0.0798,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Beir\u00e3o da Veiga\u2013Berselli Vorticity Direction Gradient Criterion"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.3391,
+            "y": 0.2182,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.3391,
+              "y": 0.2182,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-miller-strain-self-amplification-model-blowup",
+    "name": "Finite-Time Blow-Up for the Strain Self-Amplification Model",
+    "aliases": [
+      "Strain self-amplification Navier-Stokes model equation"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Partial Differential Equations",
+      "Fluid Mechanics Models",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "35Q30",
+      "35B44"
+    ],
+    "statement_summary": "The Navier-Stokes model equation for the self-amplification of strain, \u2202t S - \u03bd\u0394S + (2/3) P_st(S^2) = 0, admits finite-time blow-up solutions even though it respects geometric regularity constraints such as those on \u03bb2^+ \u2208 L^p_t L^q_x and e3 \u00d7 \u03c9 \u2208 L^p_t L^q_x. This demonstrates that geometric constraints alone cannot resolve global regularity without understanding depletion of nonlinearity.",
+    "originators": [
+      "Evan Miller"
+    ],
+    "year_formulated": 2021,
+    "resolution_details": "Proved in Miller (2021, arXiv:1910.05415).",
+    "related_entries": [
+      "Neustupa-Penel Middle Strain Eigenvalue Regularity Criterion",
+      "Chae-Choe Two-Vorticity-Components Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[31] Evan Miller, Finite-time blowup for a Navier-Stokes model equation for the self-amplification of strain, arXiv e-prints (2021), arXiv:1910.05415, available at 1910.05415.",
+        "authors": "Evan Miller",
+        "year": 2021,
+        "title": "Finite-time blowup for a Navier-Stokes model equation for the self-amplification of strain",
+        "doi_or_arxiv": "arXiv:1910.05415",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1466,
+        "width": 0.771,
+        "height": 0.0532
+      },
+      "rects": [
+        {
+          "x": 0.7426,
+          "y": 0.1466,
+          "width": 0.1418,
+          "height": 0.0173
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1644,
+          "width": 0.771,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1825,
+          "width": 0.0561,
+          "height": 0.0173
+        }
+      ],
+      "target_text": "For instance, the author proved the existence of finite-time blowup for a model equation for the self-amplification of strain,",
+      "fields": {
+        "name": {
+          "page_number": 8,
+          "box": {
+            "x": 0.3548,
+            "y": 0.1464,
+            "width": 0.5096,
+            "height": 0.0354
+          },
+          "rects": [
+            {
+              "x": 0.5802,
+              "y": 0.1464,
+              "width": 0.1949,
+              "height": 0.0174
+            },
+            {
+              "x": 0.3548,
+              "y": 0.1644,
+              "width": 0.2422,
+              "height": 0.0174
+            },
+            {
+              "x": 0.6685,
+              "y": 0.1644,
+              "width": 0.1959,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "Finite-Time Blow-Up for the Strain Self-Amplification Model"
+        },
+        "status": {
+          "page_number": 8,
+          "box": {
+            "x": 0.1715,
+            "y": 0.1645,
+            "width": 0.0585,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.1715,
+              "y": 0.1645,
+              "width": 0.0585,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "proved"
+        },
+        "year_formulated": {
+          "page_number": 8,
+          "box": {
+            "x": 0.6656,
+            "y": 0.4732,
+            "width": 0.0422,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.6656,
+              "y": 0.4732,
+              "width": 0.0422,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "2021"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "de-kolmogorov-obukhov-energy-cascade",
+    "name": "Kolmogorov-Obukhov Theory of Turbulent Energy Cascade",
+    "aliases": [
+      "K41 theory",
+      "Turbulent energy cascade"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "classical",
+    "primary_field": "Differential Equations & Dynamical Systems",
+    "subfields": [
+      "Fluid Mechanics",
+      "Turbulence",
+      "Mathematical Physics",
+      "math.AP"
+    ],
+    "msc2020_codes": [
+      "76F02",
+      "76D05",
+      "35Q30"
+    ],
+    "statement_summary": "Provides a scaling law for the transfer of kinetic energy to shorter length scales (higher Fourier modes) in the inertial range of incompressible turbulence, and suggests that turbulence exhibits no preferred vorticity direction at the smallest scales.",
+    "originators": [
+      "A. N. Kolmogorov",
+      "A. Obukhov"
+    ],
+    "year_formulated": 1941,
+    "resolution_details": "Foundational physical framework for turbulence cited in connection with Constantin-Fefferman and locally anisotropic vorticity direction regularity criteria.",
+    "related_entries": [
+      "Constantin-Fefferman Vorticity Direction Criterion",
+      "Miller Locally Anisotropic Vorticity Regularity Criterion"
+    ],
+    "source_paper_id": "2111.00040",
+    "source_paper_url": "https://arxiv.org/abs/2111.00040",
+    "primary_references": [
+      {
+        "citation_text": "[22] A. Kolmogorov, The local structure of turbulence in incompressible viscous fluid for very large Reynold's numbers, C. R. (Doklady) Acad. Sci. URSS (N.S.) 30 (1941), 301\u2013305. MR0004146",
+        "authors": "A. Kolmogorov",
+        "year": 1941,
+        "title": "The local structure of turbulence in incompressible viscous fluid for very large Reynold's numbers",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "[38] A. Obukhov, On the energy distribution in the spectrum of a turbulent flow, C. R. (Doklady) Acad. Sci. URSS (N.S.) 32 (1941), 19\u201321. MR0005852",
+        "authors": "A. Obukhov",
+        "year": 1941,
+        "title": "On the energy distribution in the spectrum of a turbulent flow",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "2111.00040",
+      "arxiv": "2111.00040",
+      "file_path": "/home/peter/mathdb/data/downloads/2111.00040/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1823,
+        "width": 0.7701,
+        "height": 0.09
+      },
+      "rects": [
+        {
+          "x": 0.6527,
+          "y": 0.1823,
+          "width": 0.2317,
+          "height": 0.0174
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2003,
+          "width": 0.7701,
+          "height": 0.0176
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2176,
+          "width": 0.77,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2364,
+          "width": 0.77,
+          "height": 0.0173
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2536,
+          "width": 0.2256,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "This feature of turbulence is also expressed in the Kolmogorov-Obhukov theory of turbulent energy cascade, which not only gives a scaling law for the transfer of energy to shorter length scales (and equivalently higher order Fourier modes), but also suggests that turbulence must be anisotropic at the smallest length scales in the inertial range [22, 38].",
+      "fields": {
+        "name": {
+          "page_number": 7,
+          "box": {
+            "x": 0.2892,
+            "y": 0.2003,
+            "width": 0.4672,
+            "height": 0.0176
+          },
+          "rects": [
+            {
+              "x": 0.2892,
+              "y": 0.2003,
+              "width": 0.4672,
+              "height": 0.0176
+            }
+          ],
+          "target_text": "Kolmogorov-Obukhov Theory of Turbulent Energy Cascade"
+        },
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.4668,
+            "y": 0.2004,
+            "width": 0.0565,
+            "height": 0.0174
+          },
+          "rects": [
+            {
+              "x": 0.4668,
+              "y": 0.2004,
+              "width": 0.0565,
+              "height": 0.0174
+            }
+          ],
+          "target_text": "theory"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2176,
+            "width": 0.77,
+            "height": 0.0719
+          },
+          "rects": [
+            {
+              "x": 0.1575,
+              "y": 0.2176,
+              "width": 0.5286,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7833,
+              "y": 0.2184,
+              "width": 0.0551,
+              "height": 0.0173
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2364,
+              "width": 0.1286,
+              "height": 0.0173
+            },
+            {
+              "x": 0.309,
+              "y": 0.2364,
+              "width": 0.1956,
+              "height": 0.0173
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2543,
+              "width": 0.162,
+              "height": 0.0173
+            },
+            {
+              "x": 0.5396,
+              "y": 0.2543,
+              "width": 0.1411,
+              "height": 0.0174
+            },
+            {
+              "x": 0.7931,
+              "y": 0.2543,
+              "width": 0.0913,
+              "height": 0.0173
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2723,
+              "width": 0.3047,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "Provides a scaling law for the transfer of kinetic energy to shorter length scales (higher Fourier modes) in the inertial range of incompressible turbulence, and suggests that turbulence exhibits no preferred vorticity direction at the smallest scales."
+        }
+      }
+    }
+  }
+]

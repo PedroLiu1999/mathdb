@@ -1,0 +1,16 @@
+# Downloaded papers and rendered PNGs (reproducible via paper_ids.txt / data/search/paper_registry.json)
+data/downloads/
+
+# Unverified raw curation backups
+curation_outputs/*.raw.json
+
+# Credentials & environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.DS_Store

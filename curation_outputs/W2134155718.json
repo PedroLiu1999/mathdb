@@ -1,0 +1,2018 @@
+[
+  {
+    "entry_id": "tp-seiberg-witten-monopole-equations",
+    "name": "Seiberg-Witten Monopole Equations",
+    "aliases": [
+      "Monopole Equations"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory",
+      "Differential Geometry"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "A system of nonlinear first-order elliptic PDEs on an oriented closed Riemannian four-manifold X equipped with a Spin^c structure (with rank-two positive and negative spinor bundles formally written S^+ \\otimes L and S^- \\otimes L), coupling a U(1) connection A (with curvature F = F^+ + F^-) and a section M of S^+ \\otimes L via F^+_{ij} = -(i/2) \\bar{M} \\Gamma_{ij} M and the Dirac equation \\sum_i \\Gamma^i D_i M = 0. The virtual real dimension of the moduli space of solutions up to gauge transformation is W = -(2\\chi + 3\\sigma)/4 + c_1(L)^2.",
+    "originators": [
+      "Edward Witten",
+      "Nathan Seiberg"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Derived from the infrared dual weakly coupled theory of abelian gauge fields coupled to monopoles in twisted N = 2 supersymmetric SU(2) Yang-Mills theory. The gauge group is the dual of the maximal torus of SU(2).",
+    "related_entries": [
+      "Seiberg-Witten Invariants",
+      "Donaldson Theory",
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Seiberg-Witten Electric-Magnetic Duality for N=2 Yang-Mills Theory",
+      "Existence of Spin^c Structures on Oriented Four-Manifolds"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "N. Seiberg and E. Witten, \"Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory,\" Nucl. Phys. B426 (1994) 19",
+        "authors": "N. Seiberg, E. Witten",
+        "year": 1994,
+        "title": "Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "N. Seiberg and E. Witten, \"Monopoles, Duality, And Chiral Symmetry Breaking In N = 2 Supersymmetric QCD,\" hep-th/9408099, to appear in Nucl. Phys. B.",
+        "authors": "N. Seiberg, E. Witten",
+        "year": 1994,
+        "title": "Monopoles, Duality, And Chiral Symmetry Breaking In N = 2 Supersymmetric QCD",
+        "doi_or_arxiv": "hep-th/9408099",
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Vafa and E. Witten, \"A Strong Coupling Test Of S-Duality,\" hep-th/9408074, to appear in Nucl. Phys. B.",
+        "authors": "C. Vafa, E. Witten",
+        "year": 1994,
+        "title": "A Strong Coupling Test Of S-Duality",
+        "doi_or_arxiv": "hep-th/9408074",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5026,
+        "width": 0.7712,
+        "height": 0.0689
+      },
+      "rects": [
+        {
+          "x": 0.3199,
+          "y": 0.5026,
+          "width": 0.0272,
+          "height": 0.0606
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5114,
+          "width": 0.7712,
+          "height": 0.0235
+        },
+        {
+          "x": 0.3405,
+          "y": 0.5215,
+          "width": 0.0121,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5407,
+          "width": 0.629,
+          "height": 0.0309
+        }
+      ],
+      "target_text": "In the second equation, P i \u0393 iDi is the Dirac operator D that maps sections of S + \u2297 L to sections of S \u2212 \u2297L. We will sometimes abbreviate the first as F + = (MM) +."
+    }
+  },
+  {
+    "entry_id": "tp-seiberg-witten-invariants",
+    "name": "Seiberg-Witten Invariants",
+    "aliases": [
+      "Monopole Invariants",
+      "n_x Invariants"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "For a closed oriented four-manifold X with b_2^+ > 1 and an integral class x = -c_1(L^2) \\in H^2(X, \\mathbb{Z}) congruent to w_2(X) mod 2 satisfying x^2 = 2\\chi + 3\\sigma (so the virtual dimension W = 0), the invariant n_x \\in \\mathbb{Z} is defined as the signed count of points in the zero-dimensional moduli space of solutions to the monopole equations (oriented by an orientation of H^1(X, \\mathbb{R}) \\oplus H^{2,+}(X, \\mathbb{R})). Replacing L by L^{-1} yields the symmetry n_{-x} = (-1)^\\Delta n_x where \\Delta = (\\chi + \\sigma)/4.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Metric-independent topological invariants for b_2^+ > 1 (using a nonzero self-dual harmonic two-form perturbation p for x = 0 to prevent reducible solutions). Only finitely many x have n_x \\neq 0.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations",
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+      "Wall-Crossing Formula for b_2^+ = 1 Monopole Invariants",
+      "Finiteness of Basic Classes and Non-Empty Monopole Moduli Spaces"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "S. Donaldson, \"The Orientation Of Yang-Mills Moduli Spaces And Four-Manifold Topology,\" J. Diff. Geom. 26 (1987) 397.",
+        "authors": "S. Donaldson",
+        "year": 1987,
+        "title": "The Orientation Of Yang-Mills Moduli Spaces And Four-Manifold Topology",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "S. Donaldson, \"Irrationality And The h-Cobordism Conjecture,\" J. Diff. Geom. 26 (1987) 141.",
+        "authors": "S. Donaldson",
+        "year": 1987,
+        "title": "Irrationality And The h-Cobordism Conjecture",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6771,
+        "width": 0.7713,
+        "height": 0.1283
+      },
+      "rects": [
+        {
+          "x": 0.3436,
+          "y": 0.6771,
+          "width": 0.5421,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7043,
+          "width": 0.7711,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7315,
+          "width": 0.2839,
+          "height": 0.0213
+        },
+        {
+          "x": 0.4881,
+          "y": 0.7448,
+          "width": 0.0347,
+          "height": 0.0606
+        },
+        {
+          "x": 0.4405,
+          "y": 0.7586,
+          "width": 0.119,
+          "height": 0.0213
+        },
+        {
+          "x": 0.4995,
+          "y": 0.7799,
+          "width": 0.0121,
+          "height": 0.0156
+        }
+      ],
+      "target_text": "With each such point, one can associate a sign \u01ebi,x = \u00b11 \u2013 the sign of the determinant of T as we discuss momentarily. Once this is done, define for each x obeying (2.6) an integer nx by nx = X i \u01ebi,x."
+    }
+  },
+  {
+    "entry_id": "tp-donaldson-theory",
+    "name": "Donaldson Theory",
+    "aliases": [
+      "Donaldson Invariants",
+      "SU(2) Donaldson Theory",
+      "Polynomial Invariants For Smooth Four-Manifolds"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory",
+      "Mathematical Physics"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "Smooth four-manifold invariants defined by integrating cohomology classes (associated to two-dimensional homology cycles \\Sigma_a via operators I(\\Sigma_a) of dimension two and a four-dimensional class operator O) over moduli spaces of SU(2) or SO(3) instantons. Equivalent to a twisted version of N = 2 supersymmetric Yang-Mills theory in four dimensions.",
+    "originators": [
+      "Simon Donaldson",
+      "Edward Witten"
+    ],
+    "year_formulated": 1988,
+    "resolution_details": "Reformulated via electric-magnetic duality as a dual abelian monopole theory in the infrared limit of twisted N = 2 supersymmetric Yang-Mills theory.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations",
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+      "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants",
+      "Instanton Floer Homology",
+      "Donaldson's Connected Sum Vanishing Theorem"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "S. Donaldson, \"Polynomial Invariants For Smooth Four-Manifolds,\" Topology, 29 (1990) 257.",
+        "authors": "S. Donaldson",
+        "year": 1990,
+        "title": "Polynomial Invariants For Smooth Four-Manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "E. Witten, \"Topological Quantum Field Theory,\" Commun. Math. Phys. 117 (1988) 353.",
+        "authors": "E. Witten",
+        "year": 1988,
+        "title": "Topological Quantum Field Theory",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      },
+      {
+        "citation_text": "E. Witten, \"Supersymmetric Yang-Mills Theory On A Four-Manifold,\" J. Math. Phys. 35 (1994) 5101.",
+        "authors": "E. Witten",
+        "year": 1994,
+        "title": "Supersymmetric Yang-Mills Theory On A Four-Manifold",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1254,
+        "width": 0.7715,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.1534,
+          "y": 0.1254,
+          "width": 0.7322,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1525,
+          "width": 0.7715,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1796,
+          "width": 0.0953,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "For some years now it has been known that Donaldson theory is equivalent to a quantum field theory, in fact, a twisted version of N = 2 supersymmetric Yang-Mills theory [1].",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.5601,
+            "y": 0.1254,
+            "width": 0.1608,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.5601,
+              "y": 0.1254,
+              "width": 0.1608,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "Donaldson Theory"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.6595,
+            "y": 0.1254,
+            "width": 0.0614,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.6595,
+              "y": 0.1254,
+              "width": 0.0614,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-witten-donaldson-seiberg-witten-formula",
+    "name": "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+    "aliases": [
+      "Donaldson-Seiberg-Witten Equivalence"
+    ],
+    "entry_type": "conjecture",
+    "status": "conditional",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory",
+      "Topological Quantum Field Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "For a four-manifold X of simple type with b_2^+ > 1, the SU(2) Donaldson generating function \\langle \\exp(\\sum_a \\alpha_a I(\\Sigma_a) + \\lambda O) \\rangle equals 2^{1 + (7\\chi+11\\sigma)/4} [\\exp(v^2/2 + 2\\lambda) \\sum_x n_x e^{v \\cdot x} + i^\\Delta \\exp(-v^2/2 - 2\\lambda) \\sum_x n_x e^{-iv \\cdot x}], where v = \\sum_a \\alpha_a [\\Sigma_a] and \\Delta = (\\chi+\\sigma)/4. A generalized formula (2.17) holds for SO(3) bundles with w_2(E) = z, introducing factors (-1)^{x' \\cdot z} and i^{\\Delta - z^2}.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Derived physically as a corollary of the Seiberg-Witten analysis of N = 2 supersymmetric Yang-Mills theory by evaluating the twisted theory as metric scale t \\to \\infty near the two vacua u = \\pm \\Lambda^2; the paper notes that direct mathematical proof of the relation to Donaldson theory may be difficult.",
+    "related_entries": [
+      "Seiberg-Witten Invariants",
+      "Donaldson Theory",
+      "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants",
+      "Simple Type Condition for Four-Manifolds",
+      "Seiberg-Witten Electric-Magnetic Duality for N=2 Yang-Mills Theory"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "N. Seiberg and E. Witten, \"Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory,\" Nucl. Phys. B426 (1994) 19",
+        "authors": "N. Seiberg, E. Witten",
+        "year": 1994,
+        "title": "Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "P. Kronheimer and T. Mrowka, \"Recurrence Relations And Asymptotics For Four-Manifold Invariants,\" Bull. Am. Math. Soc. 30 (1994) 215, \"Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants,\" preprint (1994).",
+        "authors": "P. Kronheimer, T. Mrowka",
+        "year": 1994,
+        "title": "Recurrence Relations And Asymptotics For Four-Manifold Invariants",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.431,
+        "width": 0.7712,
+        "height": 0.0473
+      },
+      "rects": [
+        {
+          "x": 0.1534,
+          "y": 0.431,
+          "width": 0.7322,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4581,
+          "width": 0.3567,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "As sketched in section five, this formula is a sort of corollary of the analysis of N = 2 supersymmetric Yang-Mills theory in [5]."
+    }
+  },
+  {
+    "entry_id": "tp-kronheimer-mrowka-structure-theorem",
+    "name": "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants",
+    "aliases": [
+      "Kronheimer-Mrowka Basic Classes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "For a four-manifold X of simple type, the generating function of Donaldson invariants is determined by a finite set of basic classes x \\in H^2(X, \\mathbb{Z}) congruent to w_2(X) modulo 2 with nonzero rational coefficients, matching the structure of Witten's formula (2.14) where the basic classes are those x with n_x \\neq 0.",
+    "originators": [
+      "Peter Kronheimer",
+      "Tomasz Mrowka"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved by Kronheimer and Mrowka (1994) using Donaldson theory; reproduced and given a new interpretation in terms of nonzero monopole invariants n_x in this paper.",
+    "related_entries": [
+      "Donaldson Theory",
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+      "Kronheimer-Mrowka Conjecture on Squares of Basic Classes",
+      "Finiteness of Basic Classes and Non-Empty Monopole Moduli Spaces",
+      "Simple Type Condition for Four-Manifolds"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "P. Kronheimer and T. Mrowka, \"Recurrence Relations And Asymptotics For Four-Manifold Invariants,\" Bull. Am. Math. Soc. 30 (1994) 215, \"Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants,\" preprint (1994).",
+        "authors": "P. Kronheimer, T. Mrowka",
+        "year": 1994,
+        "title": "Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4854,
+        "width": 0.7712,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.1858,
+          "y": 0.4854,
+          "width": 0.6998,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5105,
+          "width": 0.7712,
+          "height": 0.0329
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5396,
+          "width": 0.1122,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "The structure in (2.14) agrees with the general form proved by Kronheimer and Mrowka [7]. The classes x \u2208 H2 (X, Z) such that nx 6= 0 are the basic classes in their terminology.",
+      "fields": {
+        "status": {
+          "page_number": 11,
+          "box": {
+            "x": 0.647,
+            "y": 0.4854,
+            "width": 0.0634,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.647,
+              "y": 0.4854,
+              "width": 0.0634,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-kronheimer-mrowka-basic-classes-square-conjecture",
+    "name": "Kronheimer-Mrowka Conjecture on Squares of Basic Classes",
+    "aliases": [
+      "Basic Class Square Condition"
+    ],
+    "entry_type": "conjecture",
+    "status": "partially_resolved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "Every Kronheimer-Mrowka basic class x \\in H^2(X, \\mathbb{Z}) of a four-manifold X of simple type satisfies x^2 = 2\\chi + 3\\sigma.",
+    "originators": [
+      "Peter Kronheimer",
+      "Tomasz Mrowka"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Follows directly from the Seiberg-Witten formulation (2.6) because n_x is only defined for zero-dimensional monopole moduli spaces, which satisfy W = 0, i.e., x^2 = 2\\chi + 3\\sigma. Contingent on the equivalence between Donaldson and Seiberg-Witten theories.",
+    "related_entries": [
+      "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants",
+      "Seiberg-Witten Invariants",
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "P. Kronheimer and T. Mrowka, \"Recurrence Relations And Asymptotics For Four-Manifold Invariants,\" Bull. Am. Math. Soc. 30 (1994) 215, \"Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants,\" preprint (1994).",
+        "authors": "P. Kronheimer, T. Mrowka",
+        "year": 1994,
+        "title": "Recurrence Relations And Asymptotics For Four-Manifold Invariants",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5396,
+        "width": 0.7723,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.2358,
+          "y": 0.5396,
+          "width": 0.6499,
+          "height": 0.0213
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5647,
+          "width": 0.7723,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1144,
+          "y": 0.594,
+          "width": 0.5794,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "From the properties by which x and nx were defined, we have that x is congruent to w2(X) modulo 2 and that x 2 = 2\u03c7 + 3\u03c3. The first assertion is a result of Kronheimer and Mrowka and the second was conjectured by them."
+    }
+  },
+  {
+    "entry_id": "tp-simple-type-conjecture",
+    "name": "Simple Type Condition for Four-Manifolds",
+    "aliases": [
+      "Simple Type Conjecture"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "A four-manifold X is of simple type if the generating function of its SU(2) Donaldson invariants is annihilated by \\partial^2/\\partial\\lambda^2 - 4 (equivalently, the four-dimensional operator u is semi-simple with spectrum \\{\\pm \\Lambda^2\\}). All known simply-connected four-manifolds with b_2^+ > 1 have this property.",
+    "originators": [
+      "Peter Kronheimer",
+      "Tomasz Mrowka",
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "In the quantum field theory framework, dropping higher-dimension operators in the expansion near u = \\pm \\Lambda^2 yields a physics argument that all oriented four-manifolds with b_2^+ > 3 are of simple type; if higher monopole invariants (W > 0) contribute, u^2 - \\Lambda^4 = 0 would be replaced by (u^2 - \\Lambda^4)^{s+1} = 0.",
+    "related_entries": [
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+      "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants",
+      "Seiberg-Witten Electric-Magnetic Duality for N=2 Yang-Mills Theory"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "P. Kronheimer and T. Mrowka, \"Recurrence Relations And Asymptotics For Four-Manifold Invariants,\" Bull. Am. Math. Soc. 30 (1994) 215, \"Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants,\" preprint (1994).",
+        "authors": "P. Kronheimer, T. Mrowka",
+        "year": 1994,
+        "title": "Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 11,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1737,
+        "width": 0.7714,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.1534,
+          "y": 0.1737,
+          "width": 0.7323,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1988,
+          "width": 0.7713,
+          "height": 0.0222
+        },
+        {
+          "x": 0.7824,
+          "y": 0.2083,
+          "width": 0.0143,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1144,
+          "y": 0.228,
+          "width": 0.1222,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "A four-manifold is said to be of simple type if the generating function in (2.13) is annihilated by \u2202 2/\u2202\u03bb2 \u2212 4; all known simply-connected four-manifolds with b + 2 > 1 have this property.",
+      "fields": {
+        "name": {
+          "page_number": 11,
+          "box": {
+            "x": 0.2658,
+            "y": 0.228,
+            "width": 0.3341,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.4086,
+              "y": 0.228,
+              "width": 0.1913,
+              "height": 0.0201
+            },
+            {
+              "x": 0.2658,
+              "y": 0.2552,
+              "width": 0.1186,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "Simple Type Condition for Four-Manifolds"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-seiberg-witten-wall-crossing",
+    "name": "Wall-Crossing Formula for b_2^+ = 1 Monopole Invariants",
+    "aliases": [
+      "Monopole Wall-Crossing"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "When b_2^+(X) = 1 (and b_1(X) = 0), a generic one-parameter family of metrics g_\\epsilon can cross a wall at \\epsilon = 0 where the self-dual subspace H^{2,+}(X, \\mathbb{R}) hits a lattice vector and an abelian instanton (A_0, M = 0) appears. Near \\epsilon = 0 the monopole equations reduce to c\\epsilon - \\bar{m}m = 0, so a unique gauge orbit of solutions exists on one side of the wall and none on the other, causing n_x to jump by \\pm 1.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Derived directly in Section 2 by perturbative analysis around the reducible solution A = A_0, M = 0 using the index-1 Dirac operator.",
+    "related_entries": [
+      "Seiberg-Witten Invariants",
+      "Seiberg-Witten Monopole Equations"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7775,
+        "width": 0.7712,
+        "height": 0.0851
+      },
+      "rects": [
+        {
+          "x": 0.2071,
+          "y": 0.7775,
+          "width": 0.6784,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8046,
+          "width": 0.7711,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8318,
+          "width": 0.6206,
+          "height": 0.0309
+        }
+      ],
+      "target_text": "Depending on the sign of c, there is a solution for m, uniquely determined up to gauge transformation, for \u01eb > 0 and no solution for \u01eb < 0, or vice-versa. Therefore nx jumps by \u00b11, depending on the sign of c, in passing through \u01eb = 0."
+    }
+  },
+  {
+    "entry_id": "tp-seiberg-witten-compactness",
+    "name": "Compactness of the Monopole Moduli Space",
+    "aliases": [
+      "Absence of Bubbling for Monopole Equations"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory",
+      "Geometric Analysis"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57",
+      "58J05"
+    ],
+    "statement_summary": "The Seiberg-Witten monopole equations are scale-invariant but admit no non-constant L^2 solutions on flat \\mathbb{R}^4 (or after dimensional reduction on \\mathbb{R}^n, 1 \\le n \\le 3). Consequently, there is no bubbling/shrinking-instanton phenomenon analogous to Uhlenbeck bubbling in SU(2) Donaldson theory, and the moduli space satisfies compactness.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Follows immediately from the Weitzenb\u00f6ck formula (3.1), which prevents fields or their derivatives from going to infinity.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations",
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Donaldson Theory"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "K. Uhlenbeck, \"Removable Singularities In Yang-Mills Fields,\" Commun. Math. Phys. 83 (1982) 11.",
+        "authors": "K. Uhlenbeck",
+        "year": 1982,
+        "title": "Removable Singularities In Yang-Mills Fields",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "C. H. Taubes, \"Self-Dual Yang-Mills Connections Over Non-Self-Dual 4-Manifolds,\" J. Diff. Geom. 19 (1982) 517.",
+        "authors": "C. H. Taubes",
+        "year": 1982,
+        "title": "Self-Dual Yang-Mills Connections Over Non-Self-Dual 4-Manifolds",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 8,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3925,
+        "width": 0.7713,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3925,
+          "width": 0.7712,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4176,
+          "width": 0.7713,
+          "height": 0.0224
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4449,
+          "width": 0.4349,
+          "height": 0.0222
+        }
+      ],
+      "target_text": "The monopole equations by contrast are scale invariant but (as follows immediately from the Weitzenbock formula) they have no non-constant L 2 solutions on flat R4 (or after dimensional reduction on flat Rn with 1 \u2264 n \u2264 3)."
+    }
+  },
+  {
+    "entry_id": "tp-monopole-weitzenbock-formula",
+    "name": "Weitzenb\u00f6ck Formula for the Monopole Equations",
+    "aliases": [
+      "Seiberg-Witten Weitzenb\u00f6ck Formula"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Differential Geometry",
+      "Geometric Analysis"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "53C21",
+      "58J50"
+    ],
+    "statement_summary": "For s = F^+ - \\bar{M}M and k = DM on a closed oriented Riemannian four-manifold (X, g) with scalar curvature R, \\int_X d^4x \\sqrt{g} (\\frac{1}{2}|s|^2 + |k|^2) = \\int_X d^4x \\sqrt{g} (\\frac{1}{2}|F^+|^2 + g^{ij} D_i \\bar{M}_A D_j M^A + \\frac{1}{2}|M|^4 + \\frac{1}{4} R |M|^2). The cross-term F_{AB} \\bar{M}^A M^B cancels identically. Under the perturbation by a self-dual harmonic two-form p, \\frac{1}{2}|M|^4 is replaced by F^+ \\wedge p + \\sum_{A,B} |\\frac{1}{2}(M_A\\bar{M}_B + M_B\\bar{M}_A) - p_{AB}|^2.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved in Section 3; used to derive vanishing theorems for positive and non-negative scalar curvature, finiteness of basic classes, and holomorphicity of solutions on K\u00e4hler manifolds.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations",
+      "Vanishing Theorem for Four-Manifolds of Positive Scalar Curvature",
+      "Finiteness of Basic Classes and Non-Empty Monopole Moduli Spaces",
+      "Compactness of the Monopole Moduli Space"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "C. Vafa and E. Witten, \"A Strong Coupling Test Of S-Duality,\" hep-th/9408074, to appear in Nucl. Phys. B.",
+        "authors": "C. Vafa, E. Witten",
+        "year": 1994,
+        "title": "A Strong Coupling Test Of S-Duality",
+        "doi_or_arxiv": "hep-th/9408074",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 14,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5472,
+        "width": 0.7712,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.8644,
+          "y": 0.5472,
+          "width": 0.0212,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5723,
+          "width": 0.7711,
+          "height": 0.0329
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6015,
+          "width": 0.648,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "A salient feature here is that a term FABMAMB, which appears in either |s| 2 or |k| 2 , cancels in the sum. This sharpens the implications of the formula, as we will see.",
+      "fields": {
+        "statement_summary": {
+          "page_number": 14,
+          "box": {
+            "x": 0.6089,
+            "y": 0.455,
+            "width": 0.0143,
+            "height": 0.0156
+          },
+          "rects": [
+            {
+              "x": 0.6089,
+              "y": 0.455,
+              "width": 0.0143,
+              "height": 0.0156
+            }
+          ],
+          "target_text": "For s = F^+ - \\bar{M}M and k = DM on a closed oriented Riemannian four-manifold (X, g) with scalar curvature R, \\int_X d^4x \\sqrt{g} (\\frac{1}{2}|s|^2 + |k|^2) = \\int_X d^4x \\sqrt{g} (\\frac{1}{2}|F^+|^2 + g^{ij} D_i \\bar{M}_A D_j M^A + \\frac{1}{2}|M|^4 + \\frac{1}{4} R |M|^2). The cross-term F_{AB} \\bar{M}^A M^B cancels identically. Under the perturbation by a self-dual harmonic two-form p, \\frac{1}{2}|M|^4 is replaced by F^+ \\wedge p + \\sum_{A,B} |\\frac{1}{2}(M_A\\bar{M}_B + M_B\\bar{M}_A) - p_{AB}|^2."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-positive-scalar-curvature-obstruction",
+    "name": "Vanishing Theorem for Four-Manifolds of Positive Scalar Curvature",
+    "aliases": [
+      "Positive Scalar Curvature Vanishing Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Riemannian Geometry",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "53C21"
+    ],
+    "statement_summary": "A closed oriented four-manifold X with b_2^+ > 0 and at least one nonzero Seiberg-Witten invariant n_x \\neq 0 does not admit a Riemannian metric of positive scalar curvature R > 0.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved in Section 3 directly from the Weitzenb\u00f6ck formula (3.1): R > 0 forces M = 0 and F^+ = 0, and after a generic small perturbation (preserving R > 0) there are no non-flat abelian instantons when b_2^+ > 0; flat connections (c_1(L) torsion) are eliminated by the harmonic two-form perturbation (2.12).",
+    "related_entries": [
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Seiberg-Witten Invariants",
+      "Classification of Four-Manifolds with Non-Negative Scalar Curvature and Non-Zero Invariants"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2009,
+        "width": 0.7713,
+        "height": 0.0473
+      },
+      "rects": [
+        {
+          "x": 0.4091,
+          "y": 0.2009,
+          "width": 0.4766,
+          "height": 0.0309
+        },
+        {
+          "x": 0.6989,
+          "y": 0.2083,
+          "width": 0.0143,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1144,
+          "y": 0.228,
+          "width": 0.5218,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Hence a four-manifold for which b + 2 > 0 and nx 6= 0 for some x does not admit a metric of positive scalar curvature."
+    }
+  },
+  {
+    "entry_id": "tp-non-negative-scalar-curvature-classification",
+    "name": "Classification of Four-Manifolds with Non-Negative Scalar Curvature and Non-Zero Invariants",
+    "aliases": [
+      "Non-Negative Scalar Curvature Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Riemannian Geometry",
+      "K\u00e4hler Geometry"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "53C21",
+      "53C55"
+    ],
+    "statement_summary": "If a closed oriented four-manifold X satisfies b_2^+ > 0, has some n_x \\neq 0, and admits a metric of non-negative scalar curvature R \\ge 0, then R = 0 identically, every basic class x lies in H^{2,-} modulo torsion (so x^2 < 0 if non-torsion), M is covariantly constant, and all self-dual harmonic two-forms p \\in H^{2,+} are covariantly constant, implying X is K\u00e4hler with b_2^+ = 1 or hyper-K\u00e4hler. In particular, K\u00e4hler manifolds with b_2^+ \\ge 3 admit no metric of R \\ge 0 except in the hyper-K\u00e4hler case.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved in Section 3 using the perturbed Weitzenb\u00f6ck formula (3.2).",
+    "related_entries": [
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Vanishing Theorem for Four-Manifolds of Positive Scalar Curvature",
+      "Determination of Seiberg-Witten Invariants of K\u00e4hler Manifolds"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "C. LeBrun, \"Scalar-Flat K\u00e4hler Metrics On Blown-Up Ruled Surfaces,\" J. Reine Angew Math. 420 (1991) 161.",
+        "authors": "C. LeBrun",
+        "year": 1991,
+        "title": "Scalar-Flat K\u00e4hler Metrics On Blown-Up Ruled Surfaces",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4184,
+        "width": 0.7712,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.1811,
+          "y": 0.4184,
+          "width": 0.7043,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4435,
+          "width": 0.7712,
+          "height": 0.0222
+        },
+        {
+          "x": 0.8303,
+          "y": 0.453,
+          "width": 0.0143,
+          "height": 0.0156
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4728,
+          "width": 0.1665,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "For M covariantly constant, (MM) + = p implies that p is covariantly constant also; but for all p \u2208 H2,+ to be covariantly constant implies that X is K\u00e4hler with b + 2 = 1 or is hyper-K\u00e4hler."
+    }
+  },
+  {
+    "entry_id": "tp-finiteness-of-basic-classes",
+    "name": "Finiteness of Basic Classes and Non-Empty Monopole Moduli Spaces",
+    "aliases": [
+      "Finiteness of Basic Classes"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory",
+      "Geometric Analysis"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "For any Riemannian metric on X, solutions of the monopole equations satisfy the a priori bound \\int_X d^4x \\sqrt{g} |F^+|^2 \\le \\frac{1}{16} \\int_X d^4x \\sqrt{g} R^2. Combined with c_1(L)^2 = (2\\chi + 3\\sigma)/4 (or > (2\\chi + 3\\sigma)/4 for higher-dimensional moduli spaces), both \\int |F^+|^2 and \\int |F^-|^2 are bounded. Therefore only finitely many basic classes exist, and for a generic metric only finitely many components of the monopole moduli space are non-empty.",
+    "originators": [
+      "Edward Witten",
+      "Peter Kronheimer",
+      "Tomasz Mrowka"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved in Section 3 via completing the square in the Weitzenb\u00f6ck formula (3.4)-(3.7); agrees with the finiteness of basic classes proved by Kronheimer and Mrowka.",
+    "related_entries": [
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Seiberg-Witten Invariants",
+      "Kronheimer-Mrowka Structure Theorem for Donaldson Invariants"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "P. Kronheimer and T. Mrowka, \"Recurrence Relations And Asymptotics For Four-Manifold Invariants,\" Bull. Am. Math. Soc. 30 (1994) 215, \"Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants,\" preprint (1994).",
+        "authors": "P. Kronheimer, T. Mrowka",
+        "year": 1994,
+        "title": "Embedded Surfaces And The Structure Of Donaldson's Polynomial Invariants",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 16,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2166,
+        "width": 0.7712,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.2166,
+          "width": 0.7649,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2437,
+          "width": 0.7712,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.271,
+          "width": 0.0553,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "For a given metric, there are only finitely many isomorphism classes of line bundles admitting connections with given bounds on both I + and I \u2212, so the set of basic classes is finite.",
+      "fields": {
+        "status": {
+          "page_number": 16,
+          "box": {
+            "x": 0.3024,
+            "y": 0.271,
+            "width": 0.0635,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.3024,
+              "y": 0.271,
+              "width": 0.0635,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "proved"
+        },
+        "resolution_details": {
+          "page_number": 16,
+          "box": {
+            "x": 0.2913,
+            "y": 0.2437,
+            "width": 0.5736,
+            "height": 0.0474
+          },
+          "rects": [
+            {
+              "x": 0.2913,
+              "y": 0.2437,
+              "width": 0.0447,
+              "height": 0.0201
+            },
+            {
+              "x": 0.5632,
+              "y": 0.2437,
+              "width": 0.3016,
+              "height": 0.0201
+            },
+            {
+              "x": 0.3024,
+              "y": 0.271,
+              "width": 0.3066,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "Proved in Section 3 via completing the square in the Weitzenb\u00f6ck formula (3.4)-(3.7); agrees with the finiteness of basic classes proved by Kronheimer and Mrowka."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-donaldson-connected-sum-vanishing",
+    "name": "Donaldson's Connected Sum Vanishing Theorem",
+    "aliases": [
+      "Connected Sum Vanishing Theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "57R57"
+    ],
+    "statement_summary": "The Donaldson invariants (and Seiberg-Witten invariants) vanish identically for any smooth connected sum X \\# Y of closed oriented four-manifolds X and Y that each have b_2^+ > 0.",
+    "originators": [
+      "Simon Donaldson"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "Reproved directly from the monopole equations in Section 2 by stretching a neck S^3 \\times I to length t \\to \\infty: positive scalar curvature on S^3 forces solutions to vanish in the neck, inducing a free U(1) action on the moduli space (with no fixed points for generic metrics since b_2^+ > 0 on both sides), forcing zero-dimensional and higher invariants to vanish.",
+    "related_entries": [
+      "Donaldson Theory",
+      "Seiberg-Witten Invariants",
+      "Indecomposability of Algebraic Surfaces"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "S. Donaldson, \"Polynomial Invariants For Smooth Four-Manifolds,\" Topology, 29 (1990) 257.",
+        "authors": "S. Donaldson",
+        "year": 1990,
+        "title": "Polynomial Invariants For Smooth Four-Manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7775,
+        "width": 0.7714,
+        "height": 0.0744
+      },
+      "rects": [
+        {
+          "x": 0.4908,
+          "y": 0.7775,
+          "width": 0.3947,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8046,
+          "width": 0.7714,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8318,
+          "width": 0.5824,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "A zero dimensional moduli space with a free U(1) action is empty, so the basic invariants would be zero for such connected sums. (A free U(1) action also leads to vanishing of the higher invariants.)",
+      "fields": {
+        "name": {
+          "page_number": 13,
+          "box": {
+            "x": 0.3123,
+            "y": 0.4515,
+            "width": 0.2889,
+            "height": 0.0473
+          },
+          "rects": [
+            {
+              "x": 0.4148,
+              "y": 0.4515,
+              "width": 0.1864,
+              "height": 0.0201
+            },
+            {
+              "x": 0.3123,
+              "y": 0.4786,
+              "width": 0.1328,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "Donaldson's Connected Sum Vanishing Theorem"
+        },
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2367,
+            "y": 0.5057,
+            "width": 0.0759,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.2367,
+              "y": 0.5057,
+              "width": 0.0759,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.333,
+            "y": 0.5057,
+            "width": 0.0635,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.333,
+              "y": 0.5057,
+              "width": 0.0635,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-indecomposability-of-algebraic-surfaces",
+    "name": "Indecomposability of Algebraic Surfaces",
+    "aliases": [
+      "Smooth Indecomposability of Algebraic Surfaces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Algebraic Surfaces",
+      "K\u00e4hler Geometry"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "14J25"
+    ],
+    "statement_summary": "A complex algebraic surface (with b_2^+ > 1) does not admit a smooth connected sum decomposition X \\# Y in which both summands X and Y satisfy b_2^+ > 0.",
+    "originators": [
+      "Simon Donaldson",
+      "Edward Witten"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "Follows directly from the monopole equations, independent of the equivalence to Donaldson theory, by combining the connected sum vanishing theorem with the non-vanishing of Seiberg-Witten invariants on K\u00e4hler manifolds with b_2^+ > 1 (where \\pm K always occur with n_{\\pm K} = \\pm 1).",
+    "related_entries": [
+      "Donaldson's Connected Sum Vanishing Theorem",
+      "Determination of Seiberg-Witten Invariants of K\u00e4hler Manifolds"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "S. Donaldson, \"Polynomial Invariants For Smooth Four-Manifolds,\" Topology, 29 (1990) 257.",
+        "authors": "S. Donaldson",
+        "year": 1990,
+        "title": "Polynomial Invariants For Smooth Four-Manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 13,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8318,
+        "width": 0.7713,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.7056,
+          "y": 0.8318,
+          "width": 0.1801,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.859,
+          "width": 0.7713,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8862,
+          "width": 0.2414,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "Since we will see in section four that the invariants are non-zero for K\u00a8ahler manifolds (analogous to another basic result of Donaldson)",
+      "fields": {
+        "entry_type": {
+          "page_number": 13,
+          "box": {
+            "x": 0.2367,
+            "y": 0.5057,
+            "width": 0.0759,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.2367,
+              "y": 0.5057,
+              "width": 0.0759,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 13,
+          "box": {
+            "x": 0.333,
+            "y": 0.5057,
+            "width": 0.0635,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.333,
+              "y": 0.5057,
+              "width": 0.0635,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-seiberg-witten-invariants-of-kahler-manifolds",
+    "name": "Determination of Seiberg-Witten Invariants of K\u00e4hler Manifolds",
+    "aliases": [
+      "Monopole Invariants of K\u00e4hler Surfaces"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "K\u00e4hler Geometry",
+      "Algebraic Surfaces"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "53C55",
+      "14J25"
+    ],
+    "statement_summary": "On a compact K\u00e4hler surface X with b_2^+ > 1 (i.e., H^{2,0}(X) \\neq 0), perturbing the monopole equations by a nonzero holomorphic two-form \\eta \\in H^0(X, K) forces F^{0,2} = F^{2,0} = 0 and \\alpha\\beta = \\eta. Basic classes are therefore of type (1,1), of the form x = -2c_1(L) = -\\sum_i (2s_i - r_i)[C_i] with 0 \\le s_i \\le r_i (where c_1(K) = \\sum_i r_i [C_i] is the divisor of \\eta) and x^2 = c_1(K)^2. Each factorization \\eta = \\alpha\\beta contributes (-1)^{\\dim H^0(X, R)} (for J < 0, with 0 \\to \\mathcal{O} \\xrightarrow{\\alpha} K^{1/2}\\otimes L \\to R \\to 0) or (-1)^{\\Delta + \\dim H^0(X, \\tilde{R})} (for J > 0) to n_x. Higher-dimensional invariants vanish.",
+    "originators": [
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Proved completely in Section 4, removing earlier assumptions on the canonical divisor being a union of disjoint smooth curves of multiplicity 1.",
+    "related_entries": [
+      "Seiberg-Witten Invariants",
+      "Weitzenb\u00f6ck Formula for the Monopole Equations",
+      "Diffeomorphism Invariance of the Canonical Class of Minimal Surfaces of General Type",
+      "Indecomposability of Algebraic Surfaces"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "E. Witten, \"Supersymmetric Yang-Mills Theory On A Four-Manifold,\" J. Math. Phys. 35 (1994) 5101.",
+        "authors": "E. Witten",
+        "year": 1994,
+        "title": "Supersymmetric Yang-Mills Theory On A Four-Manifold",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 21,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3448,
+        "width": 0.7714,
+        "height": 0.1391
+      },
+      "rects": [
+        {
+          "x": 0.1534,
+          "y": 0.3448,
+          "width": 0.126,
+          "height": 0.0201
+        },
+        {
+          "x": 0.8291,
+          "y": 0.3719,
+          "width": 0.0565,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4095,
+          "width": 0.7714,
+          "height": 0.0309
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4345,
+          "width": 0.5453,
+          "height": 0.0222
+        },
+        {
+          "x": 0.7289,
+          "y": 0.4366,
+          "width": 0.1568,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4617,
+          "width": 0.4324,
+          "height": 0.0222
+        }
+      ],
+      "target_text": "The condition \u03b1\u03b2 = \u03b7 (4.16) gives our final criterion for determining the basic classes: they are of the form x = \u22122c1(L) where, for any choice of \u03b7 \u2208 H0 (X, K), one has a factorization \u03b7 = \u03b1\u03b2 with holomorphic sections \u03b1 and \u03b2 of K1/2 \u2297 L \u00b11 , and x 2 = c1(K) 2 ."
+    }
+  },
+  {
+    "entry_id": "tp-canonical-class-diffeomorphism-invariance",
+    "name": "Diffeomorphism Invariance of the Canonical Class of Minimal Surfaces of General Type",
+    "aliases": [
+      "Invariance of K up to Sign"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Algebraic Surfaces",
+      "K\u00e4hler Geometry"
+    ],
+    "msc2020_codes": [
+      "57K41",
+      "14J29"
+    ],
+    "statement_summary": "If X is a minimal complex algebraic surface of general type (with b_2^+ > 1), then the only Seiberg-Witten basic classes are x = \\pm c_1(K) (with n_{\\pm K} = \\pm 1), and consequently the canonical class K is a differentiable invariant of X up to sign.",
+    "originators": [
+      "Gang Tian",
+      "Shing-Tung Yau",
+      "Peter Kronheimer",
+      "Tomasz Mrowka",
+      "David Morrison",
+      "Robert Friedman",
+      "John Morgan"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Follows from the K\u00e4hler factorization criterion and Kodaira's Lemma 4 (1968): if K = \\mathcal{O}(C_1) \\otimes \\mathcal{O}(C_2) with nonzero effective divisors C_1, C_2, then C_1 \\cdot C_2 > 0, so x^2 = c_1(K)^2 forces one factor to be trivial and hence x = \\pm c_1(K).",
+    "related_entries": [
+      "Determination of Seiberg-Witten Invariants of K\u00e4hler Manifolds",
+      "Seiberg-Witten Invariants"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "K. Kodaira, \"Pluricanonical Systems On Algebraic Surfaces Of General Type,\" J. Math. Soc. Japan 20 (1968) 170.",
+        "authors": "K. Kodaira",
+        "year": 1968,
+        "title": "Pluricanonical Systems On Algebraic Surfaces Of General Type",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 22,
+      "box": {
+        "x": 0.1144,
+        "y": 0.8046,
+        "width": 0.7712,
+        "height": 0.0392
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.8046,
+          "width": 0.7712,
+          "height": 0.0186
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8252,
+          "width": 0.2858,
+          "height": 0.0186
+        }
+      ],
+      "target_text": "if X is a minimal surface of general type, then the only basic classes are \u00b1K (so that K is a differentiable invariant up to sign).",
+      "fields": {
+        "entry_type": {
+          "page_number": 22,
+          "box": {
+            "x": 0.7384,
+            "y": 0.1193,
+            "width": 0.0759,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.7384,
+              "y": 0.1193,
+              "width": 0.0759,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-seiberg-witten-duality",
+    "name": "Seiberg-Witten Electric-Magnetic Duality for N=2 Yang-Mills Theory",
+    "aliases": [
+      "Seiberg-Witten Curve",
+      "Infrared Duality of N=2 SU(2) Gauge Theory"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Mathematical Physics",
+      "Gauge Theory",
+      "Four-Manifold Topology"
+    ],
+    "msc2020_codes": [
+      "81T13",
+      "81T60",
+      "57R57"
+    ],
+    "statement_summary": "The quantum moduli space (u-plane) of vacua of N = 2 supersymmetric SU(2) Yang-Mills theory on \\mathbb{R}^4 parametrizes the family of elliptic curves y^2 = (x^2 - \\Lambda^4)(x - u), the modular curve of \\Gamma(2). Full SU(2) gauge symmetry is never restored quantum mechanically; instead, the curve degenerates at u = \\infty (asymptotically free SU(2)) and at u = \\pm \\Lambda^2, where a magnetic monopole or dyon becomes massless and the infrared physics is weakly coupled in terms of a dual U(1) gauge field and the monopole/dyon.",
+    "originators": [
+      "Nathan Seiberg",
+      "Edward Witten"
+    ],
+    "year_formulated": 1994,
+    "resolution_details": "Topological twisting of the macroscopic theory near u = \\pm \\Lambda^2 produces the monopole equations, explaining the relation between Donaldson theory and Seiberg-Witten invariants.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations",
+      "Donaldson Theory",
+      "Witten's Formula Relating Donaldson and Seiberg-Witten Invariants",
+      "Simple Type Condition for Four-Manifolds"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "N. Seiberg and E. Witten, \"Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory,\" Nucl. Phys. B426 (1994) 19",
+        "authors": "N. Seiberg, E. Witten",
+        "year": 1994,
+        "title": "Electric-Magnetic Duality, Monopole Condensation, And Confinement In N = 2 Supersymmetric Yang-Mills Theory",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "C. Montonen and D. Olive, Phys. Lett. B72 (1977) 117; P. Goddard, J. Nuyts, and D. Olive, Nucl. Phys. B125 (1977) 1.",
+        "authors": "C. Montonen, D. Olive, P. Goddard, J. Nuyts",
+        "year": 1977,
+        "title": null,
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "P. Argyres and A. Faraggi, \"The Vacuum Structure And Spectrum Of N = 2 Supersymmetric SU(N) Gauge Theory,\" hep-th/9411057.",
+        "authors": "P. Argyres, A. Faraggi",
+        "year": 1994,
+        "title": "The Vacuum Structure And Spectrum Of N = 2 Supersymmetric SU(N) Gauge Theory",
+        "doi_or_arxiv": "hep-th/9411057",
+        "role": "related"
+      },
+      {
+        "citation_text": "A. Klemm, W. Lerche, S. Yankielowicz, and S. Theisen, \"Simple Singularities and N = 2 Supersymmetric Yang-Mills Theory,\" hep-th/9411048.",
+        "authors": "A. Klemm, W. Lerche, S. Yankielowicz, S. Theisen",
+        "year": 1994,
+        "title": "Simple Singularities and N = 2 Supersymmetric Yang-Mills Theory",
+        "doi_or_arxiv": "hep-th/9411048",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 26,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2831,
+        "width": 0.7712,
+        "height": 0.0473
+      },
+      "rects": [
+        {
+          "x": 0.1534,
+          "y": 0.2831,
+          "width": 0.7322,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3082,
+          "width": 0.6313,
+          "height": 0.0222
+        }
+      ],
+      "target_text": "Quantum mechanically, as explained in [5], the u plane turns out to parametrize a family of elliptic curves, 12 in fact, the modular curve of the group \u0393(2).",
+      "fields": {
+        "entry_type": {
+          "page_number": 26,
+          "box": {
+            "x": 0.4789,
+            "y": 0.0922,
+            "width": 0.0614,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.4789,
+              "y": 0.0922,
+              "width": 0.0614,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-instanton-floer-homology",
+    "name": "Instanton Floer Homology",
+    "aliases": [
+      "Floer's Instanton Invariant for 3-Manifolds"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Three-Manifold Topology",
+      "Four-Manifold Topology",
+      "Gauge Theory"
+    ],
+    "msc2020_codes": [
+      "57K31",
+      "57R58"
+    ],
+    "statement_summary": "A three-manifold invariant introduced by Floer that realizes the technique of cutting a four-manifold and summing over physical states in the context of Donaldson gauge theory.",
+    "originators": [
+      "Andreas Floer"
+    ],
+    "year_formulated": null,
+    "resolution_details": "Extensively developed by mathematicians for computing Donaldson invariants via cutting and gluing.",
+    "related_entries": [
+      "Donaldson Theory"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "A. Floer, \"An Instanton Invariant For 3-Manifolds,\" Commun. Math. Phys. 118 215.",
+        "authors": "A. Floer",
+        "year": null,
+        "title": "An Instanton Invariant For 3-Manifolds",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.234,
+        "width": 0.7712,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.7606,
+          "y": 0.234,
+          "width": 0.1249,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2612,
+          "width": 0.7712,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2884,
+          "width": 0.3087,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "In the context of Donaldson theory, such methods have been extensively developed by mathematicians, starting with the work of Floer [3].",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.2348,
+            "y": 0.2612,
+            "width": 0.0653,
+            "height": 0.0201
+          },
+          "rects": [
+            {
+              "x": 0.2348,
+              "y": 0.2612,
+              "width": 0.0653,
+              "height": 0.0201
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "tp-spinc-existence-theorem",
+    "name": "Existence of Spin^c Structures on Oriented Four-Manifolds",
+    "aliases": [
+      "Hirzebruch-Hopf Theorem on Spin^c Structures"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Topology & Geometry",
+    "subfields": [
+      "Four-Manifold Topology",
+      "Algebraic Topology"
+    ],
+    "msc2020_codes": [
+      "57R15",
+      "57K41"
+    ],
+    "statement_summary": "Every oriented closed four-manifold X admits a Spin^c structure, i.e., a choice of a rank-two complex vector bundle (formally written S^+ \\otimes L) whose projectivization is isomorphic to \\mathbb{P}S^+, enabling the definition of the Seiberg-Witten monopole equations even when w_2(X) \\neq 0.",
+    "originators": [
+      "Friedrich Hirzebruch",
+      "Heinz Hopf"
+    ],
+    "year_formulated": 1958,
+    "resolution_details": "Proved by Hirzebruch and Hopf (1958); used as the geometric foundation for formulating the monopole equations on arbitrary oriented four-manifolds.",
+    "related_entries": [
+      "Seiberg-Witten Monopole Equations"
+    ],
+    "source_paper_id": "W2134155718",
+    "source_paper_url": "https://openalex.org/W2134155718",
+    "primary_references": [
+      {
+        "citation_text": "F. Hirzebruch and H. Hopf, \"Felder von Flachenelementen in 4-dimensionalen Mannigfaltigkeiten,\" Math. Annalen 136 (1958) 156.",
+        "authors": "F. Hirzebruch, H. Hopf",
+        "year": 1958,
+        "title": "Felder von Flachenelementen in 4-dimensionalen Mannigfaltigkeiten",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "W2134155718",
+      "openalex": "W2134155718",
+      "file_path": "/home/peter/mathdb/data/downloads/W2134155718/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6893,
+        "width": 0.7712,
+        "height": 0.0745
+      },
+      "rects": [
+        {
+          "x": 0.4663,
+          "y": 0.6893,
+          "width": 0.4192,
+          "height": 0.0226
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7165,
+          "width": 0.771,
+          "height": 0.0201
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7437,
+          "width": 0.6017,
+          "height": 0.0201
+        }
+      ],
+      "target_text": "A Spinc structure (which exists on any oriented four-manifold [14]) can be described as a choice of a rank two complex vector bundle, which we write as S + \u2297 L, whose projectivization is isomorphic to PS +."
+    }
+  }
+]

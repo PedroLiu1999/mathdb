@@ -1,0 +1,1431 @@
+{
+  "meta": {
+    "count": 120,
+    "db_response_time_ms": 192,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (Hadwiger conjecture graph minors survey) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (Hadwiger conjecture graph minors survey) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Hadwiger conjecture graph minors survey",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Hadwiger conjecture graph minors survey,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2108906300",
+      "doi": "https://doi.org/10.1007/s00222-009-0175-9",
+      "display_name": "On the role of convexity in isoperimetry, spectral gap and concentration",
+      "publication_year": 2009,
+      "cited_by_count": 290,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/0712.4092",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1007/s00222-009-0175-9",
+        "doi": "https://doi.org/10.1007/s00222-009-0175-9",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s00222-009-0175-9",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S98347115",
+          "display_name": "Inventiones mathematicae",
+          "issn_l": "0020-9910",
+          "issn": [
+            "0020-9910",
+            "1432-1297"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Inventiones mathematicae",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2108906300",
+        "doi": "https://doi.org/10.1007/s00222-009-0175-9",
+        "mag": "2108906300",
+        "arxiv": "https://arxiv.org/abs/0712.4092"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5052187675",
+            "display_name": "Emanuel Milman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1327-5137",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1327-5137"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40036882",
+              "display_name": "Institute for Advanced Study",
+              "ror": "https://ror.org/00f809463",
+              "country_code": "US",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I40036882"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Emanuel Milman",
+          "raw_affiliation_strings": [
+            "School of Mathematics, Institute for Advanced Study, Einstein Drive, Simonyi Hall, Princeton, NJ, 08540, USA",
+            "Institute for Advanced Study"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics, Institute for Advanced Study, Einstein Drive, Simonyi Hall, Princeton, NJ, 08540, USA",
+              "institution_ids": [
+                "https://openalex.org/I40036882"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institute for Advanced Study",
+              "institution_ids": [
+                "https://openalex.org/I40036882"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1974450118",
+      "doi": "https://doi.org/10.1016/s0723-0869(01)80025-6",
+      "display_name": "The geometry of Minkowski spaces \u2014 A survey. Part I",
+      "publication_year": 2001,
+      "cited_by_count": 270,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://doi.org/10.1016/s0723-0869(01)80025-6",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/s0723-0869(01)80025-6",
+        "doi": "https://doi.org/10.1016/s0723-0869(01)80025-6",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/s0723-0869(01)80025-6",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S117734409",
+          "display_name": "Expositiones Mathematicae",
+          "issn_l": "0723-0869",
+          "issn": [
+            "0723-0869",
+            "1878-0792"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Expositiones Mathematicae",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1974450118",
+        "doi": "https://doi.org/10.1016/s0723-0869(01)80025-6",
+        "mag": "1974450118",
+        "arxiv": "https://arxiv.org/abs/0708.2900"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5040806028",
+            "display_name": "Horst Martini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1726-4163",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1726-4163"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2610724",
+              "display_name": "Chemnitz University of Technology",
+              "ror": "https://ror.org/00a208s56",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2610724"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Horst Martini",
+          "raw_affiliation_strings": [
+            "Fakult\u00e4t f\u00fcr Mathematik, Technische Universit\u00e4t Chemnitz, 01097 Chemnitz, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Fakult\u00e4t f\u00fcr Mathematik, Technische Universit\u00e4t Chemnitz, 01097 Chemnitz, Germany",
+              "institution_ids": [
+                "https://openalex.org/I2610724"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5050925265",
+            "display_name": "Konrad J. Swanepoel",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1668-887X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1668-887X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I69552723",
+              "display_name": "University of Pretoria",
+              "ror": "https://ror.org/00g0p6g84",
+              "country_code": "ZA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I69552723"
+              ]
+            }
+          ],
+          "countries": [
+            "ZA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Konrad J. Swanepoel",
+          "raw_affiliation_strings": [
+            "Department of Mathematics and Applied Mathematics, University of Pretoria, Pretoria 0002, South Africa"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics and Applied Mathematics, University of Pretoria, Pretoria 0002, South Africa",
+              "institution_ids": [
+                "https://openalex.org/I69552723"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Gunter Wei\u00df",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I78650965",
+              "display_name": "Technische Universit\u00e4t Dresden",
+              "ror": "https://ror.org/042aqky30",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78650965"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gunter Wei\u00df",
+          "raw_affiliation_strings": [
+            "Institut f\u00fcr Geometrie, Technische Universit\u00e4t Dresden, 01062 Dresden, Germany"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institut f\u00fcr Geometrie, Technische Universit\u00e4t Dresden, 01062 Dresden, Germany",
+              "institution_ids": [
+                "https://openalex.org/I78650965"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2159185405",
+      "doi": "https://doi.org/10.1090/s0002-9904-1970-12601-5",
+      "display_name": "Polytopes, graphs, and complexes",
+      "publication_year": 1970,
+      "cited_by_count": 201,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/1970-76-06/S0002-9904-1970-12601-5/S0002-9904-1970-12601-5.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.1090/s0002-9904-1970-12601-5",
+        "doi": "https://doi.org/10.1090/s0002-9904-1970-12601-5",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/s0002-9904-1970-12601-5",
+        "pdf_url": "https://www.ams.org/bull/1970-76-06/S0002-9904-1970-12601-5/S0002-9904-1970-12601-5.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2159185405",
+        "doi": "https://doi.org/10.1090/s0002-9904-1970-12601-5",
+        "mag": "2159185405"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5115588857",
+            "display_name": "Branko Gr\u00fcnbaum",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Branko Gr\u00fcnbaum",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1549028910",
+      "doi": "https://doi.org/10.1016/j.aim.2009.10.018",
+      "display_name": "Every minor-closed property of sparse graphs is testable",
+      "publication_year": 2008,
+      "cited_by_count": 135,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://www.sciencedirect.com/science/article/pii/S0001870809003466/pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/j.aim.2009.10.018",
+        "doi": "https://doi.org/10.1016/j.aim.2009.10.018",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.aim.2009.10.018",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0001870809003466/pdf",
+        "source": {
+          "id": "https://openalex.org/S122441808",
+          "display_name": "Advances in Mathematics",
+          "issn_l": "0001-8708",
+          "issn": [
+            "0001-8708",
+            "1090-2082"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advances in Mathematics",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1549028910",
+        "doi": "https://doi.org/10.1016/j.aim.2009.10.018",
+        "mag": "1549028910",
+        "arxiv": "https://arxiv.org/abs/0801.2797"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5059311017",
+            "display_name": "Ita\u00ef Benjamini",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I53964585",
+              "display_name": "Weizmann Institute of Science",
+              "ror": "https://ror.org/0316ej306",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I53964585"
+              ]
+            }
+          ],
+          "countries": [
+            "IL",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Itai Benjamini",
+          "raw_affiliation_strings": [
+            "Microsoft Research, United States",
+            "The Weizmann Institute, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research, United States",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The Weizmann Institute, Israel",
+              "institution_ids": [
+                "https://openalex.org/I53964585"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5056555920",
+            "display_name": "Oded Schramm",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Oded Schramm",
+          "raw_affiliation_strings": [
+            "Microsoft Research, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Research, United States",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Asaf Shapira",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I130701444",
+              "display_name": "Georgia Institute of Technology",
+              "ror": "https://ror.org/01zkghx44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I130701444"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Asaf Shapira",
+          "raw_affiliation_strings": [
+            "School of Mathematics and School of Computer Science, Georgia Institute of Technology, Atlanta, GA 30332, United States",
+            "School of Mathematics & School of Computer Science, Georgia Institute of Technology, Atlanta, GA 30332, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics and School of Computer Science, Georgia Institute of Technology, Atlanta, GA 30332, United States",
+              "institution_ids": [
+                "https://openalex.org/I130701444"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Mathematics & School of Computer Science, Georgia Institute of Technology, Atlanta, GA 30332, United States",
+              "institution_ids": [
+                "https://openalex.org/I130701444"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2700013436",
+      "doi": "https://doi.org/10.1090/bull/1653",
+      "display_name": "The discrete yet ubiquitous theorems of Carath\u00e9odory, Helly, Sperner, Tucker, and Tverberg",
+      "publication_year": 2019,
+      "cited_by_count": 122,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.ams.org/bull/2019-56-03/S0273-0979-2019-01653-X/S0273-0979-2019-01653-X.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/bull/1653",
+        "doi": "https://doi.org/10.1090/bull/1653",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1090/bull/1653",
+        "pdf_url": "https://www.ams.org/bull/2019-56-03/S0273-0979-2019-01653-X/S0273-0979-2019-01653-X.pdf",
+        "source": {
+          "id": "https://openalex.org/S71584477",
+          "display_name": "Bulletin of the American Mathematical Society",
+          "issn_l": "0002-9904",
+          "issn": [
+            "0002-9904",
+            "0273-0979",
+            "1088-9485",
+            "1936-881X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-d",
+            "jufo-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Bulletin of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2700013436",
+        "doi": "https://doi.org/10.1090/bull/1653",
+        "mag": "2700013436",
+        "arxiv": "https://arxiv.org/abs/1706.05975"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5055755657",
+            "display_name": "Jes\u00fas A. De Loera",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9556-1112",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9556-1112"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I84218800",
+              "display_name": "University of California, Davis",
+              "ror": "https://ror.org/05rrcem69",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I84218800"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jes\u00fas De Loera",
+          "raw_affiliation_strings": [
+            "University of California, Department of Mathematics, Davis, California 95616"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, Department of Mathematics, Davis, California 95616",
+              "institution_ids": [
+                "https://openalex.org/I84218800"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021289985",
+            "display_name": "Xavier Goaoc",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4331-7169",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4331-7169"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210121838",
+              "display_name": "Laboratoire Lorrain de Recherche en Informatique et ses Applications",
+              "ror": "https://ror.org/02vnf0c38",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I277688954",
+                "https://openalex.org/I4210107720",
+                "https://openalex.org/I4210121838",
+                "https://openalex.org/I4210159245",
+                "https://openalex.org/I90183372"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I90183372",
+              "display_name": "Universit\u00e9 de Lorraine",
+              "ror": "https://ror.org/04vfs2w97",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xavier Goaoc",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000 Nancy, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 de Lorraine, CNRS, Inria, LORIA, F-54000 Nancy, France",
+              "institution_ids": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I4210121838",
+                "https://openalex.org/I90183372"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101659185",
+            "display_name": "Fr\u00e9d\u00e9ric Meunier",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5331-2863",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5331-2863"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142631665",
+              "display_name": "\u00c9cole nationale des ponts et chauss\u00e9es",
+              "ror": "https://ror.org/02nwvxz07",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142631665",
+                "https://openalex.org/I4210145102"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210128309",
+              "display_name": "CERMICS",
+              "ror": "https://ror.org/03wct8w46",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I142631665",
+                "https://openalex.org/I4210128309",
+                "https://openalex.org/I4210145102"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405278519",
+              "display_name": "P\u00f4le de recherche et d'enseignement sup\u00e9rieur Universit\u00e9 Paris-Est",
+              "ror": "https://ror.org/005hkz789",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I4405278519"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fr\u00e9d\u00e9ric Meunier",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 Paris Est, CERMICS, ENPC, F-77454, Marne-la-Vall\u00e9e, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 Paris Est, CERMICS, ENPC, F-77454, Marne-la-Vall\u00e9e, France",
+              "institution_ids": [
+                "https://openalex.org/I142631665",
+                "https://openalex.org/I4210128309",
+                "https://openalex.org/I4405278519"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5051793571",
+            "display_name": "Nabil H. Mustafa",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1046-6157",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1046-6157"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2800365227",
+              "display_name": "Paris-Est Sup",
+              "ror": "https://ror.org/0268ecp52",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2800365227"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210152518",
+              "display_name": "Laboratoire d'Informatique Gaspard-Monge",
+              "ror": "https://ror.org/04t50yk91",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I142631665",
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I4210145102",
+                "https://openalex.org/I4210152518",
+                "https://openalex.org/I4210154111",
+                "https://openalex.org/I4210159245"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4387154752",
+              "display_name": "ESIEE Paris",
+              "ror": "https://ror.org/04x383a88",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I2801673036",
+                "https://openalex.org/I4210154111",
+                "https://openalex.org/I4387154752"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405278519",
+              "display_name": "P\u00f4le de recherche et d'enseignement sup\u00e9rieur Universit\u00e9 Paris-Est",
+              "ror": "https://ror.org/005hkz789",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I4405278519"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nabil Mustafa",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 Paris-Est, LIGM, Equipe A3SI, ESIEE Paris, Noisy le-Grand, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 Paris-Est, LIGM, Equipe A3SI, ESIEE Paris, Noisy le-Grand, France",
+              "institution_ids": [
+                "https://openalex.org/I2800365227",
+                "https://openalex.org/I4210152518",
+                "https://openalex.org/I4387154752",
+                "https://openalex.org/I4405278519"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4402307817",
+      "doi": "https://doi.org/10.1112/jlms.12984",
+      "display_name": "Valuative invariants for large classes of matroids",
+      "publication_year": 2024,
+      "cited_by_count": 90,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://doi.org/10.1112/jlms.12984",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1112/jlms.12984",
+        "doi": "https://doi.org/10.1112/jlms.12984",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1112/jlms.12984",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210207695",
+          "display_name": "Journal of the London Mathematical Society",
+          "issn_l": "0024-6107",
+          "issn": [
+            "0024-6107",
+            "1469-7750"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-d",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-2",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the London Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4402307817",
+        "doi": "https://doi.org/10.1112/jlms.12984",
+        "arxiv": "https://arxiv.org/abs/2208.04893"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062037243",
+            "display_name": "Luis Ferroni",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5181-7932",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5181-7932"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86987016",
+              "display_name": "KTH Royal Institute of Technology",
+              "ror": "https://ror.org/026vcq606",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86987016"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luis Ferroni",
+          "raw_affiliation_strings": [
+            "Department of Mathematics KTH Royal Institute of Technology Stockholm Sweden"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5181-7932",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics KTH Royal Institute of Technology Stockholm Sweden",
+              "institution_ids": [
+                "https://openalex.org/I86987016"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5014525588",
+            "display_name": "Benjamin Schr\u00f6ter",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3153-5211",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3153-5211"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86987016",
+              "display_name": "KTH Royal Institute of Technology",
+              "ror": "https://ror.org/026vcq606",
+              "country_code": "SE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86987016"
+              ]
+            }
+          ],
+          "countries": [
+            "SE"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Benjamin Schr\u00f6ter",
+          "raw_affiliation_strings": [
+            "Department of Mathematics KTH Royal Institute of Technology Stockholm Sweden"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3153-5211",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics KTH Royal Institute of Technology Stockholm Sweden",
+              "institution_ids": [
+                "https://openalex.org/I86987016"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3190183031",
+      "doi": "https://doi.org/10.1090/jams/1047",
+      "display_name": "Reducing linear Hadwiger\u2019s conjecture to coloring small graphs",
+      "publication_year": 2024,
+      "cited_by_count": 90,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/2108.01633",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1090/jams/1047",
+        "doi": "https://doi.org/10.1090/jams/1047",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1090/jams/1047",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S130224168",
+          "display_name": "Journal of the American Mathematical Society",
+          "issn_l": "0894-0347",
+          "issn": [
+            "0894-0347",
+            "1088-6834"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310315719",
+          "host_organization_name": "American Mathematical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315719"
+          ],
+          "host_organization_lineage_names": [
+            "American Mathematical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the American Mathematical Society",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W3190183031",
+        "doi": "https://doi.org/10.1090/jams/1047",
+        "mag": "3190183031",
+        "arxiv": "https://arxiv.org/abs/2108.01633"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5025962356",
+            "display_name": "Michelle Delcourt",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1176-8931",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1176-8931"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I530967",
+              "display_name": "Toronto Metropolitan University",
+              "ror": "https://ror.org/05g13zd79",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I530967"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michelle Delcourt",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Toronto Metropolitan University, Toronto, Ontario M5B 2K3, Canada",
+            "\"Ryerson University  \""
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Toronto Metropolitan University, Toronto, Ontario M5B 2K3, Canada",
+              "institution_ids": [
+                "https://openalex.org/I530967"
+              ]
+            },
+            {
+              "raw_affiliation_string": "\"Ryerson University  \"",
+              "institution_ids": [
+                "https://openalex.org/I530967"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5073051457",
+            "display_name": "Luke Postle",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5023-269X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5023-269X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151746483",
+              "display_name": "University of Waterloo",
+              "ror": "https://ror.org/01aff2v68",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I151746483"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Luke Postle",
+          "raw_affiliation_strings": [
+            "Combinatorics and Optimization Department, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada",
+            "University of WAterloo"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Combinatorics and Optimization Department, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada",
+              "institution_ids": [
+                "https://openalex.org/I151746483"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of WAterloo",
+              "institution_ids": [
+                "https://openalex.org/I151746483"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2729381355",
+      "doi": "https://doi.org/10.1016/j.jcta.2019.02.018",
+      "display_name": "The Colin de Verdi\u00e8re parameter, excluded minors, and the spectral radius",
+      "publication_year": 2019,
+      "cited_by_count": 78,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://doi.org/10.1016/j.jcta.2019.02.018",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1016/j.jcta.2019.02.018",
+        "doi": "https://doi.org/10.1016/j.jcta.2019.02.018",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.jcta.2019.02.018",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S128556326",
+          "display_name": "Journal of Combinatorial Theory, Series A",
+          "issn_l": "0097-3165",
+          "issn": [
+            "0097-3165",
+            "1096-0899"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Combinatorial Theory, Series A",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2729381355",
+        "doi": "https://doi.org/10.1016/j.jcta.2019.02.018",
+        "mag": "2729381355",
+        "arxiv": "https://arxiv.org/abs/1703.09732"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5054251227",
+            "display_name": "Michael Tait",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3695-6883",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3695-6883"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Tait",
+          "raw_affiliation_strings": [
+            "Department of Mathematical Sciences, Carnegie Mellon University, 5000 Forbes Avenue, Pittsburgh, PA 15213, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematical Sciences, Carnegie Mellon University, 5000 Forbes Avenue, Pittsburgh, PA 15213, USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

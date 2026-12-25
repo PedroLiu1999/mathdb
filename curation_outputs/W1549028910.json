@@ -1,0 +1,3078 @@
+[
+  {
+    "entry_id": "co-testability-minor-closed-properties",
+    "name": "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+    "aliases": [
+      "Theorem 1.1 (Benjamini\u2013Schramm\u2013Shapira, 2008)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Property Testing",
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "05C83",
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "For every finite graph H, the property of being H-minor free is testable in the bounded-degree graph model with query complexity independent of the graph size n. More generally, every minor-closed graph property (including planarity, outer-planarity, series-parallel, bounded genus, bounded tree-width, and knotless embeddability) is testable with constant query complexity depending only on \u03b5, d, and the property.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved by Benjamini, Schramm, and Shapira (2008) as a corollary of Theorem 1.2 (testability of monotone hyper-finite properties) and Proposition 3.2 (hyper-finiteness of H-minor-free graphs). Gives an explicit triply exponential upper bound 2^(2^(2^(poly(1/\u03b5)))) on the query complexity.",
+    "related_entries": [
+      "Robertson\u2013Seymour Graph-Minor Theorem",
+      "Testability of Monotone Hyper-Finite Graph Properties",
+      "Hyper-Finiteness of Bounded-Degree H-Minor-Free Graphs",
+      "Local Neighborhood Distinguishability of Planar Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Robertson and P. D. Seymour, Graph minors. XX. Wagner\u2019s Conjecture, J. Combin. Theory Ser. B 92 (2004), 325\u2013357.",
+        "authors": "N. Robertson and P. D. Seymour",
+        "year": 2004,
+        "title": "Graph minors. XX. Wagner's Conjecture",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-1",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7202,
+        "width": 0.7715,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7202,
+          "width": 0.7715,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7373,
+          "width": 0.5569,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 1.1 (Main Result). For every (finite) graph H, the property of being H-minor free is testable. More generally, every minor-closed graph property is testable.",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7209,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.7209,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-kuratowski-wagner-theorem",
+    "name": "Kuratowski\u2013Wagner Theorem",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Topological Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C10",
+      "05C83"
+    ],
+    "statement_summary": "A graph is planar if and only if it is K_5-minor free and K_{3,3}-minor free.",
+    "originators": [
+      "Kazimierz Kuratowski",
+      "Klaus Wagner"
+    ],
+    "year_formulated": 1937,
+    "resolution_details": "Classical forbidden-minor characterization of planarity, motivating the general question of finite forbidden-minor characterizations for other surfaces resolved by Robertson and Seymour (2004).",
+    "related_entries": [
+      "Robertson\u2013Seymour Graph-Minor Theorem",
+      "Local Neighborhood Distinguishability of Planar Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "K. Kuratowski, Sur le probl\u00e8me des courbes gauches en topologie, Fund. Math. 15: 271\u2013283.",
+        "authors": "K. Kuratowski",
+        "year": null,
+        "title": "Sur le probl\u00e8me des courbes gauches en topologie",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "K. Wagner, Uber eine eigenschaft der ebenen komplexe, Math. Ann. 114 (1937), 570\u2013590.",
+        "authors": "K. Wagner",
+        "year": 1937,
+        "title": "Uber eine eigenschaft der ebenen komplexe",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-2",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7965,
+        "width": 0.7713,
+        "height": 0.0529
+      },
+      "rects": [
+        {
+          "x": 0.142,
+          "y": 0.7965,
+          "width": 0.7431,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8137,
+          "width": 0.7713,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8306,
+          "width": 0.0899,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Perhaps the most well-known result in the area of graph minors is the Kuratowski-Wagner Theorem [28, 42], which states that a graph is planar if and only if it is K5-minor free and K3,3-minor free.",
+      "fields": {
+        "name": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7965,
+            "width": 0.7708,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7244,
+              "y": 0.7965,
+              "width": 0.1608,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.8137,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Kuratowski\u2013Wagner Theorem"
+        },
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.1144,
+            "y": 0.8137,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.8137,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 2,
+          "box": {
+            "x": 0.4012,
+            "y": 0.8137,
+            "width": 0.4844,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4012,
+              "y": 0.8137,
+              "width": 0.4844,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "A graph is planar if and only if it is K_5-minor free and K_{3,3}-minor free."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-robertson-seymour-graph-minor-theorem",
+    "name": "Robertson\u2013Seymour Graph-Minor Theorem",
+    "aliases": [
+      "Graph-Minor Theorem",
+      "Wagner's Conjecture"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Structural Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C83",
+      "05C10"
+    ],
+    "statement_summary": "For every minor-closed graph property P, there exists a finite family of graphs H_P such that a graph satisfies P if and only if it is H-minor free for all H in H_P.",
+    "originators": [
+      "Neil Robertson",
+      "Paul D. Seymour"
+    ],
+    "year_formulated": 2004,
+    "resolution_details": "Proved in Robertson and Seymour's Graph Minors XX (2004), settling Wagner's conjecture and in particular implying finite forbidden-minor characterizations for embeddability in any fixed surface. Also introduced tree-width as part of its proof.",
+    "related_entries": [
+      "Kuratowski\u2013Wagner Theorem",
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "One-Sided Error Testability of H-Minor-Free Graphs in O\u0303(\u221an) Queries"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Robertson and P. D. Seymour, Graph minors. XX. Wagner\u2019s Conjecture, J. Combin. Theory Ser. B 92 (2004), 325\u2013357.",
+        "authors": "N. Robertson and P. D. Seymour",
+        "year": 2004,
+        "title": "Graph minors. XX. Wagner's Conjecture",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "L. Lov\u00e1sz, Graph minor theory, Bull. Amer. Math. Soc. 43 (2006), no. 1, 75\u201386.",
+        "authors": "L. Lov\u00e1sz",
+        "year": 2006,
+        "title": "Graph minor theory",
+        "doi_or_arxiv": null,
+        "role": "survey"
+      }
+    ],
+    "provenance": {
+      "id": "prov-3",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 3,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2144,
+        "width": 0.7714,
+        "height": 0.08
+      },
+      "rects": [
+        {
+          "x": 0.391,
+          "y": 0.2144,
+          "width": 0.4948,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2315,
+          "width": 0.771,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2484,
+          "width": 0.7712,
+          "height": 0.0289
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2655,
+          "width": 0.2515,
+          "height": 0.0289
+        }
+      ],
+      "target_text": "In one of the deepest results in graph theory, Robertson and Seymour proved the so called Graph-Minor Theorem [34], which states that for every minor-closed graph property P, there is a finite family of graphs HP such that a graph satisfies P if and only if it is H-minor free for all H \u2208 HP.",
+      "fields": {
+        "entry_id": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2144,
+            "width": 0.7351,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7629,
+              "y": 0.2144,
+              "width": 0.0866,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2315,
+              "width": 0.0745,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3471,
+              "y": 0.2315,
+              "width": 0.1842,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "co-robertson-seymour-graph-minor-theorem"
+        },
+        "name": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2144,
+            "width": 0.7351,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7629,
+              "y": 0.2144,
+              "width": 0.0866,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2315,
+              "width": 0.0745,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3471,
+              "y": 0.2315,
+              "width": 0.1842,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Robertson\u2013Seymour Graph-Minor Theorem"
+        },
+        "entry_type": {
+          "page_number": 3,
+          "box": {
+            "x": 0.4554,
+            "y": 0.2315,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4554,
+              "y": 0.2315,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1877,
+            "y": 0.2315,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1877,
+              "y": 0.2315,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 3,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2315,
+            "width": 0.7712,
+            "height": 0.0628
+          },
+          "rects": [
+            {
+              "x": 0.7073,
+              "y": 0.2315,
+              "width": 0.178,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2484,
+              "width": 0.7712,
+              "height": 0.0289
+            },
+            {
+              "x": 0.1144,
+              "y": 0.2655,
+              "width": 0.2515,
+              "height": 0.0289
+            }
+          ],
+          "target_text": "For every minor-closed graph property P, there exists a finite family of graphs H_P such that a graph satisfies P if and only if it is H-minor free for all H in H_P."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-testability-monotone-hyper-finite-properties",
+    "name": "Testability of Monotone Hyper-Finite Graph Properties",
+    "aliases": [
+      "Theorem 1.2 (Benjamini\u2013Schramm\u2013Shapira, 2008)"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Property Testing",
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Every monotone hyper-finite graph property (where a collection of graphs is hyper-finite if for every \u03b4 > 0 there exists finite k(\u03b4) such that every graph can be broken into components of size at most k by removing \u03b4|V| edges) is testable in the bounded-degree model with constant query complexity.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved via the local neighborhood pseudometric criterion (Proposition 2.1), Lemma 3.1, and quantitative local distinguishability of hyper-finite graphs (Theorem 2.2).",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "Quantitative Local Distinguishability of Hyper-Finite Graphs",
+      "Local Neighborhood Pseudometric Criterion for Testability"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "G. Elek, A Regularity lemma for bounded degree graphs and its applications: parameter testing and infinite volume limits, arXiv:07112800, 2007.",
+        "authors": "G. Elek",
+        "year": 2007,
+        "title": "A Regularity lemma for bounded degree graphs and its applications: parameter testing and infinite volume limits",
+        "doi_or_arxiv": "arXiv:0711.2800",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-4",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3243,
+        "width": 0.5612,
+        "height": 0.0188
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.3243,
+          "width": 0.5612,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 1.2. Every monotone hyper-finite graph property is testable.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.325,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.325,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-property-testing-dense-graphs-theory",
+    "name": "Property Testing of Graphs (Bounded-Degree and Dense Models)",
+    "aliases": [
+      "Graph property testing"
+    ],
+    "entry_type": "theory",
+    "status": "foundational_framework",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Sublinear-Time Algorithms",
+      "Theoretical Computer Science",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68W20",
+      "05C85"
+    ],
+    "statement_summary": "A framework for randomized sublinear-time algorithms that distinguish with probability at least 2/3 whether a combinatorial structure satisfies a property P or is \u03b5-far from satisfying P. Initiated by Blum\u2013Luby\u2013Rubinfeld and Rubinfeld\u2013Sudan; for graphs, studied in the dense adjacency-matrix model (Goldreich\u2013Goldwasser\u2013Ron, 1998) and the bounded-degree adjacency-list model (Goldreich\u2013Ron, 2002).",
+    "originators": [
+      "Manuel Blum",
+      "Michael Luby",
+      "Ronitt Rubinfeld",
+      "Madhu Sudan",
+      "Oded Goldreich",
+      "Shafi Goldwasser",
+      "Dana Ron"
+    ],
+    "year_formulated": 1993,
+    "resolution_details": "Foundational framework in theoretical computer science and combinatorics; the paper gives the first general constant-time testability theorem for a natural family of properties in the bounded-degree model.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "Alon\u2013Shapira Testability of Hereditary Properties in Dense Graphs",
+      "Combinatorial Characterization of Testable Dense Graph Properties"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "M. Blum, M. Luby and R. Rubinfeld, Self-testing/correcting with applications to numerical problems, JCSS 47 (1993), 549\u2013595.",
+        "authors": "M. Blum, M. Luby and R. Rubinfeld",
+        "year": 1993,
+        "title": "Self-testing/correcting with applications to numerical problems",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "R. Rubinfeld and M. Sudan, Robust characterization of polynomials with applications to program testing, SIAM J. on Computing, 25 (1996), 252\u2013271.",
+        "authors": "R. Rubinfeld and M. Sudan",
+        "year": 1996,
+        "title": "Robust characterization of polynomials with applications to program testing",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "O. Goldreich, S. Goldwasser and D. Ron, Property testing and its connection to learning and approximation, J. of the ACM 45(4): 653\u2013750 (1998).",
+        "authors": "O. Goldreich, S. Goldwasser and D. Ron",
+        "year": 1998,
+        "title": "Property testing and its connection to learning and approximation",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      },
+      {
+        "citation_text": "O. Goldreich and D. Ron, Property Testing in Bounded-Degree Graphs, Algorithmica 32 (2002), 302\u2013343.",
+        "authors": "O. Goldreich and D. Ron",
+        "year": 2002,
+        "title": "Property Testing in Bounded-Degree Graphs",
+        "doi_or_arxiv": null,
+        "role": "origin"
+      }
+    ],
+    "provenance": {
+      "id": "prov-5",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 2,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1802,
+        "width": 0.7712,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.142,
+          "y": 0.1802,
+          "width": 0.7435,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1973,
+          "width": 0.3439,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "The main focus of this paper is testing properties of graphs in the bounded degree model, which was introduced by Goldreich and Ron [22].",
+      "fields": {
+        "entry_type": {
+          "page_number": 2,
+          "box": {
+            "x": 0.7434,
+            "y": 0.6781,
+            "width": 0.0599,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7434,
+              "y": 0.6781,
+              "width": 0.0599,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theory"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-alon-shapira-hereditary-dense-testing",
+    "name": "Alon\u2013Shapira Testability of Hereditary Properties in Dense Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Extremal Graph Theory",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Every hereditary graph property (closed under vertex removal) is testable in the dense graph model with constant query complexity and one-sided error; this gives an essential characterization of natural graph properties testable with one-sided error in dense graphs.",
+    "originators": [
+      "Noga Alon",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2005,
+    "resolution_details": "Proved by Alon and Shapira (FOCS 2005) using Szemer\u00e9di's regularity lemma.",
+    "related_entries": [
+      "Combinatorial Characterization of Testable Dense Graph Properties",
+      "Szemer\u00e9di's Regularity Lemma",
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Alon and A. Shapira, A characterization of the (natural) graph properties testable with one-sided error, Proc. of FOCS 2005, 429\u2013438. Also, SIAM J. on Computing, to appear.",
+        "authors": "N. Alon and A. Shapira",
+        "year": 2005,
+        "title": "A characterization of the (natural) graph properties testable with one-sided error",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-6",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5859,
+        "width": 0.7712,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.3107,
+          "y": 0.5859,
+          "width": 0.478,
+          "height": 0.0188
+        },
+        {
+          "x": 0.8671,
+          "y": 0.5859,
+          "width": 0.0185,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6031,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6202,
+          "width": 0.2172,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Alon and Shapira [3] have shown that every hereditary graph property is testable in dense graphs. This also gave an (essential) characterization of the graph properties that are testable with one-sided error.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2977,
+            "y": 0.2962,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2977,
+              "y": 0.2962,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6031,
+            "width": 0.7713,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.3122,
+              "y": 0.6031,
+              "width": 0.0414,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4263,
+              "y": 0.6031,
+              "width": 0.4214,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1446,
+              "y": 0.6202,
+              "width": 0.187,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7481,
+              "y": 0.6202,
+              "width": 0.1375,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6373,
+              "width": 0.0583,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Every hereditary graph property (closed under vertex removal) is testable in the dense graph model with constant query complexity and one-sided error; this gives an essential characterization of natural graph properties testable with one-sided error in dense graphs."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-alon-fischer-newman-shapira-regularity-characterization",
+    "name": "Combinatorial Characterization of Testable Dense Graph Properties",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Theoretical Computer Science",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "A combinatorial characterization of all graph properties testable in the dense graph model (with constant query complexity and possibly two-sided error) in terms of regularity partitions.",
+    "originators": [
+      "Noga Alon",
+      "Eldar Fischer",
+      "Ilan Newman",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2006,
+    "resolution_details": "Proved by Alon, Fischer, Newman, and Shapira (STOC 2006).",
+    "related_entries": [
+      "Alon\u2013Shapira Testability of Hereditary Properties in Dense Graphs",
+      "Szemer\u00e9di's Regularity Lemma",
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Alon, E. Fischer, I. Newman and A. Shapira, A combinatorial characterization of the testable graph properties: it\u2019s all about regularity, Proc. of STOC\u201906, 251\u2013260. Also, SIAM J. on Computing, to appear.",
+        "authors": "N. Alon, E. Fischer, I. Newman and A. Shapira",
+        "year": 2006,
+        "title": "A combinatorial characterization of the testable graph properties: it's all about regularity",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-7",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6202,
+        "width": 0.7713,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.3916,
+          "y": 0.6202,
+          "width": 0.494,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6373,
+          "width": 0.3033,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "A characterization of the properties that are testable in dense graphs was obtained by Alon et al. [1].",
+      "fields": {
+        "name": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2958,
+            "y": 0.6202,
+            "width": 0.5899,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.4114,
+              "y": 0.6202,
+              "width": 0.2675,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7481,
+              "y": 0.6202,
+              "width": 0.1375,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2958,
+              "y": 0.6544,
+              "width": 0.0512,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Combinatorial Characterization of Testable Dense Graph Properties"
+        },
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.2977,
+            "y": 0.2962,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2977,
+              "y": 0.2962,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-kostochka-thomason-minor-extremal-theorem",
+    "name": "Kostochka\u2013Thomason Extremal Theorem for Complete Minors",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Extremal Graph Theory",
+      "Graph Minors",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C83",
+      "05C35"
+    ],
+    "statement_summary": "Every finite graph with average degree at least Omega(r sqrt(log r)) contains every graph on r vertices as a minor. Consequently, minor-closed properties are trivially testable with O(1/\u03b5) queries and one-sided error in the dense graph model.",
+    "originators": [
+      "Alexandr Kostochka",
+      "Andrew Thomason"
+    ],
+    "year_formulated": 1982,
+    "resolution_details": "Independently proved by Kostochka (1982, 1984) and Thomason (1984, 2001).",
+    "related_entries": [
+      "Robertson\u2013Seymour Graph-Minor Theorem",
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "A. Kostochka, A lower bound for the Hadwiger number of graphs by their average degree, Combinatorica, 4 (1984), 307\u2013316.",
+        "authors": "A. Kostochka",
+        "year": 1984,
+        "title": "A lower bound for the Hadwiger number of graphs by their average degree",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Thomason, An extremal function for contractions of graphs, Math. Proc. Cambridge Philos. Soc. 95 (1984), 261\u2013265.",
+        "authors": "A. Thomason",
+        "year": 1984,
+        "title": "An extremal function for contractions of graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "A. Thomason, The extremal function for complete minors, J. of Combinatorial Theory Series B, 81 (2001), 318\u2013338.",
+        "authors": "A. Thomason",
+        "year": 2001,
+        "title": "The extremal function for complete minors",
+        "doi_or_arxiv": null,
+        "role": "major_progress"
+      }
+    ],
+    "provenance": {
+      "id": "prov-8",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6887,
+        "width": 0.7712,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.7842,
+          "y": 0.6887,
+          "width": 0.1012,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7058,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.7229,
+          "width": 0.6829,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "This follows from the result of Kostochka and independently Thomason [26, 27, 40, 41] that every finite graph with average degree at least \u2126(r\u221alog r) contains every graph on r vertices as a minor.",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6605,
+            "y": 0.3864,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6605,
+              "y": 0.3864,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.7058,
+            "width": 0.7712,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.7417,
+              "y": 0.7058,
+              "width": 0.1439,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.7229,
+              "width": 0.6829,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Every finite graph with average degree at least Omega(r sqrt(log r)) contains every graph on r vertices as a minor. Consequently, minor-closed properties are trivially testable with O(1/\u03b5) queries and one-sided error in the dense graph model."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-goldreich-ron-bounded-degree-testing",
+    "name": "Goldreich\u2013Ron Bounded-Degree Graph Property Testing Results",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Theoretical Computer Science",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "In the bounded-degree graph model, triangle-freeness, cycle-freeness, and k-connectivity are testable with constant query complexity, while testing bipartiteness requires Theta_tilde(sqrt(n)) queries.",
+    "originators": [
+      "Oded Goldreich",
+      "Dana Ron"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "Established in Goldreich and Ron (1999, 2002).",
+    "related_entries": [
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)",
+      "Linear Lower Bound for Testing 3-Colorability in Bounded-Degree Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "O. Goldreich and D. Ron, Property Testing in Bounded-Degree Graphs, Algorithmica 32 (2002), 302\u2013343.",
+        "authors": "O. Goldreich and D. Ron",
+        "year": 2002,
+        "title": "Property Testing in Bounded-Degree Graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "O. Goldreich and D. Ron, A sublinear bipartiteness tester for bounded degree graphs, Combinatorica, 19 (1999), 335\u2013373.",
+        "authors": "O. Goldreich and D. Ron",
+        "year": 1999,
+        "title": "A sublinear bipartiteness tester for bounded degree graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-9",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7912,
+        "width": 0.7716,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.2283,
+          "y": 0.7912,
+          "width": 0.6577,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8084,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8255,
+          "width": 0.6711,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "For example, while every hereditary property is testable in dense graphs, in bounded degree graphs some properties are testable (e.g. being triangle-free [22]), some require \u0398(\u02dc\u221an) queries (e.g. being bipartite [22, 23]) and some require \u0398(n) queries (e.g. 3-colorability [8]).",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.1144,
+            "y": 0.325,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.325,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-bogdanov-obata-trevisan-3col-lower-bound",
+    "name": "Linear Lower Bound for Testing 3-Colorability in Bounded-Degree Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Computational Complexity",
+      "cs.CC",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "68Q17",
+      "05C15"
+    ],
+    "statement_summary": "Testing 3-colorability in the bounded-degree graph property testing model requires Theta(n) queries.",
+    "originators": [
+      "Andrej Bogdanov",
+      "Kenji Obata",
+      "Luca Trevisan"
+    ],
+    "year_formulated": 2002,
+    "resolution_details": "Proved by Bogdanov, Obata, and Trevisan (FOCS 2002).",
+    "related_entries": [
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)",
+      "Goldreich\u2013Ron Bounded-Degree Graph Property Testing Results"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "A. Bogdanov, K. Obata, and L. Trevisan, A lower bound for testing 3-colorability in bounded-degree graphs, FOCS 2002, 93\u2013102.",
+        "authors": "A. Bogdanov, K. Obata, and L. Trevisan",
+        "year": 2002,
+        "title": "A lower bound for testing 3-colorability in bounded-degree graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-10",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 4,
+      "box": {
+        "x": 0.3856,
+        "y": 0.8255,
+        "width": 0.3999,
+        "height": 0.0188
+      },
+      "rects": [
+        {
+          "x": 0.3856,
+          "y": 0.8255,
+          "width": 0.3999,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "some require \u0398(n) queries (e.g. 3-colorability [8]).",
+      "fields": {
+        "entry_type": {
+          "page_number": 4,
+          "box": {
+            "x": 0.6605,
+            "y": 0.3864,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6605,
+              "y": 0.3864,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-czumaj-shapira-sohler-non-expanding-hereditary",
+    "name": "Testability of Hereditary Properties in Non-Expanding Bounded-Degree Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Graph Theory",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Every hereditary graph property is testable with constant query complexity in the bounded-degree model if the input graph is guaranteed to be non-expanding.",
+    "originators": [
+      "Artur Czumaj",
+      "Asaf Shapira",
+      "Christian Sohler"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Proved by Czumaj, Shapira, and Sohler (SODA 2007 / full version), motivating some of the arguments in Benjamini\u2013Schramm\u2013Shapira (2008).",
+    "related_entries": [
+      "Testability of Monotone Hyper-Finite Graph Properties",
+      "Property Testing of Graphs (Bounded-Degree and Dense Models)"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "A. Czumaj and C. Sohler, On testable properties in bounded degree graphs, Proc. of SODA 2007, 494\u2013501.",
+        "authors": "A. Czumaj and C. Sohler",
+        "year": 2007,
+        "title": "On testable properties in bounded degree graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-11",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.1631,
+        "width": 0.7714,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.3522,
+          "y": 0.1631,
+          "width": 0.5333,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1802,
+          "width": 0.7714,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.1973,
+          "width": 0.6613,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Finally, Czumaj, Sohler and Shapira [10] have recently shown that every hereditary property is testable if the input graph is guaranteed to be non-expanding. Some of the arguments in the present paper are motivated by some of the ideas from [10].",
+      "fields": {
+        "entry_id": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1618,
+            "y": 0.1631,
+            "width": 0.6735,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.4174,
+              "y": 0.1631,
+              "width": 0.2298,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1618,
+              "y": 0.1802,
+              "width": 0.0864,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7093,
+              "y": 0.1802,
+              "width": 0.126,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "co-czumaj-shapira-sohler-non-expanding-hereditary"
+        },
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1618,
+            "y": 0.1802,
+            "width": 0.6735,
+            "height": 0.0702
+          },
+          "rects": [
+            {
+              "x": 0.1618,
+              "y": 0.1802,
+              "width": 0.0864,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7093,
+              "y": 0.1802,
+              "width": 0.126,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2522,
+              "y": 0.1973,
+              "width": 0.0214,
+              "height": 0.0188
+            },
+            {
+              "x": 0.6197,
+              "y": 0.2144,
+              "width": 0.0582,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1748,
+              "y": 0.2315,
+              "width": 0.1511,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Testability of Hereditary Properties in Non-Expanding Bounded-Degree Graphs"
+        },
+        "entry_type": {
+          "page_number": 5,
+          "box": {
+            "x": 0.3504,
+            "y": 0.4655,
+            "width": 0.0828,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.3504,
+              "y": 0.4655,
+              "width": 0.0828,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-szemeredi-regularity-lemma-partitions",
+    "name": "Szemer\u00e9di's Regularity Lemma",
+    "aliases": [
+      "Regular partitions of graphs"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Extremal Graph Theory",
+      "Property Testing",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C35",
+      "05C85"
+    ],
+    "statement_summary": "A structural decomposition theorem for dense graphs into a bounded number of nearly uniform bipartite pairs, underpinning the general testability results for dense graph properties.",
+    "originators": [
+      "Endre Szemer\u00e9di"
+    ],
+    "year_formulated": 1978,
+    "resolution_details": "Cited in its 1978 standalone formulation (Regular partitions of graphs) as the primary reason dense graph testing is better understood than arbitrary sparse graph testing.",
+    "related_entries": [
+      "Alon\u2013Shapira Testability of Hereditary Properties in Dense Graphs",
+      "Combinatorial Characterization of Testable Dense Graph Properties"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "E. Szemer\u00e9di, Regular partitions of graphs, In: Proc. Colloque Inter. CNRS (J. C. Bermond, J. C. Fournier, M. Las Vergnas and D. Sotteau, eds.), 1978, 399\u2013401.",
+        "authors": "E. Szemer\u00e9di",
+        "year": 1978,
+        "title": "Regular partitions of graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-12",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 5,
+      "box": {
+        "x": 0.1144,
+        "y": 0.2144,
+        "width": 0.7716,
+        "height": 0.0702
+      },
+      "rects": [
+        {
+          "x": 0.142,
+          "y": 0.2144,
+          "width": 0.7439,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2315,
+          "width": 0.7713,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2487,
+          "width": 0.7714,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2658,
+          "width": 0.0633,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "One reason for the fact that we understand testing of dense graphs more than we understand testing of bounded-degree graphs is that there are structural results \u201cdescribing\u201d dense graphs, primarily Szemer\u00e9di\u2019s regularity lemma [39], while there are no similar results for arbitrary sparse graphs.",
+      "fields": {
+        "name": {
+          "page_number": 5,
+          "box": {
+            "x": 0.1923,
+            "y": 0.2487,
+            "width": 0.2356,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1923,
+              "y": 0.2487,
+              "width": 0.2356,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Szemer\u00e9di's Regularity Lemma"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-metric-criterion-testability",
+    "name": "Local Neighborhood Pseudometric Criterion for Testability",
+    "aliases": [
+      "Proposition 2.1"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Graph Limits",
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Let A and B be two properties of graphs with maximum degree at most d. If there exists a finite integer R > 0 such that the local neighborhood L^1 pseudometric distance \u03c1_R(A, B) > 0, then A and B are distinguishable by a randomized constant-query tester (using additive Chernoff bounds on sampled R-neighborhoods). The converse does not hold in general.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved in Section 3 by estimating the empirical distribution of rooted R-balls via random sampling and comparing against a finite net.",
+    "related_entries": [
+      "Testability of Monotone Hyper-Finite Graph Properties",
+      "Quantitative Local Distinguishability of Hyper-Finite Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-13",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 6,
+      "box": {
+        "x": 0.1144,
+        "y": 0.7862,
+        "width": 0.7712,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.7862,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.8034,
+          "width": 0.7011,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Proposition 2.1. Let A and B be two graph properties having only graphs with degrees at most d. If there is some integer R > 0 such that \u03c1R(A, B) > 0, then A and B are distinguishable.",
+      "fields": {
+        "entry_type": {
+          "page_number": 6,
+          "box": {
+            "x": 0.7005,
+            "y": 0.2658,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.7005,
+              "y": 0.2658,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 6,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2829,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2829,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-hyper-finiteness-local-distinguishability",
+    "name": "Quantitative Local Distinguishability of Hyper-Finite Graphs",
+    "aliases": [
+      "Theorem 2.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Property Testing",
+      "Probability Theory",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "60G42"
+    ],
+    "statement_summary": "Fix d, k in N+ and \u03b5 > 0. Let A be the set of (\u03b5, k)-hyper-finite graphs of maximum degree at most d, and B the set of finite graphs of maximum degree at most d that are not (4\u03b5 log(4d/\u03b5), k)-hyper-finite. Then there exists an explicit R = R(d, k, \u03b5) in N+ such that \u03c1_R(A, B) > 0.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Proved in Section 4 via a finitary martingale-difference orthogonality argument (Lemma 4.1) replacing a global edge cut with a locally determined random cut. Also deducible qualitatively from Schramm (2007) without explicit bounds on R.",
+    "related_entries": [
+      "Schramm's Theorem on Hyperfinite Limits of Graph Sequences",
+      "Testability of Monotone Hyper-Finite Graph Properties",
+      "Local Neighborhood Pseudometric Criterion for Testability"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "O. Schramm, Graph sequences with hyperfinite limits are hyperfinite, arXiv:0711.3808, 2007.",
+        "authors": "O. Schramm",
+        "year": 2007,
+        "title": "Graph sequences with hyperfinite limits are hyperfinite",
+        "doi_or_arxiv": "arXiv:0711.3808",
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-14",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.277,
+        "width": 0.7723,
+        "height": 0.0793
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.277,
+          "width": 0.7723,
+          "height": 0.02
+        },
+        {
+          "x": 0.1144,
+          "y": 0.2941,
+          "width": 0.7711,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.31,
+          "width": 0.7712,
+          "height": 0.0464
+        }
+      ],
+      "target_text": "Theorem 2.2. Fix d, k \u2208 N+ and \u03b5 > 0. Let A be the set of (\u03b5, k)-hyper-finite graphs with vertex degrees bounded by d, and let B be the set of finite graphs with vertex degrees bounded by d that are not (4\u03b5 log(4d/\u03b5), k)-hyper-finite. Then there is some R = R(d, k, \u03b5) \u2208 N+ such that \u03c1R(A, B) > 0.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2777,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2777,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.277,
+            "width": 0.7712,
+            "height": 0.0793
+          },
+          "rects": [
+            {
+              "x": 0.242,
+              "y": 0.277,
+              "width": 0.5515,
+              "height": 0.02
+            },
+            {
+              "x": 0.2644,
+              "y": 0.2941,
+              "width": 0.2995,
+              "height": 0.0188
+            },
+            {
+              "x": 0.804,
+              "y": 0.2941,
+              "width": 0.0815,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.31,
+              "width": 0.3612,
+              "height": 0.0464
+            },
+            {
+              "x": 0.5371,
+              "y": 0.3112,
+              "width": 0.3485,
+              "height": 0.02
+            }
+          ],
+          "target_text": "Fix d, k in N+ and \u03b5 > 0. Let A be the set of (\u03b5, k)-hyper-finite graphs of maximum degree at most d, and B the set of finite graphs of maximum degree at most d that are not (4\u03b5 log(4d/\u03b5), k)-hyper-finite. Then there exists an explicit R = R(d, k, \u03b5) in N+ such that \u03c1_R(A, B) > 0."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-schramm-hyperfinite-limits-theorem",
+    "name": "Schramm's Theorem on Hyperfinite Limits of Graph Sequences",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Limits",
+      "Probability Theory",
+      "math.CO",
+      "math.PR"
+    ],
+    "msc2020_codes": [
+      "05C99",
+      "60C05"
+    ],
+    "statement_summary": "A theorem on convergent sequences of bounded-degree graphs and infinite unimodular graphs showing that graph sequences whose local limits are hyperfinite are themselves hyperfinite.",
+    "originators": [
+      "Oded Schramm"
+    ],
+    "year_formulated": 2007,
+    "resolution_details": "Proved in Schramm (2007); implies a qualitative version of Theorem 2.2 without explicit bounds on the radius R.",
+    "related_entries": [
+      "Quantitative Local Distinguishability of Hyper-Finite Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "O. Schramm, Graph sequences with hyperfinite limits are hyperfinite, arXiv:0711.3808, 2007.",
+        "authors": "O. Schramm",
+        "year": 2007,
+        "title": "Graph sequences with hyperfinite limits are hyperfinite",
+        "doi_or_arxiv": "arXiv:0711.3808",
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-15",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.3397,
+        "width": 0.7712,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.142,
+          "y": 0.3397,
+          "width": 0.7435,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.3568,
+          "width": 0.2212,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Theorem 2.2 can actually be deduced from a recent result of Schramm [38], which deals with infinite unimodular graphs.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.142,
+            "y": 0.3397,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.142,
+              "y": 0.3397,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-local-distinguishability-planar-graphs",
+    "name": "Local Neighborhood Distinguishability of Planar Graphs",
+    "aliases": [
+      "Corollary 2.3"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Property Testing",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C10",
+      "05C85"
+    ],
+    "statement_summary": "For every \u03b5 > 0 and d in N+, there exists R = R(\u03b5, d) in N+ such that if G and G' are finite graphs with maximum degree at most d, G is planar, and G' is \u03b5-far from being planar, then \u03c1_R(G, G') >= 1/R.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Follows from Theorem 2.2, Lemma 3.1, and hyper-finiteness of planar graphs.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "Kuratowski\u2013Wagner Theorem",
+      "Lipton\u2013Tarjan Planar Separator Theorem"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-16",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 7,
+      "box": {
+        "x": 0.1144,
+        "y": 0.6566,
+        "width": 0.7709,
+        "height": 0.0551
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.6566,
+          "width": 0.7703,
+          "height": 0.0222
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6737,
+          "width": 0.7709,
+          "height": 0.021
+        },
+        {
+          "x": 0.1144,
+          "y": 0.6907,
+          "width": 0.1816,
+          "height": 0.021
+        }
+      ],
+      "target_text": "Corollary 2.3. For every \u03b5 > 0 and d \u2208 N+ there is an R = R(\u03b5, d) \u2208 N+ such that if G and G' are finite graphs with vertex degrees bounded by d, G is planar and G' is \u03b5-far from being planar, then \u03c1R(G, G') \u2265 1/R.",
+      "fields": {
+        "entry_type": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.2777,
+            "width": 0.0868,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1144,
+              "y": 0.2777,
+              "width": 0.0868,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "statement_summary": {
+          "page_number": 7,
+          "box": {
+            "x": 0.1144,
+            "y": 0.6566,
+            "width": 0.7709,
+            "height": 0.0551
+          },
+          "rects": [
+            {
+              "x": 0.2465,
+              "y": 0.6566,
+              "width": 0.6381,
+              "height": 0.0222
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6759,
+              "width": 0.1729,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4938,
+              "y": 0.6737,
+              "width": 0.3915,
+              "height": 0.021
+            },
+            {
+              "x": 0.1144,
+              "y": 0.6907,
+              "width": 0.1816,
+              "height": 0.021
+            }
+          ],
+          "target_text": "For every \u03b5 > 0 and d in N+, there exists R = R(\u03b5, d) in N+ such that if G and G' are finite graphs with maximum degree at most d, G is planar, and G' is \u03b5-far from being planar, then \u03c1_R(G, G') >= 1/R."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-lipton-tarjan-planar-separator-theorem",
+    "name": "Lipton\u2013Tarjan Planar Separator Theorem",
+    "aliases": [
+      "Planar separator theorem"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Theory",
+      "Graph Algorithms",
+      "math.CO",
+      "cs.DS"
+    ],
+    "msc2020_codes": [
+      "05C10",
+      "05C40"
+    ],
+    "statement_summary": "Every planar graph G has a set of vertices V_0 of size O(|V(G)|^{1/2}) such that every connected component of G \\ V_0 has at most 2|V(G)|/3 vertices. Used by Lipton and Tarjan (1980) to show bounded-degree planar graphs are hyper-finite.",
+    "originators": [
+      "Richard J. Lipton",
+      "Robert Endre Tarjan"
+    ],
+    "year_formulated": 1979,
+    "resolution_details": "Proved by Lipton and Tarjan (1979); extended to all H-minor-free graphs by Alon, Seymour, and Thomas (1990).",
+    "related_entries": [
+      "Alon\u2013Seymour\u2013Thomas Separator Theorem for H-Minor-Free Graphs",
+      "Hyper-Finiteness of Bounded-Degree H-Minor-Free Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "R. J. Lipton and R. E. Tarjan, A separator theorem for planar graphs, SIAM J. Appl. Math., 36 (1979), 177\u2013189.",
+        "authors": "R. J. Lipton and R. E. Tarjan",
+        "year": 1979,
+        "title": "A separator theorem for planar graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      },
+      {
+        "citation_text": "R. J. Lipton and R. E. Tarjan, Applications of a planar separator theorem, SIAM J. on Computing 9 (1980), 615\u2013627.",
+        "authors": "R. J. Lipton and R. E. Tarjan",
+        "year": 1980,
+        "title": "Applications of a planar separator theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-17",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.4187,
+        "width": 0.7713,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.142,
+          "y": 0.4187,
+          "width": 0.7437,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4336,
+          "width": 0.7711,
+          "height": 0.0308
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4529,
+          "width": 0.1956,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Recall the Lipton-Tarjan planar separator theorem [29], which says that every planar graph G has a set of vertices V0 of size O(|V(G)|1/2), such that every connected component of G \\ V0 has at most 2|V(G)|/3 vertices.",
+      "fields": {
+        "entry_id": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2265,
+            "y": 0.4187,
+            "width": 0.3193,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2265,
+              "y": 0.4187,
+              "width": 0.3193,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "co-lipton-tarjan-planar-separator-theorem"
+        },
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2265,
+            "y": 0.4187,
+            "width": 0.3193,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2265,
+              "y": 0.4187,
+              "width": 0.3193,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Lipton\u2013Tarjan Planar Separator Theorem"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.5299,
+            "y": 0.4529,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5299,
+              "y": 0.4529,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.8271,
+            "y": 0.47,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.8271,
+              "y": 0.47,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1552,
+            "y": 0.4529,
+            "width": 0.7306,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.185,
+              "y": 0.4529,
+              "width": 0.3135,
+              "height": 0.0188
+            },
+            {
+              "x": 0.598,
+              "y": 0.4529,
+              "width": 0.0651,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7732,
+              "y": 0.4529,
+              "width": 0.1126,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1552,
+              "y": 0.47,
+              "width": 0.1544,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3428,
+              "y": 0.47,
+              "width": 0.0964,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Every planar graph G has a set of vertices V_0 of size O(|V(G)|^{1/2}) such that every connected component of G \\ V_0 has at most 2|V(G)|/3 vertices. Used by Lipton and Tarjan (1980) to show bounded-degree planar graphs are hyper-finite."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-alon-seymour-thomas-separator-theorem",
+    "name": "Alon\u2013Seymour\u2013Thomas Separator Theorem for H-Minor-Free Graphs",
+    "aliases": [],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "classical",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Minors",
+      "Structural Graph Theory",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C83",
+      "05C40"
+    ],
+    "statement_summary": "For any fixed finite graph H, every H-minor-free graph G has a vertex separator V_0 of size O_H(|V(G)|^{1/2}) such that every connected component of G \\ V_0 has at most 2|V(G)|/3 vertices.",
+    "originators": [
+      "Noga Alon",
+      "Paul D. Seymour",
+      "Robin Thomas"
+    ],
+    "year_formulated": 1990,
+    "resolution_details": "Proved by Alon, Seymour, and Thomas (1990), generalizing the Lipton\u2013Tarjan planar separator theorem.",
+    "related_entries": [
+      "Lipton\u2013Tarjan Planar Separator Theorem",
+      "Hyper-Finiteness of Bounded-Degree H-Minor-Free Graphs",
+      "Robertson\u2013Seymour Graph-Minor Theorem"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Alon, P. D. Seymour and R. Thomas, A separator theorem for non-planar graphs, J. Amer. Math. Soc. 3 (1990), 801\u2013808.",
+        "authors": "N. Alon, P. D. Seymour and R. Thomas",
+        "year": 1990,
+        "title": "A separator theorem for non-planar graphs",
+        "doi_or_arxiv": null,
+        "role": "proof"
+      }
+    ],
+    "provenance": {
+      "id": "prov-18",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.47,
+        "width": 0.7712,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.576,
+          "y": 0.47,
+          "width": 0.3096,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.4871,
+          "width": 0.7712,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5043,
+          "width": 0.2496,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Alon, Seymour and Thomas [2] proved that the planar separator theorem as stated above holds more generally in the class of H-minor free, where H can be any finite graph.",
+      "fields": {
+        "entry_id": {
+          "page_number": 9,
+          "box": {
+            "x": 0.2429,
+            "y": 0.47,
+            "width": 0.5597,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.576,
+              "y": 0.47,
+              "width": 0.2265,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2429,
+              "y": 0.4871,
+              "width": 0.1494,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "co-alon-seymour-thomas-separator-theorem"
+        },
+        "name": {
+          "page_number": 9,
+          "box": {
+            "x": 0.1144,
+            "y": 0.47,
+            "width": 0.7712,
+            "height": 0.0531
+          },
+          "rects": [
+            {
+              "x": 0.576,
+              "y": 0.47,
+              "width": 0.2265,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2429,
+              "y": 0.4871,
+              "width": 0.1494,
+              "height": 0.0188
+            },
+            {
+              "x": 0.8112,
+              "y": 0.4871,
+              "width": 0.0743,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1144,
+              "y": 0.5043,
+              "width": 0.0397,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Alon\u2013Seymour\u2013Thomas Separator Theorem for H-Minor-Free Graphs"
+        },
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.4728,
+            "y": 0.47,
+            "width": 0.0759,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4728,
+              "y": 0.47,
+              "width": 0.0759,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.8271,
+            "y": 0.47,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.8271,
+              "y": 0.47,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        },
+        "statement_summary": {
+          "page_number": 9,
+          "box": {
+            "x": 0.185,
+            "y": 0.4529,
+            "width": 0.125,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.185,
+              "y": 0.4529,
+              "width": 0.125,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For any fixed finite graph H, every H-minor-free graph G has a vertex separator V_0 of size O_H(|V(G)|^{1/2}) such that every connected component of G \\ V_0 has at most 2|V(G)|/3 vertices."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-h-minor-free-hyper-finiteness",
+    "name": "Hyper-Finiteness of Bounded-Degree H-Minor-Free Graphs",
+    "aliases": [
+      "Proposition 3.2"
+    ],
+    "entry_type": "theorem",
+    "status": "proved",
+    "era_tier": "modern_framework",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Graph Minors",
+      "Property Testing",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C83"
+    ],
+    "statement_summary": "For any fixed d in N+ and finite graph H, the family of H-minor-free graphs with maximum degree at most d is hyper-finite.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Follows from the Alon\u2013Seymour\u2013Thomas separator theorem (1990) combined with the recursive decomposition argument of Lipton\u2013Tarjan (1980, Theorem 3), giving k = poly(1/\u03b5).",
+    "related_entries": [
+      "Alon\u2013Seymour\u2013Thomas Separator Theorem for H-Minor-Free Graphs",
+      "Lipton\u2013Tarjan Planar Separator Theorem",
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Alon, P. D. Seymour and R. Thomas, A separator theorem for non-planar graphs, J. Amer. Math. Soc. 3 (1990), 801\u2013808.",
+        "authors": "N. Alon, P. D. Seymour and R. Thomas",
+        "year": 1990,
+        "title": "A separator theorem for non-planar graphs",
+        "doi_or_arxiv": null,
+        "role": "related"
+      },
+      {
+        "citation_text": "R. J. Lipton and R. E. Tarjan, Applications of a planar separator theorem, SIAM J. on Computing 9 (1980), 615\u2013627.",
+        "authors": "R. J. Lipton and R. E. Tarjan",
+        "year": 1980,
+        "title": "Applications of a planar separator theorem",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-19",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 9,
+      "box": {
+        "x": 0.1144,
+        "y": 0.5497,
+        "width": 0.7711,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1144,
+          "y": 0.5497,
+          "width": 0.7711,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1144,
+          "y": 0.5668,
+          "width": 0.5446,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Proposition 3.2. Fix d \u2208 N+. Let H be a finite graph, and let A be the set of graphs that are H-minor free and have degrees bounded by d. Then A is hyper-finite.",
+      "fields": {
+        "entry_type": {
+          "page_number": 9,
+          "box": {
+            "x": 0.5299,
+            "y": 0.4529,
+            "width": 0.0698,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.5299,
+              "y": 0.4529,
+              "width": 0.0698,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "theorem"
+        },
+        "status": {
+          "page_number": 9,
+          "box": {
+            "x": 0.8271,
+            "y": 0.47,
+            "width": 0.0584,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.8271,
+              "y": 0.47,
+              "width": 0.0584,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "proved"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-testing-minor-closed-average-degree-problem",
+    "name": "Testing Minor-Closed Properties in Bounded Average Degree Graphs",
+    "aliases": [
+      "Problem 5.1"
+    ],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Graph Minors",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "What is the query complexity of testing minor-closed properties in graphs with bounded average degree (where \u03b5-far is defined relative to the number of edges m)? It is noted that o(n^{1/2}) queries do not suffice.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Posed as an open problem in Section 5; the authors observe an Omega(n^{1/2}) lower bound from detecting a clique on n^{1/2} vertices.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "One-Sided Error Testability of H-Minor-Free Graphs in O\u0303(\u221an) Queries"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "M. Parnas and D. Ron, Testing the diameter of graphs, Random structures and algorithms, 20 (2002), 165\u2013183.",
+        "authors": "M. Parnas and D. Ron",
+        "year": 2002,
+        "title": "Testing the diameter of graphs",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-20",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1589,
+        "y": 0.3453,
+        "width": 0.7271,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1589,
+          "y": 0.3453,
+          "width": 0.7271,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.3624,
+          "width": 0.1952,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Problem 5.1. What is the query complexity of testing minor-closed properties in graphs with bounded average degree?",
+      "fields": {
+        "entry_id": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2267,
+            "y": 0.3453,
+            "width": 0.4646,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.5291,
+              "y": 0.3453,
+              "width": 0.1622,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2267,
+              "y": 0.3624,
+              "width": 0.1273,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "co-testing-minor-closed-average-degree-problem"
+        },
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.3453,
+            "width": 0.6887,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.5291,
+              "y": 0.3453,
+              "width": 0.3185,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1589,
+              "y": 0.3624,
+              "width": 0.1952,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Testing Minor-Closed Properties in Bounded Average Degree Graphs"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.346,
+            "width": 0.0826,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1589,
+              "y": 0.346,
+              "width": 0.0826,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "open_problem"
+        },
+        "statement_summary": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.3453,
+            "width": 0.7271,
+            "height": 0.0662
+          },
+          "rects": [
+            {
+              "x": 0.2803,
+              "y": 0.3453,
+              "width": 0.6057,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1589,
+              "y": 0.3624,
+              "width": 0.1952,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1589,
+              "y": 0.3928,
+              "width": 0.0383,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2399,
+              "y": 0.3905,
+              "width": 0.2231,
+              "height": 0.021
+            },
+            {
+              "x": 0.6317,
+              "y": 0.3928,
+              "width": 0.0864,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "What is the query complexity of testing minor-closed properties in graphs with bounded average degree (where \u03b5-far is defined relative to the number of edges m)? It is noted that o(n^{1/2}) queries do not suffice."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-one-sided-testing-h-minor-free-conjecture",
+    "name": "One-Sided Error Testability of H-Minor-Free Graphs in O\u0303(\u221an) Queries",
+    "aliases": [
+      "Conjecture 5.2"
+    ],
+    "entry_type": "conjecture",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Graph Minors",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "For every finite graph H, being H-minor free can be tested in the bounded-degree setting with one-sided error and query complexity O\u0303(\u221an), matching the \u03a9(\u221an) lower bound. By the Graph-Minor Theorem, this would imply the same bound for every minor-closed graph property.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Conjectured as open in Section 5; the authors note an \u03a9(\u221an) lower bound for one-sided error testing of H-minor freeness whenever H has at least one cycle.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs",
+      "Robertson\u2013Seymour Graph-Minor Theorem"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [
+      {
+        "citation_text": "N. Robertson and P. D. Seymour, Graph minors. XX. Wagner\u2019s Conjecture, J. Combin. Theory Ser. B 92 (2004), 325\u2013357.",
+        "authors": "N. Robertson and P. D. Seymour",
+        "year": 2004,
+        "title": "Graph minors. XX. Wagner's Conjecture",
+        "doi_or_arxiv": null,
+        "role": "related"
+      }
+    ],
+    "provenance": {
+      "id": "prov-21",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1589,
+        "y": 0.6676,
+        "width": 0.7272,
+        "height": 0.0359
+      },
+      "rects": [
+        {
+          "x": 0.1589,
+          "y": 0.6676,
+          "width": 0.7272,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.6847,
+          "width": 0.3985,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Conjecture 5.2. For every H, being H-minor free can be tested in the bounded degree setting with one-sided error and query complexity O\u02dc(\u221an).",
+      "fields": {
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.6683,
+            "width": 0.105,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1589,
+              "y": 0.6683,
+              "width": 0.105,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "conjecture"
+        },
+        "statement_summary": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.6676,
+            "width": 0.7272,
+            "height": 0.0834
+          },
+          "rects": [
+            {
+              "x": 0.3018,
+              "y": 0.6676,
+              "width": 0.5842,
+              "height": 0.0188
+            },
+            {
+              "x": 0.1589,
+              "y": 0.6847,
+              "width": 0.3985,
+              "height": 0.0188
+            },
+            {
+              "x": 0.3577,
+              "y": 0.715,
+              "width": 0.2589,
+              "height": 0.0188
+            },
+            {
+              "x": 0.7518,
+              "y": 0.715,
+              "width": 0.0766,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2199,
+              "y": 0.7321,
+              "width": 0.2317,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "For every finite graph H, being H-minor free can be tested in the bounded-degree setting with one-sided error and query complexity O\u0303(\u221an), matching the \u03a9(\u221an) lower bound. By the Graph-Minor Theorem, this would imply the same bound for every minor-closed graph property."
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-poly-epsilon-minor-free-testing-problem",
+    "name": "Polynomial Query Complexity in 1/\u03b5 for Testing H-Minor-Freeness",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Graph Minors",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Determine whether there exists a tester for being H-minor free in the bounded-degree graph model whose query complexity is polynomial in 1/\u03b5 (improving on the triply exponential bound from Benjamini\u2013Schramm\u2013Shapira 2008).",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Posed as an open question in Section 5, item 4.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-22",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1589,
+        "y": 0.7594,
+        "width": 0.7267,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.4562,
+          "y": 0.7594,
+          "width": 0.4294,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.7765,
+          "width": 0.7267,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.7937,
+          "width": 0.7266,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "it does not seem like our approach can lead to testing algorithms for the property of being H-minor free whose query complexity is polynomial in 1/\u03b5. It seems interesting to further investigate the possibility of coming up with such a tester.",
+      "fields": {
+        "name": {
+          "page_number": 15,
+          "box": {
+            "x": 0.2477,
+            "y": 0.7594,
+            "width": 0.6378,
+            "height": 0.0359
+          },
+          "rects": [
+            {
+              "x": 0.8266,
+              "y": 0.7594,
+              "width": 0.059,
+              "height": 0.0188
+            },
+            {
+              "x": 0.2477,
+              "y": 0.7765,
+              "width": 0.0278,
+              "height": 0.0188
+            },
+            {
+              "x": 0.4497,
+              "y": 0.7765,
+              "width": 0.0743,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Polynomial Query Complexity in 1/\u03b5 for Testing H-Minor-Freeness"
+        },
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.346,
+            "width": 0.0826,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1589,
+              "y": 0.346,
+              "width": 0.0826,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  },
+  {
+    "entry_id": "co-tolerant-distance-estimation-minor-closed",
+    "name": "Constant-Time Distance Estimation for Minor-Closed Properties",
+    "aliases": [],
+    "entry_type": "open_problem",
+    "status": "open",
+    "era_tier": "leading_open_question",
+    "primary_field": "Combinatorics, Graph Theory & Discrete Mathematics",
+    "subfields": [
+      "Property Testing",
+      "Sublinear-Time Algorithms",
+      "cs.DS",
+      "math.CO"
+    ],
+    "msc2020_codes": [
+      "05C85",
+      "68W20"
+    ],
+    "statement_summary": "Determine whether one can estimate in constant time (independent of n) the fraction of edges that need to be removed from a bounded-degree graph in order to make it satisfy a given minor-closed property.",
+    "originators": [
+      "Itai Benjamini",
+      "Oded Schramm",
+      "Asaf Shapira"
+    ],
+    "year_formulated": 2008,
+    "resolution_details": "Posed as an open question in Section 5, item 5.",
+    "related_entries": [
+      "Testability of Minor-Closed Properties of Bounded-Degree Graphs"
+    ],
+    "source_paper_id": "W1549028910",
+    "source_paper_url": "https://openalex.org/W1549028910",
+    "primary_references": [],
+    "provenance": {
+      "id": "prov-23",
+      "paper_id": "W1549028910",
+      "openalex": "W1549028910",
+      "file_path": "/home/peter/mathdb/data/downloads/W1549028910/main.pdf",
+      "source_type": "pdf_text",
+      "type": "text",
+      "page_number": 15,
+      "box": {
+        "x": 0.1589,
+        "y": 0.8379,
+        "width": 0.7267,
+        "height": 0.0531
+      },
+      "rects": [
+        {
+          "x": 0.7089,
+          "y": 0.8379,
+          "width": 0.1764,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.855,
+          "width": 0.7267,
+          "height": 0.0188
+        },
+        {
+          "x": 0.1589,
+          "y": 0.8721,
+          "width": 0.1685,
+          "height": 0.0188
+        }
+      ],
+      "target_text": "Can we also estimate in constant time the fraction of edges that need to be removed in order to make the graph satisfy the property?",
+      "fields": {
+        "entry_type": {
+          "page_number": 15,
+          "box": {
+            "x": 0.1589,
+            "y": 0.346,
+            "width": 0.0826,
+            "height": 0.0175
+          },
+          "rects": [
+            {
+              "x": 0.1589,
+              "y": 0.346,
+              "width": 0.0826,
+              "height": 0.0175
+            }
+          ],
+          "target_text": "open_problem"
+        }
+      }
+    }
+  }
+]

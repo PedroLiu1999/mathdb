@@ -1,0 +1,850 @@
+{
+  "meta": {
+    "count": 605,
+    "db_response_time_ms": 85,
+    "page": 1,
+    "per_page": 8,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get open access works with (homotopy type theory univalent foundations) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "x_new_oql": "get open access works with (homotopy type theory univalent foundations) in the title, abstract, or full text in the field [Mathematics](26), most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "homotopy type theory univalent foundations",
+            "operator": "has"
+          },
+          {
+            "column_id": "open_access.is_oa",
+            "value": true
+          },
+          {
+            "column_id": "primary_topic.field.id",
+            "value": "26"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:homotopy type theory univalent foundations,open_access.is_oa:true,primary_topic.field.id:26&sort=cited_by_count:desc&per_page=8&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2098691999",
+      "doi": "https://doi.org/10.48550/arxiv.1308.0729",
+      "display_name": "Homotopy Type Theory: Univalent Foundations of Mathematics",
+      "publication_year": 2013,
+      "cited_by_count": 772,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1308.0729",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1308.0729",
+        "doi": "https://doi.org/10.48550/arxiv.1308.0729",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1308.0729",
+        "pdf_url": "https://arxiv.org/pdf/1308.0729",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2098691999",
+        "doi": "https://doi.org/10.48550/arxiv.1308.0729",
+        "mag": "2098691999",
+        "arxiv": "https://arxiv.org/abs/1308.0729"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5165962519",
+            "display_name": "The Univalent Foundations Program",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Program, The Univalent Foundations",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2057581959",
+      "doi": "https://doi.org/10.2140/gt.2000.4.1",
+      "display_name": "Claspers and finite type invariants of links",
+      "publication_year": 2000,
+      "cited_by_count": 345,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://msp.org/gt/2000/4-1/gt-v4-n1-p01-p.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.2140/gt.2000.4.1",
+        "doi": "https://doi.org/10.2140/gt.2000.4.1",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2140/gt.2000.4.1",
+        "pdf_url": "https://msp.org/gt/2000/4-1/gt-v4-n1-p01-p.pdf",
+        "source": {
+          "id": "https://openalex.org/S50220091",
+          "display_name": "Geometry & Topology",
+          "issn_l": "1364-0380",
+          "issn": [
+            "1364-0380",
+            "1465-3060"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "xinrui-top"
+          ],
+          "host_organization": "https://openalex.org/P4310320446",
+          "host_organization_name": "Mathematical Sciences Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320446"
+          ],
+          "host_organization_lineage_names": [
+            "Mathematical Sciences Publishers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Geometry &amp; Topology",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2057581959",
+        "doi": "https://doi.org/10.2140/gt.2000.4.1",
+        "mag": "2057581959",
+        "arxiv": "https://arxiv.org/abs/math/0001185"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5024859920",
+            "display_name": "Kazuo Habiro",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2263-3832",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2263-3832"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74801974",
+              "display_name": "The University of Tokyo",
+              "ror": "https://ror.org/057zh3y96",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74801974"
+              ]
+            }
+          ],
+          "countries": [
+            "JP"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Kazuo Habiro",
+          "raw_affiliation_strings": [
+            "Graduate School of Mathematical Sciences, University of Tokyo, 3-8-1 Komaba Meguro-ku, Tokyo 153, Japan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Graduate School of Mathematical Sciences, University of Tokyo, 3-8-1 Komaba Meguro-ku, Tokyo 153, Japan",
+              "institution_ids": [
+                "https://openalex.org/I74801974"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2147154231",
+      "doi": "https://doi.org/10.4171/emss/4",
+      "display_name": "Derived algebraic geometry",
+      "publication_year": 2014,
+      "cited_by_count": 336,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1401.1044",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.4171/emss/4",
+        "doi": "https://doi.org/10.4171/emss/4",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.4171/emss/4",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210233088",
+          "display_name": "EMS Surveys in Mathematical Sciences",
+          "issn_l": "2308-2151",
+          "issn": [
+            "2308-2151",
+            "2308-216X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "oarl",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/I4389425263",
+          "host_organization_name": "EMS Press",
+          "host_organization_lineage": [
+            "https://openalex.org/I4389425263"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "EMS Surveys in Mathematical Sciences",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2147154231",
+        "doi": "https://doi.org/10.4171/emss/4",
+        "mag": "2147154231",
+        "arxiv": "https://arxiv.org/abs/1401.1044"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5111371000",
+            "display_name": "Bertrand To\u00ebn",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134560555",
+              "display_name": "Universit\u00e9 Toulouse III - Paul Sabatier",
+              "ror": "https://ror.org/02v6kpv12",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134560555",
+                "https://openalex.org/I4405258862"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Bertrand To\u00ebn",
+          "raw_affiliation_strings": [
+            "Universite Paul Sabatier, Toulouse, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universite Paul Sabatier, Toulouse, France",
+              "institution_ids": [
+                "https://openalex.org/I134560555"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2936508918",
+      "doi": "https://doi.org/10.48550/arxiv.1904.07004",
+      "display_name": "All $(\\infty,1)$-toposes have strict univalent universes",
+      "publication_year": 2019,
+      "cited_by_count": 190,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1904.07004",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:1904.07004",
+        "doi": "https://doi.org/10.48550/arxiv.1904.07004",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/1904.07004",
+        "pdf_url": "https://arxiv.org/pdf/1904.07004",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2936508918",
+        "doi": "https://doi.org/10.48550/arxiv.1904.07004",
+        "mag": "2936508918",
+        "arxiv": "https://arxiv.org/abs/1904.07004"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065839536",
+            "display_name": "Michael A. Shulman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9948-6682",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9948-6682"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Shulman, Michael",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2883252932",
+      "doi": "https://doi.org/10.21136/hs.2017.06",
+      "display_name": "A type theory for synthetic \u221e-categories",
+      "publication_year": 2017,
+      "cited_by_count": 173,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1705.07442",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.21136/hs.2017.06",
+        "doi": "https://doi.org/10.21136/hs.2017.06",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.21136/hs.2017.06",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Higher Structures",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2883252932",
+        "doi": "https://doi.org/10.21136/hs.2017.06",
+        "mag": "2883252932",
+        "arxiv": "https://arxiv.org/abs/1705.07442"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5022117243",
+            "display_name": "Emily Riehl",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8465-8859",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8465-8859"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Emily Riehl",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5065839536",
+            "display_name": "Michael A. Shulman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9948-6682",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9948-6682"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Shulman",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2203841556",
+      "doi": "https://doi.org/10.1017/s0960129517000147",
+      "display_name": "Brouwer's fixed-point theorem in real-cohesive homotopy type theory",
+      "publication_year": 2017,
+      "cited_by_count": 165,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/1509.07584",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "doi:10.1017/s0960129517000147",
+        "doi": "https://doi.org/10.1017/s0960129517000147",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1017/s0960129517000147",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S101766102",
+          "display_name": "Mathematical Structures in Computer Science",
+          "issn_l": "0960-1295",
+          "issn": [
+            "0960-1295",
+            "1469-8072"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-b",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310311721",
+          "host_organization_name": "Cambridge University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311721",
+            "https://openalex.org/P4310311702"
+          ],
+          "host_organization_lineage_names": [
+            "Cambridge University Press",
+            "University of Cambridge"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Structures in Computer Science",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W2203841556",
+        "doi": "https://doi.org/10.1017/s0960129517000147",
+        "mag": "2203841556",
+        "arxiv": "https://arxiv.org/abs/1509.07584"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5065839536",
+            "display_name": "Michael A. Shulman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9948-6682",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9948-6682"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I160856358",
+              "display_name": "University of San Diego",
+              "ror": "https://ror.org/03jbbze48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I160856358"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "MICHAEL SHULMAN",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, University of San Diego, San Diego, CA 92110, USA Email:",
+            "University of San Diego;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, University of San Diego, San Diego, CA 92110, USA Email:",
+              "institution_ids": [
+                "https://openalex.org/I160856358"
+              ]
+            },
+            {
+              "raw_affiliation_string": "University of San Diego;",
+              "institution_ids": [
+                "https://openalex.org/I160856358"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4238188161",
+      "doi": "https://doi.org/10.55579/jaec.202153.340",
+      "display_name": "An Introductory Overview of Fractional-Calculus Operators Based Upon the Fox-Wright and Related Higher Transcendental Functions",
+      "publication_year": 2021,
+      "cited_by_count": 164,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://jaec.vn/index.php/JAEC/article/download/340/158",
+        "any_repository_has_fulltext": false
+      },
+      "primary_location": {
+        "id": "doi:10.55579/jaec.202153.340",
+        "doi": "https://doi.org/10.55579/jaec.202153.340",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.55579/jaec.202153.340",
+        "pdf_url": "https://jaec.vn/index.php/JAEC/article/download/340/158",
+        "source": {
+          "id": "https://openalex.org/S4210230331",
+          "display_name": "Journal of Advanced Engineering and Computation",
+          "issn_l": "1859-2244",
+          "issn": [
+            "1859-2244",
+            "2588-123X"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj"
+          ],
+          "host_organization": "https://openalex.org/I141445968",
+          "host_organization_name": "Ton Duc Thang University",
+          "host_organization_lineage": [
+            "https://openalex.org/I141445968"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Advanced Engineering and Computation",
+        "raw_type": "journal-article"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W4238188161",
+        "doi": "https://doi.org/10.55579/jaec.202153.340"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5079512627",
+            "display_name": "H. M. Srivastava",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9277-8092",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9277-8092"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184693016",
+              "display_name": "China Medical University",
+              "ror": "https://ror.org/00v408z34",
+              "country_code": "TW",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I184693016"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I212119943",
+              "display_name": "University of Victoria",
+              "ror": "https://ror.org/04s5mat29",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I212119943"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210126829",
+              "display_name": "China Medical University Hospital",
+              "ror": "https://ror.org/0368s4g32",
+              "country_code": "TW",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I4210126829"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210155399",
+              "display_name": "UniNettuno University",
+              "ror": "https://ror.org/04q0nep37",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210155399"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I87490745",
+              "display_name": "Azerbaijan University",
+              "ror": "https://ror.org/00g1psz15",
+              "country_code": "AZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I87490745"
+              ]
+            }
+          ],
+          "countries": [
+            "AZ",
+            "CA",
+            "IT",
+            "TW"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Hari Mohan Srivastava",
+          "raw_affiliation_strings": [
+            "Department of Mathematics and Statistics, University of Victoria,\r\nVictoria, British Columbia V8W 3R4, Canada\r\nDepartment of Medical Research, China Medical University Hospital,\r\nChina Medical University, Taichung 40402, Taiwan, Republic of China\r\nDepartment of Mathematics and Informatics, Azerbaijan University,\r\n71 Jeyhun Hajibeyli Street, AZ1007 Baku, Azerbaijan\r\nand\r\nSection of Mathematics, International Telematic University Uninettuno,\r\nI-00186 Rome, Italy"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics and Statistics, University of Victoria,\r\nVictoria, British Columbia V8W 3R4, Canada\r\nDepartment of Medical Research, China Medical University Hospital,\r\nChina Medical University, Taichung 40402, Taiwan, Republic of China\r\nDepartment of Mathematics and Informatics, Azerbaijan University,\r\n71 Jeyhun Hajibeyli Street, AZ1007 Baku, Azerbaijan\r\nand\r\nSection of Mathematics, International Telematic University Uninettuno,\r\nI-00186 Rome, Italy",
+              "institution_ids": [
+                "https://openalex.org/I184693016",
+                "https://openalex.org/I212119943",
+                "https://openalex.org/I4210126829",
+                "https://openalex.org/I4210155399",
+                "https://openalex.org/I87490745"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1495814711",
+      "doi": "https://doi.org/10.48550/arxiv.math/0101147",
+      "display_name": "Gromov-Witten theory, Hurwitz numbers, and Matrix models, I",
+      "publication_year": 2001,
+      "cited_by_count": 163,
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://arxiv.org/pdf/math/0101147",
+        "any_repository_has_fulltext": true
+      },
+      "primary_location": {
+        "id": "pmh:oai:arXiv.org:math/0101147",
+        "doi": "https://doi.org/10.48550/arxiv.math/0101147",
+        "is_oa": true,
+        "landing_page_url": "http://arxiv.org/abs/math/0101147",
+        "pdf_url": "https://arxiv.org/pdf/math/0101147",
+        "source": {
+          "id": "https://openalex.org/S4306400194",
+          "display_name": "arXiv",
+          "issn_l": "2331-8422",
+          "issn": [
+            "2331-8422"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4402554005",
+          "host_organization_name": "arXiv",
+          "host_organization_lineage": [
+            "https://openalex.org/I4402554005"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "text"
+      },
+      "ids": {
+        "openalex": "https://openalex.org/W1495814711",
+        "doi": "https://doi.org/10.48550/arxiv.math/0101147",
+        "mag": "1495814711",
+        "arxiv": "https://arxiv.org/abs/math/0101147"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070321880",
+            "display_name": "Andrei Yur'evich Okounkov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8956-1792",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8956-1792"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Okounkov, Andrei",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061805366",
+            "display_name": "Rahul Pandharipande",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-7258-5570",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-7258-5570"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pandharipande, Rahul",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}
